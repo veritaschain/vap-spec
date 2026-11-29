@@ -35,6 +35,18 @@ it to expose configuration invalidation and unknown path coverage, but **does no
 wire it into action admission**. Eliminating time-of-check/time-of-use races would
 require a separately enforced, atomic binding to execution.
 
+**Supplied-key hardening — 30 November 2026:** `verify` now refuses a supplied
+key that is not 32 immutable bytes, is a noncanonical Ed25519 point encoding or
+is one of the eight pure small-order points, and reports `integrity: INVALID`
+with the reason. Before this change, with the identity point supplied as the
+trusted key, a signature with `R = identity, S = 0` passed the signature step
+for any payload under `cryptography` 50.0.2. That requires a weak key chosen by
+the caller; a bundle cannot replace an ordinary supplied key. The envelope
+format, signing domain and judgments are unchanged, and the imported
+`os-isolated-gate`, `pre-record-gate` and `declared-scope-verifier` code is not
+edited. This is a local experimental rule, not a VAP signature policy; it does
+not show who supplied the key.
+
 ## Reproduce
 
 Use a disposable Linux Docker Engine, Compose v2 and Python 3.12+, as required by

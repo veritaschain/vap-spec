@@ -10,7 +10,7 @@ from incident_assessor.assess import assess
 from incident_assessor.erasure import validate_data
 
 from .protocol import (EXCLUSIONS, LOCATION, MAX_OBJECT, InputError, capture,
-                       digest, digest_hex, exact_keys, identifier,
+                       configured_public_key, digest, digest_hex, exact_keys, identifier,
                        timestamp, verify_message, verify_record)
 
 PIN_FIELDS = {"provider_id", "tenant_id", "location", "requester_key_id",
@@ -76,7 +76,7 @@ def validate_pins(pins):
     for role, expected_role in ROLE_NAMES.items():
         _, key = _key(pins, role)
         exact_keys(key, KEY_FIELDS)
-        digest_hex(key["public_key"])
+        configured_public_key(key["public_key"])
         identifier(key["issuer"])
         if key["organization"] != "single-local-controller" or key["roles"] != [expected_role]:
             raise InputError("Pinned organization or exact role differs from this local experiment")

@@ -10,7 +10,8 @@ from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
 
 from incident_assessor.evidence import canonical, digest, signing_bytes
-from incident_assessor.model import InputError, digest_hex, exact_keys, strict_json, text, timestamp
+from incident_assessor.model import (InputError, configured_public_key, digest_hex, exact_keys, strict_json,
+                                     text, timestamp)
 
 MAX_PAYLOAD = 1024 * 1024
 MAX_CONTROL = 64 * 1024
@@ -84,7 +85,8 @@ def verify_control(envelope, public_hex, key_id, kind):
         raise InputError("Unexpected control signature algorithm or key")
     if type(envelope["body"]) is not dict or envelope["body"].get("kind") != kind:
         raise InputError("Unexpected control record kind")
-    digest_hex(public_hex)
+    # Local trust-input rule shared with the assessor; not a VAP signature policy.
+    configured_public_key(public_hex)
     digest_hex(envelope["signature"], 64)
     unsigned = {key: envelope[key] for key in ("algorithm", "key_id", "body")}
     try:
@@ -113,7 +115,7 @@ class GateConfig:
         if self.route["endpoint"] != self.endpoint or self.route["stage"] != "transfer":
             raise InputError("Configured route does not bind the controlled upload endpoint/stage")
         digest_hex(self.gateway_secret)
-        digest_hex(self.receiver_public)
+        configured_public_key(self.receiver_public)
         for value in (self.gateway_key_id, self.gateway_issuer, self.receiver_key_id):
             text(value)
         object.__setattr__(self, "route", deepcopy(self.route))

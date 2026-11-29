@@ -17,6 +17,20 @@ authorizes one exact local export under this application's limited rule. Test
 reviewer keys are synthetic; their signatures do not establish that a real person
 read the artifact or that its statements are true.
 
+**Pinned-key hardening — 30 November 2026:** this pilot's own signature checks
+now apply the shared assessor's configured-key rule to the configured publisher
+key and to the key passed to each control-message check. Pure small-order and
+noncanonical Ed25519 points raise `InputError` before a message, record or
+configuration is accepted. Before this change, with the identity point pinned as
+a key, `publication_pilot.protocol.verify_message` accepted a signature with `R
+= identity, S = 0` over any body under `cryptography` 50.0.2. That requires weak
+caller-selected pins; an envelope cannot replace an ordinary pinned key. Signing
+domains, message bodies, the 18-case catalogue, earlier captures and recorded
+results are unchanged, and the pinned historical consumers keep the earlier
+files ([incident baseline guide](../INCIDENT_BASELINES.md)). This is a local
+experimental rule; it does not decide VAP or VCP signature policy or
+authenticate whoever supplied the pins.
+
 ## What is bound and measured
 
 The editor signs every actual text replacement, including same-byte replacements,
