@@ -263,6 +263,19 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ## Standardization
 
+### External technical contribution — Paper API -01
+
+**Recorded 29 November 2026.** [Paper API -01][paper-api-01]
+acknowledges Tokachi Kamimura in Appendix B for comments on reporting
+semantics, including distinctions among unavailable evidence, unperformed
+checks and failed checks. Section 5 describes these reporting distinctions.
+The [dated contribution record][paper-api-record] gives the scope and public
+source. This is a contribution to an individual Internet-Draft, not IETF
+adoption or endorsement of VAP.
+
+[paper-api-01]: https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-01.txt
+[paper-api-record]: maintenance/2026-11-29/paper-api-reporting-semantics.md
+
 ### Publication update — 15 November 2026
 
 [VAP Framework -03](https://datatracker.ietf.org/doc/html/draft-kamimura-vap-framework-03)
