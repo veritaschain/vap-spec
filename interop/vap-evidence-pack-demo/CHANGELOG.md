@@ -3,6 +3,10 @@
 This history applies only to `vap-interop-demo/0.2.0`. It is not a VAP framework
 version history or adoption record.
 
+## Hardened implementation prerelease preparation (30 November 2026)
+
+> **Supplemental candidate (30 November 2026):** see the [hardened implementation prerelease preparation](release-preparation/2026-11-30-v0.2.1/README.md). It proposes a separate v0.2.1 implementation tag, retaining the local contract ID and historical corpora. No tag, asset replacement or publication is asserted.
+
 ## Unreleased implementation hardening — 2026-11-11
 
 - Both implementations explicitly reject the eight small-order Ed25519 points
