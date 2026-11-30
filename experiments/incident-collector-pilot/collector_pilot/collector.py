@@ -20,7 +20,7 @@ from upload_pilot.receiver import _BoundedHeaderReader
 from upload_pilot.transport import checked_headers, content_length
 
 from .protocol import (
-    MAX_CONTROL, InputError, _exact, _hex, _text, canonical, decode_json, digest,
+    MAX_CONTROL, InputError, _exact, _hex, _text, admitted_public_key, canonical, decode_json, digest,
     public_key, sign_control, timestamp, utc_now, validate_endpoint, validate_intent,
     validate_query, verify_control, verify_receipt,
 )
@@ -100,7 +100,7 @@ def _identity(connection):
     for key in ("collector_id", "gateway_key_id", "collector_key_id"):
         _text(identity[key])
     for key in ("gateway_public", "collector_public"):
-        _hex(identity[key])
+        admitted_public_key(identity[key])
     validate_endpoint(identity["endpoint"])
     stats = connection.execute("SELECT name,value FROM stats").fetchall()
     if ({row[0] for row in stats} != {"collect_calls", "status_calls"}
@@ -383,6 +383,7 @@ class CollectorProcess:
             raise InputError("Unsupported trusted collector mode")
         if type(port) is not int or not 0 <= port <= 65535:
             raise InputError("Invalid requested collector port")
+        admitted_public_key(gateway_public)
         self.directory = Path(directory).absolute()
         self._db_path = self.directory / "collector.sqlite3"
         self._base_identity = {

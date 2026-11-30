@@ -1,5 +1,7 @@
 # Experimental pre-record gate and evidence adapter
 
+> **Current-code repair candidate (30 November 2026):** the declared-scope verifier and pre-record gate now screen configured Ed25519 keys; the OS-isolated gate imports the current pre-record gate. Historical execution results, hashes and the reproduction kit remain tied to `c8ccf972196a16d11429a478f4918a08fe27bb73` (not the modified working tree). The fixed historical source retains the known input limitation. New results must identify their exact implementation commit; this is a local experimental repair, not a VAP requirement. See [key-admission coverage](../ed25519-key-admission/README.md).
+
 **Research experiment, unadopted. No formal proposal number or target release is assigned.**
 This is a product-side execution experiment, not a VAP v1.2 execution-control requirement.
 It builds on merged [PR #10](https://github.com/veritaschain/vap-spec/pull/10), baseline

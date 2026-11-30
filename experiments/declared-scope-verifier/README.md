@@ -1,5 +1,7 @@
 # VAP evidence delivery research verifier
 
+> **Current-code repair candidate (30 November 2026):** the declared-scope verifier and pre-record gate now screen configured Ed25519 keys; the OS-isolated gate imports the current pre-record gate. Historical execution results, hashes and the reproduction kit remain tied to `c8ccf972196a16d11429a478f4918a08fe27bb73` (not the modified working tree). The fixed historical source retains the known input limitation. New results must identify their exact implementation commit; this is a local experimental repair, not a VAP requirement. See [key-admission coverage](../ed25519-key-admission/README.md).
+
 **Experimental, unadopted, offline.** Implementation revision 0.1.1.
 This implements the 14 synthetic acceptance scenarios in [Draft PR #10](https://github.com/veritaschain/vap-spec/pull/10)
 and [the declared-scope proposal](../../proposals/declared-scope-precommit/README.md).

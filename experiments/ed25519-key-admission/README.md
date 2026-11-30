@@ -123,3 +123,7 @@ differ from the fixed research revision, is an open maintainer decision. It is
 not made here. The framework-level question is the Ed25519 input policy row in
 [the CHANGE-002 preparation register](../../proposals/CHANGE-002-CANDIDATES.md),
 which remains unadopted.
+
+## Follow-up candidate: current source versus historical source
+
+The 30 November follow-up adds screening to the **current** declared-scope verifier, pre-record gate (including its OS-isolated consumer) and collector pilot's own signature check and configured pins. The historical table above records the earlier revision; it must not be interpreted as a test of the repaired source. The scope verifier rejects a weak key in any trust-map entry, including an unused entry; the gate rejects a weak key through its existing `Rejected` boundary; the collector rejects at control verification, client construction, process configuration and persisted identity. The reproduction kit continues checking out the exact `c8ccf97` subject. The collector continues to stage over its pinned `433f019` dependency tree. Earlier upload/assessor modules used by that staged collector, and other locked historical consumers, retain their old behavior. No fixed source commit, lock file, saved result, signing domain, or normative artifact is replaced. New regression tests and per-experiment CI are required before treating the candidate as verified. The same limits (no full subgroup, authority, or production assurance claim) apply.

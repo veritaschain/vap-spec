@@ -1,5 +1,7 @@
 # OS-isolated mock pre-record gate — experimental, unadopted
 
+> **Current-code repair candidate (30 November 2026):** the declared-scope verifier and pre-record gate now screen configured Ed25519 keys; the OS-isolated gate imports the current pre-record gate. Historical execution results, hashes and the reproduction kit remain tied to `c8ccf972196a16d11429a478f4918a08fe27bb73` (not the modified working tree). The fixed historical source retains the known input limitation. New results must identify their exact implementation commit; this is a local experimental repair, not a VAP requirement. See [key-admission coverage](../ed25519-key-admission/README.md).
+
 This separate research experiment tests Linux enforcement around the merged PR #11
 mock gate: distinct non-root UIDs, private namespaces and volumes, kernel file
 permissions, and direct API reachability. It uses synthetic records and ephemeral
