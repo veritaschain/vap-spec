@@ -1,0 +1,42 @@
+name: CHANGE-002 integrity question experiments
+on:
+  pull_request:
+    paths:
+      - 'experiments/change-002-integrity-questions/**'
+      - 'interop/vap-evidence-pack-demo/**'
+      - '.github/workflows/change-002-integrity-questions.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  counterexamples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - run: python -m pip install -r interop/vap-evidence-pack-demo/requirements.txt -c interop/vap-evidence-pack-demo/release-preparation/2026-11-07/constraints.txt
+      - name: Execute counterexamples and compare explicit oracle
+        run: |
+          python experiments/change-002-integrity-questions/run.py --output "$RUNNER_TEMP/r1-r6"
+          cp experiments/change-002-integrity-questions/expected.json "$RUNNER_TEMP/r1-r6/expected.json"
+          git rev-parse HEAD > "$RUNNER_TEMP/r1-r6/environment.txt"
+          python --version >> "$RUNNER_TEMP/r1-r6/environment.txt"
+          node --version >> "$RUNNER_TEMP/r1-r6/environment.txt"
+          python -m pip freeze >> "$RUNNER_TEMP/r1-r6/environment.txt"
+          (cd "$RUNNER_TEMP/r1-r6" && sha256sum *.json environment.txt > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: change-002-integrity-question-results
+          path: ${{ runner.temp }}/r1-r6/
+          if-no-files-found: error
+          retention-days: 30

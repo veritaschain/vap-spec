@@ -489,6 +489,10 @@ order, which is a dated recommendation.
 - RFC 3161: <https://www.rfc-editor.org/rfc/rfc3161>
 - RFC 6962: <https://www.rfc-editor.org/rfc/rfc6962>; RFC 9162: <https://www.rfc-editor.org/rfc/rfc9162>
 
+### Supplemental R1–R6 test preparation
+
+[Separate synthetic counterexamples and case oracle](../experiments/change-002-integrity-questions/README.md) compare the actual demo (R1) and bounded illustrative models. No question is decided, no requirement is adopted. Actual observations must identify the tested commit and CI run.
+
 <a id="7-decision-and-change-log"></a>
 
 ## 8. Decision and change log
