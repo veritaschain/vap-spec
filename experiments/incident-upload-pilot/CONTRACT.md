@@ -72,6 +72,16 @@ by an HTTP request. Provider plaintext need not be persisted; digest and length
 are computed from raw bytes at receipt. Handler counts distinguish an attempted
 request from an accepted record. Cleanup must terminate/join its own child.
 
+Local implementation hardening (30 November 2026): `GateConfig.receiver_public`,
+the `gateway_public` given to `ReceiverProcess`, and the key passed to
+`verify_control`, must be 32-byte lowercase hex with canonical Ed25519 point
+encoding and must not be one of the eight pure small-order points; otherwise
+`InputError` is raised before the signature is evaluated. The check is the
+assessor's `configured_public_key`. Backend curve decoding, R/S acceptance and
+equation verification are unchanged; the guard does not establish prime-subgroup
+membership. This local rule does not amend normative VAP/VCP requirements or
+authenticate the supplied pins.
+
 ## Gateway/journal API (gate agent owns)
 
 Journal(path) creates/checks SQLite WAL and synchronous FULL. Each method opens

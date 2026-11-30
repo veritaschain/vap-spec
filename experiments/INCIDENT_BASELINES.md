@@ -5,6 +5,14 @@ reject weak configured Ed25519 keys. Three older experiments deliberately pin
 the earlier assessor and related files. Their hashes identify historical inputs
 and are not rewritten to accept newer implementation bytes.
 
+Added 30 November 2026: the current erasure, publication and upload pilots now
+apply the same rule at their own signature checks and pin validation. The three
+experiments below still execute the pilot and assessor files of their recorded
+source commits, so their locks, captures and results are unchanged, and the
+earlier behaviour remains in what they execute. The collector pilot's own
+control-signature check is also unchanged; see the
+[coverage index](ed25519-key-admission/README.md#coverage-outside-the-payment-and-cloud-experiments--status-at-30-november-2026).
+
 | Experiment | Declared source commit | Pin source |
 | --- | --- | --- |
 | Incident recheck kit | `b72bbf05c912f5b87560f4c809298c7bbcaf05e4` | `incident-recheck-kit/source-lock.json` (`source_commit`) |

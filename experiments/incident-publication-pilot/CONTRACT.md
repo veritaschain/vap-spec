@@ -16,6 +16,15 @@ and exact `algorithm/key_id/body/signature` envelopes. `verify_message` takes
 `(envelope, public_hex, key_id, kind)` and returns the verified body. It does not
 validate body-specific fields. Existing assessor records retain their domain.
 
+Local implementation hardening (30 November 2026):
+`GateConfig.publisher_public`, and the key passed to `verify_message`, must be
+32-byte lowercase hex with canonical Ed25519 point encoding and must not be one
+of the eight pure small-order points; otherwise `InputError` is raised before
+the signature is evaluated. The check is the assessor's `configured_public_key`.
+Backend curve decoding, R/S acceptance and equation verification are unchanged;
+the guard does not establish prime-subgroup membership. This local rule does not
+amend normative VAP/VCP requirements or authenticate the supplied pins.
+
 ## Editor and rendering (editor.py)
 
 `Editor(document_id, collector_secret, collector_key_id, clock=utc_now)` provides

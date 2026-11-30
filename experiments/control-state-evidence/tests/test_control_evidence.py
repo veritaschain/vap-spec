@@ -7,7 +7,8 @@ import unittest
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from control_evidence import ARTIFACTS, CASES, artifact, canonical, digest, preflight, read_json, seal, verify
+from control_evidence import (ARTIFACTS, CASES, FORMAT, admitted_public_key, artifact, canonical, digest, preflight,
+                              read_json, seal, verify)
 
 
 def fixture():
@@ -286,6 +287,60 @@ class OutputSafetyTests(unittest.TestCase):
             link = Path(directory) / 'link'
             link.symlink_to(directory, target_is_directory=True)
             with self.assertRaises(FileExistsError): run(link)
+
+
+SMALL_ORDER_KEYS = (
+    '0100000000000000000000000000000000000000000000000000000000000000',
+    'ecffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f',
+    '0000000000000000000000000000000000000000000000000000000000000000',
+    '0000000000000000000000000000000000000000000000000000000000000080',
+    '26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc05',
+    '26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc85',
+    'c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac037a',
+    'c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac03fa',
+)
+
+
+class TrustedKeyTests(unittest.TestCase):
+    """Local trust-input rule; not a VAP signature policy or a statement about who supplied the key."""
+
+    def forged(self):
+        # R is the identity point and S is zero. No private key is needed to write it.
+        return {'format': FORMAT, 'payload': fixture(), 'signature': '01' + '00' * 63}
+
+    def test_degenerate_signature_is_refused_under_every_small_order_key(self):
+        for point in SMALL_ORDER_KEYS:
+            with self.subTest(point=point):
+                report = verify(self.forged(), bytes.fromhex(point), 'synthetic-run')
+                self.assertEqual(report['integrity'], 'INVALID')
+                self.assertEqual(report['error'], 'ValueError: small-order trusted Ed25519 public key point')
+
+    def test_small_order_key_is_refused_for_an_honestly_sealed_bundle_too(self):
+        envelope = seal(fixture(), Ed25519PrivateKey.generate())
+        report = verify(envelope, bytes.fromhex(SMALL_ORDER_KEYS[0]), 'synthetic-run')
+        self.assertEqual(report['error'], 'ValueError: small-order trusted Ed25519 public key point')
+
+    def test_noncanonical_encodings_cannot_bypass_the_guard(self):
+        p = 2**255 - 19
+        values = [y | (sign << 255) for y in range(p, 2**255) for sign in (0, 1)]
+        values += [y | (1 << 255) for y in (1, p - 1)]
+        for value in values:
+            with self.subTest(value=value):
+                with self.assertRaisesRegex(ValueError, 'noncanonical trusted Ed25519'):
+                    admitted_public_key(value.to_bytes(32, 'little'))
+
+    def test_key_must_be_32_immutable_bytes(self):
+        ordinary = Ed25519PrivateKey.generate().public_key().public_bytes(Encoding.Raw, PublicFormat.Raw)
+        for value in (None, ordinary.hex(), bytearray(ordinary), ordinary[:31], ordinary + b'\x00'):
+            with self.subTest(value=type(value).__name__):
+                with self.assertRaisesRegex(ValueError, '32 immutable bytes'):
+                    admitted_public_key(value)
+
+    def test_ordinary_key_refuses_the_degenerate_signature(self):
+        ordinary = Ed25519PrivateKey.generate().public_key().public_bytes(Encoding.Raw, PublicFormat.Raw)
+        report = verify(self.forged(), ordinary, 'synthetic-run')
+        self.assertEqual(report['integrity'], 'INVALID')
+        self.assertTrue(report['error'].startswith('InvalidSignature'))
 
 
 if __name__ == '__main__': unittest.main()
