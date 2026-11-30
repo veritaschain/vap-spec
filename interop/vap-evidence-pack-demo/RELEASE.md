@@ -37,31 +37,20 @@
 > PASS with all seven checks, as in the 11 November record. The verifiers on
 > `main` reject the pair. This is a first-party observation on synthetic data.
 >
-> The release page was read on 30 November through an automated page
-> retrieval, not through the GitHub API. As retrieved, its notes have three
-> headings ("Experimental interoperability demo 0.2.0", "Reproduction
-> evidence", "Assets and scope") and contain none of "small-order", "Ed25519"
-> or "known issue". The page states that the release is immutable and that only
-> its title and notes can be modified. On that reading the release page does
-> not carry the known issue recorded above. A maintainer should confirm this on
-> the page itself; this file still does not assert the page's content.
->
-> **Proposed addition to the release page notes (not applied by this file):**
->
-> > Known issue (recorded 13 November 2026). The two verifiers in this source
-> > do not screen Ed25519 inputs. If the caller accepts a trust file whose role
-> > keys are small-order points, an altered pack can pass all seven checks
-> > without any private key (observed with Python `cryptography` 50.0.2 and
-> > Node 22; Node 24.22.1 rejects it). With the original `demo-trust.json` the
-> > altered pack is rejected. The input policy that closes this is on `main`
-> > only (PR #68, `35e56ba`); it is not part of this tag or its assets. Reports
-> > that use the demo must pin the implementation commit. Details:
-> > `interop/vap-evidence-pack-demo/RELEASE.md` and `security-vectors/README.md`
-> > on `main`.
->
-> Editing the notes changes neither the tag nor the assets. Whether to edit
-> them, and whether to publish a later prerelease that contains the input
-> policy, are maintainer decisions that this file does not make.
+> **Correction and direct API confirmation — 30 November 2026 (JST).**
+> The initial automated retrieval did not expose the known-issue paragraph.
+> That observation was incomplete: the [GitHub release API](https://api.github.com/repos/veritaschain/vap-spec/releases/tags/vap-interop-demo-v0.2.0)
+> returns a release body with the heading "Known issue — added 13 November
+> 2026 (JST)", explicitly identifying the affected tagged verifiers, the
+> substituted-trust precondition, backend-dependent results and the main-only
+> repair. The release metadata records publication at 2026-11-08T03:09:00Z
+> and last update at 2026-11-13T05:06:07Z. Its immutable flag is true.
+> The note is already published; no duplicate note or asset change is needed.
+> The tagged source and the five assets remain the historical baseline.
+> Preparing a new, separately identified hardened experimental prerelease is
+> distinct from editing those assets and does not change the VAP specification.
+> No replacement release is asserted here.
+
 
 **Status at 7 November 2026 (JST):** proposed prerelease; no tag or release is
 created by this preparation. [Issue #3](https://github.com/veritaschain/vap-spec/issues/3)

@@ -489,6 +489,8 @@ order, which is a dated recommendation.
 - RFC 3161: <https://www.rfc-editor.org/rfc/rfc3161>
 - RFC 6962: <https://www.rfc-editor.org/rfc/rfc6962>; RFC 9162: <https://www.rfc-editor.org/rfc/rfc9162>
 
+<a id="7-decision-and-change-log"></a>
+
 ## 8. Decision and change log
 
 | Date | Administrative action | Normative effect |

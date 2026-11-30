@@ -70,6 +70,9 @@ unchanged in the specification text and are not repeated here.
 - Repositories other than `veritaschain/vap-spec`.
 - Branch protection and other repository settings.
 - The Internet-Drafts and the Working Drafts of DAP, SMP, OAP and MAP.
-- The release page of `vap-interop-demo-v0.2.0` through the GitHub API. The
-  page was read through an automated retrieval only; see the dated note in
+- The release page was not checked through the GitHub API during the original
+  review. The subsequent API check on 30 November 2026 confirmed the release
+  notes already contain the 13 November known-issue warning. The initial
+  automated page retrieval was incomplete. See the correction in
   [RELEASE.md](../../interop/vap-evidence-pack-demo/RELEASE.md).
+  No cryptographic tests were rerun by this documentation correction.
