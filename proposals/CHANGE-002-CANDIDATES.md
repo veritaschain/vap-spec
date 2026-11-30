@@ -327,7 +327,171 @@ inputs in [the proposed change-control preparation](../governance/PROPOSED-CHANG
 section 1, are supplied: the Technical Committee, the voting rule, the formal
 register and an opened public review.
 
-## 7. Decision and change log
+## 7. Integrity questions from the 30 November first-party review
+
+**Status for every item below: unadopted, unnumbered questions.** Source: VSO's
+review of 30 November 2026 (JST) of VAP v1.2.0 Draft 3 at repository
+[`9bc57150432a1698e01c6560d42ff6ebe88391c9`][review-baseline], specification
+SHA-256 `a35d5e082fd4b2f9921a78b1a71df263018320375e09fa18cf81533a18a19998`. The
+review was first-party and AI-assisted, and has not been independently
+reviewed. Its method, the checks it ran and its limits are in the
+[review record](../maintenance/2026-11-30/first-party-integrity-review.md).
+
+`R1`–`R6` are navigation labels only. Each item is a reading of the clauses
+named, not a demonstration against an implementation. VAP has no external
+implementation and no Evidence Pack accepted in any proceeding. No requirement,
+field, wire format or verdict rule is adopted by this section, and the
+specification text is unchanged. These items are not placed in the section 6
+order, which is a dated recommendation.
+
+### R1. Linkage between anchored batches, and more than one anchor for one period
+
+- **Existing text to inspect:** INT-006; INT-008; §4.1.4 anchor target classes;
+  §4.1.7; §7.5 AnchorRecord; §11.1 ("What SCITT provides and what INT-008
+  adds"); Appendix A, Omission-evidence.
+- **Question and rationale:** the §7.5 AnchorRecord carries no reference to an
+  earlier AnchorRecord and no position in a sequence. §4.1.4 lists an RFC 3161
+  Time-Stamp Authority among the acceptable anchor target classes, and INT-006
+  accepts public timestamping services at the lowest conformance levels. A
+  time-stamp token is evidence that a datum existed before a given time (RFC
+  3161, section 1); it does not relate one request to another. With such a
+  target, (a) a producer can anchor two different batches for one period and
+  present each to a different party, and each passes Mechanism B when read
+  alone; (b) an anchored batch that is withheld entirely leaves no trace in the
+  batches that are presented. INT-008, §4.1.7 and §11.1 describe split-view
+  presentation as detectable by a verifier holding the anchor. Whether that
+  holds depends on the anchor target class, and the text does not establish it
+  for the timestamp class. Fold H-5 narrowed the description of omission-evidence
+  for events that were never anchored; this is the corresponding question for
+  split view and for whole batches.
+- **Preparation required:** decide whether the AnchorRecord signed statement
+  carries a stream identifier, a sequence position and a digest of the preceding
+  AnchorRecord, together with the `bind` row in section 3. State, for each
+  anchor target class, which of these it supplies: existence before a time;
+  one statement per position; enumeration of a producer's statements. Decide
+  the wording of §4.1.7, §11.1 and the INT-008 parenthesis under a recorded
+  decision; this register changes none of them.
+- **Review evidence:** two AnchorRecords for the same period and policy with
+  different roots, each valid alone; a run of batches with one withheld; the
+  same cases against a target that keeps an enumerable append-only log. The
+  review record describes a first-party observation on the experimental
+  interoperability demo: two packs for one pinned scope with different roots
+  both pass when all three role keys sign both.
+
+### R2. Who operates the anchor target, and the verifier's trust input for it
+
+- **Existing text to inspect:** §1.5 External Anchor ("independently verifiable
+  external target"); INT-006; §4.1.4; §7.5 `anchor_target`; §8.1 ("A
+  producer-trusting integrity claim is not a VAP claim"); §9.3.
+- **Question and rationale:** "independently verifiable" does not say who
+  operates the target. A Time-Stamp Authority operated by the producer or an
+  affiliate is within the class as written, and its tokens carry whatever time
+  its operator sets. The text also does not say where a verifier obtains the
+  key or certificate with which it checks a target; §9.3 lists public keys as
+  contents of the Evidence Pack. P12 proposes that a key carried in the same
+  input as the record is not thereby established; the same question applies to
+  the anchor target's key.
+- **Preparation required:** decide whether a producer-operated target satisfies
+  INT-006, or whether the relationship between producer and target operator has
+  to be declared. Define the verifier-supplied trust input for anchor targets
+  and the result when it is absent (under P1, not a pass).
+- **Review evidence:** a target operated by the producer issuing a token with an
+  earlier time; a target key supplied only inside the pack; an unknown target
+  identifier; a target of an acceptable class with no declared operator.
+
+### R3. What EventHash covers, and the leaf input before batch close
+
+- **Existing text to inspect:** INT-003; §4.1.3 Mechanisms A and B; §7.1
+  (`security.merkle_root`, `security.merkle_index` and
+  `security.anchor_reference`, each "bound at batch close"); observation P5 in
+  [the VCP/VAP integrity observations](../experiments/vcp-v1.2-integrity-alignment/README.md).
+- **Question and rationale:** three passages define the hashed bytes
+  differently. INT-003 hashes the event's canonicalized form, and the event
+  contains `security.event_hash`. Mechanism A hashes Header, Payload and
+  `prev_hash`, but §7.1 has no member named Payload; it has `policy`,
+  `provenance`, `accountability` and `domain_payload`. Mechanism B's leaf is
+  `canonical(E)`, and E contains members that are bound only when the batch
+  closes, after the leaf has to exist. Under a reading that leaves `policy` or
+  `accountability` outside the hash, those members can change without changing
+  `event_hash` or a signature computed over it. P5 records the missing mapping
+  to VCP; it does not record the conflict inside §4.1.3 and §7.1.
+- **Preparation required:** one definition of the hashed bytes; the members
+  excluded from it and from the leaf; a domain-separation prefix; the relation
+  between the signature and those bytes; the mapping to VCP's forms; the effect
+  on stored hashes, which are not rewritten.
+- **Review evidence:** an event whose `accountability.operator_id` or
+  `policy.verification_depth` is changed, checked under each reading; a leaf
+  recomputed before and after batch close; two implementations given the same
+  event.
+
+### R4. Verification depth declared by the event itself
+
+- **Existing text to inspect:** §7.1, Policy identification paragraph
+  ("each event self-declares which sequencing mechanisms a verifier should
+  apply"); §8.2.
+- **Question and rationale:** the producer is the party whose records are being
+  checked. A verifier that takes the required mechanisms from
+  `policy.verification_depth` would omit Mechanism A for an event whose
+  declaration no longer lists `PREV_HASH`. Whether that member is inside the
+  hashed bytes is R3. The §8.2 matrix that would say what a profile level
+  requires is not published by any profile (v1.2 known issues).
+- **Preparation required:** decide where a verifier takes the required
+  mechanisms from (a profile matrix fixed by the verifier outside the event),
+  and how it reports an event whose declaration differs from that matrix.
+- **Review evidence:** an event at a profile level that requires `PREV_HASH`
+  declaring `MERKLE` only; a broken chain presented with a reduced declaration;
+  a declaration that lists more than the matrix requires.
+
+### R5. Removing the post-quantum signature in the hybrid scheme
+
+- **Existing text to inspect:** §6.2.2; §7.1 `pqc_signature` and
+  `pqc_sign_algo`; §7.5.
+- **Question and rationale:** the classical signature is authoritative, the
+  post-quantum members are optional, and nothing the classical signature covers
+  says that a post-quantum signature was made. A party able to forge the
+  classical signature can leave the post-quantum members out, and a verifier
+  cannot tell that one should be present. The "forward evidence" that §6.2.2
+  describes is then not available to that verifier. P12 open point 4 asks
+  whether both signatures cover the same bytes; this is the adjacent question.
+- **Preparation required:** decide whether the set of signature algorithms used
+  is part of the signed bytes; whether a policy states a date from which a
+  post-quantum signature is required; the verifier's result when one is
+  required and absent.
+- **Review evidence:** a hybrid-signed event and AnchorRecord with the
+  post-quantum members removed; the same records under a policy that requires
+  them.
+
+### R6. Event time against anchor time, and a ceiling on the anchoring interval
+
+- **Existing text to inspect:** INT-006; the completeness scope note under
+  §4.1.2; §7.1 `timestamp_int`; §7.5 `timestamp_int`.
+- **Question and rationale:** an event's time is the producer's statement. An
+  anchor shows that a batch existed before the anchor's time. No rule relates
+  an event's time to its anchor's time or to the preceding anchor's, so an event
+  given an earlier time can be placed in a later batch and the verification
+  procedures of §4.1.3 report no difference. The anchoring interval is delegated
+  to profiles without a framework ceiling; the scope note requires the resulting
+  window to be disclosed. Rewriting before anchoring is a limit the
+  specification states; the length of that window is the open point.
+- **Preparation required:** decide whether a verifier checks that an event's
+  time is not later than its anchor's time and is later than the preceding
+  anchor's time (this depends on R1); how an event recorded late is marked;
+  whether the framework sets a ceiling on the interval or requires disclosure
+  only. This is a reporting rule. VAP records and has no intervention role
+  (§4.4.4).
+- **Review evidence:** an event timed before the preceding anchor placed in the
+  current batch; an event timed after its own anchor; a profile declaring a
+  one-year interval.
+
+### Sources for this section
+
+- VAP v1.2.0 Draft 3 at the reviewed revision: <https://github.com/veritaschain/vap-spec/blob/9bc57150432a1698e01c6560d42ff6ebe88391c9/spec/v1.2/VAP_Framework_Specification.md>
+- RFC 3161: <https://www.rfc-editor.org/rfc/rfc3161>
+- RFC 6962: <https://www.rfc-editor.org/rfc/rfc6962>; RFC 9162: <https://www.rfc-editor.org/rfc/rfc9162>
+
+<a id="7-decision-and-change-log"></a>
+
+## 8. Decision and change log
 
 | Date | Administrative action | Normative effect |
 | --- | --- | --- |
@@ -336,6 +500,7 @@ register and an opened public review.
 | 2026-11-20 JST | Add §5: external observations E1–E8 from IETF 127 materials and questions Q-a–Q-d, from the check of the 20 November weekly standards brief | None; questions only, unadopted; no external implementation of VAP is implied |
 | 2026-11-28 JST | Add row P11 (candidate wording for F7, F9, F11, F13 and the first part of F12) and §6 (suggested order of work) from the 28 November internal review of the incident registry at 88 records | None; candidate wording and a recommendation only; no scope assignment, review opening, vote or adoption |
 | 2026-11-28 JST | Add row P12 (candidate wording for `bind`, the Ed25519 input policy and numeric representation), a review note on overlap with `draft-mih-scitt-agent-action-capsule` and its IPR disclosures, and a synthetic screening experiment for F13; update §6 to point to them | None; candidate wording, a review note and a local experiment only; no scope assignment, review opening, vote or adoption |
+| 2026-11-30 JST | Add §7: six integrity questions R1–R6 from a first-party, AI-assisted review of v1.2 Draft 3 at `9bc5715`, with a review record under `maintenance/2026-11-30/`; renumber this log to §8 | None; questions only, unadopted and unnumbered; no specification text, erratum, scope assignment, review opening, vote or adoption |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,
@@ -343,3 +508,4 @@ review dates, membership, voting rules and any acceptance outcome must be
 supplied by real decisions and evidence. This file contains none of them.
 
 [baseline]: https://github.com/veritaschain/vap-spec/tree/1ce71a66f55d9a20728213b7c3a8bb79270ae579
+[review-baseline]: https://github.com/veritaschain/vap-spec/tree/9bc57150432a1698e01c6560d42ff6ebe88391c9
