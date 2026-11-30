@@ -1,5 +1,7 @@
 # Controlled collector prerequisite pilot
 
+> **Current-code repair candidate (30 November 2026):** configured collector keys are screened at the control verifier, client pin, process configuration and persisted identity. This local repair does not change the frozen upstream dependency lock or saved captures. Historical runs remain tied to their recorded source commits. The current pilot still stages over the earlier upload/assessor dependencies, which are not comprehensively hardened by this change. See [key-admission coverage](../ed25519-key-admission/README.md).
+
 This informative experiment adds a real, separate loopback metadata collector to
 the controlled upload path. It measures the collector outage gap identified for
 **UP-08** in the [implementation handoff](../../proposals/incident-evidence-bindings/integration/COVERAGE.md).
