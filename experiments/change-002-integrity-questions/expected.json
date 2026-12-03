@@ -1,0 +1,72 @@
+{
+  "R1-paired-demo": {
+    "both_verifiers_accept_both": true,
+    "same_scope": true,
+    "different_roots": true,
+    "all_three_roles_sign_both": true
+  },
+  "R1-withheld-batch": {
+    "visible_signatures_valid": true,
+    "gap_detected": true,
+    "full_sequence_no_gap": true,
+    "prefix_no_internal_gap": true,
+    "external_latest_checkpoint_differs": true
+  },
+  "R2-trust": {
+    "self_math_valid": true,
+    "self": "producer_controlled",
+    "embedded_only": "indeterminate",
+    "unknown": "indeterminate",
+    "unknown_operator": "indeterminate",
+    "distinct": "configured_distinct_operator",
+    "trusted_time_established": false
+  },
+  "R3-projection": {
+    "narrow_operator_edit_invisible": true,
+    "narrow_policy_edit_invisible": true,
+    "candidate_operator_edit_detected": true,
+    "candidate_policy_edit_detected": true,
+    "whole_leaf_changes_on_close": true,
+    "candidate_leaf_stable_on_close": true,
+    "self_hash_excluded": true
+  },
+  "R4-policy": {
+    "reduced_self": "required_checks_met",
+    "reduced_external": "required_mechanism_omitted",
+    "broken_explicit": "invalid_chain",
+    "stronger": "required_checks_met",
+    "ordinary": "required_checks_met"
+  },
+  "R5-event": {
+    "pair": "both_valid",
+    "optional_removed": "classical_only",
+    "external_required": "secondary_required_missing",
+    "bound_required": "secondary_required_missing",
+    "bound_pair": "both_valid",
+    "actual_pqc_tested": false
+  },
+  "R5-anchor": {
+    "pair": "both_valid",
+    "optional_removed": "classical_only",
+    "external_required": "secondary_required_missing",
+    "bound_required": "secondary_required_missing",
+    "bound_pair": "both_valid",
+    "actual_pqc_tested": false
+  },
+  "R6-ordinary": {
+    "signature_and_binding_valid": true,
+    "timing": "within_illustrative_window"
+  },
+  "R6-late": {
+    "signature_and_binding_valid": true,
+    "timing": "late_record_needs_context"
+  },
+  "R6-future": {
+    "signature_and_binding_valid": true,
+    "timing": "claimed_time_after_anchor"
+  },
+  "R6-long_interval": {
+    "signature_and_binding_valid": true,
+    "timing": "exceeds_illustrative_interval"
+  }
+}
