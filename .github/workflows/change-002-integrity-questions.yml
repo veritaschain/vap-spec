@@ -5,6 +5,12 @@ on:
       - 'experiments/change-002-integrity-questions/**'
       - 'interop/vap-evidence-pack-demo/**'
       - '.github/workflows/change-002-integrity-questions.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/change-002-integrity-questions/**'
+      - 'interop/vap-evidence-pack-demo/**'
+      - '.github/workflows/change-002-integrity-questions.yml'
   workflow_dispatch:
 permissions:
   contents: read
