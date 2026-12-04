@@ -5,6 +5,11 @@ on:
     paths:
       - 'interop/vap-evidence-pack-demo/release-preparation/2026-11-30-v0.2.1/**'
       - '.github/workflows/hardened-demo-release-preparation.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'interop/vap-evidence-pack-demo/**'
+      - '.github/workflows/hardened-demo-release-preparation.yml'
   workflow_dispatch:
 
 permissions:

@@ -102,8 +102,8 @@ material that disagrees with it.
 | **PAP** | Public Sector / Government AI | Partial Draft (Track B v0.2.0) | VSO-VAP-PAP-001 |
 | IAP | Industry Accountability | Announced | — |
 | DVP / AAP / EIP | Automotive / Aviation / Energy | Planned | — |
-| **DAP** (capability) | Delegated Access Provenance (VAP-AGENT) | v0.1.0 Working Draft | VSO-VAP-DAP-001 |
-| **SMP** (capability) | Self-Modification Provenance (VAP-SLEEP) | v0.2.0 Working Draft | VSO-VAP-SMP-SPEC-001 |
+| **DAP** (capability) | Delegated Access Provenance (VAP-AGENT) | v0.1.0 Working Draft | VSO-VAP-DAP-001 — [capabilities/](../../capabilities/README.md) |
+| **SMP** (capability) | Self-Modification Provenance (VAP-SLEEP) | v0.2.0 Working Draft | VSO-VAP-SMP-SPEC-001 — [capabilities/](../../capabilities/README.md) |
 
 Released / GA identifies specification publication, not implementation production readiness. VCP's [known issues](https://github.com/veritaschain/vcp-spec/blob/main/spec/v1.2/README.md#known-issues-in-v12-informative) remain open.
 
