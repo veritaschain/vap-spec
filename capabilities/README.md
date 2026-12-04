@@ -112,6 +112,18 @@ The third is stated by VAP v1.2 §9.3 itself. At initial publication, the last t
 6. The chain validation algorithm of §4.1.3 uses `GENESIS_HASH` without
    defining its value. SMP defines its own sentinel.
 
+## Known issues in the published drafts (informative)
+
+Recorded 4 December 2026 (JST) in a first-party, AI-assisted review of `main` at
+`9de5e2b9d49c325ea03573be21e26637403ece96`. The published texts and their
+digests are unchanged. Each correction waits for the next draft of the document
+and its disposition record.
+
+| Document and location | Issue |
+|-----------------------|-------|
+| DAP Draft 4: §1.3 ("DAP IS", second and third items); §5.5 items 3 and 5 | Four passages keep the verb "prove" for what DAP records do: "a mechanism for proving the lifecycle of an authority"; the mediator can "prove its denials were policy-consistent" and the agent operator can "prove its agent stayed in scope"; "DAP proves properties of what crossed the logging point"; and "Invariant DAP-5 proves *what rendering* consent was given against". The revision before publication replaced this capability language elsewhere (see above) and did not reach these. The statement about staying in scope is also wider than the draft's own limits: §1.3 says DAP is not a defence against side channels that bypass the logging point, and §5.5 item 3 says an agent that bypasses both parties' logging points produces no DAP events. The records can show what crossed a logging point. They cannot show that an agent did nothing outside it. |
+| DAP Draft 4 and SMP Draft 2: maturity notice and §19 | The drafts state that VAP has no external implementation and no Evidence Pack accepted in any proceeding "as of 28 November 2026" (DAP) and "as of 29 November 2026" (SMP). The repository disclosure in the [README](../README.md) keeps 25 October 2026 as the date of the latest published count and asserts no newer measurement. The repository disclosure governs: the drafts restate it on the date each was prepared and do not report a newly measured count. |
+
 ## Not published here
 
 The Working Draft texts of OAP (VSO-VAP-OAP-001), MAP (VSO-VAP-MAP-001) and PAP
@@ -133,6 +145,13 @@ v1.2 §4.5.2 のとおり「技術的な議論のために公開されたもの�
 変えていない。承認は VSO のメンテナによるもので、技術委員会の構成や決定の
 記録は公表されていない。作業は第一者による AI 支援のもので、独立したレビュー
 は受けていない。残っている問題は各文書の §19 に列挙してある。
+
+2026-12-04 の確認で、公開した草案に 2 点の既知の問題を記録した。DAP Draft 4 の
+§1.3 と §5.5 に「prove」を使った記述が 4 か所残っており、うち「エージェントが
+スコープ内に留まったことを証明できる」は同じ草案の §5.5 (3) の限界より広い。
+また両草案は外部実装ゼロを 11 月 28 日・29 日時点と書いているが、公表済みの
+集計の日付は 10 月 25 日のままで、新しい計測ではない。本文とダイジェストは
+変えておらず、訂正は次の草案と処置記録で行う。
 
 公開した本文は、旧本文の書き起こしに照合つきの置換を当てて作った。書き起こし
 と原本のバイト単位の照合はしていない。承認の対象は上の表の SHA-256 である。
