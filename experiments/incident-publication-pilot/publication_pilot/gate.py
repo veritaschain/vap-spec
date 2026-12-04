@@ -4,7 +4,7 @@ from copy import deepcopy
 from dataclasses import dataclass
 
 from incident_assessor.assess import assess
-from incident_assessor.model import exact_keys, text, digest_hex
+from incident_assessor.model import configured_public_key, exact_keys, text, digest_hex
 
 from .editor import verify_snapshot, disclosure_text, render_html
 from .protocol import InputError, MAX_HTML, canonical, decode_json, digest, sha256_bytes, timestamp, utc_now, verify_message
@@ -38,7 +38,7 @@ class GateConfig:
                 self.route["endpoint"] != "local-publication://" + self.route["provider_id"] + "/release"):
             raise InputError("Only the configured local publication stage/venue is supported")
         digest_hex(self.policy_sha256)
-        digest_hex(self.publisher_public)
+        configured_public_key(self.publisher_public)
         for role, key_id in (("collector", self.collector_key_id), ("reviewer", self.reviewer_key_id)):
             key = self.keys.get(key_id)
             if not key or key["issuer"] != self.authorities[role] or role not in key["roles"]:

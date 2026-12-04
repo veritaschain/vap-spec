@@ -16,6 +16,20 @@ measured receipts, not uploaded payload files; this is not a claim that its
 receiver stored or erased those original payloads. No patient, university,
 provider-account or production data is used here.
 
+**Pinned-key hardening — 30 November 2026:** this pilot's own signature checks
+now apply the shared assessor's configured-key rule to every pinned public key,
+at `validate_pins` and at each message or record check. Pure small-order and
+noncanonical Ed25519 points raise `InputError` before a message, record or
+configuration is accepted. Before this change, with the identity point pinned as
+a key, `erasure_pilot.protocol.verify_message` accepted a signature with `R =
+identity, S = 0` over any body under `cryptography` 50.0.2. That requires weak
+caller-selected pins; an envelope cannot replace an ordinary pinned key. Signing
+domains, message bodies, the 18-case catalogue, earlier captures and recorded
+results are unchanged, and the pinned historical consumers keep the earlier
+files ([incident baseline guide](../INCIDENT_BASELINES.md)). This is a local
+experimental rule; it does not decide VAP or VCP signature policy or
+authenticate whoever supplied the pins.
+
 ## What the evidence means
 
 | Evidence or observation | Meaning in this experiment | Unestablished conclusion |

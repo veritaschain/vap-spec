@@ -16,6 +16,16 @@ FORMAT = 'vso-control-state-experiment/1'
 DOMAIN = b'VSO experimental controller evidence v1\x00'
 CASES = [f'{n:02}' for n in range(1, 17)]
 ARTIFACTS = ('summary.json', 'runtime.json', 'environment.json', 'cleanup.json', 'evidence.json')
+ED25519_P = 2**255 - 19
+# Five y coordinates cover the eight pure small-order points. This is a local
+# trust-input rule for this experiment, not a normative VAP signature policy.
+ED25519_SMALL_ORDER_Y = {
+    0, 1, ED25519_P - 1,
+    int.from_bytes(bytes.fromhex(
+        '26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc05'), 'little'),
+    int.from_bytes(bytes.fromhex(
+        'c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac037a'), 'little'),
+}
 
 
 def canonical(value: Any) -> bytes:
@@ -134,6 +144,24 @@ def preflight(observation: dict, *, run_id: str, config_digest: str,
     return result('MET_FOR_DECLARED_PATHS', 'healthy_targets_unreachable_in_observation_window')
 
 
+def admitted_public_key(raw: bytes) -> Ed25519PublicKey:
+    """Reject weak or noncanonical encodings before a supplied key authenticates bytes.
+
+    Curve decoding, R/S handling and the signature equation remain with the
+    cryptography backend. This check does not establish subgroup membership,
+    who supplied the key, or that the key belongs to the controller.
+    """
+    if type(raw) is not bytes or len(raw) != 32:
+        raise ValueError('trusted public key must be 32 immutable bytes')
+    encoded = int.from_bytes(raw, 'little')
+    y = encoded & (2**255 - 1)
+    if y >= ED25519_P or (y in (1, ED25519_P - 1) and encoded >> 255):
+        raise ValueError('noncanonical trusted Ed25519 public key point')
+    if y in ED25519_SMALL_ORDER_Y:
+        raise ValueError('small-order trusted Ed25519 public key point')
+    return Ed25519PublicKey.from_public_bytes(raw)
+
+
 def verify(envelope: dict, trusted_public_key: bytes, expected_run_id: str) -> dict:
     """Verify all supplied bytes, then return independent semantic judgments.
 
@@ -149,7 +177,7 @@ def verify(envelope: dict, trusted_public_key: bytes, expected_run_id: str) -> d
         payload = envelope['payload']
         if not expected_run_id or payload['run_id'] != expected_run_id:
             raise ValueError('unexpected run')
-        Ed25519PublicKey.from_public_bytes(trusted_public_key).verify(
+        admitted_public_key(trusted_public_key).verify(
             bytes.fromhex(envelope['signature']),
             DOMAIN + canonical({'format': FORMAT, 'payload': payload}))
         records = payload['artifacts']

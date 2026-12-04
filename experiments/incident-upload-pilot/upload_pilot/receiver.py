@@ -17,7 +17,8 @@ from contextlib import closing
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
-from .protocol import MAX_PAYLOAD, InputError, canonical, decode_json, digest, sign_control, timestamp, utc_now, verify_control
+from .protocol import (MAX_PAYLOAD, InputError, canonical, configured_public_key, decode_json, digest, sign_control,
+                       timestamp, utc_now, verify_control)
 from .transport import MAX_AUTH_BYTES, MAX_AUTH_HEADER, MAX_HEADER_BYTES, MAX_HEADER_COUNT, checked_headers, content_length
 
 MODES = {"normal", "drop_after_commit", "wrong_receipt", "redirect", "unauthenticated"}
@@ -271,6 +272,7 @@ class ReceiverProcess:
         if mode not in MODES:
             raise InputError("Unsupported trusted receiver mode")
         _hex(gateway_public)
+        configured_public_key(gateway_public)
         _hex(receiver_secret)
         _text(gateway_key_id)
         _text(receiver_key_id)

@@ -31,6 +31,27 @@
 > the demo must pin the implementation commit. These are first-party
 > observations on synthetic data, not an independent reproduction.
 
+> **Re-run and release-page check — added 30 November 2026 (JST).**
+> The tagged verifiers were run again on the fixed pair in `security-vectors/`
+> with Python 3.13.18 / `cryptography` 50.0.2 and with Node 22.23.5. Both report
+> PASS with all seven checks, as in the 11 November record. The verifiers on
+> `main` reject the pair. This is a first-party observation on synthetic data.
+>
+> **Correction and direct API confirmation — 30 November 2026 (JST).**
+> The initial automated retrieval did not expose the known-issue paragraph.
+> That observation was incomplete: the [GitHub release API](https://api.github.com/repos/veritaschain/vap-spec/releases/tags/vap-interop-demo-v0.2.0)
+> returns a release body with the heading "Known issue — added 13 November
+> 2026 (JST)", explicitly identifying the affected tagged verifiers, the
+> substituted-trust precondition, backend-dependent results and the main-only
+> repair. The release metadata records publication at 2026-11-08T03:09:00Z
+> and last update at 2026-11-13T05:06:07Z. Its immutable flag is true.
+> The note is already published; no duplicate note or asset change is needed.
+> The tagged source and the five assets remain the historical baseline.
+> Preparing a new, separately identified hardened experimental prerelease is
+> distinct from editing those assets and does not change the VAP specification.
+> No replacement release is asserted here.
+
+
 **Status at 7 November 2026 (JST):** proposed prerelease; no tag or release is
 created by this preparation. [Issue #3](https://github.com/veritaschain/vap-spec/issues/3)
 tracks publication and remains open until the release evidence is linked.

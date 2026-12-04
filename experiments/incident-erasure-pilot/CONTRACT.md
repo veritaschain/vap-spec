@@ -36,6 +36,15 @@ trust metadata fields public_key, issuer, organization, roles, not_before,
 not_after. Roles are respectively `["responder"]`, `["provider"]`, `["reviewer"]`;
 all organizations must be `single-local-controller`. Authorities derive from pins.
 
+Local implementation hardening (30 November 2026): every `public_key` in the
+pins, and the key passed to `verify_message` or `verify_record`, must be 32-byte
+lowercase hex with canonical Ed25519 point encoding and must not be one of the
+eight pure small-order points; otherwise `InputError` is raised before the
+signature is evaluated. The check is the assessor's `configured_public_key`.
+Backend curve decoding, R/S acceptance and equation verification are unchanged;
+the guard does not establish prime-subgroup membership. This local rule does not
+amend normative VAP/VCP requirements or authenticate the supplied pins.
+
 ## Task and authorization
 
 Task exact fields: `format: "incident-erasure-task/0.1"`, `manifest`, `request`,

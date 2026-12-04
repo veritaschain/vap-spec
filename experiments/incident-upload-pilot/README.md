@@ -10,6 +10,21 @@ It adds no VAP/CAP requirement and establishes no production or all-route guaran
 [Acceptance catalogue](acceptance.json) · [Internal review](REVIEW.md) ·
 [Execution records](results/README.md)
 
+**Pinned-key hardening — 30 November 2026:** this pilot's own signature checks
+now apply the shared assessor's configured-key rule to the configured receiver
+key, the receiver's gateway key and the key passed to each control-message
+check. Pure small-order and noncanonical Ed25519 points raise `InputError`
+before a message, record or configuration is accepted. Before this change, with
+the identity point pinned as a key, `upload_pilot.protocol.verify_control`
+accepted a signature with `R = identity, S = 0` over any body under
+`cryptography` 50.0.2. That requires weak caller-selected pins; an envelope
+cannot replace an ordinary pinned key. Signing domains, message bodies, the
+17-case catalogue, earlier captures and recorded results are unchanged, and the
+pinned historical consumers keep the earlier files ([incident baseline
+guide](../INCIDENT_BASELINES.md)). This is a local experimental rule; it does
+not decide VAP or VCP signature policy or authenticate whoever supplied the
+pins.
+
 ## What is measured
 
 The gateway captures a bounded payload once as immutable bytes, calculates

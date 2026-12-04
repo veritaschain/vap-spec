@@ -10,7 +10,8 @@ from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
 
 from incident_assessor.evidence import digest, signing_bytes
-from incident_assessor.model import InputError, canonical, digest_hex, exact_keys, text, timestamp
+from incident_assessor.model import (InputError, canonical, configured_public_key, digest_hex, exact_keys,
+                                     text, timestamp)
 
 DOMAIN = b"publication-pilot-control/0.1\0"
 MAX_HTML = 1024 * 1024
@@ -86,7 +87,8 @@ def verify_message(envelope, public, key_id, kind):
         raise InputError("Unexpected control signature algorithm or key")
     if type(envelope["body"]) is not dict or envelope["body"].get("kind") != kind:
         raise InputError("Unexpected control record kind")
-    digest_hex(public)
+    # Local trust-input rule shared with the assessor; not a VAP signature policy.
+    configured_public_key(public)
     digest_hex(envelope["signature"], 64)
     unsigned = {key: envelope[key] for key in ("algorithm", "key_id", "body")}
     try:

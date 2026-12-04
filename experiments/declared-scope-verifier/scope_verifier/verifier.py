@@ -1,7 +1,7 @@
 """Separate current-framework checks from unadopted scope semantics."""
 
 from . import ADAPTER, BASELINE, VERSION
-from .crypto import (InputError, MAX_ITEMS, array_value, authenticate, canonical, digest,
+from .crypto import (InputError, MAX_ITEMS, admitted_public_key, array_value, authenticate, canonical, digest,
                      hex_bytes, inclusion, leaf_hash, merkle_root, natural,
                      object_value, string_array, string_value)
 
@@ -49,6 +49,8 @@ class Evaluation:
     def __init__(self, package, trust, at, simulate):
         self.p = object_value(package, "package")
         self.trust = object_value(trust, "trust")
+        for key in object_value(self.trust["keys"], "trust.keys").values():
+            admitted_public_key(object_value(key, "trust key")["public_key"])
         self.at = natural(at, 2**53 - 1)
         self.simulate = simulate and trust.get("purpose") == "synthetic-test-only"
         self.crypto = Checks()
