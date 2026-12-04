@@ -493,6 +493,18 @@ order, which is a dated recommendation.
 
 [Separate synthetic counterexamples and case oracle](../experiments/change-002-integrity-questions/README.md) compare the actual demo (R1) and bounded illustrative models. No question is decided, no requirement is adopted. Actual observations must identify the tested commit and CI run.
 
+### Supplemental capability and incident questions — 4 December 2026
+
+[DAP Draft 4 and SMP Draft 2](../capabilities/README.md) were published as Working Drafts in [PR #90](https://github.com/veritaschain/vap-spec/pull/90), not adopted. Publication satisfies the text-availability prerequisite for F10; reconciliation with v1.2 Draft 3 remains open. See [the dated 97-case scope triage](../maintenance/2026-12-04/incident-triage.md) for the 45 T9 case IDs and provisional review routes. Preserve the 28 November order and all prior counts as historical observations.
+
+Three additional questions from the capability README are now recorded for technical review (unadopted, no formal identifiers):
+
+- **Capability level representation:** reconcile §4.6.1 with §4.6.3 rule 4 and determine how a verifier selects and binds the expected capability level when the invoking domain profile occupies `conformance_level`. Test missing, unknown and mismatched level declarations, and distinguish non-assessed capability from rejection.
+- **Shared Assurance Core relationship:** reconcile “defined at” (§4.6.1) and “inherits” (§4.6.3 rule 2); map which common requirements apply to invoking profile versus capability and check for conflict or unsupported claims. Both working drafts follow rule 2 provisionally.
+- **Genesis reference:** §4.1.3 uses `GENESIS_HASH` without defining it. Compare the SMP sentinel and profile-specific chain origins, establish whether genesis encoding is common or profile-defined, and use fixed positive/negative vectors for empty, wrong and cross-profile initial references without rewriting old hashes.
+
+R1 follow-up (research only): extend the paired-pack experiment with independently selected and authenticated checkpoint inputs; distinguish one-view inclusion from cross-view inconsistency; cover same-scope conflicting roots, missing middle and terminal batches, unknown/stale checkpoint, key rotation and unavailable witness. A single TSA timestamp is not global consistency. Report verified, contradicted and not-assessed dimensions separately; do not assume every signer colludes or every observer is independent. No normative solution is selected here.
+
 <a id="7-decision-and-change-log"></a>
 
 ## 8. Decision and change log
@@ -505,6 +517,7 @@ order, which is a dated recommendation.
 | 2026-11-28 JST | Add row P11 (candidate wording for F7, F9, F11, F13 and the first part of F12) and §6 (suggested order of work) from the 28 November internal review of the incident registry at 88 records | None; candidate wording and a recommendation only; no scope assignment, review opening, vote or adoption |
 | 2026-11-28 JST | Add row P12 (candidate wording for `bind`, the Ed25519 input policy and numeric representation), a review note on overlap with `draft-mih-scitt-agent-action-capsule` and its IPR disclosures, and a synthetic screening experiment for F13; update §6 to point to them | None; candidate wording, a review note and a local experiment only; no scope assignment, review opening, vote or adoption |
 | 2026-11-30 JST | Add §7: six integrity questions R1–R6 from a first-party, AI-assisted review of v1.2 Draft 3 at `9bc5715`, with a review record under `maintenance/2026-11-30/`; renumber this log to §8 | None; questions only, unadopted and unnumbered; no specification text, erratum, scope assignment, review opening, vote or adoption |
+| 2026-12-04 JST | Add dated incident-scope triage, capability questions and R1 follow-up acceptance criteria; preserve previous decision history | None; first-party administrative preparation only |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,

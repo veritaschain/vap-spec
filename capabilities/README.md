@@ -90,8 +90,7 @@ The drafts cannot settle the following; they are questions about VAP v1.2
 itself. The first is entry F10 and the second is proposal P12 of the preparation
 register
 ([proposals/CHANGE-002-CANDIDATES.md](../proposals/CHANGE-002-CANDIDATES.md)).
-The third is stated by VAP v1.2 §9.3 itself. The last three have no entry in
-the register yet. Nothing here is adopted.
+The third is stated by VAP v1.2 §9.3 itself. At initial publication, the last three had no entry in the register. The dated 4 December 2026 supplement now records them as open questions. Nothing here is adopted.
 
 1. VAP v1.2 composes a capability with exactly one domain profile (§4.6.3 rule
    1) and defines no route for a deployment that no registered domain profile
