@@ -159,7 +159,7 @@ PAP/LAPの採用済み要件でもない。
 |---|---|
 | [VAP v1.2 Draft 3](../../spec/v1.2/VAP_Framework_Specification.md) §§4.2–4.4 | 主体、入力、文脈、行為、結果、委譲、監督の記録。商業的誘因や全候補一覧の採用済み仕様を本提案が定めるものではない。 |
 | VAP §1.6、INT-008 / §11.1 | 宣言されたバッチ範囲内での完全性・アンカー後の欠落検知。安全性、公平性、法令適合、関係する全イベントの収集を証明しない。 |
-| [DAP/SMPの公開状況](../../README.md#relationship)、[LAP提案](../legal-ai-profile/README.md) | 確認時点でDAP/SMPのWorking Draft本文は未公開。LAPも提案段階。公開済みDAPスキーマやLAPの正式登録を前提にしない。 |
+| [DAP/SMPの公開状況](../../README.md#relationship)、[LAP提案](../legal-ai-profile/README.md) | 確認時点でDAP/SMPのWorking Draft本文は未公開だった。本文は2026年12月4日に公開されたが、本提案は公開された本文との照合をしていない。LAPも提案段階。DAPスキーマやLAPの正式登録を前提にしない。 |
 | [宣言範囲の事前コミット提案](../declared-scope-precommit/README.md) | 期待・観測・受領した証拠を分ける未採用提案。取得元の境界と網羅性の不明を整理する参考になる。 |
 | [インシデント証拠提案](../incident-evidence-bindings/README.md)、[保存期間アダプター](../../experiments/incident-retention-adapter/README.md) | 転送許可、条件、期限、削除証拠を区別する。アダプターは合成された提供記録を評価し、AILEX・委託先の実データを検査・削除しない。 |
 | [決済証拠コレクター実験](../../experiments/payment-collector-pilot/README-ja.md) | 選択された正確な証拠、保管観測、金融上の結果を区別する。同一運用者の合成実験であり、独立保管や今回の業務フローの実装を確立していない。 |

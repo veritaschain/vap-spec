@@ -296,9 +296,9 @@ verifier challenge.
 
 ### Recorded status
 
-The IETF row below retains the revision snapshot dated 25 October 2026.
-The VAP publication update above supplements that snapshot; it does not assert
-that all companion drafts have been refreshed in this review.
+The IETF row below lists the revisions current on 24 November 2026. A check of
+the IETF Datatracker on 4 December 2026 found the same five revisions. This row
+replaces the 25 October 2026 snapshot that this section previously retained.
 
 | Body | Document | Status |
 |------|----------|--------|

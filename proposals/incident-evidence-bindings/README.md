@@ -60,7 +60,9 @@ released v1.0 text and VAP. This proposal does not relabel those schemas or esta
 The healthcare upload workflow is a cross-domain data-governance integration. Patient data in a file
 does not by itself make the workflow a medical-device profile or prove any regulatory classification.
 DAP may inform later delegated-agent bindings; the motivating incidents do not establish autonomous-agent
-misconduct, and this proposal does not depend on unpublished DAP or MAP specifications.
+misconduct, and this proposal does not depend on the DAP or MAP specifications. The DAP Working
+Draft text was published on 4 December 2026, after this proposal was written, and the proposal has
+not been checked against it; the MAP text remains unpublished.
 
 ## 2. Enforcement and evidence have separate responsibilities
 

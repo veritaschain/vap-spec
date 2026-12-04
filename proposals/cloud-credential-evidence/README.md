@@ -40,7 +40,8 @@ AI assessments remain separate from locally verified cloud operations.
 | [Declared-scope verifier][scope] | Examines a declared expected set and its gaps under explicit trust assumptions; its results do not cover these proposed cases. |
 
 The [registry and publication disclosure][registry] identify VAP v1.2 as Draft 3 and DAP as a
-registered Working Draft whose text is not public. This note does not assume a published DAP schema.
+registered Working Draft. The DAP Working Draft text was published on 4 December 2026, after this
+note was written; this note has not been checked against it and does not assume the DAP schema.
 VCP is the finance/algorithmic-trading profile, not an adopted generic cloud-access profile.
 Its [known integrity and mapping issues][vcp-issues] remain open.
 
