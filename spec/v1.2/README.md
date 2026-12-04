@@ -134,6 +134,21 @@ Recorded 21 November 2026 (JST) in a first-party static review of `main` at
 |----------|-------|
 | §5.1.4 Regulatory Mapping | The table lists "MiFID II RTS 25" against `ClockSyncStatus`. RTS 25 (Delegated Regulation (EU) 2017/574) was repealed with effect from 2 March 2026; business-clock synchronisation is now set by [Delegated Regulation (EU) 2025/1155](https://eur-lex.europa.eu/eli/reg_del/2025/1155/oj), Articles 11–16. The row has not been re-checked against the replacement text. The repository README and the VAP-AT programme page were updated on 20 November 2026; the specification text is unchanged. |
 
+Recorded 4 December 2026 (JST) from the first-party, AI-assisted review of
+30 November 2026 (`main` at `9bc57150432a1698e01c6560d42ff6ebe88391c9`;
+[review record](../../maintenance/2026-11-30/first-party-integrity-review.md)).
+Informative; no requirement, field, conformance level, registry entry or
+compatibility status is changed, and the specification text is unchanged. The
+two entries are questions R1 and R3 of the
+[preparation register](../../proposals/CHANGE-002-CANDIDATES.md), which lists
+four more (R2, R4, R5, R6). None is adopted, and the review has not been
+independently reviewed.
+
+| Location | Issue |
+|----------|-------|
+| INT-006, INT-008, §4.1.4, §4.1.7, §7.5, §11.1, Appendix A (Omission-evidence); the INT-008 row of [What changed from v1.1](#what-changed-from-v11) | These passages describe split-view presentation as detectable by a verifier holding the anchor. The §7.5 AnchorRecord carries no reference to an earlier AnchorRecord and no position in a sequence, and §4.1.4 accepts an RFC 3161 Time-Stamp Authority as an anchor target. A time-stamp token is evidence that a datum existed before a given time ([RFC 3161](https://www.rfc-editor.org/rfc/rfc3161), section 1); it does not relate one request to another. With such a target, a producer can anchor two different batches for one period and present each to a different party, and each passes when read alone; a batch that is anchored and then withheld leaves no trace in the batches that are presented. Whether split view is detectable therefore depends on the anchor target class, and the text does not establish it for the time-stamp class. In a first-party run on the experimental interoperability demo, two packs for one pinned scope with different roots both passed when all three role keys signed both. Register question R1. |
+| INT-003, §4.1.3 (Mechanisms A and B), §7.1 | Three passages define the hashed bytes differently. INT-003 hashes the event's canonicalized form, and the event contains `security.event_hash`. Mechanism A hashes Header, Payload and `prev_hash`, but §7.1 has no member named Payload. Mechanism B's leaf is `canonical(E)`, and E contains members that are bound only when the batch closes. Under a reading that leaves `policy` or `accountability` outside the hash, those members can change without changing `event_hash` or a signature computed over it. This is a reading of the clauses; it was not demonstrated against an implementation. Register question R3. |
+
 ---
 
 ## Legal scope (§1.6, normative)
