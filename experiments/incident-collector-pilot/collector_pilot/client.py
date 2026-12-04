@@ -7,14 +7,15 @@ from urllib.parse import urlsplit
 from upload_pilot.transport import _LoopbackHTTPConnection, checked_headers, content_length
 
 from .protocol import (
-    MAX_CONTROL, InputError, _hex, _text, canonical, capture, decode_json, utc_now, validate_endpoint,
+    MAX_CONTROL, InputError, _text, admitted_public_key, canonical, capture, decode_json, utc_now, validate_endpoint,
 )
 
 
 class CollectorClient:
     def __init__(self, endpoint, collector_public, collector_key_id, timeout=1.0):
         self._endpoint = validate_endpoint(endpoint)
-        self._collector_public = _hex(collector_public)
+        admitted_public_key(collector_public)
+        self._collector_public = collector_public
         self._collector_key_id = _text(collector_key_id)
         if type(timeout) not in {int, float} or not math.isfinite(timeout) or not 0 < timeout <= 30:
             raise InputError("Collector timeout must be finite and between 0 and 30 seconds")

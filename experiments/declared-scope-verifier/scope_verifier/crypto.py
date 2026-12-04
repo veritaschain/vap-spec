@@ -92,6 +92,31 @@ def hex_bytes(value, length=32):
     return bytes.fromhex(value)
 
 
+def admitted_public_key(public_hex):
+    """Local configured-key screening, not a normative VAP signature rule.
+
+    Reject pure small-order points and noncanonical encodings before backend
+    verification. Curve decoding and signature R/S validation remain with
+    the backend; this does not assert prime-subgroup membership or identity.
+    """
+    raw = hex_bytes(public_hex)
+    p = 2**255 - 19
+    encoded = int.from_bytes(raw, "little")
+    y = encoded & (2**255 - 1)
+    if y >= p or (y in (1, p - 1) and encoded >> 255):
+        raise InputError("noncanonical configured Ed25519 public key")
+    small_order_y = {
+        0, 1, p - 1,
+        int.from_bytes(bytes.fromhex(
+            "26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc05"), "little"),
+        int.from_bytes(bytes.fromhex(
+            "c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac037a"), "little"),
+    }
+    if y in small_order_y:
+        raise InputError("small-order configured Ed25519 public key")
+    return Ed25519PublicKey.from_public_bytes(raw)
+
+
 def signing_bytes(envelope):
     return (ADAPTER + "\x00").encode() + canonical({
         "algorithm": envelope["algorithm"], "key_id": envelope["key_id"],
@@ -113,7 +138,7 @@ def authenticate(envelope, trust, role):
     if role not in string_array(key["roles"], "trust key roles"):
         return "indeterminate", "no evaluator-authorized key for this role"
     try:
-        Ed25519PublicKey.from_public_bytes(hex_bytes(key["public_key"])).verify(
+        admitted_public_key(key["public_key"]).verify(
             hex_bytes(envelope["signature"], 64), signing_bytes(envelope))
     except InvalidSignature:
         return "failed", "Ed25519 signature mismatch"

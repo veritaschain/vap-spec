@@ -7,9 +7,9 @@ from urllib.error import HTTPError
 from urllib.parse import urlparse
 from urllib.request import Request, build_opener, ProxyHandler, HTTPRedirectHandler
 
-from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from . import DOMAIN
-from scope_verifier.crypto import canonical, digest, hex_bytes, signing_bytes, strict_json
+from scope_verifier.crypto import admitted_public_key, canonical, digest, hex_bytes, signing_bytes, strict_json
 
 
 class Rejected(ValueError):
@@ -60,7 +60,7 @@ def check(env, public_key, kind, key_id, research=False):
         require(env['body']['kind'] == kind, 'object_kind')
         unsigned = {k: v for k, v in env.items() if k != 'signature'}
         data = signing_bytes(env) if research else DOMAIN + canonical(unsigned)
-        Ed25519PublicKey.from_public_bytes(hex_bytes(public_key)).verify(hex_bytes(env['signature'], 64), data)
+        admitted_public_key(public_key).verify(hex_bytes(env['signature'], 64), data)
         return env['body']
     except Exception as exc:
         raise Rejected('invalid_' + kind + '_signature_or_shape') from exc
