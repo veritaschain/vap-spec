@@ -182,3 +182,12 @@ not a final wire contract, independent reproduction, conformance suite, or
 adoption of P13 or LTEP. Formal vectors still depend on reviewed text and
 independent implementations. No real anchor, historical key compromise, PQ
 signature, deletion, or external deployment is exercised.
+
+
+The subsequent [TSA-chain experiment](../../experiments/ltep/tsa-chain.md)
+uses locally issued RFC 3161 DER responses and verifies a three-generation
+chain (initial proof, proof renewal, hash-tree renewal). It exercises actual
+timestamp signatures, imprints, nonces and pinned laboratory roots, rather
+than the earlier mock receipt. Its results do not establish a commercial
+TSA, independent time, real algorithm retirement, full historical PKI
+validation or completion of L01–L18. No new normative format is selected.

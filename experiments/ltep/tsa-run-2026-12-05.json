@@ -1,0 +1,99 @@
+{
+  "contract": "LTEP-TSA-LAB-v0",
+  "recorded_utc": "2026-12-05T08:18:49Z",
+  "source_baseline": "28b2f0c10d9c60ca9e3abd1a769a624bb6046e07",
+  "scope": "First-party local fixture; two local TSA hierarchies, no independent time/trust or adoption",
+  "environment": {
+    "node": "v22.16.0",
+    "python": "3.13.5",
+    "cryptography": "46.0.4",
+    "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)"
+  },
+  "commands": [
+    "python experiments/ltep/tsa_chain.py generate /tmp/ltep-tsa/final",
+    "python experiments/ltep/tsa_chain.py verify /tmp/ltep-tsa/final/pack.json /tmp/ltep-tsa/final/trust --attime 1796458729"
+  ],
+  "evaluation_epoch": 1796458729,
+  "expected_outcomes": 18,
+  "matched": 18,
+  "results": {
+    "T01-initial-tsa": "VALID",
+    "T02-proof-renewal": "VALID",
+    "T03-hash-tree-renewal": "VALID",
+    "T04-wrong-imprint": "INVALID",
+    "T05-other-nonce": "INVALID",
+    "T06-wrong-root": "INVALID",
+    "T07-altered-prior-response": "INVALID",
+    "T08-missing-prior-response": "INDETERMINATE",
+    "T09-altered-original": "INVALID",
+    "T10-missing-original": "INDETERMINATE",
+    "T11-digest-only-new-token": "INDETERMINATE",
+    "T12-signed-wrong-predecessor": "INVALID",
+    "T13-malformed-der": "INVALID",
+    "T14-substituted-response": "INVALID",
+    "T15-missing-token": "INDETERMINATE",
+    "T16-missing-token-and-mismatch": "INVALID",
+    "T17-policy-hash-mismatch": "INVALID",
+    "T18-changed-intermediate-proof": "INVALID"
+  },
+  "offline_after_temporary_key_file_removal": {
+    "g0_tsa": "VALID",
+    "g1_tsa": "VALID",
+    "g1_binding": "VALID",
+    "g2_tsa": "VALID",
+    "g2_binding": "VALID",
+    "local_time_order": "VALID"
+  },
+  "stages": [
+    {
+      "generation": 0,
+      "kind": "initial",
+      "imprint_algorithm": "sha256",
+      "issuer": "a",
+      "imprint": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c",
+      "gen_time_utc": "2026-12-05T08:18:49+00:00",
+      "response_sha256": "85df32945eb07b5c814e2c191c8a38a8e14678ccf06488352d138c6fbde25513"
+    },
+    {
+      "generation": 1,
+      "kind": "proof-renewal",
+      "imprint_algorithm": "sha256",
+      "issuer": "b",
+      "imprint": "f0afe3365fe67b8ab24d56d0abadc697bfc5d996b7772c6a40096d53929f69fb",
+      "gen_time_utc": "2026-12-05T08:18:49+00:00",
+      "response_sha256": "cb416aefd4fa96606edf756ec30c12f997d997cfaea3c89abf6edf5ae55916bb"
+    },
+    {
+      "generation": 2,
+      "kind": "hash-tree-renewal",
+      "imprint_algorithm": "sha512",
+      "issuer": "b",
+      "imprint": "cccc4b45afe9f894c7a25dda8ecf89c4176588a85356178370c3b3937bd2120036e60943b090edfab0042e47ed28a08d34cfeee45dc344477d94328b0243f67b",
+      "gen_time_utc": "2026-12-05T08:18:49+00:00",
+      "response_sha256": "d4d8546a412fac3d5d2b3788113e63f73f982ab789113e1c2b42e8bdb58d4381"
+    }
+  ],
+  "source_sha256": {
+    "tsa_chain.py": "0084b79479444c513888d25297296a05be41c49c0522db51f1db4b48fd1d77f5",
+    "run.mjs": "9f4e1bbfc9592d8c565c344e64d19ca9cfadcb552cf390d22c4ca23502e8ecca",
+    "expected.json": "65b79ef805eddcb92895447be8b5460a162e3a56a9245207c888d06c0b03f387",
+    "crosscheck.py": "9847d4910b82576809c24fc1947601233e32104a7c6f0d3f6e5bd4acb4fe06df"
+  },
+  "local_public_export": {
+    "archive": "ltep-tsa-public-sample.zip",
+    "archive_sha256": "65885574b8115d9f88122149e3e582039155cc85ada9a11c6e995e0e7507a47f",
+    "committed": false,
+    "contents_sha256": {
+      "pack.json": "7fa43cf557a172bd2b76821913aca527ba6d960a474e87c57e8fb97578b43db7",
+      "report.json": "628b2599124fccf0fe171c222f28e6eb70bf442ae179f007ecb1e460f5b7341b",
+      "offline.json": "22800469fc5a9d2e6df34d93469a71d388afc6115ceefcb7e31fed165d693a30",
+      "trust/a.pem": "20c2a36ad8bb9901188b40597ad8ccaf76167eb7d36b58d108bb736aa5b8d85d",
+      "trust/b.pem": "5801b5c9f08be272f1e1411f6f5e7f6138cb0d1c14665d2348e8d44065a78c5f"
+    }
+  },
+  "limitations": [
+    "No independent party or public TSA; same local-second timestamps; no actual algorithm break or historical revocation; no secure media-erasure assertion",
+    "No normative P13/LTEP byte contract; no ERS serialization, SCITT or PQ implementation",
+    "Exact local ZIP not committed; fresh generation uses random keys/nonces/current time"
+  ]
+}

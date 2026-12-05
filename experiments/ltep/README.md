@@ -145,3 +145,14 @@ register](../../proposals/CHANGE-002-CANDIDATES.md). The next experiments
 require an explicit proof adapter, independently obtained historical context,
 policy-time and authorization rules, and review of exact-byte choices before
 any final vectors or conformance claim.
+
+
+## 5. Follow-up: real DER timestamp chain (LTEP-TSA-LAB-v0)
+
+See [TSA chain experiment](tsa-chain.md) for the separate local RFC 3161
+DER-response experiment and 18 additional T-series checks. It uses two
+laboratory TSA certification hierarchies, a proof renewal and a hash-tree
+renewal, and verifies the original sample and renewed material after
+removing the temporary TSA signing-key files. It is not independent
+timestamping, ERS conformance or a selected VAP byte contract. The
+E01–E22 results above are unchanged.

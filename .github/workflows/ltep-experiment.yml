@@ -1,0 +1,51 @@
+name: LTEP bounded experiments
+on:
+  pull_request:
+    paths:
+      - 'experiments/ltep/**'
+      - '.github/workflows/ltep-experiment.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/ltep/**'
+      - '.github/workflows/ltep-experiment.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-and-local-tsa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - run: python -m pip install cryptography==46.0.4
+      - name: Run E-series and T-series lab checks
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ltep-results"
+          node experiments/ltep/run.mjs > "$RUNNER_TEMP/ltep-results/node-sample.json"
+          python experiments/ltep/crosscheck.py < "$RUNNER_TEMP/ltep-results/node-sample.json" > "$RUNNER_TEMP/ltep-results/crosscheck.txt"
+          python experiments/ltep/tsa_chain.py generate "$RUNNER_TEMP/ltep-results/tsa" > "$RUNNER_TEMP/ltep-results/tsa-run.json"
+          epoch=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["evaluation_epoch"])' "$RUNNER_TEMP/ltep-results/tsa/report.json")
+          python experiments/ltep/tsa_chain.py verify "$RUNNER_TEMP/ltep-results/tsa/pack.json" "$RUNNER_TEMP/ltep-results/tsa/trust" --attime "$epoch" > "$RUNNER_TEMP/ltep-results/tsa/offline.json"
+          git rev-parse HEAD > "$RUNNER_TEMP/ltep-results/environment.txt"
+          python --version >> "$RUNNER_TEMP/ltep-results/environment.txt"
+          node --version >> "$RUNNER_TEMP/ltep-results/environment.txt"
+          openssl version >> "$RUNNER_TEMP/ltep-results/environment.txt"
+          python -m pip freeze >> "$RUNNER_TEMP/ltep-results/environment.txt"
+          (cd "$RUNNER_TEMP/ltep-results" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-lab-public-results
+          path: ${{ runner.temp }}/ltep-results/
+          if-no-files-found: error
+          retention-days: 30
