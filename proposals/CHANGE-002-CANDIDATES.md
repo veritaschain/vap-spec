@@ -505,6 +505,197 @@ Three additional questions from the capability README are now recorded for techn
 
 R1 follow-up (research only): extend the paired-pack experiment with independently selected and authenticated checkpoint inputs; distinguish one-view inclusion from cross-view inconsistency; cover same-scope conflicting roots, missing middle and terminal batches, unknown/stale checkpoint, key rotation and unavailable witness. A single TSA timestamp is not global consistency. Report verified, contradicted and not-assessed dimensions separately; do not assume every signer colludes or every observer is independent. No normative solution is selected here.
 
+### Supplemental long-term evidence questions — 5 December 2026
+
+These are first-party, AI-assisted clause readings, not results of a new
+implementation experiment. Baseline: [VAP v1.2 Draft 3 at `53da499`](https://github.com/veritaschain/vap-spec/blob/53da499184ca4402a9aa2025a12edcbe905f3b2b/spec/v1.2/VAP_Framework_Specification.md).
+R7 and R8 are navigation labels, not formally assigned proposals. The cause
+of cryptographic deterioration may be quantum or classical cryptanalysis,
+key compromise, certificate or trust-policy change, implementation defects,
+or loss of an independently verifiable anchor. No current algorithm break
+or deployment failure is asserted.
+
+#### R7. Renewal of existing evidence and historical verification (LTEP)
+
+**Working name:** Long-Term Evidence Preservation (LTEP), a candidate
+cross-cutting Shared Assurance Core mechanism for profiles, not an adopted
+requirement, new domain profile, assigned identifier or implementation claim.
+It concerns evidence protection ceasing to be acceptable, whatever the cause.
+
+- **Existing text to inspect:** INT-007; §4.1.4; §6.2; §7.5; §9.3;
+  P12 §2; R1, R2, R3, R5 and P1. Availability failover and prospective
+  algorithm migration do not define how already committed material remains
+  verifiable.
+- **Preparation required:** distinguish initial capture/attribution, batch
+  commitment, external proof, and preservation of earlier evidence. Use
+  RFC 4998 §§1.2 and 5 as an informative model, not a new VAP wire format
+  or a claim of ERS conformance. Specify authenticated renewal of earlier
+  timestamp/anchor proof material while its underlying commitments remain
+  secure, and hash-tree renewal over retained original data and prior
+  evidence when the underlying hash is to be retired. Rehashing only an old
+  root is not sufficient in the latter case. Preserve original bytes,
+  algorithm and encoding identifiers, certificates/key bindings, historical
+  policy and independently configured trust/verification context. Respect
+  deletion and retention obligations; report the surviving scope, never
+  recreate erased data or imply that a reduced pack renews an entire batch.
+- **Crypto-shredding (§6.3, §7.4):** renew the exact retained committed
+  object, including ciphertext where encryption preceded commitment, and
+  earlier proof material. This adds a detached renewal commitment; it
+  does not replace the original EventHash, rewrite signed bytes, restore
+  plaintext or recover the DEK. Review §6.3.3's no-rehash rule against
+  this distinction before selecting normative wording. Unavailable
+  plaintext alone is not a failed integrity check. Verified ciphertext
+  integrity/existence establishes neither plaintext semantics nor
+  confidentiality, proper encryption or destruction of all key copies.
+  Evaluate key-destruction evidence independently. Where ciphertext or
+  other required bytes have been lawfully removed, do not claim full
+  hash-tree renewal from the old digest alone; delimit retained scope.
+  Use P1's proposed verification dimensions, keeping availability separate
+  from a contradicted proof; do not assign `SHREDDED_VERIFIED` or any new
+  verdict. Additional unexecuted cases: intact/modified ciphertext,
+  missing DEK without destruction evidence, a retained key copy despite
+  a destruction assertion, removed ciphertext, and partial-batch renewal.
+- **Coverage and authority:** resolve P12's statement/signature commitment
+  before renewal; consider binding the authenticated signing key or key
+  digest, key-role/identity reference and algorithm suite, with trust
+  established outside the pack (R2). R3 should determine whether/how event
+  leaves commit the original signature and signer identity, or an equivalent
+  independently authenticated association. R1's batch predecessor and
+  renewal predecessor need explicit role and scope; review together, but
+  do not assume a renewal is a new batch or the two links are identical.
+  Permit an evidence holder or archive service to renew a defined retained
+  scope without the original producer's cooperation; renewal attests
+  existence of the presented bytes, not a new assertion by the original
+  actor. Establish trusted time/checkpoints and assess which anchor class
+  supports each claimed property; an inclusion Receipt alone is not an
+  authenticated time or consistency proof. Within the "public blockchain"
+  class of §4.1.4, treat proof-of-work and proof-of-stake chains
+  separately: finality on a proof-of-stake chain is reached by validator
+  votes, which are signatures.
+- **Policy and verifier:** distinguish cessation of new use from historical
+  verification and the time at which a property can no longer be established.
+  Define trusted policy versions, triggers, renewal deadlines and the
+  consequence of a missed deadline or uncertain compromise time. A later
+  anchor cannot by itself restore attribution or existence at an earlier
+  time. Under proposed P1, insufficient surviving evidence should not yield
+  VALID for the affected claim; evaluate INDETERMINATE versus INVALID for
+  missing evidence versus demonstrated contradiction. An algorithm marked
+  DEPRECATED for new use is not automatically invalid for historical
+  evidence. No outcome is selected by this note.
+- **Proposed review cases (not run):** timely renewal with preserved
+  signed material and independent trust; late or missing renewal;
+  forged/backdated original after compromise; old-root-only rehash under
+  hash deterioration; changed original or prior proof; missing policy or
+  historical trust input; third-party renewal of a partial or lawfully
+  erased pack; hash-tree renewal over a batch that contains crypto-shredded
+  events (§6.3), where the retained bytes are the ciphertext form and the
+  renewal shows continued existence of those bytes, not readability of the
+  content; wrong renewal predecessor/scope; surviving independent
+  checkpoint versus an untrusted or unavailable one. Report existence,
+  content binding, attribution and completeness separately. No new verdict
+  name is implied by these cases.
+
+#### R8. Algorithm registry and hybrid transition policy
+
+- **Existing text to inspect:** §4.1.5, §6.1.1–§6.2.2, §7.1, §7.5;
+  P12 §2 open point 4; R3 and R5; §3's separate P-256 / ES256 question;
+  the `SignAlgo` / `PQCSignAlgo` enums of DAP Draft 4 and SMP Draft 2 and
+  VCP v1.2 §1.5.1, which carry `DILITHIUM2` and `FALCON512`.
+- **Current registry entries:** §4.1.5 and §6.1.2 list "ML-DSA (FIPS 204)
+  (formerly DILITHIUM2)" and "FN-DSA (FIPS 206, draft) (formerly
+  FALCON-512)". Neither names a parameter set. FIPS 204 distinguishes
+  ML-DSA from HashML-DSA and takes a context string; neither is specified
+  here, and RFC 9964 does not support HashML-DSA. Both entries are
+  lattice-based. NIST IR 8547 (final, 27 October 2026) lists ML-DSA,
+  SLH-DSA and the SP 800-208 schemes in Table 3, and not FN-DSA. Decide how
+  existing `DILITHIUM2` / `FALCON512` values are reported; signed data is
+  not rewritten.
+- **Preparation required:** consider a single separately reviewed registry
+  proposal covering P-256/ES256 (classical interoperability, not PQC),
+  SLH-DSA (FIPS 205, a distinct signature family, initially consider
+  AnchorRecord use), and wider-output hashes (e.g. SHA-384, SHA-512).
+  Review exact variants, identifiers, encodings, roles, parameter sizes,
+  signature acceptance and interoperable libraries, including COSE
+  registration status at time of proposal; do not assign registry values,
+  dates or mandate any algorithm here. Separate collision, second-preimage
+  and preimage resistance and specify the threat model (including a
+  producer choosing candidate records). Output width alone is not an
+  assurance level. The current SHA-256 choice is not declared insecure.
+- **Source clarification (5 December 2026):** [NIST IR 8547 Final](https://doi.org/10.6028/NIST.IR.8547),
+  §4.1.1, Table 2 (printed p. 15), gives EdDSA at least 128-bit classical
+  security strength “Deprecated after 2030; Disallowed after 2035”.
+  Table 3 (p. 16) lists SLH-DSA SHA2/SHAKE 128/192/256 s/f (categories
+  1/3/5). Section 4.1 distinguishes legacy processing of already protected
+  information from new protection. These dates are NIST transition policy,
+  not VAP deadlines or evidence of a current break; earlier deadlines
+  for prioritized federal systems are distinct. The final report's table
+  text was checked; page-image retrieval was unavailable.
+  [UK NCSC's 1 December statement](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
+  treats the recent lattice research as theoretical rather than a practical
+  threat to standardized ML-KEM/ML-DSA and retains its migration advice.
+  Diversifying signature families is the rationale, not emergency
+  replacement of a broken ML-DSA. [COSE SLH-DSA -11](https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/11/)
+  (19 November 2026, §§3, 7.1) proposes only SHA2-128s and SHAKE-128s
+  (category 1), with requested values -51/-52 still TBD in the draft;
+  it is listed for the [17 December IESG telechat](https://datatracker.ietf.org/iesg/agenda/documents/).
+  Do not treat these as finalized registrations or as COSE support for
+  all FIPS 205 variants; recheck at implementation review.
+- **R5 follow-up:** §6.2.2 makes the classical signature authoritative
+  "until profiles declare otherwise", and no profile defines such a
+  declaration. NIST IR 8547, Table 2, deprecates EdDSA after 2030 and
+  disallows it after 2035 under NIST standards and guidelines. Phase 3 of
+  §6.2.2 names one lattice-based algorithm and a hash of unchanged output
+  length. Evaluate a trusted, versioned policy with effective
+  dates and explicit required signature sets by role and evidence state.
+  Bind suite, signer/key identity and exact protected statement; decide
+  the common signed message and any algorithm-specific encoding. Do not
+  let producer-controlled declarations select weaker verification.
+  Missing required signatures, substitution, optional/required member
+  removal, conflicting policies and time/cutover ambiguity need P1 results;
+  preserve the original rules and bytes of historical evidence.
+  Distinguish optional experiments from conformance and new-production
+  cutover from archive renewal. No fixed transition date is selected.
+- **Proposed review cases (not run):** valid and stripped hybrid signatures
+  with policy-fixed required sets; swapped key or signature algorithm;
+  unknown variant; two implementations over the same statement; old and
+  new policies on either side of an independently evidenced cutover;
+  re-encoded statement and unknown trust context; hash migration with
+  retained and missing source bytes. Performance and interoperability are
+  unmeasured.
+
+**Proposed design order (not adopted):** co-design P12 §2 (bind and
+external commitment), R1 (batch linkage), R3 (event/leaf and signature
+coverage), R5 (protected suite and trusted transition policy) and R7
+(renewal scope and predecessor) before selecting the new signed byte
+contract. Aim for one coordinated, versioned envelope migration for
+new evidence; distinguish batch and renewal predecessors, and identify
+encoding, algorithms, roles and exact protected bytes without circular
+commitments. Preserve legacy bytes and rule selection. Evaluate R8
+registry additions and vectors against that envelope, without presuming
+that every future algorithm will fit unchanged. P1 and trusted context
+remain dependencies; no bundled or separate normative decision is made.
+
+**PoS primary-source detail:** [Ethereum's Merge](https://ethereum.org/roadmap/merge/)
+completed the mainnet PoS transition on 15 September 2022. The
+[Ethereum Consensus Specs](https://ethereum.github.io/consensus-specs/specs/phase0/beacon-chain/)
+show BLS aggregate verification (`is_valid_indexed_attestation`) and
+finality based on validator participation
+(`process_justification_and_finalization`). This is a dependency on
+signatures, consensus and trusted historical context, not a claim that
+signature compromise automatically rewrites any chain or that PoW
+unconditionally survives.
+
+**Sources:** [RFC 4998](https://www.rfc-editor.org/rfc/rfc4998) §§1.2, 5;
+[RFC 3161](https://www.rfc-editor.org/rfc/rfc3161) §1;
+[RFC 9942](https://www.rfc-editor.org/rfc/rfc9942) §§5, 7;
+[FIPS 205](https://csrc.nist.gov/pubs/fips/205/final);
+[FIPS 204](https://csrc.nist.gov/pubs/fips/204/final);
+[RFC 9964](https://www.rfc-editor.org/rfc/rfc9964) §7.2;
+[NIST IR 8547](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf), Tables 2 and 3;
+[ethereum.org, Gasper](https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/).
+See also the [IETF next-revision input note](../maintenance/2026-11-21/ietf-vap-framework-next-revision-inputs.md).
+No formal registration, review opening, normative change, or decision.
+
 <a id="7-decision-and-change-log"></a>
 
 ## 8. Decision and change log
@@ -518,6 +709,8 @@ R1 follow-up (research only): extend the paired-pack experiment with independent
 | 2026-11-28 JST | Add row P12 (candidate wording for `bind`, the Ed25519 input policy and numeric representation), a review note on overlap with `draft-mih-scitt-agent-action-capsule` and its IPR disclosures, and a synthetic screening experiment for F13; update §6 to point to them | None; candidate wording, a review note and a local experiment only; no scope assignment, review opening, vote or adoption |
 | 2026-11-30 JST | Add §7: six integrity questions R1–R6 from a first-party, AI-assisted review of v1.2 Draft 3 at `9bc5715`, with a review record under `maintenance/2026-11-30/`; renumber this log to §8 | None; questions only, unadopted and unnumbered; no specification text, erratum, scope assignment, review opening, vote or adoption |
 | 2026-12-04 JST | Add dated incident-scope triage, capability questions and R1 follow-up acceptance criteria; preserve previous decision history | None; first-party administrative preparation only |
+| 2026-12-05 JST | Add informative renewal and algorithm-registry questions R7–R8, with dependencies on R1–R5, P1 and P12; add known-issue and Internet-Draft review inputs | None; candidate work only, no test execution, assignment, adoption or release |
+| 2026-12-05 JST (LTEP review follow-up) | Record working name, primary-source transition context, ciphertext-renewal semantics and proposed coordinated P12/R1/R3/R5/R7 byte-contract design | None; design inputs only, no adoption or identifier assignment |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,
