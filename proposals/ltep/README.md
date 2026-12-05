@@ -225,3 +225,21 @@ it does not establish those facts from arbitrary historical evidence.
 OpenSSL path acceptance/rejection is recorded separately from P1-style
 claim outcomes. No new normative policy, historical PKI adapter or
 change to the earlier integrated chain is made.
+
+
+The [historical integration experiment](../../experiments/ltep/history-integration.md)
+adds a bounded G0–G3 evaluation with actual timestamp/certificate/CRL
+cryptography, a signed caller-pinned assessment-policy snapshot and
+separately signed observations binding exact proof bytes. It distinguishes
+token-time path checks from independently supplied observation bounds,
+latest compromise information from current path diagnostics, and
+retired new-use policy from historical continuity. It uses the H-series
+policy and timely-transition functions for the historical layer and
+the earlier chain's cryptographic bindings. The J-series includes a
+positive assessment at a simulated 400-day-later epoch and negative or
+indeterminate cases. The assessment snapshot is separate from the
+original signed bytes, not a retrospective rewriting or authorization
+of the original producer. These are local synthetic trust/time inputs
+and a fixed topology, not evidence of operational independence, actual
+compromise or generalized historical PKIX/renewal validation. No
+normative change or formal LTEP assignment is made.

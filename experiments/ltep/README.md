@@ -198,3 +198,23 @@ requires independently established existence bounds, authority, scope
 and continuity as explicit synthetic inputs. No real key compromise,
 independent timestamp, full historical PKIX validation, normative rule,
 or change to the existing G0–G3 verifier is claimed.
+
+
+## 9. Follow-up: evidence-bound historical assessment of G0–G3
+
+[Historical integration experiment](history-integration.md) joins the
+fixed renewal chain and the H-series policy/continuity rules. It uses a
+caller-pinned signed policy snapshot, a separately signed observer record
+over each exact timestamp input/query/response, pinned TSA leaf and root
+certificates and actual CA-signed historical/latest CRLs. Timestamp path
+checks at the token's claimed epoch are kept separate from current
+expiry/revocation diagnostics and the historical verdict. The 37 J-series
+cases include policy substitution, missing/stale/rolled-back status,
+cutover ambiguity, missing/late pre-loss coverage, changed evidence and
+a revoked terminal TSA. The positive fixture is evaluated at a simulated
+400-day-later epoch; it is not a 400-day real-duration experiment. All
+keys, policy, observation intervals, CRL dates and time/trust assumptions
+are laboratory inputs. No independent historical authority or trusted
+clock, generic PKIX, remote service, adoption or production assurance
+is established. Previous E/T/P/G/H/X source and result records remain
+unchanged.
