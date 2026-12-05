@@ -505,6 +505,107 @@ Three additional questions from the capability README are now recorded for techn
 
 R1 follow-up (research only): extend the paired-pack experiment with independently selected and authenticated checkpoint inputs; distinguish one-view inclusion from cross-view inconsistency; cover same-scope conflicting roots, missing middle and terminal batches, unknown/stale checkpoint, key rotation and unavailable witness. A single TSA timestamp is not global consistency. Report verified, contradicted and not-assessed dimensions separately; do not assume every signer colludes or every observer is independent. No normative solution is selected here.
 
+### Supplemental long-term evidence questions — 5 December 2026
+
+These are first-party, AI-assisted clause readings, not results of a new
+implementation experiment. Baseline: [VAP v1.2 Draft 3 at `53da499`](https://github.com/veritaschain/vap-spec/blob/53da499184ca4402a9aa2025a12edcbe905f3b2b/spec/v1.2/VAP_Framework_Specification.md).
+R7 and R8 are navigation labels, not formally assigned proposals. The cause
+of cryptographic deterioration may be quantum or classical cryptanalysis,
+key compromise, certificate or trust-policy change, implementation defects,
+or loss of an independently verifiable anchor. No current algorithm break
+or deployment failure is asserted.
+
+#### R7. Renewal of existing evidence and historical verification
+
+- **Existing text to inspect:** INT-007; §4.1.4; §6.2; §7.5; §9.3;
+  P12 §2; R1, R2, R3, R5 and P1. Availability failover and prospective
+  algorithm migration do not define how already committed material remains
+  verifiable.
+- **Preparation required:** distinguish initial capture/attribution, batch
+  commitment, external proof, and preservation of earlier evidence. Use
+  RFC 4998 §§1.2 and 5 as an informative model, not a new VAP wire format
+  or a claim of ERS conformance. Specify authenticated renewal of earlier
+  timestamp/anchor proof material while its underlying commitments remain
+  secure, and hash-tree renewal over retained original data and prior
+  evidence when the underlying hash is to be retired. Rehashing only an old
+  root is not sufficient in the latter case. Preserve original bytes,
+  algorithm and encoding identifiers, certificates/key bindings, historical
+  policy and independently configured trust/verification context. Respect
+  deletion and retention obligations; report the surviving scope, never
+  recreate erased data or imply that a reduced pack renews an entire batch.
+- **Coverage and authority:** resolve P12's statement/signature commitment
+  before renewal; consider binding the authenticated signing key or key
+  digest, key-role/identity reference and algorithm suite, with trust
+  established outside the pack (R2). R3 should determine whether/how event
+  leaves commit the original signature and signer identity, or an equivalent
+  independently authenticated association. R1's batch predecessor and
+  renewal predecessor need explicit role and scope; review together, but
+  do not assume a renewal is a new batch or the two links are identical.
+  Permit an evidence holder or archive service to renew a defined retained
+  scope without the original producer's cooperation; renewal attests
+  existence of the presented bytes, not a new assertion by the original
+  actor. Establish trusted time/checkpoints and assess which anchor class
+  supports each claimed property; an inclusion Receipt alone is not an
+  authenticated time or consistency proof.
+- **Policy and verifier:** distinguish cessation of new use from historical
+  verification and the time at which a property can no longer be established.
+  Define trusted policy versions, triggers, renewal deadlines and the
+  consequence of a missed deadline or uncertain compromise time. A later
+  anchor cannot by itself restore attribution or existence at an earlier
+  time. Under proposed P1, insufficient surviving evidence should not yield
+  VALID for the affected claim; evaluate INDETERMINATE versus INVALID for
+  missing evidence versus demonstrated contradiction. An algorithm marked
+  DEPRECATED for new use is not automatically invalid for historical
+  evidence. No outcome is selected by this note.
+- **Proposed review cases (not run):** timely renewal with preserved
+  signed material and independent trust; late or missing renewal;
+  forged/backdated original after compromise; old-root-only rehash under
+  hash deterioration; changed original or prior proof; missing policy or
+  historical trust input; third-party renewal of a partial or lawfully
+  erased pack; wrong renewal predecessor/scope; surviving independent
+  checkpoint versus an untrusted or unavailable one. Report existence,
+  content binding, attribution and completeness separately.
+
+#### R8. Algorithm registry and hybrid transition policy
+
+- **Existing text to inspect:** §4.1.5, §6.1.1–§6.2.2, §7.1, §7.5;
+  P12 §2 open point 4; R3 and R5; §3's separate P-256 / ES256 question.
+- **Preparation required:** consider a single separately reviewed registry
+  proposal covering P-256/ES256 (classical interoperability, not PQC),
+  SLH-DSA (FIPS 205, a distinct signature family, initially consider
+  AnchorRecord use), and wider-output hashes (e.g. SHA-384, SHA-512).
+  Review exact variants, identifiers, encodings, roles, parameter sizes,
+  signature acceptance and interoperable libraries, including COSE
+  registration status at time of proposal; do not assign registry values,
+  dates or mandate any algorithm here. Separate collision, second-preimage
+  and preimage resistance and specify the threat model (including a
+  producer choosing candidate records). Output width alone is not an
+  assurance level. The current SHA-256 choice is not declared insecure.
+- **R5 follow-up:** evaluate a trusted, versioned policy with effective
+  dates and explicit required signature sets by role and evidence state.
+  Bind suite, signer/key identity and exact protected statement; decide
+  the common signed message and any algorithm-specific encoding. Do not
+  let producer-controlled declarations select weaker verification.
+  Missing required signatures, substitution, optional/required member
+  removal, conflicting policies and time/cutover ambiguity need P1 results;
+  preserve the original rules and bytes of historical evidence.
+  Distinguish optional experiments from conformance and new-production
+  cutover from archive renewal. No fixed transition date is selected.
+- **Proposed review cases (not run):** valid and stripped hybrid signatures
+  with policy-fixed required sets; swapped key or signature algorithm;
+  unknown variant; two implementations over the same statement; old and
+  new policies on either side of an independently evidenced cutover;
+  re-encoded statement and unknown trust context; hash migration with
+  retained and missing source bytes. Performance and interoperability are
+  unmeasured.
+
+**Sources:** [RFC 4998](https://www.rfc-editor.org/rfc/rfc4998) §§1.2, 5;
+[RFC 3161](https://www.rfc-editor.org/rfc/rfc3161) §1;
+[RFC 9942](https://www.rfc-editor.org/rfc/rfc9942) §§5, 7;
+[FIPS 205](https://csrc.nist.gov/pubs/fips/205/final).
+See also the [IETF next-revision input note](../maintenance/2026-11-21/ietf-vap-framework-next-revision-inputs.md).
+No formal registration, review opening, normative change, or decision.
+
 <a id="7-decision-and-change-log"></a>
 
 ## 8. Decision and change log
@@ -518,6 +619,7 @@ R1 follow-up (research only): extend the paired-pack experiment with independent
 | 2026-11-28 JST | Add row P12 (candidate wording for `bind`, the Ed25519 input policy and numeric representation), a review note on overlap with `draft-mih-scitt-agent-action-capsule` and its IPR disclosures, and a synthetic screening experiment for F13; update §6 to point to them | None; candidate wording, a review note and a local experiment only; no scope assignment, review opening, vote or adoption |
 | 2026-11-30 JST | Add §7: six integrity questions R1–R6 from a first-party, AI-assisted review of v1.2 Draft 3 at `9bc5715`, with a review record under `maintenance/2026-11-30/`; renumber this log to §8 | None; questions only, unadopted and unnumbered; no specification text, erratum, scope assignment, review opening, vote or adoption |
 | 2026-12-04 JST | Add dated incident-scope triage, capability questions and R1 follow-up acceptance criteria; preserve previous decision history | None; first-party administrative preparation only |
+| 2026-12-05 JST | Add informative renewal and algorithm-registry questions R7–R8, with dependencies on R1–R5, P1 and P12; add known-issue and Internet-Draft review inputs | None; candidate work only, no test execution, assignment, adoption or release |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,
