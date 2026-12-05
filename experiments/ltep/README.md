@@ -235,3 +235,16 @@ is a bounded single-predecessor experiment, not arbitrary DAG joins,
 a new normative format, independent time, PKIX/TSA/SCITT/PQ integration
 or production assurance. Earlier experiment sources and results are
 unchanged.
+
+
+## Multi-parent renewal graph follow-up (D-series)
+
+The [bounded DAG lab](dag-graph/README.md) extends the B-series with
+signed sorted parent lists, AND evaluation of required ancestry, OR
+selection across independently nominated terminals, exact original
+and transitive-ancestor coverage on hash-tree renewal, shared-ancestor
+deduplication and longest-path resource bounds. The D-series has 50
+explicit expected outcomes and an offline public fixture; execution
+and CI results are reported separately. This is a distinct synthetic
+Ed25519 contract, not a replacement for the prior cryptographic
+experiments or a normative wire format.
