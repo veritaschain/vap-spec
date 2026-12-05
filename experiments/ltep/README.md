@@ -218,3 +218,20 @@ are laboratory inputs. No independent historical authority or trusted
 clock, generic PKIX, remote service, adoption or production assurance
 is established. Previous E/T/P/G/H/X source and result records remain
 unchanged.
+
+
+## 10. Follow-up: branching, variable-length renewal graph
+
+[Branching renewal lab](branch-graph/README.md) adds 50 B-series cases
+with actual Ed25519 signatures, exact-byte manifests, SHA-256-to-SHA-512
+hash-tree renewal, modeled historical key/hash loss and externally
+pinned caller context. A selected route can contain up to 24 nodes;
+candidate terminals are evaluated separately. The positive public
+fixture has ten- and three-generation alternatives. Failure of an
+optional route does not veto a fully valid alternative; all-invalid
+selected routes do not prove the absence of another historical route.
+Local results and verifier-only recheck are recorded separately. This
+is a bounded single-predecessor experiment, not arbitrary DAG joins,
+a new normative format, independent time, PKIX/TSA/SCITT/PQ integration
+or production assurance. Earlier experiment sources and results are
+unchanged.
