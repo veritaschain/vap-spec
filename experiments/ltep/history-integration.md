@@ -99,7 +99,7 @@ choices, not VAP requirements or NIST transition deadlines.
 environment, exact source hashes, results and public output digests.
 All **37/37** explicit J-series expectations matched (1 VALID,
 20 INVALID, 16 INDETERMINATE). A public-only invocation also returned
-overall VALID. The positive case has 37 named required checks, all
+overall VALID. The positive case has 40 named required checks, all
 VALID; current-status diagnostics for G0–G2 are INVALID and new
 SHA-256 use is INVALID under the fixture policy. G3 remains accepted
 under the fixture terminal rule. The local timestamp tokens use
