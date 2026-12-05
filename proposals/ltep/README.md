@@ -170,3 +170,15 @@ Next: resolve byte/authority/time policy with the named dependencies, define exa
 manifest and proof adapters, independently review the proposed case outcomes, then prepare
 vectors. Any normative change follows the existing change-control process. Do not assign
 LTEP a formal identifier or change existing requirements on the basis of this note.
+
+## 9. Experimental follow-up (5 December 2026 JST)
+
+A separate [LTEP-LAB-v0 experiment](../../experiments/ltep/README.md) uses a
+locally selected restricted byte contract and synthetic keys to investigate a
+subset of the P13/R7 questions before normative design review. Its E01–E22
+cases are separate from the proposed L01–L18 outcomes above. The experiment
+records local execution and a first-party cross-runtime sample check; it is
+not a final wire contract, independent reproduction, conformance suite, or
+adoption of P13 or LTEP. Formal vectors still depend on reviewed text and
+independent implementations. No real anchor, historical key compromise, PQ
+signature, deletion, or external deployment is exercised.
