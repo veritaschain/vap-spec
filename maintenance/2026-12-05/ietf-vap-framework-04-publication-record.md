@@ -12,7 +12,7 @@ record time of **2026-12-05T12:03:25Z** (21:03 JST), expiring 8 June 2027,
 44 pages. It remains an individual Internet-Draft intended for discussion.
 Publication does not constitute IETF Working Group adoption or endorsement.
 
-Official archive copies, retrieved on 5 December 2026 at about 12:25 UTC:
+Official archive copies, retrieved on 5 December 2026 between 12:11 and 12:18 UTC:
 
 | File | SHA-256 |
 | --- | --- |
@@ -105,7 +105,7 @@ service has changed both its keys and its Registration Policy, and asks for a
 pointer to an implementation or test vector. It links Section 4.3.2 of -04 and
 says that the long-term preservation design is an unadopted research proposal
 whose experiments have only been checked by VSO. No reply was in the archive
-at about 12:30 UTC.
+when it was read between 12:11 and 12:18 UTC.
 
 It is a question to the list, not an announcement of the revision, and no
 second message was sent. The public

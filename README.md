@@ -315,7 +315,7 @@ verifier challenge.
 ### Recorded status
 
 The IETF row below lists the revisions current on 5 December 2026, checked
-against the IETF Datatracker at about 12:30 UTC that day: the VAP draft moved
+against the IETF Datatracker between 12:11 and 12:18 UTC that day: the VAP draft moved
 to -04 and the other four revisions are unchanged since 24 November. This row
 replaces the 25 October 2026 snapshot that this section previously retained.
 
