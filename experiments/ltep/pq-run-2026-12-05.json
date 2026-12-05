@@ -1,0 +1,107 @@
+{
+  "contract": "LTEP-PQ-SCITT-LAB-v0",
+  "recorded_date_jst": "2026-12-05",
+  "baseline": "8510aeb25bb826a575106ac1444e8965c5314348",
+  "environment": {
+    "python": "3.13.5",
+    "node": "v22.16.0",
+    "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)"
+  },
+  "commands": [
+    "python pq_scitt.py --sample /tmp/ltep-lab/sample.json --out /tmp/ltep-pq/public",
+    "python pq_scitt_recheck.py /tmp/ltep-pq/public --trust /tmp/ltep-pq/trust --expected-prior 6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+  ],
+  "prior_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c",
+  "matched": 32,
+  "counts": {
+    "VALID": 12,
+    "INVALID": 13,
+    "INDETERMINATE": 7
+  },
+  "results": {
+    "P01-ed": "VALID",
+    "P01-ml": "VALID",
+    "P01-slh": "VALID",
+    "P02-outer-ml": "VALID",
+    "P03-inner-binding": "VALID",
+    "P04-detached-inclusion": "VALID",
+    "P05-altered-ed": "INVALID",
+    "P06-missing-ed": "INDETERMINATE",
+    "P07-valid-outer-receipt-missing-ed": "VALID",
+    "P05-altered-ml": "INVALID",
+    "P06-missing-ml": "INDETERMINATE",
+    "P07-valid-outer-receipt-missing-ml": "VALID",
+    "P05-altered-slh": "INVALID",
+    "P06-missing-slh": "INDETERMINATE",
+    "P07-valid-outer-receipt-missing-slh": "VALID",
+    "P08-downgraded-declaration": "INVALID",
+    "P09-substituted-inner": "INVALID",
+    "P10-missing-inner": "INDETERMINATE",
+    "P11-unknown-ml-key": "INDETERMINATE",
+    "P12-swapped-ml-key": "INVALID",
+    "P13-duplicate-slot": "INVALID",
+    "P14-outer-tamper": "INVALID",
+    "P15-receipt-wrong-entry": "INVALID",
+    "P16-wrong-path": "INVALID",
+    "P17-untrusted-service": "INDETERMINATE",
+    "P18-missing-receipt": "INDETERMINATE",
+    "P19-unbound-tree-size": "INVALID",
+    "P20-wrong-issuer-context": "INVALID",
+    "P21-wrong-prior-binding": "INVALID",
+    "P22-public-only-inner": "VALID",
+    "P23-public-only-outer": "VALID",
+    "P24-public-only-inclusion": "VALID"
+  },
+  "signature_sizes": {
+    "ed": 64,
+    "ml": 3309,
+    "slh": 16224
+  },
+  "authenticated_time": "NOT_ASSESSED",
+  "separate_recheck": {
+    "positive": {
+      "overall": "VALID",
+      "exit": 0,
+      "checks": 6
+    },
+    "missing_ml_key": {
+      "overall": "INDETERMINATE",
+      "exit": 1
+    },
+    "wrong_prior": {
+      "overall": "INVALID",
+      "exit": 1
+    }
+  },
+  "source_sha256": {
+    "pq_scitt.py": "202b963c5ae98e1eb05d7b22b0023a3297fd5d8482812b5d8c501ef1197be4af",
+    "pq_scitt_recheck.py": "ad6dc423a4f2b0fed6a2c4e7cf9cbccca7a99ca68e817d9a4118d9c60278ad6f",
+    "node-sample.json": "38fa9dbeb6cb1adc49617cf33bcd0e99bb25d5a2457c3dd762f8db4715e3872d"
+  },
+  "public_artifact_sha256": {
+    "ed.pub.der": "afdb7d289e15ad34337f2ec63db24baedff6e8eecd434c59d90e4d9025365ed8",
+    "inner.cbor": "b05478e9da6340814d4b7a418d952d1cba5ce634b52cb631b1d7cddc34463419",
+    "issuer.pub.der": "ff41d8aa9f2d6cb8c19a6a18abe761d2333862f909a924d9f98cffa9d659b26e",
+    "ml.pub.der": "0bbdec30406f86288aa60643da9ae95715196626ac2a51e5df70f3304b2272e3",
+    "receipt.cbor": "255e72fce59c7f7aa49158d2263d06cb0741dfd686337a616441660ca5047cc7",
+    "service.pub.der": "34144dd11ed872b8f958a01f3255d4d197c21a66e9b7474abbec2fd9a4f00eea",
+    "slh.pub.der": "9ffa31d06e9eed65f943e709e7a36364c3de65641f4af17a8a1eff65b864bb0f",
+    "statement.cbor": "a67ee67a7cfb8455f367a7be18630c8e4f32adfcc6cb20629a99ae517c7a126c",
+    "report.json": "11eecaad627befcfb2e49144d69dfb81ca540fb00cff2eed608c04022b268e34",
+    "offline.json": "2fe409b79ee1a41f32b2afade0a3f188ede48cad791aa5802d1c3e8d4fa2b00d",
+    "missing-key.json": "4f8cb8a90db651ebd91f4e48a40e33ea785d2a52e9b5280e64f7bd2a80aa58b5",
+    "wrong-prior.json": "c433e51dd28e2e032eb636720758368805fcc30856c893dc8cd29b2f39867d12"
+  },
+  "local_zip": {
+    "name": "ltep-pq-scitt-public-sample.zip",
+    "size": 46342,
+    "sha256": "780d0332b370e6f29f4c17d43d562f2f44ec356c03b5265134316cfa03e4100e",
+    "committed": false
+  },
+  "limitations": [
+    "Local generated keys and entry rule, no real SCITT service, independent time/trust, or external conformance",
+    "SLH-DSA inner local identifier only; no registered 192s COSE ID",
+    "Bounded first-party experiment, prior reference only, not a full PQ-protected renewal chain",
+    "No independent-party reproduction, actual algorithm retirement, or adoption"
+  ]
+}

@@ -1,0 +1,178 @@
+name: LTEP bounded experiments
+on:
+  pull_request:
+    paths:
+      - 'experiments/ltep/**'
+      - '.github/workflows/ltep-experiment.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/ltep/**'
+      - '.github/workflows/ltep-experiment.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-and-local-tsa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - run: python -m pip install cryptography==46.0.4
+      - name: Run E-series and T-series lab checks
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ltep-results"
+          node experiments/ltep/run.mjs > "$RUNNER_TEMP/ltep-results/node-sample.json"
+          python experiments/ltep/crosscheck.py < "$RUNNER_TEMP/ltep-results/node-sample.json" > "$RUNNER_TEMP/ltep-results/crosscheck.txt"
+          python experiments/ltep/tsa_chain.py generate "$RUNNER_TEMP/ltep-results/tsa" > "$RUNNER_TEMP/ltep-results/tsa-run.json"
+          epoch=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["evaluation_epoch"])' "$RUNNER_TEMP/ltep-results/tsa/report.json")
+          python experiments/ltep/tsa_chain.py verify "$RUNNER_TEMP/ltep-results/tsa/pack.json" "$RUNNER_TEMP/ltep-results/tsa/trust" --attime "$epoch" > "$RUNNER_TEMP/ltep-results/tsa/offline.json"
+          git rev-parse HEAD > "$RUNNER_TEMP/ltep-results/environment.txt"
+          python --version >> "$RUNNER_TEMP/ltep-results/environment.txt"
+          node --version >> "$RUNNER_TEMP/ltep-results/environment.txt"
+          openssl version >> "$RUNNER_TEMP/ltep-results/environment.txt"
+          python -m pip freeze >> "$RUNNER_TEMP/ltep-results/environment.txt"
+          (cd "$RUNNER_TEMP/ltep-results" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-lab-public-results
+          path: ${{ runner.temp }}/ltep-results/
+          if-no-files-found: error
+          retention-days: 30
+
+  pq-scitt-lab:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - run: python -m pip install cryptography==46.0.4
+      - name: Run fixed PQ and local COSE inclusion checks
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/ltep-pq-results"
+          mkdir -p "$dir/trust"
+          openssl version > "$dir/environment.txt"
+          openssl list -signature-algorithms > "$dir/algorithms.txt"
+          node experiments/ltep/run.mjs > "$dir/node-sample.json"
+          python experiments/ltep/pq_scitt.py --sample "$dir/node-sample.json" --out "$dir/pack" > "$dir/run.stdout.json"
+          cp "$dir"/pack/*.pub.der "$dir/trust/"
+          prior=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["batch_commitment"])' "$dir/node-sample.json")
+          python experiments/ltep/pq_scitt_recheck.py "$dir/pack" --trust "$dir/trust" --expected-prior "$prior" > "$dir/offline.json"
+          mkdir "$dir/trust-missing"
+          cp "$dir"/trust/*.pub.der "$dir/trust-missing/"
+          rm "$dir/trust-missing/ml.pub.der"
+          rc=0
+          python experiments/ltep/pq_scitt_recheck.py "$dir/pack" --trust "$dir/trust-missing" --expected-prior "$prior" > "$dir/missing-key.json" || rc=$?
+          test "$rc" = 1
+          rc=0
+          python experiments/ltep/pq_scitt_recheck.py "$dir/pack" --trust "$dir/trust" --expected-prior "$(printf '%064d' 0)" > "$dir/wrong-prior.json" || rc=$?
+          test "$rc" = 1
+          python -c 'import json,sys,pathlib; p=pathlib.Path(sys.argv[1]); assert [json.load(open(p/n))["overall"] for n in ["offline.json","missing-key.json","wrong-prior.json"]]==["VALID","INDETERMINATE","INVALID"]' "$dir"
+          python experiments/ltep/tsa_chain.py generate "$dir/tsa-prior" > "$dir/tsa-prior.stdout.json"
+          python experiments/ltep/integrated_chain.py generate "$dir/tsa-prior" "$dir/integrated" > "$dir/integrated.stdout.json"
+          epoch=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["evaluation_epoch"])' "$dir/integrated/report.json")
+          python experiments/ltep/integrated_chain.py verify "$dir/integrated" --trust "$dir/integrated/trust" --expected-prior "$prior" --attime "$epoch" > "$dir/integrated/offline.json"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert len(r["results"])==16 and r["object_count"]==29 and r["offline"]["overall"]=="VALID"' "$dir/integrated/report.json"
+          git rev-parse HEAD >> "$dir/environment.txt"
+          python --version >> "$dir/environment.txt"
+          node --version >> "$dir/environment.txt"
+          (cd "$dir" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-pq-scitt-public-results
+          path: ${{ runner.temp }}/ltep-pq-results/
+          if-no-files-found: error
+          retention-days: 30
+
+  historical-policy-lab:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install cryptography==46.0.4
+      - name: Run historical policy and local X.509/CRL cases
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/ltep-historical-results"
+          mkdir -p "$dir"
+          python experiments/ltep/historical_policy.py "$dir/public" > "$dir/stdout.json"
+          python -c 'import json,sys,pathlib,hashlib; p=pathlib.Path(sys.argv[1]); r=json.loads((p/"public/report.json").read_text()); assert r["matched"]==40 and len(r["results"])==40; assert all(hashlib.sha256((p/"public"/n).read_bytes()).hexdigest()==h for n,h in r["files_sha256"].items())' "$dir"
+          cp experiments/ltep/historical_expected.json "$dir/"
+          sha256sum experiments/ltep/historical_policy.py experiments/ltep/historical_expected.json > "$dir/source-sha256.txt"
+          git rev-parse HEAD > "$dir/environment.txt"
+          python --version >> "$dir/environment.txt"
+          openssl version >> "$dir/environment.txt"
+          python -m pip freeze >> "$dir/environment.txt"
+          (cd "$dir" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-historical-public-results
+          path: ${{ runner.temp }}/ltep-historical-results/
+          if-no-files-found: error
+          retention-days: 30
+
+  historical-integration-lab:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - run: python -m pip install cryptography==46.0.4
+      - name: Exercise G0–G3 historical assessment and public-only recheck
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/ltep-history-integration"
+          mkdir -p "$dir"
+          python experiments/ltep/historical_integration.py generate "$dir/public" > "$dir/stdout.json"
+          epoch=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["evaluation_epoch"])' "$dir/public/report.json")
+          prior=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["expected_prior"])' "$dir/public/report.json")
+          pin=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["policy_pin_sha512"])' "$dir/public/report.json")
+          python experiments/ltep/historical_integration.py verify "$dir/public/pack" --trust "$dir/public/trust" --expected-prior "$prior" --attime "$epoch" --policy-pin "$pin" > "$dir/offline.json"
+          python -c 'import json,sys,pathlib,collections; p=pathlib.Path(sys.argv[1]); r=json.loads((p/"public/report.json").read_text()); a=json.loads((p/"offline.json").read_text()); expected=json.load(open("experiments/ltep/history_integration_expected.json")); assert r["matched"]==37 and {k:v["overall"] for k,v in r["results"].items()}==expected; assert collections.Counter(expected.values())=={"VALID":1,"INVALID":20,"INDETERMINATE":16}; assert a==r["offline"] and a["overall"]=="VALID" and len(a["checks"])==40 and set(a["checks"].values())=={"VALID"} and all(a["current_status_diagnostic"][f"g{i}/at_evaluation"]=="INVALID" for i in range(3)); assert a["current_status_diagnostic"]["sha256_new_use"]=="INVALID" and a["external_time"]=="NOT_ASSESSED"' "$dir"
+          cp experiments/ltep/history_integration_expected.json "$dir/"
+          sha256sum experiments/ltep/historical_integration.py experiments/ltep/history_integration_expected.json experiments/ltep/historical_policy.py experiments/ltep/integrated_chain.py experiments/ltep/tsa_chain.py experiments/ltep/pq_scitt.py experiments/ltep/crosscheck.py experiments/ltep/run.mjs experiments/ltep/expected.json > "$dir/source-sha256.txt"
+          git rev-parse HEAD > "$dir/environment.txt"
+          python --version >> "$dir/environment.txt"
+          node --version >> "$dir/environment.txt"
+          openssl version >> "$dir/environment.txt"
+          python -m pip freeze >> "$dir/environment.txt"
+          (cd "$dir" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-history-integrated-public-results
+          path: ${{ runner.temp }}/ltep-history-integration/
+          if-no-files-found: error
+          retention-days: 30

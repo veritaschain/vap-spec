@@ -48,7 +48,7 @@ for what it actually contains.
 | P10 | [Evidence for AI-assisted software changes](ai-assisted-change-evidence/README.md) | Informative research proposal and local experiment | Review the artifact, target, baseline, test, approval-condition and outcome bindings for reuse of existing core evidence relationships; no software-change profile, event code or Evidence Pack format is adopted |
 | P11 | [Candidate text for five core subjects, revision 0.1](core-text-candidates/README.md) | Unnumbered discussion draft | Candidate wording for F7, F9, F11, F13 and the first part of F12 (section 4 below); review the open points listed under each subject before any of it is treated as replacement text |
 | P12 | [Candidate text for three core repair questions, revision 0.1](integrity-text-candidates/README.md) | Unnumbered discussion draft | Candidate wording for the meaning and bytes of `bind`, the Ed25519 key and signature input policy, and numeric representation with Q-a (section 3 and section 5 below); depends on the third value proposed in P1; no vectors until the text is fixed |
-| P13 | [Candidate text for one coordinated AnchorRecord statement, revision 0.1](anchor-statement-candidates/README.md) | Unnumbered discussion draft | Candidate wording for the signed statement, the signature set, the external commitment, linkage between batches, leaf coverage and an outline of renewal statements (P12 §2, R1, the second half of R3, R5 and R7 in section 7 below); depends on P1 and on P12 §3 and §4; if both go forward it replaces the candidate text of P12 §2; no vectors until the text is fixed |
+| P13 | [Candidate text for one coordinated AnchorRecord statement, revision 0.2](anchor-statement-candidates/README.md) | Unnumbered discussion draft | Candidate wording for the signed statement, the signature set, the external commitment, linkage between batches, leaf coverage and an outline of renewal statements (P12 §2, R1, the second half of R3, R5 and R7 in section 7 below); depends on P1 and on P12 §3 and §4; if both go forward it replaces the candidate text of P12 §2; no vectors until the text is fixed |
 
 Row P10 was added on 21 November 2026 (JST). The directory was merged on
 19 November 2026 ([vap-spec #75](https://github.com/veritaschain/vap-spec/pull/75)), after this
@@ -67,7 +67,11 @@ P-256 / ES256 is not covered by P12.
 Row P13 was added on 5 December 2026 (JST). It is not a new subject: it holds
 candidate wording for the proposed design order recorded in section 7 on the same
 day. Those questions remain open, and section 7 is unchanged apart from a pointer.
-No algorithm, identifier or date is selected by P13.
+No algorithm, identifier or date is selected by P13. Revision 0.2 addresses the PR #98
+review findings: original-data hash-tree renewal, claim-level historical validation,
+policy/time bounds, signature-slot inputs, SCITT mapping and authorized fallback.
+The [LTEP lifecycle design](ltep/README.md) elaborates R7 using P13, not a new proposal
+number or an independently adopted capability.
 
 ## 3. Core repair questions that need exact text
 
@@ -720,6 +724,8 @@ No formal registration, review opening, normative change, or decision.
 | 2026-12-05 JST | Add informative renewal and algorithm-registry questions R7–R8, with dependencies on R1–R5, P1 and P12; add known-issue and Internet-Draft review inputs | None; candidate work only, no test execution, assignment, adoption or release |
 | 2026-12-05 JST (LTEP review follow-up) | Record working name, primary-source transition context, ciphertext-renewal semantics and proposed coordinated P12/R1/R3/R5/R7 byte-contract design | None; design inputs only, no adoption or identifier assignment |
 | 2026-12-05 JST (P13) | Add row P13 (candidate wording for one coordinated AnchorRecord statement: signed statement, signature set, external commitment, linkage, leaf coverage and an outline of renewal statements) and a pointer from the proposed design order in section 7 | None; candidate wording only, no code run, no vectors, no scope assignment, review opening, vote or adoption |
+| 2026-12-05 JST (P13 0.2 / LTEP) | Refine P13 candidate wording in response to PR #98 and add the R7 lifecycle design note | None; no formal ID, format, algorithm, verdict rule or review opening; no code/vectors or adoption |
+| 2026-12-05 JST (P13 source notes) | Add informative source notes to P13 revision 0.2 (RFC 9955 classification of the signature set, the RFC 9964 context rule, proof of existence for signatures made after batch close, the role of a renewer's key) and open points 14 and 15 | None; no candidate requirement, algorithm, identifier or date is changed |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,

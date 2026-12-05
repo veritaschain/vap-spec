@@ -1,0 +1,223 @@
+{
+  "contract": "LTEP-HIST-LAB-v0",
+  "results": {
+    "H01-policy-old-upper-only": "VALID",
+    "H02-policy-new-upper-only": "INDETERMINATE",
+    "H03-policy-new-exact-cutover": "VALID",
+    "H04-policy-spans-cutover": "INDETERMINATE",
+    "H05-policy-mismatch-established": "INVALID",
+    "H06-policy-untrusted": "INDETERMINATE",
+    "H07-before-earliest-compromise": "VALID",
+    "H08-at-earliest-compromise": "INDETERMINATE",
+    "H09-suspect-tsa-self-time": "INDETERMINATE",
+    "H10-unknown-compromise-bound": "INDETERMINATE",
+    "H11-signature-mismatch-with-unknown-time": "INVALID",
+    "H12-missing-historical-status": "INDETERMINATE",
+    "H13-new-use-ban-direct-historical": "VALID",
+    "H14-two-timely-transitions": "VALID",
+    "H15-late-first-transition": "INDETERMINATE",
+    "H16-late-second-transition": "INDETERMINATE",
+    "H17-unknown-independent-time": "INDETERMINATE",
+    "H18-missing-original-coverage": "INDETERMINATE",
+    "H19-altered-prior-binding": "INVALID",
+    "H20-terminal-proof-unaccepted": "INDETERMINATE",
+    "H21-missing-time-plus-mismatch": "INVALID",
+    "H22-unestablished-holder-authority": "INDETERMINATE",
+    "H23-contradicted-holder-authority": "INVALID",
+    "H24-old-policy-at-exact-cutover": "INVALID",
+    "H25-missing-required-transition": "INDETERMINATE",
+    "H26-new-use-prohibition": "INVALID",
+    "H27-historical-status-not-establishable": "INDETERMINATE",
+    "H28-contradictory-time-bounds": "INVALID",
+    "X01-path-at-original-epoch": "ACCEPTED",
+    "X02-expired-at-evaluation": "REJECTED",
+    "X03-contemporaneous-crl": "ACCEPTED",
+    "X04-later-revoked-crl": "REJECTED",
+    "X05-stale-crl": "REJECTED",
+    "X06-wrong-root": "REJECTED",
+    "X07-crl-wrong-signer": "REJECTED",
+    "X08-invalidity-before-revocation": "OBSERVED",
+    "X09-wrong-crl-signature": "REJECTED",
+    "X10-pre-loss-exact-byte-model": "VALID",
+    "X11-post-loss-math-still-valid": "INDETERMINATE",
+    "X12-earlier-crl-accepts-after-later-invalidity-date": "ACCEPTED"
+  },
+  "matched": 40,
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "revocation_observations": {
+    "X01": {
+      "command": [
+        "openssl",
+        "verify",
+        "-no-CAfile",
+        "-no-CApath",
+        "-no-CAstore",
+        "-CAfile",
+        "root.pem",
+        "-attime",
+        "1771545600",
+        "signer.pem"
+      ],
+      "exit": 0,
+      "stdout": "signer.pem: OK\n",
+      "stderr": ""
+    },
+    "X02": {
+      "command": [
+        "openssl",
+        "verify",
+        "-no-CAfile",
+        "-no-CApath",
+        "-no-CAstore",
+        "-CAfile",
+        "root.pem",
+        "-attime",
+        "1786233600",
+        "signer.pem"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "CN=LTEP lab signer\nerror 10 at 0 depth lookup: certificate has expired\nerror signer.pem: verification failed\n"
+    },
+    "X03": {
+      "command": [
+        "openssl",
+        "verify",
+        "-no-CAfile",
+        "-no-CApath",
+        "-no-CAstore",
+        "-CAfile",
+        "root.pem",
+        "-attime",
+        "1771545600",
+        "-crl_check",
+        "-CRLfile",
+        "before.crl.pem",
+        "signer.pem"
+      ],
+      "exit": 0,
+      "stdout": "signer.pem: OK\n",
+      "stderr": ""
+    },
+    "X04": {
+      "command": [
+        "openssl",
+        "verify",
+        "-no-CAfile",
+        "-no-CApath",
+        "-no-CAstore",
+        "-CAfile",
+        "root.pem",
+        "-attime",
+        "1780185600",
+        "-crl_check",
+        "-CRLfile",
+        "after.crl.pem",
+        "signer.pem"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "CN=LTEP lab signer\nerror 23 at 0 depth lookup: certificate revoked\nerror signer.pem: verification failed\n"
+    },
+    "X05": {
+      "command": [
+        "openssl",
+        "verify",
+        "-no-CAfile",
+        "-no-CApath",
+        "-no-CAstore",
+        "-CAfile",
+        "root.pem",
+        "-attime",
+        "1775865600",
+        "-crl_check",
+        "-CRLfile",
+        "before.crl.pem",
+        "signer.pem"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "CN=LTEP lab signer\nerror 12 at 0 depth lookup: CRL has expired\nerror signer.pem: verification failed\n"
+    },
+    "X06": {
+      "command": [
+        "openssl",
+        "verify",
+        "-no-CAfile",
+        "-no-CApath",
+        "-no-CAstore",
+        "-CAfile",
+        "other-root.pem",
+        "-attime",
+        "1771545600",
+        "signer.pem"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "CN=LTEP lab signer\nerror 20 at 0 depth lookup: unable to get local issuer certificate\nerror signer.pem: verification failed\n"
+    },
+    "X07": {
+      "command": [
+        "openssl",
+        "verify",
+        "-no-CAfile",
+        "-no-CApath",
+        "-no-CAstore",
+        "-CAfile",
+        "root.pem",
+        "-attime",
+        "1780185600",
+        "-crl_check",
+        "-CRLfile",
+        "wrong-signer.crl.pem",
+        "signer.pem"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "CN=LTEP lab signer\nerror 8 at 0 depth lookup: CRL signature failure\nerror signer.pem: verification failed\n403730A8A97F0000:error:030000EA:digital envelope routines:EVP_DigestVerify:provider signature failure:../crypto/evp/m_sigver.c:779:ED25519 digest_verify:\n403730A8A97F0000:error:06880006:asn1 encoding routines:ASN1_item_verify_ctx:EVP lib:../crypto/asn1/a_verify.c:219:\n"
+    },
+    "X12": {
+      "command": [
+        "openssl",
+        "verify",
+        "-no-CAfile",
+        "-no-CApath",
+        "-no-CAstore",
+        "-CAfile",
+        "root.pem",
+        "-attime",
+        "1774569600",
+        "-crl_check",
+        "-CRLfile",
+        "before.crl.pem",
+        "signer.pem"
+      ],
+      "exit": 0,
+      "stdout": "signer.pem: OK\n",
+      "stderr": ""
+    }
+  },
+  "scope": "fixed synthetic time/authority facts; local direct-CA PKI only",
+  "files_sha256": {
+    "after.crl.pem": "b3ca3b9276799dd9ef96eaa9f6080c42a099c5573aa1465df79a6f54d733a753",
+    "before.crl.pem": "96ada0b2873ea64cfffa9338626d0b8ea860ad2d7528c7b79cbd6efad2ebeacb",
+    "message.bin": "36e66f7242172111b882cc1ca3e81e612bc872d07a313b38c9d98f61d72e7b69",
+    "other-root.pem": "eac9fd70471c47c6f35c4d46217356670897cd808c0eb5a72359b211caf3399d",
+    "root.pem": "66efd7a537c2b5beabc8d18803e53bc51913d247c08c5362a3e281d4dabecd32",
+    "signature.bin": "b39ce40787e16bfb5a21378e183039436640c52246a1dd888381c488b20545ea",
+    "signer.pem": "34fc93cc218446a0e65a5f3c7edb275f4935ef9cdce201aa16f558b9dfa9dc8e",
+    "wrong-signer.crl.pem": "8ab5ac81d7cc1851ceac9eb09dc1cf9bbc36b027bf4a75b8ad956e198ac0ebab"
+  },
+  "source_sha256": {
+    "historical_policy.py": "3f79791163cf089deaf6a39f7b880a65e3f0e90052a4c2ad0af03ef5ca0726c3",
+    "historical_expected.json": "17ffc0e319b634d6de79a6de31fe9a1fc97b9b135dc86c101dc918fc0803bb3a"
+  },
+  "python": "3.13.5",
+  "cryptography": "46.0.4",
+  "baseline": "8cf7e845c1feac5850aa84f0213b681398a55459",
+  "limitations": [
+    "H-series consumes synthetic established facts, not actual trusted time, algorithm break, key-compromise discovery, or a general historical verifier.",
+    "X-series uses actual local direct-root PKI and CRL signatures at fixed synthetic epochs; no network or full historical PKIX/OCSP reconstruction. The message signature is generated at execution time; its historical upper bounds are model inputs.",
+    "OpenSSL ACCEPTED/REJECTED are path-check results, not P1 claim verdicts."
+  ]
+}
