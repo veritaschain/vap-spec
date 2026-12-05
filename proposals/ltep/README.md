@@ -201,3 +201,15 @@ PQ-protected three-generation TSA/SCITT renewal chain. The inner signature
 policy, outer issuer signature, exact payload binding and receipt result
 are assessed separately. No authenticated time, SCITT service
 interoperability, registry adoption or independent reproduction is claimed.
+
+
+The [integrated G0–G3 experiment](../../experiments/ltep/integrated-chain.md)
+joins the earlier local TSA and PQ signature labs. A new signed
+manifest covers exact original objects and all earlier timestamp
+requests/responses, with a separate local inclusion receipt and new
+TSA response. The G-series includes freshly valid new anchor proofs
+on deliberately incomplete or incorrect renewal statements. These
+remain unacceptable for the full historical claim under the fixed
+fixture policy. The experiment does not establish external trust,
+actual cryptographic retirement, historical revocation validation,
+independent reproduction or an adopted format.

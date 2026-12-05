@@ -1,0 +1,87 @@
+{
+  "contract": "LTEP-INTEGRATED-LAB-v0",
+  "recorded_date": "2026-12-05",
+  "baseline": "f555f5b16e530a404610291d7a7cac6b54172dae",
+  "environment": {
+    "python": "3.13.5",
+    "node": "v22.16.0",
+    "openssl": "OpenSSL 3.5.5",
+    "cryptography": "46.0.4"
+  },
+  "source_sha256": {
+    "integrated_chain.py": "303e03983713a71d0895a60077cd22f6f5d1ec91dc0d98690fbe87395dc56f02",
+    "tsa_chain.py": "0084b79479444c513888d25297296a05be41c49c0522db51f1db4b48fd1d77f5",
+    "pq_scitt.py": "202b963c5ae98e1eb05d7b22b0023a3297fd5d8482812b5d8c501ef1197be4af"
+  },
+  "commands": [
+    "python integrated_chain.py generate prior out",
+    "python integrated_chain.py verify out --trust out/trust --expected-prior 6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c --attime 1796460463",
+    "(cd out && sha256sum -c SHA256SUMS)"
+  ],
+  "prior_pack_sha256": "7fa43cf557a172bd2b76821913aca527ba6d960a474e87c57e8fb97578b43db7",
+  "expected_prior": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c",
+  "evaluation_epoch": 1796460463,
+  "g0_g2_local_time_utc": "2026-12-05T08:18:49Z",
+  "g3_local_time_utc": "2026-12-05T08:47:41Z",
+  "object_count": 29,
+  "g3_imprint_sha512": "8d96e9077b7fb1e83267d8fca7ae6faa3fc9e1737029d2f639a9e2d8d668d881b597d35a05bea15352482ba7d2904687d9ca31a1ea2ddf257069ac44bf6799d4",
+  "matched": 16,
+  "counts": {
+    "VALID": 1,
+    "INVALID": 9,
+    "INDETERMINATE": 6
+  },
+  "results": {
+    "G01-full-chain": "VALID",
+    "G02-missing-original-coverage-valid-new-timestamp": "INDETERMINATE",
+    "G03-wrong-predecessor-valid-new-timestamp": "INVALID",
+    "G04-stripped-ml-valid-outer-and-tsa": "INDETERMINATE",
+    "G05-downgrade-declaration": "INVALID",
+    "G06-changed-original": "INVALID",
+    "G07-changed-intermediate-response": "INVALID",
+    "G08-missing-prior-package": "INDETERMINATE",
+    "G09-missing-receipt": "INDETERMINATE",
+    "G10-missing-new-timestamp": "INDETERMINATE",
+    "G11-swapped-receipt": "INVALID",
+    "G12-wrong-expected-prior": "INVALID",
+    "G13-mismatch-despite-missing-timestamp": "INVALID",
+    "G14-missing-ml-key": "INDETERMINATE",
+    "G15-wrong-new-tsa-root": "INVALID",
+    "G16-altered-outer": "INVALID"
+  },
+  "offline": {
+    "overall": "VALID",
+    "checks": 13,
+    "external_time": "NOT_ASSESSED"
+  },
+  "public_zip": {
+    "name": "ltep-integrated-public-sample.zip",
+    "size_bytes": 53706,
+    "sha256": "092ada55e23b34924f3cd12046db8ffa04441e51d89abfad20d94cda185b3705",
+    "committed": false,
+    "manifest_verified": true
+  },
+  "public_sha256": {
+    "g3.json": "c164e527b16bee6afb9b34844cfb1b8042242ef9f9c4a2b49677756ff1aff19b",
+    "inner.cbor": "dc29bb0ba82e25e83db851bf4f0e858d2f0752ad63a036b30c506a7687af629c",
+    "offline.json": "a65040e1cfa68e79d4bdf7e070173c57aed23887f7d6ba1bd18a36ca564fc7c7",
+    "prior.json": "7fa43cf557a172bd2b76821913aca527ba6d960a474e87c57e8fb97578b43db7",
+    "receipt.cbor": "3329c8db05598b547edef1ad4f206f4289bb5667612d6b364a5f1f5faaf717ef",
+    "report.json": "4bbedc9d2d2ed5f7b12930dd01055f6689e84080cd4e3de73a45e7fb734f409b",
+    "statement.cbor": "c6940de76c6d07d766e8ab25d76ee337867f13828948545771c48429c563e9f9",
+    "trust/a.pem": "20c2a36ad8bb9901188b40597ad8ccaf76167eb7d36b58d108bb736aa5b8d85d",
+    "trust/b.pem": "5801b5c9f08be272f1e1411f6f5e7f6138cb0d1c14665d2348e8d44065a78c5f",
+    "trust/c.pem": "2a38da0a74aeae2e0c272e4b394e94912b935b186f8c6027a24fbe3c80c31c73",
+    "trust/ed.pub.der": "ee3af91067cc3b7fb97cbfefecef6f952460f11ca8e762b79d00ee2f1a3a9e9a",
+    "trust/issuer.pub.der": "10b66ffbc051f19f2b51c36a8da8339dab465d04c54d9fa597010a30df653ec8",
+    "trust/ml.pub.der": "e4a9669d9245cfa779cd9d95d1880e3e7cc1e6bfd9b114d928292543bae125fa",
+    "trust/service.pub.der": "c3ed419aba4a5bcf6535d1bc0b5fd6da528078ba46da9ebda1fe983b569333bf",
+    "trust/slh.pub.der": "2d98ddf7f154c0af02bb08dc93e2d53ee7124a7cd01969f9f7a5e36bf06b8ed0"
+  },
+  "limits": [
+    "Local TSA and SCITT fixtures, no independent time or trust",
+    "Classical TSA signature, no real retirement or historical PKI reconstruction",
+    "Fixed scope, first-party reuse of earlier verifier, not independent reproduction",
+    "No normative adoption or production security claim"
+  ]
+}

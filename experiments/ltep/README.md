@@ -168,3 +168,17 @@ recheck invocations are distinct from the E/T-series and L-series design
 cases. The fixed three-leaf lab entry rule and caller-selected trust do not
 implement a remote SCITT service, authenticated historical time, full
 registration policy, real key retirement or an adopted VAP contract.
+
+
+## 7. Follow-up: integrated G0–G3 archival renewal
+
+[Integrated chain experiment](integrated-chain.md) adds an actual
+post-quantum-signature renewal over the retained original three-generation
+TSA package. It binds 29 exact-byte objects, including all earlier DER
+requests/responses and original event preimages, a local trust inventory
+and the G2 predecessor. A nested ML-DSA COSE_Sign1 and local inclusion
+receipt are bound with the complete inner envelope into a new SHA-512
+RFC 3161 imprint. Sixteen G-series assertions and an offline public-only
+recheck exercise the integrated fixture. The E/T/P-series remain
+separate. This is a bounded lab, not an independent TSA/SCITT service,
+an actual algorithm-retirement test or a normative LTEP wire contract.
