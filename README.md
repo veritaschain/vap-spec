@@ -277,6 +277,24 @@ adoption or endorsement of VAP.
 [paper-api-01]: https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-01.txt
 [paper-api-record]: maintenance/2026-11-29/paper-api-reporting-semantics.md
 
+### Publication update — 5 December 2026
+
+[VAP Framework -04](https://datatracker.ietf.org/doc/html/draft-kamimura-vap-framework-04)
+has been published (Datatracker record time 12:03:25 UTC). It adds an
+informative Section 4.3.2 on preserving historical claims across changes in
+keys, algorithms and trust, drawing on the renewal distinction in RFC 4998;
+notes in Section 5.1 what a Receipt and the VCP AnchorRecord signature do and
+do not cover; updates its VCP reference to revision -07; and replaces two
+mentions of MiFID II RTS 25. No framework requirement is added or changed; it
+remains an individual Internet-Draft. Section 4.3.2 uses "Long-Term Evidence
+Preservation (LTEP)" as the working name of an unadopted VSO research
+proposal and specifies no encoding, algorithm suite or registration.
+
+The [dated publication record](maintenance/2026-12-05/ietf-vap-framework-04-publication-record.md)
+lists the archive digests, which of the 21 November review inputs the revision
+takes up and which it leaves open, and the related question sent to the SCITT
+mailing list.
+
 ### Publication update — 15 November 2026
 
 [VAP Framework -03](https://datatracker.ietf.org/doc/html/draft-kamimura-vap-framework-03)
@@ -296,13 +314,14 @@ verifier challenge.
 
 ### Recorded status
 
-The IETF row below lists the revisions current on 24 November 2026. A check of
-the IETF Datatracker on 4 December 2026 found the same five revisions. This row
+The IETF row below lists the revisions current on 5 December 2026, checked
+against the IETF Datatracker at about 12:30 UTC that day: the VAP draft moved
+to -04 and the other four revisions are unchanged since 24 November. This row
 replaces the 25 October 2026 snapshot that this section previously retained.
 
 | Body | Document | Status |
 |------|----------|--------|
-| IETF | [`draft-kamimura-vap-framework-03`](https://datatracker.ietf.org/doc/draft-kamimura-vap-framework/), [`draft-kamimura-scitt-vcp-07`](https://datatracker.ietf.org/doc/draft-kamimura-scitt-vcp/), [`draft-kamimura-rats-behavioral-evidence-03`](https://datatracker.ietf.org/doc/draft-kamimura-rats-behavioral-evidence/), [`draft-kamimura-scitt-refusal-events-04`](https://datatracker.ietf.org/doc/draft-kamimura-scitt-refusal-events/), [`draft-vso-cpp-core-04`](https://datatracker.ietf.org/doc/draft-vso-cpp-core/) (revisions current on 24 November 2026; `-03` of the VAP draft posted 15 November 2026; `-07` of the SCITT/VCP profile posted 24 November 2026, 02:34 UTC, correcting its SCRAPI description and examples and stating that the profile relies on Receipts for inclusion only, with no VCP requirement changed; `-03` of the RATS behavioral-evidence draft posted 21 November 2026, 04:12 UTC, an informational update that pins its VCP reference to the v1.2.0 tag and changes neither its scope nor its conclusions) | Individual Internet-Drafts, active. Not adopted by any IETF Working Group; no standing in the IETF standards process |
+| IETF | [`draft-kamimura-vap-framework-04`](https://datatracker.ietf.org/doc/draft-kamimura-vap-framework/), [`draft-kamimura-scitt-vcp-07`](https://datatracker.ietf.org/doc/draft-kamimura-scitt-vcp/), [`draft-kamimura-rats-behavioral-evidence-03`](https://datatracker.ietf.org/doc/draft-kamimura-rats-behavioral-evidence/), [`draft-kamimura-scitt-refusal-events-04`](https://datatracker.ietf.org/doc/draft-kamimura-scitt-refusal-events/), [`draft-vso-cpp-core-04`](https://datatracker.ietf.org/doc/draft-vso-cpp-core/) (revisions current on 5 December 2026; `-04` of the VAP draft posted 5 December 2026, 12:03 UTC, adding an informative discussion of preserving historical claims across key, algorithm and trust changes, with no framework requirement changed; `-07` of the SCITT/VCP profile posted 24 November 2026, 02:34 UTC, correcting its SCRAPI description and examples and stating that the profile relies on Receipts for inclusion only, with no VCP requirement changed; `-03` of the RATS behavioral-evidence draft posted 21 November 2026, 04:12 UTC, an informational update that pins its VCP reference to the v1.2.0 tag and changes neither its scope nor its conclusions) | Individual Internet-Drafts, active. Not adopted by any IETF Working Group; no standing in the IETF standards process |
 | ITU-T SG17 | VSO-LS-SG17-001 | Returned by the TSB; the three criteria (well-defined standardization problem, demonstrated interoperability requirement, implementation experience) are not yet met |
 | ISO/IEC JTC 1/SC 42 | Pre-registered gap-assessment protocol VSO-GAP-SC42-001 | No liaison, submission, or contribution |
 | ISO/TC 68 | (Financial Services) | Planned. No submission |
