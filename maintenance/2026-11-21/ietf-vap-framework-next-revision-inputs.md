@@ -90,6 +90,21 @@ identical to the mirror copy and to the copy stored in `vcp-spec`),
 [RFC 3161](https://www.rfc-editor.org/rfc/rfc3161),
 [RFC 9942](https://www.rfc-editor.org/rfc/rfc9942).
 
+Further inputs, 5 December 2026: LTEP is the working name for the
+unadopted R7 Shared Assurance Core candidate, not a new wire protocol.
+For §§4.3/4.3.1 consider [NIST IR 8547 Final, Tables 2–3](https://doi.org/10.6028/NIST.IR.8547)
+as informative transition context and the [NCSC statement](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
+of 1 December 2026 as a limit on claims of current lattice insecurity.
+[SLH-DSA JOSE/COSE -11](https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/11/)
+is work in progress for two category-1 variants; do not imply final COSE
+registrations. For §§5.1.4/8.1 distinguish PoW and PoS
+([Ethereum Merge](https://ethereum.org/roadmap/merge/),
+[consensus specifications](https://ethereum.github.io/consensus-specs/specs/phase0/beacon-chain/)).
+For §8.3.1 distinguish renewal of retained ciphertext from recovery of
+plaintext, key-destruction proof and deletion of the committed object.
+The proposed coordinated byte-contract design and precise verdict rules
+remain in VSO review, not this Internet-Draft.
+
 ## Not covered
 
 Except for the sections explicitly listed above, this note does not review
