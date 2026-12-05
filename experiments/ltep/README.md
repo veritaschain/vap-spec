@@ -182,3 +182,19 @@ RFC 3161 imprint. Sixteen G-series assertions and an offline public-only
 recheck exercise the integrated fixture. The E/T/P-series remain
 separate. This is a bounded lab, not an independent TSA/SCITT service,
 an actual algorithm-retirement test or a normative LTEP wire contract.
+
+
+## 8. Follow-up: historical policy and certificate/CRL evaluation
+
+[Historical policy experiment](historical-policy.md) separates actual
+local X.509/CRL path-check observations from a bounded model of historical
+policy applicability and timely protection. It adds 28 H-series model
+cases and 12 X-series observations/assertions (40 total), with an explicit
+expected-results file. An earlier CRL can pass at an evaluation epoch
+that a later authenticated CRL identifies as after the invalidity date.
+The model does not equate successful signature mathematics or a
+contemporaneous path check with enduring historical attribution. It
+requires independently established existence bounds, authority, scope
+and continuity as explicit synthetic inputs. No real key compromise,
+independent timestamp, full historical PKIX validation, normative rule,
+or change to the existing G0–G3 verifier is claimed.

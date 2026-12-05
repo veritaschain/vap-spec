@@ -102,3 +102,36 @@ jobs:
           path: ${{ runner.temp }}/ltep-pq-results/
           if-no-files-found: error
           retention-days: 30
+
+  historical-policy-lab:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install cryptography==46.0.4
+      - name: Run historical policy and local X.509/CRL cases
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/ltep-historical-results"
+          mkdir -p "$dir"
+          python experiments/ltep/historical_policy.py "$dir/public" > "$dir/stdout.json"
+          python -c 'import json,sys,pathlib,hashlib; p=pathlib.Path(sys.argv[1]); r=json.loads((p/"public/report.json").read_text()); assert r["matched"]==40 and len(r["results"])==40; assert all(hashlib.sha256((p/"public"/n).read_bytes()).hexdigest()==h for n,h in r["files_sha256"].items())' "$dir"
+          cp experiments/ltep/historical_expected.json "$dir/"
+          sha256sum experiments/ltep/historical_policy.py experiments/ltep/historical_expected.json > "$dir/source-sha256.txt"
+          git rev-parse HEAD > "$dir/environment.txt"
+          python --version >> "$dir/environment.txt"
+          openssl version >> "$dir/environment.txt"
+          python -m pip freeze >> "$dir/environment.txt"
+          (cd "$dir" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-historical-public-results
+          path: ${{ runner.temp }}/ltep-historical-results/
+          if-no-files-found: error
+          retention-days: 30

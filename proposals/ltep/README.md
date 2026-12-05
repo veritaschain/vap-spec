@@ -213,3 +213,15 @@ remain unacceptable for the full historical claim under the fixed
 fixture policy. The experiment does not establish external trust,
 actual cryptographic retirement, historical revocation validation,
 independent reproduction or an adopted format.
+
+
+The [historical-policy experiment](../../experiments/ltep/historical-policy.md)
+adds a separate H/X-series lab for cutover intervals, earliest known or
+suspected loss bounds, renewal timing, missing authority, and actual
+local certificate expiry/CRL verification. It distinguishes a CRL's
+revocation processing date from its invalidity date (RFC 5280 §5.3.2).
+The model takes trusted time/authority/coverage facts as fixture inputs;
+it does not establish those facts from arbitrary historical evidence.
+OpenSSL path acceptance/rejection is recorded separately from P1-style
+claim outcomes. No new normative policy, historical PKI adapter or
+change to the earlier integrated chain is made.
