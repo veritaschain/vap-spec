@@ -725,6 +725,7 @@ No formal registration, review opening, normative change, or decision.
 | 2026-12-05 JST (LTEP review follow-up) | Record working name, primary-source transition context, ciphertext-renewal semantics and proposed coordinated P12/R1/R3/R5/R7 byte-contract design | None; design inputs only, no adoption or identifier assignment |
 | 2026-12-05 JST (P13) | Add row P13 (candidate wording for one coordinated AnchorRecord statement: signed statement, signature set, external commitment, linkage, leaf coverage and an outline of renewal statements) and a pointer from the proposed design order in section 7 | None; candidate wording only, no code run, no vectors, no scope assignment, review opening, vote or adoption |
 | 2026-12-05 JST (P13 0.2 / LTEP) | Refine P13 candidate wording in response to PR #98 and add the R7 lifecycle design note | None; no formal ID, format, algorithm, verdict rule or review opening; no code/vectors or adoption |
+| 2026-12-05 JST (P13 source notes) | Add informative source notes to P13 revision 0.2 (RFC 9955 classification of the signature set, the RFC 9964 context rule, proof of existence for signatures made after batch close, the role of a renewer's key) and open points 14 and 15 | None; no candidate requirement, algorithm, identifier or date is changed |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,

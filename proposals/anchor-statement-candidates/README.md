@@ -17,7 +17,11 @@ on 5 December 2026 and integrated in PR #98. Revision 0.2 is a first-party, AI-a
 response to [the PR #98 review findings](https://github.com/veritaschain/vap-spec/pull/98#issuecomment-7434430141),
 based on main at `22fa03a2b3a8ac99ac2f2b305ecd1b7faebc7551`. Revision 0.1 remains available at
 [its original merge](https://github.com/veritaschain/vap-spec/blob/22fa03a2b3a8ac99ac2f2b305ecd1b7faebc7551/proposals/anchor-statement-candidates/README.md).
-No independent review, cryptographic test, interoperability run or test vectors are claimed.
+No independent review, interoperability run or test vectors are claimed for this text. Bounded local
+experiments added in the same change are recorded separately under
+[`experiments/ltep/`](../../experiments/ltep/README.md); they are not vectors for this draft.
+A source review of 5 December 2026 (evening, JST) added the informative notes marked "Source note"
+below, open points 14 and 15, and the corresponding sources. It changes no candidate requirement.
 The repository's dated implementation and accepted-Evidence-Pack disclosure is unchanged.
 
 ## 1 Purpose and scope
@@ -145,6 +149,25 @@ composite signature) remain open. No mapping, algorithm or wire format is select
 
 This would replace the authoritative-classical-signature rule of §6.2.2 only if adopted.
 
+**Source note: where this construction sits under RFC 9955.** RFC 9955 (Hybrid Signature Spectrums,
+Informational, July 2026) distinguishes Weak Non-Separability, where removing a component signature
+leaves evidence that a careful verifier or a later audit can find, from Strong Non-Separability, where
+a separated component signature fails verification outright (sections 1.3.3 and 1.3.4). The
+construction of this section is of the first kind. The declaration inside the protected statement is
+the evidence, and it protects only where the verifier applies an independently trusted policy; a
+verifier that checks one component signature and ignores the declaration gains nothing from it. The
+commitment of section 5 adds evidence of the complete set at anchor time. A composite algorithm would
+be of the second kind. As of 5 December 2026 the JOSE/COSE composite work is
+`draft-ietf-jose-pq-composite-sigs-07`: its COSE values are requested and not assigned, its
+registrations are marked "Recommended: No", and every combination pairs ML-DSA with ECDSA or EdDSA,
+so it offers no lattice-plus-hash-based pair. This is a trade-off for review, not a selection.
+
+**Source note: ML-DSA context.** RFC 9964 specifies pure ML-DSA (FIPS 204, Algorithm 2) and requires the
+`ctx` parameter to be the empty string (section 5). It does not specify HashML-DSA (section 7.2). A profile that
+wants its ML-DSA signatures to verify under the RFC 9964 algorithms cannot carry domain separation in
+the FIPS 204 context string. The separation has to be in the signed bytes, and it has to be present in
+the input of every component signature so that one component cannot be reused in another setting.
+
 ## 5 The external commitment
 
 **Candidate text.**
@@ -223,6 +246,16 @@ an event's hash, its signatures and its leaf.
 **Why.** If the leaf covers only the event's hash, the event's signature is not fixed at the time of the
 anchor. A signature attached or replaced later would be indistinguishable from the original.
 
+**Source note: signatures made after the batch closes.** ETSI EN 319 102-1 V1.4.1 requires the
+time-stamp of a "Signature with Time" to cover the signature value (clause 4.3.3.4) and lets a verifier
+create that time-stamp on first receipt where the signer supplied none (clause 4.3.3.1, note 3). The
+same reasoning applies here. A signature attached after the batch closes has no proof of existence
+until a separate commitment that covers the signature value is itself anchored, and from then only as
+of that later time. A key digest or signer identifier in the leaf shows which key was expected to
+sign; it does not show that the key signed. Until a commitment over the signature value is anchored,
+attribution of that event at a given time is `INDETERMINATE`, not `INVALID`. Whether such a commitment
+is a renewal statement of section 8 or a separate statement type is open point 6.
+
 ## 8 Renewal statements (LTEP outline)
 
 RFC 4998 §§1.2, 5.2 and 5.3 distinguish timestamp renewal from hash-tree renewal.
@@ -274,6 +307,18 @@ See the [LTEP lifecycle design](../ltep/README.md).
 Failover alone is not renewal. See §5 for target authorization. Triggers, deadlines, exact
 manifest, byte layout, graph rules, authority and algorithms remain for review.
 
+**Source note: who renews, and what the renewer's key is for.** Two existing bodies of practice have a
+party other than the signer renew evidence, and both keep the trust inputs outside that party.
+RFC 4810 section 4.4.2 says that trust anchors and algorithm security policies should come from other
+services, because an archive trusted to supply trust anchors could forge an evidence record that
+verifies under them. ETSI TS 119 511 V1.2.1 places the duty to augment preservation evidence on the
+preservation service (OVR-7.14-02, OVR-7.15-03), has the evidence policy state which trust anchors are
+used for validation (OVR-6.5-06), and describes a service that continues the preservation of an
+evidence record created by a different service (clause 4.2). Read against the candidate text above:
+the renewer's signature records who performed the renewal; it is not a trust input for the renewed
+content, and the verifier takes trust anchors and algorithm policy from outside the pack being
+verified. Neither document is adopted here, and no conformance to either is claimed.
+
 ## 9 Reporting
 
 **Candidate text.**
@@ -286,6 +331,11 @@ manifest, byte layout, graph rules, authority and algorithms remain for review.
 > time bound/order, policy and dependency; where relevant also report renewal continuity,
 > plaintext availability (an observation, not a new verdict), and key-destruction evidence.
 > Aggregate only required checks of the stated claim under P1, not optional dimensions.
+
+**Source note: vocabulary.** ETSI EN 319 102-1 V1.4.1 defines "proof of existence" (clause 3.1) and has
+a past-signature validation building block (clause 5.6.2.4). P1 already takes its three values from
+that standard. Whether the reports of this section should use its sub-indications as reason codes is
+open point 11; the sub-indication table was not re-read for this note.
 
 ## 10 Open points
 
@@ -305,6 +355,13 @@ manifest, byte layout, graph rules, authority and algorithms remain for review.
 11. Reconcile P1/F9 reporting dimensions and independently evidenced equivalent historical paths.
 12. Resolve protected target policy, authorized fallback and transition proof representation.
 13. Select coordinated framework/profile review order with VCP-CP-2026-004 before fixing bytes.
+14. The signer identifier in the leaf input (section 7, item c) is retained for as long as the leaf
+    input is retained, and hash-tree renewal needs the leaf input. Where the identifier names a natural
+    person, this meets §6.3 and retention limits. A key digest or a pseudonymous identifier in the leaf
+    is an option; it moves the question to where the mapping to a person is kept.
+15. A producer that does not renew can later dispute its own records. Holder renewal (section 8)
+    answers this only if a holder has the bytes in time. Whether a profile should recommend that a
+    party receiving an Evidence Pack obtain its own anchor over what it received is undecided.
 
 ## 11 Proposed review evidence (not executed)
 
@@ -349,7 +406,11 @@ Vectors are not supplied. As in P12, they should be written by more than one par
    or separately.
 4. The construction for several signatures (open point 1), before any profile fixes bytes.
 5. Order relative to VCP-CP-2026-004, so that the framework text is not written to fit a profile decision
-   after the fact, and the reverse.
+   after the fact, and the reverse. One option, recorded as a recommendation only: review this
+   abstract text and the VCP byte contract in the same cycle; fix bytes in the profile first, because
+   only the profile has a change procedure under review; make agreement of independently written
+   implementations on shared vectors a condition of accepting those bytes; and turn the framework text
+   into requirements after that.
 6. Vectors, written by more than one party, after the text is fixed.
 
 Any normative change follows VAP v1.2 §10.3.
@@ -360,6 +421,12 @@ Any normative change follows VAP v1.2 §10.3.
 - RFC 3161 (Time-Stamp Protocol): <https://www.rfc-editor.org/rfc/rfc3161>
 - RFC 9052 (COSE structures and signing inputs), §4: <https://www.rfc-editor.org/rfc/rfc9052>
 - RFC 9943 (SCITT Signed Statements), §§6–6.3: <https://www.rfc-editor.org/rfc/rfc9943>
+- RFC 9955 (Hybrid Signature Spectrums), sections 1.3.3 and 1.3.4: <https://www.rfc-editor.org/rfc/rfc9955>
+- RFC 9964 (ML-DSA for JOSE and COSE), sections 5 and 7.2: <https://www.rfc-editor.org/rfc/rfc9964>
+- RFC 4810 (Long-Term Archive Service Requirements), section 4.4.2: <https://www.rfc-editor.org/rfc/rfc4810>
+- `draft-ietf-jose-pq-composite-sigs-07` (23 November 2026, work in progress): <https://www.ietf.org/archive/id/draft-ietf-jose-pq-composite-sigs-07.txt>
+- ETSI EN 319 102-1 V1.4.1 (2024-06), clauses 3.1, 4.3.3.1, 4.3.3.4 and 5.6.2.4 (the last from the table of contents only): <https://www.etsi.org/deliver/etsi_en/319100_319199/31910201/01.04.01_60/en_31910201v010401p.pdf>
+- ETSI TS 119 511 V1.2.1 (2025-10), clause 4.2 and OVR-6.5-06, OVR-7.14-02, OVR-7.15-03: <https://www.etsi.org/deliver/etsi_ts/119500_119599/119511/01.02.01_60/ts_119511v010201p.pdf>
 - P12 and P1 drafts in this repository; register sections 7 and 8 at the baseline commit
 - VCP-CP-2026-004 draft, section 4: <https://github.com/veritaschain/vcp-spec/blob/083f90c32d4b6575f3c7e1f4f9651f90d2c5916d/proposals/integrity-2026-10-24/normative-change-draft.md>
 - `draft-kamimura-scitt-vcp-07`, section 9: <https://www.ietf.org/archive/id/draft-kamimura-scitt-vcp-07.txt>
@@ -380,4 +447,11 @@ Any normative change follows VAP v1.2 §10.3.
 | 暗号学的シュレッディング | 暗号文の存在・完全性、平文の利用可能性、鍵破棄証跡を分ける。元イベントを書き換えない |
 
 [詳細設計案](../ltep/README.md)を参照。P1、P2、P12、R1–R8、VCP-CP-2026-004の依存関係と既存変更管理は維持。
-コード・ベクタ・独立検証は未実施。規範的本文、CHANGE-001、プロファイル、署名済み証拠は不変です。
+この文案に対するベクタと独立検証はありません。同じ変更で追加された限定的なローカル実験は `experiments/ltep/` に別途記録しています。
+規範的本文、CHANGE-001、プロファイル、署名済み証拠は不変です。
+
+**12 月 5 日夜の出典確認で足した注記（要件の変更なし）：** この署名の組は RFC 9955 の Weak Non-Separability に当たり、
+検証器が独立に信頼するポリシーを適用する場合にだけ剥ぎ取りを検出できます。RFC 9964 は ML-DSA の `ctx` を空文字列に固定している
+ので、領域分離は署名対象バイト列の中に置く必要があります。バッチ後の署名は、署名値を覆う別のコミットメントがアンカーされるまで
+帰属を `INDETERMINATE` とします（ETSI EN 319 102-1 の考え方）。更新者の署名は更新行為の記録であり、内容の信頼の根拠にはしません
+（RFC 4810 §4.4.2、ETSI TS 119 511）。未決事項に、リーフ内の署名者識別子と個人データ、受領者による自前のアンカーを追加しました。
