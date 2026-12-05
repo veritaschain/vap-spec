@@ -546,7 +546,10 @@ or deployment failure is asserted.
   existence of the presented bytes, not a new assertion by the original
   actor. Establish trusted time/checkpoints and assess which anchor class
   supports each claimed property; an inclusion Receipt alone is not an
-  authenticated time or consistency proof.
+  authenticated time or consistency proof. Within the "public blockchain"
+  class of §4.1.4, treat proof-of-work and proof-of-stake chains
+  separately: finality on a proof-of-stake chain is reached by validator
+  votes, which are signatures.
 - **Policy and verifier:** distinguish cessation of new use from historical
   verification and the time at which a property can no longer be established.
   Define trusted policy versions, triggers, renewal deadlines and the
@@ -562,14 +565,29 @@ or deployment failure is asserted.
   forged/backdated original after compromise; old-root-only rehash under
   hash deterioration; changed original or prior proof; missing policy or
   historical trust input; third-party renewal of a partial or lawfully
-  erased pack; wrong renewal predecessor/scope; surviving independent
+  erased pack; hash-tree renewal over a batch that contains crypto-shredded
+  events (§6.3), where the retained bytes are the ciphertext form and the
+  renewal shows continued existence of those bytes, not readability of the
+  content; wrong renewal predecessor/scope; surviving independent
   checkpoint versus an untrusted or unavailable one. Report existence,
-  content binding, attribution and completeness separately.
+  content binding, attribution and completeness separately. No new verdict
+  name is implied by these cases.
 
 #### R8. Algorithm registry and hybrid transition policy
 
 - **Existing text to inspect:** §4.1.5, §6.1.1–§6.2.2, §7.1, §7.5;
-  P12 §2 open point 4; R3 and R5; §3's separate P-256 / ES256 question.
+  P12 §2 open point 4; R3 and R5; §3's separate P-256 / ES256 question;
+  the `SignAlgo` / `PQCSignAlgo` enums of DAP Draft 4 and SMP Draft 2 and
+  VCP v1.2 §1.5.1, which carry `DILITHIUM2` and `FALCON512`.
+- **Current registry entries:** §4.1.5 and §6.1.2 list "ML-DSA (FIPS 204)
+  (formerly DILITHIUM2)" and "FN-DSA (FIPS 206, draft) (formerly
+  FALCON-512)". Neither names a parameter set. FIPS 204 distinguishes
+  ML-DSA from HashML-DSA and takes a context string; neither is specified
+  here, and RFC 9964 does not support HashML-DSA. Both entries are
+  lattice-based. NIST IR 8547 (final, 27 October 2026) lists ML-DSA,
+  SLH-DSA and the SP 800-208 schemes in Table 3, and not FN-DSA. Decide how
+  existing `DILITHIUM2` / `FALCON512` values are reported; signed data is
+  not rewritten.
 - **Preparation required:** consider a single separately reviewed registry
   proposal covering P-256/ES256 (classical interoperability, not PQC),
   SLH-DSA (FIPS 205, a distinct signature family, initially consider
@@ -581,7 +599,12 @@ or deployment failure is asserted.
   and preimage resistance and specify the threat model (including a
   producer choosing candidate records). Output width alone is not an
   assurance level. The current SHA-256 choice is not declared insecure.
-- **R5 follow-up:** evaluate a trusted, versioned policy with effective
+- **R5 follow-up:** §6.2.2 makes the classical signature authoritative
+  "until profiles declare otherwise", and no profile defines such a
+  declaration. NIST IR 8547, Table 2, deprecates EdDSA after 2030 and
+  disallows it after 2035 under NIST standards and guidelines. Phase 3 of
+  §6.2.2 names one lattice-based algorithm and a hash of unchanged output
+  length. Evaluate a trusted, versioned policy with effective
   dates and explicit required signature sets by role and evidence state.
   Bind suite, signer/key identity and exact protected statement; decide
   the common signed message and any algorithm-specific encoding. Do not
@@ -602,7 +625,11 @@ or deployment failure is asserted.
 **Sources:** [RFC 4998](https://www.rfc-editor.org/rfc/rfc4998) §§1.2, 5;
 [RFC 3161](https://www.rfc-editor.org/rfc/rfc3161) §1;
 [RFC 9942](https://www.rfc-editor.org/rfc/rfc9942) §§5, 7;
-[FIPS 205](https://csrc.nist.gov/pubs/fips/205/final).
+[FIPS 205](https://csrc.nist.gov/pubs/fips/205/final);
+[FIPS 204](https://csrc.nist.gov/pubs/fips/204/final);
+[RFC 9964](https://www.rfc-editor.org/rfc/rfc9964) §7.2;
+[NIST IR 8547](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf), Tables 2 and 3;
+[ethereum.org, Gasper](https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/).
 See also the [IETF next-revision input note](../maintenance/2026-11-21/ietf-vap-framework-next-revision-inputs.md).
 No formal registration, review opening, normative change, or decision.
 

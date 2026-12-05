@@ -56,8 +56,12 @@ reviewed.
 ## 3. Long-lived evidence and algorithm deterioration (added 5 December 2026 JST)
 
 The published -03 text, §§4.3, 4.3.1, 5.1.4, 5.4, 8.1 and 11.2, was
-reviewed from an Internet-Draft mirror; the Datatracker/official archive
-was not retrieved directly in this review. Its architecture supports
+reviewed from an Internet-Draft mirror. A follow-up check on 5 December
+2026 retrieved the [official archive text][vap03txt] and found it
+byte-identical to the mirror copy (SHA-256
+`4b9327d5cf9b50bb7998defc45e8c8faae811700dd308b03c63d884923f95b5f`); the
+Datatracker listed -03 as the current revision, and no -04 was in the
+archive. Its architecture supports
 changing algorithms for future records and independent anchoring, but
 does not describe renewal of evidence already retained. In §4.3.1 SLH-DSA
 is already named alongside ML-DSA and ML-KEM; no new algorithm or COSE
@@ -78,8 +82,10 @@ The corresponding VSO questions are in the
 (R7/R8, with R1–R5/P1/P12 dependencies). Resolve exact coverage, trust and
 historical-policy questions before claiming renewal assurance. Neither
 the posted Internet-Drafts nor VSO normative documents are changed.
-Sources: [VAP -03 mirror](https://ftp.registro.br/internet-drafts/draft-kamimura-vap-framework-03.txt),
-[SCITT/VCP -07 mirror](https://ftp.registro.br/internet-drafts/draft-kamimura-scitt-vcp-07.txt),
+Sources: [VAP -03, official archive][vap03txt],
+[SCITT/VCP -07, official archive](https://www.ietf.org/archive/id/draft-kamimura-scitt-vcp-07.txt)
+(SHA-256 `9c96f008cfef43173947ade282277642fee974c8492e6a70e37cb600a7c600df`,
+identical to the mirror copy and to the copy stored in `vcp-spec`),
 [RFC 4998](https://www.rfc-editor.org/rfc/rfc4998),
 [RFC 3161](https://www.rfc-editor.org/rfc/rfc3161),
 [RFC 9942](https://www.rfc-editor.org/rfc/rfc9942).
