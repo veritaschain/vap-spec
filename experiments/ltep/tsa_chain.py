@@ -238,16 +238,22 @@ def generate(out, lab):
         for i in (1,2):
             o=objects(sample,ORIGINALS,stages,trust)
             stages.append(issue(dirs[ISSUERS[i]],signed(statement(i,o,scope(i),UN(stages[-1]['data']))),ALGS[i]))
+        allobj=objects(sample,ORIGINALS,stages[:2],trust); g1obj=objects(sample,ORIGINALS,stages[:1],trust); prev=UN(stages[1]['data']); g2=UN(stages[2]['data'])
+        newq=issue(dirs['a'],base,'sha256')
+        partids=[k for k in scope(2) if not k.startswith('original/')]
+        part=issue(dirs['b'],signed(statement(2,allobj,partids,prev)),'sha512')
+        wrong=statement(2,allobj,scope(2),prev); wrong['previous']='00'*32
+        bad=issue(dirs['b'],signed(wrong),'sha512')
+        # Capture a single evaluation epoch only after issuing every test token.
+        # Otherwise a valid negative-control token may cross a one-second boundary.
         epoch=int(datetime.now(timezone.utc).timestamp())
         def tsa(i,s=None,**kw):
             return check_tsa(stages[i] if s is None else s,ALGS[i],trust/f'{ISSUERS[i]}.pem',epoch,**kw)
-        allobj=objects(sample,ORIGINALS,stages[:2],trust); g1obj=objects(sample,ORIGINALS,stages[:1],trust); prev=UN(stages[1]['data']); g2=UN(stages[2]['data'])
         results={}
         results['T01-initial-tsa']=tsa(0)
         results['T02-proof-renewal']=combine(tsa(1),bind(1,UN(stages[1]['data']),g1obj,base))
         results['T03-hash-tree-renewal']=combine(tsa(2),bind(2,g2,allobj,prev))
         results['T04-wrong-imprint']=tsa(0,data=base+b'changed')
-        newq=issue(dirs['a'],base,'sha256')
         results['T05-other-nonce']=tsa(0,query=UN(newq['query']))
         results['T06-wrong-root']=check_tsa(stages[0],'sha256',trust/'b.pem',epoch)
         results['T07-altered-prior-response']=bind(1,UN(stages[1]['data']),dict(g1obj,**{'g0/response':UN(newq['response'])}),base)
@@ -255,11 +261,7 @@ def generate(out, lab):
         altered=dict(allobj,**{'original/2':b'different opaque bytes'})
         results['T09-altered-original']=bind(2,g2,altered,prev)
         results['T10-missing-original']=bind(2,g2,{k:v for k,v in allobj.items() if k!='original/2'},prev)
-        partids=[k for k in scope(2) if not k.startswith('original/')]
-        part=issue(dirs['b'],signed(statement(2,allobj,partids,prev)),'sha512')
         results['T11-digest-only-new-token']=combine(tsa(2,part),bind(2,UN(part['data']),allobj,prev))
-        wrong=statement(2,allobj,scope(2),prev); wrong['previous']='00'*32
-        bad=issue(dirs['b'],signed(wrong),'sha512')
         results['T12-signed-wrong-predecessor']=combine(tsa(2,bad),bind(2,UN(bad['data']),allobj,prev))
         results['T13-malformed-der']=tsa(0,dict(stages[0],response=B64(b'not DER')))
         results['T14-substituted-response']=tsa(2,dict(stages[2],response=stages[1]['response']))
