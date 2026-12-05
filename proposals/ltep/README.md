@@ -191,3 +191,13 @@ timestamp signatures, imprints, nonces and pinned laboratory roots, rather
 than the earlier mock receipt. Its results do not establish a commercial
 TSA, independent time, real algorithm retirement, full historical PKI
 validation or completion of L01–L18. No new normative format is selected.
+
+
+The [PQ/SCITT experiment](../../experiments/ltep/pq-scitt.md) additionally
+exercises real Ed25519/ML-DSA-65/SLH-DSA-SHA2-192s signatures and a nested
+COSE_Sign1 mapping with a local detached-root inclusion receipt. It binds
+the earlier synthetic batch commitment as a reference, not a completed
+PQ-protected three-generation TSA/SCITT renewal chain. The inner signature
+policy, outer issuer signature, exact payload binding and receipt result
+are assessed separately. No authenticated time, SCITT service
+interoperability, registry adoption or independent reproduction is claimed.

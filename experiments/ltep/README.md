@@ -156,3 +156,15 @@ renewal, and verifies the original sample and renewed material after
 removing the temporary TSA signing-key files. It is not independent
 timestamping, ERS conformance or a selected VAP byte contract. The
 E01–E22 results above are unchanged.
+
+
+## 6. Follow-up: actual PQ signatures and local COSE/SCITT receipt shape
+
+The [PQ/SCITT experiment](pq-scitt.md) implements the P13 nested-envelope
+candidate using actual Ed25519, ML-DSA-65 and SLH-DSA-SHA2-192s signatures,
+an outer ML-DSA-65 COSE_Sign1 and a separate locally signed detached-root
+inclusion receipt. Its 32 P-series assertions and three public-only
+recheck invocations are distinct from the E/T-series and L-series design
+cases. The fixed three-leaf lab entry rule and caller-selected trust do not
+implement a remote SCITT service, authenticated historical time, full
+registration policy, real key retirement or an adopted VAP contract.

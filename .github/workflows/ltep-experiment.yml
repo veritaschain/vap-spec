@@ -49,3 +49,50 @@ jobs:
           path: ${{ runner.temp }}/ltep-results/
           if-no-files-found: error
           retention-days: 30
+
+  pq-scitt-lab:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Run fixed PQ and local COSE inclusion checks
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/ltep-pq-results"
+          mkdir -p "$dir/trust"
+          openssl version > "$dir/environment.txt"
+          openssl list -signature-algorithms > "$dir/algorithms.txt"
+          node experiments/ltep/run.mjs > "$dir/node-sample.json"
+          python experiments/ltep/pq_scitt.py --sample "$dir/node-sample.json" --out "$dir/pack" > "$dir/run.stdout.json"
+          cp "$dir"/pack/*.pub.der "$dir/trust/"
+          prior=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["batch_commitment"])' "$dir/node-sample.json")
+          python experiments/ltep/pq_scitt_recheck.py "$dir/pack" --trust "$dir/trust" --expected-prior "$prior" > "$dir/offline.json"
+          mkdir "$dir/trust-missing"
+          cp "$dir"/trust/*.pub.der "$dir/trust-missing/"
+          rm "$dir/trust-missing/ml.pub.der"
+          rc=0
+          python experiments/ltep/pq_scitt_recheck.py "$dir/pack" --trust "$dir/trust-missing" --expected-prior "$prior" > "$dir/missing-key.json" || rc=$?
+          test "$rc" = 1
+          rc=0
+          python experiments/ltep/pq_scitt_recheck.py "$dir/pack" --trust "$dir/trust" --expected-prior "$(printf '%064d' 0)" > "$dir/wrong-prior.json" || rc=$?
+          test "$rc" = 1
+          python -c 'import json,sys,pathlib; p=pathlib.Path(sys.argv[1]); assert [json.load(open(p/n))["overall"] for n in ["offline.json","missing-key.json","wrong-prior.json"]]==["VALID","INDETERMINATE","INVALID"]' "$dir"
+          git rev-parse HEAD >> "$dir/environment.txt"
+          python --version >> "$dir/environment.txt"
+          node --version >> "$dir/environment.txt"
+          (cd "$dir" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-pq-scitt-public-results
+          path: ${{ runner.temp }}/ltep-pq-results/
+          if-no-files-found: error
+          retention-days: 30
