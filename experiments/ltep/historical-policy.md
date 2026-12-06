@@ -107,11 +107,13 @@ results, commands, exit codes, source and public output digests.
 
 ## 4. Reproduce
 
-Use Python 3.13, cryptography 46.0.4 and OpenSSL with Ed25519 PKIX
-support (recorded local OpenSSL 3.5.5). From the repository root:
+Use Python 3.13, cryptography 50.0.2 and OpenSSL with Ed25519 PKIX
+support. The 5 December recorded run used cryptography 46.0.4 and local
+OpenSSL 3.5.5; see the [dependency update note](dependency-update-2026-12-07.md).
+From the repository root:
 
 ```sh
-python -m pip install cryptography==46.0.4
+python -m pip install cryptography==50.0.2
 python experiments/ltep/historical_policy.py /tmp/ltep-historical
 ```
 

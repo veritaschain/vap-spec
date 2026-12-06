@@ -2,8 +2,10 @@
 
 **Status:** Informative, unadopted R7 design note. **Revision:** 0.1 (2026-12-05 JST).
 **Formal identifier / release target:** unassigned. **Baseline:** `22fa03a2b3a8ac99ac2f2b305ecd1b7faebc7551`.
-**License:** CC BY 4.0. First-party AI-assisted design; no implementation, cryptographic
-vectors, deployment validation or independent review. Merging this note is not adoption.
+**License:** CC BY 4.0. First-party AI-assisted design. This note specifies no implementation
+and no cryptographic vectors; the bounded first-party lab experiments listed in §9 are
+not formal vectors. No deployment validation or independent review. Merging this note is
+not adoption.
 
 LTEP is a working name for a potential cross-cutting Shared Assurance Core mechanism
 for VAP profiles. It is not a new domain profile, a registered capability, a separate

@@ -54,12 +54,14 @@ is exercised.
 
 ## 2. Reproduce
 
-Use Node, Python 3.13, cryptography 46.0.4, and OpenSSL with actual
-ML-DSA/SLH-DSA support (local 3.5.5). Run in a separate environment,
-without Python -O and with nonexistent output directories.
+Use Node, Python 3.13, cryptography 50.0.2, and OpenSSL with actual
+ML-DSA/SLH-DSA support. The 5 December recorded run used cryptography 46.0.4
+and local OpenSSL 3.5.5; see the
+[dependency update note](dependency-update-2026-12-07.md). Run in a separate
+environment, without Python -O and with nonexistent output directories.
 
 ```sh
-python -m pip install cryptography==46.0.4
+python -m pip install cryptography==50.0.2
 python experiments/ltep/tsa_chain.py generate /tmp/ltep-prior
 python experiments/ltep/integrated_chain.py generate /tmp/ltep-prior /tmp/ltep-integrated
 epoch=$(python -c 'import json; print(json.load(open("/tmp/ltep-integrated/report.json"))["evaluation_epoch"])')
