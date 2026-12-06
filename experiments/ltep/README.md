@@ -3,7 +3,8 @@
 **Status:** experimental, unadopted, first-party AI-assisted work. No formal
 proposal identifier, release target, profile registration or conformance claim.
 **Baseline:** P13 revision 0.2 / R7 LTEP design on draft PR #100 at
-`bcba603b3aa7fc4bd2b0f9644ed5666fb0488f02`. This is a local research contract only.
+`bcba603b3aa7fc4bd2b0f9644ed5666fb0488f02` (PR #100 was merged into `main` on
+5 December 2026 as `2253c9f`). This is a local research contract only.
 **License:** CC BY 4.0 for this note; the code is experimental research material.
 
 The experiment investigates whether explicitly framed commitments bind the
@@ -66,12 +67,15 @@ object inventory, not the complete original event or batch.
 From the repository root, use a separate Python environment. The recorded
 run used Node v22.16.0 (OpenSSL 3.0.16), Python 3.13.5,
 cryptography 46.0.4 (OpenSSL 3.5.5). Node needs no external packages.
+The command below installs cryptography 50.0.2 since 7 December 2026; the
+[dependency update note](dependency-update-2026-12-07.md) gives the reason
+and what was re-run with it.
 The Python checker is deliberately separate from the Node implementation;
 both are first-party, and the Python check covers only selected positive
 sample bytes, not all 22 cases or arbitrary evidence.
 
 ```sh
-python -m pip install cryptography==46.0.4
+python -m pip install cryptography==50.0.2
 node experiments/ltep/run.mjs > /tmp/ltep-lab-sample.json
 python experiments/ltep/crosscheck.py < /tmp/ltep-lab-sample.json
 sha256sum /tmp/ltep-lab-sample.json

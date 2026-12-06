@@ -125,12 +125,13 @@ and lack of authority do not become affirmative claims of forgery.
 
 ## 4. Reproduction
 
-Use Python 3.13, cryptography 46.0.4, Node.js and OpenSSL with ML-DSA and
-SLH-DSA support (recorded OpenSSL 3.5.5). Use a nonexistent output
-directory and do not use Python -O.
+Use Python 3.13, cryptography 50.0.2, Node.js and OpenSSL with ML-DSA and
+SLH-DSA support. The 5 December recorded run used cryptography 46.0.4 and
+OpenSSL 3.5.5; see the [dependency update note](dependency-update-2026-12-07.md).
+Use a nonexistent output directory and do not use Python -O.
 
 ```sh
-python -m pip install cryptography==46.0.4
+python -m pip install cryptography==50.0.2
 python experiments/ltep/historical_integration.py generate /tmp/ltep-history
 epoch=$(python -c 'import json; print(json.load(open("/tmp/ltep-history/report.json"))["evaluation_epoch"])')
 prior=$(python -c 'import json; print(json.load(open("/tmp/ltep-history/report.json"))["expected_prior"])')

@@ -52,10 +52,12 @@ fixture, not independent historical time or an actual multi-year interval.
 
 ## Reproduce
 
-Use Python with cryptography 46.0.4 and Node.js. From the repository root:
+Use Python with cryptography 50.0.2 and Node.js. The 5 December recorded run
+used cryptography 46.0.4; see the
+[dependency update note](dependency-update-2026-12-07.md). From the repository root:
 
 ```sh
-python -m pip install cryptography==46.0.4
+python -m pip install cryptography==50.0.2
 python experiments/ltep/tsa_chain.py generate /tmp/ltep-tsa-new
 epoch=$(python -c 'import json; print(json.load(open("/tmp/ltep-tsa-new/report.json"))["evaluation_epoch"])')
 python experiments/ltep/tsa_chain.py verify /tmp/ltep-tsa-new/pack.json /tmp/ltep-tsa-new/trust --attime "$epoch"
