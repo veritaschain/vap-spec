@@ -30,10 +30,12 @@ The local safety bounds are 64 nodes, 24 nodes per selected path (including gene
 
 ## Reproduce
 
-Use Python 3.13 and cryptography 46.0.4. Run from this directory:
+Use Python 3.13 and cryptography 50.0.2. The 5 December local run recorded in
+`local-run-2026-12-05.json` used cryptography 46.0.4; see the
+[dependency update note](../dependency-update-2026-12-07.md). Run from this directory:
 
 ```sh
-python -m pip install cryptography==46.0.4
+python -m pip install cryptography==50.0.2
 python graph_cases.py /tmp/ltep-branch-public
 python renewal_graph.py /tmp/ltep-branch-public/pack.json \
   --context /tmp/ltep-branch-public/context.json \

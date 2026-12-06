@@ -86,10 +86,11 @@ are distinguished from evidence of original corruption.
 
 ## 4. Reproduce and regression oracle
 
-Use Python 3.13 and cryptography 46.0.4. From this directory:
+Use Python 3.13 and cryptography 50.0.2; see the
+[dependency update note](../dependency-update-2026-12-07.md). From this directory:
 
 ```sh
-python -m pip install cryptography==46.0.4
+python -m pip install cryptography==50.0.2
 python dag_cases.py /tmp/ltep-dag-public
 python renewal_dag.py /tmp/ltep-dag-public/pack.json \
   --context /tmp/ltep-dag-public/context.json \

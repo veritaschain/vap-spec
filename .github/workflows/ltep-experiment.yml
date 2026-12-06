@@ -188,7 +188,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
-      - run: python -m pip install cryptography==46.0.4
+      - run: python -m pip install cryptography==50.0.2
       - name: Run B-series and verifier-only recheck
         run: |
           set -euo pipefail
@@ -223,7 +223,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
-      - run: python -m pip install cryptography==46.0.4
+      - run: python -m pip install cryptography==50.0.2
       - name: Run D-series and public-only verifier
         run: |
           set -euo pipefail

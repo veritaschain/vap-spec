@@ -63,6 +63,21 @@ result with 50.0.2 is whatever the `LTEP bounded experiments` workflow reports
 for the commit that carries this note; a failing job there means this change
 should not be merged as it stands.
 
+## Addendum: the B-series and D-series labs (PR #102)
+
+Added 7 December 2026 (JST) on the branch of PR #102, which adds the
+`branch-graph` and `dag-graph` labs and two workflow jobs. Both jobs and the
+install command in both READMEs were written with `cryptography==46.0.4` and
+are moved to 50.0.2 here. `branch-graph/local-run-2026-12-05.json` is
+unchanged and remains the record of a run with 46.0.4.
+
+Local run with 50.0.2 on 6 December 2026, about 15:40 UTC (Python 3.13.18):
+both labs generated their public pack, the public-only recheck equalled the
+generator's offline result byte for byte, and each report gave `matched` 50 and
+a `VALID` historical claim for the positive path. The comparison with the
+stored expected results is left to the workflow's own assertions for the
+commit that carries this addendum.
+
 ## Limits
 
 - First-party and AI-assisted; no independent review or reproduction.
