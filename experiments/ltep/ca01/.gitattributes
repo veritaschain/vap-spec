@@ -1,0 +1,2 @@
+# Preserve the original bytes on platforms that normally convert text line endings.
+LTEP-CA01-*.txt -text
