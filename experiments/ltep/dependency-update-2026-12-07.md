@@ -78,6 +78,17 @@ a `VALID` historical claim for the positive path. The comparison with the
 stored expected results is left to the workflow's own assertions for the
 commit that carries this addendum.
 
+## Hosted CI confirmation (7 December 2026 JST)
+
+[Run 47668161408](https://github.com/veritaschain/vap-spec/actions/runs/47668161408) completed successfully at source `b8d1caea5caa17e03aee262a1a9730d66da6ab6c` on 6 December UTC. Both graph jobs installed `cryptography==50.0.2` and passed their checked-in 50-case oracle and public-only recheck. All six LTEP jobs succeeded. This is first-party CI, not independent reproduction.
+
+| Experiment | Result | Job | GitHub artifact archive SHA-256 (service-reported) |
+|---|---|---|---|
+| B-series | 50/50 | [146140819069](https://github.com/veritaschain/vap-spec/actions/runs/47668161408/job/146140819069) | `202d6c5e603411280586cbaff3689c323eab7451e01f35d4ab26e5041d21e1b2` ([archive 15995158291](https://github.com/veritaschain/vap-spec/actions/runs/47668161408/artifacts/15995158291)) |
+| D-series | 50/50 | [146140819093](https://github.com/veritaschain/vap-spec/actions/runs/47668161408/job/146140819093) | `8c0aa98e3f02c2c21e1248efce6126a35b7a95bf8f6bfc3c35e31f77cea8579a` ([archive 15994992906](https://github.com/veritaschain/vap-spec/actions/runs/47668161408/artifacts/15994992906)) |
+
+The archive digests are GitHub metadata, not independently recomputed; archives expire on 5 January 2027. To reproduce after expiry, use the pinned source and commands in [B-series](branch-graph/README.md) and [D-series](dag-graph/README.md), compare the offline reports with the committed oracles, and retain source, environment, inputs, outputs and new digests. Preserve the 5 December historical record unchanged. No registry assignment, normative selection, release or production claim follows from these results.
+
 ## Limits
 
 - First-party and AI-assisted; no independent review or reproduction.
