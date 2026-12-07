@@ -1,0 +1,13 @@
+LTEP-CA01  |  Independent review worksheet
+
+Case edition 2026-12-06. Write one line per claim. Copy the header as needed. Leave claims unresolved if the available evidence does not settle them.
+
+Claim | Record ID and field or digest | Check performed and observed result | Trust assumption | Conclusion | Missing evidence
+
+1. Integrity and signer of the approval
+2. Authority under the policy in force and its scope
+3. Identity and version approved, deployed and observed running
+4. Time supported by the approval, deployment and preservation evidence
+5. Scope of any conclusion about the human action and the change control
+
+For reproducibility, record the file SHA-256, tool/version and any additional assumptions. An explicit evidence gap is a valid finding.

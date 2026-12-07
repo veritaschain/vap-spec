@@ -27,6 +27,8 @@ jobs:
         with:
           node-version: '24'
       - run: python -m pip install cryptography==50.0.2
+      - name: Check the LTEP-CA01 review fixture
+        run: node experiments/ltep/ca01/verify.mjs
       - name: Run E-series and T-series lab checks
         run: |
           set -euo pipefail

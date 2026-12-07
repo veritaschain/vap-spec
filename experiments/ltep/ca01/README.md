@@ -1,0 +1,60 @@
+# LTEP-CA01 synthetic change approval
+
+An auditor reviewing the deployment of model M-27 has a signed approval, a release manifest,
+deployment and runtime observations, and two preservation receipts. What can the auditor establish
+about who approved this release and when? VeritasChain Standards Organization (VSO) prepared this
+single, synthetic case for written review of Long-Term Evidence Preservation (LTEP).
+
+## Identify the input
+
+The [original case file](LTEP-CA01-inputs.txt) is UTF-8 JSON. The 2026-12-06 edition is 6,201 bytes.
+Its SHA-256 over the complete file is
+`e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d`.
+Download the raw file to preserve whitespace and its final newline.
+
+## Reproduce the byte checks
+
+From the repository root, run the checker with Node.js 24. It uses built-in modules and runs offline.
+
+```sh
+node --version
+node experiments/ltep/ca01/verify.mjs
+```
+
+To check a copy you received separately, give its path as the last argument.
+The checker prints the file digest, checks it against the edition above, and then reports each
+signature and digest reference. A mismatch exits with a nonzero status.
+
+The same byte boundaries apply when implementing the checks in another tool.
+
+1. Parse the outer JSON. For each record, encode the parsed `signed_text` string directly as UTF-8.
+   Preserve its exact bytes. Reformatting the inner JSON or appending a newline changes the signed message.
+2. Use the record's `key` to select the Base64-encoded DER SubjectPublicKeyInfo from
+   `public_keys_spki_der_base64`. Decode the key and `signature_base64`, then verify the Ed25519
+   signature over the bytes from step 1.
+3. For `artifact_sha256` and `loaded_artifact_sha256`, hash the decoded `synthetic_artifact_base64`.
+   For `policy_sha256` and `manifest_sha256`, hash the exact `signed_text` bytes of
+   `approval-policy` and `release-manifest`, respectively.
+4. Each receipt's `object_sha256` covers the referenced record's `signed_text` bytes immediately
+   followed by its decoded 64-byte signature. The original receipt references `change-approval`.
+   The renewal receipt references `original-preservation-receipt`.
+
+## Record your assessment
+
+Use the [blank worksheet](LTEP-CA01-worksheet.txt) to record the supporting field, check, trust assumption,
+conclusion and missing evidence for each claim. Include the input digest, the tool and version, the
+repository commit if applicable, and whether you used the supplied checker or another implementation.
+The case stipulates six test keys with
+different functions and a one-second UTC accuracy bound for the observation clocks. Record order in
+the file conveys no timing information.
+
+After recording your own assessment, you can compare it with the [VSO reference results](first-party-results.md).
+
+## Related work
+
+The [historical-policy experiment](../historical-policy.md) records VSO's 40 developer-run checks on
+a different set of inputs. [PR #100](https://github.com/veritaschain/vap-spec/pull/100) brought that
+work into `main` on 5 December 2026. Independent reproduction of those 40 checks was unconfirmed
+as of 7 December 2026. The [published interoperability demo](https://github.com/veritaschain/vap-spec/releases/tag/vap-interop-demo-v0.2.0)
+predates that merge. The separate B-series renewal-graph work is tracked in
+[PR #102](https://github.com/veritaschain/vap-spec/pull/102).

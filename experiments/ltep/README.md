@@ -13,6 +13,9 @@ proof bytes. It models a policy cutoff and scope supplied by the verifier.
 It does not decide the unresolved VAP byte contract or implement the full
 [LTEP design](../../proposals/ltep/README.md).
 
+For a worked audit question about the timing of one model release approval, see the
+[LTEP-CA01 synthetic change approval and blank review worksheet](ca01/README.md).
+
 ## 1. Exact experimental byte rules
 
 All JSON inputs here are locally constructed objects, arrays, null and
