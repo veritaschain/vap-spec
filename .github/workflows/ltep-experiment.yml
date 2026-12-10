@@ -178,3 +178,73 @@ jobs:
           path: ${{ runner.temp }}/ltep-history-integration/
           if-no-files-found: error
           retention-days: 30
+
+
+  branching-renewal-lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install cryptography==50.0.2
+      - name: Run B-series and verifier-only recheck
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/ltep-branch-graph"
+          mkdir -p "$dir"
+          python experiments/ltep/branch-graph/graph_cases.py "$dir/public" > "$dir/stdout.json"
+          python experiments/ltep/branch-graph/renewal_graph.py "$dir/public/pack.json" --context "$dir/public/context.json" --context-pin "$(cat "$dir/public/context-pin.txt")" > "$dir/public/recheck.json"
+          cmp "$dir/public/offline.json" "$dir/public/recheck.json"
+          python -c 'import json,sys,pathlib,collections,hashlib; p=pathlib.Path(sys.argv[1]); r=json.loads((p/"public/report.json").read_text()); expected=json.load(open("experiments/ltep/branch-graph/graph_expected.json")); assert r["matched"]==50 and r["results"]==expected; assert collections.Counter(x["historical"] for x in expected.values())=={"VALID":7,"INVALID":3,"INDETERMINATE":40}; assert r["offline"]["historical_claim"]=="VALID" and r["offline"]["external_time"]=="NOT_ASSESSED" and sorted(len(x["path"]) for x in r["offline"]["routes"].values())==[3,10] and all(x["result"]=="VALID" for x in r["offline"]["routes"].values()); assert all(hashlib.sha256((p/"public"/n).read_bytes()).hexdigest()==h for n,h in r["files_sha256"].items())' "$dir"
+          cp experiments/ltep/branch-graph/graph_expected.json "$dir/"
+          sha256sum experiments/ltep/branch-graph/renewal_graph.py experiments/ltep/branch-graph/graph_cases.py experiments/ltep/branch-graph/graph_expected.json > "$dir/source-sha256.txt"
+          git rev-parse HEAD > "$dir/environment.txt"
+          python --version >> "$dir/environment.txt"
+          python -m pip freeze >> "$dir/environment.txt"
+          (cd "$dir" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-branch-graph-public-results
+          path: ${{ runner.temp }}/ltep-branch-graph/
+          if-no-files-found: error
+          retention-days: 30
+
+
+  multi-parent-renewal-lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install cryptography==50.0.2
+      - name: Run D-series and public-only verifier
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/ltep-dag-graph"
+          mkdir -p "$dir"
+          python experiments/ltep/dag-graph/dag_cases.py "$dir/public" > "$dir/stdout.json"
+          python experiments/ltep/dag-graph/renewal_dag.py "$dir/public/pack.json" --context "$dir/public/context.json" --context-pin "$(cat "$dir/public/context-pin.txt")" > "$dir/public/recheck.json"
+          cmp "$dir/public/offline.json" "$dir/public/recheck.json"
+          python -c 'import json,sys,pathlib,collections,hashlib; p=pathlib.Path(sys.argv[1]); r=json.loads((p/"public/report.json").read_text()); expected=json.load(open("experiments/ltep/dag-graph/dag_expected.json")); assert r["matched"]==50 and r["results"]==expected; assert collections.Counter(x[0] for x in expected.values())=={"VALID":13,"INVALID":1,"INDETERMINATE":36}; assert collections.Counter(x[1] for x in expected.values())=={"VALID":13,"INVALID":16,"INDETERMINATE":21}; assert r["offline"]["historical_claim"]=="VALID" and r["offline"]["external_time"]=="NOT_ASSESSED" and sorted(len(x["ancestry"]) for x in r["offline"]["routes"].values())==[4,8] and all(x["result"]=="VALID" for x in r["offline"]["routes"].values()); assert all(hashlib.sha256((p/"public"/n).read_bytes()).hexdigest()==h for n,h in r["files_sha256"].items())' "$dir"
+          cp experiments/ltep/dag-graph/dag_expected.json "$dir/"
+          sha256sum experiments/ltep/dag-graph/renewal_dag.py experiments/ltep/dag-graph/dag_cases.py experiments/ltep/dag-graph/dag_expected.json > "$dir/source-sha256.txt"
+          git rev-parse HEAD > "$dir/environment.txt"
+          python --version >> "$dir/environment.txt"
+          python -m pip freeze >> "$dir/environment.txt"
+          (cd "$dir" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ltep-dag-public-results
+          path: ${{ runner.temp }}/ltep-dag-graph/
+          if-no-files-found: error
+          retention-days: 30
