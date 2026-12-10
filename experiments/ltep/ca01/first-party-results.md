@@ -13,6 +13,21 @@ the OpenSSL 4.0.3 command-line tool. Both verified all eight Ed25519 signatures 
 case-supplied public keys. All nine SHA-256 fields matched their referenced bytes. Those fields
 refer to five distinct digest values.
 
+### Public checker rerun on 10 December 2026
+
+VSO ran the public checker twice from the repository root with `node experiments/ltep/ca01/verify.mjs`
+using Node.js v24.14.0 on macOS arm64. The input and checker matched the Git blobs at
+[commit `ee5f3d7`](https://github.com/veritaschain/vap-spec/tree/ee5f3d73ec5f83116ccd85ee5f6fc3cffa10f66e/experiments/ltep/ca01).
+
+| File or stream | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `LTEP-CA01-inputs.txt` | 6,201 | `e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d` |
+| `verify.mjs` | 2,729 | `e266f26add45a31698219312791574f505c2ae2b8c33727aad36ece8ef739567` |
+| Standard output, including the final newline | 1,586 | `33ff312082c9654920577a2b41419663a6307ac23a4c408fdf32b688817a195f` |
+
+Both runs exited with status 0 and empty standard error. Each verified all eight Ed25519 signatures
+and matched all nine SHA-256 reference fields. The two runs produced identical standard output.
+
 ## What the records support
 
 All dates and actors in the case are simulated. These conclusions rely on the function assigned

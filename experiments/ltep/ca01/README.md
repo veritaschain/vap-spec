@@ -42,13 +42,38 @@ The same byte boundaries apply when implementing the checks in another tool.
 ## Record your assessment
 
 Use the [blank worksheet](LTEP-CA01-worksheet.txt) to record the supporting field, check, trust assumption,
-conclusion and missing evidence for each claim. Include the input digest, the tool and version, the
-repository commit if applicable, and whether you used the supplied checker or another implementation.
-The case stipulates six test keys with
-different functions and a one-second UTC accuracy bound for the observation clocks. Record order in
-the file conveys no timing information.
+conclusion and missing evidence for each claim. Identify what establishes the approver's authority
+and the order of events. To assess enforcement, trace the gate decision for the release, including
+any override, to the observed deployment. If that link is missing, record enforcement as unresolved.
+The case stipulates six test keys with different functions and a one-second UTC accuracy bound for the
+observation clocks. Record order in the file conveys no timing information.
 
-After recording your own assessment, you can compare it with the [VSO reference results](first-party-results.md).
+### Record the verifier run
+
+Hash the complete input and verifier files as received, including whitespace and line endings.
+Compare the verifier's digest with the one supplied by its author or computed from a pinned source.
+If the original file is missing or its digest cannot be matched, record that its identity is unconfirmed.
+If you edit a copy, preserve the received file and give the edited copy its own SHA-256 and run record.
+
+Copy this block into your notes for each run. An error before the checks start leaves all checks
+untested. For a partial run, list the record IDs or fields that the verifier reached.
+
+```text
+Run date and source of result (ran it myself / reported by someone else) |
+Input edition, filename, byte count and SHA-256                          |
+Verifier filename, implementation/version and source revision if known   |
+Expected verifier SHA-256 and its source                                 |
+SHA-256 of the verifier as received, and result of the digest comparison |
+SHA-256 of the file executed, and any changes to the received file       |
+OS, runtime and relevant dependency versions                             |
+Command and arguments                                                    |
+Exit status, standard output and standard error                          |
+Ed25519 signatures (verified / failed / untested)                        |
+SHA-256 reference fields (matched / mismatched / untested)               |
+```
+
+After recording your assessment, you can compare it with the [VSO reference results](first-party-results.md)
+and its [run of the public checker](first-party-results.md#public-checker-rerun-on-10-december-2026).
 
 ## Reproduction of the standalone Python verifier
 
