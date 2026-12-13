@@ -79,6 +79,10 @@ and its [run of the public checker](first-party-results.md#public-checker-rerun-
 
 Bruno Baumgartner (DigiEmu) provided ca01-reference/0.1.0, a standalone Python verifier for the synthetic LTEP-CA01 case. VeritasChain Standards Organization (VSO) ran the unchanged verifier twice on the 6 December 2026 input in a read-only, network-blocked macOS arm64 environment using Python 3.13.5 and cryptography 46.0.4. Both runs matched all seven output lines Bruno reported. All eight Ed25519 signatures and all nine SHA-256 fields verified, and the preservation receipts linked back to the signed approval. In two separate controls, changing one bit in the approval signature or in the synthetic artifact caused the corresponding check to fail. Under the case’s stated key and clock assumptions, the signed approval existed by 10:03:01 UTC on 15 April 2030. The actual signing time, who used the key, and whether the deployment gate enforced prior approval remain unresolved. DigiEmu Core itself was not tested.
 
+## External reviews of the synthetic case
+
+Fabio Baruch reported that all eight Ed25519 signatures verified and all nine SHA-256 references matched in synthetic LTEP-CA01. VSO reproduced those checks. Baruch identified a gap between linking records and establishing enforcement. The deployment names CH-17, and the workload start record shares the artifact digest. These links do not establish that approval preceded deployment or that the release gate required it. VSO did not test the proposed controls.
+
 ## Related work
 
 The [historical-policy experiment](../historical-policy.md) records VSO's 40 developer-run checks on
