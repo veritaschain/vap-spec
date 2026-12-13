@@ -16,6 +16,12 @@ conformance level. Uppercase requirement words in sections 2 to 4 express **prop
 28 November 2026. It is first-party work and has not been independently reviewed. VAP has no external
 implementation and no Evidence Pack accepted in any proceeding.
 
+**Status note, 13 December 2026.** The references to VCP proposals in section 2 and in section 6 item 5
+were updated after the VCP profile opened public reviews and split VCP-CP-2026-004 into
+VCP-CP-2026-008 and -009. The [register's dated note](../CHANGE-002-CANDIDATES.md#vcp-review-status-2026-12-13)
+gives the dates and compares the texts. No candidate requirement is changed, and the draft revision
+stays 0.1.
+
 ## 1 Purpose and scope
 
 Section 3 of the [CHANGE-002 preparation register](../CHANGE-002-CANDIDATES.md) lists five core repair
@@ -51,7 +57,9 @@ AnchorRecord as a "Signed record binding a Merkle root, batch scope, and externa
 
 **Problem.** An implementation that signs the Merkle root alone satisfies the letter of §7.5. Its
 `event_count`, `first_event_id`, `last_event_id` and `policy_id` can then be changed without invalidating
-the signature. The same question is open in VCP (VCP-CP-2026-003 and -004, both Draft).
+the signature. The same question is open in VCP. When this draft was written, VCP-CP-2026-003 and -004
+were both Draft. Since 13 December 2026, CP-2026-003 is under public review and CP-2026-004 is a parent
+draft reviewed separately as CP-2026-008 and CP-2026-009. All remain unadopted.
 
 **Candidate text.**
 
@@ -219,7 +227,9 @@ specification's. No vectors are supplied with this draft for that reason.
 3. The numeric choice in section 4 (strings, or JSON numbers within the safe integer range).
 4. Whether the framework fixes domain-separation prefixes itself or leaves them to profiles.
 5. Order relative to VCP-CP-2026-003 and -004, so that the parent definition is not written to fit a
-   child decision after the fact.
+   child decision after the fact. Since 13 December 2026 these are CP-2026-003, -008 and -009, which
+   are under public review in the profile
+   ([dated note](../CHANGE-002-CANDIDATES.md#vcp-review-status-2026-12-13)).
 6. Vectors, written by more than one party, after the text is fixed.
 
 Any normative change follows VAP v1.2 §10.3.
@@ -248,6 +258,10 @@ CHANGE-002 準備用登録簿の §3 が「正確な文言が要る」とする�
 主な未決事項：P1 が先に採択されるか（本草案は第三の値に依存します）。数値を文字列にするか、安全な整数の範囲に
 制限した JSON の数値にするか。領域分離の接頭辞を枠組みが決めるかプロファイルに委ねるか。VCP-CP-2026-003／004
 との順序。既存の署名済みバイト列は書き換えません。プロファイルごとに棚卸しと移行の記述が要ります。
+
+**2026 年 12 月 13 日の状況注記（要件の変更なし）：** VCP 側は CP-2026-003 の公開レビューを始め、CP-2026-004 を
+CP-2026-008／009 に分けて公開レビューにかけています（いずれも未採択）。日付と文面の比較は
+[登録簿の同日付の注記](../CHANGE-002-CANDIDATES.md#vcp-review-status-2026-12-13)にあります。本草案のレビューは開いていません。
 
 共通の境界ベクタは、文言が固まってから 2 つ以上の言語で書きます（登録簿 §5 の Q-d）。先に作ると、仕様ではなく
 1 つの実装の挙動を固定してしまうため、本草案にはベクタを付けていません。

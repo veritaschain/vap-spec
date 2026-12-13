@@ -708,6 +708,99 @@ unconditionally survives.
 See also the [IETF next-revision input note](../maintenance/2026-11-21/ietf-vap-framework-next-revision-inputs.md).
 No formal registration, review opening, normative change, or decision.
 
+<a id="vcp-review-status-2026-12-13"></a>
+
+### Supplemental VCP review status and text comparison — 13 December 2026
+
+**Status:** dated, informative note. First-party and AI-assisted (Claude,
+Anthropic); not independently reviewed. It records events in the VCP profile
+and a reading of two unadopted texts. It opens no VAP review and changes no
+candidate requirement.
+
+**What happened in the VCP profile.** The
+[VCP register at `9f222ca`](https://github.com/veritaschain/vcp-spec/blob/9f222ca1248566d460c389f71a091b1ef38c7f69/decisions/REGISTER.md)
+records the following. Times are UTC.
+
+| VCP item | State on 13 December 2026 | Review closes no earlier than |
+| --- | --- | --- |
+| VCP-PROC-001 (CP-2026-001), interim change-control procedure | In effect. [VCP-DR-2026-001](https://github.com/veritaschain/vcp-spec/blob/9f222ca1248566d460c389f71a091b1ef38c7f69/decisions/VCP-DR-2026-001.md) was merged at 05:54:11 | — |
+| CP-2026-002, normative precedence | Adopted, Class M. [VCP-DR-2026-002](https://github.com/veritaschain/vcp-spec/blob/9f222ca1248566d460c389f71a091b1ef38c7f69/decisions/VCP-DR-2026-002.md) was merged at 06:05:01. Not yet published in a versioned specification | — |
+| CP-2026-003, integrity errata notices | [Public review](https://github.com/veritaschain/vcp-spec/issues/51), unadopted | 2026-12-27 06:11 |
+| CP-2026-004, byte contract and migration | Parent draft. Reviewed separately as CP-2026-008 and CP-2026-009 | — |
+| CP-2026-008, optional detached witness for retained evidence (Class M) | [Public review](https://github.com/veritaschain/vcp-spec/issues/54), unadopted | 2027-01-12 06:41 |
+| CP-2026-009, versioned event commitments and evidence-preserving migration (Class X) | [Public review](https://github.com/veritaschain/vcp-spec/issues/55), unadopted | 2027-02-11 06:41 |
+
+Both decision records state that the Editor decided alone after a public
+review that received no comments, and that no independent reviewer was recorded.
+
+**What this does not change in VAP.** VCP and VAP are separately governed
+([proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md), section 3).
+A VCP review window or decision does not open, close or approve a VAP proposal.
+No VAP review is open. The change path of VAP v1.2 §10.3 is still not
+operational, and P1, P12 and P13 remain unadopted discussion drafts.
+
+**Effect on the recorded ordering questions.** P12 §6 item 5, P13 open point 13
+and P13 §13 item 5 ask for an order of review relative to "VCP-CP-2026-003 and
+-004". Since 13 December 2026 those references mean CP-2026-003, -008 and -009.
+P13 §13 item 5 records one option, as a recommendation only: review the
+framework text and the VCP byte contract in the same cycle, fix bytes in the
+profile first, and make agreement of independently written implementations on
+shared vectors a condition of accepting those bytes. Measured against that
+option on 13 December 2026:
+
+- the profile review of the byte contract is open, and no review of the
+  framework text is open;
+- the pinned texts of CP-2026-008 and CP-2026-009 do not cite P1, P12 or P13.
+  CP-2026-009 §6 links the
+  [VCP renewal inputs of 5 December 2026](https://github.com/veritaschain/vcp-spec/blob/9bbeacbd18932550461956f4b37cae37d639f0b0/proposals/integrity-2026-10-24/long-term-evidence-renewal-inputs-2026-12-05.md),
+  which record co-design of P12 §2, R1, R3, R5 and R7 with CP-004 as an aim.
+  No VAP document cited CP-2026-008 or CP-2026-009 before this note;
+- the [VCP review vectors](https://github.com/veritaschain/vcp-spec/blob/9f222ca1248566d460c389f71a091b1ef38c7f69/experiments/cp-008-009-review-vectors/README.md)
+  have two runners, in Python and Node.js. Their README describes them as
+  first-party, AI-assisted tests that share the fixture design and expected
+  outcomes, and says that independent maintainer reproduction remains open.
+
+**Where the texts differ.** The table compares
+[P13 revision 0.2](anchor-statement-candidates/README.md) and
+[P12](integrity-text-candidates/README.md), at this repository's `1ca9038`, with
+the pinned text of
+[CP-2026-009](https://github.com/veritaschain/vcp-spec/blob/4a2efd2249447e71844bd70faa753317eb319ed5/proposals/integrity-split-2026-12-13/VCP-CP-2026-009.md)
+(SHA-256 `76b96861e6e7e85c8412bbc8de551bf298f66fc9328f90ce9d067cc0ff9ce55c`).
+It records differences of text only. It does not say which text is preferable,
+and a profile may legitimately be narrower than its framework. It is not a
+comment filed in the VCP review.
+
+| Subject | VAP candidate text | CP-2026-009 |
+| --- | --- | --- |
+| Linkage between batches (R1) | P13 §3 item 5 and §6: the signed statement contains `stream_id`, `position` and `previous`, the external commitment of the preceding record | §3: the closed AnchorStatement member list has no member for a position or a preceding anchor. `PreviousEventHash` links events (§2), and §5 asks for a transition record at cutover |
+| What the Merkle leaf covers (R3) | P13 §7: the leaf input covers the EventHash, the signature set declaration with every signature, and the signer identifier | §3: the tree is built over the decoded EventHash bytes. Signatures stay outside the event commitment and are covered by a second commitment, `OutputDigest`, in the AnchorStatement. The text states that a membership proof cannot establish a complete signature list |
+| Signature set (R5) | P13 §3 item 6 and §4: the statement declares an ordered, nonempty list of signature slots. P13 §13 item 4 asks that the construction for several signatures be decided before any profile fixes bytes | §§1–3: one Ed25519 signature per statement, identified by `KeyID`. An additional signature set or algorithm requires a separately specified profile |
+| Anchor target | P13 §3 item 8 and §5: a protected target policy or authorized target set with fallback semantics; one commitment may go to several authorized targets | §3: one `TargetID` in the AnchorStatement |
+| Ed25519 acceptance | P12 §3: reject non-canonical encodings, the eight small-order points and an out-of-range S before evaluating the signature | §1 names pure Ed25519. The text states no rule for which public keys or signature points a verifier accepts |
+| Reported results | P1 and P13 §9: `VALID`, `INVALID` or `INDETERMINATE` for each check | §§1 and 5: a failed check or an unassessed check; the review vectors report `PASS`, `FAIL` and `UNASSESSED` |
+| Integer members | P12 §4 proposes decimal strings for framework-defined integer members. P12 §6 item 3 still lists strings against safe-range JSON numbers as undecided | §2: unsigned decimal JSON strings for the listed quantities. Same direction as the P12 candidate |
+| Domain separation | P12 §6 item 4 and P13 open point 10 leave open whether the framework fixes prefixes or leaves them to profiles | §1: a profile-specific frame of `VCP-CP009-EVENT-1/`, a label, one zero byte and the JCS form |
+
+[CP-2026-008](https://github.com/veritaschain/vcp-spec/blob/a47ab58df57993f8567a130ceabd9b257ee91d28/proposals/integrity-split-2026-12-13/VCP-CP-2026-008.md)
+defines a detached witness that an evidence holder may issue for a retained
+batch. P13 §8 outlines renewal statements for the neighbouring question of
+preserving evidence over time. Neither text states how the two relate.
+
+**Questions for the maintainer (no decision here).**
+
+1. Whether the differences above are intended narrowing by the profile, or
+   should be raised as review comments on CP-2026-008 and CP-2026-009 while
+   their reviews are open.
+2. Whether a review of P1, P12 and P13 is to be opened in the same cycle, which
+   first needs the decision inputs of the proposed change-control preparation,
+   section 1.
+3. Whether the profile's result words and the P1 values are to be aligned, and
+   in which document.
+
+VAP has no external implementation and no Evidence Pack accepted in any
+proceeding. No formal registration, review opening, normative change, or
+decision.
+
 <a id="7-decision-and-change-log"></a>
 
 ## 8. Decision and change log
@@ -726,6 +819,7 @@ No formal registration, review opening, normative change, or decision.
 | 2026-12-05 JST (P13) | Add row P13 (candidate wording for one coordinated AnchorRecord statement: signed statement, signature set, external commitment, linkage, leaf coverage and an outline of renewal statements) and a pointer from the proposed design order in section 7 | None; candidate wording only, no code run, no vectors, no scope assignment, review opening, vote or adoption |
 | 2026-12-05 JST (P13 0.2 / LTEP) | Refine P13 candidate wording in response to PR #98 and add the R7 lifecycle design note | None; no formal ID, format, algorithm, verdict rule or review opening; no code/vectors or adoption |
 | 2026-12-05 JST (P13 source notes) | Add informative source notes to P13 revision 0.2 (RFC 9955 classification of the signature set, the RFC 9964 context rule, proof of existence for signatures made after batch close, the role of a renewer's key) and open points 14 and 15 | None; no candidate requirement, algorithm, identifier or date is changed |
+| 2026-12-13 JST | Add the dated note on the VCP decisions and public reviews of 13 December and a comparison of P12 and P13 with the pinned text of VCP-CP-2026-009; update the VCP references in P12 and P13 | None; a record of VCP events and of differences between two unadopted texts; no candidate requirement changed, no VAP review opened, no comment filed in a VCP review |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,
