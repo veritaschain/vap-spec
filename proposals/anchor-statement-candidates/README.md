@@ -22,6 +22,9 @@ experiments added in the same change are recorded separately under
 [`experiments/ltep/`](../../experiments/ltep/README.md); they are not vectors for this draft.
 A source review of 5 December 2026 (evening, JST) added the informative notes marked "Source note"
 below, open points 14 and 15, and the corresponding sources. It changes no candidate requirement.
+A status note of 13 December 2026 updated open point 13 and section 13 item 5 after the VCP profile
+split VCP-CP-2026-004 into VCP-CP-2026-008 and -009 and opened public reviews. It changes no candidate
+requirement, and the draft revision stays 0.2.
 The repository's dated implementation and accepted-Evidence-Pack disclosure is unchanged.
 
 ## 1 Purpose and scope
@@ -355,6 +358,9 @@ open point 11; the sub-indication table was not re-read for this note.
 11. Reconcile P1/F9 reporting dimensions and independently evidenced equivalent historical paths.
 12. Resolve protected target policy, authorized fallback and transition proof representation.
 13. Select coordinated framework/profile review order with VCP-CP-2026-004 before fixing bytes.
+    Since 13 December 2026 the profile reviews CP-2026-004 as CP-2026-008 and CP-2026-009; the
+    [register's dated note](../CHANGE-002-CANDIDATES.md#vcp-review-status-2026-12-13) records the
+    dates and where CP-2026-009 differs from sections 3 to 7.
 14. The signer identifier in the leaf input (section 7, item c) is retained for as long as the leaf
     input is retained, and hash-tree renewal needs the leaf input. Where the identifier names a natural
     person, this meets §6.3 and retention limits. A key digest or a pseudonymous identifier in the leaf
@@ -410,7 +416,9 @@ Vectors are not supplied. As in P12, they should be written by more than one par
    abstract text and the VCP byte contract in the same cycle; fix bytes in the profile first, because
    only the profile has a change procedure under review; make agreement of independently written
    implementations on shared vectors a condition of accepting those bytes; and turn the framework text
-   into requirements after that.
+   into requirements after that. Status on 13 December 2026: the profile's change procedure is in
+   effect and its reviews of CP-2026-008 and CP-2026-009 are open; no review of this text is open
+   ([dated note](../CHANGE-002-CANDIDATES.md#vcp-review-status-2026-12-13)).
 6. Vectors, written by more than one party, after the text is fixed.
 
 Any normative change follows VAP v1.2 §10.3.
@@ -449,6 +457,11 @@ Any normative change follows VAP v1.2 §10.3.
 [詳細設計案](../ltep/README.md)を参照。P1、P2、P12、R1–R8、VCP-CP-2026-004の依存関係と既存変更管理は維持。
 この文案に対するベクタと独立検証はありません。同じ変更で追加された限定的なローカル実験は `experiments/ltep/` に別途記録しています。
 規範的本文、CHANGE-001、プロファイル、署名済み証拠は不変です。
+
+**12 月 13 日の状況注記（要件の変更なし）：** VCP 側は変更管理手続を発効させ、CP-2026-004 を CP-2026-008／009 に
+分けて公開レビューを始めました（いずれも未採択）。本文案のレビューは開いていません。CP-2026-009 と本文案 3〜7 節の
+文面の違い（バッチ間の連結、リーフの範囲、署名の組、アンカー先、結果の語）は
+[登録簿の同日付の注記](../CHANGE-002-CANDIDATES.md#vcp-review-status-2026-12-13)に記録しています。
 
 **12 月 5 日夜の出典確認で足した注記（要件の変更なし）：** この署名の組は RFC 9955 の Weak Non-Separability に当たり、
 検証器が独立に信頼するポリシーを適用する場合にだけ剥ぎ取りを検出できます。RFC 9964 は ML-DSA の `ctx` を空文字列に固定している
