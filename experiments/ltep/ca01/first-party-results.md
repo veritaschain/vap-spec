@@ -55,3 +55,52 @@ the original signature. The earliest supported upper bound on the approval's exi
 the 2030 observation.
 
 The [byte-level procedure](README.md#reproduce-the-byte-checks) gives the steps for repeating the mechanical checks.
+
+## Receipt controls
+
+On 14 December 2026 (JST), VSO ran [nine controls](receipt-controls.test.mjs) on the public
+6 December edition with Node.js v24.14.0 on macOS arm64. All nine produced the expected results.
+VSO repeated the comparisons locally with Python 3.14.3 and the OpenSSL 4.0.3 command line.
+The results agreed. Both runs were AI-assisted, first-party checks of a single synthetic case.
+
+**A renewal can have a valid signature and still point to different bytes.** To check the link,
+hash the target's exact signed message followed by its raw signature. Compare that digest with the
+one in the receipt. Then follow the chain back to the signed approval before reporting a time for it.
+
+The [full checker](verify.mjs) covers all eight signatures and nine digest fields. These controls
+examine only the approval and its two receipts. Each row starts from the pinned file. The first
+two rows omit the renewal in memory. No record is re-signed. A test passes when
+the observed outcome matches the row, including when a signature fails.
+
+| Variation | What the reviewer can verify | Times supported for this approval |
+| --- | --- | --- |
+| 1. Omit renewal | Both signatures and the approval digest match. | First observation only |
+| 2. Advance first observation by 1 s | Approval digest matches. First receipt signature fails. | Neither |
+| 3. Include renewal | All three signatures and both links match. | First observation and renewal |
+| 4. Repeat row 2 with renewal | Renewal signature verifies. Its link to the first receipt fails. | Neither |
+| 5. Advance renewal by 1 s | Both links match. Renewal signature fails. | First observation only |
+| 6. Omit first receipt | Renewal signature verifies. Its target is unavailable for comparison. | Neither |
+| 7. Flip one bit in the approval signature | Approval signature and first link fail. Renewal link matches. | Neither |
+| 8. Flip one bit in the first receipt signature | First receipt signature and renewal link fail. | Neither |
+| 9. Reverse the record array | The same checks pass as in row 3. | First observation and renewal |
+
+The archive observed the signed approval at **2030-04-15 10:03:00 UTC**. Its one-second tolerance
+gives an existence bound of **10:03:01 UTC**. That tolerance describes the clock. Editing the signed
+time to 10:03:01 changes the bytes and invalidates the signature. The renewal at
+**2033-04-15 12:00:00 UTC** preserves the first observation. Where the table says “neither”, the available path
+supports no observation time for the signed approval. This leaves the actual signing time open.
+
+### Questions beyond the receipt chain
+
+These are questions for a reviewer. The nine controls do not exercise a deployment system.
+
+* **Authority at the time of the action.** Which policy and role assignment were in force when
+  the key was used? The receipt places no lower bound on the signing time. The signature could
+  predate the 08:00 start of the assignment. Current permissions cannot establish earlier permissions.
+* **Measurement at startup.** What ties the reported digest to bytes measured for this workload
+  start? A signed statement can repeat a manifest digest without measuring the loaded artifact.
+* **Gate coverage.** Which paths could start the workload, including overrides? For each path,
+  look for the decision on this exact signed approval and a separate observation of the outcome.
+  A refusal on one path leaves the others unresolved.
+* **Custody.** Who can replace both the record and the checkpoint a reviewer uses for comparison?
+  Include recovery permissions when assessing whether those parties are independent.

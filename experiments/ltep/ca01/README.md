@@ -75,6 +75,23 @@ SHA-256 reference fields (matched / mismatched / untested)               |
 After recording your assessment, you can compare it with the [VSO reference results](first-party-results.md)
 and its [run of the public checker](first-party-results.md#public-checker-rerun-on-10-december-2026).
 
+### Compare the first receipt with its renewal
+
+Can a renewal verify under its own key even when the record it refers to has changed?
+After the full-file check, run the [nine offline controls](receipt-controls.test.mjs) from the repository root.
+
+```sh
+node --test experiments/ltep/ca01/receipt-controls.test.mjs
+```
+
+The tests pin the same public edition by SHA-256 and create the variations in memory. They take
+no submitted files. The original checker still rejects any change to the file before checking signatures.
+For a comparison with another implementation, record each signature and each digest link separately.
+Report the first supported observation, its clock tolerance and the renewal time in separate fields.
+If a target is missing, say which comparison you could not perform.
+
+See [VSO's results and the limits of the evidence](first-party-results.md#receipt-controls).
+
 ## Reproduction of the standalone Python verifier
 
 Bruno Baumgartner (DigiEmu) provided ca01-reference/0.1.0, a standalone Python verifier for the synthetic LTEP-CA01 case. VeritasChain Standards Organization (VSO) ran the unchanged verifier twice on the 6 December 2026 input in a read-only, network-blocked macOS arm64 environment using Python 3.13.5 and cryptography 46.0.4. Both runs matched all seven output lines Bruno reported. All eight Ed25519 signatures and all nine SHA-256 fields verified, and the preservation receipts linked back to the signed approval. In two separate controls, changing one bit in the approval signature or in the synthetic artifact caused the corresponding check to fail. Under the case’s stated key and clock assumptions, the signed approval existed by 10:03:01 UTC on 15 April 2030. The actual signing time, who used the key, and whether the deployment gate enforced prior approval remain unresolved. DigiEmu Core itself was not tested.
