@@ -62,6 +62,7 @@ On 14 December 2026 (JST), VSO ran [nine controls](receipt-controls.test.mjs) on
 6 December edition with Node.js v24.14.0 on macOS arm64. All nine produced the expected results.
 VSO repeated the comparisons locally with Python 3.14.3 and the OpenSSL 4.0.3 command line.
 The results agreed. Both runs were AI-assisted, first-party checks of a single synthetic case.
+Independent external reproduction of these nine controls remained unconfirmed on 14 December 2026.
 
 **A renewal can have a valid signature and still point to different bytes.** To check the link,
 hash the target's exact signed message followed by its raw signature. Compare that digest with the
@@ -104,3 +105,52 @@ These are questions for a reviewer. The nine controls do not exercise a deployme
   A refusal on one path leaves the others unresolved.
 * **Custody.** Who can replace both the record and the checkpoint a reviewer uses for comparison?
   Include recovery permissions when assessing whether those parties are independent.
+
+## Deployment controls
+
+On 14 December 2026 (JST), VSO ran [eight additional offline tests](deployment-controls.test.mjs)
+with Node.js v24.14.0 on macOS arm64. All eight produced the expected outcomes. These are
+AI-assisted, first-party results for one synthetic case. Independent external reproduction
+of these eight tests remains unconfirmed. They are separate from the nine receipt controls.
+
+**The two paths look alike when approval is present.** One path requires an allow decision
+for this attempt. The other records the decision and starts regardless. In both paths, a local
+callback records each simulated start and hashes the bytes it receives.
+
+| Approval presented to the model | Decision | Starts on the enforcing path | Starts on the advisory path |
+| --- | --- | ---: | ---: |
+| Exact signed approval for CH-17 | Allow | 1 | 1 |
+| Withheld | Refuse | 0 | 1 |
+
+The model uses the pinned approval's exact signed text and raw signature as its reference.
+It checks the manifest digest, policy digest and environment. The later archive receipt plays
+no part in the decision. The model trusts its own in-memory decisions and observes every
+callback. The original case supplies neither that decision record nor this coverage guarantee.
+
+| Test | Observation |
+| --- | --- |
+| 1. Vary the possible signing time | 07:59, 09:59 and 10:02 UTC all fit the archive bound. |
+| 2. Supply the approval | Both paths start with the artifact digest recorded in the case. |
+| 3. Withhold the approval | Both paths record a refusal. Only the advisory path starts. |
+| 4. Flip one signature bit | The change name stays the same. The signed object differs and the enforcing path stops. |
+| 5. Reuse an allow decision | A new attempt, environment, manifest or policy breaks the match. |
+| 6. Change the loaded bytes | A fresh measurement differs from the digest copied from the manifest. |
+| 7. Replace a refusal | A recomputed local checkpoint matches the rewrite. A retained earlier checkpoint detects it. |
+| 8. Omit a refusal before capture | The checkpoint matches. A separate list of attempts reveals the missing entry. |
+
+The three signing times in test 1 are hypothetical on 15 April 2030. The first predates the role
+assignment. The second falls within the assignment and precedes deployment. The third follows
+deployment but precedes the archive observation. The approval's displayed time cannot select one.
+
+Test 5 allows a fresh decision for another attempt with the same approved scope. It does not test
+replay of the same attempt. Test 6 measures a buffer in the callback. The original observer's
+digest alone cannot establish how that observer obtained it.
+
+Tests 7 and 8 compare SHA-256 over the UTF-8 JSON of a fixed, ordered list of local decisions.
+A missing prior checkpoint leaves the comparison untested. A retained value in the same process
+models a comparison only. Independent custody would require evidence that the operator could
+neither replace nor recover control of the reviewer's copy. Detecting omissions also requires a
+separate basis for knowing which attempts should have been recorded.
+
+These tests leave the actual signing time, the human operator, enforcement for R-042 and the
+coverage of any other deployment paths unresolved. No workload or production gate was run.

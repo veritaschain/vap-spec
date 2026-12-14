@@ -92,6 +92,45 @@ If a target is missing, say which comparison you could not perform.
 
 See [VSO's results and the limits of the evidence](first-party-results.md#receipt-controls).
 
+### Would the release start without approval?
+
+Two paths can record the same approval, decision and workload start. Withhold the approval
+and repeat the trial with the same release and policy. Does a refusal change what starts?
+
+Run the [deployment controls](deployment-controls.test.mjs) from the repository root with Node.js 24.
+
+```sh
+node --test experiments/ltep/ca01/deployment-controls.test.mjs
+```
+
+The eight tests use the pinned case and in-memory models. The original records contain no gate
+decision. The extra attempts, decisions and checkpoints exist only in this experiment.
+The [nine receipt controls](#compare-the-first-receipt-with-its-renewal) remain a separate suite.
+
+Copy this block for each attempt on each path, including overrides. Distinguish an absent
+approval in a controlled trial from an approval you could not locate during review.
+
+```text
+Attempt ID, deployment path, release manifest digest and environment |
+Signed approval digest, withheld in the trial, or unknown            |
+Policy in force and evidence of authority at the required time       |
+Gate decision and evidence the deployer consumed it for this attempt |
+Separate observation of what started, time window and coverage gaps  |
+Source of the expected attempt list, including refusals              |
+Prior checkpoint, holder, replacement rights and recovery access     |
+Supported claim, remaining uncertainty and reviewer                  |
+```
+
+If the observer missed part of the window, leave the outcome open unless other evidence
+resolves it. A recorded refusal alone cannot establish that nothing started. Identify who
+could replace both the log and its checkpoint, including through account recovery.
+
+Keep mechanical results separate from the reviewer's conclusion. A tool can check signatures and
+digests. If AI helps interpret the output, retain the underlying results and let a human reviewer
+decide which claims the evidence supports and which need more evidence.
+
+Compare your findings with [VSO's deployment controls](first-party-results.md#deployment-controls).
+
 ## Reproduction of the standalone Python verifier
 
 Bruno Baumgartner (DigiEmu) provided ca01-reference/0.1.0, a standalone Python verifier for the synthetic LTEP-CA01 case. VeritasChain Standards Organization (VSO) ran the unchanged verifier twice on the 6 December 2026 input in a read-only, network-blocked macOS arm64 environment using Python 3.13.5 and cryptography 46.0.4. Both runs matched all seven output lines Bruno reported. All eight Ed25519 signatures and all nine SHA-256 fields verified, and the preservation receipts linked back to the signed approval. In two separate controls, changing one bit in the approval signature or in the synthetic artifact caused the corresponding check to fail. Under the case’s stated key and clock assumptions, the signed approval existed by 10:03:01 UTC on 15 April 2030. The actual signing time, who used the key, and whether the deployment gate enforced prior approval remain unresolved. DigiEmu Core itself was not tested.
