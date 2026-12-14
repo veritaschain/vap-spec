@@ -254,9 +254,16 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 3. **Declare your sequence-mechanism matrix and anchoring policy** per conformance level (VAP v1.2 §8.2)
 4. **Review Conformance Requirements**: Each profile defines its own test suite
 
+### For Reviewers
+
+[Download three PDFs for offline review](./research-distribution/2026-12-14-vap-review/README.md).
+Try the one-page exercise on gaps in decision records, examine the CA01 approval timeline,
+or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums and
+[Japanese reading notes](./research-distribution/2026-12-14-vap-review/README.md#日本語).
+
 ### For Regulators
 
-- [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md) VSO’s technical enquiries and email status on 14 December 2026 (English / 日本語).
+- [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md) VSO’s 14 December 2026 enquiries, updated 15 December with four further replies (English / 日本語).
 - **Legal scope and limits**: VAP v1.2 §1.6 and the Declaration section
 - **Completeness claim level**: VAP v1.2 §4.1.7 and §11.1 (omission-evidence at anchor granularity only)
 - **Contact**: [standards@veritaschain.org](mailto:standards@veritaschain.org)
