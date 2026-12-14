@@ -154,3 +154,40 @@ separate basis for knowing which attempts should have been recorded.
 
 These tests leave the actual signing time, the human operator, enforcement for R-042 and the
 coverage of any other deployment paths unresolved. No workload or production gate was run.
+
+## Attempt coverage and custody
+
+On 14 December 2026 (JST), VSO ran [nine further tests](attempt-coverage.test.mjs) with
+Node.js v24.14.0 on macOS arm64. All nine produced the expected results. These are AI-assisted,
+first-party simulations. Independent external reproduction of this suite remains unconfirmed.
+The [receipt](#receipt-controls) and [deployment](#deployment-controls) suites ran separately.
+
+The dispatcher lists A and B on the enforcing path and C on the advisory path. All three
+use the manifest, policy and environment from the pinned CA01 edition. The synthetic gate
+allows A and refuses B and C. A separate observer reports starts for A and C. The dispatcher
+records no decisions. We know B was refused because we constructed the trial.
+
+| Test | Observation |
+| --- | --- |
+| 1. Compare all three decisions with the starts | Every attempt has one matching row. C starts despite a refusal. |
+| 2. Capture A, A, C | Count and digest match. Reconciliation flags duplicate A and missing B. |
+| 3. Remove B from both sources | The reduced lists agree. The original dispatcher list reveals the gap. |
+| 4. Replace B with D | The comparison reports both missing B and unexpected D. |
+| 5. Preserve B's ID but change its scope | Changing the path, manifest, policy or environment raises a mismatch. |
+| 6. Reorder the rows or change B to allow | Both changes preserve coverage. Both change the ordered log digest. |
+| 7. Vary the list | No list leaves coverage open. An empty list flags all IDs. Duplicate IDs invalidate the list. |
+| 8. Vary recovery access | Two writers can share an owner. A writer can also recover the other copy. |
+| 9. Remove B with recovery rights unknown | The earlier digest detects the edit. Separation remains open. |
+
+The comparison expects one decision per issued ID within this trial. A system that allows
+retries or multiple decisions needs a rule for distinguishing them. Agreement covers only
+the supplied list. It cannot identify a path omitted from both sources or recover a missing
+decision's value. A changed digest alone cannot distinguish reordering from an edited decision.
+
+The checkpoint covers the UTF-8 JSON of an ordered array of fixed local objects. The custody
+test compares the supplied sets of principals with effective write or recovery access. A known
+overlap is enough to identify shared control. An empty intersection applies only to the listed
+rights. The tests run in one process and establish no independent storage or real access rights.
+Whether the original deployment of R-042 required approval remains open.
+
+See the [review procedure](README.md#did-every-attempt-reach-the-decision-log).

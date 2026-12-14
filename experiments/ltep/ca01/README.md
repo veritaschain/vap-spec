@@ -131,6 +131,33 @@ decide which claims the evidence supports and which need more evidence.
 
 Compare your findings with [VSO's deployment controls](first-party-results.md#deployment-controls).
 
+### Did every attempt reach the decision log?
+
+Suppose a dispatcher issued attempts A, B and C. The log contains A, A and C. A reviewer can
+count three entries and reproduce the first checkpoint exactly. Which evidence reveals the
+missing refusal for B? What happens if the dispatcher's list also omits B?
+
+Run the [nine attempt and custody tests](attempt-coverage.test.mjs) with Node.js 24 from the repository root.
+
+```sh
+node --test experiments/ltep/ca01/attempt-coverage.test.mjs
+```
+
+The tests reuse the public release scope. They model the dispatcher, gate, observed starts and
+access rights in memory. For a separate review, record four findings.
+
+1. **Coverage.** Identify who recorded each attempt before the decision, which paths and time
+   window the list covers, and who could change it. Compare IDs, multiplicity, path, manifest,
+   policy and environment. An ID alone cannot tell you the missing decision.
+2. **Execution.** Compare refusals with separately observed starts for those attempts. If the
+   observer missed part of the window, a silent observer leaves the outcome open.
+3. **Change since capture.** Identify the exact bytes covered by the earlier checkpoint and when
+   the reviewer obtained it. Compare the same log against both the current and the earlier copy.
+4. **Control of the copies.** List who can replace the log, the expected list and each checkpoint.
+   Include owners and recovery access. Record any shared controller and any gaps in that inventory.
+
+See [the expected outcomes and limits of these tests](first-party-results.md#attempt-coverage-and-custody).
+
 ## Reproduction of the standalone Python verifier
 
 Bruno Baumgartner (DigiEmu) provided ca01-reference/0.1.0, a standalone Python verifier for the synthetic LTEP-CA01 case. VeritasChain Standards Organization (VSO) ran the unchanged verifier twice on the 6 December 2026 input in a read-only, network-blocked macOS arm64 environment using Python 3.13.5 and cryptography 46.0.4. Both runs matched all seven output lines Bruno reported. All eight Ed25519 signatures and all nine SHA-256 fields verified, and the preservation receipts linked back to the signed approval. In two separate controls, changing one bit in the approval signature or in the synthetic artifact caused the corresponding check to fail. Under the case’s stated key and clock assumptions, the signed approval existed by 10:03:01 UTC on 15 April 2030. The actual signing time, who used the key, and whether the deployment gate enforced prior approval remain unresolved. DigiEmu Core itself was not tested.
