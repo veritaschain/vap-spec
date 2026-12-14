@@ -256,6 +256,7 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Regulators
 
+- [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md) VSO’s technical enquiries and email status on 14 December 2026 (English / 日本語).
 - **Legal scope and limits**: VAP v1.2 §1.6 and the Declaration section
 - **Completeness claim level**: VAP v1.2 §4.1.7 and §11.1 (omission-evidence at anchor granularity only)
 - **Contact**: [standards@veritaschain.org](mailto:standards@veritaschain.org)
