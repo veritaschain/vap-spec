@@ -112,6 +112,7 @@ The proposal's state below is not a new value in the normative status vocabulary
 |----------|------|
 | **Experimental configured-key admission** | [Payment/cloud implementation restriction and regression scope](./experiments/ed25519-key-admission/README.md) — local hardening; normative text and historical evidence remain unchanged |
 | **Experimental secret-value screening** | [Synthetic cases and limits](./experiments/secret-value-screening/README.md) — experimental, unadopted; shows what a third party can and cannot show about the F13 candidate rule; not a production scanner |
+| **LTEP research and CA01** | [Design](./proposals/ltep/README.md) · [Experiments](./experiments/ltep/README.md) · [Synthetic case and reviewer instructions](./experiments/ltep/ca01/README.md) — unadopted research; bounded external review and first-party controls, not a conformance claim |
 | **VAP v1.2 Specification** | [spec/v1.2/VAP_Framework_Specification.md](./spec/v1.2/VAP_Framework_Specification.md) |
 | **Capability Working Drafts (DAP, SMP)** | [capabilities/](./capabilities/README.md) — Working Drafts published for technical discussion; not for production conformance claims; no implementation or conformance test suite |
 | **Change-control preparation** | [Proposed process record](./governance/PROPOSED-CHANGE-PROCESS.md) · [CHANGE-002 candidate inventory](./proposals/CHANGE-002-CANDIDATES.md) · [Candidate text for five core subjects](./proposals/core-text-candidates/README.md) · [Candidate text for three core repair questions](./proposals/integrity-text-candidates/README.md) — discussion drafts only; no effective procedure, formal registration or adoption |
@@ -263,6 +264,65 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 ---
 
 ## Standardization
+
+### Research and profile coordination update — 14 December 2026 (JST)
+
+**Status:** informative progress record. VAP v1.2.0 remains Draft 3; no
+candidate requirement, normative byte contract, profile registration or
+conformance status is changed by this update.
+
+**Long-Term Evidence Preservation (LTEP).** The unadopted
+[research design](./proposals/ltep/README.md) and
+[bounded experiments](./experiments/ltep/README.md) now have a worked
+[synthetic change-approval case, LTEP-CA01](./experiments/ltep/ca01/README.md)
+with a pinned public input, verifier, review worksheet and reference results.
+
+| Evidence | Recorded outcome and scope |
+|----------|----------------------------|
+| [CA01 publication](https://github.com/veritaschain/vap-spec/pull/105), 7 December | Public synthetic case, not a production deployment |
+| [Standalone Python verifier reproduction](https://github.com/veritaschain/vap-spec/pull/106) and [run identification](https://github.com/veritaschain/vap-spec/pull/107), 8–10 December JST | An externally supplied standalone verifier was rerun by VSO. The public checker and recorded runs report 8/8 Ed25519 signatures and 9/9 SHA-256 references matching on the pinned 6 December input |
+| [External case review](https://github.com/veritaschain/vap-spec/pull/108), 13 December | Links between approval, deployment and observed artifact were examined; enforcement remains unresolved |
+| [Receipt controls](https://github.com/veritaschain/vap-spec/pull/110) and [deployment controls](https://github.com/veritaschain/vap-spec/pull/111), 14 December JST | 9 receipt controls and 8 deployment controls reported passing in first-party tests; the latter distinguish enforcing and advisory paths in an in-memory model |
+| [Branching renewal graph](https://github.com/veritaschain/vap-spec/pull/102) | Separate open Draft PR; its recorded hosted tests are not merged research or normative adoption |
+
+A valid renewal signature does not by itself establish the integrity of
+its referenced historical bytes. Likewise, an approval record and a
+workload observation do not establish that a release gate enforced prior
+approval. The CA01 results do not establish human identity, actual
+deployment enforcement, complete observation or independent custody.
+External review and reproduction of a standalone checker for this single
+synthetic case are not a qualifying external VAP implementation or
+independent validation of the framework. Independent reproduction of the
+17 additional receipt/deployment controls remains unconfirmed.
+
+To reproduce the current public CA01 checks with Node.js 24, from the
+repository root:
+
+```sh
+node experiments/ltep/ca01/verify.mjs
+node --test experiments/ltep/ca01/receipt-controls.test.mjs
+node --test experiments/ltep/ca01/deployment-controls.test.mjs
+```
+
+See the [reference results](./experiments/ltep/ca01/first-party-results.md)
+for input identity, recorded execution results and limitations. These are
+research checks, not a conformance test suite.
+
+**VCP change-control coordination.** The
+[13 December informative comparison](./proposals/CHANGE-002-CANDIDATES.md)
+records VCP-PROC-001 in effect, CP-2026-002 adopted (not yet published in
+a versioned specification), and CP-2026-003, -008 and -009 under public
+review. It compares VCP-CP-2026-009 with VAP P12/P13 without selecting a
+preferred construction. See [VAP PR #109](https://github.com/veritaschain/vap-spec/pull/109)
+and the [VCP decision register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md).
+VCP's procedure and decisions do not activate VAP's separate §10.3
+change path. P1, P12 and P13 remain unadopted discussion drafts.
+
+**Remaining work:** independent reproduction of the receipt and deployment
+controls, the existing [experimental independent-verifier challenge](https://github.com/veritaschain/vap-spec/issues/2),
+and explicit cross-profile compatibility review. No new release, review
+window, certification, external implementation count or IETF adoption is
+asserted here.
 
 ### External technical contribution — Paper API -01
 
