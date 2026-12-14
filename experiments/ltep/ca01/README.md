@@ -166,6 +166,14 @@ Bruno Baumgartner (DigiEmu) provided ca01-reference/0.1.0, a standalone Python v
 
 Fabio Baruch reported that all eight Ed25519 signatures verified and all nine SHA-256 references matched in synthetic LTEP-CA01. VSO reproduced those checks. Baruch identified a gap between linking records and establishing enforcement. The deployment names CH-17, and the workload start record shares the artifact digest. These links do not establish that approval preceded deployment or that the release gate required it. VSO did not test the proposed controls.
 
+Ruslan Savko — Founder, Creator and Owner of RS AI Factory.
+
+Savko reported that all eight Ed25519 signatures verified and all nine SHA-256 references matched in synthetic LTEP-CA01. His tests detected all nine alterations. In N07, changing the artifact left all eight signatures valid, while the three artifact digest checks failed. VSO reproduced these outcomes by reconstructing the tests independently. VSO did not run Ruslan’s software or his original test files. Whether approval preceded deployment remains unresolved. This finding is limited to synthetic CA01 and implies no endorsement or platform certification.
+
+William Holidi Hartono, in personal capacity
+
+William Holidi Hartono reviewed synthetic LTEP-CA01 and found insufficient evidence to establish whether approval preceded deployment. VSO matched the four SHA-256 digests he reported for the input file, release manifest, artifact and signed approval. For R-042, the manifest, deployment record and workload start observation identify the same artifact by digest. The role assignment links the verified signing key to the assigned synthetic approver. The records leave open whether that person used the key, when signing occurred, and whether the deployment gate enforced prior approval. The gap in the timing evidence leaves open whether approval preceded deployment.
+
 ## Related work
 
 The [historical-policy experiment](../historical-policy.md) records VSO's 40 developer-run checks on
