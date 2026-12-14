@@ -1,6 +1,6 @@
 # VAP technical enquiries about model changes
 
-**14 December 2026, 17:24 JST (08:24 UTC)** · First-party record by
+**14 December 2026, 21:26 JST (12:26 UTC)** · First-party record by
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.
 [日本語](#日本語)
 
@@ -8,10 +8,11 @@ VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.
 
 Can an auditor establish that a particular model was approved **before** it
 ran? In the [synthetic LTEP-CA01 case](../experiments/ltep/ca01/README.md),
-eight signatures verify and nine digest references match. These checks
-connect the approval, the release manifest and observations of the running
-model. Establishing when the approval existed and whether the deployment
-system enforced it requires additional evidence.
+eight signatures verify and nine digest references match. The approval
+record states 09:58 UTC. The deployment observer recorded 10:00, and the
+archive first observed the signed approval at 10:03. Allowing for the
+archive clock's one-second tolerance, the signed approval existed by
+10:03:01. The signature could have been made before or after deployment.
 
 VSO asked regulators, innovation teams and research organizations which
 evidence they would examine and where to direct a technical discussion.
@@ -21,21 +22,38 @@ show how to test the example.
 
 ## What the mail records establish
 
-This snapshot covers only VSO's 14 December outreach. VSO matched sent
-messages to its contact log and reviewed incoming notices. Each enquiry
-counts once across retries and changes of address.
+After the 17:24 JST snapshot, **staff replied to two enquiries**.
+One reply clarified programme eligibility. The other requested documents.
+VSO sent PDF copies of the case note and the VAP v1.2.0 Draft 3 specification.
 
-| Record | Count | Interpretation |
-| --- | ---: | --- |
-| Enquiries | 117 | 84 new proposals, 7 follow-ups on VAP and 26 introductions to VAP following earlier VCP correspondence |
-| Outgoing messages | 124 | 117 initial messages, 6 retries after delivery failures and 1 redirect |
-| Delivery failures | 7 | VSO retried 6 attempts. One enquiry still lacked a working email route. |
-| Automated responses | 13 | 8 acknowledgements, 1 assignment, 1 pending registration decision, 2 routing notices and 1 inactive mailbox |
-| Awaiting a reply | 115 | Excludes the unresolved delivery failure and the inactive mailbox |
-| Substantive replies | 0 | No technical response from staff identified by the cutoff |
+VSO matched sent messages and replies to its contact log for 14 December.
+Each enquiry has one status, even if VSO sent several messages.
 
-The rows describe different events and overlap. A sent message alone cannot
-confirm delivery. Under the [proposed counting criteria, §4](2026-10-24-counting-criteria.md#4-submission-to-a-regulatory-authority),
+| Status at the cutoff | Enquiries |
+| --- | ---: |
+| Awaiting a first staff reply | 113 |
+| Awaiting a further reply after sending the requested documents | 1 |
+| Eligibility guidance received | 1 |
+| Inactive mailbox | 1 |
+| Unresolved delivery failure | 1 |
+| **Total** | **117** |
+
+**VSO was awaiting 114 replies** at the cutoff, including a response to
+the documents it sent. Neither staff reply contained a technical assessment.
+
+### Enquiries and messages
+
+- **117 enquiries** comprised 84 new proposals, 7 VAP follow-ups and 26
+  introductions to VAP following earlier VCP correspondence.
+- **125 outgoing messages** comprised 117 initial messages, 6 retries
+  after delivery failures, 1 redirect and 1 reply with two PDF attachments.
+  One of the 7 delivery failures remained unresolved.
+- **13 automated notices** comprised 8 acknowledgements, 1 assignment,
+  1 pending registration decision, 2 routing notices and 1 inactive mailbox.
+  Automated notices can precede a staff reply to the same enquiry.
+
+A sent message alone cannot confirm delivery. Under the
+[proposed counting criteria, §4](2026-10-24-counting-criteria.md#4-submission-to-a-regulatory-authority),
 a regulatory submission requires a named authority, a document version and
 evidence of receipt or reply. This record makes no count of regulatory
 submissions. It establishes no approval, adoption, implementation or
@@ -45,25 +63,48 @@ conformance. Correspondence and recipient details remain private.
 
 ## 日本語
 
-**2026年12月14日 17時24分（日本時間）時点**。VeritasChain株式会社が運営する
+**2026年12月14日 21時26分（日本時間）時点**。VeritasChain株式会社が運営する
 VeritasChain Standards Organization（VSO）が当日の送信記録と受信通知を照合した。
 
 ### 技術照会の内容
 
 稼働したモデルが稼働前に承認されていたと、第三者はどこまで確認できるか。
 [合成事例 LTEP-CA01](../experiments/ltep/ca01/README.md) では、署名8件を検証でき、
-ハッシュ値の参照9件が一致する。承認記録が存在した時刻や、承認のない稼働を
-システムが防いだことを確かめるには追加の証拠が要る。VSOは規制当局、
-イノベーション窓口、研究機関などに、検討すべき証拠や適切な相談先を照会した。
+ハッシュ値の参照9件が一致する。承認記録の記載時刻は9時58分、デプロイの観測は
+10時、保管機関が署名済みの承認記録を初めて観測したのは10時3分だった（すべてUTC）。
+保管機関の時計の誤差を考慮すると、10時3分1秒までに署名済みの承認記録が存在したことは
+確認できる。デプロイ前に署名されたかどうかは、この証拠だけでは判断できない。
 
-### 当日の記録
+VSOは規制当局、イノベーション窓口、研究機関などに、検討すべき証拠や適切な相談先を照会した。
 
-同じ案件の再送と宛先変更をまとめると、照会は117件。内訳は新規提案84件、
-VAPの既存相談7件、過去にVCPについて連絡した先へのVAPの紹介26件だった。
+### 回答状況
 
-- 送信124通には、不達後の再送6通と窓口案内に従った再送1通を含む。不達通知7件のうち1件は未解決。
-- 自動通知13件の内訳は、受付8件、担当割当1件、登録可否の連絡待ち1件、窓口案内2件、窓口停止1件。
-- 未解決の不達と窓口停止を除く115件が回答待ち。確認時点で担当者からの技術回答は0件。
+17時24分の集計後、**2件の照会に担当者から返信があった**。1件は参加条件の案内、
+もう1件は資料の送付依頼だった。後者には合成事例の解説とVAP v1.2.0 Draft 3の
+仕様書をPDFで送付した。
+
+VSOは12月14日の照会記録を送受信メールと照合した。再送、宛先変更、資料の追加送付を
+同一案件にまとめ、各案件を次のいずれかに分類した。
+
+| 集計時点の状況 | 案件数 |
+| --- | ---: |
+| 担当者からの初回回答待ち | 113 |
+| 依頼された資料を送付し、次の回答待ち | 1 |
+| 参加条件の案内を受領 | 1 |
+| 窓口停止 | 1 |
+| 不達未解決 | 1 |
+| **合計** | **117** |
+
+**回答待ちは計114件**。このうち1件は担当者からの依頼で資料を送付し、次の回答を待っている。
+担当者からの返信2件に、提案の技術評価は含まれていない。
+
+### 照会とメールの内訳
+
+- **照会117件**の内訳は新規提案84件、VAPの既存相談7件、VCPの連絡先へのVAPの紹介26件。
+- **送信125通**の内訳は各案件の初回送信117通、不達後の再送6通、窓口案内に従った再送1通、
+  PDFを2点添付した返信1通。不達通知7件のうち1件は未解決。
+- **自動通知13件**の内訳は受付8件、担当割当1件、登録可否の連絡待ち1件、窓口案内2件、
+  窓口停止1件。同じ案件で自動通知の後に担当者から返信が届く場合がある。
 
 送信記録だけでは相手先での受領は確認できない。
 [集計基準案の第4項](2026-10-24-counting-criteria.md#4-submission-to-a-regulatory-authority)
