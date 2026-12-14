@@ -33,6 +33,8 @@ jobs:
         run: node --test experiments/ltep/ca01/receipt-controls.test.mjs
       - name: Compare LTEP-CA01 deployment paths and checkpoint evidence
         run: node --test experiments/ltep/ca01/deployment-controls.test.mjs
+      - name: Reconcile LTEP-CA01 attempts and examine checkpoint custody
+        run: node --test experiments/ltep/ca01/attempt-coverage.test.mjs
       - name: Run E-series and T-series lab checks
         run: |
           set -euo pipefail
