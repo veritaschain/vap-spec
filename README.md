@@ -263,7 +263,7 @@ or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums 
 
 ### For Regulators
 
-- [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md) VSO’s technical enquiries and email status on 14 December 2026 (English / 日本語).
+- [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md) VSO’s 14 December 2026 enquiries, updated 15 December with four further replies (English / 日本語).
 - **Legal scope and limits**: VAP v1.2 §1.6 and the Declaration section
 - **Completeness claim level**: VAP v1.2 §4.1.7 and §11.1 (omission-evidence at anchor granularity only)
 - **Contact**: [standards@veritaschain.org](mailto:standards@veritaschain.org)
