@@ -284,3 +284,43 @@ withdrawal and lookup rule are hypothetical. CA01 supplies no such history or ga
 The timing of the original approval and enforcement for R-042 remain unresolved.
 
 See the [review questions](README.md#what-did-the-gate-learn-from-a-status-lookup).
+
+## Approval scope
+
+On 15 December 2026 (JST), VSO ran [seven offline tests](approval-scope.test.mjs) with
+Node.js v24.14.0 on macOS arm64. All seven passed in this AI-assisted, first-party simulation.
+Independent external reproduction of these tests remains unconfirmed.
+
+**Two approvals can verify under the same key and cover different builds.** Build A uses the
+manifest and synthetic bytes from the public case. Build B changes one bit of the artifact
+and updates its digest in a copy of the manifest. Both builds retain the same release, model,
+version and environment. Both lab approvals name the same change and policy. Only the manifest
+digest differs in the two approval statements.
+
+The trial generates a new Ed25519 key pair in memory on each run and signs both statements.
+It identifies each approval by SHA-256 over its exact statement bytes followed by the raw
+signature. The identifiers change across runs. The comparisons below hold within a single run.
+The lab assumes both approvals are available before the decision.
+
+| Requested build | Approval presented | Gate rule | Decision | Observed start |
+| --- | --- | --- | --- | --- |
+| A | A | All three paths | Allow | A |
+| A | B | Compare the manifest and enforce the decision | Refuse | None |
+| A | B | Omit the manifest comparison and enforce the decision | Allow | A |
+| A | B | Compare the manifest and ignore the decision | Refuse | A |
+
+Each row resets the attempt. All paths check the signature, change, policy and environment.
+The observer records a digest of the selected bytes on every simulated start. The two enforcing
+paths also give the corresponding results when the roles of A and B are reversed.
+
+Remove the evaluated approval ID from the first and third rows’ decision records. The remaining
+records, the observed start and the pair of archived approvals are identical. Keeping that ID
+distinguishes the inputs. To distinguish the second and fourth rows, the reviewer also needs
+an observation of the start. A refusal alone leaves the outcome open.
+
+An edited statement or a signature from another key fails authentication on both enforcing
+paths. Reusing an allow decision with a changed or missing request field produces no start.
+
+This trial trusts its in-memory decisions and assumes complete observation of a single callback.
+It establishes neither the timing of the original approval nor which checks governed R-042.
+No real deployment ran. See the [review questions](README.md#which-approval-did-the-gate-evaluate).

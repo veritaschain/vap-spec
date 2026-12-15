@@ -289,9 +289,9 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | Record | Outcome and scope |
 |--------|-------------------|
 | Byte checks ([checker](./experiments/ltep/ca01/verify.mjs)) | 8 Ed25519 signatures and 9 SHA-256 fields verify on the 6 December input |
-| VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | 43 tests in five suites pass in VSO's CI: receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9) and authority lookups (8). These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
+| VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | VSO ran 50 tests in six suites. Receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9), authority lookups (8) and [approval scope](./experiments/ltep/ca01/first-party-results.md#approval-scope) (7) all passed locally. These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
-| [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the last two test suites |
+| [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup and approval scope suites |
 | [Enquiries of 14 December](./disclosures/2026-12-14-vap-outreach.md) | 117 enquiries, with replies tracked in the dated record. It establishes no approval, adoption or conformance |
 
 The signatures verify and the digests match. The records still leave open whether
