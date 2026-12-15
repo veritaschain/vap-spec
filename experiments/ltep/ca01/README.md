@@ -184,6 +184,33 @@ For a separate review, answer these questions independently.
 The experiment adds hypothetical observations and a single-use rule. The original records
 do not supply them. Compare your assessment with the [VSO results](first-party-results.md#execution-evidence).
 
+### What did the gate learn from a status lookup?
+
+Suppose an authority withdraws permission while a lookup is in flight. The gate receives
+an answer saying the grant is active. Was the answer already stale when the source read
+the status? Did it reach the gate before the decision? Would a different answer have
+changed the decision?
+
+Run the [eight lookup tests](authority-lookup.test.mjs) from the repository root with Node.js 24.
+
+```sh
+node --test experiments/ltep/ca01/authority-lookup.test.mjs
+```
+
+The signed approval digest identifies the subject. The trial adds a status service and
+an observer. For each attempt, record the following separately.
+
+| Question | Evidence to look for |
+| --- | --- |
+| Was a check required? | The rule in force, its scope and any applicable exception. |
+| Was a request made? | The attempt ID and approval digest, plus the paths and interval covered by the observer. A gap leaves the question open. |
+| Was the answer current? | The returned version, source read time and authority history. Compare the version at both the read and the decision. |
+| Was the answer available in time? | Evidence of receipt at the gate and its order relative to the decision. |
+| Did it affect the decision? | A controlled replay that varies the returned status while holding the attempt and timing fixed. |
+
+Preserve the original decision. Record any later comparison against the authority history
+as a separate assessment. See the [VSO results](first-party-results.md#authority-lookups).
+
 ## Reproduction of the standalone Python verifier
 
 Bruno Baumgartner (DigiEmu) provided ca01-reference/0.1.0, a standalone Python verifier for the synthetic LTEP-CA01 case. VeritasChain Standards Organization (VSO) ran the unchanged verifier twice on the 6 December 2026 input in a read-only, network-blocked macOS arm64 environment using Python 3.13.5 and cryptography 46.0.4. Both runs matched all seven output lines Bruno reported. All eight Ed25519 signatures and all nine SHA-256 fields verified, and the preservation receipts linked back to the signed approval. In two separate controls, changing one bit in the approval signature or in the synthetic artifact caused the corresponding check to fail. Under the case’s stated key and clock assumptions, the signed approval existed by 10:03:01 UTC on 15 April 2030. The actual signing time, who used the key, and whether the deployment gate enforced prior approval remain unresolved. DigiEmu Core itself was not tested.
