@@ -1,11 +1,21 @@
 # VAP technical enquiries about model changes
 
-**15 December 2026, 02:00 JST (14 December, 17:00 UTC)** · First-party record by
+**15 December 2026, 17:40 JST (08:40 UTC)** · First-party record by
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.
 [日本語](#日本語)
 
-VSO received **direct replies to 10 of the 117 enquiries** it sent on 14 December (JST).
-None included a technical assessment. This record excludes enquiries opened on 15 December.
+VSO received **direct replies to 11 of the 117 enquiries** it sent on 14 December (JST).
+None included a technical assessment. All counts below cover those 117 enquiries only.
+
+## Update since 02:00 JST
+
+One more contact replied. VSO clarified the scope of its enquiry and is awaiting
+a follow-up. The number awaiting a first reply fell from 105 to 104 and the number
+awaiting a follow-up rose from 5 to 6. **The total stayed at 110.**
+
+**Separate enquiry opened on 15 December.** VSO asked which format the recipient
+would accept for a formal letter. The letter remained unsent at the cutoff.
+This exchange is outside the totals below.
 
 ## Question for reviewers
 
@@ -26,10 +36,10 @@ show how to test the example.
 The [offline review guide](../research-distribution/2026-12-14-vap-review/README.md) includes the case note
 and draft specification as PDFs. Its separate exercise on missing observations is outside the enquiry count.
 
-## Four further replies
+## Four replies recorded by 02:00 JST
 
-After the [23:12 JST snapshot][previous], VSO received and answered four more
-replies to existing enquiries. Two of these conversations remain open.
+Between the [23:12 JST snapshot][previous] and the [02:00 JST update][morning],
+VSO received and answered four replies. Two of these conversations remain open.
 
 | What the contact reported or requested | What VSO did |
 | --- | --- |
@@ -43,36 +53,37 @@ alone cannot establish whether the other authority received or reviewed the mate
 
 ## Status of the 14 December enquiries
 
-On 14 December, [two enquiries][earlier] had received direct replies by 21:26 JST
-and [six][previous] by 23:12 JST. VSO matched each reply to the original enquiry.
-Each column counts every enquiry once. Both times are in JST.
+The number of enquiries with a direct reply rose from [two][earlier] to [six][previous]
+on 14 December, then to [ten][morning] and eleven on 15 December. Each column counts
+each enquiry once. All times are JST.
 
-| Status | 14 Dec, 23:12 | 15 Dec, 02:00 |
-| --- | ---: | ---: |
-| Awaiting a first direct reply | 109 | 105 |
-| Receipt acknowledged, awaiting further handling | 2 | 2 |
-| Requested material sent, awaiting a further reply | 1 | 2 |
-| Call proposed, awaiting confirmation | 0 | 1 |
-| Eligibility guidance received | 1 | 1 |
-| Scope of the channel clarified | 2 | 2 |
-| Another authority identified | 0 | 1 |
-| Prior forwarding confirmed | 0 | 1 |
-| Inactive mailbox | 1 | 1 |
-| Unresolved delivery failure | 1 | 1 |
-| **Total** | **117** | **117** |
+| Status | 14 Dec, 23:12 | 15 Dec, 02:00 | 15 Dec, 17:40 |
+| --- | ---: | ---: | ---: |
+| Awaiting a first direct reply | 109 | 105 | 104 |
+| Receipt acknowledged, awaiting further handling | 2 | 2 | 2 |
+| Requested material sent, awaiting a further reply | 1 | 2 | 2 |
+| Call proposed, awaiting confirmation | 0 | 1 | 1 |
+| Scope clarified by VSO, awaiting follow-up | 0 | 0 | 1 |
+| Eligibility guidance received | 1 | 1 | 1 |
+| Scope of the channel clarified by the recipient | 2 | 2 | 2 |
+| Another authority identified | 0 | 1 | 1 |
+| Prior forwarding confirmed | 0 | 1 | 1 |
+| Inactive mailbox | 1 | 1 | 1 |
+| Unresolved delivery failure | 1 | 1 | 1 |
+| **Total** | **117** | **117** | **117** |
 
-The number of enquiries awaiting a reply **fell from 112 to 110** (the first four rows).
-VSO was awaiting 105 first replies and five follow-ups. The referral and the forwarding
-confirmation resolved the two questions about where to direct an enquiry.
+The first five rows cover enquiries awaiting replies. At the cutoff, VSO was waiting
+for **104 first replies and 6 follow-ups**. The referral and forwarding confirmation
+had resolved the two questions about where to direct an enquiry.
 
 ### Enquiries and messages
 
 - **117 enquiries** comprised 84 new proposals, 7 VAP follow-ups and 26
   introductions to VAP following earlier VCP correspondence.
-- **132 outgoing emails** comprised 128 on 14 December and 4 on 15 December.
-  The previous 125 included 117 initial emails, 6 retries, 1 redirect and
-  1 reply with two PDFs. VSO then sent 3 thank-you emails and the 4 replies above.
-  One of the 7 delivery failures remained unresolved.
+- **133 outgoing emails** comprised 128 on 14 December and 5 on 15 December.
+  The [02:00 record][morning] accounts for the first 132. The additional email
+  clarified the scope of an existing enquiry. One of the 7 delivery failures remained
+  unresolved.
 - **14 automated notices** comprised the [13 previously recorded][previous] and
   1 out-of-office response. Automated notices do not count as direct replies.
 
@@ -87,10 +98,18 @@ conformance. Correspondence and recipient details remain private.
 
 ## 日本語
 
-**2026年12月15日 2時00分（日本時間）時点**。VeritasChain株式会社が運営する
+**2026年12月15日 17時40分（日本時間）時点**。VeritasChain株式会社が運営する
 VeritasChain Standards Organization（VSO）が**12月14日に送った照会117件**を追跡した。
-15日に新たに開始した照会は含めていない。**個別の返信があったのは10件**で、
-いずれの返信にも提案に対する技術評価は含まれていない。
+**個別の返信があったのは11件**で、提案に対する技術評価は含まれていない。
+以下の集計は14日開始の117件に限る。
+
+### 15日2時以降の更新
+
+新たに1件の返信があり、VSOが照会の趣旨を説明した。初回返信待ちから次の連絡待ちに
+1件移ったため、**回答待ちの合計は110件のまま**となった。
+
+**15日開始の別件**では、VSOが公式書簡の提出形式を先方に問い合わせた。
+集計時点で書簡は未送付。このやり取りは集計に含めていない。
 
 ### 技術照会の内容
 
@@ -106,9 +125,9 @@ VSOは規制当局、イノベーション窓口、研究機関などに、検�
 [オフライン閲覧ガイド](../research-distribution/2026-12-14-vap-review/README.md#日本語)から、
 CA01の事例と仕様書をPDFで入手できる。同梱の観測に関する演習は照会件数に含めていない。
 
-### 新たに返信があった4件
+### 15日2時までに追加した4件
 
-[14日23時12分の集計][previous]以降、既存の照会4件に新たに返信が届いた。
+[14日23時12分][previous]から[15日2時][morning]までに、既存の照会4件に返信が届いた。
 VSOは4件すべてに返信し、このうち2件は先方からの次の連絡を待っている。
 
 | 先方からの連絡 | VSOの対応 |
@@ -122,32 +141,33 @@ VSOは4件すべてに返信し、このうち2件は先方からの次の連絡
 
 ### 12月14日の照会に対する回答状況
 
-個別の返信があった照会は[14日21時26分][earlier]に2件、[同日23時12分][previous]に6件だった。
-その後の返信も元の照会に紐づけ、各時点で各照会を1つの区分にだけ計上した。時刻はすべて日本時間。
+個別の返信があった照会は[14日21時26分][earlier]に2件、[同日23時12分][previous]に6件、
+[15日2時][morning]に10件、同日17時40分に11件となった。各時点で照会1件につき
+1つの区分に計上した。時刻はすべて日本時間。
 
-| 状況 | 14日23時12分 | 15日2時00分 |
-| --- | ---: | ---: |
-| 自動通知を除く初回返信待ち | 109 | 105 |
-| 受付の連絡を受け、今後の対応待ち | 2 | 2 |
-| 依頼された資料を送付し、次の回答待ち | 1 | 2 |
-| 面談候補を提示し、日程の確認待ち | 0 | 1 |
-| 参加条件の案内を受領 | 1 | 1 |
-| 窓口の対応範囲の案内を受領 | 2 | 2 |
-| 別の所管当局の案内を受領 | 0 | 1 |
-| 別の当局への転送を確認 | 0 | 1 |
-| 窓口停止 | 1 | 1 |
-| 不達未解決 | 1 | 1 |
-| **合計** | **117** | **117** |
+| 状況 | 14日23時12分 | 15日2時00分 | 15日17時40分 |
+| --- | ---: | ---: | ---: |
+| 自動通知を除く初回返信待ち | 109 | 105 | 104 |
+| 受付の連絡を受け、今後の対応待ち | 2 | 2 | 2 |
+| 依頼された資料を送付し、次の回答待ち | 1 | 2 | 2 |
+| 面談候補を提示し、日程の確認待ち | 0 | 1 | 1 |
+| VSOが照会の趣旨を説明し、次の連絡待ち | 0 | 0 | 1 |
+| 参加条件の案内を受領 | 1 | 1 | 1 |
+| 先方から窓口の対応範囲の案内を受領 | 2 | 2 | 2 |
+| 別の所管当局の案内を受領 | 0 | 1 | 1 |
+| 別の当局への転送を確認 | 0 | 1 | 1 |
+| 窓口停止 | 1 | 1 | 1 |
+| 不達未解決 | 1 | 1 | 1 |
+| **合計** | **117** | **117** | **117** |
 
-**回答待ちは112件から110件に減少した**（表の上から4行）。初回返信待ちは105件、
-次の連絡待ちは5件。所管当局の案内と転送確認の2件は、照会した窓口とのやり取りを終えた。
+表の上から5行が回答待ちに該当する。集計時点で**初回返信待ち104件、次の連絡待ち6件**。
+所管当局の案内と転送確認の2件は、照会した窓口とのやり取りを終えた。
 
 ### 照会とメールの内訳
 
 - **照会117件**の内訳は新規提案84件、VAPの既存相談7件、VCPの連絡先へのVAPの紹介26件。
-- **送信132通**のうち14日が128通、15日が4通。前回の125通は初回送信117通、
-  不達後の再送6通、窓口変更に伴う再送1通、PDFを2点添付した返信1通。
-  その後にお礼3通と今回の返信4通を送った。不達通知7件のうち1件は未解決。
+- **送信133通**のうち14日が128通、15日が5通。[15日2時までの132通][morning]に、
+  照会の趣旨を説明した返信1通を加えた。不達通知7件のうち1件は未解決。
 - **自動通知14件**は[前回までの13件][previous]と不在通知1件。個別の返信には数えていない。
 
 送信記録だけでは相手先での受領は確認できない。
@@ -157,4 +177,5 @@ VSOは4件すべてに返信し、このうち2件は先方からの次の連絡
 
 [earlier]: https://github.com/veritaschain/vap-spec/blob/e1b3d7489efa23e788ebb03e32d5181e6300acde/disclosures/2026-12-14-vap-outreach.md
 [previous]: https://github.com/veritaschain/vap-spec/blob/3b4fab86d62261661716b2782f9f056c4ba82b0b/disclosures/2026-12-14-vap-outreach.md
+[morning]: https://github.com/veritaschain/vap-spec/blob/a06626ed5e8689caebe1172aeb089a8904274090/disclosures/2026-12-14-vap-outreach.md
 [tests]: ../experiments/ltep/ca01/first-party-results.md#attempt-coverage-and-custody
