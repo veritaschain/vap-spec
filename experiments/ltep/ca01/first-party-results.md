@@ -241,3 +241,45 @@ monitoring, independent custody, behavior under concurrent retries or enforcemen
 The original approval timing remains unresolved. No workload or external system ran.
 
 See the [review questions](README.md#what-can-a-silent-observer-establish).
+
+## Authority lookups
+
+On 15 December 2026 (JST), VSO ran [eight offline tests](authority-lookup.test.mjs) with
+Node.js v24.14.0 on macOS arm64. All eight passed in this AI-assisted, first-party simulation.
+Independent external reproduction of these eight tests remains unconfirmed.
+
+The trial uses exact ticks, unrelated to the UTC timestamps in CA01. The gate can send
+one request per attempt before its decision at tick 12. When present, the request goes
+out at tick 6. Version 1 permits use. In the main comparison, version 2 withdraws permission
+from tick 10. The observer can compare the response with a separate history of that change.
+
+| Response | Read | Received | Matches at read | Matches at decision | Arrival relative to decision |
+| --- | ---: | ---: | --- | --- | --- |
+| Version 1 | 8 | 11 | Yes | No | Before |
+| Version 1 | 10 | 11 | No | No | Before |
+| Version 2 | 10 | 11 | Yes | Yes | Before |
+| Version 2 | 10 | 12 | Yes | Yes | Order unknown |
+| Version 2 | 10 | 13 | Yes | Yes | After |
+
+The first two answers reach the gate at the same time. Only the source read time
+distinguishes an answer that aged in transit from one that was stale at the source.
+The last row matches the authority at decision time but arrives too late to inform the decision.
+Moving the withdrawal to tick 12 still changes the status at the decision. Moving it to tick 13
+leaves version 1 in force at tick 12.
+
+An empty capture supports a finding of no request only within a fully observed window
+for that attempt. A captured request with no recorded response leaves arrival unknown.
+Without a history of the change, the reviewer can still report delivery while leaving
+both version comparisons open. The model flags missing attempt IDs, duplicate exchanges,
+conflicting approval digests, unknown versions and invalid timing as ambiguous.
+
+**Did the gate use the answer?** In the second row, both simulated gates record the same
+exchange and allow the attempt. Replacing only version 1 with version 2 produces the third
+row. The gate that checks the answer refuses. The advisory path still allows. This comparison
+tests the decision alone. It says nothing about which workload started.
+
+The trial assumes truthful observations and stipulated coverage. The status service,
+withdrawal and lookup rule are hypothetical. CA01 supplies no such history or gate trace.
+The timing of the original approval and enforcement for R-042 remain unresolved.
+
+See the [review questions](README.md#what-did-the-gate-learn-from-a-status-lookup).

@@ -37,6 +37,8 @@ jobs:
         run: node --test experiments/ltep/ca01/attempt-coverage.test.mjs
       - name: Test LTEP-CA01 start observations and approval use
         run: node --test experiments/ltep/ca01/execution-evidence.test.mjs
+      - name: Compare LTEP-CA01 authority lookups with status at decision time
+        run: node --test experiments/ltep/ca01/authority-lookup.test.mjs
       - name: Run E-series and T-series lab checks
         run: |
           set -euo pipefail
