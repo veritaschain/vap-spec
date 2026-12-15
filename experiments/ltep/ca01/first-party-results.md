@@ -1,7 +1,8 @@
 # VSO reference results for LTEP-CA01
 
-VeritasChain Standards Organization (VSO) performed this AI-assisted check on 7 December 2026.
-It covers one synthetic change approval, edition 2026-12-06.
+VeritasChain Standards Organization (VSO) began these AI-assisted checks on 7 December 2026
+and added to them through 15 December 2026. Each section states its own date.
+They cover one synthetic change approval, edition 2026-12-06.
 The [worksheet](LTEP-CA01-worksheet.txt) is available for reviewers to record their own findings.
 
 ## Byte checks

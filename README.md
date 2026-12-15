@@ -31,6 +31,8 @@ VAP's scope is deliberately strict: **domains where system failures can cause ir
 
 **Disclosure reviewed 11 November 2026; latest published count dated 25 October 2026:** **zero external implementations** of VAP or any VAP profile, and **zero Evidence Packs accepted in any proceeding**. The count's original date is retained; this review does not assert a newly measured global count. How these items will be counted is set out in the [proposed counting criteria](disclosures/2026-10-24-counting-criteria.md).
 
+**Reviewed 15 December 2026:** the four external contributions recorded for the synthetic [LTEP-CA01 case](experiments/ltep/ca01/README.md) leave both counts at zero. A synthetic fixture is outside the proposed criteria for an external implementation. VSO reports no count of independent verifications or reproductions while the disclosures that those criteria require are unrecorded. See the [dated note](disclosures/2026-12-15-ca01-external-reviews.md).
+
 **Commercial disclosure correction — 24 October 2026:** the previously published paid-service contract figure has not been substantiated through reconciliation with primary records. It is withdrawn from current public claims pending that review; this does **not** establish a count of zero. No verified contract count, customer count or revenue figure is asserted here. Commercial service activity must be distinguished from external implementations, independent validation and accepted Evidence Packs. See the [dated correction and counting criteria](disclosures/2026-10-24-commercial-contracts.md). Previously distributed fixed source and evidence archives remain unchanged.
 
 VAP has not been adopted by, and carries no standing within, the IETF, ISO/IEC JTC 1/SC 42, ITU-T, or any other established standards body.
@@ -112,6 +114,7 @@ The proposal's state below is not a new value in the normative status vocabulary
 |----------|------|
 | **Experimental configured-key admission** | [Payment/cloud implementation restriction and regression scope](./experiments/ed25519-key-admission/README.md) — local hardening; normative text and historical evidence remain unchanged |
 | **Experimental secret-value screening** | [Synthetic cases and limits](./experiments/secret-value-screening/README.md) — experimental, unadopted; shows what a third party can and cannot show about the F13 candidate rule; not a production scanner |
+| **LTEP research and the CA01 case** | [Design](./proposals/ltep/README.md) · [Experiments](./experiments/ltep/README.md) · [Synthetic case and reviewer instructions](./experiments/ltep/ca01/README.md) · [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) · [How the external reviews are counted](./disclosures/2026-12-15-ca01-external-reviews.md) — unadopted research on one synthetic case; first-party tests and external reviews, not a conformance claim |
 | **VAP v1.2 Specification** | [spec/v1.2/VAP_Framework_Specification.md](./spec/v1.2/VAP_Framework_Specification.md) |
 | **Capability Working Drafts (DAP, SMP)** | [capabilities/](./capabilities/README.md) — Working Drafts published for technical discussion; not for production conformance claims; no implementation or conformance test suite |
 | **Change-control preparation** | [Proposed process record](./governance/PROPOSED-CHANGE-PROCESS.md) · [CHANGE-002 candidate inventory](./proposals/CHANGE-002-CANDIDATES.md) · [Candidate text for five core subjects](./proposals/core-text-candidates/README.md) · [Candidate text for three core repair questions](./proposals/integrity-text-candidates/README.md) — discussion drafts only; no effective procedure, formal registration or adoption |
@@ -271,6 +274,38 @@ or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums 
 ---
 
 ## Standardization
+
+### Research update — 15 December 2026
+
+**Informative.** VAP v1.2.0 remains Draft 3. Nothing below changes a requirement,
+a candidate text, a profile status or a published count. Figures are those on
+`main` at `a83eeaa` (15 December 2026, 08:52 UTC).
+
+**LTEP-CA01.** The unadopted Long-Term Evidence Preservation research
+([design](./proposals/ltep/README.md), [experiments](./experiments/ltep/README.md))
+has a worked [synthetic change-approval case](./experiments/ltep/ca01/README.md).
+It asks whether a reviewer can establish that a model was approved before it ran.
+
+| Record | Outcome and scope |
+|--------|-------------------|
+| Byte checks ([checker](./experiments/ltep/ca01/verify.mjs)) | 8 Ed25519 signatures and 9 SHA-256 fields verify on the 6 December input |
+| VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | 43 tests in five suites pass in VSO's CI: receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9) and authority lookups (8). These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
+| External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
+| [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the last two test suites |
+| [Enquiries of 14 December](./disclosures/2026-12-14-vap-outreach.md) | 117 enquiries, with replies tracked in the dated record. It establishes no approval, adoption or conformance |
+
+The signatures verify and the digests match. The records still leave open whether
+approval preceded deployment and whether a release gate required it. No test ran a
+live workload. The separate [branching renewal graph](https://github.com/veritaschain/vap-spec/pull/102)
+remains an open draft.
+
+**VCP change control.** VCP-PROC-001 took effect and VCP-CP-2026-002 was adopted on
+13 December 2026. CP-2026-003, -008 and -009 are under public review
+([VCP register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md)).
+The [13 December note in the candidate inventory](./proposals/CHANGE-002-CANDIDATES.md)
+compares VCP-CP-2026-009 with candidates P12 and P13 without choosing between them.
+VCP's procedure does not activate the change path of VAP v1.2 §10.3. Every VAP
+candidate remains unadopted.
 
 ### External technical contribution — Paper API -01
 

@@ -227,6 +227,13 @@ William Holidi Hartono, in personal capacity
 
 William Holidi Hartono reviewed synthetic LTEP-CA01 and found insufficient evidence to establish whether approval preceded deployment. VSO matched the four SHA-256 digests he reported for the input file, release manifest, artifact and signed approval. For R-042, the manifest, deployment record and workload start observation identify the same artifact by digest. The role assignment links the verified signing key to the assigned synthetic approver. The records leave open whether that person used the key, when signing occurred, and whether the deployment gate enforced prior approval. The gap in the timing evidence leaves open whether approval preceded deployment.
 
+### How these contributions are counted
+
+None of the four contributions above changes VSO's published implementation counts, and VSO reports no
+count of independent verifications or reproductions for them. The
+[dated note](../../../disclosures/2026-12-15-ca01-external-reviews.md) gives the reasons and records a
+limit on VSO's re-run of the standalone verifier.
+
 ## Related work
 
 The [historical-policy experiment](../historical-policy.md) records VSO's 40 developer-run checks on
