@@ -211,6 +211,29 @@ an observer. For each attempt, record the following separately.
 Preserve the original decision. Record any later comparison against the authority history
 as a separate assessment. See the [VSO results](first-party-results.md#authority-lookups).
 
+### Which approval did the gate evaluate?
+
+Two builds carry the same release label. Each has an approval signed by the same test key.
+A reviewer has both approvals, an allow decision for the requested build and an observation
+that the build started. Can they tell which approval the gate used?
+
+Run the [seven approval scope tests](approval-scope.test.mjs) with Node.js 24 from the repository root.
+
+```sh
+node --test experiments/ltep/ca01/approval-scope.test.mjs
+```
+
+Keep one build fixed and change only the approval presented. Then repeat for the other build.
+For each run, record the attempt ID, requested manifest digest, digest of the signed approval
+the gate evaluated, decision and separately observed start. Compare these three questions.
+
+1. Does the signature verify under the expected test key?
+2. Does the signed approval cover the exact manifest in the request?
+3. If the gate refuses, what does the observer record on that path?
+
+The lab creates both approvals in memory. The original case contains no second build or
+gate trace. Compare your answers with [VSO’s results](first-party-results.md#approval-scope).
+
 ## Reproduction of the standalone Python verifier
 
 Bruno Baumgartner (DigiEmu) provided ca01-reference/0.1.0, a standalone Python verifier for the synthetic LTEP-CA01 case. VeritasChain Standards Organization (VSO) ran the unchanged verifier twice on the 6 December 2026 input in a read-only, network-blocked macOS arm64 environment using Python 3.13.5 and cryptography 46.0.4. Both runs matched all seven output lines Bruno reported. All eight Ed25519 signatures and all nine SHA-256 fields verified, and the preservation receipts linked back to the signed approval. In two separate controls, changing one bit in the approval signature or in the synthetic artifact caused the corresponding check to fail. Under the case’s stated key and clock assumptions, the signed approval existed by 10:03:01 UTC on 15 April 2030. The actual signing time, who used the key, and whether the deployment gate enforced prior approval remain unresolved. DigiEmu Core itself was not tested.
