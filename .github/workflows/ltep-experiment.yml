@@ -35,6 +35,8 @@ jobs:
         run: node --test experiments/ltep/ca01/deployment-controls.test.mjs
       - name: Reconcile LTEP-CA01 attempts and examine checkpoint custody
         run: node --test experiments/ltep/ca01/attempt-coverage.test.mjs
+      - name: Test LTEP-CA01 start observations and approval use
+        run: node --test experiments/ltep/ca01/execution-evidence.test.mjs
       - name: Run E-series and T-series lab checks
         run: |
           set -euo pipefail
