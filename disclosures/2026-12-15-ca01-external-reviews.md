@@ -1,6 +1,6 @@
 # External reviews of LTEP-CA01 and the implementation-status disclosure
 
-**15 December 2026, 18:10 JST (09:10 UTC)** · First-party record by
+**15 December 2026, 18:00 JST (09:00 UTC)** · First-party record by
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.
 Prepared with AI assistance. [日本語](#日本語)
 
@@ -105,7 +105,7 @@ reviews on their merits and adopts nothing.
 
 ## 日本語
 
-**2026年12月15日 18時10分（日本時間）時点**。VeritasChain株式会社が運営する
+**2026年12月15日 18時00分（日本時間）時点**。VeritasChain株式会社が運営する
 VeritasChain Standards Organization（VSO）による第一者の記録。AIの支援を受けて作成した。
 
 [LTEP-CA01の手順書](../experiments/ltep/ca01/README.md)は、外部からの寄与を4件記録している。
