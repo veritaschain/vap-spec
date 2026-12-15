@@ -191,3 +191,53 @@ rights. The tests run in one process and establish no independent storage or rea
 Whether the original deployment of R-042 required approval remains open.
 
 See the [review procedure](README.md#did-every-attempt-reach-the-decision-log).
+
+## Execution evidence
+
+On 15 December 2026 (JST), VSO ran [nine offline tests](execution-evidence.test.mjs) with
+Node.js v24.14.0 on macOS arm64. All nine passed. These are AI-assisted, first-party
+simulations. Independent external reproduction of this suite remains unconfirmed.
+
+**Three empty observations can describe two different outcomes.** The model divides each of
+two routes (direct and queued) into early and late intervals. One trial stops at a refusal.
+Another records the same refusal and starts on the queued route in the late interval.
+Remove just that interval and the reviewer sees exactly the same three empty rows in both trials.
+
+Tests 1 to 4 give the reviewer only the target attempt and the available observation rows.
+The tests cover all 16 subsets of the four slots, with no start and with a single start in
+each possible slot. One matching observation establishes a start even if other slots are missing.
+An empty result requires coverage of all four slots to establish no start within this model.
+Repeated or unknown slots, misplaced events, missing event lists and conflicting scope under
+the same ID make the comparison ambiguous. Another attempt's start belongs to that attempt alone.
+
+**Why did nothing start?** Test 5 resets the same attempt and changes only the gate decision
+within each pair. The numbers count simulated starts.
+
+| Gate behavior | Startup available | Refuse | Allow |
+| --- | --- | ---: | ---: |
+| Enforcing | Yes | 0 | 1 |
+| Advisory | Yes | 1 | 1 |
+| Enforcing | No | 0 | 0 |
+| Advisory | No | 0 | 0 |
+
+Only the first pair shows the decision changing the outcome. When startup is unavailable,
+zero starts cannot distinguish the two gate behaviors, even with complete observations.
+
+**Can the same grant be used again?** Tests 6 to 9 borrow the role interval from CA01 and
+add a hypothetical grant for this release. The trial requires an active role at admission
+and spends the grant at admission, even if startup fails. These are extra assumptions
+outside the signed policy RP-7.3.
+
+| Test | Finding in the model |
+| --- | --- |
+| 6. Role boundary | The interval includes its first instant and excludes its last boundary. |
+| 7. Delayed notice | For five seconds the gate's local history lacks an effective withdrawal. |
+| 8. Retry after failed startup | The second attempt finds the grant spent despite zero starts. |
+| 9. Multiple reasons | The same grant can be both spent and withdrawn. Both findings survive reordering. |
+
+The model uses exact simulated times, sequential attempts and a fixed list of possible slots.
+It assumes truthful rows and known history where supplied. It cannot establish continuous
+monitoring, independent custody, behavior under concurrent retries or enforcement for R-042.
+The original approval timing remains unresolved. No workload or external system ran.
+
+See the [review questions](README.md#what-can-a-silent-observer-establish).
