@@ -1,15 +1,16 @@
-# VAP technical enquiries opened on 14–16 December 2026
+# VAP technical enquiries opened on 14–17 December 2026
 
-**17 December 2026, 06:37:19 JST (16 December, 21:37:19 UTC)** · [日本語](#日本語)
+**17 December 2026, 07:02 JST (16 December, 22:02 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
-sent [VAP draft][draft] enquiries to **483 institutions**. Staff at **25 institutions**
+sent [VAP draft][draft] enquiries to **534 institutions**. Staff at **25 institutions**
 sent **30 replies**. These include acknowledgements, advice about where to direct a question
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [06:36 JST count][previous-count], VSO has sent one acknowledgement to close an
-exchange. The earlier count already included the staff reply. The number of institutions
-that replied and the number of open enquiries remain unchanged.
+Since the [06:37 JST update][morning], VSO contacted 51 more institutions in 45 countries and territories.
+Nine sent automated acknowledgements. None had sent a staff reply by the cutoff.
+Two original addresses failed. VSO sent each enquiry once to another published address.
+Receipt at both replacement addresses remains unconfirmed.
 
 ## How to read the figures
 
@@ -22,23 +23,47 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
 | 16 Dec | 295 | 300 | 5 | 5 | 285 | 3 |
-| **Total** | **483** | **519** | **25** | **30** | **447** | **10** |
+| 17 Dec | 51 | 53 | 0 | 0 | 51 | 0 |
+| **Total** | **534** | **572** | **25** | **30** | **498** | **10** |
 
-- **519 emails** comprise 483 initial messages, 14 resends or changes of address and 22 follow-ups.
+- **572 emails** comprise 534 initial messages, 16 resends or changes of address and 22 follow-ups.
+  The thank-you sent after the [06:36 count][previous-count] was already in the 06:37 update.
+  It is part of the 300 messages in the 16 December row.
   One enquiry also used a web form.
-- **457 enquiries** await a reply. Ten have already received a staff reply and remain open.
+- **508 enquiries** await a reply. Ten have already received a staff reply and remain open.
   Of the 26 outside the waiting list, 15 had a staff reply, nine had delivery or mailbox issues
   and two require a decision by VSO about a formal procedure.
   The waiting list includes three delivery delays. Sending alone cannot confirm delivery.
-- **71 automated notices** are separate from staff replies. VSO also excluded a repeat assignment
+- **80 automated notices** are separate from staff replies. VSO also excluded a repeat assignment
   notice, two calendar notices and a survey from both counts.
 
-VSO separately tracks 88 other initial emails and six follow-ups. Four institutions sent six staff
+VSO separately tracks 88 other initial emails and six follow-ups. Five institutions sent seven staff
 replies in that group. The table and totals above exclude that group.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 VSO subsequently sent one more question on an existing enquiry. For that row, outgoing emails
 rose from 142 to 143 and the number awaiting a reply rose from 102 to 103.
+
+## What did a viewer see after the system put a change on hold?
+
+On 17 December VSO asked 28 media regulators, 17 consumer protection and related authorities
+and six communications regulators about evidence for reviewing AI-assisted edits.
+The questions concerned records such as the time and version of a broadcast, an advertised
+allowance at checkout and the terms displayed when a customer selected a mobile plan.
+
+In VSO’s [offline exercise][publication], an editor changes a limit from three to five exports
+per week. In cases A, B and D the decision log and the publisher’s receipt agree on a hold.
+The reviewer has different evidence of what appeared in each case.
+
+| Case | Independent capture in the scenario | What remains open |
+| --- | --- | --- |
+| A | Three exports | Did the page briefly show five before the capture? |
+| B | Five exports | Which operation put that wording on the page? |
+| D | No capture | What appeared on the page? |
+
+In case E the receipt belongs to another attempt. The capture shows five, but the reviewer needs
+the destination’s revision history and attempt identifiers to attribute the change.
+One local script simulates all roles with unsigned records. No live service published anything.
 
 ## Which approval did the release gate check?
 
@@ -167,14 +192,15 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月17日 6時37分19秒（日本時間）時点**
+**2026年12月17日 7時02分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜16日に[VAPの仕様案][draft]について**483機関**に照会し、**25機関の担当者から計30通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]について**534機関**に照会し、**25機関の担当者から計30通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[同日6時36分の集計][previous-count]以降、VSOは回答へのお礼を1通送り、やり取りを終えた。
-先方の返信はすでに集計していたため、返信した機関数と回答待ち件数に変化はない。
+[12月17日6時37分の集計][morning]以降、新たに45か国・地域の51機関へ照会した。
+このうち9機関から自動受付が届いた。集計時点で新規の51機関から担当者の返信は届いていない。
+初回の宛先で不達となった2件は、それぞれ別の公表窓口へ1通ずつ再送した。再送先での受領はどちらも未確認。
 
 ### 照会を始めた日ごとの集計
 
@@ -186,18 +212,38 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
 | 12月16日 | 295 | 300 | 5 | 5 | 285 | 3 |
-| **合計** | **483** | **519** | **25** | **30** | **447** | **10** |
+| 12月17日 | 51 | 53 | 0 | 0 | 51 | 0 |
+| **合計** | **534** | **572** | **25** | **30** | **498** | **10** |
 
-- **送信519通**の内訳は、初回の連絡483通、再送や窓口変更14通、追加連絡22通。1件ではウェブフォームも利用した。
-- **回答待ち457件**のうち、10件は担当者から返信を受けて続報を待っている。
+- **送信572通**の内訳は、初回の連絡534通、再送や窓口変更16通、追加連絡22通。1件ではウェブフォームも利用した。
+  [6時36分の集計][previous-count]後に送ったお礼1通は、6時37分の集計で16日分の300通に含めた。今回増えたのは新規照会分の53通。
+- **回答待ち508件**のうち、10件は担当者から返信を受けて続報を待っている。
   回答待ちから外れた26件のうち、15件は担当者から返信があり、9件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
   回答待ちには配信遅延の3件を含む。送信記録だけでは相手に届いたかどうかはわからない。
-- **自動通知71通**は担当者からの返信と分けて集計した。担当割当の再通知1通、予定の通知2通、アンケート1通はどちらの件数にも含めていない。
+- **自動通知80通**は担当者からの返信と分けて集計した。担当割当の再通知1通、予定の通知2通、アンケート1通はどちらの件数にも含めていない。
 
-VSOは別に、初回のメール88通と追加連絡6通を追跡している。このグループでは4機関の担当者から計6通の返信があった。上の表と集計には含めていない。
+VSOは別に、初回のメール88通と追加連絡6通を追跡している。このグループでは5機関の担当者から計7通の返信があった。上の表と集計には含めていない。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。その後、既存の照会に質問を1通追加したため、
 この行の送信は142通から143通に、回答待ちは102件から103件に増えた。
+
+### 公開を保留した後、閲覧者には何が見えたか
+
+12月17日、メディア規制当局28機関、消費者保護を担う当局など17機関、通信規制当局6機関に、
+AIを使って編集した内容を事後に検証するための記録について照会した。
+放送の時刻と映像の版、広告に記載した利用上限と購入時の表示、携帯プランの選択画面に出た契約条件などを取り上げた。
+
+[VSOの模擬試験][publication-ja]では、編集者が利用上限を「週3回」から「週5回」に変更する。
+事例A・B・Dでは、判定記録にも公開処理の記録にも「保留」とある。実際の表示について判断できる範囲は、残された画面記録によって変わる。
+
+| 事例 | 模擬試験で別途取得した画面記録 | 未解決の問い |
+| --- | --- | --- |
+| A | 週3回 | 記録を取る前に一時的に「週5回」と表示されたか。 |
+| B | 週5回 | どの操作がその表示を生じさせたか。 |
+| D | 記録なし | 実際に何が表示されたか。 |
+
+事例Eでは、公開処理の記録が別の試行に対応していた。画面の「週5回」を特定の操作に結びつけるには、
+公開先の変更履歴と試行ごとの識別子が必要になる。いずれも単一のスクリプトで署名のない記録を使った模擬試験で、実際の配信は行っていない。
 
 ### 起動の判定に使ったのはどの承認か
 
@@ -332,6 +378,9 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [previous-count]: https://github.com/veritaschain/vap-spec/blob/8e8a1e6be6d0fde1dbd0f2802a54a3a00bcd30fc/disclosures/2026-12-16-vap-enquiries.md
 [scope-test]: ../experiments/ltep/ca01/first-party-results.md#approval-scope
 [recheck]: ../experiments/ltep/ca01/first-party-results.md#recheck-on-17-december-2026
+[morning]: https://github.com/veritaschain/vap-spec/commit/77fc2b1e5b2c1efb9b2cc2604e13c63bff49f035
+[publication]: ../experiments/publication-review/README.md
+[publication-ja]: ../experiments/publication-review/README.md#日本語
 [receipts]: ../experiments/ltep/ca01/first-party-results.md#receipt-controls
 [receipt-tests]: ../experiments/ltep/ca01/receipt-controls.test.mjs
 [controls]: ../experiments/ltep/ca01/first-party-results.md#deployment-controls
