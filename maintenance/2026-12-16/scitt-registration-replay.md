@@ -13,6 +13,35 @@ the auditor also needs to establish which policy applied **at registration**.
 For example, a service might commit a policy change between approval and
 registration. The identifier alone cannot resolve that ordering question.
 
+## What the updated public example establishes
+
+A [later reply on 16 December][update] points to a new policy declaration.
+VSO fetched the [JSON label][label], followed its `DownloadLocation` to a
+[PDF][pdf] and downloaded the [COSE statement][cose] separately. VSO hashed
+each response body below without re-encoding it.
+
+| Public file | Bytes | SHA-256 |
+| --- | ---: | --- |
+| PDF | 3,694,278 | `2a7064c066f0b0fc9ce6c12ea5657ca1c50e74103840773d82f8c8d2bd7a4491` |
+| COSE statement | 1,194 | `187cb01b106ee9c9cadf089257d97bd2b85d6e1ccbfcf13766deae650f6702e2` |
+
+The statement hash matches the entry ID in its URL. VSO decoded the embedded
+JSON payload with Python and `cbor2` 6.3.0. The PDF hash matches the label’s
+`ProductID`, the identifier in `Metadata.RegPolicy` and `Metadata.subject`
+(after removing `ztdnaid:`), and `Statement.ObjectDNAID`, ignoring hex case.
+The earlier example used a different policy identifier. This comparison covers
+the updated declaration only.
+
+The PDF is US Patent 11,374,961 B2. The declaration also names a separate
+text file in `Statement.EvidenceFileName` and supplies an `EvidenceFileHash`.
+The reply describes auditor access through an Evidence Locker. VSO did not
+access that file. Which document records the rules the Gatekeeper applied,
+and what evidence would establish that those rules were in force at registration?
+
+These are two byte comparisons. VSO did not verify the COSE signature,
+validate a Receipt, authenticate the issuer or reproduce the registration
+checks.
+
 ## Evidence to request for one registration
 
 | Question | What would let an auditor answer it? |
@@ -29,10 +58,9 @@ batch inclusion from issuer attribution. The [list question][question] asks
 how to make that assessment offline. The metadata field comes from the
 SAG-CTR example.
 
-VSO reviewed the [initial response][first] and the [worked example][example].
-VSO has not run SAG-CTR or replayed a registration from its records. The
-questions above describe evidence to examine. They imply no finding about
-what the implementation retains and introduce no new VAP or SCITT requirement.
+The [initial response][first] describes the implementation's capabilities.
+The public examples leave the offline replay questions open. This note
+introduces no new VAP or SCITT requirement.
 
 ## 日本語
 
@@ -44,6 +72,27 @@ what the implementation retains and introduce no new VAP or SCITT requirement.
 この識別子を手掛かりに、**登録時点**で適用されたポリシーを確かめる必要がある。
 たとえば、提出の承認から登録までの間にポリシーが更新された場合、識別子だけでは
 更新と登録の前後関係を判定できない。
+
+### 更新後の公開例で確認できたこと
+
+[12月16日の続報][update]で示された新しい登録記録について、VSOは[ラベルのJSON][label]の
+`DownloadLocation` から[PDF][pdf]を取得し、[COSE形式のステートメント][cose]も別に取得した。
+上の表は、両ファイルを再符号化せずに計算したSHA-256とバイト数を示す。
+
+ステートメントのハッシュ値はURLのエントリーIDと一致した。Pythonと `cbor2` 6.3.0で
+ペイロードのJSONを取り出したところ、PDFのハッシュ値はラベルの `ProductID`、
+`Metadata.RegPolicy` と `Metadata.subject` の識別子、`Statement.ObjectDNAID` と一致した。
+比較時には `ztdnaid:` の接頭辞を除き、16進表記の大文字と小文字を同一視した。
+最初の例のポリシー識別子は異なるため、照合結果は更新後の記録に限る。
+
+PDFは米国特許第11,374,961号（B2）だった。ステートメントには別のテキストファイルの名前と
+ハッシュ値もある。公開回答では監査人がEvidence Lockerから資料を入手できると説明している。
+実際に適用した規則をどの文書が記録し、登録時点で有効だったことを何で確認できるかは未解決。
+
+今回の照合は公開ファイル2点のバイト列に限る。VSOは保管されたテキストファイルを取得していない。
+COSE署名や受領証の検証、発行者の認証、登録時の検査の再現も行っていない。
+
+### 登録1件の検査を再現するための資料
 
 | 確かめたいこと | 監査で確認する資料 |
 | --- | --- |
@@ -57,9 +106,7 @@ what the implementation retains and introduce no new VAP or SCITT requirement.
 [VAP Framework -04の4.3.2節][vap]はバッチへの包含と発行者への帰属を区別している。
 [メーリングリストへの質問][question]はオフラインでの監査を想定した。上記のフィールド名はSAG-CTRの公開例による。
 
-VSOが確認した範囲は、公開された[最初の回答][first]と[具体例][example]まで。
-SAG-CTRの実行や登録時の検査の再現は行っていない。実装が何を保存しているかについての判断は保留し、
-VAPやSCITTの要件は変更しない。
+[最初の回答][first]は実装側の説明として記録した。VAPやSCITTの要件に変更はない。
 
 [question]: https://mailarchive.ietf.org/arch/msg/scitt/Wj6yWQ-WgKpHr_gVZgtlTYF9XRc/
 [first]: https://mailarchive.ietf.org/arch/msg/scitt/ppL4AQtSI1P-9LT2WbC1EaOVWvs/
@@ -67,3 +114,7 @@ VAPやSCITTの要件は変更しない。
 [policy]: https://www.rfc-editor.org/rfc/rfc9943.html#section-5.1.1.1
 [audit]: https://www.rfc-editor.org/rfc/rfc9943.html#section-5.1.1.2
 [vap]: https://datatracker.ietf.org/doc/html/draft-kamimura-vap-framework-04#section-4.3.2
+[update]: https://mailarchive.ietf.org/arch/msg/scitt/x2-0eqTotpBdEoMSgMyWAq1g6Ao/
+[label]: https://softwareassuranceguardian.com/labellink/getTrustedProductLabel?ProductID=2A7064C066F0B0FC9CE6C12EA5657CA1C50E74103840773D82F8C8D2BD7A4491
+[pdf]: https://patentimages.storage.googleapis.com/45/30/cf/29cc01c07c21b1/US11374961.pdf
+[cose]: https://sebbi.pro/entries/187cb01b106ee9c9cadf089257d97bd2b85d6e1ccbfcf13766deae650f6702e2/statement
