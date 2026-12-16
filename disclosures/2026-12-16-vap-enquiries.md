@@ -1,16 +1,21 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**17 December 2026, 07:28 JST (16 December, 22:28 UTC)** · [日本語](#日本語)
+**17 December 2026, 07:52 JST (16 December, 22:52 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
-sent [VAP draft][draft] enquiries to **599 institutions**. Staff at **25 institutions**
+sent [VAP draft][draft] enquiries to **657 institutions**. Staff at **25 institutions**
 sent **30 replies**. These include acknowledgements, advice about where to direct a question
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [07:02 JST update][before-aviation], VSO sent one enquiry each to 65 civil aviation
-authorities and oversight bodies. These included one in each of 63 countries and territories,
-plus one EU agency and one Eastern Caribbean authority. Twelve sent automated notices.
-No staff reply or delivery failure had been observed for these 65 enquiries by the cutoff.
+Since the [07:28 JST update][before-medicines], VSO has contacted **58 more authorities**
+responsible for medicines, medical devices or related products, one in each of 58 countries
+and territories. VSO asked what evidence could show which version of a public document
+readers saw after an AI-assisted edit. Seven authorities sent automated notices. No staff
+replies to these 58 enquiries had arrived by the cutoff.
+
+VSO sent 61 emails for these 58 enquiries. One receiving system rejected the initial address,
+so VSO used another published address. A second authority directed VSO to a new mailbox twice.
+Delivery to the final addresses in both cases remains unconfirmed.
 
 ## How to read the figures
 
@@ -23,19 +28,20 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
 | 16 Dec | 295 | 300 | 5 | 5 | 285 | 3 |
-| 17 Dec | 116 | 118 | 0 | 0 | 116 | 0 |
-| **Total** | **599** | **637** | **25** | **30** | **563** | **10** |
+| 17 Dec | 174 | 179 | 0 | 0 | 174 | 0 |
+| **Total** | **657** | **698** | **25** | **30** | **621** | **10** |
 
-- **637 emails** comprise 599 initial messages, 16 resends or changes of address and 22 follow-ups.
+- **698 emails** comprise 657 initial messages, 19 resends or changes of address and 22 follow-ups.
   The thank-you sent after the [06:36 count][previous-count] was already in the [06:37 update][morning].
   It is part of the 300 messages in the 16 December row.
   One enquiry also used a web form.
-- **573 enquiries** await a reply. Ten have already received a staff reply and remain open.
+- **631 enquiries** await a reply. Ten have already received a staff reply and remain open.
   Of the 26 outside the waiting list, 15 had a staff reply, nine had delivery or mailbox issues
   and two require a decision by VSO about a formal procedure.
   The waiting list includes three delivery delays. Sending alone cannot confirm delivery.
-- **92 automated notices** are separate from staff replies. VSO also excluded a repeat assignment
-  notice, two calendar notices and a survey from both counts.
+- **100 automated notices** are counted separately from staff replies. The count includes one
+  notice per enquiry. It excludes a second address change, a repeat assignment notice, two
+  calendar notices and a survey. None of these messages count as staff replies.
 
 VSO separately tracks 88 other initial emails and six follow-ups. Five institutions sent seven staff
 replies in that group. The table and totals above exclude that group.
@@ -69,10 +75,14 @@ One local script simulates all roles with unsigned records. No live service publ
 
 ## Which approval did the release gate check?
 
-In the next 65 enquiries on 17 December, VSO asked how a reviewer could link an AI model
-update to the internal approval used when releasing it. One example concerned a supplier
-replacing a model that indexes archived documents while keeping the version number.
-Which approval did the system consult, and which model ran?
+Between the [07:02][before-aviation] and [07:28 JST][before-medicines] updates, VSO contacted
+65 civil aviation authorities and oversight bodies, one in each of 63 countries and territories,
+plus one EU agency and one Eastern Caribbean authority. One more automated notice arrived after
+07:28, bringing the count for these enquiries to 13.
+
+VSO asked how a reviewer could link an AI model update to the internal approval used when
+releasing it. One example concerned a supplier replacing a model that indexes archived
+documents while keeping the version number. Which approval did the system consult, and which model ran?
 
 VSO shared the [general VAP draft][draft] and a synthetic exercise. The aviation profile
 remains at the planning stage. No aircraft or operational aviation system was involved.
@@ -84,6 +94,20 @@ it accepts approval B without comparing the manifest digest and still starts A.
 Both trials leave the same pair of approvals and the same observed start. The gate’s decision
 record distinguishes them when it includes the digest of the signed approval it evaluated.
 A reviewer can then compare the manifest named in that approval with the one for build A.
+
+## Which version could a reader download?
+
+The 58 later enquiries used [case B in the review exercise][worksheet]. The record for one
+attempt says the edit was held. A later capture shows the revised text. What evidence could
+link the text to the action that changed it?
+
+Consider a regulator replacing an application form without changing its filename or URL.
+A dated capture of the index page may show the same link before and after the change.
+To distinguish the two editions, a reviewer could compare dated copies of the downloaded
+file with the publication history. A second question concerned translations. If two language
+editions changed at different times, which source revision did each one reflect?
+
+The exercise uses a fictional service. It contains no patient data or records from an authority.
 
 ## Can a signed renewal establish when an approval was recorded?
 
@@ -202,15 +226,18 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月17日 7時28分（日本時間）時点**
+**2026年12月17日 7時52分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]について**599機関**に照会し、**25機関の担当者から計30通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]について**657機関**に照会し、**25機関の担当者から計30通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[12月17日7時02分の集計][before-aviation]以降、民間航空を所管する65機関に1通ずつ照会した。
-内訳は63か国・地域で各1機関と、EU、東カリブの広域機関が各1機関。12機関から自動通知が届いた。
-集計時点で、この65件に対する担当者からの返信や不達通知は確認していない。
+[12月17日7時28分の集計][before-medicines]以降、医薬品や医療機器などを所管する**58か国・地域の58機関**に新たに照会した。
+AIを使って公表資料を編集したとき、読者が閲覧した版を特定するにはどの記録が必要かを尋ねた。
+7機関から自動通知が届いた。集計時点で、今回の58件に対する担当者からの返信は確認していない。
+
+この58件で計61通を送信した。1機関では初回に受信を拒否されたため、別の公表窓口に送った。
+もう1機関では窓口変更の案内が2回続き、その都度指定先に送った。どちらも最終宛先での受領は未確認。
 
 ### 照会を始めた日ごとの集計
 
@@ -222,15 +249,16 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
 | 12月16日 | 295 | 300 | 5 | 5 | 285 | 3 |
-| 12月17日 | 116 | 118 | 0 | 0 | 116 | 0 |
-| **合計** | **599** | **637** | **25** | **30** | **563** | **10** |
+| 12月17日 | 174 | 179 | 0 | 0 | 174 | 0 |
+| **合計** | **657** | **698** | **25** | **30** | **621** | **10** |
 
-- **送信637通**の内訳は、初回の連絡599通、再送や窓口変更16通、追加連絡22通。1件ではウェブフォームも利用した。
+- **送信698通**の内訳は、初回の連絡657通、再送や窓口変更19通、追加連絡22通。1件ではウェブフォームも利用した。
   [6時36分の集計][previous-count]後に送ったお礼1通は、[6時37分の集計][morning]で16日分の300通に含めた。
-- **回答待ち573件**のうち、10件は担当者から返信を受けて続報を待っている。
+- **回答待ち631件**のうち、10件は担当者から返信を受けて続報を待っている。
   回答待ちから外れた26件のうち、15件は担当者から返信があり、9件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
   回答待ちには配信遅延の3件を含む。送信記録だけでは相手に届いたかどうかはわからない。
-- **自動通知92通**は担当者からの返信と分けて集計した。担当割当の再通知1通、予定の通知2通、アンケート1通はどちらの件数にも含めていない。
+- **自動通知100通**は、照会ごとに1通までを数え、担当者からの返信とは分けた。
+  同じ照会で2回目に届いた窓口変更の案内1通、担当割当の再通知1通、予定の通知2通、アンケート1通はどちらにも含めていない。
 
 VSOは別に、初回のメール88通と追加連絡6通を追跡している。このグループでは5機関の担当者から計7通の返信があった。上の表と集計には含めていない。
 
@@ -258,7 +286,10 @@ AIを使って編集した内容を事後に検証するための記録につい
 
 ### 起動の判定に使ったのはどの承認か
 
-続く65件では、民間航空を所管する機関に、AIモデルの更新時に参照した内部承認を後から確認する方法を照会した。
+[7時02分][before-aviation]から[7時28分][before-medicines]までの間に、民間航空を所管する65機関に照会した。
+内訳は63か国・地域で各1機関と、EU、東カリブの広域機関が各1機関。7時28分以降に自動通知が1通増え、この65件で計13通となった。
+
+この照会では、AIモデルの更新時に参照した内部承認を後から確認する方法を尋ねた。
 一例として、文書の索引を作るモデルを提供元が同じ版番号のまま差し替えた場合を挙げた。
 確認したいのは、システムがどの承認を参照し、実際にどのモデルが起動したかの2点である。
 
@@ -271,6 +302,18 @@ Bの承認を受け入れてAを起動した。
 
 どちらの試行でも、保管された承認2件と起動の観測記録は同じだった。判定に使った署名付き承認のハッシュ値を
 判定記録に残せば、どちらを使ったかを区別できる。その承認が指すマニフェストをビルドAのものと照合できる。
+
+### 読者がダウンロードできたのはどの版か
+
+その後の58件では、[公開に関する演習の事例B][worksheet]を取り上げた。
+ある操作の記録には「保留」とある一方、後の画面記録には変更後の文面が残っている。
+その文面を実際に反映した操作を特定するには、どの記録が必要だろうか。
+
+例えば、規制当局がファイル名とURLを変えずに申請書を差し替えた場合、一覧画面を日時付きで保存しても、リンクは前後で同じに見える。
+どちらの版を取得できたかを確かめるには、取得時刻とともに保存したファイルを公開履歴と照合する方法がある。
+また、言語によって更新の時刻が異なる場合に、各翻訳のもとになった原文の版をどう特定するかも尋ねた。
+
+演習の題材は架空のサービスで、患者のデータや当局の業務記録は使っていない。
 
 ### 更新時の署名が有効なら、承認を記録した時刻がわかるか
 
@@ -397,6 +440,8 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [scope-test]: ../experiments/ltep/ca01/first-party-results.md#approval-scope
 [recheck]: ../experiments/ltep/ca01/first-party-results.md#recheck-on-17-december-2026
 [before-aviation]: https://github.com/veritaschain/vap-spec/commit/18382d69aa5db73a61759a43f1313c4e794f70b3
+[before-medicines]: https://github.com/veritaschain/vap-spec/commit/65bb4eaf5168c9cb1d9513c373af2fced61b22f4
+[worksheet]: ../experiments/publication-review/for-review/README.md#publication
 [morning]: https://github.com/veritaschain/vap-spec/commit/77fc2b1e5b2c1efb9b2cc2604e13c63bff49f035
 [publication]: ../experiments/publication-review/README.md
 [publication-ja]: ../experiments/publication-review/README.md#日本語
