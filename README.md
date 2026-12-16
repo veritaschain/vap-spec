@@ -275,7 +275,8 @@ using five local SQLite trials.
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–16 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 30 staff replies from 25 of 483 institutions as of 17 December and explains how to check an archive renewal
+  records 519 emails sent and 30 staff replies from 25 of 483 institutions as of 17 December.
+  It shows how to identify the approval a release gate checked
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#日本語)).
 - [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md)
   covers the first 117 enquiries, included in the total above
@@ -288,7 +289,9 @@ using five local SQLite trials.
 
 ## Standardization
 
-### Research update — 16 December 2026
+<a id="research-update--16-december-2026"></a>
+
+### Research update — 17 December 2026
 
 **Informative.** VAP v1.2.0 remains Draft 3. The CA01 results cover the tests in this
 revision. Requirements, candidate texts, profile status and external implementation
@@ -301,7 +304,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 
 | Record | Outcome and scope |
 |--------|-------------------|
-| Byte checks ([checker](./experiments/ltep/ca01/verify.mjs)) | 8 Ed25519 signatures and 9 SHA-256 fields verify on the 6 December input |
+| Byte checks ([checker](./experiments/ltep/ca01/verify.mjs)) | The [17 December recheck](./experiments/ltep/ca01/first-party-results.md#recheck-on-17-december-2026) verified 8 Ed25519 signatures and matched 9 SHA-256 fields on the 6 December input. It traces both receipt digests back to the signed approval. |
 | VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | All 58 tests in seven suites passed locally. These cover receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9), authority lookups (8), [approval scope](./experiments/ltep/ca01/first-party-results.md#approval-scope) (7) and [retry evidence](./experiments/ltep/ca01/first-party-results.md#retry-evidence) (8). These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
@@ -356,6 +359,9 @@ mailing list.
 The [16 December follow-up](maintenance/2026-12-16/scitt-registration-replay.md)
 examines a public example of a registration policy identifier and the evidence
 an offline auditor would need to replay the checks after a key rollover.
+The [17 December note](maintenance/2026-12-17/registration-check-reporting.md) separates
+the two public hash comparisons from a worked example of how to report inclusion,
+missing policy evidence and skipped checks ([日本語](maintenance/2026-12-17/registration-check-reporting.md#日本語)).
 
 ### Publication update — 15 November 2026
 
