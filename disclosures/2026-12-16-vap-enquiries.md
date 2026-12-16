@@ -1,9 +1,9 @@
 # VAP technical enquiries opened on 14–16 December 2026
 
-**16 December 2026, 23:00 JST (14:00 UTC)** · [日本語](#日本語)
+**16 December 2026, 23:19 JST (14:19 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
-sent [VAP draft][draft] enquiries to **387 institutions**. Staff at **22 institutions**
+sent [VAP draft][draft] enquiries to **437 institutions**. Staff at **22 institutions**
 sent **27 replies**. These include acknowledgements, advice about where to direct a question
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
@@ -17,24 +17,51 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
-| 16 Dec | 199 | 202 | 2 | 2 | 195 | 2 |
-| **Total** | **387** | **421** | **22** | **27** | **357** | **9** |
+| 16 Dec | 249 | 252 | 2 | 2 | 243 | 2 |
+| **Total** | **437** | **471** | **22** | **27** | **405** | **9** |
 
-- **421 emails** comprise 387 initial messages, 13 resends or changes of address and 21 follow-ups.
+- **471 emails** comprise 437 initial messages, 13 resends or changes of address and 21 follow-ups.
   One enquiry also used a web form. VSO tracks another 88 emails separately and excludes them here.
-- **366 enquiries** await a reply. Nine have already received a staff reply and remain open.
-  Of the 21 outside the waiting list, 13 had a staff reply and eight had delivery or mailbox issues.
+- **414 enquiries** await a reply. Nine have already received a staff reply and remain open.
+  Of the 23 outside the waiting list, 13 had a staff reply, eight had delivery or mailbox issues
+  and two require a decision by VSO about a formal procedure.
   The waiting list includes two delivery delays. Sending alone cannot confirm delivery.
-- **51 automated notices** are separate from staff replies. VSO also excluded a repeat assignment
+- **60 automated notices** are separate from staff replies. VSO also excluded a repeat assignment
   notice, two calendar notices and a survey from both counts.
 
 The [21:58 JST record][earlier] covers only the first row. It is included in the total.
 VSO subsequently sent one more question on an existing enquiry. For that row, outgoing emails
 rose from 142 to 143 and the number awaiting a reply rose from 102 to 103.
 
+## Does the approval decision control which model starts?
+
+Since the [23:00 JST update][prior], VSO has sent one enquiry about communications services
+to each of 50 institutions across 50 countries and territories. These count towards the 16 December row.
+Nine automated notices arrived. Seven acknowledged the messages or supplied contact information.
+Two described formal procedures. VSO has taken no formal steps and set those two enquiries
+aside for a decision. The remaining 48 await a first staff reply.
+
+Suppose a telecom provider updates the model that explains a mobile plan. Its log records an
+approval and the new model starts. Would the model also have started without approval?
+
+VSO tested [two ways of handling a release decision][controls] with the same model and policy.
+One system enforces the decision. The other only records it. Both can start the model.
+
+| Signed approval | Decision recorded by both | Starts with enforcement | Starts with logging only |
+| --- | --- | ---: | ---: |
+| Supplied | Allow | 1 | 1 |
+| Withheld | Refuse | 0 | 1 |
+
+The approved run looks identical in both systems. Withholding approval reveals the difference.
+A reviewer needs to link the decision to the same attempt and observe whether the model started.
+The simulation captures every start. It cannot establish how a provider’s live service behaves.
+
+VSO ran [eight AI-assisted tests][control-tests] on synthetic records. To repeat them, run
+`node --test experiments/ltep/ca01/deployment-controls.test.mjs` from the repository root.
+
 ## Can a task still start after a refusal?
 
-Since the [22:40 JST update][previous], VSO has sent 47 new enquiries to energy and utility
+Between the [22:40 JST update][previous] and 23:00, VSO sent 47 enquiries to energy and utility
 regulators across 46 countries and territories. These are included in the 16 December row.
 One email failed because the mailbox was disabled. The other 46 enquiries are awaiting a first
 staff reply. Eleven generated automatic acknowledgements, which leave the enquiries open.
@@ -92,10 +119,10 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月16日 23時00分（日本時間）時点**
+**2026年12月16日 23時19分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜16日に[VAPの仕様案][draft]について**387機関**に照会し、**22機関の担当者から計27通**の返信を受け取った。
+12月14〜16日に[VAPの仕様案][draft]について**437機関**に照会し、**22機関の担当者から計27通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
 ### 照会を始めた日ごとの集計
@@ -107,20 +134,48 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
-| 12月16日 | 199 | 202 | 2 | 2 | 195 | 2 |
-| **合計** | **387** | **421** | **22** | **27** | **357** | **9** |
+| 12月16日 | 249 | 252 | 2 | 2 | 243 | 2 |
+| **合計** | **437** | **471** | **22** | **27** | **405** | **9** |
 
-- **送信421通**の内訳は、初回の連絡387通、再送や窓口変更13通、追加連絡21通。1件ではウェブフォームも利用した。別に追跡している88通は集計から除いた。
-- **回答待ち366件**のうち、9件には担当者からすでに返信があった。回答待ちから外れた21件の内訳は、担当者から返信があった13件と配信や窓口に問題があった8件。
+- **送信471通**の内訳は、初回の連絡437通、再送や窓口変更13通、追加連絡21通。1件ではウェブフォームも利用した。別に追跡している88通は集計から除いた。
+- **回答待ち414件**のうち、9件には担当者からすでに返信があった。回答待ちから外れた23件の内訳は、担当者から返信があった13件、配信や窓口に問題があった8件、正式な手続きに進むかVSOが判断する2件。
   回答待ちには配信遅延の2件を含む。送信記録だけでは相手に届いたかどうかはわからない。
-- **自動通知51通**は担当者からの返信と分けて集計した。担当割当の再通知1通、予定の通知2通、アンケート1通はどちらの件数にも含めていない。
+- **自動通知60通**は担当者からの返信と分けて集計した。担当割当の再通知1通、予定の通知2通、アンケート1通はどちらの件数にも含めていない。
 
 [21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。その後、既存の照会に質問を1通追加したため、
 この行の送信は142通から143通に、回答待ちは102件から103件に増えた。
 
+### 承認がなければモデルの起動を止められるか
+
+[23時00分の集計][prior]以降、50か国・地域の50機関に通信サービスに関する技術照会を送った。表では16日分に含めた。
+自動通知9通のうち、7通は受信確認や連絡先の案内、2通は正式な手続きの案内だった。
+この2件は手続きに進むかをVSOが判断するため、回答待ちから外した。正式な手続きは行っていない。残る48件は初回返信待ちとなる。
+
+携帯電話会社が料金プランを説明するAIモデルを更新した。記録には承認と新しいモデルの起動が残っている。
+承認がなくても起動した可能性をどう確かめればよいだろうか。
+
+VSOは同じモデルと方針を使い、[承認の扱いが異なる二つの仕組み][controls]を比べた。
+一方は許可された場合だけ起動し、他方は判断を記録して結果にかかわらず起動する。どちらの環境も起動できる状態にそろえた。
+
+| 署名付き承認 | 両方に残る判断 | 判断に従う場合の起動回数 | 記録だけの場合の起動回数 |
+| --- | --- | ---: | ---: |
+| あり | 許可 | 1 | 1 |
+| なし | 拒否 | 0 | 1 |
+
+承認があると二つの仕組みは同じ結果を示す。承認を与えない試験で初めて違いが見える。
+検証には、同じ試行の判断と実際の起動を対応づける必要がある。
+この模擬試験では起動をすべて観測できる。実際の通信事業者のサービスがどのように動くかは確認していない。
+
+VSOはAIの支援を受け、合成データで[8件の試験][control-tests]を行った。
+リポジトリのルートで次のコマンドを実行すると再現できる。
+
+```sh
+node --test experiments/ltep/ca01/deployment-controls.test.mjs
+```
+
 ### 起動を拒否した後でも処理は始まり得るか
 
-[22時40分の集計][previous]以降、46か国・地域でエネルギー・公益事業を監督する47機関に新たに照会した。
+[22時40分の集計][previous]から23時00分までに、46か国・地域でエネルギー・公益事業を監督する47機関に新たに照会した。
 表では16日分に含めた。1通は宛先が無効で届かなかった。残る46件は初回返信待ちで、このうち11件に自動受付が届いた。
 
 電力会社が検針値を人の目で確かめる間、AIによる請求内容の説明を保留したとする。
@@ -177,6 +232,9 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
 [earlier]: 2026-12-14-vap-outreach.md
 [previous]: https://github.com/veritaschain/vap-spec/commit/70100c4bb8fdb7407233a9360101b7909c6f1097
+[prior]: https://github.com/veritaschain/vap-spec/commit/6012d4975da5634a901fd13a00c82b712f0c7eb5
+[controls]: ../experiments/ltep/ca01/first-party-results.md#deployment-controls
+[control-tests]: ../experiments/ltep/ca01/deployment-controls.test.mjs
 [execution]: ../experiments/ltep/ca01/first-party-results.md#execution-evidence
 [execution-tests]: ../experiments/ltep/ca01/execution-evidence.test.mjs
 [example]: ../experiments/ltep/ca01/first-party-results.md#authority-lookups
