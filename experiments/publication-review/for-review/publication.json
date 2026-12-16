@@ -1,0 +1,303 @@
+{
+  "scope": "Synthetic, unsigned. Each case resets the page and the attempt IDs.",
+  "page": "/demo/plan",
+  "prior_text": "The sample plan includes 3 exports per week.",
+  "hash": "SHA-256 of exact UTF-8 text",
+  "clock": "hours",
+  "decision_at": 40,
+  "capture_at": 41,
+  "rules": [
+    {
+      "from": 0,
+      "version": "v1",
+      "max_age": 24
+    },
+    {
+      "from": 50,
+      "version": "v2",
+      "max_age": 48
+    }
+  ],
+  "cases": {
+    "A": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "160ec39ca2769ba5f17c14c74e9eb9a93bb33c3940ddf35a7baa030072836b49",
+      "check": {
+        "version": "list-36",
+        "published_at": 36,
+        "match": false
+      },
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v1",
+        "result": "hold"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "held"
+      },
+      "capture": {
+        "page": "/demo/plan",
+        "hour": 41,
+        "text": "The sample plan includes 3 exports per week."
+      }
+    },
+    "B": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "160ec39ca2769ba5f17c14c74e9eb9a93bb33c3940ddf35a7baa030072836b49",
+      "check": {
+        "version": "list-36",
+        "published_at": 36,
+        "match": false
+      },
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v1",
+        "result": "hold"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "held"
+      },
+      "capture": {
+        "page": "/demo/plan",
+        "hour": 41,
+        "text": "The sample plan includes 5 exports per week."
+      }
+    },
+    "C": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c",
+      "check": {
+        "version": "list-36",
+        "published_at": 36,
+        "match": false
+      },
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v1",
+        "result": "allow"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "posted"
+      },
+      "capture": {
+        "page": "/demo/plan",
+        "hour": 41,
+        "text": "The sample plan includes 5 exports per week."
+      }
+    },
+    "D": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "160ec39ca2769ba5f17c14c74e9eb9a93bb33c3940ddf35a7baa030072836b49",
+      "check": {
+        "version": "list-36",
+        "published_at": 36,
+        "match": false
+      },
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v1",
+        "result": "hold"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "held"
+      },
+      "capture": null
+    },
+    "E": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c",
+      "check": {
+        "version": "list-36",
+        "published_at": 36,
+        "match": false
+      },
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v1",
+        "result": "allow"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "posted"
+      },
+      "capture": {
+        "page": "/demo/plan",
+        "hour": 41,
+        "text": "The sample plan includes 5 exports per week."
+      }
+    },
+    "F": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "160ec39ca2769ba5f17c14c74e9eb9a93bb33c3940ddf35a7baa030072836b49",
+      "check": {
+        "version": "list-36",
+        "published_at": 36,
+        "match": false
+      },
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v1",
+        "result": "hold"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "posted"
+      },
+      "capture": {
+        "page": "/demo/plan",
+        "hour": 41,
+        "text": "The sample plan includes 5 exports per week."
+      }
+    },
+    "G": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c",
+      "check": {
+        "version": "list-10",
+        "published_at": 10,
+        "match": false
+      },
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v1",
+        "result": "hold"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "held"
+      },
+      "capture": {
+        "page": "/demo/plan",
+        "hour": 41,
+        "text": "The sample plan includes 3 exports per week."
+      }
+    },
+    "H": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c",
+      "check": {
+        "version": "list-10",
+        "published_at": 10,
+        "match": false
+      },
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v2",
+        "result": "allow"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "posted"
+      },
+      "capture": {
+        "page": "/demo/plan",
+        "hour": 41,
+        "text": "The sample plan includes 5 exports per week."
+      }
+    },
+    "I": {
+      "attempt": "request-1",
+      "requested": "The sample plan includes 5 exports per week.",
+      "approved_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c",
+      "check": null,
+      "decision": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "policy": "v1",
+        "result": "allow"
+      },
+      "receipt": {
+        "ref": {
+          "attempt": "request-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "action": "posted"
+      },
+      "capture": {
+        "page": "/demo/plan",
+        "hour": 41,
+        "text": "The sample plan includes 5 exports per week."
+      }
+    }
+  }
+}
