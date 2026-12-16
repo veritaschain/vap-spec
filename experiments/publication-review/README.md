@@ -12,7 +12,7 @@ Try writing down a conclusion and the evidence for it before reading the notes.
 
 From the repository root, use Python 3.10 or later. The exercise uses only the standard library.
 The first command prints the inputs as JSON. Give those records and the rules below to another
-reviewer before comparing answers with the second command. The third runs the regression tests.
+reviewer before comparing answers with the second command. The third runs the tests for both exercises.
 
 ```sh
 python3 experiments/publication-review/review.py --evidence
@@ -58,7 +58,7 @@ In a field review, authenticate the records and their issuers. Have a reviewer s
 capture the target page, time and viewing context. To attribute a change, obtain the destination’s
 write history with attempt IDs and revisions. A single capture leaves other times and viewers open.
 
-**Scope.** VeritasChain Standards Organization (VSO) created this AI-assisted exercise.
+**Scope of A–I.** VeritasChain Standards Organization (VSO) created this AI-assisted exercise.
 One local script simulates all roles with unsigned inputs and a shared clock. It assumes
 a fixed page, trusted policy history and accurate observations. The ten regression tests
 are first-party checks. Independent reproduction remains unconfirmed. No live publication,
@@ -66,6 +66,52 @@ AI service or conformance assessment took place. The exercise leaves the
 [CA01 fixture](../ltep/ca01/README.md) and its test counts unchanged.
 For a separate experiment with signed local HTML exports, see the
 [incident publication pilot](../incident-publication-pilot/README.md).
+
+## Did the write commit before the timeout?
+
+The caller times out. The stored plan later says **5 exports per week**. Did the first attempt
+commit before the timeout, after it, or at all? These five trials start afresh with the same edit.
+They examine storage. The question of what a visitor saw still needs a page capture.
+
+Run the [SQLite exercise](timeout_review.py) from the repository root. The first command exports
+the observations without revealing the order of operations. Try comparing T2 and T3 before
+running the second command.
+
+```sh
+python3 experiments/publication-review/timeout_review.py --evidence
+python3 experiments/publication-review/timeout_review.py
+python3 -m unittest discover -s experiments/publication-review -p test_timeout_review.py -v
+```
+
+The writer inserts the edit in a transaction on a temporary SQLite database. A separate, fresh
+read-only connection reads the committed history before the simulated timeout, again after it,
+and once more after the writer closes. Each trial starts with an empty history. The first attempt
+and the retry use different IDs for the same page and text digest.
+
+| Trial | Before | After | Final | What the reads establish about the first attempt |
+| --- | --- | --- | --- | --- |
+| T1 | First | First | First | Committed before the timeout |
+| T2 | Empty | First | First | Order unknown |
+| T3 | Empty | First | First | Order unknown |
+| T4 | Empty | Empty | First | Committed after the timeout |
+| T5 | Empty | Empty | Retry | No commit by the first attempt through the final read |
+
+**T2 commits just before the timeout. T3 commits just after it.** Both commits fall between
+the same two reads. Every exported observation matches. A reviewer would need evidence ordering
+the commit relative to the timeout, such as a common event sequence covering both.
+
+In T5 the writer rolls back and the retry commits. The recorded history identifies the retry.
+It leaves the reason for the first attempt’s absence open. Removing the attempt ID would leave
+the same final revision number, page and digest as T4.
+
+The [eight tests](test_timeout_review.py) assume complete snapshots of one append-only history,
+one revision per successful attempt and a retry that can only follow the timeout. A missing
+observation leaves a gap. An empty snapshot records zero commits through that read.
+The reviewer flags conflicting histories, including a changed page or digest.
+
+The transactions use real SQLite commits. The caller timeout is a marker in a fixed sequence.
+There is no network request, measured latency or production publication. These are AI-assisted
+VSO checks. Independent reproduction remains unconfirmed.
 
 ## 日本語
 
@@ -86,3 +132,16 @@ For a separate experiment with signed local HTML exports, see the
 
 VSOが作成した署名なしの合成例です。実サイトへの公開や適合性評価は行っていません。
 外部による独立再現は未確認です。CA01の検証件数には含めていません。
+
+### 書き込みはタイムアウト前に確定したか
+
+[追加の実験](#did-the-write-commit-before-the-timeout)では、一時的なSQLiteデータベースで実際に書き込み、
+タイムアウトを模した時点の前後と最後に、それぞれ別の接続から確定済みの履歴を読みます。
+5通りとも最後に保存された文面は「週5回」です。画面に何が表示されたかは別途確認が必要です。
+
+- **T1・T4** では、最初の書き込みがタイムアウトの前と後のどちらで確定したかが分かります。
+- **T2・T3** では、確定の順序が逆でも観測記録がすべて一致します。判定はどちらも「不明」です。
+- **T5** では、最終確認までに確定したのは再試行だけです。最初の試行が記録にない理由までは分かりません。
+
+この判定は、毎回の読み取りで確定済みの全履歴が得られ、過去の記録が変わらないという前提に依存します。
+読み取り自体が欠けた場合は、その時点の履歴が空だったとは判断できません。
