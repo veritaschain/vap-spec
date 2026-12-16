@@ -1,0 +1,139 @@
+{
+  "scope": "Local simulation. Each available snapshot covers all committed writes since reset.",
+  "order": [
+    "before",
+    "caller",
+    "after",
+    "final"
+  ],
+  "prior_text": "The sample plan includes 3 exports per week.",
+  "hash": "SHA-256 of exact UTF-8 text",
+  "first": {
+    "attempt": "request-1",
+    "page": "/demo/plan",
+    "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+  },
+  "retry": {
+    "attempt": "request-2",
+    "page": "/demo/plan",
+    "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+  },
+  "trials": {
+    "T1": {
+      "caller": "timeout",
+      "before": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "after": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "final": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "final_text": "The sample plan includes 5 exports per week."
+    },
+    "T2": {
+      "caller": "timeout",
+      "before": [],
+      "after": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "final": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "final_text": "The sample plan includes 5 exports per week."
+    },
+    "T3": {
+      "caller": "timeout",
+      "before": [],
+      "after": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "final": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "final_text": "The sample plan includes 5 exports per week."
+    },
+    "T4": {
+      "caller": "timeout",
+      "before": [],
+      "after": [],
+      "final": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "final_text": "The sample plan includes 5 exports per week."
+    },
+    "T5": {
+      "caller": "timeout",
+      "before": [],
+      "after": [],
+      "final": [
+        {
+          "number": 1,
+          "ref": {
+            "attempt": "request-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          }
+        }
+      ],
+      "final_text": "The sample plan includes 5 exports per week."
+    }
+  }
+}

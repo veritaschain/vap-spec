@@ -2,6 +2,11 @@
 
 [日本語](#日本語) · [Run the exercise](review.py) · [Check the results](test_review.py)
 
+**Reviewing independently?** [Open the records and blank response form](for-review/README.md) before
+reading the worked examples. Both exercises are available without Python.
+
+独立検証に参加される方は、解説を読む前に[合成記録と回答欄](for-review/README.md)をご覧ください。Pythonは不要です。
+
 An editor changes a sample plan from **3 exports per week** to **5**. The approval covers 3.
 The gate says **hold**. The publisher says it held the edit. What did a visitor see?
 
