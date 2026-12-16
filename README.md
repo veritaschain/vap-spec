@@ -268,6 +268,8 @@ or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums 
 Run nine synthetic examples offline with Python. Compare the rule in force at decision time,
 the publisher’s receipt and a separate page capture
 ([日本語](./experiments/publication-review/README.md#日本語)).
+Then [check when the write committed](./experiments/publication-review/README.md#did-the-write-commit-before-the-timeout)
+using five local SQLite trials.
 
 ### For Regulators
 
