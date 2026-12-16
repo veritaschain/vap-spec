@@ -1,10 +1,10 @@
 # VAP technical enquiries opened on 14–16 December 2026
 
-**16 December 2026, 23:19 JST (14:19 UTC)** · [日本語](#日本語)
+**16 December 2026, 23:46 JST (14:46 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
-sent [VAP draft][draft] enquiries to **437 institutions**. Staff at **22 institutions**
-sent **27 replies**. These include acknowledgements, advice about where to direct a question
+sent [VAP draft][draft] enquiries to **483 institutions**. Staff at **23 institutions**
+sent **28 replies**. These include acknowledgements, advice about where to direct a question
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
 ## How to read the figures
@@ -17,29 +17,60 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
-| 16 Dec | 249 | 252 | 2 | 2 | 243 | 2 |
-| **Total** | **437** | **471** | **22** | **27** | **405** | **9** |
+| 16 Dec | 295 | 299 | 3 | 3 | 287 | 2 |
+| **Total** | **483** | **518** | **23** | **28** | **449** | **9** |
 
-- **471 emails** comprise 437 initial messages, 13 resends or changes of address and 21 follow-ups.
+- **518 emails** comprise 483 initial messages, 14 resends or changes of address and 21 follow-ups.
   One enquiry also used a web form. VSO tracks another 88 emails separately and excludes them here.
-- **414 enquiries** await a reply. Nine have already received a staff reply and remain open.
-  Of the 23 outside the waiting list, 13 had a staff reply, eight had delivery or mailbox issues
+- **458 enquiries** await a reply. Nine have already received a staff reply and remain open.
+  Of the 25 outside the waiting list, 14 had a staff reply, nine had delivery or mailbox issues
   and two require a decision by VSO about a formal procedure.
-  The waiting list includes two delivery delays. Sending alone cannot confirm delivery.
-- **60 automated notices** are separate from staff replies. VSO also excluded a repeat assignment
+  The waiting list includes three delivery delays. Sending alone cannot confirm delivery.
+- **68 automated notices** are separate from staff replies. VSO also excluded a repeat assignment
   notice, two calendar notices and a survey from both counts.
 
 The [21:58 JST record][earlier] covers only the first row. It is included in the total.
 VSO subsequently sent one more question on an existing enquiry. For that row, outgoing emails
 rose from 142 to 143 and the number awaiting a reply rose from 102 to 103.
 
+## Can a signed renewal establish when an approval was recorded?
+
+Since the [23:19 JST update][last], VSO has sent enquiries to 46 more institutions across
+46 countries and territories, including trust service supervisors and accreditation bodies.
+The 16 December row includes all 46 enquiries and one resend to a different address.
+
+Two initial emails failed. VSO used another published address for one. For the other, an
+automated response arrived alongside a rejection. VSO treats delivery as unconfirmed and
+has set that enquiry aside. The other 45 await a first staff reply. Six automated messages
+arrived in this group, including the one that accompanied the rejection.
+
+A reviewer has a signed decision to release an AI model, an archive receipt for that decision
+and a later renewal. The renewal’s signature verifies. Can the reviewer use either time?
+
+In [VSO’s test][receipts], the reviewer checks each signature and compares each receipt’s
+stored digest with a digest computed from the signed record it references.
+
+| First receipt | Renewal signature | Link to first receipt | Times supported for the approval |
+| --- | --- | --- | --- |
+| Original | Valid | Matches | First observation and renewal |
+| Time advanced by one second without signing again | Valid | Mismatch | Neither |
+| Missing | Valid | Cannot check | Neither |
+
+Changing the first time also invalidates the first receipt’s signature. With a missing receipt,
+the reviewer has no record to compare. Keeping these outcomes distinct makes clear whether
+the evidence conflicts or the reviewer needs another document.
+
+VSO ran [nine AI-assisted tests][receipt-tests] on synthetic records. The tests cover this example
+only. To repeat them, run `node --test experiments/ltep/ca01/receipt-controls.test.mjs` from the repository root.
+
 ## Does the approval decision control which model starts?
 
-Since the [23:00 JST update][prior], VSO has sent one enquiry about communications services
+Between the [23:00 JST update][prior] and 23:19, VSO sent one enquiry about communications services
 to each of 50 institutions across 50 countries and territories. These count towards the 16 December row.
-Nine automated notices arrived. Seven acknowledged the messages or supplied contact information.
-Two described formal procedures. VSO has taken no formal steps and set those two enquiries
-aside for a decision. The remaining 48 await a first staff reply.
+Of 11 automated notices, seven acknowledged the messages or supplied contact information.
+Two more confirmed document registration after the 23:19 update. Two described formal procedures.
+VSO has taken no formal steps and set those two enquiries aside for a decision.
+The remaining 48 await a first staff reply.
 
 Suppose a telecom provider updates the model that explains a mobile plan. Its log records an
 approval and the new model starts. Would the model also have started without approval?
@@ -119,10 +150,10 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月16日 23時19分（日本時間）時点**
+**2026年12月16日 23時46分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜16日に[VAPの仕様案][draft]について**437機関**に照会し、**22機関の担当者から計27通**の返信を受け取った。
+12月14〜16日に[VAPの仕様案][draft]について**483機関**に照会し、**23機関の担当者から計28通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
 ### 照会を始めた日ごとの集計
@@ -134,22 +165,52 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
-| 12月16日 | 249 | 252 | 2 | 2 | 243 | 2 |
-| **合計** | **437** | **471** | **22** | **27** | **405** | **9** |
+| 12月16日 | 295 | 299 | 3 | 3 | 287 | 2 |
+| **合計** | **483** | **518** | **23** | **28** | **449** | **9** |
 
-- **送信471通**の内訳は、初回の連絡437通、再送や窓口変更13通、追加連絡21通。1件ではウェブフォームも利用した。別に追跡している88通は集計から除いた。
-- **回答待ち414件**のうち、9件には担当者からすでに返信があった。回答待ちから外れた23件の内訳は、担当者から返信があった13件、配信や窓口に問題があった8件、正式な手続きに進むかVSOが判断する2件。
-  回答待ちには配信遅延の2件を含む。送信記録だけでは相手に届いたかどうかはわからない。
-- **自動通知60通**は担当者からの返信と分けて集計した。担当割当の再通知1通、予定の通知2通、アンケート1通はどちらの件数にも含めていない。
+- **送信518通**の内訳は、初回の連絡483通、再送や窓口変更14通、追加連絡21通。1件ではウェブフォームも利用した。別に追跡している88通は集計から除いた。
+- **回答待ち458件**のうち、9件には担当者からすでに返信があった。回答待ちから外れた25件の内訳は、担当者から返信があった14件、配信や窓口に問題があった9件、正式な手続きに進むかVSOが判断する2件。
+  回答待ちには配信遅延の3件を含む。送信記録だけでは相手に届いたかどうかはわからない。
+- **自動通知68通**は担当者からの返信と分けて集計した。担当割当の再通知1通、予定の通知2通、アンケート1通はどちらの件数にも含めていない。
 
 [21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。その後、既存の照会に質問を1通追加したため、
 この行の送信は142通から143通に、回答待ちは102件から103件に増えた。
 
+### 更新時の署名が有効なら、承認を記録した時刻がわかるか
+
+[23時19分の集計][last]以降、電子署名などの信頼サービスを監督する機関や認定機関を含め、
+46か国・地域の46機関に新たに照会した。16日分にはこの46件と別の窓口への再送1通を含めた。
+
+最初のメールが届かなかった2件のうち、1件は別の公開窓口へ再送した。
+もう1件は受信拒否と自動返信の両方が届いたため、到達を確認できず回答待ちから外した。
+残る45件は初回返信待ち。この46件に関する自動通知は、受信拒否と同時に届いた自動返信を含む6通だった。
+
+AIモデルの公開を承認した署名付き文書、その文書を保管した際の受領証、後日の更新受領証がある。
+更新受領証の署名は有効だった。承認の記録と結び付けられるのは、どの時刻だろうか。
+
+[VSOの模擬試験][receipts]では、各署名を検証し、各受領証が参照する署名済みの記録からハッシュ値を計算して受領証の記載と照合した。
+
+| 最初の受領証 | 更新受領証の署名 | 最初の受領証との照合 | 承認記録について裏付けられた時刻 |
+| --- | --- | --- | --- |
+| 原本のまま | 有効 | 一致 | 最初の観測時刻と更新時刻 |
+| 時刻を1秒進め、再署名せず | 有効 | 不一致 | どちらも裏付けられず |
+| 欠落 | 有効 | 照合できず | どちらも裏付けられず |
+
+時刻を変えると最初の受領証の署名も無効になる。最初の受領証が欠けた場合は、照合する記録が手元にない。
+結果を分けて示すことで、記録の矛盾が見つかったのか、検証に必要な資料が不足しているのかがわかる。
+
+VSOは合成データを使い、AIの支援を受けて[9件の試験][receipt-tests]を行った。結果はこの例に限られる。
+リポジトリのルートで次のコマンドを実行すると再現できる。
+
+```sh
+node --test experiments/ltep/ca01/receipt-controls.test.mjs
+```
+
 ### 承認がなければモデルの起動を止められるか
 
-[23時00分の集計][prior]以降、50か国・地域の50機関に通信サービスに関する技術照会を送った。表では16日分に含めた。
-自動通知9通のうち、7通は受信確認や連絡先の案内、2通は正式な手続きの案内だった。
-この2件は手続きに進むかをVSOが判断するため、回答待ちから外した。正式な手続きは行っていない。残る48件は初回返信待ちとなる。
+[23時00分の集計][prior]から23時19分までに、50か国・地域の50機関に通信サービスに関する技術照会を送った。表では16日分に含めた。
+自動通知11通のうち、7通は受信確認や連絡先の案内、2通は23時19分以降に届いた文書登録の通知、2通は正式な手続きの案内だった。
+手続きの案内を受けた2件は、先に進むかをVSOが判断するため回答待ちから外した。正式な手続きは行っていない。残る48件は初回返信待ちとなる。
 
 携帯電話会社が料金プランを説明するAIモデルを更新した。記録には承認と新しいモデルの起動が残っている。
 承認がなくても起動した可能性をどう確かめればよいだろうか。
@@ -233,6 +294,9 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [earlier]: 2026-12-14-vap-outreach.md
 [previous]: https://github.com/veritaschain/vap-spec/commit/70100c4bb8fdb7407233a9360101b7909c6f1097
 [prior]: https://github.com/veritaschain/vap-spec/commit/6012d4975da5634a901fd13a00c82b712f0c7eb5
+[last]: https://github.com/veritaschain/vap-spec/commit/69b90ebbbfef02d38455e3da721cfea396b02444
+[receipts]: ../experiments/ltep/ca01/first-party-results.md#receipt-controls
+[receipt-tests]: ../experiments/ltep/ca01/receipt-controls.test.mjs
 [controls]: ../experiments/ltep/ca01/first-party-results.md#deployment-controls
 [control-tests]: ../experiments/ltep/ca01/deployment-controls.test.mjs
 [execution]: ../experiments/ltep/ca01/first-party-results.md#execution-evidence
