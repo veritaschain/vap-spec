@@ -1,0 +1,31 @@
+name: Offline publication review
+on:
+  pull_request:
+    paths:
+      - 'experiments/publication-review/**'
+      - '.github/workflows/publication-review.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/publication-review/**'
+      - '.github/workflows/publication-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publication-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Compare policy, decision, receipt and observed text
+        working-directory: experiments/publication-review
+        run: |
+          python -W error -m unittest -v
+          python review.py --evidence | python -m json.tool > /dev/null
+          python review.py
