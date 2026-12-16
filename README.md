@@ -264,6 +264,11 @@ Try the one-page exercise on gaps in decision records, examine the CA01 approval
 or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums and
 [Japanese reading notes](./research-distribution/2026-12-14-vap-review/README.md#日本語).
 
+[Which text appeared after a publication hold?](./experiments/publication-review/README.md)
+Run nine synthetic examples offline with Python. Compare the rule in force at decision time,
+the publisher’s receipt and a separate page capture
+([日本語](./experiments/publication-review/README.md#日本語)).
+
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–16 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
