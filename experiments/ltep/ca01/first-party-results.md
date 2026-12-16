@@ -1,7 +1,7 @@
 # VSO reference results for LTEP-CA01
 
 VeritasChain Standards Organization (VSO) began these AI-assisted checks on 7 December 2026
-and added to them through 15 December 2026. Each section states its own date.
+and added to them through 16 December 2026. Each section states its own date.
 They cover one synthetic change approval, edition 2026-12-06.
 The [worksheet](LTEP-CA01-worksheet.txt) is available for reviewers to record their own findings.
 
@@ -324,3 +324,38 @@ paths. Reusing an allow decision with a changed or missing request field produce
 This trial trusts its in-memory decisions and assumes complete observation of a single callback.
 It establishes neither the timing of the original approval nor which checks governed R-042.
 No real deployment ran. See the [review questions](README.md#which-approval-did-the-gate-evaluate).
+
+## Retry evidence
+
+On 16 December 2026 (JST), VSO ran [eight offline tests](retry-evidence.test.mjs) with
+Node.js v24.14.0 on macOS arm64. All eight passed. These are AI-assisted, first-party
+checks. Independent external reproduction of this suite remains unconfirmed.
+
+In the public case, the approval and deployment refer to the same manifest. The manifest,
+deployment and runtime records agree on the artifact digest. The runtime record contains
+no attempt ID. A digest identifies the bytes and can recur across starts.
+
+**The caller sees the same timeout, success and final artifact in all three trials.**
+The model gives one operation two sequential attempts, A and B. Each trial resets the
+destination. The table assumes complete observation from the first request through the retry.
+
+| What happened on A | What B did | Starts observed at the destination |
+| --- | --- | --- |
+| The request never arrived | Started the workload | S1 on B |
+| The workload started and the reply was lost | Returned the stored success | S1 on A |
+| The workload started and the reply was lost | Started the workload again | S1 on A and S2 on B |
+
+Removing the attempt ID makes the single start in the first two rows indistinguishable.
+The count survives. Losing the last observation in the third row leaves the same record
+as the second row. With a gap in coverage, the reviewer can establish **at least one start**.
+Two distinct starts already rule out a single start even if the total remains unknown.
+
+The model assumes each start gets one unique ID and copies retain it. Delivering S1 twice
+counts once. Two different start IDs can belong to the same attempt. If the same ID names
+conflicting attempts, or a record conflicts with the expected operation, manifest, environment
+or artifact, the reviewer cannot rely on the count.
+
+These in-memory trials stipulate coverage and trust the destination records. They add no
+observations to R-042. Whether a retry occurred, whether approval preceded deployment and
+whether the gate enforced it all remain open. No live system ran.
+See the [review questions](README.md#how-many-times-did-the-workload-start-after-a-retry).

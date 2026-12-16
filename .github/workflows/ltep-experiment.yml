@@ -41,6 +41,8 @@ jobs:
         run: node --test experiments/ltep/ca01/authority-lookup.test.mjs
       - name: Compare valid approvals for different builds of the same LTEP-CA01 release
         run: node --test experiments/ltep/ca01/approval-scope.test.mjs
+      - name: Count LTEP-CA01 workload starts after a timeout and retry
+        run: node --test experiments/ltep/ca01/retry-evidence.test.mjs
       - name: Run E-series and T-series lab checks
         run: |
           set -euo pipefail
