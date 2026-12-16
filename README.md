@@ -266,7 +266,7 @@ or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums 
 
 ### For Regulators
 
-- [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md) VSO’s 15 December 2026 update on the 117 enquiries sent on 14 December (English / [日本語](./disclosures/2026-12-14-vap-outreach.md#日本語)).
+- [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md) VSO’s 16 December 2026 update on the 117 enquiries sent on 14 December (English / [日本語](./disclosures/2026-12-14-vap-outreach.md#日本語)).
 - **Legal scope and limits**: VAP v1.2 §1.6 and the Declaration section
 - **Completeness claim level**: VAP v1.2 §4.1.7 and §11.1 (omission-evidence at anchor granularity only)
 - **Contact**: [standards@veritaschain.org](mailto:standards@veritaschain.org)
@@ -292,7 +292,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | All 58 tests in seven suites passed locally. These cover receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9), authority lookups (8), [approval scope](./experiments/ltep/ca01/first-party-results.md#approval-scope) (7) and [retry evidence](./experiments/ltep/ca01/first-party-results.md#retry-evidence) (8). These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [Enquiries of 14 December](./disclosures/2026-12-14-vap-outreach.md) | 117 enquiries, with replies tracked in the dated record. It establishes no approval, adoption or conformance |
+| [Enquiries of 14 December](./disclosures/2026-12-14-vap-outreach.md) | 18 of 117 enquiries had a direct reply by 21:58 JST on 16 December. The record establishes no approval, adoption or conformance |
 
 The signatures verify and the digests match. The records still leave open whether
 approval preceded deployment and whether a release gate required it. No test ran a
@@ -337,6 +337,10 @@ The [dated publication record](maintenance/2026-12-05/ietf-vap-framework-04-publ
 lists the archive digests, which of the 21 November review inputs the revision
 takes up and which it leaves open, and the related question sent to the SCITT
 mailing list.
+
+The [16 December follow-up](maintenance/2026-12-16/scitt-registration-replay.md)
+examines a public example of a registration policy identifier and the evidence
+an offline auditor would need to replay the checks after a key rollover.
 
 ### Publication update — 15 November 2026
 
