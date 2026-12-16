@@ -1,7 +1,7 @@
 # VSO reference results for LTEP-CA01
 
 VeritasChain Standards Organization (VSO) began these AI-assisted checks on 7 December 2026
-and added to them through 16 December 2026. Each section states its own date.
+and added to them through 17 December 2026. Each section states its own date.
 They cover one synthetic change approval, edition 2026-12-06.
 The [worksheet](LTEP-CA01-worksheet.txt) is available for reviewers to record their own findings.
 
@@ -29,6 +29,27 @@ using Node.js v24.14.0 on macOS arm64. The input and checker matched the Git blo
 Both runs exited with status 0 and empty standard error. Each verified all eight Ed25519 signatures
 and matched all nine SHA-256 reference fields. The two runs produced identical standard output.
 
+### Recheck on 17 December 2026
+
+VSO repeated the command above twice with Node.js v24.14.0 at
+[commit `8e8a1e6`](https://github.com/veritaschain/vap-spec/tree/8e8a1e6be6d0fde1dbd0f2802a54a3a00bcd30fc/experiments/ltep/ca01).
+The input, checker and both outputs matched the byte counts and SHA-256 values in the
+10 December table. All eight signatures verified with the supplied test keys and all nine
+digest fields matched. All 58 tests passed with `node --test experiments/ltep/ca01/*.test.mjs`.
+
+VSO also recomputed the two receipt links with Python. For each row, take the UTF-8 bytes
+of the parsed `signed_text` value, append the decoded signature without a separator and
+hash the result. Compare it with `object_sha256` in the receipt on the right.
+
+| Signed record | Text + signature (bytes) | SHA-256 | Receipt containing the matching value |
+| --- | ---: | --- | --- |
+| `change-approval` | 314 + 64 | `45878d51ee6a32957dc8849ec8b87dc2d37b02259860ed6949004bbfcb74e7c7` | `original-preservation-receipt` |
+| `original-preservation-receipt` | 200 + 64 | `4e91fb5903f9c08cea9efe901238b6fa862bb6a23fcede92e8f8a2373931b9a7` | `renewal-receipt` |
+
+The 2033 renewal points to the signed 2030 receipt. A reviewer who retains only the renewal
+can verify its signature but cannot recompute either link. To repeat both checks, retain the
+signed approval, both signed receipts and the key and trust material used to validate them.
+
 ## What the records support
 
 All dates and actors in the case are simulated. These conclusions rely on the function assigned
@@ -45,7 +66,8 @@ verifies. Personal use by H-017 and signing within that window remain unresolved
 **Did approval precede deployment?** The approval states 09:58:00 UTC. The deployment observer
 recorded 10:00:00 UTC. The archive observed the signed approval at 10:03:00 UTC. With its
 stipulated ±1 second accuracy, the archive establishes existence by **10:03:01 UTC**.
-Both a pre-deployment signature and a later signature before that observation fit the records.
+For example, the signer could have signed the same displayed time at 09:59 or at 10:01 UTC.
+Both fit the archive observation. Only the first would precede deployment.
 
 **Did the deployment gate enforce approval?** The deployment observer recorded the release and
 loaded artifact. The fixture supplies no gate decision showing that it checked this approval and

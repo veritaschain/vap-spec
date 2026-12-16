@@ -62,6 +62,9 @@ The [initial response][first] describes the implementation's capabilities.
 The public examples leave the offline replay questions open. This note
 introduces no new VAP or SCITT requirement.
 
+The [17 December follow-up][report] explains how the policy owner’s document is
+identified and which checks VSO could report from the public files.
+
 ## 日本語
 
 [12月5日の質問][question]では、サービスが鍵とポリシーを更新した後、オフラインの監査人が
@@ -108,6 +111,11 @@ COSE署名や受領証の検証、発行者の認証、登録時の検査の再�
 
 [最初の回答][first]は実装側の説明として記録した。VAPやSCITTの要件に変更はない。
 
+[12月17日の続報][report-ja]では、ポリシー文書の識別方法と、
+公開ファイルだけでVSOが確認できた範囲を整理した。
+
+[report]: ../2026-12-17/registration-check-reporting.md
+[report-ja]: ../2026-12-17/registration-check-reporting.md#日本語
 [question]: https://mailarchive.ietf.org/arch/msg/scitt/Wj6yWQ-WgKpHr_gVZgtlTYF9XRc/
 [first]: https://mailarchive.ietf.org/arch/msg/scitt/ppL4AQtSI1P-9LT2WbC1EaOVWvs/
 [example]: https://mailarchive.ietf.org/arch/msg/scitt/ly0aFnruK70kzBKhhZP7kAoJNPE/

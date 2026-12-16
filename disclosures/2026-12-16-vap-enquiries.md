@@ -1,14 +1,15 @@
 # VAP technical enquiries opened on 14–16 December 2026
 
-**17 December 2026, 06:36 JST (16 December, 21:36 UTC)** · [日本語](#日本語)
+**17 December 2026, 06:37:19 JST (16 December, 21:37:19 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 sent [VAP draft][draft] enquiries to **483 institutions**. Staff at **25 institutions**
 sent **30 replies**. These include acknowledgements, advice about where to direct a question
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [16 December update at 23:46 JST][baseline], staff at two more institutions have replied.
-One enquiry now awaits a further reply and the other has closed. Three more automated notices arrived.
+Since the [06:36 JST count][previous-count], VSO has sent one acknowledgement to close an
+exchange. The earlier count already included the staff reply. The number of institutions
+that replied and the number of open enquiries remain unchanged.
 
 ## How to read the figures
 
@@ -20,10 +21,10 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
-| 16 Dec | 295 | 299 | 5 | 5 | 285 | 3 |
-| **Total** | **483** | **518** | **25** | **30** | **447** | **10** |
+| 16 Dec | 295 | 300 | 5 | 5 | 285 | 3 |
+| **Total** | **483** | **519** | **25** | **30** | **447** | **10** |
 
-- **518 emails** comprise 483 initial messages, 14 resends or changes of address and 21 follow-ups.
+- **519 emails** comprise 483 initial messages, 14 resends or changes of address and 22 follow-ups.
   One enquiry also used a web form.
 - **457 enquiries** await a reply. Ten have already received a staff reply and remain open.
   Of the 26 outside the waiting list, 15 had a staff reply, nine had delivery or mailbox issues
@@ -38,6 +39,16 @@ replies in that group. The table and totals above exclude that group.
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 VSO subsequently sent one more question on an existing enquiry. For that row, outgoing emails
 rose from 142 to 143 and the number awaiting a reply rose from 102 to 103.
+
+## Which approval did the release gate check?
+
+In [VSO’s simulation][scope-test], two builds, A and B, share a version number. Each has
+a valid signed approval. In one trial the gate checks approval A and starts A. In another
+it accepts approval B without comparing the manifest digest and still starts A.
+
+Both trials leave the same pair of approvals and the same observed start. The gate’s decision
+record distinguishes them when it includes the digest of the signed approval it evaluated.
+A reviewer can then compare the manifest named in that approval with the one for build A.
 
 ## Can a signed renewal establish when an approval was recorded?
 
@@ -54,7 +65,8 @@ A reviewer has a signed decision to release an AI model, an archive receipt for 
 and a later renewal. The renewal’s signature verifies. Can the reviewer use either time?
 
 In [VSO’s test][receipts], the reviewer checks each signature and compares each receipt’s
-stored digest with a digest computed from the signed record it references.
+stored digest with a digest computed from the signed record it references. The
+[17 December recheck][recheck] lists the byte counts and digests for both links.
 
 | First receipt | Renewal signature | Link to first receipt | Times supported for the approval |
 | --- | --- | --- | --- |
@@ -155,14 +167,14 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月17日 6時36分（日本時間）時点**
+**2026年12月17日 6時37分19秒（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜16日に[VAPの仕様案][draft]について**483機関**に照会し、**25機関の担当者から計30通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[12月16日23時46分の集計][baseline]以降、新たに2機関の担当者から返信が届いた。
-1件は続報待ちとなり、もう1件は照会を終了した。この間に自動通知も3通届いた。
+[同日6時36分の集計][previous-count]以降、VSOは回答へのお礼を1通送り、やり取りを終えた。
+先方の返信はすでに集計していたため、返信した機関数と回答待ち件数に変化はない。
 
 ### 照会を始めた日ごとの集計
 
@@ -173,10 +185,10 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
-| 12月16日 | 295 | 299 | 5 | 5 | 285 | 3 |
-| **合計** | **483** | **518** | **25** | **30** | **447** | **10** |
+| 12月16日 | 295 | 300 | 5 | 5 | 285 | 3 |
+| **合計** | **483** | **519** | **25** | **30** | **447** | **10** |
 
-- **送信518通**の内訳は、初回の連絡483通、再送や窓口変更14通、追加連絡21通。1件ではウェブフォームも利用した。
+- **送信519通**の内訳は、初回の連絡483通、再送や窓口変更14通、追加連絡22通。1件ではウェブフォームも利用した。
 - **回答待ち457件**のうち、10件は担当者から返信を受けて続報を待っている。
   回答待ちから外れた26件のうち、15件は担当者から返信があり、9件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
   回答待ちには配信遅延の3件を含む。送信記録だけでは相手に届いたかどうかはわからない。
@@ -186,6 +198,15 @@ VSOは別に、初回のメール88通と追加連絡6通を追跡している�
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。その後、既存の照会に質問を1通追加したため、
 この行の送信は142通から143通に、回答待ちは102件から103件に増えた。
+
+### 起動の判定に使ったのはどの承認か
+
+[VSOの模擬試験][scope-test]では、同じバージョン番号のビルドAとBに、それぞれ有効な署名付き承認がある。
+一方の試行ではAの承認を確認してAを起動した。もう一方ではマニフェストのハッシュ値を照合せず、
+Bの承認を受け入れてAを起動した。
+
+どちらの試行でも、保管された承認2件と起動の観測記録は同じだった。判定に使った署名付き承認のハッシュ値を
+判定記録に残せば、どちらを使ったかを区別できる。その承認が指すマニフェストをビルドAのものと照合できる。
 
 ### 更新時の署名が有効なら、承認を記録した時刻がわかるか
 
@@ -200,6 +221,7 @@ AIモデルの公開を承認した署名付き文書、その文書を保管し
 更新受領証の署名は有効だった。承認の記録と結び付けられるのは、どの時刻だろうか。
 
 [VSOの模擬試験][receipts]では、各署名を検証し、各受領証が参照する署名済みの記録からハッシュ値を計算して受領証の記載と照合した。
+[12月17日の再検証記録][recheck]には、二つのハッシュ値の計算に使ったバイト列の内訳を示した。
 
 | 最初の受領証 | 更新受領証の署名 | 最初の受領証との照合 | 承認記録について裏付けられた時刻 |
 | --- | --- | --- | --- |
@@ -307,6 +329,9 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [prior]: https://github.com/veritaschain/vap-spec/commit/6012d4975da5634a901fd13a00c82b712f0c7eb5
 [last]: https://github.com/veritaschain/vap-spec/commit/69b90ebbbfef02d38455e3da721cfea396b02444
 [baseline]: https://github.com/veritaschain/vap-spec/commit/ca17ec1ee3fdecd9ce16dea0001f93de26223b84
+[previous-count]: https://github.com/veritaschain/vap-spec/blob/8e8a1e6be6d0fde1dbd0f2802a54a3a00bcd30fc/disclosures/2026-12-16-vap-enquiries.md
+[scope-test]: ../experiments/ltep/ca01/first-party-results.md#approval-scope
+[recheck]: ../experiments/ltep/ca01/first-party-results.md#recheck-on-17-december-2026
 [receipts]: ../experiments/ltep/ca01/first-party-results.md#receipt-controls
 [receipt-tests]: ../experiments/ltep/ca01/receipt-controls.test.mjs
 [controls]: ../experiments/ltep/ca01/first-party-results.md#deployment-controls
