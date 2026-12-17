@@ -1,24 +1,20 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**17 December 2026, 12:06 JST (03:06 UTC)** · [日本語](#日本語)
+**17 December 2026, 12:26 JST (03:26 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
-sent [VAP draft][draft] enquiries to **925 institutions**. Staff at **27 institutions**
+sent [VAP draft][draft] enquiries to **970 institutions**. Staff at **27 institutions**
 sent **32 replies**. These include acknowledgements, advice about where to direct a question
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [10:47 JST update][before-insurance], VSO has contacted **51 insurance regulators
-and self-regulatory bodies in 11 countries and territories**. The question was how to link
-a decision to the exact AI model an insurer or broker had approved for that use.
+Since the [12:06 JST update][before-payments], VSO has sent one enquiry to each of
+**45 financial and cooperative oversight bodies in 16 countries**. VSO asked how a reviewer
+could match an approved payment instruction to the provider’s record of what happened.
 
-VSO sent 52 emails. One of eight automated notices directed VSO to a new mailbox.
-VSO checked the published address and resent the enquiry once. A separate notice reported that a
-mailbox receiving forwarded mail was full. The notice matched the original
-message but failed sender authentication. Delivery remains uncertain, so VSO set that
-enquiry aside. **50 enquiries await a first staff reply.** No staff have replied to this group.
-
-Two automated notices also arrived for earlier enquiries. One reported an internal
-referral and the other acknowledged receipt of a document.
+Two automated replies arrived. A separate delivery warning named the recipient and arrived
+within a minute of sending, but it failed sender authentication and lacked the original
+message identifier. VSO set that enquiry aside because delivery remains uncertain.
+**44 enquiries await a first staff reply.** No staff replies have arrived for this group.
 
 ## How to read the figures
 
@@ -31,18 +27,18 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
 | 16 Dec | 295 | 300 | 6 | 6 | 284 | 4 |
-| 17 Dec | 442 | 456 | 1 | 1 | 439 | 0 |
-| **Total** | **925** | **975** | **27** | **32** | **885** | **11** |
+| 17 Dec | 487 | 501 | 1 | 1 | 483 | 0 |
+| **Total** | **970** | **1020** | **27** | **32** | **929** | **11** |
 
-- **975 emails** comprise 925 initial messages, 27 resends or changes of address and 23 follow-ups.
+- **1,020 emails** comprise 970 initial messages, 27 resends or changes of address and 23 follow-ups.
   The thank-you sent after the [06:36 count][previous-count] was already in the [06:37 update][morning].
   It is part of the 300 messages in the 16 December row.
   One enquiry also used a web form.
-- **896 enquiries** await a reply. Eleven have already received a staff reply and remain open.
-  Of the 29 outside the waiting list, 16 had a staff reply, eleven had delivery or mailbox issues
+- **940 enquiries** await a reply. Eleven have already received a staff reply and remain open.
+  Of the 30 outside the waiting list, 16 had a staff reply, twelve had delivery or mailbox issues
   and two require a decision by VSO about a formal procedure.
   Four open enquiries have delivery delays. Two generated a second delay notice. Sending alone cannot confirm delivery.
-- **134 automated notices** are counted separately from staff replies. The count includes one
+- **136 automated notices** are counted separately from staff replies. The count includes one
   notice per enquiry. It excludes a second address change, a repeat assignment notice, two
   calendar notices and a survey. None of these messages count as staff replies.
 
@@ -53,7 +49,37 @@ The [16 December record at 21:58 JST][earlier] covers only the first row. It is 
 VSO subsequently sent one more question on an existing enquiry. For that row, outgoing emails
 rose from 142 to 143 and the number awaiting a reply rose from 102 to 103.
 
+## Did the approved payment go through?
+
+An AI assistant prepares a transfer. The reviewer approves it, but the payment provider’s
+response never arrives. Should the reviewer mark the payment as failed?
+
+In VSO’s [simulated payment][payment-pilot], the provider had already moved the test
+balance. The client needed a separate record to establish that fact.
+
+| Step | Evidence available to the client | Payment outcome |
+| --- | --- | --- |
+| The provider’s response is lost | The approval checks passed for this instruction | Unknown |
+| The same request appears again | The client finds the original record and sends no second payment | Still unknown |
+| The client checks the provider’s record | A matching receipt confirms the transfer | Settled in the simulation |
+
+The simulation used test identities and balances. It did not verify real human approval
+or move funds through a bank.
+
 ## Which model produced the insurance quote?
+
+Between the [10:47][before-insurance] and [12:06 JST][before-payments] updates, VSO contacted
+**51 insurance regulators and self-regulatory bodies in 11 countries and territories**.
+VSO asked how to link a decision to the exact AI model an insurer or broker had approved for that use.
+
+VSO sent 52 emails. One of eight automated notices directed VSO to a new mailbox.
+VSO checked the published address and resent the enquiry once. A separate notice reported that a
+mailbox receiving forwarded mail was full. The notice matched the original
+message but failed sender authentication. Delivery remains uncertain, so VSO set that
+enquiry aside. At 12:06 JST, 50 enquiries awaited a first staff reply and none had received one.
+
+Two automated notices also arrived for earlier enquiries. One reported an internal
+referral and the other acknowledged receipt of a document.
 
 An insurer approves build A for pricing. A supplier then ships build B under the same
 version name. A reviewer has two questions. Which build did the insurer approve, and
@@ -318,20 +344,18 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月17日 12時06分（日本時間）時点**
+**2026年12月17日 12時26分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]について**925機関**に照会し、**27機関の担当者から計32通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]について**970機関**に照会し、**27機関の担当者から計32通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[10時47分の集計][before-insurance]以降、**11か国・地域で保険業を監督する当局や自主規制団体など51機関**に照会した。
-保険会社や仲介業者が社内で承認したAIモデルと、個別の判断に使ったモデルをどのように照合できるかを尋ねた。
+[12時06分の集計][before-payments]以降、**16か国で金融機関や協同組合などを監督する45機関**に各1通を送った。
+承認された送金指図と、決済事業者が実際にどのように処理したかを示す記録の照合方法を尋ねた。
 
-送信は計52通。自動通知8件のうち1件は窓口変更の案内で、公表資料で新しい宛先を確認して1通再送した。
-別の機関への照会では、転送先の容量超過を知らせる通知が届いた。送信原本と対応するものの、通知の送信元認証に失敗した。
-窓口まで届いたか確認できないため、この1件を回答待ちから外した。**初回返信待ちは50件**で、今回の51機関から担当者の返信はまだない。
-
-以前の照会にも、担当部署への転送と文書の受領を知らせる自動通知が各1件届いた。
+自動返信は2件。これとは別に、送信から1分以内に宛先の一致する受信拒否の通知が届いた。
+通知の送信元認証が通らず、元のメールの識別番号もなかったため、到達未確認としてこの1件を保留した。
+**初回返信待ちは44件**で、今回の45機関から担当者の返信はまだない。
 
 ### 照会を始めた日ごとの集計
 
@@ -343,15 +367,15 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
 | 12月16日 | 295 | 300 | 6 | 6 | 284 | 4 |
-| 12月17日 | 442 | 456 | 1 | 1 | 439 | 0 |
-| **合計** | **925** | **975** | **27** | **32** | **885** | **11** |
+| 12月17日 | 487 | 501 | 1 | 1 | 483 | 0 |
+| **合計** | **970** | **1020** | **27** | **32** | **929** | **11** |
 
-- **送信975通**の内訳は、初回の連絡925通、再送や窓口変更27通、追加連絡23通。1件ではウェブフォームも利用した。
+- **送信1,020通**の内訳は、初回の連絡970通、再送や窓口変更27通、追加連絡23通。1件ではウェブフォームも利用した。
   [6時36分の集計][previous-count]後に送ったお礼1通は、[6時37分の集計][morning]で16日分の300通に含めた。
-- **回答待ち896件**のうち、11件は担当者から返信を受けて続報を待っている。
-  回答待ちから外れた29件のうち、16件は担当者から返信があり、11件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
+- **回答待ち940件**のうち、11件は担当者から返信を受けて続報を待っている。
+  回答待ちから外れた30件のうち、16件は担当者から返信があり、12件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
   回答待ちには配信遅延の4件を含む。うち2件には遅延通知が2回届いた。送信記録だけでは相手に届いたかどうかはわからない。
-- **自動通知134通**は、照会ごとに1通までを数え、担当者からの返信とは分けた。
+- **自動通知136通**は、照会ごとに1通までを数え、担当者からの返信とは分けた。
   同じ照会で2回目に届いた窓口変更の案内1通、担当割当の再通知1通、予定の通知2通、アンケート1通はどちらにも含めていない。
 
 VSOは別に、初回のメール88通と追加連絡6通を追跡している。このグループでは5機関の担当者から計7通の返信があった。上の表と集計には含めていない。
@@ -359,7 +383,32 @@ VSOは別に、初回のメール88通と追加連絡6通を追跡している�
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。その後、既存の照会に質問を1通追加したため、
 この行の送信は142通から143通に、回答待ちは102件から103件に増えた。
 
+### 承認した送金は実行されたか
+
+AIが作成した送金指図を担当者が承認した。ところが決済事業者からの応答が届かない。
+このとき、送金は失敗したと判断できるだろうか。
+
+VSOの[模擬送金][payment-pilot]では、事業者側で既にテスト用の残高が移動していた。
+送金を依頼した側がそれを確かめるには、承認とは別の記録が必要だった。
+
+| 段階 | 送金を依頼した側が確認できたこと | 送金結果 |
+| --- | --- | --- |
+| 事業者からの応答が届かない | 指図に必要な承認記録がそろっていた | 不明 |
+| 同じ依頼を再度受け付ける | 元の記録が見つかり、送金指図を再送せずに済んだ | 引き続き不明 |
+| 事業者に処理結果を照会する | 指図に対応する受領記録から送金の完了を確認した | 模擬環境で完了 |
+
+実験には架空の利用者と残高を使った。実在する人の承認の検証や銀行を通じた送金は行っていない。
+
 ### この保険料を算出したのはどのモデルか
+
+[10時47分][before-insurance]から[12時06分][before-payments]までに、11か国・地域の保険監督当局や自主規制団体など51機関に照会した。
+保険会社や仲介業者が社内で承認したAIモデルと、個別の判断に使ったモデルをどのように照合できるかを尋ねた。
+
+送信は計52通。自動通知8件のうち1件は窓口変更の案内で、公表資料で新しい宛先を確認して1通再送した。
+別の機関への照会では、転送先の容量超過を知らせる通知が届いた。送信原本と対応するものの、通知の送信元認証に失敗した。
+窓口まで届いたか確認できないため、この1件を回答待ちから外した。12時06分時点で50件が初回返信待ちで、担当者からの返信はなかった。
+
+以前の照会にも、担当部署への転送と文書の受領を知らせる自動通知が各1件届いた。
 
 保険会社が保険料の算定にモデルAを使うことを承認した。その後、提供元が版名を変えずに中身の異なるモデルBを配布した。
 社内で承認したのはどちらか。個別の見積りを作成したのはどちらか。それぞれを確かめるには何が必要だろうか。
@@ -612,6 +661,8 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [before-medicines]: https://github.com/veritaschain/vap-spec/commit/65bb4eaf5168c9cb1d9513c373af2fced61b22f4
 [before-maritime]: https://github.com/veritaschain/vap-spec/commit/ccadde9de9e61cca5e4dbd38c4dd1cc46ccf61cd
 [before-utilities]: https://github.com/veritaschain/vap-spec/commit/47e32b5d1ed2953f2bb107b72b19c556dbd47765
+[before-payments]: https://github.com/veritaschain/vap-spec/commit/865b360ec0f3363325b571f2ec46c487d8dc3bb1
+[payment-pilot]: ../experiments/payment-authorization-pilot/README.md#read-the-two-results-separately
 [before-insurance]: https://github.com/veritaschain/vap-spec/commit/b82a0bb246186a4a3a8b4bd94f591a14f9bee402
 [before-retention]: https://github.com/veritaschain/vap-spec/commit/5b9e80a775037682875cb391ca3b402ab6e155a7
 [deletion-review]: ../experiments/incident-retention-adapter/README.md
