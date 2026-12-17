@@ -1,4 +1,4 @@
-"""Keep the browser-readable exercise aligned with both evidence exports."""
+"""Keep the browser-readable exercises aligned with their evidence exports."""
 import json
 from pathlib import Path
 import subprocess
@@ -6,6 +6,7 @@ import sys
 import unittest
 
 from review import EDIT, ORIGINAL, digest
+from retry_review import FIRST, REQUEST, RETRY
 
 
 HERE = Path(__file__).resolve().parent
@@ -59,6 +60,19 @@ class ReviewPacketTests(unittest.TestCase):
                 row.append(", ".join(r["ref"]["attempt"] for r in snapshot) or "[]")
             rows.append(row)
         self.assertEqual(self.table("Trial"), rows)
+
+    def test_retry_records(self):
+        data = self.export("retry_review.py", "retry.json")
+        self.assertEqual((data["request"], data["first"], data["retry_after_timeout"]), (REQUEST, FIRST, RETRY))
+        self.assertEqual(data["text"], EDIT)
+        self.assertEqual(data["sha256_utf8"], digest(data["text"]))
+        rows = []
+        for trial, record in data["trials"].items():
+            self.assertEqual(set(record), {"receipts", "history", "final_text"})
+            self.assertEqual(record["final_text"], EDIT)
+            history = record["history"]
+            rows.append([trial, ", ".join(record["receipts"]), "—" if history is None else ", ".join(history)])
+        self.assertEqual(self.table("Run"), rows)
 
 
 if __name__ == "__main__":

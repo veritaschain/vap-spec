@@ -1,0 +1,51 @@
+{
+  "scope": "One edit per trial. Receipts are in arrival order. History is complete in commit order or null.",
+  "request": "edit-7",
+  "page": "/demo/plan",
+  "text": "The sample plan includes 5 exports per week.",
+  "sha256_utf8": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c",
+  "first": "try-1",
+  "retry_after_timeout": "try-2",
+  "trials": {
+    "R1": {
+      "receipts": [
+        "try-2",
+        "try-2"
+      ],
+      "history": [
+        "try-2"
+      ],
+      "final_text": "The sample plan includes 5 exports per week."
+    },
+    "R2": {
+      "receipts": [
+        "try-2",
+        "try-1"
+      ],
+      "history": [
+        "try-1",
+        "try-2"
+      ],
+      "final_text": "The sample plan includes 5 exports per week."
+    },
+    "R3": {
+      "receipts": [
+        "try-2",
+        "try-1"
+      ],
+      "history": [
+        "try-2",
+        "try-1"
+      ],
+      "final_text": "The sample plan includes 5 exports per week."
+    },
+    "R4": {
+      "receipts": [
+        "try-2",
+        "try-2"
+      ],
+      "history": null,
+      "final_text": "The sample plan includes 5 exports per week."
+    }
+  }
+}
