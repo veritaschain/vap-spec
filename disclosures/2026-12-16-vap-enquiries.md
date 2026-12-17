@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**17 December 2026, 13:28 JST (04:28 UTC)** · [日本語](#日本語)
+**17 December 2026, 13:32 JST (04:32 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 sent [VAP draft][draft] enquiries to **1,026 institutions**. Staff at **29 institutions**
@@ -37,7 +37,8 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 - **996 enquiries** await a reply. Thirteen have already received a staff reply and remain open.
   Of the 30 outside the waiting list, 16 had a staff reply, twelve had delivery or mailbox issues
   and two require a decision by VSO about a formal procedure.
-  Four open enquiries have delivery delays. Two generated a second delay notice. Sending alone cannot confirm delivery.
+  Five open enquiries have generated seven delay notices. Two received a second notice.
+  The mail service is retrying the latest delayed message. Sending alone cannot confirm delivery.
 - **143 automated notices** are counted separately from staff replies. The count includes one
   notice per enquiry. It excludes a second address change, a repeat assignment notice, two
   calendar notices and a survey. None of these messages count as staff replies.
@@ -362,7 +363,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月17日 13時28分（日本時間）時点**
+**2026年12月17日 13時32分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]について**1,026機関**に照会し、**29機関の担当者から計34通**の返信を受け取った。
@@ -393,7 +394,8 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
   [6時36分の集計][previous-count]後に送ったお礼1通は、[6時37分の集計][morning]で16日分の300通に含めた。
 - **回答待ち996件**のうち、13件は担当者から返信を受けて続報を待っている。
   回答待ちから外れた30件のうち、16件は担当者から返信があり、12件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
-  回答待ちには配信遅延の4件を含む。うち2件には遅延通知が2回届いた。送信記録だけでは相手に届いたかどうかはわからない。
+  回答待ちには配信遅延の5件を含む。遅延通知は計7通で、うち2件には2通ずつ届いた。直近の遅延分はメールサービスが再試行中。
+  送信記録だけでは相手に届いたかどうかはわからない。
 - **自動通知143通**は、照会ごとに1通までを数え、担当者からの返信とは分けた。
   同じ照会で2回目に届いた窓口変更の案内1通、担当割当の再通知1通、予定の通知2通、アンケート1通はどちらにも含めていない。
 
