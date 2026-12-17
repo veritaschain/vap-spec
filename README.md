@@ -276,7 +276,7 @@ using five local SQLite trials.
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,078 emails sent and 34 staff replies from 29 of 1,026 institutions as of 17 December.
+  records 1,079 emails sent and 34 staff replies from 29 of 1,026 institutions as of 17 December.
   The latest enquiries ask how to check whether a client received the version a legal professional reviewed
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#日本語)).
 - [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md)

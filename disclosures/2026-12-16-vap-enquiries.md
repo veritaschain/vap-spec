@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**17 December 2026, 13:32 JST (04:32 UTC)** · [日本語](#日本語)
+**17 December 2026, 13:37 JST (04:37 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 sent [VAP draft][draft] enquiries to **1,026 institutions**. Staff at **29 institutions**
@@ -16,6 +16,11 @@ AI-assisted drafting. Seven automated notices arrived. All 56 await a first staf
 Staff at two institutions contacted earlier on 17 December confirmed forwarding those enquiries
 to colleagues. VSO sent each a follow-up asking for public material. Both enquiries remain open.
 
+After the [13:32 JST update][before-clarification], VSO answered a request for clarification
+on another existing enquiry. An automated system delivered the request. VSO could not
+confirm who wrote it, so it counts neither as a staff reply nor as a second automated
+notice for that enquiry. VSO’s answer adds one email to the 17 December row.
+
 ## How to read the figures
 
 Each enquiry counts once, on the date VSO first contacted that institution in this series.
@@ -27,10 +32,10 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
 | 16 Dec | 295 | 300 | 6 | 6 | 284 | 4 |
-| 17 Dec | 543 | 559 | 3 | 3 | 537 | 2 |
-| **Total** | **1026** | **1078** | **29** | **34** | **983** | **13** |
+| 17 Dec | 543 | 560 | 3 | 3 | 537 | 2 |
+| **Total** | **1026** | **1079** | **29** | **34** | **983** | **13** |
 
-- **1,078 emails** comprise 1,026 initial messages, 27 resends or changes of address and 25 follow-ups.
+- **1,079 emails** comprise 1,026 initial messages, 27 resends or changes of address and 26 follow-ups.
   The thank-you sent after the [06:36 count][previous-count] was already in the [06:37 update][morning].
   It is part of the 300 messages in the 16 December row.
   One enquiry also used a web form.
@@ -363,7 +368,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月17日 13時32分（日本時間）時点**
+**2026年12月17日 13時37分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]について**1,026機関**に照会し、**29機関の担当者から計34通**の返信を受け取った。
@@ -377,6 +382,10 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 これとは別に、同日中に照会していた2機関の担当者から、担当部署に転送したとの連絡があった。
 両機関に公表資料について質問を1通ずつ送り、続報を待っている。
 
+[13時32分の集計][before-clarification]後、別の既存の照会に関する補足依頼に回答した。
+依頼は自動配信で、担当者が作成したかは確認できなかったため、担当者の返信にも、同じ照会の2通目の自動通知としても数えていない。
+VSOが送った回答1通を17日分の送信通数に加えた。
+
 ### 照会を始めた日ごとの集計
 
 この期間に各機関へ最初に連絡した日を基準とし、後日の送信や返信も同じ行に含めた。
@@ -387,10 +396,10 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
 | 12月16日 | 295 | 300 | 6 | 6 | 284 | 4 |
-| 12月17日 | 543 | 559 | 3 | 3 | 537 | 2 |
-| **合計** | **1026** | **1078** | **29** | **34** | **983** | **13** |
+| 12月17日 | 543 | 560 | 3 | 3 | 537 | 2 |
+| **合計** | **1026** | **1079** | **29** | **34** | **983** | **13** |
 
-- **送信1,078通**の内訳は、初回の連絡1,026通、再送や窓口変更27通、追加連絡25通。1件ではウェブフォームも利用した。
+- **送信1,079通**の内訳は、初回の連絡1,026通、再送や窓口変更27通、追加連絡26通。1件ではウェブフォームも利用した。
   [6時36分の集計][previous-count]後に送ったお礼1通は、[6時37分の集計][morning]で16日分の300通に含めた。
 - **回答待ち996件**のうち、13件は担当者から返信を受けて続報を待っている。
   回答待ちから外れた30件のうち、16件は担当者から返信があり、12件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
@@ -683,6 +692,7 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 承認、採用、実装、適合を示すものではない。個別の宛先や通信内容は非公開とした。
 
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
+[before-clarification]: https://github.com/veritaschain/vap-spec/commit/1aeebf95dd91d5ebf6fea15eb422bfa66f771db5
 [before-legal]: https://github.com/veritaschain/vap-spec/commit/5af4a19f077889397f5d026feb1e1448e2225d11
 [earlier]: 2026-12-14-vap-outreach.md
 [previous]: https://github.com/veritaschain/vap-spec/commit/70100c4bb8fdb7407233a9360101b7909c6f1097
