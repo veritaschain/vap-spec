@@ -281,8 +281,8 @@ ask how many writes occurred when receipts arrived late or more than once.
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,079 emails sent and 34 staff replies from 29 of 1,026 institutions as of 17 December.
-  The latest enquiries ask how to check whether a client received the version a legal professional reviewed
+  records 1,099 emails sent and 54 staff replies from 48 of 1,026 institutions as of 01:21 JST on 18 December.
+  The report separates staff replies from automated notices and explains how VSO counts follow-ups
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#日本語)).
 - [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md)
   covers the first 117 enquiries, included in the total above
@@ -314,7 +314,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | All 58 tests in seven suites passed locally. These cover receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9), authority lookups (8), [approval scope](./experiments/ltep/ca01/first-party-results.md#approval-scope) (7) and [retry evidence](./experiments/ltep/ca01/first-party-results.md#retry-evidence) (8). These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | Staff at 29 of 1,026 institutions sent 34 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 18 December, staff at 48 of 1,026 institutions had sent 54 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 
