@@ -31,6 +31,9 @@ The [13:37 JST total][previous-replies] already included one clarification sent 
 through an automated system. The enquiry already had a notice, so the request added
 nothing to the staff or notice counts.
 
+The [follow-up record][follow-ups] pairs four staff replies and two notices with VSO’s
+questions and next steps. It also reconciles the changes since 13:37 JST on 17 December.
+
 ## How to read the figures
 
 Each enquiry counts once, on the date VSO first contacted that institution in this series.
@@ -416,6 +419,9 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 [13時32分の集計][before-clarification]後に送った補足回答1通は、[13時37分の集計][previous-replies]に含まれている。
 補足依頼は自動配信で、担当者が作成したかは確認できなかった。同じ照会には既に通知があり、担当者の返信数にも通知数にも加えていない。
 
+[やり取りの記録][follow-ups-ja]に、担当者からの返信4件と通知2件について、VSOの質問とその後の対応をまとめた。
+12月17日13時37分の集計からの増減も示した。
+
 ### 照会を始めた日ごとの集計
 
 この期間に各機関へ最初に連絡した日を基準とし、後日の送信や返信も同じ行に含めた。
@@ -735,6 +741,8 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 承認、採用、実装、適合を示すものではない。個別の宛先や通信内容は非公開とした。
 
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
+[follow-ups]: 2026-12-18-vap-follow-ups.md
+[follow-ups-ja]: 2026-12-18-vap-follow-ups.md#日本語
 [previous-replies]: https://github.com/veritaschain/vap-spec/commit/95c8f6600c355d6a213527521ecd8a2012f2e99c
 [attempts]: ../experiments/ltep/ca01/first-party-results.md#attempt-coverage-and-custody
 [before-clarification]: https://github.com/veritaschain/vap-spec/commit/1aeebf95dd91d5ebf6fea15eb422bfa66f771db5
