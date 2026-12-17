@@ -1,24 +1,24 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**17 December 2026, 09:08 JST (00:08 UTC)** · [日本語](#日本語)
+**17 December 2026, 10:21 JST (01:21 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
-sent [VAP draft][draft] enquiries to **727 institutions**. Staff at **26 institutions**
+sent [VAP draft][draft] enquiries to **805 institutions**. Staff at **26 institutions**
 sent **31 replies**. These include acknowledgements, advice about where to direct a question
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [07:52 JST update][before-maritime], VSO has contacted **70 maritime authorities,
-ship registries and related offices** in 70 countries and territories. VSO asked what
-records would show which filing took effect if an AI assistant retried after a timeout.
+Since the [09:08 JST update][before-utilities], VSO has contacted **78 utility regulators
+in 38 countries and territories**. The questions concern electricity and gas prices.
+For example, if a customer agrees to one rate and an AI assistant submits another,
+what records would let a reviewer spot the difference?
 
-VSO sent 75 emails for these 70 enquiries. Five initial messages failed. VSO sent each
-one to another published address at the same institution. One of those addresses returned
-an automated notice. Delivery to the other four remains unconfirmed. In all, eight of
-the 70 institutions sent automated notices. No staff replies to this group had arrived
-by the cutoff.
+VSO sent **80 emails** for these 78 enquiries. Two initial messages failed. VSO sent
+each to another published address at the same regulator. Delivery of both resends
+remains unconfirmed. Five regulators sent automated notices, including one that
+reported forwarding the enquiry. No staff replies to this group had arrived by 10:21 JST.
 
-The records office of a communications regulator confirmed that it had logged an earlier
-enquiry. That reply appears in the 16 December row, when VSO opened the enquiry.
+The [09:08 update][before-utilities] included a reply from a communications regulator’s
+records office. It remains in the 16 December row, when VSO opened the enquiry.
 
 ## How to read the figures
 
@@ -31,18 +31,18 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
 | 16 Dec | 295 | 300 | 6 | 6 | 284 | 4 |
-| 17 Dec | 244 | 254 | 0 | 0 | 244 | 0 |
-| **Total** | **727** | **773** | **26** | **31** | **690** | **11** |
+| 17 Dec | 322 | 334 | 0 | 0 | 322 | 0 |
+| **Total** | **805** | **853** | **26** | **31** | **768** | **11** |
 
-- **773 emails** comprise 727 initial messages, 24 resends or changes of address and 22 follow-ups.
+- **853 emails** comprise 805 initial messages, 26 resends or changes of address and 22 follow-ups.
   The thank-you sent after the [06:36 count][previous-count] was already in the [06:37 update][morning].
   It is part of the 300 messages in the 16 December row.
   One enquiry also used a web form.
-- **701 enquiries** await a reply. Eleven have already received a staff reply and remain open.
+- **779 enquiries** await a reply. Eleven have already received a staff reply and remain open.
   Of the 26 outside the waiting list, 15 had a staff reply, nine had delivery or mailbox issues
   and two require a decision by VSO about a formal procedure.
   Three open enquiries have delivery delays. One generated a second delay notice. Sending alone cannot confirm delivery.
-- **108 automated notices** are counted separately from staff replies. The count includes one
+- **113 automated notices** are counted separately from staff replies. The count includes one
   notice per enquiry. It excludes a second address change, a repeat assignment notice, two
   calendar notices and a survey. None of these messages count as staff replies.
 
@@ -52,6 +52,22 @@ replies in that group. The table and totals above exclude that group.
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 VSO subsequently sent one more question on an existing enquiry. For that row, outgoing emails
 rose from 142 to 143 and the number awaiting a reply rose from 102 to 103.
+
+## Which rate did the customer choose?
+
+A household compares three plans. The assistant prepares a notice about a fee,
+then sends an enrolment request. Three different records could help a reviewer.
+
+| Question | Enquiries | Records to compare |
+| --- | ---: | --- |
+| Did the comparison cover eligible plans? | 21 | Offers considered and the tariff list for that date and area |
+| Did the request match the choice? | 14 | Terms the customer accepted and terms the assistant submitted |
+| Did the fee notice appear on screen? | 43 | Text the assistant generated and a separate record of what appeared |
+
+These questions adapt [proposed cases CA-03 to CA-05][tariff-cases]. VSO has not
+tested them on a utility service. A display record alone cannot show that a customer
+understood a fee. Each of the 78 enquiries appears once in the table, including
+the two that VSO resent.
 
 ## What did a viewer see after the system put a change on hold?
 
@@ -118,6 +134,12 @@ editions changed at different times, which source revision did each one reflect?
 The exercise uses a fictional service. It contains no patient data or records from an authority.
 
 ## Which attempt changed the register?
+
+Between the [07:52 JST update][before-maritime] and 09:08 JST, VSO contacted
+70 maritime authorities, ship registries and related offices in 70 countries and territories.
+VSO sent 75 emails, including five resends to other published addresses at the same institutions.
+By 09:08, eight institutions had sent automated notices and none had sent a staff reply.
+One notice came from a new address. Delivery of the other four resends remained unconfirmed.
 
 Consider a ship registration amendment. An AI assistant sends the form, waits for a
 response and times out. It sends the same form again. The change appears in the register.
@@ -251,20 +273,19 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月17日 9時08分（日本時間）時点**
+**2026年12月17日 10時21分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]について**727機関**に照会し、**26機関の担当者から計31通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]について**805機関**に照会し、**26機関の担当者から計31通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[12月17日7時52分の集計][before-maritime]以降、**70か国・地域の海事当局や船舶登録機関など70機関**に照会した。
-AIが電子申請の応答を待つ間にタイムアウトして同じ内容を再送した場合、どの送信が登録結果に反映されたかを確認する方法を尋ねた。
+[9時08分の集計][before-utilities]以降、**38か国・地域の電力・ガスなどの規制当局78機関**に照会した。
+例えば、利用者が選んだ料金とAIが実際に申し込んだ料金が異なる場合、どの記録を見れば違いを確認できるかを尋ねた。
 
-初回に不達となった5件は、同じ機関の別の公表窓口に各1通を送り、送信は計75通となった。
-再送先のうち1件から自動通知が届いた。残り4件の到達は未確認。自動通知は再送先を含めて計8機関から届いた。
-集計時点で、この70件に対する担当者からの返信は確認していない。
+初回に不達となった2件は同じ機関の別の公表窓口に各1通を送り、送信は**計80通**となった。再送先2件への到達は未確認。
+5機関から自動通知が届き、うち1件には転送済みとの記載があった。10時21分時点で、今回の78件に対する担当者からの返信はない。
 
-以前に照会した通信規制当局の文書受付窓口から、照会を登録したとの連絡が届いた。返信は照会を始めた16日分に含めた。
+9時08分の集計に含めた通信規制当局からの文書受付の連絡は、照会を始めた16日分に計上している。
 
 ### 照会を始めた日ごとの集計
 
@@ -276,21 +297,35 @@ AIが電子申請の応答を待つ間にタイムアウトして同じ内容を
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
 | 12月16日 | 295 | 300 | 6 | 6 | 284 | 4 |
-| 12月17日 | 244 | 254 | 0 | 0 | 244 | 0 |
-| **合計** | **727** | **773** | **26** | **31** | **690** | **11** |
+| 12月17日 | 322 | 334 | 0 | 0 | 322 | 0 |
+| **合計** | **805** | **853** | **26** | **31** | **768** | **11** |
 
-- **送信773通**の内訳は、初回の連絡727通、再送や窓口変更24通、追加連絡22通。1件ではウェブフォームも利用した。
+- **送信853通**の内訳は、初回の連絡805通、再送や窓口変更26通、追加連絡22通。1件ではウェブフォームも利用した。
   [6時36分の集計][previous-count]後に送ったお礼1通は、[6時37分の集計][morning]で16日分の300通に含めた。
-- **回答待ち701件**のうち、11件は担当者から返信を受けて続報を待っている。
+- **回答待ち779件**のうち、11件は担当者から返信を受けて続報を待っている。
   回答待ちから外れた26件のうち、15件は担当者から返信があり、9件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
   回答待ちには配信遅延の3件を含む。1件に遅延通知が再度届いた。送信記録だけでは相手に届いたかどうかはわからない。
-- **自動通知108通**は、照会ごとに1通までを数え、担当者からの返信とは分けた。
+- **自動通知113通**は、照会ごとに1通までを数え、担当者からの返信とは分けた。
   同じ照会で2回目に届いた窓口変更の案内1通、担当割当の再通知1通、予定の通知2通、アンケート1通はどちらにも含めていない。
 
 VSOは別に、初回のメール88通と追加連絡6通を追跡している。このグループでは5機関の担当者から計7通の返信があった。上の表と集計には含めていない。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。その後、既存の照会に質問を1通追加したため、
 この行の送信は142通から143通に、回答待ちは102件から103件に増えた。
+
+### 利用者が選んだ料金と申込内容は一致したか
+
+家庭向けの料金プランをAIが3つ比較し、手数料の説明文を作ってから申込みを送信したとする。
+この過程を検証するため、次の3点について照会した。
+
+| 確認したいこと | 照会件数 | 照合する記録 |
+| --- | ---: | --- |
+| 選べるプランを漏れなく比較したか | 21 | AIが比較した一覧と、その時点・地域に適用される公表料金表 |
+| 利用者が選んだ内容で申し込んだか | 14 | 利用者が同意した条件と、AIが実際に送信した申込条件 |
+| 手数料の説明が画面に表示されたか | 43 | AIが生成した文面と、実際に画面に表示された内容の記録 |
+
+[検討例CA-03〜05][tariff-cases]を公共料金に当てはめた。実際のサービスでの試験は行っていない。
+表示の記録だけでは、利用者が手数料について理解したかどうかまでは分からない。再送した2件も各1件として、計78件を上の表に示した。
 
 ### 公開を保留した後、閲覧者には何が見えたか
 
@@ -347,6 +382,10 @@ Bの承認を受け入れてAを起動した。
 演習の題材は架空のサービスで、患者のデータや当局の業務記録は使っていない。
 
 ### 登録内容を変更したのは初回の送信か、再送か
+
+[7時52分の集計][before-maritime]から9時08分までに、70か国・地域の海事当局や船舶登録機関など70機関に照会した。
+初回不達の5件を同じ機関の別の公表窓口へ各1通再送し、送信は計75通となった。9時08分時点で8機関から自動通知が届き、担当者からの返信はなかった。
+自動通知のうち1件は再送先から届いた。残る4件の再送先への到達は未確認だった。
 
 例えば、AIが船舶の登録事項を変更する申請を送信した。応答を待つ間にタイムアウトしたため、同じ内容を再送した。
 後で登録簿を見ると変更は反映されていた。どちらの送信が反映されたかをどう確かめればよいだろうか。
@@ -488,6 +527,8 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [before-aviation]: https://github.com/veritaschain/vap-spec/commit/18382d69aa5db73a61759a43f1313c4e794f70b3
 [before-medicines]: https://github.com/veritaschain/vap-spec/commit/65bb4eaf5168c9cb1d9513c373af2fced61b22f4
 [before-maritime]: https://github.com/veritaschain/vap-spec/commit/ccadde9de9e61cca5e4dbd38c4dd1cc46ccf61cd
+[before-utilities]: https://github.com/veritaschain/vap-spec/commit/47e32b5d1ed2953f2bb107b72b19c556dbd47765
+[tariff-cases]: ../proposals/consumer-agent-evidence/README.md
 [timeout]: ../experiments/publication-review/for-review/README.md#timeout
 [worksheet]: ../experiments/publication-review/for-review/README.md#publication
 [morning]: https://github.com/veritaschain/vap-spec/commit/77fc2b1e5b2c1efb9b2cc2604e13c63bff49f035
