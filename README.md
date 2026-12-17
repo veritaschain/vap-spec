@@ -284,6 +284,10 @@ ask how many writes occurred when receipts arrived late or more than once.
   records 1,099 emails sent and 54 staff replies from 48 of 1,026 institutions as of 01:21 JST on 18 December.
   The report separates staff replies from automated notices and explains how VSO counts follow-ups
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#日本語)).
+- [Follow-ups on 17–18 December](./disclosures/2026-12-18-vap-follow-ups.md)
+  summarise four staff replies and two notices. A worked example asks which approval a broker
+  checked when two model builds shared a version number
+  ([日本語](./disclosures/2026-12-18-vap-follow-ups.md#日本語)).
 - [What evidence would establish approval before deployment?](./disclosures/2026-12-14-vap-outreach.md)
   covers the first 117 enquiries, included in the total above
   ([日本語](./disclosures/2026-12-14-vap-outreach.md#日本語)).
