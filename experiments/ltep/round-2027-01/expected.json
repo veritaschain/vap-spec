@@ -1,0 +1,122 @@
+{
+  "contract": "LTEP-ROUND-2027-01-v0",
+  "cases": {
+    "R01-complete": {
+      "inclusion": "VALID",
+      "registration_replay": "VALID",
+      "registration_required_reasons": {
+        "historical_policy": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+        "issuer_auth": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+        "issuer_signature": "ISSUER_SIGNATURE_MATCH",
+        "policy_rule": "POLICY_RULE_ACCEPTS_STATEMENT"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R02-policy-withheld": {
+      "inclusion": "VALID",
+      "registration_replay": "INDETERMINATE",
+      "registration_required_reasons": {
+        "historical_policy": "HISTORICAL_POLICY_MISSING",
+        "issuer_signature": "ISSUER_SIGNATURE_MATCH",
+        "policy_rule": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R03-issuer-auth-withheld": {
+      "inclusion": "VALID",
+      "registration_replay": "INDETERMINATE",
+      "registration_required_reasons": {
+        "issuer_auth": "ISSUER_AUTH_MISSING",
+        "issuer_signature": "PREREQUISITE_UNAVAILABLE_OR_REJECTED",
+        "policy_rule": "POLICY_RULE_ACCEPTS_STATEMENT"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R04-both-withheld": {
+      "inclusion": "VALID",
+      "registration_replay": "INDETERMINATE",
+      "registration_required_reasons": {
+        "historical_policy": "HISTORICAL_POLICY_MISSING",
+        "issuer_auth": "ISSUER_AUTH_MISSING"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R05-current-policy-substituted": {
+      "inclusion": "VALID",
+      "registration_replay": "INVALID",
+      "registration_required_reasons": {
+        "historical_policy": "POLICY_NOT_APPLICABLE_AT_REGISTRATION",
+        "issuer_signature": "ISSUER_SIGNATURE_MATCH"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R06-current-key-substituted": {
+      "inclusion": "VALID",
+      "registration_replay": "INVALID",
+      "registration_required_reasons": {
+        "issuer_auth": "ISSUER_AUTH_NOT_APPLICABLE_AT_REGISTRATION"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R07-wrong-historical-key": {
+      "inclusion": "VALID",
+      "registration_replay": "INVALID",
+      "registration_required_reasons": {
+        "issuer_auth": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+        "issuer_signature": "protected-header mismatch"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R08-receipt-path-altered": {
+      "inclusion": "INVALID",
+      "registration_replay": "VALID",
+      "registration_required_reasons": {
+        "issuer_signature": "ISSUER_SIGNATURE_MATCH"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MISMATCH"
+    },
+    "R09-receipt-withheld": {
+      "inclusion": "INDETERMINATE",
+      "registration_replay": "VALID",
+      "registration_required_reasons": {
+        "issuer_signature": "ISSUER_SIGNATURE_MATCH"
+      },
+      "inclusion_required_reason": "RECEIPT_MISSING"
+    },
+    "R10-statement-signature-altered": {
+      "inclusion": "INVALID",
+      "registration_replay": "INVALID",
+      "registration_required_reasons": {
+        "issuer_signature": "ISSUER_SIGNATURE_MISMATCH"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MISMATCH"
+    },
+    "R11-policy-signature-altered": {
+      "inclusion": "VALID",
+      "registration_replay": "INVALID",
+      "registration_required_reasons": {
+        "historical_policy": "POLICY_SIGNATURE_MISMATCH"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R12-policy-missing-auth-invalid": {
+      "inclusion": "VALID",
+      "registration_replay": "INVALID",
+      "registration_required_reasons": {
+        "historical_policy": "HISTORICAL_POLICY_MISSING",
+        "issuer_auth": "ISSUER_AUTH_SIGNATURE_MISMATCH"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    },
+    "R13-policy-rule-denies": {
+      "inclusion": "VALID",
+      "registration_replay": "INVALID",
+      "registration_required_reasons": {
+        "historical_policy": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+        "issuer_signature": "ISSUER_SIGNATURE_MATCH",
+        "policy_rule": "POLICY_RULE_REJECTS_STATEMENT"
+      },
+      "inclusion_required_reason": "DETACHED_ROOT_SIGNATURE_MATCH"
+    }
+  }
+}

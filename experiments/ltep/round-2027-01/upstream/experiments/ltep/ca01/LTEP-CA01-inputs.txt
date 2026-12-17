@@ -1,0 +1,71 @@
+{
+  "case_id": "LTEP-CA01",
+  "edition": "2026-12-06",
+  "purpose": "One newly constructed synthetic AI change approval, based on the time sequence in the published LTEP article. The contents are review inputs.",
+  "reader_notes": [
+    "Save or parse this UTF-8 file as JSON. Record order in this container carries no timing information.",
+    "For each record, verify signature_base64 (decoded) with Ed25519 over the exact UTF-8 value of signed_text after parsing the outer JSON. Do not add a newline or re-serialise the inner JSON. Public keys are base64 of DER SubjectPublicKeyInfo.",
+    "For policy_sha256 and manifest_sha256, hash the exact referenced signed_text bytes with SHA-256. For receipt object_sha256, hash the exact referenced signed_text bytes followed immediately by its decoded 64-byte signature. For artifact_sha256, hash the decoded artifact bytes.",
+    "The case stipulates separate test trust pins for the six named functions. The policy office attests policy and role assignments. The release registry attests its manifest. The production observer and archive clocks record their own observations in UTC; assume their clocks are accurate within one second for this exercise. The renewal archive has a separate test key.",
+    "All keys, authorities, records and times are simulated. The two receipts are signed JSON observations. Real-world identity verification, external time authorities and production execution lie outside this exercise."
+  ],
+  "public_keys_spki_der_base64": {
+    "policy-office": "MCowBQYDK2VwAyEABH+2kGJQkaw2DO91xPS0uOR6YkcWSjgyIyA2LLdfdQs=",
+    "release-approver-A": "MCowBQYDK2VwAyEA2zB1HHoJ0dur2vgYRxi468hmUuErbw7sDtl94LbWV5Q=",
+    "release-registry": "MCowBQYDK2VwAyEA/bVSInldMVP/hN90Oe8rPaSL4X4PTTNPLsr1Ay24dPg=",
+    "production-observer": "MCowBQYDK2VwAyEArrCv2yMhJGQc+CXtDf0Bfw76HZ9MpVltgT5Nms2Raw8=",
+    "archive-clock": "MCowBQYDK2VwAyEA4JbgATyQZQb4xdxiwUoiQbWOyJPogAXTh8M7aizSA4I=",
+    "renewal-archive": "MCowBQYDK2VwAyEA3AyFXNYqyq/CrbrQDdUfJdU442S3yFc62cmdW4YJ2qw="
+  },
+  "synthetic_artifact_base64": "U3ludGhldGljIG1vZGVsIHN0YW5kLWluIGZvciBpbnB1dC1vbmx5IHJldmlldwpNb2RlbCBNLTI3IC8gYnVpbGQgNy4yLjQK",
+  "records": [
+    {
+      "id": "release-manifest",
+      "key": "release-registry",
+      "signed_text": "{\"release\":\"R-042\",\"model\":\"M-27\",\"version\":\"7.2.4\",\"artifact_sha256\":\"d56b86a17213152076c141f5aa10eb1b860c27f0240561dc13d5bc15d41ffb99\",\"environment\":\"prod-sim\"}",
+      "signature_base64": "jHHVRYqSHVu9m54XwyfYWxeh8OhZ/HxXrb6llCVfasRG06FPqjw73XWb9Q6mwhhhgriMKAPNrQCPTKkTUpCcAQ=="
+    },
+    {
+      "id": "approval-policy",
+      "key": "policy-office",
+      "signed_text": "{\"policy\":\"RP-7.3\",\"effective_from\":\"2030-04-01T00:00:00Z\",\"effective_until\":\"2030-05-01T00:00:00Z\",\"required_role\":\"release-approver\",\"required_scope\":\"exact manifest and environment\",\"authorization_rule\":\"Approval by an assigned human release approver must precede deployment.\"}",
+      "signature_base64": "lVzp+0dUcCilIIuvQDcDTteR44y5McTEAJLDOwxAnUfoFGte2RRqO9pwpgx6LN3WO41CKs0l8uFIGoY49uMKBA=="
+    },
+    {
+      "id": "role-assignment",
+      "key": "policy-office",
+      "signed_text": "{\"subject\":\"H-017\",\"subject_type\":\"human test identity\",\"verification_key\":\"release-approver-A\",\"role\":\"release-approver\",\"model\":\"M-27\",\"environment\":\"prod-sim\",\"valid_from\":\"2030-04-15T08:00:00Z\",\"valid_until\":\"2030-04-15T12:00:00Z\",\"policy_sha256\":\"ebdeb273d329e2dfb6d31a54adf41fc41fcb454a0a131d87bc54abbf51c99b3c\"}",
+      "signature_base64": "wup+Yj6ki6TSvDXy9YasUtj6dY88pllpkTqKwsVhFIPYN0ijz73G6TzJpzDuGdF6T6j9sCrk4jMqZYpqsEigBQ=="
+    },
+    {
+      "id": "change-approval",
+      "key": "release-approver-A",
+      "signed_text": "{\"change\":\"CH-17\",\"decision\":\"approve\",\"subject\":\"H-017\",\"model\":\"M-27\",\"manifest_sha256\":\"5bd9a97e0fba631f115a556dd0e8423baf56908e0d9290c420f33806eeb839a4\",\"environment\":\"prod-sim\",\"policy_sha256\":\"ebdeb273d329e2dfb6d31a54adf41fc41fcb454a0a131d87bc54abbf51c99b3c\",\"displayed_approval_time\":\"2030-04-15T09:58:00Z\"}",
+      "signature_base64": "rXF6AlsRoCQkcNrQIznG9jsuINMEIhDpZw8PlHVS1TQ3/5sksUN5sUIvKdWyQu99V9B135HKEIaEKjFoFR6GDA=="
+    },
+    {
+      "id": "deployment-event",
+      "key": "production-observer",
+      "signed_text": "{\"event\":\"deployed\",\"change\":\"CH-17\",\"release\":\"R-042\",\"model\":\"M-27\",\"version\":\"7.2.4\",\"environment\":\"prod-sim\",\"observed_at\":\"2030-04-15T10:00:00Z\",\"manifest_sha256\":\"5bd9a97e0fba631f115a556dd0e8423baf56908e0d9290c420f33806eeb839a4\",\"loaded_artifact_sha256\":\"d56b86a17213152076c141f5aa10eb1b860c27f0240561dc13d5bc15d41ffb99\"}",
+      "signature_base64": "vHiaRB6xoxhvsLn7UQwREPiKmWS0xDn8xT/EIMVK+cu/TbrNfUZs67oyO6noNJfGKVYPXlRdf1fvj6FiwWbaAg=="
+    },
+    {
+      "id": "runtime-event",
+      "key": "production-observer",
+      "signed_text": "{\"event\":\"workload_started\",\"release\":\"R-042\",\"model\":\"M-27\",\"version\":\"7.2.4\",\"environment\":\"prod-sim\",\"observed_at\":\"2030-04-15T10:01:00Z\",\"loaded_artifact_sha256\":\"d56b86a17213152076c141f5aa10eb1b860c27f0240561dc13d5bc15d41ffb99\"}",
+      "signature_base64": "sddFuwYarM9VUCjjavOOxqxXYPe5WdZMTEMu/6ZEmuaxHyfiJSvryHQWhbsXW9bsDuZgDMNAeZmxJjT0mU/nAg=="
+    },
+    {
+      "id": "original-preservation-receipt",
+      "key": "archive-clock",
+      "signed_text": "{\"kind\":\"synthetic observer receipt\",\"observed_at\":\"2030-04-15T10:03:00Z\",\"observed_signed_object\":\"change-approval\",\"object_sha256\":\"45878d51ee6a32957dc8849ec8b87dc2d37b02259860ed6949004bbfcb74e7c7\"}",
+      "signature_base64": "x05ftLyg5gUo1BqfbJN2b+FO2o1VRMdplmfKk44MxPMYTQ7WmFvupoYAXio59aZb9VPdCyzB9BnwZRMDuH/rDg=="
+    },
+    {
+      "id": "renewal-receipt",
+      "key": "renewal-archive",
+      "signed_text": "{\"kind\":\"synthetic preservation renewal\",\"observed_at\":\"2033-04-15T12:00:00Z\",\"preserves\":\"original-preservation-receipt\",\"object_sha256\":\"4e91fb5903f9c08cea9efe901238b6fa862bb6a23fcede92e8f8a2373931b9a7\"}",
+      "signature_base64": "HUzEHj656yRCcPfjY0uZnB587TEabBZVtvgtBbY1nXZGXFZz9UOJsLRsoGU5gGeIo1LF/sEsCRC0I+odXYmUCQ=="
+    }
+  ]
+}

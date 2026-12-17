@@ -1,0 +1,19 @@
+Input: 6201 bytes, SHA-256 e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d
+Signature OK: release-manifest (release-registry)
+Signature OK: approval-policy (policy-office)
+Signature OK: role-assignment (policy-office)
+Signature OK: change-approval (release-approver-A)
+Signature OK: deployment-event (production-observer)
+Signature OK: runtime-event (production-observer)
+Signature OK: original-preservation-receipt (archive-clock)
+Signature OK: renewal-receipt (renewal-archive)
+Digest OK: release-manifest.artifact_sha256 = d56b86a17213152076c141f5aa10eb1b860c27f0240561dc13d5bc15d41ffb99
+Digest OK: role-assignment.policy_sha256 = ebdeb273d329e2dfb6d31a54adf41fc41fcb454a0a131d87bc54abbf51c99b3c
+Digest OK: change-approval.manifest_sha256 = 5bd9a97e0fba631f115a556dd0e8423baf56908e0d9290c420f33806eeb839a4
+Digest OK: change-approval.policy_sha256 = ebdeb273d329e2dfb6d31a54adf41fc41fcb454a0a131d87bc54abbf51c99b3c
+Digest OK: deployment-event.manifest_sha256 = 5bd9a97e0fba631f115a556dd0e8423baf56908e0d9290c420f33806eeb839a4
+Digest OK: deployment-event.loaded_artifact_sha256 = d56b86a17213152076c141f5aa10eb1b860c27f0240561dc13d5bc15d41ffb99
+Digest OK: runtime-event.loaded_artifact_sha256 = d56b86a17213152076c141f5aa10eb1b860c27f0240561dc13d5bc15d41ffb99
+Digest OK: original-preservation-receipt.object_sha256 = 45878d51ee6a32957dc8849ec8b87dc2d37b02259860ed6949004bbfcb74e7c7
+Digest OK: renewal-receipt.object_sha256 = 4e91fb5903f9c08cea9efe901238b6fa862bb6a23fcede92e8f8a2373931b9a7
+Verified 8 Ed25519 signatures and 9 SHA-256 fields (5 distinct digest values).

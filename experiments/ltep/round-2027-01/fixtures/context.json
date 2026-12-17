@@ -1,0 +1,13 @@
+{
+  "contract": "LTEP-ROUND-2027-01-v0",
+  "registration_epoch": 50,
+  "review_epoch": 150,
+  "tree_size": 3,
+  "leaf_index": 2,
+  "expected_policy_id": "p1",
+  "issuer": "urn:ltep:round:issuer",
+  "expected_key_id": "k1",
+  "service_spki": "302a300506032b657003210091a28a0b74381593a4d9469579208926afc8ad82c8839b7644359b9eba9a4b3a",
+  "policy_authority_spki": "302a300506032b65700321000beef5a9e679e6a3e134fe27837bff32c7cb5f5d44ea09bcb0e542bad6a4c0cc",
+  "issuer_auth_authority_spki": "302a300506032b6570032100d9bf2148748a85c89da5aad8ee0b0fc2d105fd39d41a4c796536354f0ae2900c"
+}

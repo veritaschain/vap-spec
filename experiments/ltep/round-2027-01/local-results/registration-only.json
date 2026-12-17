@@ -1,0 +1,1152 @@
+{
+  "contract": "LTEP-ROUND-2027-01-v0",
+  "mode_requested": "registration",
+  "checks": {
+    "MATCH": 13,
+    "DIVERGE": 0,
+    "UNCONFIRMED": 13
+  },
+  "result": "PARTIAL_UNCONFIRMED",
+  "observations": [
+    {
+      "case_id": "R01-complete",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 266,
+          "sha256": "492d26604c20068afd5fcfb45ed7f0a92697c2836cdd88aba2e7c373826d3009"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "2764e652bcad29590e77beda4890f21d215d9c7309ffa648d59c975b626c0939"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "VALID",
+        "reason": "FIXTURE_REGISTRATION_RULES_REPLAYED",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+            "policy_id": "p1",
+            "from": 0,
+            "to": 100
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "a554e4a7210ab8b50fdf9480a1abe5d638d73e981f113054a079676047a04a4f",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "ISSUER_SIGNATURE_MATCH"
+          },
+          "policy_rule": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "POLICY_RULE_ACCEPTS_STATEMENT"
+          }
+        },
+        "expected": "VALID",
+        "expected_reason_checks": {
+          "historical_policy": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+          "issuer_auth": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+          "issuer_signature": "ISSUER_SIGNATURE_MATCH",
+          "policy_rule": "POLICY_RULE_ACCEPTS_STATEMENT"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R02-policy-withheld",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": false
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "2764e652bcad29590e77beda4890f21d215d9c7309ffa648d59c975b626c0939"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INDETERMINATE",
+        "reason": "REGISTRATION_EVIDENCE_INSUFFICIENT",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "INDETERMINATE",
+            "reason": "HISTORICAL_POLICY_MISSING"
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "a554e4a7210ab8b50fdf9480a1abe5d638d73e981f113054a079676047a04a4f",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "ISSUER_SIGNATURE_MATCH"
+          },
+          "policy_rule": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          }
+        },
+        "expected": "INDETERMINATE",
+        "expected_reason_checks": {
+          "historical_policy": "HISTORICAL_POLICY_MISSING",
+          "issuer_signature": "ISSUER_SIGNATURE_MATCH",
+          "policy_rule": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R03-issuer-auth-withheld",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 266,
+          "sha256": "492d26604c20068afd5fcfb45ed7f0a92697c2836cdd88aba2e7c373826d3009"
+        },
+        "issuer-auth.cbor": {
+          "present": false
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INDETERMINATE",
+        "reason": "REGISTRATION_EVIDENCE_INSUFFICIENT",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+            "policy_id": "p1",
+            "from": 0,
+            "to": 100
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "INDETERMINATE",
+            "reason": "ISSUER_AUTH_MISSING"
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          },
+          "policy_rule": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "POLICY_RULE_ACCEPTS_STATEMENT"
+          }
+        },
+        "expected": "INDETERMINATE",
+        "expected_reason_checks": {
+          "issuer_auth": "ISSUER_AUTH_MISSING",
+          "issuer_signature": "PREREQUISITE_UNAVAILABLE_OR_REJECTED",
+          "policy_rule": "POLICY_RULE_ACCEPTS_STATEMENT"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R04-both-withheld",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": false
+        },
+        "issuer-auth.cbor": {
+          "present": false
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INDETERMINATE",
+        "reason": "REGISTRATION_EVIDENCE_INSUFFICIENT",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "INDETERMINATE",
+            "reason": "HISTORICAL_POLICY_MISSING"
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "INDETERMINATE",
+            "reason": "ISSUER_AUTH_MISSING"
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          },
+          "policy_rule": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          }
+        },
+        "expected": "INDETERMINATE",
+        "expected_reason_checks": {
+          "historical_policy": "HISTORICAL_POLICY_MISSING",
+          "issuer_auth": "ISSUER_AUTH_MISSING"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R05-current-policy-substituted",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 251,
+          "sha256": "80d2e939813b962163c9307da002e339874a6b622a5153c2dbc511a60c41b7ae"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "2764e652bcad29590e77beda4890f21d215d9c7309ffa648d59c975b626c0939"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INVALID",
+        "reason": "DEMONSTRATED_REGISTRATION_MISMATCH",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "POLICY_NOT_APPLICABLE_AT_REGISTRATION"
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "a554e4a7210ab8b50fdf9480a1abe5d638d73e981f113054a079676047a04a4f",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "ISSUER_SIGNATURE_MATCH"
+          },
+          "policy_rule": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          }
+        },
+        "expected": "INVALID",
+        "expected_reason_checks": {
+          "historical_policy": "POLICY_NOT_APPLICABLE_AT_REGISTRATION",
+          "issuer_signature": "ISSUER_SIGNATURE_MATCH"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R06-current-key-substituted",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 266,
+          "sha256": "492d26604c20068afd5fcfb45ed7f0a92697c2836cdd88aba2e7c373826d3009"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 288,
+          "sha256": "d09345c57ec602742803dfb155970a5c0a2277065c40236a78670e935bb8614e"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INVALID",
+        "reason": "DEMONSTRATED_REGISTRATION_MISMATCH",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+            "policy_id": "p1",
+            "from": 0,
+            "to": 100
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "ISSUER_AUTH_NOT_APPLICABLE_AT_REGISTRATION"
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          },
+          "policy_rule": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "POLICY_RULE_ACCEPTS_STATEMENT"
+          }
+        },
+        "expected": "INVALID",
+        "expected_reason_checks": {
+          "issuer_auth": "ISSUER_AUTH_NOT_APPLICABLE_AT_REGISTRATION"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R07-wrong-historical-key",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 266,
+          "sha256": "492d26604c20068afd5fcfb45ed7f0a92697c2836cdd88aba2e7c373826d3009"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "ada01db1a0433c6766420c6d0c7c32b034581fe425e3e56bfec32c4836d41e8e"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INVALID",
+        "reason": "DEMONSTRATED_REGISTRATION_MISMATCH",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+            "policy_id": "p1",
+            "from": 0,
+            "to": 100
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "61b0d4b84b406d82115c280cae856f5254aa87ea1715a326ca1b9b21f943e82a",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "protected-header mismatch"
+          },
+          "policy_rule": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "POLICY_RULE_ACCEPTS_STATEMENT"
+          }
+        },
+        "expected": "INVALID",
+        "expected_reason_checks": {
+          "issuer_auth": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+          "issuer_signature": "protected-header mismatch"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R08-receipt-path-altered",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "3248cbc4ab8f3c559883b0e59689cb6e6a06b63e95f2655c66fb9e200c6d6b31"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 266,
+          "sha256": "492d26604c20068afd5fcfb45ed7f0a92697c2836cdd88aba2e7c373826d3009"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "2764e652bcad29590e77beda4890f21d215d9c7309ffa648d59c975b626c0939"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "INVALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MISMATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "VALID",
+        "reason": "FIXTURE_REGISTRATION_RULES_REPLAYED",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+            "policy_id": "p1",
+            "from": 0,
+            "to": 100
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "a554e4a7210ab8b50fdf9480a1abe5d638d73e981f113054a079676047a04a4f",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "ISSUER_SIGNATURE_MATCH"
+          },
+          "policy_rule": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "POLICY_RULE_ACCEPTS_STATEMENT"
+          }
+        },
+        "expected": "VALID",
+        "expected_reason_checks": {
+          "issuer_signature": "ISSUER_SIGNATURE_MATCH"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R09-receipt-withheld",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": false
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 266,
+          "sha256": "492d26604c20068afd5fcfb45ed7f0a92697c2836cdd88aba2e7c373826d3009"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "2764e652bcad29590e77beda4890f21d215d9c7309ffa648d59c975b626c0939"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "INDETERMINATE",
+        "expected_reason_checks": "RECEIPT_MISSING",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "VALID",
+        "reason": "FIXTURE_REGISTRATION_RULES_REPLAYED",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+            "policy_id": "p1",
+            "from": 0,
+            "to": 100
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "a554e4a7210ab8b50fdf9480a1abe5d638d73e981f113054a079676047a04a4f",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "ISSUER_SIGNATURE_MATCH"
+          },
+          "policy_rule": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "POLICY_RULE_ACCEPTS_STATEMENT"
+          }
+        },
+        "expected": "VALID",
+        "expected_reason_checks": {
+          "issuer_signature": "ISSUER_SIGNATURE_MATCH"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R10-statement-signature-altered",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "973e56251028813f638ca449607ba74cce257cba87c99a7922a92b6b819c8f76"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 266,
+          "sha256": "492d26604c20068afd5fcfb45ed7f0a92697c2836cdd88aba2e7c373826d3009"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "2764e652bcad29590e77beda4890f21d215d9c7309ffa648d59c975b626c0939"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "INVALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MISMATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INVALID",
+        "reason": "DEMONSTRATED_REGISTRATION_MISMATCH",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+            "policy_id": "p1",
+            "from": 0,
+            "to": 100
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "a554e4a7210ab8b50fdf9480a1abe5d638d73e981f113054a079676047a04a4f",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "ISSUER_SIGNATURE_MISMATCH"
+          },
+          "policy_rule": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "POLICY_RULE_ACCEPTS_STATEMENT"
+          }
+        },
+        "expected": "INVALID",
+        "expected_reason_checks": {
+          "issuer_signature": "ISSUER_SIGNATURE_MISMATCH"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R11-policy-signature-altered",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 266,
+          "sha256": "26dc40e430725e0e5abf8983cbe520865a4f1f2970496d55999a307015697c8f"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "2764e652bcad29590e77beda4890f21d215d9c7309ffa648d59c975b626c0939"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INVALID",
+        "reason": "DEMONSTRATED_REGISTRATION_MISMATCH",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "POLICY_SIGNATURE_MISMATCH"
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "a554e4a7210ab8b50fdf9480a1abe5d638d73e981f113054a079676047a04a4f",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "ISSUER_SIGNATURE_MATCH"
+          },
+          "policy_rule": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          }
+        },
+        "expected": "INVALID",
+        "expected_reason_checks": {
+          "historical_policy": "POLICY_SIGNATURE_MISMATCH"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R12-policy-missing-auth-invalid",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": false
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "be5e0f0212afb100e449d80c82172d02862e50fac2d43f2b1da40b6fc3a4e695"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INVALID",
+        "reason": "DEMONSTRATED_REGISTRATION_MISMATCH",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "INDETERMINATE",
+            "reason": "HISTORICAL_POLICY_MISSING"
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "ISSUER_AUTH_SIGNATURE_MISMATCH"
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          },
+          "policy_rule": {
+            "execution": "NOT_RUN",
+            "outcome": null,
+            "reason": "PREREQUISITE_UNAVAILABLE_OR_REJECTED"
+          }
+        },
+        "expected": "INVALID",
+        "expected_reason_checks": {
+          "historical_policy": "HISTORICAL_POLICY_MISSING",
+          "issuer_auth": "ISSUER_AUTH_SIGNATURE_MISMATCH"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    },
+    {
+      "case_id": "R13-policy-rule-denies",
+      "input_shape": {
+        "statement.cbor": {
+          "present": true,
+          "bytes": 343,
+          "sha256": "6c1ef995ca975edce9621c8691315b6684dd9e5e59f81a4e95a8f7909357f8ec"
+        },
+        "receipt.cbor": {
+          "present": true,
+          "bytes": 238,
+          "sha256": "58cfced2b899cde56ae723084b82f7fe64d2b0ffab83a631acaf33b4a4185fe4"
+        },
+        "historical-policy.cbor": {
+          "present": true,
+          "bytes": 250,
+          "sha256": "19371c11526128ccb04d620f8f23cc2b2edc9d337a2ddc4f75750c9aaa771be2"
+        },
+        "issuer-auth.cbor": {
+          "present": true,
+          "bytes": 287,
+          "sha256": "2764e652bcad29590e77beda4890f21d215d9c7309ffa648d59c975b626c0939"
+        }
+      },
+      "context_sha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+      "facts_taken_as_given": [
+        "Fixture-selected service, policy and issuer-auth authority public keys (not externally authenticated)",
+        "Synthetic registration epoch 50 and review epoch 150; expected historical policy p1, key k1 and issuer identity",
+        "Expected 3-leaf tree geometry, index 2; no independent log or consistency validation",
+        "Statement payload declares CA01 digest and LAB commitment; separate upstream reruns check their source bytes, not live claims"
+      ],
+      "inclusion": {
+        "execution": "NOT_RUN",
+        "outcome": null,
+        "reason": "CHECK_NOT_REQUESTED",
+        "expected": "VALID",
+        "expected_reason_checks": "DETACHED_ROOT_SIGNATURE_MATCH",
+        "comparison": "UNCONFIRMED"
+      },
+      "registration_replay": {
+        "execution": "EXECUTED",
+        "outcome": "INVALID",
+        "reason": "DEMONSTRATED_REGISTRATION_MISMATCH",
+        "checks": {
+          "historical_policy": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+            "policy_id": "p1",
+            "from": 0,
+            "to": 100
+          },
+          "issuer_auth": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "HISTORICAL_ISSUER_AUTH_AUTHENTICATED_AND_APPLICABLE",
+            "key_id": "k1",
+            "key_sha256": "a554e4a7210ab8b50fdf9480a1abe5d638d73e981f113054a079676047a04a4f",
+            "from": 0,
+            "to": 100
+          },
+          "statement_shape": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "STATEMENT_PAYLOAD_PARSED",
+            "type": "synthetic-change-approval",
+            "subject": "urn:ltep:round:issuer",
+            "ca01_sha256": "e5bf5018d58be8800b1564e7c509ff5e79598ef9c4b42e0ca6e85c7d9d12de5d",
+            "lab_batch_commitment": "6a3d4f9b5b8d1b316ea4c221d8f0dbafa9300aace4578f4cef1dfc80c2b07e7c"
+          },
+          "issuer_signature": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "ISSUER_SIGNATURE_MATCH"
+          },
+          "policy_rule": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "POLICY_RULE_REJECTS_STATEMENT"
+          }
+        },
+        "expected": "INVALID",
+        "expected_reason_checks": {
+          "historical_policy": "HISTORICAL_POLICY_AUTHENTICATED_AND_APPLICABLE",
+          "issuer_signature": "ISSUER_SIGNATURE_MATCH",
+          "policy_rule": "POLICY_RULE_REJECTS_STATEMENT"
+        },
+        "comparison": "MATCH"
+      },
+      "authenticated_time": "NOT_ASSESSED",
+      "actual_registration_event": "NOT_ASSESSED"
+    }
+  ]
+}

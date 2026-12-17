@@ -1,0 +1,1 @@
+PASS: two statement commitments, three Ed25519 signatures, two tree roots, policy digest, renewal reference
