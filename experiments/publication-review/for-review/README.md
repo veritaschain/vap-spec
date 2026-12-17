@@ -1,13 +1,15 @@
 # What can the records establish? / 記録から何が分かるか
 
-[Publication / 公開](#publication) · [Timeout / タイムアウト](#timeout) · [Reply / 回答](#reply)
+[Publication / 公開](#publication) · [Timeout / タイムアウト](#timeout) · [Retry / 再試行](#retry) · [Reply / 回答](#reply)
 
-Choose one question. Write down your finding **before** reading the project notes or running the examples.
-You can work entirely from this page. Use the two JSON files for the exact records.
+Choose one question. Save your first finding for each case **before** reading a summary,
+opening the worked examples or running code that reveals the answers. Keep later changes separate.
+You can work entirely from this page. Each section links to its JSON records.
 Each case starts afresh, even when the same identifiers appear.
 
-一つの問いを選び、解説や実行結果を見る前にご自身の判断を記録してください。
-このページだけで検討できます。元の記録は下記のJSONで確認できます。識別子が同じでも各ケースは独立です。
+一つの問いを選び、要約・解説・答えが分かる実行結果を見る前に、ケースごとに最初の判断を記録してください。
+その後の修正は追記します。このページだけでも検討できます。各節に元のJSON記録があります。
+識別子が同じでも各ケースは独立です。
 
 ## Publication
 
@@ -64,21 +66,58 @@ The final stored plan says **5** in every trial. `[]` is an observed empty histo
 - **T1 / T2 / T3** — Where can you place the first commit relative to the timeout? 初回の確定とタイムアウトの順序をどこまで特定できますか。
 - **T4 / T5** — Which attempt accounts for the stored revision in each trial? それぞれどの試行が保存版を作ったと判断できますか。
 
+## Retry
+
+[Original records / 元の記録](retry.json)
+
+One edit (`edit-7`) has two attempts. The caller times out on `try-1` and sends `try-2`.
+Both target the same page and text. Each attempt can commit at most once. Each receipt reports
+a commit for its attempt. Receipts may be delayed, repeated or missing. An available history
+lists every committed revision in order from reset through the final read. A dash means no history export.
+The final text in all four trials says 5 exports per week.
+
+一つの変更依頼（`edit-7`）で初回の `try-1` がタイムアウトし、同じページと文面で `try-2` を送ります。
+各試行の確定は最大1回です。受領記録は各試行の確定を報告しますが、遅延・再送・欠落があり得ます。
+履歴がある場合は、初期化から最終確認までのすべての確定を順に示します。横線は履歴の欠落を表します。
+最終文面は4件とも週5回です。
+
+| Run | Receipt arrivals / 受領順 | Committed history / 確定順 |
+|---|---|---|
+| R1 | try-2, try-2 | try-2 |
+| R2 | try-2, try-1 | try-1, try-2 |
+| R3 | try-2, try-1 | try-2, try-1 |
+| R4 | try-2, try-2 | — |
+
+For each trial, how many writes can you establish and which attempt wrote last?
+What remains open if you have only receipts and final text?
+
+各ケースで確定した書き込みの回数と、最後に確定した試行をどこまで特定できますか。
+受領記録と最終文面だけなら、何が分からないまま残りますか。
+
 ## Reply
 
-Send a short note privately to the person who invited you. Record uncertainty where the evidence runs out.
-If you already saw the conclusions, please say so. Indicate whether you reviewed the records or also
-ran the code. Use only the synthetic examples. Leave out real logs, client details and credentials.
+Send a short private note to the person who invited you. Use only the synthetic records.
+Omit real logs, client details and credentials. You can use the form below once per case.
+If you saw a result first, your review is still useful. Mark the order as **after** or **unsure** as appropriate.
 
-依頼者への非公開の返信に、次の項目を簡潔にご記入ください。結論を先に読んだ場合や判断できない点もお知らせください。
-合成例だけを使い、実際のログ、顧客情報、認証情報は含めないでください。
+合成記録だけを使い、依頼者へ非公開で返信してください。実際のログ、顧客情報、認証情報は含めないでください。
+以下の欄はケースごとに使えます。先に結果を読んだ場合の所見も有用です。順序が不明なら「不明」としてください。
 
 | Item / 項目 | Your notes / 記入欄 |
 |---|---|
-| Case IDs and method / ケースと確認方法 | |
-| Finding / 判断 | |
+| Case ID and source version or link / ケースIDと参照した版・リンク | |
+| First written finding / 最初に記録した判断 | |
+| Recorded before seeing any answer, after, or unsure? / 答えを見る前・後・不明 | |
 | Record or field supporting it / 根拠となる記録・項目 | |
 | Remaining uncertainty or needed evidence / 不明点・追加で必要な記録 | |
+| Checks performed, e.g. read records, recomputed a digest, reran code / 資料確認・ハッシュ再計算・コード再実行など | |
+| Optional follow-up, including tools, AI assistance or a revised finding / 追記（任意）。使用ツール、AI補助、修正点など | |
+
+Keep the notes private. Before any quotation, attribution, anonymous summary or use as external
+verification, obtain explicit written permission for the exact wording, attribution and venue.
+
+回答は非公開で扱います。引用、氏名の掲載、匿名での要約、外部検証としての利用には、
+文面・氏名や所属の表記・掲載先を示し、本人の明示的な書面同意を事前に得てください。
 
 VeritasChain Standards Organization (VSO) produced these unsigned synthetic records with AI assistance.
 Independent external verification remains unconfirmed. This exercise assesses no live service or compliance claim.

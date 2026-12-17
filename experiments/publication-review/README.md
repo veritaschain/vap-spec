@@ -3,7 +3,7 @@
 [日本語](#日本語) · [Run the exercise](review.py) · [Check the results](test_review.py)
 
 **Reviewing independently?** [Open the records and blank response form](for-review/README.md) before
-reading the worked examples. Both exercises are available without Python.
+reading the worked examples. All three exercises are available without Python.
 
 独立検証に参加される方は、解説を読む前に[合成記録と回答欄](for-review/README.md)をご覧ください。Pythonは不要です。
 
@@ -17,7 +17,7 @@ Try writing down a conclusion and the evidence for it before reading the notes.
 
 From the repository root, use Python 3.10 or later. The exercise uses only the standard library.
 The first command prints the inputs as JSON. Give those records and the rules below to another
-reviewer before comparing answers with the second command. The third runs the tests for both exercises.
+reviewer before comparing answers with the second command. The third runs the full test suite.
 
 ```sh
 python3 experiments/publication-review/review.py --evidence
@@ -118,6 +118,48 @@ The transactions use real SQLite commits. The caller timeout is a marker in a fi
 There is no network request, measured latency or production publication. These are AI-assisted
 VSO checks. Independent reproduction remains unconfirmed.
 
+## Did the retry produce a second write?
+
+The first attempt times out at the caller. A receipt for the retry arrives first.
+The stored text always says **5 exports per week**. Can the reviewer close the first attempt?
+
+Keep the edit ID (`edit-7`) stable and give each attempt its own ID. Link a late receipt to the
+attempt it names. In this [separate experiment](retry_review.py), each row in the SQLite history
+represents one committed write. A receipt can arrive twice. The history covers the entire trial
+through the final read when available.
+
+| Trial | Receipt arrivals | History in commit order | Finding |
+| --- | --- | --- | --- |
+| R1 | try-2, try-2 | try-2 | One write through the final read. The retry receipt arrived twice. |
+| R2 | try-2, try-1 | try-1, try-2 | Two writes. The first attempt committed first and its receipt arrived last. |
+| R3 | try-2, try-1 | try-2, try-1 | Two writes. The first attempt committed last. |
+| R4 | try-2, try-2 | Missing | The retry reports success. The exact count and last writer remain open. |
+
+R2 and R3 have identical receipt streams. Under the exercise rules the receipts establish two writes.
+Only the revision history distinguishes their commit order.
+For R4, either one or two writes could produce the observations. The tests construct both histories,
+withhold the export and compare the remaining records. An empty export would contradict the receipt.
+
+```sh
+python3 experiments/publication-review/retry_review.py --evidence
+python3 experiments/publication-review/retry_review.py
+python3 -W error -m unittest discover -s experiments/publication-review -v
+```
+
+Each run uses a fresh in-memory SQLite database. Each insert commits separately.
+The local script controls write order, simulated receipt delivery and the missing export.
+It assumes a single edit, a fixed page and payload, and at most one commit per attempt.
+Network timing and production retry safety are outside the scope of these AI-assisted VSO checks.
+External reproduction remains unconfirmed.
+
+### Recording a review
+
+Preserve the first written finding for each case. A finding first recorded after seeing
+a published conclusion is a non-blind review. If the sequence is unclear, record it as unknown.
+Track timing separately from method. Reading records, recomputing a digest, rerunning the supplied
+program and gathering independent observations support different claims. Record any assistance
+separately. Keep replies private under the [worksheet instructions](for-review/README.md#reply).
+
 ## 日本語
 
 架空のプランの説明を「週3回」から「週5回」に変更します。承認済みの文面は「週3回」です。
@@ -150,3 +192,26 @@ VSOが作成した署名なしの合成例です。実サイトへの公開や�
 
 この判定は、毎回の読み取りで確定済みの全履歴が得られ、過去の記録が変わらないという前提に依存します。
 読み取り自体が欠けた場合は、その時点の履歴が空だったとは判断できません。
+
+### 再試行で書き込みが二重になったか
+
+[追加の4例](#did-the-retry-produce-a-second-write)では、同じ変更依頼 `edit-7` の初回と再試行に
+別々のIDを付けます。遅れて届いた受領記録は、その記録が指す試行に結び付けます。
+どの例も最終文面は「週5回」で、最初に届くのは再試行の受領記録です。
+
+- **R1** では再試行の受領記録が2回届きます。最終確認までの書き込みは1回です。
+- **R2・R3** は受領順が同じで、異なる試行の受領記録から各2回の書き込みを確認できます。
+  履歴を照合すると、最後に確定したのはR2では再試行、R3では初回です。
+- **R4** は履歴が欠落しています。1回と2回のどちらでも同じ観測が得られ、最後の書き込みも特定できません。
+  完全な履歴が空なら、確定を報告する受領記録と矛盾します。
+
+SQLiteのメモリ内データベースで各書き込みを個別に確定します。受領記録の配送と履歴の欠落は模擬しています。
+実際の通信時間や本番での再試行の安全性は評価していません。
+VSOがAIを活用して行った試験で、外部による独立再現は未確認です。
+
+### レビューの記録
+
+ケースごとに最初の判断を残します。公表済みの答えを見た後に初めて判断を記録した場合は非盲検、
+前後関係を確認できない場合は不明とします。閲覧順と作業内容は別々に記録します。
+資料の確認、ハッシュの再計算、提供コードの再実行、独自の観測を区別し、補助を受けた範囲も明記します。
+回答は[記入欄の案内](for-review/README.md#reply)に従い非公開で扱います。

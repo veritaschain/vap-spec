@@ -266,12 +266,17 @@ Try the one-page exercise on gaps in decision records, examine the CA01 approval
 or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums and
 [Japanese reading notes](./research-distribution/2026-12-14-vap-review/README.md#日本語).
 
+[Open the bilingual worksheet](./experiments/publication-review/for-review/README.md)
+to record your first findings before reading the worked examples. No installation is required.
+
 [Which text appeared after a publication hold?](./experiments/publication-review/README.md)
 Run nine synthetic examples offline with Python. Compare the rule in force at decision time,
 the publisher’s receipt and a separate page capture
 ([日本語](./experiments/publication-review/README.md#日本語)).
 Then [check when the write committed](./experiments/publication-review/README.md#did-the-write-commit-before-the-timeout)
 using five local SQLite trials.
+[Four retry cases](./experiments/publication-review/README.md#did-the-retry-produce-a-second-write)
+ask how many writes occurred when receipts arrived late or more than once.
 
 ### For Regulators
 
