@@ -27,10 +27,10 @@ signed archive or prior adoption record is changed by this register.
 The current normative obligations remain unchanged while these subjects are
 deferred. Mention in Annex C is not accepted replacement text.
 
-## 2. Thirteen current proposal directories
+## 2. Fourteen current proposal directories
 
 All entries below remain **unadopted**. This directory inventory does not make
-them thirteen formal change proposals or assign any to CHANGE-002. Each proposal's
+them fourteen formal change proposals or assign any to CHANGE-002. Each proposal's
 own dated baseline, experiments and preserved artifacts remain authoritative
 for what it actually contains.
 
@@ -49,6 +49,7 @@ for what it actually contains.
 | P11 | [Candidate text for five core subjects, revision 0.1](core-text-candidates/README.md) | Unnumbered discussion draft | Candidate wording for F7, F9, F11, F13 and the first part of F12 (section 4 below); review the open points listed under each subject before any of it is treated as replacement text |
 | P12 | [Candidate text for three core repair questions, revision 0.1](integrity-text-candidates/README.md) | Unnumbered discussion draft | Candidate wording for the meaning and bytes of `bind`, the Ed25519 key and signature input policy, and numeric representation with Q-a (section 3 and section 5 below); depends on the third value proposed in P1; no vectors until the text is fixed |
 | P13 | [Candidate text for one coordinated AnchorRecord statement, revision 0.2](anchor-statement-candidates/README.md) | Unnumbered discussion draft | Candidate wording for the signed statement, the signature set, the external commitment, linkage between batches, leaf coverage and an outline of renewal statements (P12 §2, R1, the second half of R3, R5 and R7 in section 7 below); depends on P1 and on P12 §3 and §4; if both go forward it replaces the candidate text of P12 §2; no vectors until the text is fixed |
+| P14 | [Compromise of the hosting or execution environment](hosting-environment-compromise/README.md) | Informative discussion; no candidate text | Record of four gaps in the -04 Internet-Draft (signing keys on a compromised host, attribution decided by the compromised party, record availability while a provider is stopped, restore from backup), drawn from two public hosting incidents; decide whether candidate text for §8.1 is written and whether any part belongs to the VCP profile rather than the framework |
 
 Row P10 was added on 21 November 2026 (JST). The directory was merged on
 19 November 2026 ([vap-spec #75](https://github.com/veritaschain/vap-spec/pull/75)), after this
@@ -72,6 +73,11 @@ review findings: original-data hash-tree renewal, claim-level historical validat
 policy/time bounds, signature-slot inputs, SCITT mapping and authorized fallback.
 The [LTEP lifecycle design](ltep/README.md) elaborates R7 using P13, not a new proposal
 number or an independently adopted capability.
+
+Row P14 was added on 17 December 2026 (JST). It records gaps found against the
+-04 Internet-Draft ([vap-spec #140](https://github.com/veritaschain/vap-spec/issues/140));
+it contains no candidate text and is not assigned to CHANGE-002. The register's
+baseline and the other rows are unchanged.
 
 ## 3. Core repair questions that need exact text
 
