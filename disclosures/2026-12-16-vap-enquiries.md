@@ -1,20 +1,20 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**17 December 2026, 12:26 JST (03:26 UTC)** · [日本語](#日本語)
+**17 December 2026, 13:28 JST (04:28 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
-sent [VAP draft][draft] enquiries to **970 institutions**. Staff at **27 institutions**
-sent **32 replies**. These include acknowledgements, advice about where to direct a question
+sent [VAP draft][draft] enquiries to **1,026 institutions**. Staff at **29 institutions**
+sent **34 replies**. These include acknowledgements, advice about where to direct a question
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [12:06 JST update][before-payments], VSO has sent one enquiry to each of
-**45 financial and cooperative oversight bodies in 16 countries**. VSO asked how a reviewer
-could match an approved payment instruction to the provider’s record of what happened.
+Since the [12:26 JST update][before-legal], VSO has contacted **56 institutions in 30 countries
+and territories**, including legal services regulators, bar associations and notarial bodies.
+VSO sent one enquiry to each, using seven languages across the group. The question was how
+to compare a document a legal professional reviewed with the version a client received after
+AI-assisted drafting. Seven automated notices arrived. All 56 await a first staff reply.
 
-Two automated replies arrived. A separate delivery warning named the recipient and arrived
-within a minute of sending, but it failed sender authentication and lacked the original
-message identifier. VSO set that enquiry aside because delivery remains uncertain.
-**44 enquiries await a first staff reply.** No staff replies have arrived for this group.
+Staff at two institutions contacted earlier on 17 December confirmed forwarding those enquiries
+to colleagues. VSO sent each a follow-up asking for public material. Both enquiries remain open.
 
 ## How to read the figures
 
@@ -27,18 +27,18 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 143 | 18 | 23 | 97 | 6 |
 | 15 Dec | 71 | 76 | 2 | 2 | 65 | 1 |
 | 16 Dec | 295 | 300 | 6 | 6 | 284 | 4 |
-| 17 Dec | 487 | 501 | 1 | 1 | 483 | 0 |
-| **Total** | **970** | **1020** | **27** | **32** | **929** | **11** |
+| 17 Dec | 543 | 559 | 3 | 3 | 537 | 2 |
+| **Total** | **1026** | **1078** | **29** | **34** | **983** | **13** |
 
-- **1,020 emails** comprise 970 initial messages, 27 resends or changes of address and 23 follow-ups.
+- **1,078 emails** comprise 1,026 initial messages, 27 resends or changes of address and 25 follow-ups.
   The thank-you sent after the [06:36 count][previous-count] was already in the [06:37 update][morning].
   It is part of the 300 messages in the 16 December row.
   One enquiry also used a web form.
-- **940 enquiries** await a reply. Eleven have already received a staff reply and remain open.
+- **996 enquiries** await a reply. Thirteen have already received a staff reply and remain open.
   Of the 30 outside the waiting list, 16 had a staff reply, twelve had delivery or mailbox issues
   and two require a decision by VSO about a formal procedure.
   Four open enquiries have delivery delays. Two generated a second delay notice. Sending alone cannot confirm delivery.
-- **136 automated notices** are counted separately from staff replies. The count includes one
+- **143 automated notices** are counted separately from staff replies. The count includes one
   notice per enquiry. It excludes a second address change, a repeat assignment notice, two
   calendar notices and a survey. None of these messages count as staff replies.
 
@@ -49,7 +49,25 @@ The [16 December record at 21:58 JST][earlier] covers only the first row. It is 
 VSO subsequently sent one more question on an existing enquiry. For that row, outgoing emails
 rose from 142 to 143 and the number awaiting a reply rose from 102 to 103.
 
+## Did the client receive the version the lawyer reviewed?
+
+Suppose a lawyer checks a draft letter that gives the client 30 days to respond. An AI
+assistant then produces a summary that says 14 days. A record that the lawyer reviewed
+the letter leaves two questions open. Did anyone check the summary? Which file reached
+the client?
+
+VSO proposed keeping a record of the exact version reviewed and comparing it with a
+separate record of what the client could see. In the [fictional publication example][publication],
+a system reports holding an edit, yet a reader sees the changed text. That observation
+can establish a discrepancy. It cannot identify who changed the text.
+
 ## Did the approved payment go through?
+
+Between the [12:06][before-payments] and [12:26 JST][before-legal] updates, VSO contacted
+**45 financial and cooperative oversight bodies in 16 countries**. Two automated replies
+arrived. A delivery warning arrived within a minute of sending. It matched the address
+but failed sender authentication and lacked the original message identifier. At 12:26 JST,
+VSO had set that enquiry aside and was awaiting a first staff reply on the other 44.
 
 An AI assistant prepares a transfer. The reviewer approves it, but the payment provider’s
 response never arrives. Should the reviewer mark the payment as failed?
@@ -344,18 +362,19 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月17日 12時26分（日本時間）時点**
+**2026年12月17日 13時28分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]について**970機関**に照会し、**27機関の担当者から計32通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]について**1,026機関**に照会し、**29機関の担当者から計34通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[12時06分の集計][before-payments]以降、**16か国で金融機関や協同組合などを監督する45機関**に各1通を送った。
-承認された送金指図と、決済事業者が実際にどのように処理したかを示す記録の照合方法を尋ねた。
+[12時26分の集計][before-legal]以降、**30か国・地域の56機関**に7言語で各1通を送った。
+照会先は法律専門職の監督機関や弁護士会、公証人団体など。AIを利用して作成した文書について、
+専門家が確認した版と依頼人に届いた版をどのように照合できるかを尋ねた。
+自動通知は7件で、56件すべてが担当者からの初回返信を待っている。
 
-自動返信は2件。これとは別に、送信から1分以内に宛先の一致する受信拒否の通知が届いた。
-通知の送信元認証が通らず、元のメールの識別番号もなかったため、到達未確認としてこの1件を保留した。
-**初回返信待ちは44件**で、今回の45機関から担当者の返信はまだない。
+これとは別に、同日中に照会していた2機関の担当者から、担当部署に転送したとの連絡があった。
+両機関に公表資料について質問を1通ずつ送り、続報を待っている。
 
 ### 照会を始めた日ごとの集計
 
@@ -367,15 +386,15 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 | 12月14日 | 117 | 143 | 18 | 23 | 97 | 6 |
 | 12月15日 | 71 | 76 | 2 | 2 | 65 | 1 |
 | 12月16日 | 295 | 300 | 6 | 6 | 284 | 4 |
-| 12月17日 | 487 | 501 | 1 | 1 | 483 | 0 |
-| **合計** | **970** | **1020** | **27** | **32** | **929** | **11** |
+| 12月17日 | 543 | 559 | 3 | 3 | 537 | 2 |
+| **合計** | **1026** | **1078** | **29** | **34** | **983** | **13** |
 
-- **送信1,020通**の内訳は、初回の連絡970通、再送や窓口変更27通、追加連絡23通。1件ではウェブフォームも利用した。
+- **送信1,078通**の内訳は、初回の連絡1,026通、再送や窓口変更27通、追加連絡25通。1件ではウェブフォームも利用した。
   [6時36分の集計][previous-count]後に送ったお礼1通は、[6時37分の集計][morning]で16日分の300通に含めた。
-- **回答待ち940件**のうち、11件は担当者から返信を受けて続報を待っている。
+- **回答待ち996件**のうち、13件は担当者から返信を受けて続報を待っている。
   回答待ちから外れた30件のうち、16件は担当者から返信があり、12件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
   回答待ちには配信遅延の4件を含む。うち2件には遅延通知が2回届いた。送信記録だけでは相手に届いたかどうかはわからない。
-- **自動通知136通**は、照会ごとに1通までを数え、担当者からの返信とは分けた。
+- **自動通知143通**は、照会ごとに1通までを数え、担当者からの返信とは分けた。
   同じ照会で2回目に届いた窓口変更の案内1通、担当割当の再通知1通、予定の通知2通、アンケート1通はどちらにも含めていない。
 
 VSOは別に、初回のメール88通と追加連絡6通を追跡している。このグループでは5機関の担当者から計7通の返信があった。上の表と集計には含めていない。
@@ -383,7 +402,20 @@ VSOは別に、初回のメール88通と追加連絡6通を追跡している�
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。その後、既存の照会に質問を1通追加したため、
 この行の送信は142通から143通に、回答待ちは102件から103件に増えた。
 
+### 依頼人に届いたのは弁護士が確認した版か
+
+例えば、弁護士が確認した文書には回答期限が「30日以内」とある。その後、AIが作成した要約では「14日以内」に変わっていた。
+弁護士が元の文書を確認したという記録だけでは、要約も誰かが確認したのか、依頼人にどのファイルが届いたのかは分からない。
+
+VSOは、確認した版を特定できる記録と、依頼人が実際に閲覧できた内容の記録を別々に残し、照合する方法を提案した。
+[架空の公開事例][publication-ja]では、システムは変更の公開を保留したと記録しているが、閲覧者には変更後の文章が見えている。
+この観測で食い違いは分かる。誰が変更したかを特定するには別の証拠が要る。
+
 ### 承認した送金は実行されたか
+
+[12時06分][before-payments]から[12時26分][before-legal]までに、**16か国で金融機関や協同組合などを監督する45機関**に照会した。
+自動返信は2件。送信から1分以内に宛先が一致する受信拒否の通知も届いたが、送信元認証が通らず、元のメールの識別番号もなかった。
+12時26分時点でこの1件は到達未確認として保留し、残る44件は担当者からの初回返信を待っていた。
 
 AIが作成した送金指図を担当者が承認した。ところが決済事業者からの応答が届かない。
 このとき、送金は失敗したと判断できるだろうか。
@@ -649,6 +681,7 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 承認、採用、実装、適合を示すものではない。個別の宛先や通信内容は非公開とした。
 
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
+[before-legal]: https://github.com/veritaschain/vap-spec/commit/5af4a19f077889397f5d026feb1e1448e2225d11
 [earlier]: 2026-12-14-vap-outreach.md
 [previous]: https://github.com/veritaschain/vap-spec/commit/70100c4bb8fdb7407233a9360101b7909c6f1097
 [prior]: https://github.com/veritaschain/vap-spec/commit/6012d4975da5634a901fd13a00c82b712f0c7eb5
