@@ -277,6 +277,8 @@ Then [check when the write committed](./experiments/publication-review/README.md
 using five local SQLite trials.
 [Four retry cases](./experiments/publication-review/README.md#did-the-retry-produce-a-second-write)
 ask how many writes occurred when receipts arrived late or more than once.
+[Five recovery cases](./experiments/publication-review/for-review/README.md#recovery)
+ask which write a late confirmation identifies and whether that write met its deadline.
 
 ### For Regulators
 

@@ -3,12 +3,12 @@
 [日本語](#日本語) · [Run the exercise](review.py) · [Check the results](test_review.py)
 
 **Reviewing independently?** [Open the records and blank response form](for-review/README.md) before
-reading the worked examples. All three exercises are available without Python.
+reading the worked examples. All four exercises are available without Python.
 
 独立検証に参加される方は、解説を読む前に[合成記録と回答欄](for-review/README.md)をご覧ください。Pythonは不要です。
 
 An editor changes a sample plan from **3 exports per week** to **5**. The approval covers 3.
-The gate says **hold**. The publisher says it held the edit. What did a visitor see?
+The gate says **hold**. The publisher says it held the edit. What did the observer see at hour 41?
 
 Compare A and B below. The only difference is what an observer read on the page.
 Try writing down a conclusion and the evidence for it before reading the notes.
@@ -35,6 +35,7 @@ the list must be at most 24 hours old. Version 2 raises the limit to 48 hours at
 **Receipt** reports the publisher’s action. Each record must match the request’s attempt ID,
 page and SHA-256 text digest. **Page** reports a separate observation at hour 41. A page
 capture has no attempt ID. It cannot identify which operation produced the text.
+Establishing what another visitor saw requires evidence from that visitor's time and viewing context.
 
 | Case | Replay | Decision | Receipt | Page | What a reviewer can say |
 | --- | --- | --- | --- | --- | --- |
@@ -152,7 +153,44 @@ It assumes a single edit, a fixed page and payload, and at most one commit per a
 Network timing and production retry safety are outside the scope of these AI-assisted VSO checks.
 External reproduction remains unconfirmed.
 
-### Recording a review
+## Did the write miss its deadline?
+
+Try the [five records](for-review/README.md#recovery) before reading the findings.
+The caller lost the first acknowledgment and requested a read-only lookup of `edit-7`.
+Every confirmation arrived at tick 52. **W1 and W2 have identical confirmations.** Only the
+destination history tells us which write met the deadline.
+
+Here one approval allows at most one commit **per edit**, including any retries. The commit must
+fall in the interval `[40, 50)` on one simulated clock. To link a confirmation to the first attempt,
+match the commit ID, edit ID, attempt (`try-1`), page and SHA-256 digest of the exact UTF-8 text.
+Count all commits in the complete history through receipt, including those for a different attempt.
+
+| Case | Link to first attempt | Writes | What the history establishes |
+| --- | --- | ---: | --- |
+| W1 | Matched | 1 | Commit 1 at 48 met the deadline. The confirmation arrived after the window closed. |
+| W2 | Matched | 1 | Commit 1 at 51 missed the deadline. |
+| W3 | Matched | 2 | Both commits at 48 and 49 were in time. The second exceeded the single-use approval. |
+| W4 | Unknown | Unknown | The history is missing. W1, W2 and W3 all fit the remaining records. |
+| W5 | Conflict | 1 | The history lists commit 1 at 48. The confirmation names commit 2. |
+
+`outside_window` lists commit IDs. An empty list means every observed write fell inside the window.
+`null` means the check lacks usable history. A separate rule requiring confirmation by a deadline
+would need its own check against receipt time.
+
+```sh
+python3 experiments/publication-review/recovery_review.py --evidence
+python3 experiments/publication-review/recovery_review.py
+python3 -W error -m unittest discover -s experiments/publication-review -v
+```
+
+In W1 the [script](recovery_review.py) commits once to a fresh SQLite database and reopens it
+with `mode=ro` to recover the original ID. The lookup and history share one source. The database
+enforces uniqueness per request and checks the supplied tick. W2–W5 vary the exported records
+in memory to test the reviewer's conclusions. Only W1 describes the database run.
+VSO simulated the clock and loss of the acknowledgment with AI assistance. The exercise tests
+neither a live network nor compliance. Independent external reproduction remains unconfirmed.
+
+## Recording a review
 
 Preserve the first written finding for each case. A finding first recorded after seeing
 a published conclusion is a non-blind review. If the sequence is unclear, record it as unknown.
@@ -163,11 +201,12 @@ separately. Keep replies private under the [worksheet instructions](for-review/R
 ## 日本語
 
 架空のプランの説明を「週3回」から「週5回」に変更します。承認済みの文面は「週3回」です。
-判定側も公開処理側も「保留」と記録しました。閲覧者には何が表示されたでしょうか。
+判定側も公開処理側も「保留」と記録しました。時刻41に観測者が見た文面はどちらでしょうか。
 
 リポジトリのルートで[上記の3コマンド](#run-offline)を実行します。Python 3.10以降の標準ライブラリで動きます。
 最初のコマンドで、解答を含まない合成記録をJSON形式で取り出せます。2番目で判定を比較し、3番目でテストを実行します。
 表には、当時のルールによる再判定、判定記録、公開処理側の報告、判断の1時間後の画面観測を並べています。
+別の閲覧者が見た内容を確かめるには、その人の閲覧時刻や表示条件に対応した記録が必要です。
 
 - **A・B・D** は同じ保留記録です。Aでは「週3回」、Bでは「週5回」が表示され、Dでは観測記録がありません。
   Dの表示内容を「不明」とし、足りない記録を具体的に挙げれば満点です。結論と根拠に各1点を付けます。
@@ -208,6 +247,21 @@ VSOが作成した署名なしの合成例です。実サイトへの公開や�
 SQLiteのメモリ内データベースで各書き込みを個別に確定します。受領記録の配送と履歴の欠落は模擬しています。
 実際の通信時間や本番での再試行の安全性は評価していません。
 VSOがAIを活用して行った試験で、外部による独立再現は未確認です。
+
+### 書き込みは期限に間に合ったか
+
+[設問と記録](for-review/README.md#recovery)では、変更依頼ごとに再試行を含めて最大1回、
+時刻40以上50未満の確定を許可します。照会結果の受信時刻はすべて52です。
+確定ID、依頼ID、試行ID、ページ、文面のSHA-256を照合し、書き込みの回数と時刻は受信までの全履歴から確認します。
+
+- **W1・W2** は照会結果が同一です。履歴上の確定時刻はW1が48で期限内、W2が51で期限後です。
+- **W3** では照会結果が初回の書き込みと一致します。時刻48と49に計2回確定しており、承認の上限を超えます。
+- **W4** は履歴がなく、W1からW3のどの場合とも区別できません。回数と期限内の確定は不明です。
+- **W5** の履歴には時刻48の確定ID 1だけがあり、照会結果の確定ID 2とは一致しません。
+
+[試験](#did-the-write-miss-its-deadline)のうち、W1はSQLiteに1件書き込み、読み取り専用で照会した結果です。
+履歴と照会結果は同一のデータベースに由来します。W2からW5は出力後の記録を変えた合成例です。
+時刻と応答の欠落は模擬しています。VSOがAIを活用して行った試験で、外部による独立再現は未確認です。
 
 ### レビューの記録
 

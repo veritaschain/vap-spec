@@ -55,12 +55,18 @@ Compare the verifier's digest with the one supplied by its author or computed fr
 If the original file is missing or its digest cannot be matched, record that its identity is unconfirmed.
 If you edit a copy, preserve the received file and give the edited copy its own SHA-256 and run record.
 
+If a document contains the verifier text, hash the document and the extracted file separately.
+Request the original source file with a SHA-256 computed before transfer, or a pinned source revision.
+Compare the bytes before changing indentation, Unicode spaces or line endings. A run of reconstructed
+text establishes how that copy behaved. Matching check totals alone cannot establish source identity.
+
 Copy this block into your notes for each run. An error before the checks start leaves all checks
 untested. For a partial run, list the record IDs or fields that the verifier reached.
 
 ```text
 Run date and source of result (ran it myself / reported by someone else) |
 Input edition, filename, byte count and SHA-256                          |
+Containing document SHA-256, if applicable                              |
 Verifier filename, implementation/version and source revision if known   |
 Expected verifier SHA-256 and its source                                 |
 SHA-256 of the verifier as received, and result of the digest comparison |
