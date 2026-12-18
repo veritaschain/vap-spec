@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**18 December 2026, 22:05 JST (13:05 UTC)** · [日本語](#日本語)
+**18 December 2026, 23:00 JST (14:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -79,8 +79,8 @@ columns count enquiries still awaiting a first reply or a further reply from sta
   numbers, acknowledgements of follow-ups, calendar messages and surveys add nothing to this
   count. A standard forwarding message with no confirmed staff author counts as a notice.
 
-VSO separately tracks 88 other initial emails and eight follow-ups. Six institutions sent nine staff
-replies in that group. The table and totals above exclude that group.
+VSO separately tracks [88 other initial emails and nine follow-ups][separate]. Seven institutions
+sent ten staff replies in that group. The table and totals above exclude that group.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent six follow-ups for the 14 December row and seven
@@ -415,7 +415,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月18日 22時05分（日本時間）時点**
+**2026年12月18日 23時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**68機関の担当者から計76通**の返信を受け取った。
@@ -476,7 +476,7 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
   転送の再通知、同じ受付番号の再通知、追加連絡への自動返信、予定の通知、アンケートは重ねて数えない。
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
 
-VSOは別に、初回のメール88通と追加連絡8通を追跡している。このグループでは6機関の担当者から計9通の返信があった。上の表と集計には含めていない。
+VSOは別に、[初回のメール88通と追加連絡9通][separate-ja]を追跡している。このグループでは7機関の担当者から計10通の返信があった。上の表と集計には含めていない。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降に送った追加連絡のうち、14日分に6通、16日分に7通を加えた。
@@ -776,6 +776,8 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
 [updates]: 2026-12-18-vap-enquiry-updates.md
 [updates-ja]: 2026-12-18-vap-enquiry-updates.md#日本語
+[separate]: 2026-12-18-vap-enquiry-updates.md#separate-group
+[separate-ja]: 2026-12-18-vap-enquiry-updates.md#別集計
 [previous-0850]: https://github.com/veritaschain/vap-spec/blob/707902f69edaf27cd597c53a396696e77ce02ed9/disclosures/2026-12-16-vap-enquiries.md
 [review]: 2026-12-18-vap-review-questions.md
 [review-ja]: 2026-12-18-vap-review-questions.md#日本語

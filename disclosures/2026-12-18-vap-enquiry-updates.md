@@ -1,6 +1,6 @@
 # Do two receipts mean the model started twice?
 
-**18 December 2026, 22:05 JST** · [日本語](#日本語) · [Enquiry totals][totals]
+**18 December 2026, 23:00 JST** · [日本語](#日本語) · [Enquiry totals][totals]
 
 A deployment times out. The retry succeeds. The administrator now has two receipts
 for the same software. Did the second request start another copy?
@@ -60,7 +60,7 @@ A capture alone cannot establish what another viewer saw or understood.
 
 ## How the count changed
 
-| Measure | 08:50 JST | Change | 22:05 JST |
+| Measure | 08:50 JST | Change | 23:00 JST |
 | --- | ---: | ---: | ---: |
 | Institutions contacted | 1,026 | 0 | 1,026 |
 | Emails sent | 1,104 | +12 | 1,116 |
@@ -77,11 +77,17 @@ hold pending a decision on procedure. Four enquiries joined the list awaiting a
 further reply. They concerned the model update after a timeout, a price correction,
 translation records and a web form submission. The phased rollout enquiry left that list.
 
-VSO tracks 88 other initial emails separately. In that group, one office declined
-technical review of a software version question. VSO clarified the scope and closed
-the exchange. Another office acknowledged receipt and assigned a reference.
-That enquiry still awaits a staff reply. The separate group now has eight follow-ups
-and nine staff replies from six institutions. The table excludes that group.
+## Separate group
+
+VSO tracks 88 other initial emails outside the table. Since 08:50 JST, two
+institutions in this group have sent a first staff reply. VSO replied once
+to each and closed both exchanges. One office declined technical review
+of a software version question. VSO clarified the scope of that question.
+In the other exchange, VSO sent a thank-you. A third office acknowledged
+receipt and assigned a reference. That enquiry still awaits a staff reply.
+
+This group now has nine follow-ups and ten staff replies from seven institutions.
+Neither of the two exchanges added a technical validation result.
 
 VSO prepared this summary with AI assistance. No office reported validating VAP.
 Receipt and referral establish neither approval nor adoption. VSO keeps correspondence
@@ -91,7 +97,7 @@ and identifying details private.
 
 ## 日本語
 
-**2026年12月18日 22時05分（日本時間）時点** · [照会集計][totals-ja]
+**2026年12月18日 23時00分（日本時間）時点** · [照会集計][totals-ja]
 
 ### 受領記録が2通あれば、モデルは2回起動したのか
 
@@ -143,7 +149,7 @@ VSOの[時刻の例][timing]では、正しい回答でも判断の後に届け�
 
 ### 集計の変化
 
-| 項目 | 8時50分 | 増減 | 22時05分 |
+| 項目 | 8時50分 | 増減 | 23時00分 |
 | --- | ---: | ---: | ---: |
 | 照会先の機関数 | 1,026 | 0 | 1,026 |
 | 送信通数 | 1,104 | +12 | 1,116 |
@@ -157,9 +163,14 @@ VSOの[時刻の例][timing]では、正しい回答でも判断の後に届け�
 初回返信待ちから14件が外れた。12機関から初めて返信があり、遅延通知を2通受けていた1件で配信失敗が確定し、1件は手続きの判断を保留した。
 続報待ちにはタイムアウト後のモデル更新、販売価格、翻訳文の削除、ウェブフォームの4件が加わり、段階的な配備の1件が外れた。
 
-別に追跡している初回送信88通のうち、1機関からソフトウェアのバージョンに関する技術的な確認には対応していないとの返信があった。
-VSOは質問の趣旨を補足してやり取りを終えた。別の1機関からは受付番号の発行を知らせる事務連絡があり、担当者の回答を待っている。
-このグループの累計は追加連絡8通、6機関の担当者からの返信9通で、上の表には含めていない。
+### 別集計
+
+上の表に含めていない初回送信88通について、8時50分以降に2機関の担当者から初めて返信があった。
+VSOは各機関に1通ずつ返信し、両方のやり取りを終えた。1機関からはソフトウェアのバージョンに関する技術的な確認は
+対応範囲外との回答があり、VSOは質問の趣旨を補足した。もう1機関にはお礼を伝えた。
+このほか、別の1機関からは受付番号の発行を知らせる事務連絡があり、担当者の回答を待っている。
+
+このグループの累計は追加連絡9通、7機関の担当者からの返信10通となった。今回の2件で新たな技術検証の結果は得られていない。
 
 VSOはAIの補助を受けて本記録を作成した。VAPの技術的な妥当性を検証したとの報告はない。
 受領や転送は承認・採用を示すものではない。通信内容と相手を特定できる情報は非公開とした。
