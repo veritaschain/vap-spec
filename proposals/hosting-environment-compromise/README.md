@@ -1,6 +1,7 @@
 # Compromise of the hosting or execution environment — informative discussion
 
-**Status:** Informative discussion only; not adopted. **Updated:** 2026-12-17 JST.
+**Status:** Informative discussion only; not adopted. **Updated:** 2026-12-19 JST (source of the G3 row
+corrected; see the note under section 2).
 **Formal proposal number:** Unassigned. **Target release:** Undecided.
 **Baseline:** [draft-kamimura-vap-framework-04](https://www.ietf.org/archive/id/draft-kamimura-vap-framework-04.txt)
 (updated 2026-12-05) and VAP repository commit
@@ -51,8 +52,13 @@ proposed as a VAP use case.
 | --- | --- | --- |
 | G1. Signing keys on the compromised host | 8.1.3 relies on signatures binding actions to actors; 2.1 notes that keys may not be adequately protected or attested | Where signing keys sit relative to the execution environment. If a trading algorithm's signing key is on the same VPS as the algorithm, orders injected by an intruder could carry valid signatures, and misattribution would not be detectable. This is an inference about a design pattern; it is not shown for the incident in 1.1. |
 | G2. Attribution decided by the compromised party | 3.3 says verification should not require the audited entity's cooperation | In 1.1 the provider whose environment was compromised decides which trades were unauthorized, from its own access records (HEC-005). A decision log produced by the trading system, anchored externally with keys held outside the host, and the broker's execution records would give a third party two independent sources to compare. A profile could bind each broker order ID to a decision record so that orders with no matching decision can be listed. |
-| G3. Record availability while the provider is stopped | 5.1.4 requires an anchor continuity plan with fallback targets and local retention of anchor records | The records themselves when the hosting environment is unreachable for days. In 1.2 the time from the stop to the start of staged reopening was about three days and nineteen hours. |
+| G3. Record availability while the provider is stopped | 5.1.4 describes the anchor continuity plan and states no requirement of its own. The requirement is INT-007 in §4.1.2 of [VAP v1.2.0 Draft 3][vap-spec]: a fallback anchor target, a failover procedure and local copies of AnchorRecords | The records themselves when the hosting environment is unreachable for days. Neither text says where they must remain available. In 1.2 the time from the stop to the start of staged reopening was about three days and nineteen hours. |
 | G4. Restore from backup after a compromise | 4.3.2 covers long-term preservation across algorithm and key changes | Restoration. Previously anchored roots could be used to check that restored records match pre-incident commitments, and to state the window between the last anchor and the detection time (compare HEC-104). |
+
+**Correction, 2026-12-19 JST.** The G3 row first said that section 5.1.4 of -04 *requires* an anchor
+continuity plan with fallback targets and local retention of anchor records. The Internet-Draft is
+informative, and section 5.1.4 reports what the VAP specification requires. The row now cites INT-007.
+The gap itself is unchanged.
 
 ## 3. Not claimed
 
@@ -81,6 +87,9 @@ proposed as a VAP use case.
 帰属を判定する者（G2）、事業者が止まっている間の記録の可用性（G3）、復元後の照合（G4）の4点を、今後の文案の候補として
 記録する。VAP が侵入を防げたとは主張しない。共用レンタルサーバーは VAP の対象として提案しない。
 
+2026年12月19日の訂正：G3 の出典を改めた。-04 の5.1.4節はアンカー継続計画を説明しているだけで、要件を定めているのは
+VAP v1.2.0 Draft 3 の4.1.2節 INT-007 である。指摘した不足は変わらない。
+
 ## Sources
 
 Checked 2026-12-17 JST.
@@ -97,3 +106,7 @@ Checked 2026-12-17 JST.
   https://www.onamae.com/news/article/11718
 - draft-kamimura-vap-framework-04, sections 2.1, 3.3, 4.3.2, 5.1.4, 8.1 and 8.2:
   https://www.ietf.org/archive/id/draft-kamimura-vap-framework-04.txt
+- VAP v1.2.0 Draft 3, §4.1.2, requirement INT-007 (checked 2026-12-19 JST):
+  [VAP_Framework_Specification.md][vap-spec]
+
+[vap-spec]: ../../spec/v1.2/VAP_Framework_Specification.md#412-requirements
