@@ -1,16 +1,20 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**19 December 2026, 05:06 JST (18 December, 20:06 UTC)** · [日本語](#日本語)
+**19 December 2026, 06:00 JST (18 December, 21:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **73 institutions** sent **82 replies**. These include acknowledgements, routing advice
+Staff at **74 institutions** sent **83 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [02:02 JST count][previous-0202], one institution sent a [second reply][quote].
-It explained who keeps the link between an individual insurance quote and the software
-build used to produce it. VSO had already thanked the team. The enquiry remained closed.
-Only the staff reply count changed.
+Since the [02:02 JST count][previous-0202], two institutions have replied.
+In a [second reply][quote], one explained who keeps the link between an individual
+insurance quote and the software build used to produce it. VSO had already thanked
+the team. The enquiry remained closed.
+
+The other [asked for clarification][deletion] before it could register an enquiry.
+VSO explained its role and why it had contacted that office. The enquiry moved
+from awaiting a first reply to awaiting a further reply. Registration remains unconfirmed.
 
 A [separate research exchange][research] concerns gaps in observation. The proposal
 was forwarded and VSO replied. That thread falls outside both enquiry counts.
@@ -74,12 +78,12 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 150 | 24 | 30 | 91 | 6 |
 | 15 Dec | 71 | 76 | 3 | 3 | 63 | 1 |
 | 16 Dec | 295 | 310 | 15 | 15 | 274 | 7 |
-| 17 Dec | 543 | 584 | 31 | 34 | 507 | 7 |
-| **Total** | **1026** | **1120** | **73** | **82** | **935** | **21** |
+| 17 Dec | 543 | 585 | 32 | 35 | 506 | 8 |
+| **Total** | **1026** | **1121** | **74** | **83** | **934** | **22** |
 
-- **1,120 emails** comprise 1,026 initial messages, 27 resends or changes of address and 67 follow-ups.
+- **1,121 emails** comprise 1,026 initial messages, 27 resends or changes of address and 68 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **956 enquiries** await a reply. Of these, 935 await a first staff reply and 21 a further reply.
+- **956 enquiries** await a reply. Of these, 934 await a first staff reply and 22 a further reply.
   Of the 70 outside the waiting list, 52 had a staff reply, 15 had delivery or mailbox issues
   and three received only procedural notices. VSO has yet to decide whether to proceed in
   those three cases and in one of the 52 that received a staff reply.
@@ -182,6 +186,8 @@ Eleven automated notices had arrived by 10:47 JST. One identified a mailbox no l
 monitored for new enquiries. Another matched the original message but failed sender
 authentication. VSO counted the notice and left delivery unconfirmed. At 10:47 JST,
 68 enquiries awaited a first staff reply. No staff replies had arrived for this group.
+Since then, staff at eight institutions have replied. Of the 62 enquiries still open,
+59 await a first reply and three a further reply.
 
 An AI service processes an uploaded document and produces several drafts.
 The provider reports removing the active files. What can a reviewer conclude about backups?
@@ -431,15 +437,18 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月19日 5時06分（日本時間）時点**
+**2026年12月19日 6時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**73機関の担当者から計82通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**74機関の担当者から計83通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[2時02分の集計][previous-0202]以降、1機関から[2通目の返信][quote-ja]があった。
+[2時02分の集計][previous-0202]以降、2機関から返信があった。うち1機関からは[2通目の返信][quote-ja]で、
 個別の保険料の見積もりと、算出に使ったソフトウェアの版を結ぶ記録の保管先について説明があった。
-VSOはすでにお礼を伝えており、照会は完了のままとした。増えたのは担当者の返信通数だけである。
+VSOはすでにお礼を伝えており、照会は完了のままとした。
+
+もう1機関からは、照会の登録に先立ち[説明を求められた][deletion-ja]。
+VSOは自らの役割と窓口を選んだ理由を説明し、この照会を初回返信待ちから続報待ちに移した。登録完了は未確認。
 
 [別件の研究交流][research-ja]では、観測の抜けを扱う提案の転送について連絡があり、VSOが返信した。
 このやり取りは二つの照会集計の対象外とした。
@@ -489,11 +498,11 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | 12月14日 | 117 | 150 | 24 | 30 | 91 | 6 |
 | 12月15日 | 71 | 76 | 3 | 3 | 63 | 1 |
 | 12月16日 | 295 | 310 | 15 | 15 | 274 | 7 |
-| 12月17日 | 543 | 584 | 31 | 34 | 507 | 7 |
-| **合計** | **1026** | **1120** | **73** | **82** | **935** | **21** |
+| 12月17日 | 543 | 585 | 32 | 35 | 506 | 8 |
+| **合計** | **1026** | **1121** | **74** | **83** | **934** | **22** |
 
-- **送信1,120通**の内訳は、初回1,026通、再送や窓口変更27通、追加連絡67通。2件ではウェブフォームも利用した。
-- **回答待ち956件**のうち、935件は担当者からの初回返信を、21件は続報を待っている。
+- **送信1,121通**の内訳は、初回1,026通、再送や窓口変更27通、追加連絡68通。2件ではウェブフォームも利用した。
+- **回答待ち956件**のうち、934件は担当者からの初回返信を、22件は続報を待っている。
   回答待ちから外した70件のうち、52件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   この3件と、担当者の返信があった52件のうち1件は、手続きに進むかどうかをVSOが判断する。
   遅延通知は5件の照会に計7通届き、このうち3件は引き続き回答待ち。送信記録だけでは相手に届いたかどうかはわからない。
@@ -575,6 +584,7 @@ AIサービスの保存期限が過ぎたときに、どの複製を事業者が
 このうち11件に自動通知が届いた。1件は新規照会のメール窓口を常時確認していないとの案内だった。
 別の1件は送信原本と対応するものの、送信元の認証に失敗した。自動通知には数え、相手への到達は未確認とした。
 10時47分時点で68件が初回返信待ちで、この69件に対する担当者からの返信はなかった。
+その後、8機関の担当者から返信があった。回答待ちの62件のうち59件は初回返信を、3件は続報を待っている。
 
 利用者が文書をアップロードし、AIが複数の下書きを作った。事業者は稼働中のシステムからファイルを削除したと報告した。
 バックアップについては何が分かるだろうか。
@@ -802,6 +812,8 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 承認、採用、実装、適合を示すものではない。個別の宛先や通信内容は非公開とした。
 
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
+[deletion]: 2026-12-19-vap-enquiry-follow-ups.md#deletion-after-an-account-change
+[deletion-ja]: 2026-12-19-vap-enquiry-follow-ups.md#アカウント変更後の削除
 [research]: 2026-12-19-vap-enquiry-follow-ups.md#what-can-a-gap-in-observation-hide
 [research-ja]: 2026-12-19-vap-enquiry-follow-ups.md#観測に抜けがあると何を見落とすか
 [previous-0202]: https://github.com/veritaschain/vap-spec/blob/ddbf99263c1be7004574e247450794d55af79e1f/disclosures/2026-12-16-vap-enquiries.md
