@@ -1,6 +1,6 @@
 # Which build produced the quote?
 
-**19 December 2026, 07:00 JST** · [日本語](#日本語) · [Enquiry totals][totals]
+**19 December 2026, 08:04 JST** · [日本語](#日本語) · [Enquiry totals][totals]
 
 A public rating manual can help a reviewer check how an insurer calculated a premium.
 Which software build assigned the risk class for one particular quote?
@@ -44,6 +44,34 @@ A deadline alone cannot show that anyone deleted a copy.
 VSO reran all 45 tests for its [retention adapter][retention]. All passed.
 In one test, moving the observation time past the deadline changed the deadline
 status without adding any evidence of deletion. The tests used synthetic data.
+
+## Which copies does a deletion record cover?
+
+VSO compared four synthetic cases with its [retention adapter][retention].
+In each case the request covered active files, the provider log and backups.
+The provider attested to deleting only the active files and explicitly excluded
+the other two locations. The deadline had passed.
+
+VSO kept the request and the attestation fixed. Only the locations in the
+retention statement varied. The adapter flagged a need for more evidence in
+three of the four cases.
+
+| Locations in the retention statement | More evidence needed for those locations | Deletion outside the attestation |
+| --- | --- | --- |
+| Active files | No | Unknown |
+| Active files and provider log | Yes | Unknown |
+| Active files and backups | Yes | Unknown |
+| All three | Yes | Unknown |
+
+In the first row, the attestation covers every location in the retention statement.
+The wider request still has two unresolved locations. A reviewer would need
+evidence for the log and backups before reporting what happened to either.
+
+To repeat this [synthetic check][fixture], create a `FreshFixture` with its
+default request and call `attestation()` once. Test one `statement()` per run.
+Set `locations` to `["active"]`, then add `"provider-log"`, `"backup"` or both.
+Check for `COMPLETION_EVIDENCE_NEEDED_BY_CUTOFF` in `follow_up_reasons`.
+VSO did not inspect a live service.
 
 ## Which times can a reviewer report?
 
@@ -113,14 +141,14 @@ further contact. This earlier enquiry falls outside both December counts.
 
 ## Count
 
-Since the [02:02 JST snapshot][previous], staff at five institutions replied
+Since the [02:02 JST snapshot][previous], staff at six institutions replied
 for the first time and one sent a second reply. The [total][totals] rose
-from **81 to 87 replies** and from 73 to 78 institutions replying. VSO sent
-five follow-ups. Two enquiries closed and three now await a further reply.
+from **81 to 88 replies** and from 73 to 79 institutions replying. VSO sent
+six follow-ups. Three enquiries closed and three now await a further reply.
 The insurance enquiry was already closed.
 
-The totals are 1,026 institutions contacted, 1,125 emails sent and 954 enquiries
-awaiting a reply. Of these, 930 await a first reply and 24 a further reply.
+The totals are 1,026 institutions contacted, 1,126 emails sent and 953 enquiries
+awaiting a reply. Of these, 929 await a first reply and 24 a further reply.
 
 VSO prepared this summary with AI assistance. The correspondence remains private.
 These exchanges provide no evidence of validation, approval or adoption of VAP.
@@ -129,7 +157,7 @@ These exchanges provide no evidence of validation, approval or adoption of VAP.
 
 ## 日本語
 
-**2026年12月19日 7時00分（日本時間）時点** · [照会集計][totals-ja]
+**2026年12月19日 8時04分（日本時間）時点** · [照会集計][totals-ja]
 
 ### この見積もりに使ったソフトウェアはどの版か
 
@@ -170,6 +198,30 @@ VSOは公開技術仕様の策定に取り組んでいることを説明し、�
 
 VSOは[保存条件を調べるプログラム][retention]のテスト45件を模擬データで再実行し、全件が想定どおりの結果になった。
 うち1件では、観測時点を保存期限の後に移すと、期限の判定だけが変わり、削除を示す証拠は増えなかった。
+
+### 削除記録はどの複製を対象にするか
+
+VSOは[保存条件を調べるプログラム][retention]で、模擬データを使って4通りの比較を行った。
+いずれも、削除依頼の対象は稼働中のファイル、事業者のログ、バックアップの3か所で、保存期限は過ぎていた。
+事業者の削除完了報告は稼働中のファイルだけを対象とし、ログとバックアップを明示的に除外していた。
+
+削除依頼と完了報告を固定し、保存条件に記した対象だけを変えた。
+4通りのうち3通りで、プログラムは削除の証拠が追加で必要だと判定した。
+
+| 保存条件に記した対象 | この範囲で追加の証拠が必要か | 完了報告の対象外の削除状況 |
+| --- | --- | --- |
+| 稼働中のファイル | 不要 | 不明 |
+| 稼働中のファイルと事業者のログ | 必要 | 不明 |
+| 稼働中のファイルとバックアップ | 必要 | 不明 |
+| 3か所すべて | 必要 | 不明 |
+
+1行目では、保存条件に記した対象がすべて完了報告に含まれる。それでも当初の削除依頼のうち2か所は未確認のままだ。
+ログとバックアップについて結論を出すには、それぞれを対象とした証拠が必要になる。
+
+[模擬データの生成コード][fixture]で再現するには、初期設定の削除依頼を含む `FreshFixture` を作り、
+`attestation()` を1回呼ぶ。各回で `statement()` を一つだけ使い、`locations` は `["active"]` を基本に、
+`"provider-log"`、`"backup"`、または両方を加える。`follow_up_reasons` に
+`COMPLETION_EVIDENCE_NEEDED_BY_CUTOFF` が含まれるかを確認する。VSOは実際のサービスを調べていない。
 
 ### どの時刻を報告できるか
 
@@ -226,11 +278,11 @@ VSOは実行の証拠を調べるテスト9件を再実行し、全件が想定�
 
 ### 集計
 
-[2時02分の集計][previous]以降、5機関から初回の返信、1機関から2通目の返信があった。
-[全体の返信][totals-ja]は**81通から87通**に、返信した機関は73機関から78機関に増えた。
-VSOは追加連絡を5通送った。2件は完了とし、3件は続報待ちに移した。保険の照会はすでに完了していた。
+[2時02分の集計][previous]以降、6機関から初回の返信、1機関から2通目の返信があった。
+[全体の返信][totals-ja]は**81通から88通**に、返信した機関は73機関から79機関に増えた。
+VSOは追加連絡を6通送った。3件は完了とし、3件は続報待ちに移した。保険の照会はすでに完了していた。
 
-照会先1,026機関、送信1,125通、回答待ち954件。内訳は初回返信待ち930件、続報待ち24件。
+照会先1,026機関、送信1,126通、回答待ち953件。内訳は初回返信待ち929件、続報待ち24件。
 
 VSOはAIの補助を受けてこの要約を作成した。個別の通信内容は非公開とした。
 今回のやり取りはVAPの検証、承認、採用を示すものではない。
@@ -247,6 +299,7 @@ VSOはAIの補助を受けてこの要約を作成した。個別の通信内容
 [payment]: ../experiments/payment-authorization-pilot/README.md#read-the-two-results-separately
 [payment-ja]: ../experiments/payment-authorization-pilot/README-ja.md#決済結果と承認判定を分けて読む
 [retry]: ../experiments/ltep/ca01/first-party-results.md#retry-evidence
+[fixture]: ../experiments/incident-retention-adapter/fixture_support.py
 [retention]: ../experiments/incident-retention-adapter/README.md#what-it-evaluates
 [observation]: ../experiments/ltep/ca01/first-party-results.md#execution-evidence
 [test]: ../experiments/ltep/ca01/first-party-results.md#approval-scope
