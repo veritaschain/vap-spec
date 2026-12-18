@@ -1,6 +1,6 @@
 # Do two receipts mean the model started twice?
 
-**19 December 2026, 02:02 JST** · [日本語](#日本語) · [Enquiry totals][totals]
+**19 December 2026** · [日本語](#日本語) · [Enquiry totals at 02:02 JST][totals]
 
 A deployment times out. The retry succeeds. The administrator now has two receipts
 for the same software. Did the second request start another copy?
@@ -101,6 +101,24 @@ receipt and assigned a reference. That enquiry still awaits a staff reply.
 This group now has nine follow-ups and ten staff replies from seven institutions.
 Neither of the two exchanges added a technical validation result.
 
+## Was the check run?
+
+In a separate exchange, VSO reviewed how a local test report described its limits.
+VSO sent comments on the wording and did not run the other party’s test.
+This exchange falls outside both enquiry counts.
+
+A verifier can confirm that a record contains the expected status for a skipped
+acceptance check. This comparison leaves open whether the recipient accepted the package.
+VSO suggested reporting the check as `NOT_RUN` and the claim of acceptance as
+`WITHHELD`. If the record is missing and the reviewer cannot tell whether the check
+ran, the assessment is `BLOCKED` until evidence is available. Look for an execution
+log before classifying the check as skipped.
+
+VSO reran its own [nine receipt tests][receipt-tests]. All nine passed. In cases 4 and 6
+the renewal signature verifies. In case 4, the first receipt is present and its digest
+differs from the one in the renewal. In case 6, the first receipt is missing, so the
+reviewer cannot compare the two digests. Of these two cases, only case 4 establishes a mismatch.
+
 VSO prepared this summary with AI assistance. No office reported validating VAP.
 Receipt and referral establish neither approval nor adoption. VSO keeps correspondence
 and identifying details private.
@@ -109,7 +127,7 @@ and identifying details private.
 
 ## 日本語
 
-**2026年12月19日 2時02分（日本時間）時点** · [照会集計][totals-ja]
+**2026年12月19日** · [日本時間2時02分時点の照会集計][totals-ja]
 
 ### 受領記録が2通あれば、モデルは2回起動したのか
 
@@ -194,6 +212,21 @@ VSOは各機関に1通ずつ返信し、両方のやり取りを終えた。1機
 
 このグループの累計は追加連絡9通、7機関の担当者からの返信10通となった。今回の2件で新たな技術検証の結果は得られていない。
 
+### 確認を実施したか
+
+別件で、試験を実施した範囲が報告書から読み取れるか、VSOに相談があった。
+VSOは文面を確認して修正案を返信した。先方の試験は実行していない。このやり取りはどちらの照会集計にも含めていない。
+
+受領者の承諾を確認する手順を省いた場合、検証者は「未実施」を示す値が記録されているかを照合できる。
+照合に成功しても、受領者が承諾したかは分からない。
+そこでVSOは、確認は未実施（`NOT_RUN`）、承諾の有無については判断を留保（`WITHHELD`）と分けて記すよう提案した。
+記録がなく、確認を実施したかも分からない場合は、証拠が得られるまで判定できない（`BLOCKED`）。
+未実施と判断する前に、実行ログを確認する。
+
+VSOが自らの[受領記録のテスト9件][receipt-tests]を再実行したところ、全件が想定どおりの結果になった。
+ケース4と6では、どちらも更新記録の署名は有効だった。ケース4では、最初の受領記録から計算したハッシュ値と
+更新記録にある値が異なった。ケース6では最初の受領記録がなく、照合できなかった。この2件のうち、不一致を確認できたのはケース4だけだった。
+
 VSOはAIの補助を受けて本記録を作成した。VAPの技術的な妥当性を検証したとの報告はない。
 受領や転送は承認・採用を示すものではない。通信内容と相手を特定できる情報は非公開とした。
 
@@ -202,6 +235,7 @@ VSOはAIの補助を受けて本記録を作成した。VAPの技術的な妥当
 [decision]: 2026-12-16-vap-enquiries.md#which-model-produced-the-insurance-quote
 [decision-ja]: 2026-12-16-vap-enquiries.md#この保険料を算出したのはどのモデルか
 [previous]: https://github.com/veritaschain/vap-spec/blob/707902f69edaf27cd597c53a396696e77ce02ed9/disclosures/2026-12-16-vap-enquiries.md
+[receipt-tests]: ../experiments/ltep/ca01/first-party-results.md#receipt-controls
 [approval]: ../experiments/ltep/ca01/first-party-results.md#approval-scope
 [timing]: ../experiments/ltep/ca01/first-party-results.md#authority-lookups
 [retry]: ../experiments/ltep/ca01/first-party-results.md#retry-evidence

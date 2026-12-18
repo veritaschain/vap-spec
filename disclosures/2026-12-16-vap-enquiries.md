@@ -14,6 +14,8 @@ One earlier enquiry ended in a delivery failure. No new institution entered the 
 The [latest correspondence record][updates] covers those replies and three administrative
 notices. It also shows how a reviewer can distinguish a second start after a timeout
 from a second copy of a receipt for the first start.
+A [separate wording review][wording] covers missing evidence and unperformed checks.
+It changes neither the main totals nor the separate group of 88 initial emails.
 
 ## Earlier correspondence
 
@@ -431,6 +433,7 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 
 [今回の記録][updates-ja]に、担当者からの返信と事務連絡3件をまとめた。
 タイムアウト後に再度起動した場合と、最初の起動の受領記録が二重に届いた場合を見分ける方法も示した。
+[別件の文面レビュー][wording-ja]では、証拠の不足と確認の未実施を区別した。上記の集計にも初回送信88通の別集計にも含めていない。
 
 ### これまでのやり取り
 
@@ -782,6 +785,8 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 承認、採用、実装、適合を示すものではない。個別の宛先や通信内容は非公開とした。
 
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
+[wording]: 2026-12-18-vap-enquiry-updates.md#was-the-check-run
+[wording-ja]: 2026-12-18-vap-enquiry-updates.md#確認を実施したか
 [updates]: 2026-12-18-vap-enquiry-updates.md
 [updates-ja]: 2026-12-18-vap-enquiry-updates.md#日本語
 [separate]: 2026-12-18-vap-enquiry-updates.md#separate-group

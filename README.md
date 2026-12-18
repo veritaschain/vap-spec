@@ -292,6 +292,9 @@ ask which write a late confirmation identifies and whether that write met its de
   uses a retry example to distinguish a duplicate receipt from a second start and summarises
   eighteen staff replies since 08:50 JST on 18 December
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#日本語)).
+  A [separate review](./disclosures/2026-12-18-vap-enquiry-updates.md#was-the-check-run)
+  explains why a missing record leaves open whether a check ran
+  ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#確認を実施したか)).
 - [What happens if the payment response is lost?](./disclosures/2026-12-18-vap-review-questions.md)
   traces a simulated transfer through a receipt lookup and summarises nine staff replies on 18 December
   ([日本語](./disclosures/2026-12-18-vap-review-questions.md#日本語)).
