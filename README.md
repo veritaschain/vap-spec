@@ -305,8 +305,9 @@ ask which write a late confirmation identifies and whether that write met its de
 ## Standardization
 
 <a id="research-update--16-december-2026"></a>
+<a id="research-update--17-december-2026"></a>
 
-### Research update — 17 December 2026
+### Research update — December 2026
 
 **Informative.** VAP v1.2.0 remains Draft 3. The CA01 results cover the tests in this
 revision. Requirements, candidate texts, profile status and external implementation
