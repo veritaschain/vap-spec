@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**19 December 2026, 05:00 JST (18 December, 20:00 UTC)** · [日本語](#日本語)
+**19 December 2026, 05:06 JST (18 December, 20:06 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -11,6 +11,9 @@ Since the [02:02 JST count][previous-0202], one institution sent a [second reply
 It explained who keeps the link between an individual insurance quote and the software
 build used to produce it. VSO had already thanked the team. The enquiry remained closed.
 Only the staff reply count changed.
+
+A [separate research exchange][research] concerns gaps in observation. The proposal
+was forwarded and VSO replied. That thread falls outside both enquiry counts.
 
 ## Earlier correspondence
 
@@ -428,7 +431,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月19日 5時00分（日本時間）時点**
+**2026年12月19日 5時06分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**73機関の担当者から計82通**の返信を受け取った。
@@ -437,6 +440,9 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 [2時02分の集計][previous-0202]以降、1機関から[2通目の返信][quote-ja]があった。
 個別の保険料の見積もりと、算出に使ったソフトウェアの版を結ぶ記録の保管先について説明があった。
 VSOはすでにお礼を伝えており、照会は完了のままとした。増えたのは担当者の返信通数だけである。
+
+[別件の研究交流][research-ja]では、観測の抜けを扱う提案の転送について連絡があり、VSOが返信した。
+このやり取りは二つの照会集計の対象外とした。
 
 ### これまでのやり取り
 
@@ -796,6 +802,8 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 承認、採用、実装、適合を示すものではない。個別の宛先や通信内容は非公開とした。
 
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
+[research]: 2026-12-19-vap-enquiry-follow-ups.md#what-can-a-gap-in-observation-hide
+[research-ja]: 2026-12-19-vap-enquiry-follow-ups.md#観測に抜けがあると何を見落とすか
 [previous-0202]: https://github.com/veritaschain/vap-spec/blob/ddbf99263c1be7004574e247450794d55af79e1f/disclosures/2026-12-16-vap-enquiries.md
 [quote]: 2026-12-19-vap-enquiry-follow-ups.md
 [quote-ja]: 2026-12-19-vap-enquiry-follow-ups.md#日本語

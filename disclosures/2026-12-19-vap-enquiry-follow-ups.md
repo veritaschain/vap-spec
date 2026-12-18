@@ -1,6 +1,6 @@
 # Which build produced the quote?
 
-**19 December 2026, 05:00 JST** · [日本語](#日本語) · [Enquiry totals][totals]
+**19 December 2026, 05:06 JST** · [日本語](#日本語) · [Enquiry totals][totals]
 
 A public rating manual can help a reviewer check how an insurer calculated a premium.
 Which software build assigned the risk class for one particular quote?
@@ -28,6 +28,24 @@ build digest. A public manual alone leaves that question open.
 VSO reran the seven approval scope tests. All seven passed. The tests used synthetic
 data. They did not reproduce a real quote or establish that any insurer uses this design.
 
+## What can a gap in observation hide?
+
+A research contact forwarded an earlier proposal to colleagues and plans to consult
+them in the new year. VSO thanked the contact by email and restated the question.
+If a record is missing, what evidence distinguishes an action that never happened
+from one that the observer missed?
+
+In VSO’s [synthetic example][observation], an observer watches two routes over two
+time intervals. In one trial the model never starts after a refusal. In the other,
+the same refusal is followed by a start on the queued route in the later interval.
+Omit that interval on that route and the
+same three empty observations remain in both trials. A reviewer needs to check which
+routes and times the observer covered before ruling out a start.
+
+VSO reran its nine execution evidence tests. All nine passed. The contact confirmed
+forwarding the proposal. No external review or reproduction was confirmed. VSO awaits
+further contact. This earlier enquiry falls outside both December counts.
+
 ## Count
 
 Since the [02:02 JST snapshot][previous], the [17 December group][totals] went from
@@ -42,7 +60,7 @@ The reply provides no evidence of validation, approval or adoption of VAP.
 
 ## 日本語
 
-**2026年12月19日 5時00分（日本時間）時点** · [照会集計][totals-ja]
+**2026年12月19日 5時06分（日本時間）時点** · [照会集計][totals-ja]
 
 ### この見積もりに使ったソフトウェアはどの版か
 
@@ -70,6 +88,21 @@ VeritasChain Standards Organization（VSO）はお礼を伝え、使った版を
 VSOが承認の対象を確認するテスト7件を再実行したところ、全件が想定どおりの結果になった。
 模擬データを使った試験で、実際の見積もりの再現や保険会社での採用状況の確認は行っていない。
 
+### 観測に抜けがあると何を見落とすか
+
+別件で、以前に送った研究交流の提案を関係者に転送し、年明けに相談する予定だと連絡があった。
+VSOはメールでお礼を伝え、研究上の問いを改めて示した。記録がないとき、操作が行われなかった場合と
+観測者が見逃した場合を、どのような証拠で区別できるだろうか。
+
+[VSOの模擬試験][observation]では、二つの経路を前半と後半に分けて観測する。
+一方の試行では起動要求が拒否され、モデルは起動しなかった。もう一方では同じ拒否の後、後半の時間帯にキュー経由でモデルが起動した。
+キュー経由の後半の観測を省くと、どちらの試行でも起動が記録されていない同じ3件の観測結果が残る。
+起動しなかったと判断する前に、観測した経路と時間帯を確かめる必要がある。
+
+VSOは実行の証拠を調べるテスト9件を再実行し、全件が想定どおりの結果になった。
+先方から確認できたのは提案の転送までで、外部レビューや再現試験の実施は確認していない。VSOは続報を待っている。
+この照会は12月の二つの集計の対象外とした。
+
 ### 集計
 
 [2時02分時点][previous]から、[12月17日に照会したグループ][totals-ja]の担当者の返信は33通から34通に増えた。
@@ -84,4 +117,5 @@ VSOはAIの補助を受けてこの要約を作成した。個別の通信内容
 [previous]: https://github.com/veritaschain/vap-spec/blob/ddbf99263c1be7004574e247450794d55af79e1f/disclosures/2026-12-16-vap-enquiries.md
 [earlier]: 2026-12-18-vap-review-questions.md#what-the-correspondence-covered
 [earlier-ja]: 2026-12-18-vap-review-questions.md#照会への回答とvsoの対応
+[observation]: ../experiments/ltep/ca01/first-party-results.md#execution-evidence
 [test]: ../experiments/ltep/ca01/first-party-results.md#approval-scope

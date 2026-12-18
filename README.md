@@ -283,7 +283,7 @@ ask which write a late confirmation identifies and whether that write met its de
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,120 emails sent and 82 staff replies from 73 of 1,026 institutions as of 05:00 JST on 19 December.
+  records 1,120 emails sent and 82 staff replies from 73 of 1,026 institutions as of 05:06 JST on 19 December.
   The report separates staff replies from automated notices and explains how VSO counts follow-ups
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#日本語)).
   The [separate group of 88 initial emails](./disclosures/2026-12-18-vap-enquiry-updates.md#separate-group)
@@ -292,6 +292,9 @@ ask which write a late confirmation identifies and whether that write met its de
   follows a second reply about the records an insurer keeps. It explains what a reviewer
   would need to link a single quote to the software that produced it
   ([日本語](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#日本語)).
+  A [separate research question](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#what-can-a-gap-in-observation-hide)
+  asks what a missing observation could hide
+  ([日本語](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#観測に抜けがあると何を見落とすか)).
 - [Do two receipts mean the model started twice?](./disclosures/2026-12-18-vap-enquiry-updates.md)
   uses a retry example to distinguish a duplicate receipt from a second start and summarises
   eighteen staff replies from 08:50 JST on 18 December to 02:02 JST on 19 December
@@ -337,7 +340,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | All 58 tests in seven suites passed locally. These cover receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9), authority lookups (8), [approval scope](./experiments/ltep/ca01/first-party-results.md#approval-scope) (7) and [retry evidence](./experiments/ltep/ca01/first-party-results.md#retry-evidence) (8). These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 05:00 JST on 19 December, staff at 73 of 1,026 institutions had sent 82 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 05:06 JST on 19 December, staff at 73 of 1,026 institutions had sent 82 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 
