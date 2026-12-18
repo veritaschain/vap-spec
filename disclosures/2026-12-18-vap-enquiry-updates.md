@@ -1,6 +1,6 @@
 # Do two receipts mean the model started twice?
 
-**18 December 2026, 20:05 JST** · [日本語](#日本語) · [Enquiry totals][totals]
+**18 December 2026, 21:07 JST** · [日本語](#日本語) · [Enquiry totals][totals]
 
 A deployment times out. The retry succeeds. The administrator now has two receipts
 for the same software. Did the second request start another copy?
@@ -22,9 +22,9 @@ The exercise cannot tell us whether that deployment involved a retry.
 
 ## What staff said and what VSO did
 
-Since the [08:50 JST count][previous], ten institutions have sent one staff reply each.
-Nine replied for the first time in this series. The reply on a phased rollout followed
-an earlier request for clarification. VSO sent eight emails in response to staff.
+Since the [08:50 JST count][previous], twelve institutions have sent one staff reply each.
+Eleven replied for the first time in this series. The reply on a phased rollout followed
+an earlier request for clarification. VSO sent ten emails in response to staff.
 
 | Topic | Staff reply | VSO’s response or next step |
 | --- | --- | --- |
@@ -32,14 +32,25 @@ an earlier request for clarification. VSO sent eight emails in response to staff
 | Household electricity estimate | Staff explained how monthly use and household category affect the choice of rates. | VSO thanked the office and proposed checking the rates against the schedule, then using a screen capture to check whether both rates and their hours appeared. |
 | Deletion by a service provider | Staff pointed to general guidance on intermediaries. | VSO thanked the office and explained that a statement covering active files leaves [backup deletion][copies] unresolved. |
 | Deletion of source text and translations | A staff member acknowledged this specific enquiry and gave an estimated response time. | VSO acknowledged the timing and awaits an answer. |
-| Scope and referrals (four replies) | Two offices explained limits on individual assessment or review of a phased rollout. One confirmed it had already forwarded the VCP material. One declined further discussion. | VSO thanked all four. No further action is planned. |
+| Scope and referrals (six replies) | Three offices explained the limits of their review work. One confirmed it had already forwarded the VCP material, one suggested a more relevant team and one declined further discussion. | VSO thanked all six. It sent no new enquiry to the suggested team. |
 | Archive renewal and a viewer advisory (two replies) | One office explained the limits of its certification remit. The other described purchasing procedures. | VSO recorded both replies. Neither addressed the technical question. VSO sent no further email on either. |
 
 VSO also sent one email after a standard acknowledgement. VSO asked for public guidance
 on records that could distinguish two starts from two copies of one receipt. That enquiry
 still awaits a first staff reply. A separate web form confirmation put an existing
-enquiry back on the list awaiting a further reply. These two notices count once each.
-An automatic response saying a thank-you would not be forwarded added no new enquiry or notice.
+enquiry back on the list awaiting a further reply.
+
+A third notice described a different submission procedure. VSO could not confirm
+staff authorship and counted it as an administrative notice. VSO put the enquiry
+on hold without resubmitting it. Automatic responses to thank-you messages added
+nothing to the totals.
+
+Two of the six scope and referral replies arrived after 20:05 JST. They left two
+technical questions open. In VSO’s [timing example][timing], an accurate answer
+arrives after the decision. It cannot have informed that decision. In the
+[publication exercise][display], a decision to hold an edit leaves open
+which edition a reader could download. A dated copy from the public page would
+help answer that question. VSO supplied these examples. Neither office reported evaluating them.
 
 For the pricing questions, a capture establishes what appeared in one viewing context.
 Identifying the operation that changed the page requires [separate evidence][display].
@@ -47,21 +58,21 @@ A capture alone cannot establish what another viewer saw or understood.
 
 ## How the count changed
 
-| Measure | 08:50 JST | Change | 20:05 JST |
+| Measure | 08:50 JST | Change | 21:07 JST |
 | --- | ---: | ---: | ---: |
 | Institutions contacted | 1,026 | 0 | 1,026 |
-| Emails sent | 1,104 | +9 | 1,113 |
-| Institutions with a staff reply | 56 | +9 | 65 |
-| Staff replies | 63 | +10 | 73 |
-| Enquiries with an automated or standard administrative notice | 148 | +2 | 150 |
-| Awaiting a first reply | 954 | −10 | 944 |
+| Emails sent | 1,104 | +11 | 1,115 |
+| Institutions with a staff reply | 56 | +11 | 67 |
+| Staff replies | 63 | +12 | 75 |
+| Enquiries with an automated or standard administrative notice | 148 | +3 | 151 |
+| Awaiting a first reply | 954 | −13 | 941 |
 | Awaiting a further reply | 18 | +2 | 20 |
-| All enquiries awaiting a reply | 972 | −8 | 964 |
+| All enquiries awaiting a reply | 972 | −11 | 961 |
 
-Nine institutions replied for the first time and one delivery failed after two delay
-notices. This reduced the number awaiting a first reply by ten. The price, translation
-and web form enquiries joined the list awaiting a further reply. The phased rollout
-enquiry left it.
+Thirteen enquiries left the list awaiting a first reply. Eleven received a first
+staff reply, one delivery failed after two delay notices and one enquiry went on
+hold pending a decision on procedure. The price, translation and web form enquiries
+joined the list awaiting a further reply. The phased rollout enquiry left it.
 
 VSO tracks 88 other initial emails separately. In that group, one office declined
 technical review of a software version question. VSO clarified the scope and closed
@@ -77,7 +88,7 @@ and identifying details private.
 
 ## 日本語
 
-**2026年12月18日 20時05分（日本時間）時点** · [照会集計][totals-ja]
+**2026年12月18日 21時07分（日本時間）時点** · [照会集計][totals-ja]
 
 ### 受領記録が2通あれば、モデルは2回起動したのか
 
@@ -99,8 +110,8 @@ VeritasChain Standards Organization（VSO）が手元で[再試行のテスト8�
 
 ### 担当者からの回答とVSOの対応
 
-[8時50分の集計][previous]以降、10機関の担当者から各1通の返信があった。うち9機関は今回の照会で初めて返信した。
-段階的な配備に関する1件は、先に補足を求められた照会への続報だった。VSOは担当者の返信に対して8通を送った。
+[8時50分の集計][previous]以降、12機関の担当者から各1通の返信があった。うち11機関は今回の照会で初めて返信した。
+段階的な配備に関する1件は、先に補足を求められた照会への続報だった。VSOは担当者の返信に対して10通を送った。
 
 | 論点 | 担当者からの回答 | VSOの対応と次の確認事項 |
 | --- | --- | --- |
@@ -108,30 +119,38 @@ VeritasChain Standards Organization（VSO）が手元で[再試行のテスト8�
 | 家庭向け電気料金の見積もり | 月間使用量と世帯区分が料金単価の選択にどう影響するか説明があった。 | お礼を伝えた。単価の選択は料金表と照合できる。両方の単価と適用時間が表示されたかは、別途画面の記録で確かめる。 |
 | 委託先での削除 | 委託先の管理に関する一般的な資料を案内された。 | お礼とともに、稼働中のファイルだけを対象とした削除報告では[バックアップの削除][copies]は未確認と扱う旨を伝えた。 |
 | 原文と翻訳文の削除 | 担当者から個別の受領連絡と回答時期の目安が届いた。 | 目安を了承し、回答を待っている。 |
-| 対応範囲と転送の確認（4通） | 2機関が個別の技術評価や段階的な配備に関する照会への対応範囲を説明した。1機関はVCP資料を転送済みと回答し、1機関は意見交換を辞退した。 | 4機関にお礼を伝えた。追加の対応予定はない。 |
+| 対応範囲と窓口の案内（6通） | 3機関が対応範囲を説明した。ほかにVCP資料の転送済みの連絡、別の担当部署の案内、意見交換の辞退が各1件あった。 | 6機関にお礼を伝えた。紹介先への新規照会は行っていない。 |
 | 保管記録の更新と視聴者向けの告知（2通） | 1機関は認証業務の範囲を、もう1機関は調達手続きを説明した。 | いずれも技術的な質問への回答はなく、内容を記録した。追加のメールは送っていない。 |
 
 このほか、VSOは定型の受領通知を受けて1通送った。2回の起動と同じ受領記録の二重配信を区別するために
 どの記録を確認すべきか、公表資料を尋ねた。担当者からの初回返信を待っている。別の照会ではウェブフォームの受付通知が届き、
-再び続報待ちとした。この2件は事務連絡として各1件を数えた。お礼のメールを転送しない旨の自動返信は、照会数にも通知数にも加えていない。
+再び続報待ちとした。
+
+3件目は別の提出方法の案内だった。担当者が作成したか確認できず、事務連絡として数えた。
+VSOは再提出せず、手続きの判断を保留している。お礼のメールへの自動返信は集計に加えていない。
+
+対応範囲と窓口に関する6通のうち、20時05分以降に届いた2通では、技術的な問いが残った。
+VSOの[時刻の例][timing]では、正しい回答でも判断の後に届けば、その判断には使えない。
+[公開の模擬試験][display-ja]では、変更を保留した記録だけでは、読者がどの版をダウンロードできたかは分からない。
+公開ページから取得したファイルを取得日時とともに保存すれば、確認の手がかりになる。いずれもVSOの例で、両機関から評価を行ったとの報告はない。
 
 価格表示の例で、画面の記録から分かるのは、その閲覧条件で何が表示されたかだ。
 変更を引き起こした操作を特定するには[別の証拠][display-ja]が要る。別の人が何を見てどう理解したかは、画面の記録だけでは分からない。
 
 ### 集計の変化
 
-| 項目 | 8時50分 | 増減 | 20時05分 |
+| 項目 | 8時50分 | 増減 | 21時07分 |
 | --- | ---: | ---: | ---: |
 | 照会先の機関数 | 1,026 | 0 | 1,026 |
-| 送信通数 | 1,104 | +9 | 1,113 |
-| 返信した機関数 | 56 | +9 | 65 |
-| 担当者の返信通数 | 63 | +10 | 73 |
-| 自動通知または定型の事務連絡が届いた照会 | 148 | +2 | 150 |
-| 初回返信待ち | 954 | −10 | 944 |
+| 送信通数 | 1,104 | +11 | 1,115 |
+| 返信した機関数 | 56 | +11 | 67 |
+| 担当者の返信通数 | 63 | +12 | 75 |
+| 自動通知または定型の事務連絡が届いた照会 | 148 | +3 | 151 |
+| 初回返信待ち | 954 | −13 | 941 |
 | 続報待ち | 18 | +2 | 20 |
-| 回答待ちの合計 | 972 | −8 | 964 |
+| 回答待ちの合計 | 972 | −11 | 961 |
 
-初回返信待ちが10件減ったのは、9機関から初めて返信があり、遅延通知を2通受けていた1件で配信失敗が確定したためだ。
+初回返信待ちから13件が外れた。11機関から初めて返信があり、遅延通知を2通受けていた1件で配信失敗が確定し、1件は手続きの判断を保留した。
 続報待ちには販売価格、翻訳文の削除、ウェブフォームの3件が加わり、段階的な配備の1件が外れた。
 
 別に追跡している初回送信88通のうち、1機関からソフトウェアのバージョンに関する技術的な確認には対応していないとの返信があった。
@@ -144,6 +163,7 @@ VSOはAIの補助を受けて本記録を作成した。VAPの技術的な妥当
 [totals]: 2026-12-16-vap-enquiries.md
 [totals-ja]: 2026-12-16-vap-enquiries.md#日本語
 [previous]: https://github.com/veritaschain/vap-spec/blob/707902f69edaf27cd597c53a396696e77ce02ed9/disclosures/2026-12-16-vap-enquiries.md
+[timing]: ../experiments/ltep/ca01/first-party-results.md#authority-lookups
 [retry]: ../experiments/ltep/ca01/first-party-results.md#retry-evidence
 [tests]: ../experiments/ltep/ca01/retry-evidence.test.mjs
 [copies]: ../experiments/incident-retention-adapter/README.md#what-it-evaluates
