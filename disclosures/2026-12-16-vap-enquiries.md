@@ -1,22 +1,30 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**18 December 2026, 08:50 JST (17 December, 23:50 UTC)** · [日本語](#日本語)
+**18 December 2026, 20:05 JST (11:05 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **56 institutions** sent **63 replies**. These include acknowledgements, routing advice
+Staff at **65 institutions** sent **73 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [01:21 JST count][previous-am], VSO has received **nine staff replies** and sent
-**five follow-ups**. Eight institutions replied for the first time. One sent a further contact
-number for a tariff enquiry. No new institution entered the series.
+Since the [08:50 JST count][previous-0850], staff sent **ten replies** and VSO sent **nine follow-ups**.
+Nine institutions replied for the first time. One sent a further reply.
+One earlier enquiry ended in a delivery failure. No new institution entered the series.
 
-One team invited VSO to explain its work for educational purposes. VSO asked to begin by
-email and shared a payment example. No meeting was booked. The [18 December record][review]
-summarises the nine replies and shows how a reviewer can check a transfer after the
-provider’s response is lost.
+The [latest correspondence record][updates] covers those replies and two administrative
+notices. It also shows how a reviewer can distinguish a second start after a timeout
+from a second copy of a receipt for the first start.
 
 ## Earlier correspondence
+
+Between [01:21 JST][previous-am] and [08:50 JST][previous-0850], VSO received **nine staff replies** and sent
+**five follow-ups**. Eight institutions replied for the first time. One sent a further contact
+number for a tariff enquiry.
+
+One team invited VSO to explain its work for educational purposes. VSO asked to begin by
+email and shared a payment example. No meeting was booked. The [morning record][review]
+summarises the nine replies and shows how a reviewer can check a transfer after the
+provider’s response is lost.
 
 From [13:37 JST on 17 December][previous-replies] to [01:21 on 18 December][previous-am],
 staff sent 20 replies and VSO sent 20 follow-ups. Nineteen institutions replied for the
@@ -53,30 +61,30 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 
 | Opened (JST) | Enquiries | Emails sent | Institutions replying | Staff replies | First pending | Further pending |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 14 Dec | 117 | 147 | 21 | 27 | 94 | 5 |
-| 15 Dec | 71 | 76 | 3 | 3 | 64 | 1 |
-| 16 Dec | 295 | 304 | 9 | 9 | 280 | 6 |
-| 17 Dec | 543 | 577 | 23 | 24 | 516 | 6 |
-| **Total** | **1026** | **1104** | **56** | **63** | **954** | **18** |
+| 14 Dec | 117 | 149 | 23 | 29 | 92 | 6 |
+| 15 Dec | 71 | 76 | 3 | 3 | 63 | 1 |
+| 16 Dec | 295 | 305 | 10 | 10 | 279 | 6 |
+| 17 Dec | 543 | 583 | 29 | 31 | 510 | 7 |
+| **Total** | **1026** | **1113** | **65** | **73** | **944** | **20** |
 
-- **1,104 emails** comprise 1,026 initial messages, 27 resends or changes of address and 51 follow-ups.
-  One enquiry also used a web form.
-- **972 enquiries** await a reply. Of these, 954 await a first staff reply and 18 a further reply.
-  Of the 54 outside the waiting list, 38 had a staff reply, 14 had delivery or mailbox issues
+- **1,113 emails** comprise 1,026 initial messages, 27 resends or changes of address and 60 follow-ups.
+  VSO also used web forms for two of these enquiries.
+- **964 enquiries** await a reply. Of these, 944 await a first staff reply and 20 a further reply.
+  Of the 62 outside the waiting list, 45 had a staff reply, 15 had delivery or mailbox issues
   and two require a decision by VSO about a formal procedure.
-  Seven delay notices concerned five enquiries, four of which remain on the waiting list.
+  Seven delay notices concerned five enquiries, three of which remain on the waiting list.
   A sent message alone cannot establish delivery.
-- **148 enquiries** received at least one automated or standard administrative notice.
+- **150 enquiries** received at least one automated or standard administrative notice.
   VSO counts at most one notice per enquiry. Repeated routing messages, duplicate registration
   numbers, acknowledgements of follow-ups, calendar messages and surveys add nothing to this
   count. A standard forwarding message with no confirmed staff author counts as a notice.
 
-VSO separately tracks 88 other initial emails and seven follow-ups. Five institutions sent eight staff
+VSO separately tracks 88 other initial emails and eight follow-ups. Six institutions sent nine staff
 replies in that group. The table and totals above exclude that group.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
-The first row includes four follow-ups sent since 13:37 JST on 17 December. The 16 December row
-also includes four follow-ups since then. An earlier thank-you was already counted in the
+The first row includes six follow-ups sent since 13:37 JST on 17 December. The 16 December row
+also includes five follow-ups since then. An earlier thank-you was already counted in the
 [06:37 update][morning], following the [06:36 count][previous-count] on 17 December.
 
 ## Can three records cover only two attempts?
@@ -297,7 +305,8 @@ delivery was uncertain. At 23:46 JST, 45 awaited a first staff reply. Seven auto
 arrived in this group, including one registration notice and the response that accompanied the rejection.
 
 One of those 45 institutions has since confirmed receipt of the draft and said it was reviewing
-the question. VSO is waiting for a further reply. The other 44 await a first staff reply.
+the question. VSO is waiting for a further reply. A second institution explained that
+its certification work did not cover archive renewals. The other 43 await a first staff reply.
 
 A reviewer has a signed decision to release an AI model, an archive receipt for that decision
 and a later renewal. The renewal’s signature verifies. Can the reviewer use either time?
@@ -406,20 +415,26 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月18日 8時50分（日本時間）時点**
+**2026年12月18日 20時05分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**56機関の担当者から計63通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**65機関の担当者から計73通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[1時21分の集計][previous-am]以降、担当者からの返信は**9通**、VSOからの追加連絡は**5通**増えた。
-8機関からは初めて返信があり、残る1機関からは料金の問い合わせ先として別の電話番号を案内された。新たな照会先はない。
+[8時50分の集計][previous-0850]以降、10機関の担当者から**10通**の返信があり、VSOは**9通**の追加連絡を送った。
+このうち9機関からは初めて返信があった。以前に送った照会1件は配信失敗が確定した。新たな照会先はない。
+
+[今回の記録][updates-ja]に、担当者からの返信と事務連絡2件をまとめた。
+タイムアウト後に再度起動した場合と、最初の起動の受領記録が二重に届いた場合を見分ける方法も示した。
+
+### これまでのやり取り
+
+[1時21分][previous-am]から[8時50分][previous-0850]までに、担当者から**9通**の返信があり、VSOは**5通**の追加連絡を送った。
+8機関からは初めて返信があり、残る1機関からは料金の問い合わせ先として別の電話番号を案内された。
 
 1機関から職員の学習のためにVSOの取り組みを説明してほしいとの依頼があった。
 VSOはまずメールで意見交換できるか尋ね、模擬決済の例を伝えた。面談日程は未定。
-[12月18日の記録][review-ja]に、9件の回答と、事業者からの応答が届かない場合に送金結果を確かめる方法をまとめた。
-
-### これまでのやり取り
+[12月18日朝の記録][review-ja]に、9件の回答と、事業者からの応答が届かない場合に送金結果を確かめる方法をまとめた。
 
 [12月17日13時37分][previous-replies]から[18日1時21分][previous-am]までに、担当者から20通の返信があり、VSOは追加連絡を20通送った。
 この期間に19機関から初めて返信があった。1機関からはオンライン面談の調整に向けて担当部署が連絡するとの案内があった。
@@ -447,24 +462,24 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 
 | 照会開始日（日本時間） | 照会件数 | 送信通数 | 返信した機関数 | 担当者の返信通数 | 初回返信待ち | 続報待ち |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 12月14日 | 117 | 147 | 21 | 27 | 94 | 5 |
-| 12月15日 | 71 | 76 | 3 | 3 | 64 | 1 |
-| 12月16日 | 295 | 304 | 9 | 9 | 280 | 6 |
-| 12月17日 | 543 | 577 | 23 | 24 | 516 | 6 |
-| **合計** | **1026** | **1104** | **56** | **63** | **954** | **18** |
+| 12月14日 | 117 | 149 | 23 | 29 | 92 | 6 |
+| 12月15日 | 71 | 76 | 3 | 3 | 63 | 1 |
+| 12月16日 | 295 | 305 | 10 | 10 | 279 | 6 |
+| 12月17日 | 543 | 583 | 29 | 31 | 510 | 7 |
+| **合計** | **1026** | **1113** | **65** | **73** | **944** | **20** |
 
-- **送信1,104通**の内訳は、初回1,026通、再送や窓口変更27通、追加連絡51通。1件ではウェブフォームも利用した。
-- **回答待ち972件**のうち、954件は担当者からの初回返信を、18件は続報を待っている。
-  回答待ちに含めなかった54件のうち、38件は担当者から返信があり、14件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
-  遅延通知は5件の照会に計7通届き、このうち4件は引き続き回答待ち。送信記録だけでは相手に届いたかどうかはわからない。
-- **148件の照会**に自動通知や定型の事務連絡が届いた。照会ごとに1件まで数えた。
+- **送信1,113通**の内訳は、初回1,026通、再送や窓口変更27通、追加連絡60通。2件ではウェブフォームも利用した。
+- **回答待ち964件**のうち、944件は担当者からの初回返信を、20件は続報を待っている。
+  回答待ちに含めなかった62件のうち、45件は担当者から返信があり、15件は配信や窓口に問題があった。残る2件は正式な手続きに進むかをVSOが判断する。
+  遅延通知は5件の照会に計7通届き、このうち3件は引き続き回答待ち。送信記録だけでは相手に届いたかどうかはわからない。
+- **150件の照会**に自動通知や定型の事務連絡が届いた。照会ごとに1件まで数えた。
   転送の再通知、同じ受付番号の再通知、追加連絡への自動返信、予定の通知、アンケートは重ねて数えない。
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
 
-VSOは別に、初回のメール88通と追加連絡7通を追跡している。このグループでは5機関の担当者から計8通の返信があった。上の表と集計には含めていない。
+VSOは別に、初回のメール88通と追加連絡8通を追跡している。このグループでは6機関の担当者から計9通の返信があった。上の表と集計には含めていない。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
-17日13時37分以降に送った追加連絡のうち、14日分と16日分に各4通を加えた。
+17日13時37分以降に送った追加連絡のうち、14日分に6通、16日分に5通を加えた。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
@@ -648,7 +663,8 @@ VSOは、送信ごとの識別番号を受付記録と処理結果にひも付�
 もう1件は受信拒否と自動返信の両方が届いたため、到達を確認できず回答待ちから外した。
 23時46分時点で残る45件は初回返信待ちだった。全46件のうち7件で自動通知を確認した。文書登録と受信拒否に伴う通知が各1件含まれる。
 
-その後、45機関のうち1機関から、仕様案を受け取り照会内容を検討中との連絡があった。1件は続報待ちで、44件は初回返信を待っている。
+その後、45機関のうち1機関から、仕様案を受け取り照会内容を検討中との連絡があった。この1件は続報待ちとしている。
+別の1機関からは保管記録の更新が認証業務の範囲外との説明があった。残る43件は初回返信を待っている。
 
 AIモデルの公開を承認した署名付き文書、その文書を保管した際の受領証、後日の更新受領証がある。
 更新受領証の署名は有効だった。承認の記録と結び付けられるのは、どの時刻だろうか。
@@ -758,6 +774,9 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 承認、採用、実装、適合を示すものではない。個別の宛先や通信内容は非公開とした。
 
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
+[updates]: 2026-12-18-vap-enquiry-updates.md
+[updates-ja]: 2026-12-18-vap-enquiry-updates.md#日本語
+[previous-0850]: https://github.com/veritaschain/vap-spec/blob/707902f69edaf27cd597c53a396696e77ce02ed9/disclosures/2026-12-16-vap-enquiries.md
 [review]: 2026-12-18-vap-review-questions.md
 [review-ja]: 2026-12-18-vap-review-questions.md#日本語
 [previous-am]: https://github.com/veritaschain/vap-spec/blob/7772ffa347e4ee0587a38fde5040b496a9ed10f0/disclosures/2026-12-16-vap-enquiries.md
