@@ -1,6 +1,6 @@
 # Which build produced the quote?
 
-**19 December 2026, 06:00 JST** · [日本語](#日本語) · [Enquiry totals][totals]
+**19 December 2026, 07:00 JST** · [日本語](#日本語) · [Enquiry totals][totals]
 
 A public rating manual can help a reviewer check how an insurer calculated a premium.
 Which software build assigned the risk class for one particular quote?
@@ -45,6 +45,54 @@ VSO reran all 45 tests for its [retention adapter][retention]. All passed.
 In one test, moving the observation time past the deadline changed the deadline
 status without adding any evidence of deletion. The tests used synthetic data.
 
+## Which times can a reviewer report?
+
+An archive signs a receipt for an approval. Later it signs a renewal that
+includes the digest of the first signed receipt. If the renewal signature
+verifies, can a reviewer report both observation times for the approval?
+
+A team reviewed the example and explained why changing the first receipt’s
+signed time breaks the link to both observations. It had no public sample
+report of its own. It pointed to [ETSI TS 119 102-2][report] on validation
+reports and [ETSI EN 319 102-1][poe] on evidence that an object existed at
+a given time. VSO thanked the team and closed the enquiry. The team did
+not report running the tests.
+
+VSO reran its [nine receipt tests][receipts]. All passed. Two cases show why
+the report needs a separate result for the renewal’s link to the first receipt.
+
+| First receipt | First receipt signature | Renewal signature | Digest of first signed receipt matches renewal | Observation times supported for the approval |
+| --- | --- | --- | --- | --- |
+| Original | Valid | Valid | Yes | First observation and renewal |
+| Time advanced by one second without signing again | Invalid | Valid | No | Neither |
+
+The original approval is unchanged in both cases. In the second case, the
+renewal contains the digest of the original receipt. The reviewer has different
+bytes in hand. Neither observation establishes the exact time of signing.
+
+## Three other replies
+
+- **Outsourced model update.** An office acknowledged the example without
+  assessing VAP. VSO thanked the team and closed the enquiry. In a separate
+  [CA01 check][artifact], VSO flipped one bit in the synthetic file
+  representing the model. The change was made in memory.
+  All eight record signatures still verified. The file digest disagreed with
+  the manifest, deployment record and runtime record.
+- **Payment instruction.** A team described a process for assessing proposed
+  operations. VSO clarified that the [transfer][payment] was fictional and
+  asked only about public guidance on linking an approved amount and destination
+  to a transfer confirmation. That question remains open. VSO reran 20 tests.
+  In one, a lost response left the payment outcome unknown until a lookup
+  confirmed settlement. The simulation recorded one transfer.
+- **Retry after a timeout.** Staff forwarded the question to specialists.
+  VSO thanked the team and awaits a technical reply. VSO reran
+  [eight retry tests][retry]. The same final model file can follow either a second start
+  or a stored response. A reviewer needs a record linking each distinct
+  start to an attempt and evidence that the observation covered both attempts.
+
+All of these checks used synthetic data. All 20 payment tests and all eight
+retry tests passed. The replies contain no report of independent reproduction.
+
 ## What can a gap in observation hide?
 
 A research contact forwarded an earlier proposal to colleagues and plans to consult
@@ -65,13 +113,14 @@ further contact. This earlier enquiry falls outside both December counts.
 
 ## Count
 
-Since the [02:02 JST snapshot][previous], the [17 December group][totals] went from
-33 to 35 staff replies. The overall count rose from **81 to 83 replies**.
-The number of institutions that replied rose from 73 to 74. The insurance enquiry
-stayed closed. VSO sent one clarification about the deletion enquiry.
+Since the [02:02 JST snapshot][previous], staff at five institutions replied
+for the first time and one sent a second reply. The [total][totals] rose
+from **81 to 87 replies** and from 73 to 78 institutions replying. VSO sent
+five follow-ups. Two enquiries closed and three now await a further reply.
+The insurance enquiry was already closed.
 
-The totals are 1,026 institutions contacted, 1,121 emails sent and 956 enquiries
-awaiting a reply. Of these, 934 await a first reply and 22 a further reply.
+The totals are 1,026 institutions contacted, 1,125 emails sent and 954 enquiries
+awaiting a reply. Of these, 930 await a first reply and 24 a further reply.
 
 VSO prepared this summary with AI assistance. The correspondence remains private.
 These exchanges provide no evidence of validation, approval or adoption of VAP.
@@ -80,7 +129,7 @@ These exchanges provide no evidence of validation, approval or adoption of VAP.
 
 ## 日本語
 
-**2026年12月19日 6時00分（日本時間）時点** · [照会集計][totals-ja]
+**2026年12月19日 7時00分（日本時間）時点** · [照会集計][totals-ja]
 
 ### この見積もりに使ったソフトウェアはどの版か
 
@@ -122,6 +171,44 @@ VSOは公開技術仕様の策定に取り組んでいることを説明し、�
 VSOは[保存条件を調べるプログラム][retention]のテスト45件を模擬データで再実行し、全件が想定どおりの結果になった。
 うち1件では、観測時点を保存期限の後に移すと、期限の判定だけが変わり、削除を示す証拠は増えなかった。
 
+### どの時刻を報告できるか
+
+保管サービスが承認文書の受領証に署名する。後日、最初の署名付き受領証のハッシュ値を含む更新受領証にも署名する。
+更新時の署名が有効なら、二つの観測時刻をどちらも承認文書に結び付けて報告できるだろうか。
+
+事例を読んだ担当部署から、最初の受領証の時刻を書き換えると、どちらの時刻も裏付けられなくなる理由について説明があった。
+独自に公開している報告書の見本はないとのことで、検証報告書については[ETSI TS 119 102-2][report]、
+ある時点で対象が存在したことの証明については[ETSI EN 319 102-1][poe]の案内を受けた。
+VSOはお礼を伝え、この照会を終えた。先方が試験を実行したとの報告はない。
+
+VSOは[受領証のテスト9件][receipts]を再実行し、全件が想定どおりの結果になった。
+うち2件を比べると、更新受領証と最初の受領証の対応関係を個別に報告する理由が分かる。
+
+| 最初の受領証 | 初回受領証の署名 | 更新時の署名 | 最初の署名付き受領証のハッシュ値と更新受領証の記載 | 承認文書に結び付く観測時刻 |
+| --- | --- | --- | --- | --- |
+| 元のまま | 有効 | 有効 | 一致 | 初回と更新時 |
+| 時刻を1秒進め、再署名しない | 無効 | 有効 | 不一致 | どちらも裏付けられない |
+
+どちらの例でも承認文書は変わっていない。2例目では、更新受領証が元の受領証のハッシュ値を保持しているのに対し、
+手元にあるのは変更後の受領証だ。観測時刻から承認文書に署名した正確な時刻は分からない。
+
+### ほかの3件の返信
+
+- **委託先でのモデル更新**　技術評価を伴わない受領の連絡があり、VSOはお礼を伝えて照会を終えた。
+  別途、VSOが[CA01の照合][artifact]でモデルに見立てた模擬ファイルをメモリ上で1ビット変更すると、
+  記録の署名8件はすべて有効なまま、ファイルのハッシュ値がマニフェスト、配備記録、実行記録の3か所で一致しなくなった。
+- **送金指図**　事業計画の審査手続きについて案内があった。VSOは[架空の送金例][payment-ja]であることを説明し、
+  承認した金額と送金先を送金確認に結び付ける記録について、公表資料を探していると伝えた。この点は続報を待っている。
+  VSOが再実行したテスト20件のうち1件では、応答が失われて送金結果が不明になり、照会によって決済完了を確認できた。
+  模擬環境で記録された送金は1回だった。
+- **タイムアウト後の再試行**　専門部署へ転送したとの連絡があった。VSOはお礼を伝え、技術的な回答を待っている。
+  VSOが再実行した[再試行のテスト8件][retry]では、再度起動した場合も保存済みの応答を返した場合も、
+  最終的なモデルファイルは同じになり得る。区別するには、個々の起動と試行を結ぶ記録に加え、
+  両方の試行を漏れなく観測したかを確かめる必要がある。
+
+これらの試験ではすべて模擬データを使用した。送金の20件と再試行の8件もすべて想定どおりの結果になった。
+先方が独自に再現したとの報告はない。
+
 ### 観測に抜けがあると何を見落とすか
 
 別件で、以前に送った研究交流の提案を関係者に転送し、年明けに相談する予定だと連絡があった。
@@ -139,11 +226,11 @@ VSOは実行の証拠を調べるテスト9件を再実行し、全件が想定�
 
 ### 集計
 
-[2時02分時点][previous]から、[12月17日に照会したグループ][totals-ja]の担当者の返信は33通から35通に増えた。
-全体の返信は**81通から83通**に、返信した機関は73機関から74機関に増えた。
-保険に関する照会は完了のままとし、削除に関する照会ではVSOが補足説明を1通送った。
+[2時02分の集計][previous]以降、5機関から初回の返信、1機関から2通目の返信があった。
+[全体の返信][totals-ja]は**81通から87通**に、返信した機関は73機関から78機関に増えた。
+VSOは追加連絡を5通送った。2件は完了とし、3件は続報待ちに移した。保険の照会はすでに完了していた。
 
-照会先1,026機関、送信1,121通、回答待ち956件。内訳は初回返信待ち934件、続報待ち22件。
+照会先1,026機関、送信1,125通、回答待ち954件。内訳は初回返信待ち930件、続報待ち24件。
 
 VSOはAIの補助を受けてこの要約を作成した。個別の通信内容は非公開とした。
 今回のやり取りはVAPの検証、承認、採用を示すものではない。
@@ -153,6 +240,13 @@ VSOはAIの補助を受けてこの要約を作成した。個別の通信内容
 [previous]: https://github.com/veritaschain/vap-spec/blob/ddbf99263c1be7004574e247450794d55af79e1f/disclosures/2026-12-16-vap-enquiries.md
 [earlier]: 2026-12-18-vap-review-questions.md#what-the-correspondence-covered
 [earlier-ja]: 2026-12-18-vap-review-questions.md#照会への回答とvsoの対応
+[report]: https://www.etsi.org/deliver/etsi_ts/119100_119199/11910202/01.04.01_60/ts_11910202v010401p.pdf#page=13
+[poe]: https://www.etsi.org/deliver/etsi_en/319100_319199/31910201/01.03.01_60/en_31910201v010301p.pdf
+[receipts]: ../experiments/ltep/ca01/first-party-results.md#receipt-controls
+[artifact]: ../experiments/ltep/ca01/README.md#reproduce-the-byte-checks
+[payment]: ../experiments/payment-authorization-pilot/README.md#read-the-two-results-separately
+[payment-ja]: ../experiments/payment-authorization-pilot/README-ja.md#決済結果と承認判定を分けて読む
+[retry]: ../experiments/ltep/ca01/first-party-results.md#retry-evidence
 [retention]: ../experiments/incident-retention-adapter/README.md#what-it-evaluates
 [observation]: ../experiments/ltep/ca01/first-party-results.md#execution-evidence
 [test]: ../experiments/ltep/ca01/first-party-results.md#approval-scope
