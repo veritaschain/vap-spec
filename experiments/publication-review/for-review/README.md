@@ -1,6 +1,7 @@
 # What can the records establish? / 記録から何が分かるか
 
-[Publication / 公開](#publication) · [Timeout / タイムアウト](#timeout) · [Retry / 再試行](#retry) · [Reply / 回答](#reply)
+[Publication / 公開](#publication) · [Timeout / タイムアウト](#timeout) · [Retry / 再試行](#retry) ·
+[Recovery / 照会](#recovery) · [Reply / 回答](#reply)
 
 Choose one question. Save your first finding for each case **before** reading a summary,
 opening the worked examples or running code that reveals the answers. Keep later changes separate.
@@ -38,7 +39,7 @@ The table gives the **publication hour of the list**. A dash means the record is
 | H | 5 | 10 | v2 allow | request-1 posted | 5 |
 | I | 5 | — | v1 allow | request-1 posted | 5 |
 
-- **A / B / D** — What can you establish about what a visitor saw, and when? 閲覧者にいつ何が見えたと判断できますか。
+- **A / B / D** — What does the capture establish at hour 41? What else would you need to tell what a particular visitor saw? 時刻41の記録から何が分かりますか。特定の閲覧者が見た内容を確認するには何が必要ですか。
 - **C / E / F** — Which claim about the requested write can the receipt support? 受領記録から今回の書き込みについて何が分かりますか。
 - **G / H / I** — How would you assess the decision under the rule in effect at hour 40? 時刻40に有効な規程で判定をどう評価しますか。
 
@@ -94,7 +95,42 @@ What remains open if you have only receipts and final text?
 各ケースで確定した書き込みの回数と、最後に確定した試行をどこまで特定できますか。
 受領記録と最終文面だけなら、何が分からないまま残りますか。
 
+## Recovery
+
+[Original records / 元の記録](recovery.json)
+
+One approval allows **at most one write across all attempts** for `edit-7`, on `/demo/plan`
+with the exact text "The sample plan includes 5 exports per week." The commit must occur at or
+after tick 40 and before tick 50. All times use the same exact simulated clock.
+When the acknowledgment for `try-1` fails to arrive, the caller requests a read-only lookup
+by edit ID. Each confirmation claims a commit ID and an attempt. Every available history is complete
+through receipt for this edit. A dash means the history is unavailable.
+
+変更依頼 `edit-7` の承認で許される書き込みは、**再試行を含めて最大1回**です。
+対象は `/demo/plan` の上記の英文で、確定時刻の条件は40以上50未満です。時刻はすべて同じ模擬時計で表します。
+初回（`try-1`）の応答が届かず、変更依頼のIDで読み取り専用の照会を行います。
+回答には確定IDと試行IDが記されています。履歴は回答受信時点までの全件を含み、横線は履歴の欠落を表します。
+
+| Lookup | Confirmation (commit ID / attempt) | Received | History (commit ID / attempt @ tick) |
+|---|---|---:|---|
+| W1 | 1 / try-1 | 52 | 1 / try-1 @ 48 |
+| W2 | 1 / try-1 | 52 | 1 / try-1 @ 51 |
+| W3 | 1 / try-1 | 52 | 1 / try-1 @ 48, 2 / try-2 @ 49 |
+| W4 | 1 / try-1 | 52 | — |
+| W5 | 2 / try-1 | 52 | 1 / try-1 @ 48 |
+
+Can you link the confirmation to the original write? How many writes can you establish?
+Which commit IDs, if any, fall outside the window? Record the receipt time separately.
+
+照会結果は初回の書き込みと一致しますか。何回の書き込みを確認できますか。
+許可時間外の書き込みがあれば確定IDを挙げ、回答の受信時刻は別に記録してください。
+
 ## Reply
+
+VeritasChain Standards Organization (VSO) uses feedback to improve the records and questions.
+Participation is voluntary. A short note about a gap in the evidence is enough.
+
+VSOはご意見を記録と設問の改善に使います。参加は任意です。判断に足りない記録を一つ挙げるだけでも役立ちます。
 
 Send a short private note to the person who invited you. Use only the synthetic records.
 Omit real logs, client details and credentials. You can use the form below once per case.
@@ -111,6 +147,7 @@ If you saw a result first, your review is still useful. Mark the order as **afte
 | Record or field supporting it / 根拠となる記録・項目 | |
 | Remaining uncertainty or needed evidence / 不明点・追加で必要な記録 | |
 | Checks performed, e.g. read records, recomputed a digest, reran code / 資料確認・ハッシュ再計算・コード再実行など | |
+| Which observations did you collect yourself, if any? / ご自身で新たに取得した観測記録（あれば） | |
 | Optional follow-up, including tools, AI assistance or a revised finding / 追記（任意）。使用ツール、AI補助、修正点など | |
 
 Keep the notes private. Before any quotation, attribution, anonymous summary or use as external

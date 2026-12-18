@@ -5,7 +5,7 @@ import subprocess
 import sys
 import unittest
 
-from review import EDIT, ORIGINAL, digest
+from review import EDIT, ORIGINAL, PAGE, digest
 from retry_review import FIRST, REQUEST, RETRY
 
 
@@ -73,6 +73,26 @@ class ReviewPacketTests(unittest.TestCase):
             history = record["history"]
             rows.append([trial, ", ".join(record["receipts"]), "—" if history is None else ", ".join(history)])
         self.assertEqual(self.table("Run"), rows)
+
+    def test_recovery_records(self):
+        data = self.export("recovery_review.py", "recovery.json")
+        self.assertEqual((data["request"], data["original_attempt"]), (REQUEST, FIRST))
+        self.assertEqual((data["page"], data["text"]), (PAGE, EDIT))
+        self.assertEqual(data["write_window"], {"start_inclusive": 40, "end_exclusive": 50})
+
+        def label(ref):
+            self.assertEqual((ref["request"], ref["page"], ref["text_hash"]), (REQUEST, PAGE, digest(EDIT)))
+            return f'{ref["commit_id"]} / {ref["attempt"]}'
+
+        rows = []
+        for trial, record in data["trials"].items():
+            self.assertEqual(set(record), {"confirmation", "received_at", "history"})
+            history = record["history"]
+            commits = "—" if history is None else ", ".join(
+                f'{label(row["ref"])} @ {row["committed_at"]}' for row in history
+            )
+            rows.append([trial, label(record["confirmation"]), str(record["received_at"]), commits])
+        self.assertEqual(self.table("Lookup"), rows)
 
 
 if __name__ == "__main__":

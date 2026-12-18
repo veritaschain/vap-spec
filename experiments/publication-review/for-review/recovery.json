@@ -1,0 +1,123 @@
+{
+  "request": "edit-7",
+  "original_attempt": "try-1",
+  "page": "/demo/plan",
+  "text": "The sample plan includes 5 exports per week.",
+  "clock": "Exact simulated ticks. History is complete through receipt or null.",
+  "rule": "At most one write per request. The window governs the commit tick.",
+  "write_window": {
+    "start_inclusive": 40,
+    "end_exclusive": 50
+  },
+  "trials": {
+    "W1": {
+      "confirmation": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "received_at": 52,
+      "history": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "committed_at": 48
+        }
+      ]
+    },
+    "W2": {
+      "confirmation": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "received_at": 52,
+      "history": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "committed_at": 51
+        }
+      ]
+    },
+    "W3": {
+      "confirmation": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "received_at": 52,
+      "history": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "committed_at": 48
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "committed_at": 49
+        }
+      ]
+    },
+    "W4": {
+      "confirmation": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "received_at": 52,
+      "history": null
+    },
+    "W5": {
+      "confirmation": {
+        "commit_id": 2,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "received_at": 52,
+      "history": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "committed_at": 48
+        }
+      ]
+    }
+  }
+}
