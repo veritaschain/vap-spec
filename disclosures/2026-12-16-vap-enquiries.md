@@ -1,23 +1,28 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**19 December 2026, 02:02 JST (18 December, 17:02 UTC)** · [日本語](#日本語)
+**19 December 2026, 05:00 JST (18 December, 20:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **73 institutions** sent **81 replies**. These include acknowledgements, routing advice
+Staff at **73 institutions** sent **82 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
-Since the [08:50 JST count on 18 December][previous-0850], staff sent **eighteen replies**
+Since the [02:02 JST count][previous-0202], one institution sent a [second reply][quote].
+It explained who keeps the link between an individual insurance quote and the software
+build used to produce it. VSO had already thanked the team. The enquiry remained closed.
+Only the staff reply count changed.
+
+## Earlier correspondence
+
+From the [08:50 JST count on 18 December][previous-0850] to 02:02 JST on 19 December, staff sent **eighteen replies**
 and VSO sent **sixteen follow-ups**. Seventeen institutions replied for the first time. One sent a further reply.
 One earlier enquiry ended in a delivery failure. No new institution entered the series.
 
-The [latest correspondence record][updates] covers those replies and three administrative
+The [18–19 December record][updates] covers those replies and three administrative
 notices. It also shows how a reviewer can distinguish a second start after a timeout
 from a second copy of a receipt for the first start.
 A [separate wording review][wording] covers missing evidence and unperformed checks.
 It changes neither the main totals nor the separate group of 88 initial emails.
-
-## Earlier correspondence
 
 On 18 December, between [01:21 JST][previous-am] and [08:50 JST][previous-0850], VSO received **nine staff replies** and sent
 **five follow-ups**. Eight institutions replied for the first time. One sent a further contact
@@ -66,8 +71,8 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 150 | 24 | 30 | 91 | 6 |
 | 15 Dec | 71 | 76 | 3 | 3 | 63 | 1 |
 | 16 Dec | 295 | 310 | 15 | 15 | 274 | 7 |
-| 17 Dec | 543 | 584 | 31 | 33 | 507 | 7 |
-| **Total** | **1026** | **1120** | **73** | **81** | **935** | **21** |
+| 17 Dec | 543 | 584 | 31 | 34 | 507 | 7 |
+| **Total** | **1026** | **1120** | **73** | **82** | **935** | **21** |
 
 - **1,120 emails** comprise 1,026 initial messages, 27 resends or changes of address and 67 follow-ups.
   VSO also used web forms for two of these enquiries.
@@ -147,7 +152,8 @@ mailbox receiving forwarded mail was full. The notice matched the original
 message but failed sender authentication. Delivery remains uncertain, so VSO set that
 enquiry aside. At 12:06 JST, 50 enquiries awaited a first staff reply and none had received one.
 
-Since then, three institutions in this group have replied. VSO sent two follow-ups,
+Since then, three institutions in this group have sent four staff replies, including
+[one clarification about the insurer’s records][quote]. VSO sent two follow-ups,
 bringing the group to 54 emails sent. VSO still awaits a first reply to 47 enquiries.
 
 Two automated notices also arrived for earlier enquiries. One reported an internal
@@ -422,20 +428,24 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月19日 2時02分（日本時間）時点**
+**2026年12月19日 5時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**73機関の担当者から計81通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**73機関の担当者から計82通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
-[12月18日8時50分の集計][previous-0850]以降、18機関の担当者から**18通**の返信があり、VSOは**16通**の追加連絡を送った。
-このうち17機関からは初めて返信があった。以前に送った照会1件は配信失敗が確定した。新たな照会先はない。
-
-[今回の記録][updates-ja]に、担当者からの返信と事務連絡3件をまとめた。
-タイムアウト後に再度起動した場合と、最初の起動の受領記録が二重に届いた場合を見分ける方法も示した。
-[別件の文面レビュー][wording-ja]では、証拠の不足と確認の未実施を区別した。上記の集計にも初回送信88通の別集計にも含めていない。
+[2時02分の集計][previous-0202]以降、1機関から[2通目の返信][quote-ja]があった。
+個別の保険料の見積もりと、算出に使ったソフトウェアの版を結ぶ記録の保管先について説明があった。
+VSOはすでにお礼を伝えており、照会は完了のままとした。増えたのは担当者の返信通数だけである。
 
 ### これまでのやり取り
+
+[12月18日8時50分の集計][previous-0850]から19日2時02分までに、18機関の担当者から**18通**の返信があり、VSOは**16通**の追加連絡を送った。
+このうち17機関からは初めて返信があった。以前に送った照会1件は配信失敗が確定した。新たな照会先はない。
+
+[12月18〜19日の記録][updates-ja]に、担当者からの返信と事務連絡3件をまとめた。
+タイムアウト後に再度起動した場合と、最初の起動の受領記録が二重に届いた場合を見分ける方法も示した。
+[別件の文面レビュー][wording-ja]では、証拠の不足と確認の未実施を区別した。上記の集計にも初回送信88通の別集計にも含めていない。
 
 12月18日[1時21分][previous-am]から[8時50分][previous-0850]までに、担当者から**9通**の返信があり、VSOは**5通**の追加連絡を送った。
 8機関からは初めて返信があり、残る1機関からは料金の問い合わせ先として別の電話番号を案内された。
@@ -473,8 +483,8 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | 12月14日 | 117 | 150 | 24 | 30 | 91 | 6 |
 | 12月15日 | 71 | 76 | 3 | 3 | 63 | 1 |
 | 12月16日 | 295 | 310 | 15 | 15 | 274 | 7 |
-| 12月17日 | 543 | 584 | 31 | 33 | 507 | 7 |
-| **合計** | **1026** | **1120** | **73** | **81** | **935** | **21** |
+| 12月17日 | 543 | 584 | 31 | 34 | 507 | 7 |
+| **合計** | **1026** | **1120** | **73** | **82** | **935** | **21** |
 
 - **送信1,120通**の内訳は、初回1,026通、再送や窓口変更27通、追加連絡67通。2件ではウェブフォームも利用した。
 - **回答待ち956件**のうち、935件は担当者からの初回返信を、21件は続報を待っている。
@@ -538,7 +548,8 @@ VSOの[模擬送金][payment-pilot]では、事業者側で既にテスト用の
 別の機関への照会では、転送先の容量超過を知らせる通知が届いた。送信原本と対応するものの、通知の送信元認証に失敗した。
 窓口まで届いたか確認できないため、この1件を回答待ちから外した。この時点では50件が初回返信待ちで、担当者からの返信はなかった。
 
-その後、3機関の担当者から返信があった。VSOは追加で2通送り、このグループの送信は計54通となった。残る47件は初回返信を待っている。
+その後、3機関の担当者から、[保険会社の記録についての続報][quote-ja]を含む計4通の返信があった。
+VSOは追加で2通送り、このグループの送信は計54通となった。残る47件は初回返信を待っている。
 
 以前の照会にも、担当部署への転送と文書の受領を知らせる自動通知が各1件届いた。
 
@@ -785,6 +796,9 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 承認、採用、実装、適合を示すものではない。個別の宛先や通信内容は非公開とした。
 
 [draft]: ../spec/v1.2/VAP_Framework_Specification.md
+[previous-0202]: https://github.com/veritaschain/vap-spec/blob/ddbf99263c1be7004574e247450794d55af79e1f/disclosures/2026-12-16-vap-enquiries.md
+[quote]: 2026-12-19-vap-enquiry-follow-ups.md
+[quote-ja]: 2026-12-19-vap-enquiry-follow-ups.md#日本語
 [wording]: 2026-12-18-vap-enquiry-updates.md#was-the-check-run
 [wording-ja]: 2026-12-18-vap-enquiry-updates.md#確認を実施したか
 [updates]: 2026-12-18-vap-enquiry-updates.md
