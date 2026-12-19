@@ -286,8 +286,9 @@ reuse those records to test separate deadlines for the write, the reply and down
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,127 emails sent and 88 staff replies from 79 of 1,026 institutions as of 10:47 JST on 19 December.
-  The [latest update](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes) counts one resend. Two letters await submission
-  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#日本語)).
+  The mail service [reported a delay on a resend](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes)
+  after the cutoff. Delivery remains unconfirmed. Two letters await submission
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
   The [separate group of 88 initial emails](./disclosures/2026-12-18-vap-enquiry-updates.md#separate-group)
   is excluded from these figures ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
 - [Which receipt checks have the inputs they need?](./disclosures/2026-12-19-vap-receipt-inputs.md)
@@ -295,9 +296,12 @@ reuse those records to test separate deadlines for the write, the reply and down
   The other has an earlier root they verified
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
-  records a separate request for feedback. A worked example shows why a time
-  range that spans a policy change can leave the applicable version unknown
+  summarises one technical reply and VSO’s proposal to preserve the original
+  result when a policy changes
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).
+  A [separate preservation enquiry](./disclosures/2026-12-19-vap-policy-history.md#separate-preservation-enquiry)
+  awaits a reply
+  ([日本語](./disclosures/2026-12-19-vap-policy-history.md#長期保全に関する別の照会)).
 - [Which copies does a deletion record cover?](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#which-copies-does-a-deletion-record-cover)
   compares four scopes against the same record for active files
   ([日本語](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#削除記録はどの複製を対象にするか)).

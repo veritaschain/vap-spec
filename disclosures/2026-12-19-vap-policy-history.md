@@ -3,8 +3,8 @@
 **19 December 2026** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO) sent one request for technical
-feedback on the Verifiable AI Provenance Framework (VAP). Two questions
-remain open.
+feedback on the Verifiable AI Provenance Framework (VAP). VSO asked two
+questions.
 
 1. How should a verifier use a record of an AI decision at runtime? Should
    the verifier assess the record as evidence, use it to support another
@@ -12,9 +12,39 @@ remain open.
 2. When the rules change, what should accompany the original result so a
    reviewer can tell which policy the verifier applied?
 
-VSO awaits feedback on those questions before deciding how to describe the
-record in a profile. VSO has no confirmation of receipt or review.
-This request falls outside both [December enquiry counts][counts].
+## What the reply added
+
+One technical reply suggested treating a runtime observation as evidence
+when the way it was collected and protected ties it to the system that
+produced it. The respondent proposed linking each result to the policy
+identifier and version, its digest and the time of the check, with the
+policy itself kept in a separate archive.
+
+VSO replied that an auditor should be able to distinguish the observation,
+the verifier’s result and any later statement about them. For example, a
+log can record that it received a result. A reviewer should still be able
+to identify who made the original assessment.
+
+VSO also proposed recording which policy the verifier used to assess the
+evidence and which policy the relying party used to act on the result.
+Under this proposal, each check would identify the digest algorithm.
+The archive would retain the exact policy bytes and the inputs needed to
+repeat the check. A new check under a revised policy gets its own result.
+If the original policy or required inputs are missing, a reviewer can report
+the earlier result but cannot claim to have reproduced it.
+
+VSO invited further feedback. This exchange records one person’s view and
+a proposal from VSO. It establishes no consensus or adoption.
+
+## Separate preservation enquiry
+
+VSO asked whether it could submit a short comparison of
+[Long-Term Evidence Preservation (LTEP)][ltep] with existing evidence record
+and preservation service models, and which channel to use. The comparison
+would identify overlaps and gaps. LTEP remains a research proposal. VSO has
+sent the enquiry only and awaits a reply.
+
+These exchanges fall outside both [December enquiry counts][counts].
 
 ## A check performed by day 101
 
@@ -59,8 +89,30 @@ Verifiable AI Provenance Framework（VAP）について技術的な意見を求�
 2. 判定基準が変わった後でも、検証者が当時どの版を使ったかを確認できるようにするには、
    判定結果とともに何を残すとよいか。
 
-VSOはこの記録をプロファイルでどう扱うか検討するため、意見を待っている。
-確認できたのは送信までで、先方の受領やレビューは未確認。この1通は[12月の二つの照会集計][counts-ja]には含めていない。
+### 技術的な回答とVSOの返信
+
+技術的な回答が1通あった。実行時の観測記録は、収集・保護の方法からどのシステムが生成したかを
+確認できる場合に、証拠として扱うという意見だった。判定結果には基準の識別子と版、ダイジェスト、
+判定時刻を結び付け、基準の原文は別に保管する案も示された。
+
+VSOは、監査時に観測記録、検証者の判定結果、後から加わる説明を区別できるようにしたいと返信した。
+例えば、ログに判定結果の受領を記録すると、登録に関する事実が一つ加わる。その際も、元の判定を
+誰が行ったかをたどれるようにする。
+
+また、検証者が証拠を評価した基準と、結果を利用する側が行動を決めた基準を分けて記録するよう提案した。
+判定ごとにダイジェストの計算方法を記録し、当時の基準をバイト単位で保存して、再現に必要な入力も残す。
+改訂後の基準で再評価するときは、結果を別に残す。当時の基準や必要な入力が欠けている場合、過去の判定結果を
+報告することはできても、その判定を再現したとは言えない。
+
+VSOは引き続き意見を求めている。ここに記載したのは個人の見解とVSOの提案であり、合意や採用は確認していない。
+
+### 長期保全に関する別の照会
+
+VSOは、[長期証拠保全（LTEP）][ltep]と既存の証拠記録・保全サービスのモデルを比べ、
+重複する点や不足する点をまとめた短い資料をレビューに提出できるか、どの窓口を使えばよいかを尋ねた。
+LTEPは研究段階の提案である。今回は照会だけを送り、回答を待っている。
+
+いずれのやり取りも[12月の二つの照会集計][counts-ja]の対象外である。
 
 ### 101日目までに判定したと分かる場合
 
@@ -86,6 +138,7 @@ VSOがAIの補助を受けて実施した比較であり、外部レビューや
 
 [counts]: 2026-12-16-vap-enquiries.md#how-to-read-the-figures
 [counts-ja]: 2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計
+[ltep]: ../proposals/ltep/README.md
 [model]: ../experiments/ltep/historical-policy.md#1-distinguish-the-historical-questions
 [checker]: ../experiments/ltep/historical_policy.py
 [expected]: ../experiments/ltep/historical_expected.json
