@@ -1,7 +1,7 @@
 # What can the records establish? / 記録から何が分かるか
 
 [Publication / 公開](#publication) · [Timeout / タイムアウト](#timeout) · [Retry / 再試行](#retry) ·
-[Recovery / 照会](#recovery) · [Reply / 回答](#reply)
+[Recovery / 照会](#recovery) · [Deadlines / 期限](#deadlines) · [Reply / 回答](#reply)
 
 Choose one question. Save your first finding for each case **before** reading a summary,
 opening the worked examples or running code that reveals the answers. Keep later changes separate.
@@ -124,6 +124,46 @@ Which commit IDs, if any, fall outside the window? Record the receipt time separ
 
 照会結果は初回の書き込みと一致しますか。何回の書き込みを確認できますか。
 許可時間外の書き込みがあれば確定IDを挙げ、回答の受信時刻は別に記録してください。
+
+## Deadlines
+
+[Lookup records / 照会記録](recovery.json) · [Additional records / 追加記録](deadlines.json)
+
+Use the [Recovery table](#recovery) above. Each row below starts a new trial with the indicated
+W records. Apply two extra deadlines **only in this exercise**. For the original attempt
+(`try-1`), the write must commit at or after 40 and before 50, its confirmation must arrive
+before 52, and the downstream system must finalize the revision before 53.
+We call that separate finalization event “settlement.” No funds move.
+
+Look up the original commit in the destination history. Match each statement to it separately
+by commit ID, edit ID, attempt, page and text digest. Settlement can precede or follow receipt
+but cannot precede the write. A dash means no statement was supplied. The history still covers
+only the interval through receipt. The single-use rule still applies across all attempts.
+
+上の[照会の表](#recovery)を使います。各行は指定のWの記録から始まる別々の試行です。
+**この設問に限り**二つの期限を追加します。初回の試行 `try-1` について、書き込みの確定は40以上50未満、
+照会回答の受信は52未満、後続システムでの処理完了は53未満とします。
+ここでの settlement は後続処理の完了を指し、資金移動はありません。
+
+履歴から初回の確定を特定し、照会回答と完了記録をそれぞれ確定ID、依頼ID、試行ID、ページ、文面のハッシュで照合します。
+処理完了は回答受信の前後どちらでも構いませんが、書き込みの確定より前には起きません。横線は完了記録の欠落です。
+履歴の対象は受信時点までで、再試行を含め書き込みは最大1回という条件も引き継ぎます。
+
+| Deadline case | Lookup | Settlement (commit ID / attempt @ tick) |
+|---|---|---|
+| S1 | W1 | 1 / try-1 @ 49 |
+| S2 | W1 | 1 / try-1 @ 53 |
+| S3 | W1 | — |
+| S4 | W2 | 1 / try-1 @ 52 |
+| S5 | W3 | 2 / try-2 @ 50 |
+| S6 | W4 | 1 / try-1 @ 49 |
+| S7 | W5 | 1 / try-1 @ 49 |
+
+Which deadlines can you assess for the original write? Record the evidence for each conclusion
+and count the writes separately. What could you still establish if you lost the settlement record?
+
+初回の書き込みについて、どの期限を判定できますか。根拠をそれぞれ示し、書き込み回数も別に記録してください。
+後続処理の完了記録を失った場合、どこまで確認できますか。
 
 ## Reply
 

@@ -38,7 +38,7 @@ def rule_at(hour: int) -> Rule:
 class Check:
     """The result against one version of the list of suspended offers."""
     version: str
-    published_at: int
+    published_at: int | float | None
     match: bool
 
 
@@ -85,10 +85,14 @@ def replay(trial: Trial, rule: Rule) -> str:
     if digest(trial.requested) != trial.approved_hash:
         return "hold"
     check = trial.check
-    if (check is None or not check.version.strip() or type(check.match) is not bool
-            or not 0 <= check.published_at <= DECIDED_AT):
+    if (check is None or not isinstance(check.version, str) or not check.version.strip()
+            or type(check.match) is not bool):
         return "unknown"
-    if check.match or DECIDED_AT - check.published_at > rule.max_age:
+    # JSON booleans must not become hours 0 and 1. An absent time leaves age unknown.
+    issued = check.published_at
+    if type(issued) not in (int, float) or not 0 <= issued <= DECIDED_AT:
+        return "unknown"
+    if check.match or DECIDED_AT - issued > rule.max_age:
         return "hold"
     return "allow"
 

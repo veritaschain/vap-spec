@@ -3,7 +3,7 @@
 [日本語](#日本語) · [Run the exercise](review.py) · [Check the results](test_review.py)
 
 **Reviewing independently?** [Open the records and blank response form](for-review/README.md) before
-reading the worked examples. All four exercises are available without Python.
+reading the worked examples. All five exercises are available without Python.
 
 独立検証に参加される方は、解説を読む前に[合成記録と回答欄](for-review/README.md)をご覧ください。Pythonは不要です。
 
@@ -52,6 +52,13 @@ Establishing what another visitor saw requires evidence from that visitor's time
 G and H use the same list, published at hour 10. Keep the decision time fixed at hour 40
 when comparing the two limits. Replaying G under version 2 answers a hypothetical question.
 It leaves the historical hold intact. In I, the missing record leaves open whether anyone ran the check.
+
+To reproduce the ambiguity in I, start with C and keep the recorded decision, receipt and capture
+fixed. Substitute G's stale check. The replay changes from **allow** to **hold**. Remove the check
+from either export and both become exactly I. A missing or unusable issue time also leaves freshness
+unknown. The other three observations remain available. A gate that requires proof of freshness
+before posting should hold if it lacks that proof at decision time. A reviewer who sees a gap later
+cannot determine from the gap alone what the gate had at the time.
 
 ## Review exercise
 
@@ -190,6 +197,42 @@ in memory to test the reviewer's conclusions. Only W1 describes the database run
 VSO simulated the clock and loss of the acknowledgment with AI assistance. The exercise tests
 neither a live network nor compliance. Independent external reproduction remains unconfirmed.
 
+## Did each event meet its deadline?
+
+Start with the [seven comparisons](for-review/README.md#deadlines).
+They reuse W1–W5 unchanged. The original rule covers the write at ticks 40 through 49.
+For this exercise only, a confirmation must arrive before 52 and a separate downstream
+finalization (settlement) must occur before 53. All three times use the same simulated clock.
+The system can finalize the revision while the confirmation is still in transit.
+
+| Comparison | Writes through receipt | Original commit | Confirmation | Settlement |
+| --- | ---: | --- | --- | --- |
+| S1 | 1 | Met | Late | Met |
+| S2 | 1 | Met | Late | Late |
+| S3 | 1 | Met | Late | Unknown |
+| S4 | 1 | Outside | Late | Met |
+| S5 | 2 | Met | Late | Unlinked |
+| S6 | Unknown | Unknown | Unknown | Unknown |
+| S7 | 1 | Met | Unlinked | Met |
+
+S1–S3 have the same write at 48 and the same reply at 52. Only the settlement record changes.
+S4 shows that finalizing by the deadline can coexist with a late write. In S5 the second write
+exceeds the single-use limit and the settlement record belongs to that retry.
+
+Each timing column concerns `try-1`. In S6 we can read 52 on the reply, but the missing history
+prevents us from tying either statement to an actual write. In S7 the reply names a different
+commit. We can still link the settlement directly to the history. A time before the linked
+write is a conflict. The [script](deadline_review.py) reports no combined pass or fail.
+
+```sh
+python3 experiments/publication-review/deadline_review.py --evidence
+python3 experiments/publication-review/deadline_review.py
+python3 -W error -m unittest discover -s experiments/publication-review -v
+```
+
+These are VSO's AI-assisted synthetic comparisons. We generated the extra statements locally.
+No downstream service ran and no funds moved. Independent external verification remains unconfirmed.
+
 ## Recording a review
 
 Preserve the first written finding for each case. A finding first recorded after seeing
@@ -215,6 +258,10 @@ separately. Keep replies private under the [worksheet instructions](for-review/R
 - **G・H・I** は判断当時の条件を検討します。GとHの掲載停止対象リストは作成から30時間が経過し、該当は0件です。
   当時の上限は24時間でした。Hが使った48時間の上限は後日有効になります。Iでは照合記録が欠けており、
   照合を実施したかどうかも分かりません。
+
+Cの決定・受領記録・画面を固定し、照合記録だけをGの古いものに置き換えると、再判定は許可から保留に変わります。
+どちらからも照合記録を除くとIと一致します。発行時刻だけが欠けても鮮度は不明です。
+判断時に鮮度を確認できなければ保留すべき条件でも、後日受け取った資料の欠落だけでは当時の状況を確定できません。
 
 VSOが作成した署名なしの合成例です。実サイトへの公開や適合性評価は行っていません。
 外部による独立再現は未確認です。CA01の検証件数には含めていません。
@@ -262,6 +309,20 @@ VSOがAIを活用して行った試験で、外部による独立再現は未確
 [試験](#did-the-write-miss-its-deadline)のうち、W1はSQLiteに1件書き込み、読み取り専用で照会した結果です。
 履歴と照会結果は同一のデータベースに由来します。W2からW5は出力後の記録を変えた合成例です。
 時刻と応答の欠落は模擬しています。VSOがAIを活用して行った試験で、外部による独立再現は未確認です。
+
+### どの期限を確認できるか
+
+[追加の7例](for-review/README.md#deadlines)ではW1からW5の記録をそのまま使います。
+書き込みの確定は40以上50未満とし、この設問だけ照会回答の受信は52未満、後続処理の完了は53未満とします。
+いずれも同じ模擬時計で、初回の書き込みについて個別に評価します。
+
+- **S1・S2・S3** は確定が48、受信が52で同一です。後続処理は順に期限内、期限後、不明です。
+- **S4** では確定が遅れても後続処理は期限内です。**S5** では書き込みが2回あり、完了記録は再試行分です。
+- **S6** では回答の受信時刻は読めますが、履歴がなく初回の確定と結び付けられません。
+  **S7** では回答の確定IDが違っても、履歴と後続処理の完了記録は直接照合できます。
+
+[結果と実行手順](#did-each-event-meet-its-deadline)を参照してください。
+VSOがAIを活用して作成した合成記録です。外部サービスの実行や資金移動はなく、外部による独立検証は未確認です。
 
 ### レビューの記録
 

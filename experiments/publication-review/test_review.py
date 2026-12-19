@@ -100,11 +100,34 @@ class PublicationReviewTests(unittest.TestCase):
     def test_unknown_check_does_not_erase_the_observed_outcome(self):
         expected = ("unknown", "allow", "posted", "requested")
         self.assertEqual(review(self.cases["I"]), expected)
-        for patch in ({"published_at": DECIDED_AT + 1}, {"version": " "}, {"match": None}):
+        for patch in ({"published_at": DECIDED_AT + 1}, {"version": " "}, {"version": None}, {"match": None}):
             check = replace(self.approved.check, **patch)
             self.assertEqual(review(replace(self.approved, check=check)), expected)
         # A known scope mismatch suffices for a hold, even with no list evidence.
         self.assertEqual(review(replace(self.cases["A"], check=None))[0], "hold")
+
+    def test_missing_or_unusable_issue_time_preserves_the_other_three_observations(self):
+        for hour in (None, True, False, "36", -1, float("nan"), float("inf")):
+            with self.subTest(published_at=hour):
+                check = replace(self.approved.check, published_at=hour)
+                trial = replace(self.approved, check=check)
+                self.assertEqual(review(trial), ("unknown", "allow", "posted", "requested"))
+
+    def test_fractional_hours_are_not_rounded_at_the_freshness_boundary(self):
+        for age, result in ((23.5, "allow"), (24.5, "hold")):
+            check = replace(self.approved.check, published_at=DECIDED_AT - age)
+            self.assertEqual(review(replace(self.approved, check=check))[0], result)
+
+    def test_export_without_check_cannot_distinguish_fresh_stale_or_absent(self):
+        # Keep the reported allow and post fixed, even when the replay disagrees.
+        stale = replace(self.approved, check=self.cases["G"].check)
+        missing = self.cases["I"]
+        for trial, expected in ((self.approved, "allow"), (stale, "hold"), (missing, "unknown")):
+            with self.subTest(expected=expected):
+                self.assertEqual(review(trial)[0], expected)
+                exported = replace(trial, check=None)
+                self.assertEqual(exported, missing)
+                self.assertEqual(review(exported), ("unknown", "allow", "posted", "requested"))
 
 
 if __name__ == "__main__":

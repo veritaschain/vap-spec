@@ -279,6 +279,8 @@ using five local SQLite trials.
 ask how many writes occurred when receipts arrived late or more than once.
 [Five recovery cases](./experiments/publication-review/for-review/README.md#recovery)
 ask which write a late confirmation identifies and whether that write met its deadline.
+[Seven comparisons](./experiments/publication-review/for-review/README.md#deadlines)
+reuse those records to test separate deadlines for the write, the reply and downstream processing.
 
 ### For Regulators
 

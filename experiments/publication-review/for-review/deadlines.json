@@ -1,0 +1,90 @@
+{
+  "source": "recovery.json",
+  "scope": "Separate hypothetical deadlines for try-1. Reset between trials.",
+  "confirmation_before": 52,
+  "settlement_before": 53,
+  "trials": {
+    "S1": {
+      "lookup": "W1",
+      "settlement": {
+        "ref": {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "settled_at": 49
+      }
+    },
+    "S2": {
+      "lookup": "W1",
+      "settlement": {
+        "ref": {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "settled_at": 53
+      }
+    },
+    "S3": {
+      "lookup": "W1",
+      "settlement": null
+    },
+    "S4": {
+      "lookup": "W2",
+      "settlement": {
+        "ref": {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "settled_at": 52
+      }
+    },
+    "S5": {
+      "lookup": "W3",
+      "settlement": {
+        "ref": {
+          "commit_id": 2,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "settled_at": 50
+      }
+    },
+    "S6": {
+      "lookup": "W4",
+      "settlement": {
+        "ref": {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "settled_at": 49
+      }
+    },
+    "S7": {
+      "lookup": "W5",
+      "settlement": {
+        "ref": {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-1",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "settled_at": 49
+      }
+    }
+  }
+}
