@@ -1,7 +1,7 @@
 # VSO reference results for LTEP-CA01
 
 VeritasChain Standards Organization (VSO) began these AI-assisted checks on 7 December 2026
-and added to them through 17 December 2026. Each section states its own date.
+and added to them through 19 December 2026. Each section states its own date.
 They cover one synthetic change approval, edition 2026-12-06.
 The [worksheet](LTEP-CA01-worksheet.txt) is available for reviewers to record their own findings.
 
@@ -381,3 +381,44 @@ These in-memory trials stipulate coverage and trust the destination records. The
 observations to R-042. Whether a retry occurred, whether approval preceded deployment and
 whether the gate enforced it all remain open. No live system ran.
 See the [review questions](README.md#how-many-times-did-the-workload-start-after-a-retry).
+
+## Observation order
+
+On 19 December 2026, VSO ran [five offline comparisons](observation-order.test.mjs) with
+Node.js v24.14.0. [Try the bilingual worksheet first](observation-order.md).
+The public approval, archive receipt and deployment observation are unchanged.
+Each variation adds a single assumed observation in memory. No one collected new observations.
+
+With ±1 second per clock, the deployment observer could have seen the event as early as
+**09:59:59 UTC**. For each observation of the exact signed approval, add one second.
+Take the earliest of these upper bounds. It must fall strictly before 09:59:59 to settle the order.
+
+| Additional observation on 15 April 2030 (UTC) | Approval known to exist by | Before the deployment observation? |
+| --- | --- | --- |
+| None | 10:03:01 | Unresolved |
+| Approval at 09:59:57 | 09:59:58 | Yes, under the assumed observation |
+| Approval at 09:59:58 | 09:59:59 | Unresolved. The intervals touch. |
+| Approval at 09:59:59 | 10:00:00 | Unresolved. The intervals overlap. |
+| Release manifest at 09:59:57 | 10:03:01 | Unresolved. It identifies a different object. |
+
+Only the original receipt is in CA01. Its time allows the signature to have been made on either
+side of the deployment observation. Even the earlier hypothetical sighting leaves the signing
+instant, the delay between deployment and its observation, and the gate's use of this approval open.
+See the [separate enforcement comparison](#deployment-controls).
+
+**日本語**　各時計の誤差が最大で前後1秒なら、配備の観測時刻の下限は09:59:59です。
+原本で署名済み承認書の存在を示せる上限は10:03:01です。仮に同じ承認書を09:59:57に観測していれば、
+上限は09:59:58となり、配備の観測より先と判断できます。09:59:58の観測では両端が一致します。
+マニフェストを早く観測しても、承認書の存在時刻の上限は変わりません。
+配備そのものと観測の時間差、署名した瞬間、承認に基づく実行の有無は引き続き不明です。
+
+From the repository root, run the original verifier and then the comparison.
+
+```sh
+node experiments/ltep/ca01/verify.mjs
+node --test experiments/ltep/ca01/observation-order.test.mjs
+```
+
+All five comparisons passed. These are AI-assisted, first-party checks of one synthetic case.
+Independent external verification of these comparisons remains unconfirmed.
+5例ともVSOによるAI補助付きの合成試験で、外部による独立検証は未確認です。

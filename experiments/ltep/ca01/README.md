@@ -48,6 +48,10 @@ any override, to the observed deployment. If that link is missing, record enforc
 The case stipulates six test keys with different functions and a one-second UTC accuracy bound for the
 observation clocks. Record order in the file conveys no timing information.
 
+[Try the five observation-time comparisons / 観測時刻の5例を解く](observation-order.md)
+before reading the results. How far apart must two reported times be to establish strict order?
+Check separately whether the deployment gate used the approval.
+
 ### Record the verifier run
 
 Hash the complete input and verifier files as received, including whitespace and line endings.
