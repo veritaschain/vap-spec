@@ -120,6 +120,10 @@ After the 10:47 JST cutoff, VSO sent a [separate request for feedback](2026-12-1
 about interpreting a result after a policy change. VSO awaits comments.
 This request falls outside both counts.
 
+A second message asked [which receipt checks a reviewer can report](2026-12-19-vap-receipt-inputs.md)
+when only one comparison input is available. It also falls outside both counts.
+The only response so far was an administrative notice.
+
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
 one for 15 December, twelve for 16 December and 27 for 17 December.
@@ -558,6 +562,9 @@ VSOは別に、[初回のメール88通と追加連絡9通][separate-ja]を追�
 
 10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
 別途1通の意見募集を送り、回答を待っている。この1通はどちらの集計にも含めていない。
+
+別の1通では、照合資料が片方しかないときに[受領証の検証結果をどこまで報告できるか](2026-12-19-vap-receipt-inputs.md#日本語)を尋ねた。
+この1通も両集計の対象外で、事務通知は技術的な回答に数えていない。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が27通。
