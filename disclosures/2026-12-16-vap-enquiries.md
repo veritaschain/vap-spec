@@ -117,12 +117,16 @@ VSO separately tracks [88 other initial emails and nine follow-ups][separate]. S
 sent ten staff replies in that group. The table and totals above exclude that group.
 
 After the 10:47 JST cutoff, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
-about interpreting a result after a policy change. VSO awaits comments.
-This request falls outside both counts.
+about interpreting a result after a policy change. One person responded.
+VSO replied with a proposal to keep the original and later results separate.
+This exchange falls outside both counts.
 
 A second message asked [which receipt checks a reviewer can report](2026-12-19-vap-receipt-inputs.md)
 when only one comparison input is available. It also falls outside both counts.
 The only response so far was an administrative notice.
+
+VSO also asked [how to submit a preservation comparison](2026-12-19-vap-policy-history.md#separate-preservation-enquiry)
+for review. That enquiry awaits a reply and falls outside both counts.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
@@ -561,10 +565,14 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 VSOは別に、[初回のメール88通と追加連絡9通][separate-ja]を追跡している。このグループでは7機関の担当者から計10通の返信があった。上の表と集計には含めていない。
 
 10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
-別途1通の意見募集を送り、回答を待っている。この1通はどちらの集計にも含めていない。
+別途意見を求めた。1人から技術的な回答があり、VSOは当初の結果と再評価の結果を分けて残す案を返信した。
+このやり取りはどちらの集計にも含めていない。
 
 別の1通では、照合資料が片方しかないときに[受領証の検証結果をどこまで報告できるか](2026-12-19-vap-receipt-inputs.md#日本語)を尋ねた。
 この1通も両集計の対象外で、事務通知は技術的な回答に数えていない。
+
+VSOは別途、[長期保全の比較資料をレビューに提出する方法](2026-12-19-vap-policy-history.md#長期保全に関する別の照会)を尋ねた。
+この照会は回答待ちで、両集計の対象外である。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が27通。

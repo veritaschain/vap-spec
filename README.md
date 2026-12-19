@@ -295,9 +295,12 @@ reuse those records to test separate deadlines for the write, the reply and down
   The other has an earlier root they verified
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
-  records a separate request for feedback. A worked example shows why a time
-  range that spans a policy change can leave the applicable version unknown
+  summarises one technical reply and VSO’s proposal to preserve the original
+  result when a policy changes
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).
+  A [separate preservation enquiry](./disclosures/2026-12-19-vap-policy-history.md#separate-preservation-enquiry)
+  awaits a reply
+  ([日本語](./disclosures/2026-12-19-vap-policy-history.md#長期保全に関する別の照会)).
 - [Which copies does a deletion record cover?](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#which-copies-does-a-deletion-record-cover)
   compares four scopes against the same record for active files
   ([日本語](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#削除記録はどの複製を対象にするか)).
