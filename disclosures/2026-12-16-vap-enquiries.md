@@ -116,6 +116,10 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 VSO separately tracks [88 other initial emails and nine follow-ups][separate]. Seven institutions
 sent ten staff replies in that group. The table and totals above exclude that group.
 
+After the 10:47 JST cutoff, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
+about interpreting a result after a policy change. VSO awaits comments.
+This request falls outside both counts.
+
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
 one for 15 December, twelve for 16 December and 27 for 17 December.
@@ -551,6 +555,9 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
 
 VSOは別に、[初回のメール88通と追加連絡9通][separate-ja]を追跡している。このグループでは7機関の担当者から計10通の返信があった。上の表と集計には含めていない。
+
+10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
+別途1通の意見募集を送り、回答を待っている。この1通はどちらの集計にも含めていない。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が27通。
