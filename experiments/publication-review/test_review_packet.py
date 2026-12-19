@@ -20,8 +20,8 @@ class ReviewPacketTests(unittest.TestCase):
         self.assertEqual(text, output.decode("utf-8").replace("\r\n", "\n"))
         return json.loads(text)
 
-    def table(self, heading):
-        lines = (PACKET / "README.md").read_text(encoding="utf-8").splitlines()
+    def table(self, heading, directory=PACKET):
+        lines = (directory / "README.md").read_text(encoding="utf-8").splitlines()
         start = next(i for i, line in enumerate(lines) if line.startswith(f"| {heading} |"))
         rows = []
         for line in lines[start + 2:]:
@@ -93,6 +93,37 @@ class ReviewPacketTests(unittest.TestCase):
             )
             rows.append([trial, label(record["confirmation"]), str(record["received_at"]), commits])
         self.assertEqual(self.table("Lookup"), rows)
+
+    def test_deadline_supplement_matches_the_worksheet_and_original_lookups(self):
+        data = self.export("deadline_review.py", "deadlines.json")
+        self.assertEqual(set(data), {"source", "scope", "confirmation_before", "settlement_before", "trials"})
+        self.assertEqual(data["source"], "recovery.json")
+        self.assertEqual((data["confirmation_before"], data["settlement_before"]), (52, 53))
+        source = json.loads((PACKET / data["source"]).read_text(encoding="utf-8"))
+        rows = []
+        for name, case in data["trials"].items():
+            self.assertEqual(set(case), {"lookup", "settlement"})
+            self.assertIn(case["lookup"], source["trials"])
+            item = case["settlement"]
+            label = "—"
+            if item is not None:
+                self.assertEqual(set(item), {"ref", "settled_at"})
+                ref = item["ref"]
+                self.assertEqual((ref["request"], ref["page"], ref["text_hash"]), (REQUEST, PAGE, digest(EDIT)))
+                label = f'{ref["commit_id"]} / {ref["attempt"]} @ {item["settled_at"]}'
+            rows.append([name, case["lookup"], label])
+        self.assertEqual(self.table("Deadline case"), rows)
+
+    def test_worked_deadline_table_matches_cli(self):
+        output = subprocess.check_output([sys.executable, str(HERE / "deadline_review.py")], text=True)
+        rows = []
+        for line in output.splitlines():
+            name, data = line.split(" ", 1)
+            result = json.loads(data)
+            count = "Unknown" if result["writes"] is None else str(result["writes"])
+            rows.append([name, count, result["original_commit"].capitalize(),
+                         result["confirmation"].capitalize(), result["settlement"].capitalize()])
+        self.assertEqual(self.table("Comparison", HERE), rows)
 
 
 if __name__ == "__main__":
