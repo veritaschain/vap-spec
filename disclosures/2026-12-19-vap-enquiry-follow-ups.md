@@ -147,8 +147,9 @@ from **81 to 88 replies** and from 73 to 79 institutions replying. VSO sent
 six follow-ups. Three enquiries closed and three now await a further reply.
 The insurance enquiry was already closed.
 
-The totals are 1,026 institutions contacted, 1,126 emails sent and 953 enquiries
-awaiting a reply. Of these, 929 await a first reply and 24 a further reply.
+At 08:04 JST, the totals were 1,026 institutions contacted, 1,126 emails sent and 953 enquiries
+awaiting a reply. Of these, 929 awaited a first reply and 24 a further reply.
+The [later update](2026-12-16-vap-enquiries.md#three-submission-routes) records one resend after this cutoff.
 
 VSO prepared this summary with AI assistance. The correspondence remains private.
 These exchanges provide no evidence of validation, approval or adoption of VAP.
@@ -282,7 +283,8 @@ VSOは実行の証拠を調べるテスト9件を再実行し、全件が想定�
 [全体の返信][totals-ja]は**81通から88通**に、返信した機関は73機関から79機関に増えた。
 VSOは追加連絡を6通送った。3件は完了とし、3件は続報待ちに移した。保険の照会はすでに完了していた。
 
-照会先1,026機関、送信1,126通、回答待ち953件。内訳は初回返信待ち929件、続報待ち24件。
+8時04分時点で照会先1,026機関、送信1,126通、回答待ち953件。内訳は初回返信待ち929件、続報待ち24件。
+集計後に送った1通は[再送の記録](2026-12-16-vap-enquiries.md#提出方法を確認した3件)に含めた。
 
 VSOはAIの補助を受けてこの要約を作成した。個別の通信内容は非公開とした。
 今回のやり取りはVAPの検証、承認、採用を示すものではない。
