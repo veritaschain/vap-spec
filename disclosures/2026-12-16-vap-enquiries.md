@@ -133,6 +133,9 @@ The only response so far was an administrative notice.
 VSO also asked [how to submit a preservation comparison](2026-12-19-vap-policy-history.md#separate-preservation-enquiry)
 for review. That enquiry awaits a reply and falls outside both counts.
 
+On 20 December, VSO sent [two background messages on decision records](2026-12-20-vap-decision-records.md)
+to editors. One automatic reply arrived. These messages fall outside both counts.
+
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
 one for 15 December, twelve for 16 December and 27 for 17 December.
@@ -582,6 +585,9 @@ VSOは別に、[初回のメール88通と追加連絡9通][separate-ja]を追�
 
 VSOは別途、[長期保全の比較資料をレビューに提出する方法](2026-12-19-vap-policy-history.md#長期保全に関する別の照会)を尋ねた。
 この照会は回答待ちで、両集計の対象外である。
+
+12月20日、VSOは編集者向けに[判断記録について2通のメール](2026-12-20-vap-decision-records.md#日本語)を送り、
+自動返信を1通受け取った。いずれも両集計の対象外である。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が27通。
