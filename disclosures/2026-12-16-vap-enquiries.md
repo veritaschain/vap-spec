@@ -13,6 +13,10 @@ At 10:42 JST, VSO resent one enquiry to the published address after a connection
 timeout had ended the first attempt. Delivery remains unconfirmed. The resend brings
 the email count to **1,127** and returns one enquiry to the first-reply queue.
 
+After the cutoff, the mail service reported a delay on that resend and said it
+would retry automatically. VSO sent no further message. The notice confirms
+neither delivery nor final failure.
+
 VSO also prepared two letters. One includes a technical annex and awaits a valid
 electronic signature. VSO checked the office address against a government directory
 and prepared the other letter for mailing. Neither has been submitted. The two letters add no emails,
@@ -106,8 +110,9 @@ columns count enquiries still awaiting a first reply or a further reply from sta
   Of the 72 outside the waiting list, 55 had a staff reply, 14 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
-  Seven delay notices concerned five enquiries. Three original attempts remain unresolved,
-  and two ended in failure. VSO retried one of those two. A sent message alone cannot establish delivery.
+  At the cutoff, seven delay notices concerned five enquiries. Three original attempts
+  remained unresolved and two had failed. The later notice concerns a resend of one
+  of those two, bringing the total to **eight delay notices for the same five enquiries**.
 - **151 enquiries** received at least one automated or standard administrative notice.
   VSO counts at most one notice per enquiry. Repeated routing messages, duplicate registration
   numbers, acknowledgements of follow-ups, calendar messages and surveys add nothing to this
@@ -486,6 +491,9 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 接続がタイムアウトして配信できなかった1件を、10時42分に公表窓口へ再送した。
 到達は未確認で、初回返信待ちに戻した。これで送信は計**1,127通**になった。
 
+集計後、この再送分について、配信が遅れているため自動で再試行するとの通知がメールサービスから届いた。
+VSOからの追加送信はない。到達も最終的な不達も確定していない。
+
 ほかの2件は書簡を作成した。技術資料を添えた1件は有効な電子署名を待っている。
 もう1件は公表住所を別途確認し、郵送用の書簡を用意した。どちらも未提出で、送信通数、照会機関数、受付件数には加えていない。
 
@@ -557,7 +565,8 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 - **回答待ち954件**のうち、930件は担当者からの初回返信を、24件は続報を待っている。
   回答待ちから外した72件のうち、55件は担当者の返信があり、14件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
-  遅延通知は5件の照会に計7通届いた。3件は初回の配信結果が未確定で、2件は不達が確定した。上記の再送はそのうちの1件に当たる。
+  集計時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
+  このうち1件の再送分に遅延通知が届き、集計後の累計は**同じ5件に対して8通**となった。
 - **151件の照会**に自動通知や定型の事務連絡が届いた。照会ごとに1件まで数えた。
   転送の再通知、同じ受付番号の再通知、追加連絡への自動返信、予定の通知、アンケートは重ねて数えない。
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
