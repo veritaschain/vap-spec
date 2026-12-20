@@ -79,6 +79,14 @@ Row P14 was added on 17 December 2026 (JST). It records gaps found against the
 it contains no candidate text and is not assigned to CHANGE-002. The register's
 baseline and the other rows are unchanged.
 
+A [working draft of a possible v1.3](v1.3-working-draft/README.md) was added on
+21 December 2026 (JST). It shows the candidate text of rows P1, P2, P11, P12 and
+P13 in place, at the clauses of v1.2.0 Draft 3 they target. It is a compilation of
+those rows, not a new proposal: it adds no row, assigns nothing to CHANGE-002,
+opens no review and changes no candidate text. The source proposal files remain
+the place where each candidate is revised. The register's baseline and rows are
+unchanged.
+
 ## 3. Core repair questions that need exact text
 
 These questions are candidate review work, not settled changes:
@@ -826,6 +834,7 @@ decision.
 | 2026-12-05 JST (P13 0.2 / LTEP) | Refine P13 candidate wording in response to PR #98 and add the R7 lifecycle design note | None; no formal ID, format, algorithm, verdict rule or review opening; no code/vectors or adoption |
 | 2026-12-05 JST (P13 source notes) | Add informative source notes to P13 revision 0.2 (RFC 9955 classification of the signature set, the RFC 9964 context rule, proof of existence for signatures made after batch close, the role of a renewer's key) and open points 14 and 15 | None; no candidate requirement, algorithm, identifier or date is changed |
 | 2026-12-13 JST | Add the dated note on the VCP decisions and public reviews of 13 December and a comparison of P12 and P13 with the pinned text of VCP-CP-2026-009; update the VCP references in P12 and P13 | None; a record of VCP events and of differences between two unadopted texts; no candidate requirement changed, no VAP review opened, no comment filed in a VCP review |
+| 2026-12-21 JST | Add a pointer in section 2 to the v1.3 working draft directory, which shows the candidate text of rows P1, P2, P11, P12 and P13 in place in the v1.2.0 Draft 3 text ([vap-spec #162](https://github.com/veritaschain/vap-spec/pull/162)) | None; no row added, nothing assigned to CHANGE-002, no review opened, no candidate text changed; v1.2.0 Draft 3 remains the current specification |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,

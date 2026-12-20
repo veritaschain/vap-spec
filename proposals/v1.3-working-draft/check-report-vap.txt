@@ -1,0 +1,64 @@
+PASS baseline digest
+PASS source digest P1
+PASS digest of P1 is printed in the draft
+PASS source digest P2
+PASS digest of P2 is printed in the draft
+PASS source digest P11
+PASS digest of P11 is printed in the draft
+PASS source digest P12
+PASS digest of P12 is printed in the draft
+PASS source digest P13
+PASS digest of P13 is printed in the draft
+PASS baseline lines removed are only the header block and the closing line — 12 removed, 0 outside header/footer: []
+PASS every baseline line after the header appears in the draft, in order — []
+INFO diff vs v1.2.0 Draft 3: +732 / -12 lines; draft 2369 lines, baseline 1649 lines
+PASS chunk P1: lines in source order and in the draft — 96 lines
+PASS chunk P12-2-check: contiguous in source and verbatim in draft — 5 lines
+PASS chunk P12-3: contiguous in source and verbatim in draft — 27 lines
+PASS chunk P12-4: contiguous in source and verbatim in draft — 41 lines
+PASS chunk P11-2.1: contiguous in source and verbatim in draft — 15 lines
+PASS chunk P11-2.2: contiguous in source and verbatim in draft — 20 lines
+PASS chunk P11-2.3: contiguous in source and verbatim in draft — 19 lines
+PASS chunk P11-2.4: contiguous in source and verbatim in draft — 18 lines
+PASS chunk P11-2.5: contiguous in source and verbatim in draft — 15 lines
+PASS chunk P2-term: contiguous in source and verbatim in draft — 2 lines
+PASS chunk P13-3: contiguous in source and verbatim in draft — 27 lines
+PASS chunk P13-4: contiguous in source and verbatim in draft — 25 lines
+PASS chunk P13-5: contiguous in source and verbatim in draft — 23 lines
+PASS chunk P13-6: contiguous in source and verbatim in draft — 20 lines
+PASS chunk P13-7: contiguous in source and verbatim in draft — 18 lines
+PASS chunk P13-9: contiguous in source and verbatim in draft — 10 lines
+PASS chunk P13-8: contiguous in source and verbatim in draft — 48 lines
+PASS chunk P13-10: contiguous in source and verbatim in draft — 26 lines
+PASS chunk P13-bound: contiguous in source and verbatim in draft — 2 lines
+PASS candidate blocks are opened and closed in pairs — 19 blocks
+PASS no text inside a candidate block other than copied source text — []
+PASS P1 regression examples: overall result follows the stated precedence — 5 rows
+PASS code fences balanced — 42
+PASS added table rows have consistent column counts — []
+PASS heading present: ## Status of This Working Draft
+PASS heading present: #### 7.5.1 One Coordinated AnchorRecord Statement
+PASS heading present: ### 7.6 Secret Values in Records
+PASS heading present: ## Appendix E: Renewal Statements
+PASS heading present: ## Appendix F: Open Points
+PASS WD-01 appears in the register and in the body — 7
+PASS WD-02 appears in the register and in the body — 32
+PASS WD-03 appears in the register and in the body — 5
+PASS WD-04 appears in the register and in the body — 7
+PASS WD-05 appears in the register and in the body — 5
+PASS WD-06 appears in the register and in the body — 4
+PASS WD-07 appears in the register and in the body — 5
+PASS WD-08 appears in the register and in the body — 5
+PASS WD-09 appears in the register and in the body — 5
+PASS WD-10 appears in the register and in the body — 7
+PASS WD-11 appears in the register and in the body — 6
+PASS WD-12 appears in the register and in the body — 6
+INFO watched terms in notes written for this draft:
+   L1871: …: a VCP review window or decision does not open, close or approve a VAP proposal.
+INFO RFC 2119 key words in notes written for this draft:
+   L60: …-09 | Origin of a record | P11 rev 0.1, §2.5 (F7) | Reservation of an OPTIONAL indication | §4.2.2 | 2 |
+   L90: …n CHANGE-001 Annex C: generalizing later VCP constructs; INT-005 from SHOULD to MUST | Deferred; preparation not don
+   L90: …01 Annex C: generalizing later VCP constructs; INT-005 from SHOULD to MUST | Deferred; preparation not done |
+   L540: …**[WD-02, WD-10] INT-008 as written.** INT-008 says each AnchorRecord MUST "bind" the count, the first and last ev
+   L795: … the recorded content came to the producer. The candidate reserves an OPTIONAL indication. It proposes no field name o
+RESULT ALL PASS
