@@ -135,7 +135,8 @@ for review. That enquiry awaits a reply and falls outside both counts.
 
 On 20 December, VSO sent [two background messages on decision records](2026-12-20-vap-decision-records.md#correspondence)
 to editors. One automatic reply arrived. An editor then requested a sample
-and VSO sent one follow-up about the format. These exchanges fall outside both counts.
+and VSO sent one follow-up about the format. The editor’s second reply
+confirmed that an existing sample would do. These exchanges fall outside both counts.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
@@ -589,7 +590,7 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 
 12月20日、VSOは編集者向けに[判断記録について2通のメール](2026-12-20-vap-decision-records.md#連絡状況)を送った。
 自動返信1通の後に、編集担当者から見本の依頼が1通届いた。VSOは形式を尋ねる追加連絡を1通送った。
-いずれも両集計の対象外である。
+編集担当者からの2通目の返信で、既存の見本でよいと分かった。いずれも両集計の対象外である。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が27通。

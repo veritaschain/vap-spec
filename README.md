@@ -266,7 +266,7 @@ Compare the original decision with the action record and the later review.
 Two synthetic examples show how missing records affect the conclusion
 ([日本語](./disclosures/2026-12-20-vap-decision-records.md#日本語)).
 The [correspondence note](./disclosures/2026-12-20-vap-decision-records.md#correspondence)
-tracks the request for a sample separately from the enquiry totals
+counts the editor’s two replies separately from the automatic reply
 ([連絡状況](./disclosures/2026-12-20-vap-decision-records.md#連絡状況)).
 
 [Download three PDFs for offline review](./research-distribution/2026-12-14-vap-review/README.md).
