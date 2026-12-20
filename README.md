@@ -294,14 +294,14 @@ reuse those records to test separate deadlines for the write, the reply and down
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,127 emails sent and 88 staff replies from 79 of 1,026 institutions as of 10:47 JST on 19 December.
-  The mail service [reported a delay on a resend](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes)
+  The mail service sent [two delay notices for one resend](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes)
   after the cutoff. Delivery remains unconfirmed. Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
   The [separate group of 88 initial emails](./disclosures/2026-12-18-vap-enquiry-updates.md#separate-group)
   is excluded from these figures ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
 - [Which receipt checks have the inputs they need?](./disclosures/2026-12-19-vap-receipt-inputs.md)
-  compares two reviewers looking at the same receipt. One has the signed statement.
-  The other has an earlier root they verified
+  compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
+  explains how a missing earlier root and a mismatch lead to different findings
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   summarises one technical reply and VSO’s proposal to preserve the original
