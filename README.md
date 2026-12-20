@@ -261,6 +261,14 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[Does a low score explain why a case was closed?](./disclosures/2026-12-20-vap-decision-records.md)
+Compare the original decision with the action record and the later review.
+Two synthetic examples show how missing records affect the conclusion
+([日本語](./disclosures/2026-12-20-vap-decision-records.md#日本語)).
+The [correspondence note](./disclosures/2026-12-20-vap-decision-records.md#correspondence)
+tracks the request for a sample separately from the enquiry totals
+([連絡状況](./disclosures/2026-12-20-vap-decision-records.md#連絡状況)).
+
 [Download three PDFs for offline review](./research-distribution/2026-12-14-vap-review/README.md).
 Try the one-page exercise on gaps in decision records, examine the CA01 approval timeline,
 or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums and
