@@ -41,9 +41,10 @@ One explained the scope of the [VAP draft][vap] and awaits a reply. The other
 offered technical comment on comparing a recorded decision with a later human review.
 
 One automatic reply arrived for the second message. An editor then requested a sample.
-VSO sent one follow-up asking about the format. In a second reply, the editor
-confirmed that an existing sample would be suitable. VSO has yet to decide
-which sample to share and has sent none. Neither reply included a technical
+VSO asked about the format. In a second reply, the editor confirmed that an
+existing sample would be suitable. In its second follow-up, VSO thanked the
+editor and said it was checking whether it had a sample it could share.
+VSO has sent no sample. Neither reply from the editor included a technical
 assessment of VAP or a decision to publish.
 
 Both exchanges fall outside the two [December enquiry counts][counts].
@@ -90,7 +91,8 @@ VeritasChain Standards Organization（VSO）は編集者向けに初回のメー
 
 後者には自動返信が1通届き、その後、編集担当者から見本の依頼が1通届いた。
 VSOが形式を尋ねるメールを1通送ったところ、編集担当者からの2通目の返信で、既存の見本でよいと分かった。
-どの見本を共有するかは未定で、見本は送っていない。担当者からの返信2通に、VAPの技術評価や掲載決定の連絡はなかった。
+VSOは2通目の返信でお礼を伝え、共有できる見本があるか確認中と回答した。見本はまだ送っていない。
+担当者からの返信2通に、VAPの技術評価や掲載決定の連絡はなかった。
 
 いずれのやり取りも[12月の二つの照会集計][counts-ja]には含めていない。
 
