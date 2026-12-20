@@ -36,12 +36,16 @@ The two cases test record delivery. The closure example above is hypothetical.
 
 ## Correspondence
 
-VeritasChain Standards Organization (VSO) sent two messages to editors.
-One explained the scope of the [VAP draft][vap]. The other offered technical
-comment on comparing a recorded decision with a later human review.
-One automatic reply arrived. Neither message had received a personal reply
-at the time of this update. VSO will wait for questions. These messages fall outside both
-[December enquiry counts][counts].
+VeritasChain Standards Organization (VSO) sent two initial messages to editors.
+One explained the scope of the [VAP draft][vap] and awaits a reply. The other
+offered technical comment on comparing a recorded decision with a later human review.
+
+One automatic reply arrived for the second message. An editor then requested a sample.
+VSO sent one follow-up asking what format would be acceptable and is waiting
+for clarification. VSO has sent no sample. The request conveys no technical
+assessment of VAP or decision to publish.
+
+Both exchanges fall outside the two [December enquiry counts][counts].
 
 ---
 
@@ -79,10 +83,15 @@ AIがある案件の優先度を低いと判定し、その後、案件が終了
 
 ### 連絡状況
 
-VeritasChain Standards Organization（VSO）は編集者向けに2通送信した。
-1通では[VAP草案][vap]が扱う範囲を説明し、もう1通では当初の判断記録と人による事後の検討を
-比較する際の技術的な解説を申し出た。自動返信が1通届き、更新時点で編集者からの回答はない。
-今後は質問を待つ。いずれも[12月の二つの照会集計][counts-ja]には含めていない。
+VeritasChain Standards Organization（VSO）は編集者向けに初回のメールを2通送った。
+[VAP草案][vap]が扱う範囲を説明した1通は返信待ちである。もう1通では、当初の判断記録と
+人による事後の検討を比較する際の技術的な解説を申し出た。
+
+後者には自動返信が1通届き、その後、編集担当者から見本の依頼が1通届いた。
+VSOは受け付け可能な形式を尋ねるメールを1通送り、回答を待っている。見本は送っていない。
+今回の依頼は、VAPの技術評価や掲載決定を示すものではない。
+
+いずれのやり取りも[12月の二つの照会集計][counts-ja]には含めていない。
 
 [vap]: ../README.md#what-is-vap
 [results]: ../experiments/declared-scope-verifier/results/summary.json
