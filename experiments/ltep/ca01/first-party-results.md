@@ -1,7 +1,7 @@
 # VSO reference results for LTEP-CA01
 
 VeritasChain Standards Organization (VSO) began these AI-assisted checks on 7 December 2026
-and added to them through 19 December 2026. Each section states its own date.
+and added to them through 20 December 2026. Each section states its own date.
 They cover one synthetic change approval, edition 2026-12-06.
 The [worksheet](LTEP-CA01-worksheet.txt) is available for reviewers to record their own findings.
 
@@ -422,3 +422,64 @@ node --test experiments/ltep/ca01/observation-order.test.mjs
 All five comparisons passed. These are AI-assisted, first-party checks of one synthetic case.
 Independent external verification of these comparisons remains unconfirmed.
 5例ともVSOによるAI補助付きの合成試験で、外部による独立検証は未確認です。
+
+## Release history
+
+On 20 December 2026, VSO added four tests to each of the
+[authority](authority-lookup.test.mjs) and [retry](retry-evidence.test.mjs) suites.
+All eight additions passed with Node.js v24.14.0. The [worksheet](release-history.md)
+has nine rows. Some tests compare several rows, and others check conflicting or incomplete inputs.
+
+### Permission over time
+
+The first rule checks the status of the exact signed approval at tick 12. The second requires
+continuous permission from tick 8 through tick 12. Changes occur only at tick boundaries.
+
+| Case | Active at 12 | Active throughout | Evidence |
+|---|---|---|---|
+| A1 | Yes | Yes | All five ticks show active status. |
+| A2 | Yes | No | Suspension took effect at 9 and permission resumed at 11. |
+| A3 | Yes | Unknown | Observations at 8 and 12 fit both A1 and A2. |
+| A4 | Unknown | No | The suspension at 10 disproves continuity. The status at 12 is missing. |
+
+The status history must refer to the same signed approval. Two conflicting reports at one
+tick invalidate this comparison. Copies of one report cannot fill a missing tick.
+
+**日本語**　A1とA2は時点8と12の記録が一致します。A2では9から11の直前まで承認が停止し、
+判定時に有効でも、全区間で有効という条件を満たしません。両端だけのA3では途中の状態が不明です。
+A4では時点10の停止だけで継続性を否定できますが、判定時の状態は分かりません。
+
+### A rejected retry
+
+The gate consumes one permit for A, sends one instruction, receives no acknowledgement
+and rejects B. The destination starts a workload on each delivery. All five rows have
+the same gate log. Only the destination evidence and its coverage vary.
+
+| Case | Minimum starts | Exact total in the window | Evidence |
+|---|---:|---|---|
+| R1 | 0 | 0 | The complete export is empty. |
+| R2 | 1 | 1 | S1 belongs to A. |
+| R3 | 2 | 2 | S1 and S2 both belong to A. The first dispatch arrived twice. |
+| R4 | 1 | Unknown | A partial export containing S1 fits both R2 and R3. |
+| R5 | 1 | 1 | Two copies of S1 identify one start. |
+
+The comparison checks the operation, environment, manifest, artifact, signed approval and permit
+before counting starts. A conflicting identifier invalidates the comparison. All counts assume
+truthful records and the stated coverage. A later start outside the window remains possible.
+
+**日本語**　再試行Bを拒否した記録は同じでも、試行Aの指示が届かない場合、1回届く場合、
+2回届く場合で起動回数が変わります。R4は少なくとも1回で総数は不明です。
+R5では同じ起動IDの記録を2回受け取っても、起動は1回です。
+
+Run both suites from the repository root with Node.js 24.
+
+```sh
+node --test experiments/ltep/ca01/authority-lookup.test.mjs experiments/ltep/ca01/retry-evidence.test.mjs
+```
+
+These are AI-assisted, first-party simulations. The original CA01 file contains no such status
+history or retry log. Enforcement in the original case remains unresolved. Independent external
+verification of these additions remains unconfirmed.
+
+追加分はVSOがAIの補助を受けて実施した合成試験です。原本にはこの状態履歴や再試行ログはなく、
+実際に承認を強制したかは未確定です。追加試験の外部による独立検証は未確認です。

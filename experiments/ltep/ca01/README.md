@@ -52,6 +52,10 @@ observation clocks. Record order in the file conveys no timing information.
 before reading the results. How far apart must two reported times be to establish strict order?
 Check separately whether the deployment gate used the approval.
 
+[Review approval status and retry records / 承認の有効性と再試行の記録を調べる](release-history.md)
+on paper. Can two active observations establish continuous permission? How many starts can
+an auditor count if a retry was rejected? Write down your findings before opening the tests.
+
 ### Record the verifier run
 
 Hash the complete input and verifier files as received, including whitespace and line endings.
@@ -201,7 +205,7 @@ an answer saying the grant is active. Was the answer already stale when the sour
 the status? Did it reach the gate before the decision? Would a different answer have
 changed the decision?
 
-Run the [eight lookup tests](authority-lookup.test.mjs) from the repository root with Node.js 24.
+Run the [lookup and continuity tests](authority-lookup.test.mjs) from the repository root with Node.js 24.
 
 ```sh
 node --test experiments/ltep/ca01/authority-lookup.test.mjs
@@ -220,6 +224,7 @@ an observer. For each attempt, record the following separately.
 
 Preserve the original decision. Record any later comparison against the authority history
 as a separate assessment. See the [VSO results](first-party-results.md#authority-lookups).
+The [continuity comparison](first-party-results.md#release-history) adds a temporary suspension and reinstatement.
 
 ### Which approval did the gate evaluate?
 
@@ -250,7 +255,7 @@ Attempt A times out. Attempt B retries the same operation and returns success. T
 artifact digest matches the approved release. Could A have started the workload? Could
 both attempts have started it?
 
-Run the [eight retry tests](retry-evidence.test.mjs) with Node.js 24 from the repository root.
+Run the [retry tests](retry-evidence.test.mjs) with Node.js 24 from the repository root.
 
 ```sh
 node --test experiments/ltep/ca01/retry-evidence.test.mjs
@@ -264,6 +269,8 @@ the same record twice. Which conclusions survive each change?
 
 The public case provides the release and artifact. The retry and start IDs exist only
 in the simulation. See [VSO’s results and assumptions](first-party-results.md#retry-evidence).
+The [rejected retry comparison](first-party-results.md#release-history) keeps the gate log fixed
+and varies delivery of the first dispatch.
 
 ## Reproduction of the standalone Python verifier
 

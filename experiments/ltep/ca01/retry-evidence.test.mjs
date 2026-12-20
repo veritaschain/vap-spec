@@ -139,3 +139,78 @@ test('unknown attempts, missing start IDs and conflicting release evidence block
   }
   for (const attempt of ['other', '', null]) assert.equal(assess([{ ...a, attempt }], true), null);
 });
+
+// Separate trial. A gate consumes one permit before dispatch. No acknowledgement
+// returns. The downstream transport can drop, deliver or duplicate A's dispatch.
+const signedApproval = fixture.records.find(row => row.id === 'change-approval');
+const approvalId = sha256(Buffer.concat([
+  Buffer.from(signedApproval.signed_text), Buffer.from(signedApproval.signature_base64, 'base64'),
+]));
+assert.equal(approvalId, JSON.parse(signed('original-preservation-receipt')).object_sha256);
+const permit = { ...target, approval: approvalId, token: 'T1' };
+
+function dispatchTrial(copies) {
+  const gate = [];
+  const starts = [];
+  const consumed = new Set();
+  for (const attempt of ['A', 'B']) {
+    const row = { ...permit, attempt };
+    if (consumed.has(row.token)) {
+      gate.push({ ...row, event: 'rejected' });
+      continue;
+    }
+    consumed.add(row.token);
+    gate.push({ ...row, event: 'consumed', confirmation: 'pending' });
+    // This destination starts once per delivery, with no deduplication of its own.
+    for (let i = 0; i < copies; i++) {
+      starts.push({ ...row, start: 'S' + (starts.length + 1) });
+    }
+  }
+  return { gate, starts };
+}
+
+// The input is an export for this permit only. A mismatched row invalidates the
+// join. Never drop such a row and then treat the remaining export as complete.
+function reconcile(starts, complete) {
+  if (starts.some(r => r?.approval !== permit.approval || r.token !== permit.token)) return null;
+  return assess(starts, complete);
+}
+
+const dropped = dispatchTrial(0);
+const delivered = dispatchTrial(1);
+const duplicated = dispatchTrial(2);
+
+test('R1–R3 the same consumption and retry rejection fit zero, one or two target starts', () => {
+  assert.deepEqual(dropped.gate, [
+    { ...permit, attempt: 'A', event: 'consumed', confirmation: 'pending' },
+    { ...permit, attempt: 'B', event: 'rejected' },
+  ]);
+  assert.deepEqual(delivered.gate, dropped.gate);
+  assert.deepEqual(duplicated.gate, dropped.gate);
+  assert.deepEqual(reconcile(dropped.starts, true), { observed: 0, total: 0, byStart: {} });
+  assert.deepEqual(reconcile(delivered.starts, true), once);
+  assert.deepEqual(reconcile(duplicated.starts, true), { ...twice, byStart: { S1: 'A', S2: 'A' } });
+});
+
+test('R4 partial coverage supports a lower bound even when the retry was rejected', () => {
+  assert.deepEqual(duplicated.starts.slice(0, 1), delivered.starts);
+  for (const { starts } of [dropped, delivered, duplicated]) {
+    assert.equal(reconcile(starts, false).observed, starts.length);
+    assert.equal(reconcile(starts, false).total, null);
+  }
+});
+
+test('R5 receiving a copy of S1 is different from observing a second start on A', () => {
+  const [s1] = delivered.starts;
+  assert.deepEqual(reconcile([s1, { ...s1 }], true), once);
+  assert.equal(reconcile(duplicated.starts, true).total, 2);
+});
+
+test('an unlinked start cannot substantiate an exact count for this permit', () => {
+  const [s1, s2] = duplicated.starts;
+  for (const key of Object.keys(permit)) {
+    for (const value of [undefined, 'different']) {
+      assert.equal(reconcile([s1, { ...s2, [key]: value }], true), null, key);
+    }
+  }
+});

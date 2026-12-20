@@ -132,3 +132,56 @@ test('the same lookup and allow decision leave reliance on the answer open', () 
   assert.equal(current.decision, 'refuse');
   assert.equal(observe(advisory, 2).decision, 'allow');
 });
+
+// A separate trial uses the same signed object. One authoritative observation per
+// covered tick, after all changes at that tick. Status is constant until the next tick.
+const windowTicks = [8, 9, 10, 11, 12];
+function standing(rows) {
+  const states = new Map();
+  for (const row of rows) {
+    if (row?.subject !== subject || !windowTicks.includes(row.tick) ||
+        !['active', 'suspended'].includes(row.state)) return null;
+    if (states.has(row.tick) && states.get(row.tick) !== row.state) return null;
+    states.set(row.tick, row.state);
+  }
+  // Even a partial capture can disprove uninterrupted authority.
+  const interrupted = [...states.values()].includes('suspended');
+  return {
+    atDecision: states.get(decisionAt) ?? 'unknown',
+    uninterrupted: interrupted ? 'no' : states.size === windowTicks.length ? 'yes' : 'unknown',
+  };
+}
+
+const statusAt = (tick, state = 'active') => ({ subject, tick, state });
+const continuous = windowTicks.map(tick => statusAt(tick));
+const restored = windowTicks.map(tick => statusAt(tick, tick >= 9 && tick < 11 ? 'suspended' : 'active'));
+const endpoints = rows => rows.filter(row => row.tick === 8 || row.tick === 12);
+
+test('A1 and A2 have identical endpoint evidence but different authority histories', () => {
+  assert.deepEqual(endpoints(continuous), endpoints(restored));
+  assert.deepEqual(standing(continuous), { atDecision: 'active', uninterrupted: 'yes' });
+  assert.deepEqual(standing(restored), { atDecision: 'active', uninterrupted: 'no' });
+});
+
+test('A3 repeated endpoint observations cannot fill a gap in the middle', () => {
+  const [first, last] = endpoints(continuous);
+  assert.deepEqual(standing([first, last]), { atDecision: 'active', uninterrupted: 'unknown' });
+  assert.deepEqual(standing([last, first, last, first, last]), standing([first, last]));
+});
+
+test('A4 one witnessed suspension rules out continuity even if decision status is missing', () => {
+  assert.deepEqual(standing([statusAt(10, 'suspended')]),
+    { atDecision: 'unknown', uninterrupted: 'no' });
+  assert.deepEqual(standing([statusAt(12, 'suspended'), ...continuous.slice(0, -1)]),
+    { atDecision: 'suspended', uninterrupted: 'no' });
+});
+
+test('inconsistent status, wrong approval or out-of-window observations block the comparison', () => {
+  for (const invalid of [
+    statusAt(10, 'suspended'), statusAt(9, 'unrecognised'), statusAt(7), statusAt(13),
+    { ...statusAt(10), subject: sha256('another signed object') },
+  ]) {
+    assert.equal(standing([...continuous, invalid]), null);
+    assert.equal(standing([invalid, ...continuous]), null);
+  }
+});
