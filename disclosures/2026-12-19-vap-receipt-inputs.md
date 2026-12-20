@@ -22,19 +22,35 @@ A missing input leaves a comparison open. A disagreement between the newer
 roots is a different case. The question assumes that the reviewer checks
 every proof and rejects the receipt if any newer root differs.
 
-The comment asked whether a reviewer may report the one property they
-can check or whether both inputs are required for this kind of receipt.
-It also asked for explicit wording about which proofs carry the statement
-digest. Both questions remain open.
+## When inclusion matches
+
+**Follow-up on 21 December 2026 (JST)**
+
+Suppose the reviewer computes
+the digest from the signed statement and it matches every inclusion proof.
+VSO proposed reporting consistency with the earlier state separately.
+
+- **Not assessed.** The reviewer has no previously verified earlier root to compare.
+- **Mismatch.** The reviewer has that root, but no consistency proof reconstructs it.
+- **Match.** At least one consistency proof reconstructs that root.
+
+These outcomes assume the shared checks above passed. A supplied digest
+can match every inclusion proof while its connection to the statement
+remains unchecked. To establish that connection, the reviewer computes
+the digest from the statement bytes.
 
 ## Status
 
-One technical comment was sent. A routing notice confirmed that one copy
-was awaiting review for distribution. Publication and a technical response
-remain unconfirmed. The next step is to check any clarification against
-both rows. This message falls outside both [enquiry counts][counts].
+VSO sent one technical comment. A routing notice said one copy awaited
+moderation. One technical reply addressed how to report the comparisons.
+VSO replied with the distinction above. The exchange falls outside both
+[enquiry counts][counts].
 
-This comparison is hypothetical. VSO did not run a receipt verifier or change a VAP
+Two questions remain for any revision. Can a reviewer report one property
+with only the input for that comparison? Does the statement digest
+comparison apply only to inclusion proofs?
+
+VSO did not run a verifier for this example. The proposal changes no VAP
 requirement. The [earlier reporting example][report] explains why a report
 should identify the checks a reviewer actually performed. VSO prepared
 this note with AI assistance.
@@ -64,16 +80,31 @@ this note with AI assistance.
 照合資料が足りない場合、その比較は未確認のままとなる。新しいルート同士の不一致は別に扱う。
 今回の質問では、すべての証明を確認し、新しいルートが一つでも異なれば受領証全体を拒否することを前提とした。
 
-確認できる側の結果だけを報告してよいのか、両方の資料が必要かを尋ねた。
-文書のハッシュ値を照合する対象がどの証明かについても、明記を求めた。どちらも回答待ちである。
+### 包含証明の照合結果が一致した場合
+
+**2026年12月21日（日本時間）追記**
+
+手元の署名付き文書から計算したハッシュ値が、
+すべての包含証明の値と一致したとする。VSOは、過去の状態との整合性を次のように分けて報告する案を示した。
+
+- **未評価。** 比較に使える検証済みの過去のルートが手元にない。
+- **不一致。** 検証済みの過去のルートはあるが、どの整合性証明から計算した値とも一致しない。
+- **一致。** 少なくとも一つの整合性証明から計算した値が、検証済みの過去のルートと一致する。
+
+いずれも冒頭の共通の確認項目をすべて満たした場合に限る。外部から渡されたハッシュ値が
+すべての包含証明の値と一致しても、対象の署名付き文書との対応は未確認のままだ。
+対応を確かめるには、検証者がその文書のバイト列からハッシュ値を計算する。
 
 ### 対応状況
 
-技術的な意見を1通送信した。配信経路の一つで掲載審査待ちとの事務通知を受けた。
-掲載や技術的な回答は未確認で、説明が得られたら表の両方のケースに照らして確認する。
-この1通は[二つの照会集計][counts-ja]の対象外とした。
+VSOは技術的な意見を1通送信した。配信経路の一つで掲載審査待ちとの事務通知を受けた。
+別に、照合結果の報告方法について技術的な回答が1通あり、VSOは上記の区別を示して返信した。
+このやり取りは[二つの照会集計][counts-ja]の対象外とした。
 
-今回の例は机上の比較で、受領証の検証コードは実行していない。VAPの要件にも変更はない。
+今後の改訂で確認したい点は二つある。片方の照合資料だけで、その結果を単独で報告してよいか。
+文書のハッシュ値を照合する対象は包含証明だけか。
+
+VSOは両方の証明を含む受領証の検証コードを実行していない。VAPの要件にも変更はない。
 [以前の報告例][report-ja]では、実施した確認項目を明記する理由を説明している。
 VSOがAIの補助を受けてこの記録を作成した。
 

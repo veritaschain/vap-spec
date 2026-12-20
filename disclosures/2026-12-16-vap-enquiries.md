@@ -13,9 +13,9 @@ At 10:42 JST, VSO resent one enquiry to the published address after a connection
 timeout had ended the first attempt. Delivery remains unconfirmed. The resend brings
 the email count to **1,127** and returns one enquiry to the first-reply queue.
 
-After the cutoff, the mail service reported a delay on that resend and said it
-would retry automatically. VSO sent no further message. The notice confirms
-neither delivery nor final failure.
+After the cutoff, the mail service sent two delay notices for the same resend.
+The second, on 21 December JST, said automatic retries would continue.
+VSO sent no further message. The delivery outcome remains unknown.
 
 VSO also prepared two letters. One includes a technical annex and awaits a valid
 electronic signature. VSO checked the office address against a government directory
@@ -111,8 +111,8 @@ columns count enquiries still awaiting a first reply or a further reply from sta
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
   At the cutoff, seven delay notices concerned five enquiries. Three original attempts
-  remained unresolved and two had failed. The later notice concerns a resend of one
-  of those two, bringing the total to **eight delay notices for the same five enquiries**.
+  remained unresolved and two had failed. Both later notices concerned a resend
+  after one of those failures. The total is now **nine delay notices for the same five enquiries**.
 - **151 enquiries** received at least one automated or standard administrative notice.
   VSO counts at most one notice per enquiry. Repeated routing messages, duplicate registration
   numbers, acknowledgements of follow-ups, calendar messages and surveys add nothing to this
@@ -127,15 +127,18 @@ VSO replied with a proposal to keep the original and later results separate.
 This exchange falls outside both counts.
 
 A second message asked [which receipt checks a reviewer can report](2026-12-19-vap-receipt-inputs.md)
-when only one comparison input is available. It also falls outside both counts.
-The only response so far was an administrative notice.
+when only one comparison input is available. A routing notice and one technical
+reply arrived. VSO replied on 21 December JST, distinguishing a missing input
+from a failed comparison. This exchange falls outside both counts.
 
 VSO also asked [how to submit a preservation comparison](2026-12-19-vap-policy-history.md#separate-preservation-enquiry)
 for review. That enquiry awaits a reply and falls outside both counts.
 
 On 20 December, VSO sent [two background messages on decision records](2026-12-20-vap-decision-records.md#correspondence)
 to editors. One automatic reply arrived. An editor then requested a sample
-and VSO sent one follow-up about the format. These exchanges fall outside both counts.
+and VSO asked about the format. The editor’s second reply confirmed that an
+existing sample would do. VSO thanked the editor in a second follow-up.
+VSO has sent no sample. These exchanges fall outside both counts.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
@@ -495,8 +498,8 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 接続がタイムアウトして配信できなかった1件を、10時42分に公表窓口へ再送した。
 到達は未確認で、初回返信待ちに戻した。これで送信は計**1,127通**になった。
 
-集計後、この再送分について、配信が遅れているため自動で再試行するとの通知がメールサービスから届いた。
-VSOからの追加送信はない。到達も最終的な不達も確定していない。
+集計後、同じ再送分について配信遅延の通知が2通届いた。12月21日（日本時間）の2通目では、
+メールサービスが自動で再試行を続けると案内した。VSOからの追加送信はなく、配信結果は未確定である。
 
 ほかの2件は書簡を作成した。技術資料を添えた1件は有効な電子署名を待っている。
 もう1件は公表住所を別途確認し、郵送用の書簡を用意した。どちらも未提出で、送信通数、照会機関数、受付件数には加えていない。
@@ -570,7 +573,7 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
   回答待ちから外した72件のうち、55件は担当者の返信があり、14件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   集計時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
-  このうち1件の再送分に遅延通知が届き、集計後の累計は**同じ5件に対して8通**となった。
+  不達となった1件の再送分に遅延通知が2通届き、累計は**同じ5件に対して9通**となった。
 - **151件の照会**に自動通知や定型の事務連絡が届いた。照会ごとに1件まで数えた。
   転送の再通知、同じ受付番号の再通知、追加連絡への自動返信、予定の通知、アンケートは重ねて数えない。
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
@@ -582,14 +585,16 @@ VSOは別に、[初回のメール88通と追加連絡9通][separate-ja]を追�
 このやり取りはどちらの集計にも含めていない。
 
 別の1通では、照合資料が片方しかないときに[受領証の検証結果をどこまで報告できるか](2026-12-19-vap-receipt-inputs.md#日本語)を尋ねた。
-この1通も両集計の対象外で、事務通知は技術的な回答に数えていない。
+配信に関する事務通知と技術的な回答がそれぞれ1通届いた。VSOは12月21日（日本時間）に、
+照合資料がない場合と照合して一致しない場合を区別する案を返信した。このやり取りも両集計の対象外とした。
 
 VSOは別途、[長期保全の比較資料をレビューに提出する方法](2026-12-19-vap-policy-history.md#長期保全に関する別の照会)を尋ねた。
 この照会は回答待ちで、両集計の対象外である。
 
 12月20日、VSOは編集者向けに[判断記録について2通のメール](2026-12-20-vap-decision-records.md#連絡状況)を送った。
-自動返信1通の後に、編集担当者から見本の依頼が1通届いた。VSOは形式を尋ねる追加連絡を1通送った。
-いずれも両集計の対象外である。
+自動返信1通の後に、編集担当者から見本の依頼が1通届いた。VSOは見本の形式を尋ねた。
+編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
+見本はまだ送っていない。いずれも両集計の対象外である。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が27通。
