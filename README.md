@@ -267,7 +267,7 @@ Four qualifying days meet one threshold and miss another. The example shows
 how to compare the rule in force with the rule the system used
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#日本語)).
 The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspondence)
-show how thirteen replies from six teams relate to 53 initial emails.
+show how fourteen replies from seven teams relate to 53 initial emails.
 The table counts each enquiry once, even when staff reply after an automated notice
 ([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
 
