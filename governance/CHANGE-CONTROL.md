@@ -1,8 +1,9 @@
 # VAP Change Control — Interim Procedure (proposed)
 
 **Document:** VAP-PROC-001 (interim). The identifier is proposed with this text and takes effect only with it.
-**Status:** Proposed. **Not in effect.** No public review of this text has been opened. It takes effect only if a
-decision record, VAP-DR-2026-001, records acceptance after the review described in §12.
+**Status:** Proposed. **Not in effect.** It takes effect only if a decision record, VAP-DR-2026-001, records
+acceptance after the review described in §12. Whether a review is open is recorded in the
+[register](decisions/REGISTER.md), not in this file: the text stays byte-identical while it is under review.
 **Applies to:** the VAP Framework Specification and its normative annexes in this repository.
 **Maintained by:** VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.
 **Prepared:** 21 December 2026 (JST). First-party; drafted with AI assistance (Claude, Anthropic) on the
@@ -290,7 +291,7 @@ or ends.
 
 ## 日本語要約
 
-- **位置づけ。** VAP の暫定変更手続の提案です。未発効で、公開レビューも始まっていません。main にマージしても発効しません。
+- **位置づけ。** VAP の暫定変更手続の提案です。未発効です。main にマージしても発効しません。公開レビューが開いているかどうかは、この文書ではなく登録簿に書きます（レビュー中は本文を変えないため）。
 - **なぜ要るか。** 仕様 §10.3 は Technical Committee の3分の2の賛成を求めていますが、委員会の構成員も決定記録も公表されておらず、投票ができません。このため VAP の提案は1件も採択に進めません。VCP には 2026-12-13 から暫定手続（VCP-PROC-001）があります。
 - **これは §10.3 の手続ではありません。** この手続で採択した変更を、委員会の承認や §10.3 による承認とは書きません。手続を提案する人、受け入れを決める人、手続に縛られる人は同じ1人（Editor）で、決定記録に毎回そう書きます。
 - **沈黙は賛成ではありません。** コメントが0件なら「コメント0件」と記録し、VeritasChain 株式会社の外の誰もレビューしていないと決定記録に書きます。
