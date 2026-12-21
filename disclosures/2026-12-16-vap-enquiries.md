@@ -151,11 +151,15 @@ and VSO asked about the format. The editor’s second reply confirmed that an
 existing sample would do. VSO thanked the editor in a second follow-up.
 VSO has sent no sample. These exchanges fall outside both counts.
 
-By 17:09 JST on 21 December, the records show [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
-and fourteen follow-ups. Nine teams sent seventeen replies. One team reported
+By 18:00 JST on 21 December, the records show [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
+and fourteen follow-ups. Nine teams sent eighteen replies. One team reported
 passing the information to the relevant department. The proposal concerned the
 records needed to review a trading evaluation or payout decision. This group
 falls outside both enquiry counts. No team confirmed a pilot.
+
+[Three technical exchanges](2026-12-21-vap-evidence-checks.md) concerned authority,
+evidence of delivery and the scope of a file check. VSO replied in all three
+threads. Those messages are separate from both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
@@ -623,10 +627,13 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
 見本はまだ送っていない。いずれも両集計の対象外である。
 
-12月21日17時09分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
-追加連絡14通を確認した。9社の担当者から計17通の返信があり、うち1社は担当部署に情報を伝えたと回答した。
+12月21日18時00分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
+追加連絡14通を確認した。9社の担当者から計18通の返信があり、うち1社は担当部署に情報を伝えたと回答した。
 提案は取引審査の合否や報酬の支払い可否を事後に確認するための記録を扱った。
 両集計の対象外で、試行の実施が決まったとの連絡はない。
+
+[三つの技術的なやり取り](2026-12-21-vap-evidence-checks.md#日本語)では、権限、送達の証拠、
+ファイル検証の対象範囲を扱った。VSOは3件すべてに返信した。いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が28通。

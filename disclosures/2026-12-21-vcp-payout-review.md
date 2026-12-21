@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**21 December 2026, 17:09 JST (08:09 UTC)** · [日本語](#日本語)
+**21 December 2026, 18:00 JST (09:00 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -36,14 +36,15 @@ with the original enquiry.
 | Latest information for the enquiry | Enquiries | What happened |
 | --- | ---: | --- |
 | Support replies | 9 | Four teams declined. Three suggested other contacts. One offered to share the material internally. Another reported passing the information to the relevant department. |
-| Automatic acknowledgement only | 11 | A system recorded receipt. No staff reply was identified. |
+| Automatic notices only | 11 | Ten enquiries received only an acknowledgement. One also received an automatic closure notice. No staff reply was identified. |
 | Administrative routing and closure | 1 | A routing message and a ticket closure concerned the same request. |
 | No matching response found | 32 | Delivery and review remain unconfirmed. |
 | **Total** | **53** | **Initial emails only** |
 
-Nine teams sent seventeen replies. VSO sent fourteen follow-ups. The table
-counts each enquiry once, including the case in which a staff reply
-followed an automatic acknowledgement.
+Nine teams sent eighteen replies, including a courtesy reply after VSO
+thanked a team for suggesting a contact. VSO sent fourteen follow-ups.
+The table counts each enquiry once. A staff reply after an automatic
+acknowledgement counts in the first row only.
 
 One team initially treated the enquiry as a support request. VSO
 explained that a reviewer would need to identify the rule version and data
@@ -77,7 +78,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月21日 17時09分（日本時間）時点**
+**2026年12月21日 18時00分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -106,12 +107,13 @@ VSOは取引審査の合否や報酬の支払い可否など、一つの判定�
 | 照会ごとの状況 | 件数 | 経過 |
 | --- | ---: | --- |
 | 担当者から返信あり | 9 | 4社は見送り。3社は別の窓口を案内した。1社は資料の社内共有を申し出た。別の1社は担当部署に情報を伝えたと回答した。 |
-| 自動受付のみ | 11 | 受付通知が届いた。担当者の回答は未確認。 |
+| 自動通知のみ | 11 | 10件は自動受付のみ。1件は自動受付の後に自動終了通知も届いた。担当者の回答は未確認。 |
 | 窓口案内と受付終了 | 1 | 窓口案内と受付終了の通知を同じ依頼にまとめた。 |
 | 対応する返信を確認できず | 32 | 相手に届いたか、内容を確認したかは分からない。 |
 | **合計** | **53** | **初回のメールのみ** |
 
-9社の担当者から計17通の返信があり、VSOは追加連絡を14通送った。
+9社の担当者から計18通の返信があり、VSOは追加連絡を14通送った。
+担当者からの返信には、VSOが窓口案内にお礼を伝えた後に届いた挨拶1通を含む。
 自動受付の後に担当者から返信があった1社は、表の1行目だけに数えた。
 
 1社は当初、利用者からのサポート依頼として照会を受け付けた。

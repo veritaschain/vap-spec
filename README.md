@@ -262,12 +262,18 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
+A matching digest leaves questions about the signer’s authority, recipient
+acceptance and source coverage. Work through the three cases and compare
+them with the approval experiments
+([日本語](./disclosures/2026-12-21-vap-evidence-checks.md#日本語)).
+
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
 how to compare the rule in force with the rule the system used
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#日本語)).
 The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspondence)
-show how seventeen replies from nine teams relate to 53 initial emails.
+show how eighteen replies from nine teams relate to 53 initial emails.
 The table counts each enquiry once, even when staff reply after an automated notice
 ([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
 
