@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**21 December 2026, 11:00 JST (02:00 UTC)** · [日本語](#日本語)
+**21 December 2026, 12:05 JST (03:05 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -41,17 +41,21 @@ with the original enquiry.
 | No matching response found | 35 | Delivery and review remain unconfirmed. |
 | **Total** | **53** | **Initial emails only** |
 
-The six teams sent twelve replies. The two latest messages were a courtesy
-reply and a reminder about where to submit a proposal. Both came from teams
-already counted. One team replied after an automated acknowledgement, so
-the table counts that enquiry only in the first row.
+The records show thirteen replies from six teams and eleven follow-ups
+from VSO. The latest reply closed an existing exchange. It adds one
+message to the reply count and no new team. One team replied after an
+automated acknowledgement, so the table counts that enquiry only in
+the first row.
 
-The available records confirm nine follow-ups from VSO. VSO thanked the
-three teams that declined and closed those enquiries. The internal handoff
-remains unconfirmed. Of the two teams that suggested other contacts, VSO
-thanked one and sent the other a short description of the proposed check.
-That team repeated its routing advice. VSO has not sent the proposal to
-either suggested contact.
+VSO thanked the three teams that declined and closed those enquiries.
+The internal handoff remains unconfirmed. Of the two teams that suggested
+other contacts, VSO thanked one and described the proposed check to the
+other. VSO then put a separate submission on hold. VSO has not sent the
+proposal to either suggested contact.
+
+The follow-up count rose from nine to eleven. The correspondence history
+also confirmed an earlier message about the four-day example, so only
+one of the two additions was a new follow-up.
 
 No team reported a technical evaluation or agreed to start a pilot.
 
@@ -67,7 +71,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月21日 11時00分（日本時間）時点**
+**2026年12月21日 12時05分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -101,13 +105,16 @@ VSOは取引審査の合否や報酬の支払い可否など、一つの判定�
 | 対応する返信を確認できず | 35 | 相手に届いたか、内容を確認したかは分からない。 |
 | **合計** | **53** | **初回のメールのみ** |
 
-6社の担当者から計12通の返信があった。直近の2通は、お礼への返答と提出先の再案内で、いずれも既に数えた会社から届いた。
-うち1社は自動受付の後に担当者から返信があったため、表の1行目だけに数えた。
+記録で確認できたのは、6社の担当者からの返信13通とVSOからの追加連絡11通である。
+直近の返信は、既に数えた1社とのやり取りを締めくくるものだった。返信は1通増え、社数は変わらない。
+自動受付の後に担当者から返信があった1社は、表の1行目だけに数えた。
 
-現在の記録で確認できるVSOの追加連絡は9通。見送りの3社にはお礼を伝えて照会を終えた。
-社内共有を申し出た1社については、資料が担当部署に届いたかは未確認である。
-別の窓口を案内した2社のうち、1社にはお礼を伝え、もう1社には提案した確認方法の概要を送った。
-後者からは同じ窓口を再度案内された。どちらの案内先にも提案は送っていない。
+見送りの3社にはお礼を伝えて照会を終えた。社内共有を申し出た1社については、資料が担当部署に届いたかは未確認である。
+別の窓口を案内した2社のうち、1社にはお礼を伝え、もう1社には確認方法を説明した。
+その後、VSOは別窓口への提出を保留した。どちらの案内先にも提案は送っていない。
+
+追加連絡の集計は9通から11通に増えた。うち1通は4日間の例を扱った過去の送信分で、今回、やり取りの履歴から確認できた。
+新たに送ったのは1通である。
 
 技術評価の報告や試験導入への合意はなかった。
 
