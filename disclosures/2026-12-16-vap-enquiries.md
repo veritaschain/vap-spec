@@ -1,11 +1,38 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**21 December 2026, 23:00 JST (14:00 UTC)** · [日本語](#日本語)
+**22 December 2026, 01:00 JST (21 December, 16:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **83 institutions** sent **92 replies**. These include acknowledgements, routing advice
+Staff at **84 institutions** sent **94 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
+
+## Who checks an outsourced model update?
+
+On 22 December, an office that had [acknowledged the example][three] asked how
+the parties would divide the work and manage risk. VSO reopened the 15 December
+enquiry and described a fictional wallet service using synthetic data.
+
+| Who | Proposed responsibility | Evidence for one screening request |
+| --- | --- | --- |
+| Wallet provider | Set the policy, approve the release and make the final onboarding decision. | The approved file digest, intended use and environment. |
+| Technology partner | Deploy the release, run the model and return the result. The partner cannot approve its own changes. | A fresh digest of the file actually loaded, linked to the request and its result. |
+| Provider’s oversight team | Sample decisions and follow exceptions through resolution. | The comparison for the same request, any manual review and the outcome of the investigation. |
+
+If the measurement is missing, a reviewer cannot compare the files. Different
+digests show a mismatch. In either case, VSO proposed pausing automated
+processing, routing the application to a person and having the partner
+investigate before resuming. A match alone cannot tell a
+reviewer whether the screening result was correct.
+
+In a [separate simulation][controls], a copied digest and a measurement of the
+loaded file agreed until the file changed. VSO asked whether a sample record would
+help and is awaiting a reply. VSO sent no sample and tested no live service.
+
+A [separate reply about insurance filings](#which-model-produced-the-insurance-quote)
+closed an enquiry opened on 17 December. That leaves 950 open enquiries overall.
+One moved out of the first-reply column and the reopened enquiry moved into
+the further-reply column.
 
 ## Did the answer arrive in time?
 
@@ -89,7 +116,8 @@ remains in the notice count.
 Four first replies arrived between 06:00 and 07:00 JST. One team explained why
 a valid renewal signature could leave [both observation times unsupported][times].
 VSO thanked the team and closed that enquiry. Of the [other three enquiries][three],
-one closed after an acknowledgement. VSO awaits further replies on a payment example and a retry.
+one closed after an acknowledgement and [reopened on 22 December](#who-checks-an-outsourced-model-update).
+VSO also awaits further replies on a payment example and a retry.
 
 Earlier, a [second reply][quote] identified who keeps the link between an insurance
 quote and a software build. That enquiry stayed closed. Another office asked for
@@ -156,14 +184,14 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | Opened (JST) | Enquiries | Emails sent | Institutions replying | Staff replies | First pending | Further pending |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 150 | 24 | 30 | 91 | 6 |
-| 15 Dec | 71 | 78 | 4 | 4 | 63 | 1 |
+| 15 Dec | 71 | 79 | 4 | 5 | 63 | 2 |
 | 16 Dec | 295 | 314 | 19 | 19 | 270 | 8 |
-| 17 Dec | 543 | 589 | 36 | 39 | 502 | 9 |
-| **Total** | **1026** | **1131** | **83** | **92** | **926** | **24** |
+| 17 Dec | 543 | 590 | 37 | 40 | 501 | 9 |
+| **Total** | **1026** | **1133** | **84** | **94** | **925** | **25** |
 
-- **1,131 emails** comprise 1,026 initial messages, 28 resends or changes of address and 77 follow-ups.
+- **1,133 emails** comprise 1,026 initial messages, 28 resends or changes of address and 79 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **950 enquiries** await a reply. Of these, 926 await a first staff reply and 24 a further reply.
+- **950 enquiries** await a reply. Of these, 925 await a first staff reply and 25 a further reply.
   Of the 76 outside the waiting list, 59 had a staff reply, 14 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
@@ -213,7 +241,7 @@ are separate from both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
-one for 15 December, fourteen for 16 December and 29 for 17 December.
+two for 15 December, fourteen for 16 December and 30 for 17 December.
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
 
@@ -277,9 +305,15 @@ mailbox receiving forwarded mail was full. The notice matched the original
 message but failed sender authentication. Delivery remains uncertain, so VSO set that
 enquiry aside. At 12:06 JST, 50 enquiries awaited a first staff reply and none had received one.
 
-Since then, three institutions in this group have sent four staff replies, including
-[one clarification about the insurer’s records][quote]. VSO sent two follow-ups,
-bringing the group to 54 emails sent. VSO still awaits a first reply to 47 enquiries.
+Since then, four institutions in this group have sent five staff replies, including
+[one clarification about the insurer’s records][quote]. VSO sent three follow-ups,
+bringing the group to 55 emails sent. VSO still awaits a first reply to 46 enquiries.
+
+On 22 December, one office directed VSO to a public filing search. VSO thanked
+the respondent and closed the enquiry. The reply left open whether a particular
+filing includes a model’s revision history. Even with a complete history, a
+reviewer would still need the insurer’s records to link a specific release to
+an individual quote.
 
 Two automated notices also arrived for earlier enquiries. One reported an internal
 referral and the other acknowledged receipt of a document.
@@ -573,11 +607,33 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月21日 23時00分（日本時間）時点**
+**2026年12月22日 1時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**83機関の担当者から計92通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**84機関の担当者から計94通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
+
+### 委託先が更新したモデルを誰が確認するか
+
+12月22日、[以前に受領を知らせた機関][three-ja]から、役割分担とリスク管理について質問があった。
+VSOは12月15日に始めた照会を再開し、合成データを使う架空のデジタルウォレットを例に説明した。
+
+| 担当 | 想定する役割 | 1件の審査で確認する記録 |
+| --- | --- | --- |
+| ウォレット事業者 | 方針を定め、リリースを承認し、利用申込みの最終判断を行う。 | 承認したファイルのハッシュ値、用途、実行環境。 |
+| 技術委託先 | モデルを配備して実行し、審査結果を返す。自らの変更を承認する権限は持たない。 | 実際に読み込んだファイルから算出し、審査依頼と結果に結び付けたハッシュ値。 |
+| 事業者のリスク管理・コンプライアンス部門 | 判断を抽出して点検し、例外を解決まで追跡する。 | 同じ依頼についての照合結果、人による審査の有無と内容、調査結果。 |
+
+実測値がなければ、ファイルを照合できない。二つのハッシュ値が異なれば、不一致を確認できる。
+VSOはどちらの場合も自動処理を止め、人による審査に切り替え、再開前に委託先が原因を調べる案を示した。
+値が一致しても、審査結果が正しいかどうかは分からない。
+
+[別の模擬試験][controls]では、転記したハッシュ値と実際に読み込んだファイルの実測値は、ファイルを変更すると一致しなくなった。
+VSOは記録例が役立つかを尋ね、回答を待っている。
+記録例は送っておらず、実サービスの試験も行っていない。
+
+一方、12月17日に始めた[保険の届出資料に関する照会](#この保険料を算出したのはどのモデルか)は、初回の回答を受けて終了した。
+初回返信待ちが1件減り、再開した照会で続報待ちが1件増えたため、回答待ちの総数は950件で変わらない。
 
 ### 回答は判断に間に合ったか
 
@@ -643,7 +699,8 @@ VSOはお礼を伝えて照会を終えた。12月17日に照会したこの機�
 
 6時から7時の間に初めて返信があった4機関のうち、1機関からは更新受領証の署名が有効でも
 [どちらの観測時刻も裏付けられない理由][times-ja]について説明があった。VSOはお礼を伝え、この照会を終えた。
-[ほかの3件][three-ja]のうち、受領の連絡があった1件は完了とし、送金と再試行の例については続報を待っている。
+[ほかの3件][three-ja]のうち、受領の連絡でいったん完了した1件は[12月22日に再開した](#委託先が更新したモデルを誰が確認するか)。
+送金と再試行の例についても続報を待っている。
 
 これに先立ち、保険料の見積もりとソフトウェアの版を結ぶ記録の保管先について[2通目の返信][quote-ja]があった。
 この照会は完了のままとした。別の機関からは登録前に[説明を求められた][deletion-ja]。
@@ -695,13 +752,13 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | 照会開始日（日本時間） | 照会件数 | 送信通数 | 返信した機関数 | 担当者の返信通数 | 初回返信待ち | 続報待ち |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 150 | 24 | 30 | 91 | 6 |
-| 12月15日 | 71 | 78 | 4 | 4 | 63 | 1 |
+| 12月15日 | 71 | 79 | 4 | 5 | 63 | 2 |
 | 12月16日 | 295 | 314 | 19 | 19 | 270 | 8 |
-| 12月17日 | 543 | 589 | 36 | 39 | 502 | 9 |
-| **合計** | **1026** | **1131** | **83** | **92** | **926** | **24** |
+| 12月17日 | 543 | 590 | 37 | 40 | 501 | 9 |
+| **合計** | **1026** | **1133** | **84** | **94** | **925** | **25** |
 
-- **送信1,131通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡77通。2件ではウェブフォームも利用した。
-- **回答待ち950件**のうち、926件は担当者からの初回返信を、24件は続報を待っている。
+- **送信1,133通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡79通。2件ではウェブフォームも利用した。
+- **回答待ち950件**のうち、925件は担当者からの初回返信を、25件は続報を待っている。
   回答待ちから外した76件のうち、59件は担当者の返信があり、14件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
@@ -742,7 +799,7 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
-17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が14通、17日分が29通。
+17日13時37分以降の追加連絡は、14日分が7通、15日分が2通、16日分が14通、17日分が30通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
@@ -794,8 +851,12 @@ VSOの[模擬送金][payment-pilot]では、事業者側で既にテスト用の
 別の機関への照会では、転送先の容量超過を知らせる通知が届いた。送信原本と対応するものの、通知の送信元認証に失敗した。
 窓口まで届いたか確認できないため、この1件を回答待ちから外した。この時点では50件が初回返信待ちで、担当者からの返信はなかった。
 
-その後、3機関の担当者から、[保険会社の記録についての続報][quote-ja]を含む計4通の返信があった。
-VSOは追加で2通送り、このグループの送信は計54通となった。残る47件は初回返信を待っている。
+その後、4機関の担当者から、[保険会社の記録についての続報][quote-ja]を含む計5通の返信があった。
+VSOは追加で3通送り、このグループの送信は計55通となった。残る46件は初回返信を待っている。
+
+12月22日、1機関から公開の届出資料を検索できる窓口の案内があり、VSOはお礼を伝えて照会を終えた。
+特定の届出にモデルの改訂履歴が含まれるかは未確認である。仮に改訂履歴がすべてそろっていても、
+個別の見積もりにどの版を使ったかを確かめるには、保険会社の記録が別途必要になる。
 
 以前の照会にも、担当部署への転送と文書の受領を知らせる自動通知が各1件届いた。
 
