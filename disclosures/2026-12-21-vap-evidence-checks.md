@@ -86,7 +86,7 @@ requests, then compare their reports field by field.
 
 ## Receipt of a link
 
-VSO received four further messages on the same three topics and sent
+VSO received four technical follow-ups on the same three topics and sent
 two replies. One message closed the discussion of how to report an
 unsent packet. Two concerned the scope of the file check and the limits
 of a workload estimate. VSO addressed both in one reply. An estimate for a
@@ -104,7 +104,10 @@ Keep any recipient decision as a separate event tied to the exact file.
 A sender testing both sides of an exchange cannot establish that a
 different recipient accepted the file.
 
-All four messages and both replies stay outside the enquiry and pilot counts.
+The sender later confirmed recording only the arrival of the message.
+That confirmation leaves acceptance of the file open. The four technical
+follow-ups, this administrative confirmation and both replies stay outside
+the enquiry and pilot counts.
 
 These examples change no VAP or VCP requirement. VSO prepared this note
 with AI assistance.
@@ -184,7 +187,7 @@ VeritasChain Standards Organization（VSO）は同じ相手から三つのスレ
 
 ### リンクの受信と資料の受入
 
-その後、同じ三つの論点で4通の連絡を受け、VSOは2通返信した。
+その後、同じ三つの論点で技術的な連絡を4通受け、VSOは2通返信した。
 1通は、未送信の資料をどう報告するかについての議論を終える連絡だった。
 ファイル検証の対象範囲と処理量の見積もりに関する2通には、まとめて返信した。
 小規模な処理の見積もりだけでは、大規模な処理への外挿値は未検証のままである。
@@ -198,7 +201,8 @@ VeritasChain Standards Organization（VSO）は同じ相手から三つのスレ
 受領者の判断は、対象ファイルに結び付けた別の出来事として記録する。
 送信者が受領者も兼ねた試験から、別の受領者がそのファイルを受け入れたとはいえない。
 
-追加の受信4通と返信2通も、照会集計と試行の件数には含めていない。
+後に送信者から、受領の記録をメールの到着に限ったとの確認があった。資料の受入は引き続き保留である。
+追加の技術連絡4通、事務的な確認1通、VSOの返信2通も、照会集計と試行の件数には含めていない。
 
 VAP・VCPの要件に変更はない。VSOは本記録の作成にAIを使用した。
 
