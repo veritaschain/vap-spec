@@ -300,6 +300,11 @@ ask which write a late confirmation identifies and whether that write met its de
 [Seven comparisons](./experiments/publication-review/for-review/README.md#deadlines)
 reuse those records to test separate deadlines for the write, the reply and downstream processing.
 
+[Review a USD 500 invoice](./experiments/invoice-review/worksheet.md) on paper or with Node.js.
+Follow a payment back to the vendor record, compare order revisions and distinguish batch acceptance
+from individual outcomes. Use one signed checkpoint to test which comparisons the available records support.
+[22 worked examples](./experiments/invoice-review/README.md) · [日本語](./experiments/invoice-review/README.md#日本語)
+
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
@@ -382,8 +387,8 @@ It asks whether a reviewer can establish that a model was approved before it ran
 
 | Record | Outcome and scope |
 |--------|-------------------|
-| Byte checks ([checker](./experiments/ltep/ca01/verify.mjs)) | The [17 December recheck](./experiments/ltep/ca01/first-party-results.md#recheck-on-17-december-2026) verified 8 Ed25519 signatures and matched 9 SHA-256 fields on the 6 December input. It traces both receipt digests back to the signed approval. |
-| VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | All 58 tests in seven suites passed locally. These cover receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9), authority lookups (8), [approval scope](./experiments/ltep/ca01/first-party-results.md#approval-scope) (7) and [retry evidence](./experiments/ltep/ca01/first-party-results.md#retry-evidence) (8). These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
+| Byte checks ([checker](./experiments/ltep/ca01/verify.mjs)) | The [21 December recheck](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026) verified 8 Ed25519 signatures and matched 9 SHA-256 fields on the 6 December input. The checker output matched the 17 December run. |
+| VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
 | [VAP enquiries][enquiries] | As of 10:00 JST on 21 December, staff at 80 of 1,026 institutions had sent 89 replies. None reported validating VAP. |

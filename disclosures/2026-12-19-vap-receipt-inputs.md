@@ -50,8 +50,10 @@ Two questions remain for any revision. Can a reviewer report one property
 with only the input for that comparison? Does the statement digest
 comparison apply only to inclusion proofs?
 
-VSO did not run a verifier for this example. The proposal changes no VAP
-requirement. The [earlier reporting example][report] explains why a report
+The original exchange used a paper example. On 21 December VSO ran a
+[separate four-entry simulation](../experiments/invoice-review/README.md#receipt-comparison).
+It holds one receipt fixed while varying the statement and earlier checkpoint available for comparison.
+The two revision questions remain open. The proposal changes no VAP requirement. The [earlier reporting example][report] explains why a report
 should identify the checks a reviewer actually performed. VSO prepared
 this note with AI assistance.
 
@@ -104,7 +106,10 @@ VSOは技術的な意見を1通送信した。配信経路の一つで掲載審�
 今後の改訂で確認したい点は二つある。片方の照合資料だけで、その結果を単独で報告してよいか。
 文書のハッシュ値を照合する対象は包含証明だけか。
 
-VSOは両方の証明を含む受領証の検証コードを実行していない。VAPの要件にも変更はない。
+当初の意見交換では紙上の例を用いた。12月21日にVSOは別途、
+[4件のログを使った合成試験](../experiments/invoice-review/README.md#日本語)で、
+同じ受領証について照合に使える文書と過去ルートを変えた。上記の2点は引き続き検討事項で、
+VAPの要件に変更はない。
 [以前の報告例][report-ja]では、実施した確認項目を明記する理由を説明している。
 VSOがAIの補助を受けてこの記録を作成した。
 
