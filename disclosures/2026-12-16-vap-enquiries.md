@@ -1,10 +1,10 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**22 December 2026, 04:06 JST (21 December, 19:06 UTC)** · [日本語](#日本語)
+**22 December 2026, 05:04 JST (21 December, 20:04 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **87 institutions** sent **98 replies**. These include acknowledgements, routing advice
+Staff at **88 institutions** sent **99 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
 ## Who checks an outsourced model update?
@@ -38,7 +38,19 @@ The two replies and two follow-ups on this question belong to one institution
 in the 15 December row. In the 17 December row, a
 [reply about insurance filings](#which-model-produced-the-insurance-quote)
 closed one enquiry. Two [renewal enquiries](#which-build-produced-the-renewal-score) now await
-further replies. Overall, 948 enquiries remain open.
+further replies.
+
+## Did the supplier deliver the file the team tested?
+
+On 22 December, an office proposed discussing the scope of an exercise that
+VSO sent on 16 December. In the example, a supplier replaces a model file
+without changing its version label. VSO asked whether comparing the two
+digests would show if the file delivered for deployment matched the file the
+team tested.
+
+The invitation counts as a first staff reply. The office gave no technical
+assessment. VSO has yet to respond or schedule a meeting, so the next step
+rests with VSO. Across all groups in the table, 947 enquiries await a staff reply.
 
 ## Did the answer arrive in time?
 
@@ -191,14 +203,14 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 151 | 25 | 31 | 90 | 6 |
 | 15 Dec | 71 | 80 | 4 | 6 | 63 | 1 |
-| 16 Dec | 295 | 314 | 19 | 19 | 270 | 8 |
+| 16 Dec | 295 | 314 | 20 | 20 | 269 | 8 |
 | 17 Dec | 543 | 592 | 39 | 42 | 499 | 11 |
-| **Total** | **1026** | **1137** | **87** | **98** | **922** | **26** |
+| **Total** | **1026** | **1137** | **88** | **99** | **921** | **26** |
 
 - **1,137 emails** comprise 1,026 initial messages, 28 resends or changes of address and 83 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **948 enquiries** await a reply. Of these, 922 await a first staff reply and 26 a further reply.
-  Of the 78 outside the waiting list, 61 had a staff reply, 14 had delivery or mailbox issues
+- **947 enquiries** await a reply. Of these, 921 await a first staff reply and 26 a further reply.
+  Of the 79 outside the waiting list, 62 had a staff reply, 14 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
   By 10:47 JST on 19 December, seven delay notices concerned five enquiries. Three original attempts
@@ -213,9 +225,10 @@ By 21 December, VSO had sent [88 other initial emails and ten follow-ups][separa
 Eight institutions sent eleven staff replies in that group. The table and totals above exclude that group.
 
 After the 10:47 JST count on 19 December, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
-about interpreting a result after a policy change. One person responded.
-VSO replied with a proposal to keep the original and later results separate.
-This exchange falls outside both counts.
+about interpreting a result after a policy change. Two people responded and
+VSO replied to each. The first exchange concerned preserving the original
+assessment. The second concerned [using it for a decision today](2026-12-19-vap-policy-history.md#can-a-reproducible-result-authorize-a-payment-today).
+Both exchanges fall outside the two enquiry counts.
 
 A second message asked [which receipt checks a reviewer can report](2026-12-19-vap-receipt-inputs.md)
 when only one comparison input is available. A routing notice and one technical
@@ -641,10 +654,10 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月22日 4時06分（日本時間）時点**
+**2026年12月22日 5時04分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**87機関の担当者から計98通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**88機関の担当者から計99通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
 ### 委託先が更新したモデルを誰が確認するか
@@ -671,7 +684,16 @@ VSOが記録例の要否を尋ねたところ、先方はこの架空の事例�
 この件の返信2通とVSOの追加連絡2通は、いずれも同じ1機関に関するため、12月15日の行に含めた。
 12月17日に始めた照会のうち、[保険の届出資料に関する1件](#この保険料を算出したのはどのモデルか)は初回の回答を受けて終了し、
 [保険更新に関する2件](#更新時のスコアを算出したのはどの版か)は続報待ちに移った。
-全体の回答待ちは948件となった。
+
+### 試験したファイルと納品されたファイルは同じか
+
+12月16日に送った演習案について、22日に1機関から、範囲を確認するために面談したいとの連絡があった。
+この例では、提供元が版名を変えずにモデルファイルを差し替える。VSOは、試験したファイルと
+導入用に受け取ったファイルのハッシュ値を比べて、同じものか確認できるかを尋ねていた。
+
+面談の打診を担当者からの初回返信1通として数えた。技術評価は受けていない。
+VSOはまだ返信しておらず、面談日程も未定である。次の対応はVSO側にあるため、この件は回答待ちから外した。
+表全体の回答待ちは947件となった。
 
 ### 回答は判断に間に合ったか
 
@@ -791,13 +813,13 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 151 | 25 | 31 | 90 | 6 |
 | 12月15日 | 71 | 80 | 4 | 6 | 63 | 1 |
-| 12月16日 | 295 | 314 | 19 | 19 | 270 | 8 |
+| 12月16日 | 295 | 314 | 20 | 20 | 269 | 8 |
 | 12月17日 | 543 | 592 | 39 | 42 | 499 | 11 |
-| **合計** | **1026** | **1137** | **87** | **98** | **922** | **26** |
+| **合計** | **1026** | **1137** | **88** | **99** | **921** | **26** |
 
 - **送信1,137通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡83通。2件ではウェブフォームも利用した。
-- **回答待ち948件**のうち、922件は担当者からの初回返信を、26件は続報を待っている。
-  回答待ちから外した78件のうち、61件は担当者の返信があり、14件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
+- **回答待ち947件**のうち、921件は担当者からの初回返信を、26件は続報を待っている。
+  回答待ちから外した79件のうち、62件は担当者の返信があり、14件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
   不達となった1件の再送分に遅延通知が2通届き、累計は**同じ5件に対して9通**となった。
@@ -809,8 +831,9 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 このグループでは8機関の担当者から計11通の返信があった。上の表と集計には含めていない。
 
 12月19日10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
-別途意見を求めた。1人から技術的な回答があり、VSOは当初の結果と再評価の結果を分けて残す案を返信した。
-このやり取りはどちらの集計にも含めていない。
+別途意見を求めた。2人から技術的な回答があり、VSOはそれぞれに返信した。
+1人目とは当初の判定結果の保存について、2人目とは[その結果を現在の判断に使えるか](2026-12-19-vap-policy-history.md#過去の判定を再現できれば今の支払いを許可できるか)について
+意見を交わした。いずれも二つの照会集計には含めていない。
 
 別の1通では、照合資料が片方しかないときに[受領証の検証結果をどこまで報告できるか](2026-12-19-vap-receipt-inputs.md#日本語)を尋ねた。
 配信に関する事務通知と技術的な回答がそれぞれ1通届いた。VSOは12月21日（日本時間）に、

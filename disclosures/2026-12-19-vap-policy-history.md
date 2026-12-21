@@ -1,6 +1,6 @@
 # Which policy governed the original check?
 
-**19 December 2026** · [日本語](#日本語)
+**19 December 2026 · Updated 22 December 2026** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO) sent one request for technical
 feedback on the Verifiable AI Provenance Framework (VAP). VSO asked two
@@ -14,7 +14,7 @@ questions.
 
 ## What the reply added
 
-One technical reply suggested treating a runtime observation as evidence
+The first respondent suggested treating a runtime observation as evidence
 when the way it was collected and protected ties it to the system that
 produced it. The respondent proposed linking each result to the policy
 identifier and version, its digest and the time of the check, with the
@@ -33,8 +33,38 @@ repeat the check. A new check under a revised policy gets its own result.
 If the original policy or required inputs are missing, a reviewer can report
 the earlier result but cannot claim to have reproduced it.
 
-VSO invited further feedback. This exchange records one person’s view and
-a proposal from VSO. It establishes no consensus or adoption.
+VSO invited further feedback. These exchanges establish no consensus or adoption.
+
+## Can a reproducible result authorize a payment today?
+
+On 22 December, a second respondent asked how an automated system should
+decide whether it can still rely on an earlier assessment. VSO replied that
+the system should preserve the original result and record a separate decision
+for the action it is considering now.
+
+The verifier assesses evidence. The relying party applies its own policy to
+the result when deciding whether to act. [RFC 9334, Section 3][roles] describes
+those roles. [Section 10][freshness] explains how a policy can limit the age
+of a result.
+
+Suppose a payment service requires an assessment no more than five minutes
+old. At 11:00, it reproduces the earlier assessment from saved inputs. In this
+example, those inputs suffice to repeat the check even if the original time
+is unknown. Replaying the check does not reset the assessment time.
+
+| Original assessment time | What the service can establish at 11:00 | Action under the example policy |
+| --- | --- | --- |
+| 10:00 | The assessment is 60 minutes old. | Withhold automatic release. The age limit was exceeded. |
+| Unknown, with no other time evidence | The service cannot establish the age. | Withhold automatic release. The age is unknown. |
+
+Both decisions stop the payment from going out automatically. The first
+records a failed requirement. The second records missing evidence. A system
+that stores only the original positive result loses that distinction.
+
+VSO proposed linking the new decision to the original result and recording the
+requested action, current policy version, decision time, outcome and reason.
+The five-minute limit is illustrative. This example describes a proposal for
+VAP. It is separate from the historical policy tests below.
 
 ## Separate preservation enquiry
 
@@ -91,8 +121,8 @@ Verifiable AI Provenance Framework（VAP）について技術的な意見を求�
 
 ### 技術的な回答とVSOの返信
 
-技術的な回答が1通あった。実行時の観測記録は、収集・保護の方法からどのシステムが生成したかを
-確認できる場合に、証拠として扱うという意見だった。判定結果には基準の識別子と版、ダイジェスト、
+最初の回答者は、実行時の観測記録をどのシステムが生成したかを収集・保護の方法から確認できる場合に、
+その記録を証拠として扱うよう提案した。判定結果には基準の識別子と版、ダイジェスト、
 判定時刻を結び付け、基準の原文は別に保管する案も示された。
 
 VSOは、監査時に観測記録、検証者の判定結果、後から加わる説明を区別できるようにしたいと返信した。
@@ -104,7 +134,29 @@ VSOは、監査時に観測記録、検証者の判定結果、後から加わ�
 改訂後の基準で再評価するときは、結果を別に残す。当時の基準や必要な入力が欠けている場合、過去の判定結果を
 報告することはできても、その判定を再現したとは言えない。
 
-VSOは引き続き意見を求めている。ここに記載したのは個人の見解とVSOの提案であり、合意や採用は確認していない。
+VSOは引き続き意見を求めた。これらのやり取りから合意や採用は確認できない。
+
+### 過去の判定を再現できれば今の支払いを許可できるか
+
+12月22日、別の回答者から、過去の判定を今も利用できるか、自動処理を行うシステムはどう判断するのかと
+質問があった。VSOは、当時の判定結果をそのまま残し、今求められている操作について別に判断を記録する案を返信した。
+
+検証者は証拠を評価する。その結果を利用する側は、自らの基準を当てはめて実行の可否を決める。
+[RFC 9334第3節][roles]はこの役割分担を、[第10節][freshness]は結果の古さを基準に照らして判断する方法を説明している。
+
+例えば、支払いの自動実行には直近5分以内の判定が必要だとする。ここでは元の判定時刻が不明でも、
+保存した入力があれば同じ判定を再現できると仮定する。11時に再現しても、元の判定時刻は変わらない。
+
+| 元の判定時刻 | 11時に確認できること | この例での対応 |
+| --- | --- | --- |
+| 10時 | 判定から60分が経過している。 | 許容時間を超えたため、自動実行を見送る。 |
+| 不明で、ほかに時刻の証拠もない | 判定からの経過時間を確かめられない。 | 経過時間が不明のため、自動実行を見送る。 |
+
+どちらも支払いは自動実行されない。前者では条件を満たさないことが分かり、後者では判断に必要な証拠が足りない。
+元の判定で条件を満たしたという記録だけでは、この違いが残らない。
+
+VSOは、今回の判断を元の判定結果に結び付け、求められた操作、現行基準の版、判断時刻、結論、理由を記録するよう提案した。
+5分という制限は説明用の仮定である。この例はVAPへの提案であり、以下の模擬試験には含まれない。
 
 ### 長期保全に関する別の照会
 
@@ -136,6 +188,8 @@ VSOが[検証コード][checker]の `model_cases()` を実行したところ、H
 記録上の版と照合した例である。実際のサービスで検証者がどの基準を使ったかは分からない。
 VSOがAIの補助を受けて実施した比較であり、外部レビューや採用を示すものではない。
 
+[roles]: https://www.rfc-editor.org/rfc/rfc9334.html#section-3
+[freshness]: https://www.rfc-editor.org/rfc/rfc9334.html#section-10
 [counts]: 2026-12-16-vap-enquiries.md#how-to-read-the-figures
 [counts-ja]: 2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計
 [ltep]: ../proposals/ltep/README.md
