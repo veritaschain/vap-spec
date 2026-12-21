@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build VAP v1.3 Working Draft 1 from VAP v1.2.0 Draft 3.
+"""Build the VAP next-revision Working Draft 2 (version unassigned) from VAP v1.2.0 Draft 3.
 
 The baseline text is kept. Candidate text is copied verbatim from the pinned
 proposal files and inserted at the clause it targets, inside marked blocks.
@@ -176,17 +176,17 @@ old_head = t[:t.index("> **Implementation status (mandatory disclosure).**")]
 assert old_head.startswith("# Verifiable AI Provenance Framework (VAP)") and "**Change Control:**" in old_head
 rep("header", old_head, """# Verifiable AI Provenance Framework (VAP)
 
-## Framework Specification v1.3 — Working Draft 1
+## Framework Specification — Working Draft 2 for the next revision (version unassigned)
 
 **Document ID:** VSO-VAP-SPEC-001
-**Status:** Working Draft 1 (WD1) of a possible v1.3. **Unadopted.** No change proposal for v1.2 → v1.3 has been submitted, no public review has opened, and no decision has been taken under §10.3. Every change shown in this draft is a candidate. VAP v1.2.0 (Draft Specification, Draft 3) remains the current specification and its requirements remain controlling.
-**Version:** 1.3.0-WD1. This is a working label. Every source proposal records its target release as undecided.
+**Status:** Working Draft 2 (WD2) for the next revision of this specification. **Unadopted.** No version number is assigned to that revision. No change proposal for a revision after v1.2 has been submitted, no public review has opened, and no decision has been taken under §10.3. Every change shown in this draft is a candidate. VAP v1.2.0 (Draft Specification, Draft 3) remains the current specification and its requirements remain controlling.
+**Version:** Unassigned. Every source proposal records its target release as undecided. This document was first published on 21 December 2026 as "v1.3 Working Draft 1" (working label 1.3.0-WD1, SHA-256 `d1e39f727c1c67e65d84362a56847cdcfa7c1b72a301dd0c770e90d7b5694248`, vap-spec commit `6a65478c66ab65eca507e070d15a798737cf29d6`). The version number in that label was a working label only and is removed here. WD2 differs from that document only in its title, its labels and the notes that mention a version. No baseline text and no candidate text is changed.
 **Date:** 2026-12-21
 **Baseline:** VAP v1.2.0 Draft 3, `spec/v1.2/VAP_Framework_Specification.md`, SHA-256 `""" + BASE_SHA + """`, at vap-spec commit `""" + HEAD + """`. The baseline text is reproduced unchanged. Everything this draft adds is inside a marked block. Folds and errata to v1.2.0 Draft 3 continue under existing practice (Appendix D, ERRATA) and are not replaced by this draft.
 **Maintainer:** VeritasChain Standards Organization (VSO)
 **License:** CC BY 4.0 International
 **Website:** <https://veritaschain.org>
-**Change Control:** VSO-VAP-CHANGE-001 governs v1.1 → v1.2 (§1.7). No change-control document exists for v1.2 → v1.3. The identifier VSO-VAP-CHANGE-002 appears in CHANGE-001 Annex C for deferred work and is not assigned to this draft.
+**Change Control:** VSO-VAP-CHANGE-001 governs v1.1 → v1.2 (§1.7). No change-control document exists for a revision after v1.2. The identifier VSO-VAP-CHANGE-002 appears in CHANGE-001 Annex C for deferred work and is not assigned to this draft.
 **Preparation:** drafted with AI assistance (Claude, Anthropic) on the maintainer's instruction. First-party; no independent review has been recorded.
 
 """)
@@ -241,7 +241,7 @@ Relative links inside a copied block are those of its source file.
 | D1, D2 | Subjects deferred in CHANGE-001 Annex C: generalizing later VCP constructs; INT-005 from SHOULD to MUST | Deferred; preparation not done |
 | — | Common Evidence Pack container (§9.3 names it as a candidate for v1.3) | No text exists |
 | P14 | Compromise of the hosting or execution environment (gaps G1–G4) | Informative record; no candidate text |
-| — | The value of `vap_version` in a v1.3 event, and what a v1.2 verifier does with it (§7.1, §10.4) | Not assigned |
+| — | The value of `vap_version` in an event of the next revision, and what a v1.2 verifier does with it (§7.1, §10.4) | Not assigned |
 | P3–P10 | Domain evidence proposals (incident bindings, cloud credentials, payment APIs, wallets, school AI, consumer agents, LAP, AI-assisted changes) | Kept as review material for the core subjects. No domain-specific normative text is proposed |
 
 ### Not proposed for any release
@@ -278,7 +278,7 @@ chunks["P13-bound"] = "\n".join(l for l in C13[3].split("\n") if l.startswith(">
 assert chunks["P13-bound"].count("\n") == 1
 
 ins_after("s1.7", "Where this specification and CHANGE-001 differ in detail, this specification prevails.\n",
-          "\n> **[WD] Change control for v1.3.** No change proposal for v1.2 → v1.3 exists. §10.3 requires a submitted change proposal, 30 days of public review, Technical Committee deliberation, approval by a two-thirds majority, and release of the proposal as a normative annex. The v1.2 known issues record that no membership, appointment or decision record of a VAP Technical Committee has been published. Until those inputs exist, this draft and every candidate in it remain discussion material.\n")
+          "\n> **[WD] Change control for the next revision.** No change proposal for a revision after v1.2 exists. §10.3 requires a submitted change proposal, 30 days of public review, Technical Committee deliberation, approval by a two-thirds majority, and release of the proposal as a normative annex. The v1.2 known issues record that no membership, appointment or decision record of a VAP Technical Committee has been published. Until those inputs exist, this draft and every candidate in it remain discussion material.\n")
 
 # ------------------------------------------------------------ §4.1
 ins_after("s4.1.2", "and MUST require disclosure of this limitation when evidence is presented to authorities.\n",
@@ -349,10 +349,10 @@ ins_after("s9.3", "a common container format is a candidate for VAP v1.3 (see VS
 
 # ------------------------------------------------------------ §10
 ins_after("s10.3", "5. **Release** (the change proposal becomes a normative annex of the revised specification)\n",
-          "\n> **[WD] Status of this process for v1.3.** None of the five steps has been taken for any candidate in this draft. The repository holds a preparation document for the change path (`governance/PROPOSED-CHANGE-PROCESS.md`), which is a discussion draft, not adopted and not effective, and which cannot shorten the 30-day review. VCP and VAP are separately governed: a VCP review window or decision does not open, close or approve a VAP proposal.\n")
+          "\n> **[WD] Status of this process for the next revision.** None of the five steps has been taken for any candidate in this draft. The repository holds a preparation document for the change path (`governance/PROPOSED-CHANGE-PROCESS.md`), which is a discussion draft, not adopted and not effective, and which cannot shorten the 30-day review. VCP and VAP are separately governed: a VCP review window or decision does not open, close or approve a VAP proposal.\n")
 
 ins_after("s10.4", "| DVP / AAP / EIP / IAP | — | MUST target VAP v1.2 at first release |\n",
-          "\n> **[WD-12] v1.3 working draft.** No column is added for v1.3. The compatibility of any profile or capability with the candidates in this draft has not been assessed, and WD-02 and WD-04 would require each profile to change the bytes it signs or hashes (see \"Effect on profiles\" in the status section).\n>\n"
+          "\n> **[WD-12] Working draft.** No column is added for a later version. The compatibility of any profile or capability with the candidates in this draft has not been assessed, and WD-02 and WD-04 would require each profile to change the bytes it signs or hashes (see \"Effect on profiles\" in the status section).\n>\n"
           "> **Editorial note on CAP.** The cap-spec README (commit `cd2522e`) records that CAP's draft mapping identifies unresolved divergences including external anchoring at the Bronze tier. The paragraph below names the lowest-tier anchoring divergence for CPP only; the same point applies to CAP Bronze.\n")
 
 ins_after("s11.4", "Submission of a document to a standards body does not imply endorsement,\nadoption, or approval by that body.\n",
@@ -363,7 +363,7 @@ ins_after("appA", "| **CAB**          | Conformity Assessment Body — independe
           "\n> **[WD-05, WD-02, WD-10]** Candidate entries for *Attributable*, *Bound* and *Scope declaration* are shown in §1.5.\n")
 
 rep("appB", "| 1.2.0 (Draft 2) | 2026-06-10 |",
-    "| 1.3.0-WD1 (working draft, unadopted) | 2026-12-21 | Working draft of a possible v1.3. The v1.2.0 Draft 3 text is reproduced unchanged; candidate text from the unadopted proposals P1, P2 (one term), P11, P12 and P13 is shown in marked blocks at the clauses it targets. No requirement, field, wire format, conformance level, registry entry or compatibility status is changed. No change proposal, review or decision exists | VSO maintainer (first-party, AI-assisted) |\n"
+    "| Unassigned — Working Draft 2 (unadopted) | 2026-12-21 | Working draft for the next revision; no version number is assigned. First published the same day under the working label 1.3.0-WD1. The v1.2.0 Draft 3 text is reproduced unchanged; candidate text from the unadopted proposals P1, P2 (one term), P11, P12 and P13 is shown in marked blocks at the clauses it targets. No requirement, field, wire format, conformance level, registry entry or compatibility status is changed. No change proposal, review or decision exists | VSO maintainer (first-party, AI-assisted) |\n"
     "| 1.2.0 (Draft 2) | 2026-06-10 |")
 
 APP = ("## Appendix E: Renewal Statements — Candidate Outline (WD-11)\n\n"
@@ -376,9 +376,9 @@ APP = ("## Appendix E: Renewal Statements — Candidate Outline (WD-11)\n\n"
 ins_before("appEF", "## ERRATA\n", APP)
 
 rep("footer", "*End of Verifiable AI Provenance Framework (VAP) Specification v1.2*",
-    "*End of Verifiable AI Provenance Framework (VAP) Specification v1.3 — Working Draft 1 (unadopted)*")
+    "*End of Verifiable AI Provenance Framework (VAP) Specification — Working Draft 2 for the next revision (version unassigned, unadopted)*")
 
-out = OUT / "VAP_Framework_Specification_v1_3_WD1.md"
+out = OUT / "VAP_Framework_Specification_next-revision_WD2.md"
 out.write_text(t, encoding="utf-8")
 (OUT / "chunks.json").write_text(json.dumps(chunks, ensure_ascii=False, indent=1), encoding="utf-8")
 print("applied", len(applied), "edits;", len(chunks), "verbatim chunks")

@@ -1,16 +1,16 @@
 # Verifiable AI Provenance Framework (VAP)
 
-## Framework Specification v1.3 — Working Draft 1
+## Framework Specification — Working Draft 2 for the next revision (version unassigned)
 
 **Document ID:** VSO-VAP-SPEC-001
-**Status:** Working Draft 1 (WD1) of a possible v1.3. **Unadopted.** No change proposal for v1.2 → v1.3 has been submitted, no public review has opened, and no decision has been taken under §10.3. Every change shown in this draft is a candidate. VAP v1.2.0 (Draft Specification, Draft 3) remains the current specification and its requirements remain controlling.
-**Version:** 1.3.0-WD1. This is a working label. Every source proposal records its target release as undecided.
+**Status:** Working Draft 2 (WD2) for the next revision of this specification. **Unadopted.** No version number is assigned to that revision. No change proposal for a revision after v1.2 has been submitted, no public review has opened, and no decision has been taken under §10.3. Every change shown in this draft is a candidate. VAP v1.2.0 (Draft Specification, Draft 3) remains the current specification and its requirements remain controlling.
+**Version:** Unassigned. Every source proposal records its target release as undecided. This document was first published on 21 December 2026 as "v1.3 Working Draft 1" (working label 1.3.0-WD1, SHA-256 `d1e39f727c1c67e65d84362a56847cdcfa7c1b72a301dd0c770e90d7b5694248`, vap-spec commit `6a65478c66ab65eca507e070d15a798737cf29d6`). The version number in that label was a working label only and is removed here. WD2 differs from that document only in its title, its labels and the notes that mention a version. No baseline text and no candidate text is changed.
 **Date:** 2026-12-21
 **Baseline:** VAP v1.2.0 Draft 3, `spec/v1.2/VAP_Framework_Specification.md`, SHA-256 `a35d5e082fd4b2f9921a78b1a71df263018320375e09fa18cf81533a18a19998`, at vap-spec commit `d1a263b6600f135de03c147e82e1e5247cfd8747`. The baseline text is reproduced unchanged. Everything this draft adds is inside a marked block. Folds and errata to v1.2.0 Draft 3 continue under existing practice (Appendix D, ERRATA) and are not replaced by this draft.
 **Maintainer:** VeritasChain Standards Organization (VSO)
 **License:** CC BY 4.0 International
 **Website:** <https://veritaschain.org>
-**Change Control:** VSO-VAP-CHANGE-001 governs v1.1 → v1.2 (§1.7). No change-control document exists for v1.2 → v1.3. The identifier VSO-VAP-CHANGE-002 appears in CHANGE-001 Annex C for deferred work and is not assigned to this draft.
+**Change Control:** VSO-VAP-CHANGE-001 governs v1.1 → v1.2 (§1.7). No change-control document exists for a revision after v1.2. The identifier VSO-VAP-CHANGE-002 appears in CHANGE-001 Annex C for deferred work and is not assigned to this draft.
 **Preparation:** drafted with AI assistance (Claude, Anthropic) on the maintainer's instruction. First-party; no independent review has been recorded.
 
 > **Implementation status (mandatory disclosure).** The published September 2026
@@ -90,7 +90,7 @@ Relative links inside a copied block are those of its source file.
 | D1, D2 | Subjects deferred in CHANGE-001 Annex C: generalizing later VCP constructs; INT-005 from SHOULD to MUST | Deferred; preparation not done |
 | — | Common Evidence Pack container (§9.3 names it as a candidate for v1.3) | No text exists |
 | P14 | Compromise of the hosting or execution environment (gaps G1–G4) | Informative record; no candidate text |
-| — | The value of `vap_version` in a v1.3 event, and what a v1.2 verifier does with it (§7.1, §10.4) | Not assigned |
+| — | The value of `vap_version` in an event of the next revision, and what a v1.2 verifier does with it (§7.1, §10.4) | Not assigned |
 | P3–P10 | Domain evidence proposals (incident bindings, cloud credentials, payment APIs, wallets, school AI, consumer agents, LAP, AI-assisted changes) | Kept as review material for the core subjects. No domain-specific normative text is proposed |
 
 ### Not proposed for any release
@@ -291,7 +291,7 @@ Profiles SHOULD adopt this statement verbatim.
 
 Changes between v1.1 and v1.2 are governed by **VSO-VAP-CHANGE-001**, which is a normative annex of this specification. CHANGE-001 records: the problem statement (VAP/VCP normative misalignment), change classification (zero wire-format breaking changes; certification-level tightening), the migration plan and grace periods, the compatibility matrix, deferred items, and the Technical Committee decision log. Where this specification and CHANGE-001 differ in detail, this specification prevails.
 
-> **[WD] Change control for v1.3.** No change proposal for v1.2 → v1.3 exists. §10.3 requires a submitted change proposal, 30 days of public review, Technical Committee deliberation, approval by a two-thirds majority, and release of the proposal as a normative annex. The v1.2 known issues record that no membership, appointment or decision record of a VAP Technical Committee has been published. Until those inputs exist, this draft and every candidate in it remain discussion material.
+> **[WD] Change control for the next revision.** No change proposal for a revision after v1.2 exists. §10.3 requires a submitted change proposal, 30 days of public review, Technical Committee deliberation, approval by a two-thirds majority, and release of the proposal as a normative annex. The v1.2 known issues record that no membership, appointment or decision record of a VAP Technical Committee has been published. Until those inputs exist, this draft and every candidate in it remain discussion material.
 
 ---
 
@@ -1868,7 +1868,7 @@ Specification changes follow this process:
 4. **Vote** (approved by two-thirds majority)
 5. **Release** (the change proposal becomes a normative annex of the revised specification)
 
-> **[WD] Status of this process for v1.3.** None of the five steps has been taken for any candidate in this draft. The repository holds a preparation document for the change path (`governance/PROPOSED-CHANGE-PROCESS.md`), which is a discussion draft, not adopted and not effective, and which cannot shorten the 30-day review. VCP and VAP are separately governed: a VCP review window or decision does not open, close or approve a VAP proposal.
+> **[WD] Status of this process for the next revision.** None of the five steps has been taken for any candidate in this draft. The repository holds a preparation document for the change path (`governance/PROPOSED-CHANGE-PROCESS.md`), which is a discussion draft, not adopted and not effective, and which cannot shorten the 30-day review. VCP and VAP are separately governed: a VCP review window or decision does not open, close or approve a VAP proposal.
 
 ### 10.4 Version Compatibility Management (v1.2)
 
@@ -1892,7 +1892,7 @@ VAP and profile version numbers are **independently assigned**. Apparent synchro
 | SMP v0.2.0 (capability) | — | Targets the v1.2 requirement set (§4.6) |
 | DVP / AAP / EIP / IAP | — | MUST target VAP v1.2 at first release |
 
-> **[WD-12] v1.3 working draft.** No column is added for v1.3. The compatibility of any profile or capability with the candidates in this draft has not been assessed, and WD-02 and WD-04 would require each profile to change the bytes it signs or hashes (see "Effect on profiles" in the status section).
+> **[WD-12] Working draft.** No column is added for a later version. The compatibility of any profile or capability with the candidates in this draft has not been assessed, and WD-02 and WD-04 would require each profile to change the bytes it signs or hashes (see "Effect on profiles" in the status section).
 >
 > **Editorial note on CAP.** The cap-spec README (commit `cd2522e`) records that CAP's draft mapping identifies unresolved divergences including external anchoring at the Bronze tier. The paragraph below names the lowest-tier anchoring divergence for CPP only; the same point applies to CAP Bronze.
 
@@ -2090,7 +2090,7 @@ Application dates, and the EU AI Act classifications cited in §2.2, are stated 
 | 1.2.0 (Draft 3, errata E-2026-10-25) | 2026-10-25 | Cross-profile consistency errata: §11.4 lists the Internet-Draft revisions current on 2026-10-25 (four posted on 2026-10-24); §2.2.1 and §5.1.3 restate VCP timing and the Gold target as VCP §2.1 gives them; §5.1.2 records the `Payload.VCP-ANCHOR` payload namespace used by VCP v1.2 §3.2.3; §2.2.6 records the corrected CPP Internet-Draft title. No requirement identifier, field, wire format, conformance level, release status or compatibility status changes. See ERRATA. This row is not a §10.3 change-proposal vote | VSO |
 | 1.2.0 (Draft 3, errata E-2026-10-27) | 2026-10-27 | §5.1 and the current repository status table describe VCP GA as specification publication, not implementation production readiness. Current status wording only; all normative requirements, VCP release dates and tag, §10.4 compatibility status, CHANGE-001, implementations and fixed artifacts are unchanged. Earlier history is preserved. See ERRATA. This row is not a §10.3 change-proposal vote | VSO |
 | 1.2.0 (Draft 3, errata E-2026-11-05) | 2026-11-05 | §10.1 and the repository README no longer say that VSO maintains strict vendor neutrality. VSO aims for vendor neutrality through public procedures and conflict-of-interest management, and is operated by VeritasChain Co., Ltd. The requirement that a CAB be independent of the scheme owner is unchanged, as is the statement that the only registered CAB is that company and is not independent of the scheme owner. No requirement identifier, field, wire format, or conformance level changes. See ERRATA. This row is not a §10.3 change-proposal vote | VSO |
-| 1.3.0-WD1 (working draft, unadopted) | 2026-12-21 | Working draft of a possible v1.3. The v1.2.0 Draft 3 text is reproduced unchanged; candidate text from the unadopted proposals P1, P2 (one term), P11, P12 and P13 is shown in marked blocks at the clauses it targets. No requirement, field, wire format, conformance level, registry entry or compatibility status is changed. No change proposal, review or decision exists | VSO maintainer (first-party, AI-assisted) |
+| Unassigned — Working Draft 2 (unadopted) | 2026-12-21 | Working draft for the next revision; no version number is assigned. First published the same day under the working label 1.3.0-WD1. The v1.2.0 Draft 3 text is reproduced unchanged; candidate text from the unadopted proposals P1, P2 (one term), P11, P12 and P13 is shown in marked blocks at the clauses it targets. No requirement, field, wire format, conformance level, registry entry or compatibility status is changed. No change proposal, review or decision exists | VSO maintainer (first-party, AI-assisted) |
 | 1.2.0 (Draft 2) | 2026-06-10 | Per VSO-VAP-CHANGE-001: Cryptographic Sequence Verifiability abstraction (INT-003/004/004a); external anchoring MUST at all levels (INT-006) with anchor continuity (INT-007); Completeness Invariant (INT-008); bounded RECOVERY (INT-009); ERASURE event + legal scope clause; policy identification; XREF (TRC-005); SCITT/COSE opt-in alignment; PQC EXPERIMENTAL status (ML-DSA/FN-DSA), hybrid signatures, RSA-2048 deprecation; version compatibility management; profile registry update (VCP v1.2 RC1, CAP v1.0, CPP v1.0, IAP); Legal Scope and Non-Guarantee Statement | VSO Technical Committee |
 
 ---
@@ -2366,4 +2366,4 @@ GitHub: <https://github.com/veritaschain>
 
 *"Encoding Trust in the AI Age" — "Verify, Don't Trust"*
 
-*End of Verifiable AI Provenance Framework (VAP) Specification v1.3 — Working Draft 1 (unadopted)*
+*End of Verifiable AI Provenance Framework (VAP) Specification — Working Draft 2 for the next revision (version unassigned, unadopted)*
