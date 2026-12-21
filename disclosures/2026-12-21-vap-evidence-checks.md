@@ -76,13 +76,35 @@ an integrity check, the difference between a recorded status and an event,
 and the evidence for a claim about a batch. We excluded these messages
 from the institutional enquiry counts and the [pilot proposals][pilots].
 
-The replies addressed reporting terminology. In a subsequent first-party
+The initial replies addressed reporting terminology. In a subsequent first-party
 check, VSO reproduced two statement lengths and digests and recalculated
 two illustrative amounts from public inputs. We did not verify signatures
 on those statements, test delivery or assess a live invoice. The linked
 synthetic approval tests are separate experiments. A further test would
 give two reviewers the same return and different independently selected
 requests, then compare their reports field by field.
+
+## Receipt of a link
+
+VSO received four further messages on the same three topics and sent
+two replies. One message closed the discussion of how to report an
+unsent packet. Two concerned the scope of the file check and the limits
+of a workload estimate. VSO addressed both in one reply. An estimate for a
+small workload leaves the extrapolation to a larger one unverified.
+The earlier arithmetic check did not validate either estimate.
+
+The remaining message delivered a link to a packet. VSO confirmed
+receipt of the message only. The packet remained unassessed and
+acceptance stayed withheld. This later message did not change the
+record of what happened when the packet was prepared.
+
+A reviewer who later obtains the file can record the retrieval time,
+compare its digest with a trusted expected value and append that result.
+Keep any recipient decision as a separate event tied to the exact file.
+A sender testing both sides of an exchange cannot establish that a
+different recipient accepted the file.
+
+All four messages and both replies stay outside the enquiry and pilot counts.
 
 These examples change no VAP or VCP requirement. VSO prepared this note
 with AI assistance.
@@ -155,10 +177,28 @@ VeritasChain Standards Organization（VSO）は同じ相手から三つのスレ
 論点は、整合性を確認した範囲、記録値と出来事の違い、バッチ全体に関する説明の根拠である。
 機関向け照会の新規件数にも、[試行の打診][pilots-ja]に対する回答数にも含めていない。
 
-返信では報告用語を扱った。その後、VSOは公開情報から二つの署名対象の文の長さとハッシュ値を再現し、
+最初の返信では報告用語を扱った。その後、VSOは公開情報から二つの署名対象の文の長さとハッシュ値を再現し、
 二つの例示額を再計算した。これらの文の署名検証、送達試験、実際の請求書の評価は行っていない。
 上記の模擬承認の実験は別件である。今後の試験案として、2人の検証者に同じ応答と、
 それぞれ独立に選んだ異なる要求を渡し、報告を項目ごとに比較する方法がある。
+
+### リンクの受信と資料の受入
+
+その後、同じ三つの論点で4通の連絡を受け、VSOは2通返信した。
+1通は、未送信の資料をどう報告するかについての議論を終える連絡だった。
+ファイル検証の対象範囲と処理量の見積もりに関する2通には、まとめて返信した。
+小規模な処理の見積もりだけでは、大規模な処理への外挿値は未検証のままである。
+先に行った金額の再計算では、いずれの推計値も検証していない。
+
+残る1通には資料へのリンクがあった。VSOが受信を確認したのはそのメールのみで、
+資料の評価は行わず、受入の判断を保留した。このメールが後から届いても、
+資料を準備した時点で未送信だったという記録は変わらない。
+
+後日ファイルを取得した場合は、取得時刻を記録し、信頼できる期待値とハッシュ値を照合して結果を追記できる。
+受領者の判断は、対象ファイルに結び付けた別の出来事として記録する。
+送信者が受領者も兼ねた試験から、別の受領者がそのファイルを受け入れたとはいえない。
+
+追加の受信4通と返信2通も、照会集計と試行の件数には含めていない。
 
 VAP・VCPの要件に変更はない。VSOは本記録の作成にAIを使用した。
 

@@ -267,6 +267,9 @@ A matching digest leaves questions about the signer’s authority, recipient
 acceptance and source coverage. Work through the three cases and compare
 them with the approval experiments
 ([日本語](./disclosures/2026-12-21-vap-evidence-checks.md#日本語)).
+The [follow-up](./disclosures/2026-12-21-vap-evidence-checks.md#receipt-of-a-link)
+shows how to record receipt of a link while leaving acceptance of the file open
+([リンクの受信と資料の受入](./disclosures/2026-12-21-vap-evidence-checks.md#リンクの受信と資料の受入)).
 
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
