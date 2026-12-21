@@ -1,0 +1,31 @@
+name: Synthetic invoice review
+on:
+  pull_request:
+    paths:
+      - 'experiments/invoice-review/**'
+      - '.github/workflows/invoice-review.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/invoice-review/**'
+      - '.github/workflows/invoice-review.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Compare 22 cases and exercise the controls
+        run: node --test experiments/invoice-review/review.test.mjs
+      - name: Rebuild the fixed tree and check signatures with OpenSSL
+        run: python3 -W error experiments/invoice-review/check_receipt.py

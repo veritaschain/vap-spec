@@ -1,0 +1,43 @@
+{
+  "keys": {
+    "matcher": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAk09nlEIEk5qIZXx7plaGaAcyEY9qhBbvSsdZOqIfBKs=\n-----END PUBLIC KEY-----\n",
+    "log": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAPkeeZUfpCJQxhngiW/h5/4o5hyH6EAcCM9d3P91zMZw=\n-----END PUBLIC KEY-----\n"
+  },
+  "proof": {
+    "checkpoint": {
+      "text": "{\"log\":\"demo-4\",\"size\":4,\"root\":\"2770bf12a965eb7feca6e8ce73e97fc792bb4506780e8e7211c0dc40e1bff5eb\"}",
+      "signature": "zWLIYv24YXZkRbBX+bOTnNoszyAYSSEwnE8tRCT7UyjmxnZAFicPkIiQvbW+Ne0FYpbhyTQweM56wdnQMsrWCQ=="
+    },
+    "inclusion": {
+      "digest": "5216acbb81b3f0a91b82cebfdc133dfa0170827b141c4aeebc11930301034af1",
+      "c": "6e25dce17ebb74c5f97b44ba9c4fa7d927156116ae68aa08aa2eda41ea68cafa",
+      "ab": "7355d4f0b23be51f352381d47adb660be6ba87c794bdba4a240445dcb9822a79"
+    },
+    "consistency": [
+      {
+        "size": 1,
+        "a": "131dd52cf399726c087163dcafc98dddc084d09e2a614cec3e2a79ddd5755ed1",
+        "b": "1997c8d0c86be9283a504e8aa84a9dafedff7a784e52b072539323fe26b1b6d2",
+        "cd": "b9e2d3d9232915ec8c1d848defb027d90a5278e20c92e988d25391b29a8e9842"
+      },
+      {
+        "size": 2,
+        "a": "131dd52cf399726c087163dcafc98dddc084d09e2a614cec3e2a79ddd5755ed1",
+        "b": "1997c8d0c86be9283a504e8aa84a9dafedff7a784e52b072539323fe26b1b6d2",
+        "cd": "b9e2d3d9232915ec8c1d848defb027d90a5278e20c92e988d25391b29a8e9842"
+      }
+    ]
+  },
+  "statement": {
+    "text": "{\"invoice\":\"I7\",\"vendor\":\"V1\",\"cents\":50000,\"currency\":\"USD\",\"po\":\"PO9\",\"revision\":3,\"attempt\":\"T7\",\"policy\":\"P1\",\"sourceDigest\":\"dffba10f5f25c8d3021745f4de1b8b07452616b6f1ea1d0b0aca6b382d52778c\"}",
+    "signature": "WVB8fJ6QTXt7lonSntEFP/kBo2WkB3kcFzJOyzYgeQmUo3s0x8PVtPBUl9R7q8imd4ktemSymQnxgkTBAmvYDA=="
+  },
+  "earlier": {
+    "text": "{\"log\":\"demo-4\",\"size\":2,\"root\":\"7355d4f0b23be51f352381d47adb660be6ba87c794bdba4a240445dcb9822a79\"}",
+    "signature": "17BPc3gTqW2m9YbqIsXjkYMeSRYYgHehmnYcT4eRQc0NPF/Wq5pid9lDNUIKXKws/epu5uL4YH/8Tf15jSXKAg=="
+  },
+  "alternate": {
+    "text": "{\"log\":\"demo-4\",\"size\":2,\"root\":\"cb6109d9ca2f52c65eb027a4444c83f412a27c6a98da3c5e23c2ec390a5cc45d\"}",
+    "signature": "92oG6c7PYmWDcSMwq/owQILAcb4KvTgcOSgNcTs2t0z5iPedP08AOS0c5tzBKDSB+yi09m+YlWtr5OiIAvb+Aw=="
+  }
+}

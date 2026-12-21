@@ -1,7 +1,7 @@
 # VSO reference results for LTEP-CA01
 
 VeritasChain Standards Organization (VSO) began these AI-assisted checks on 7 December 2026
-and added to them through 20 December 2026. Each section states its own date.
+and repeated them on 21 December 2026. Each section states its own date.
 They cover one synthetic change approval, edition 2026-12-06.
 The [worksheet](LTEP-CA01-worksheet.txt) is available for reviewers to record their own findings.
 
@@ -49,6 +49,40 @@ hash the result. Compare it with `object_sha256` in the receipt on the right.
 The 2033 renewal points to the signed 2030 receipt. A reviewer who retains only the renewal
 can verify its signature but cannot recompute either link. To repeat both checks, retain the
 signed approval, both signed receipts and the key and trust material used to validate them.
+
+### Recheck on 21 December 2026
+
+VSO ran the following commands with Node.js 24.14.0 on macOS arm64 at
+[commit `2296520`](https://github.com/veritaschain/vap-spec/tree/2296520e4c70031d7b7a2ec37465d2705339aa2c/experiments/ltep/ca01).
+The input, checker and standard output matched all three byte counts and SHA-256 values above.
+The eight signatures verified and all nine references matched. The original timing and enforcement
+questions remain open.
+
+```sh
+node experiments/ltep/ca01/verify.mjs
+node --test experiments/ltep/ca01/*.test.mjs
+```
+
+| Test file | 17 December | 21 December |
+|---|---:|---:|
+| [Receipt controls](receipt-controls.test.mjs) | 9 | 9 |
+| [Deployment controls](deployment-controls.test.mjs) | 8 | 8 |
+| [Attempt coverage](attempt-coverage.test.mjs) | 9 | 9 |
+| [Execution evidence](execution-evidence.test.mjs) | 9 | 9 |
+| [Authority lookup](authority-lookup.test.mjs) | 8 | 12 |
+| [Approval scope](approval-scope.test.mjs) | 7 | 7 |
+| [Retry evidence](retry-evidence.test.mjs) | 8 | 12 |
+| [Observation order](observation-order.test.mjs) | — | 5 |
+| **Total passed** | **58** | **71** |
+
+The increase comes from five [observation comparisons](#observation-order) on 19 December
+and eight [authority and retry tests](#release-history) on 20 December. No tests were skipped.
+The separate [invoice exercise](../../invoice-review/README.md) contributes zero to this table.
+These counts describe VSO's local run. External independent reproduction remains unconfirmed.
+
+**日本語**　12月17日の58件に、19日の観測順序5件、20日の権限履歴4件と再試行4件が加わりました。
+21日にVSOが再実行し、8ファイルの全71件が通りました。原本の署名8件とハッシュ参照9件も再確認しました。
+承認がデプロイに先行したか、承認を実行条件としていたかは引き続き未確定です。外部の独立検証は未確認です。
 
 ## What the records support
 
