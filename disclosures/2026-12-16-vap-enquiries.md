@@ -18,6 +18,10 @@ VSO thanked the office and closed the enquiry. This was the first staff
 reply to an enquiry opened on 17 December. The earlier automated
 acknowledgement still counts once in the notice total.
 
+In [VSO’s follow-up exercise](2026-12-21-vap-payment-count.md), two rows show a settled payment.
+One is a lookup and the other is a read of the saved result. Readers can compare three files
+from the same run and check how many times the provider changed the test balances.
+
 ## Three submission routes
 
 On 19 December at 10:42 JST, VSO resent one enquiry to the published address
@@ -517,6 +521,10 @@ VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO
 
 VSOはお礼を伝えて照会を終えた。12月17日に照会したこの機関から担当者の返信があったのは今回が初めてである。
 先に届いた自動受付は引き続き通知として1件だけ数えた。
+
+[VSOの追加検証](2026-12-21-vap-payment-count.md#日本語)では、送金完了を示す行が2行あった。
+1行は結果の照会、もう1行は保存済みの結果の読み出しだった。
+同じ実行で生成した3ファイルを照合すると、テスト残高が何回動いたかを確認できる。
 
 ### 提出方法を確認した3件
 

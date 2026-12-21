@@ -110,6 +110,9 @@ of the office’s work and gave no assessment of the test.
 The group now has **88 initial emails, ten follow-ups and eleven staff replies
 from eight institutions**. The table above is unchanged.
 
+[VSO’s two-site example](2026-12-21-vap-payment-count.md#when-did-a-site-first-use-a-release)
+shows why two copies of a receipt from one site cannot establish which build ran at the other.
+
 ## Was the check run?
 
 In a separate exchange, VSO reviewed how a local test report described its limits.
@@ -122,6 +125,9 @@ VSO suggested reporting the check as `NOT_RUN` and the claim of acceptance as
 `WITHHELD`. If the record is missing and the reviewer cannot tell whether the check
 ran, the assessment is `BLOCKED` until evidence is available. Look for an execution
 log before classifying the check as skipped.
+
+The [21 December follow-up](2026-12-21-vap-review-findings.md) compares the public draft fields
+with the description of the test. It also separates a file check from an assessment of the whole batch.
 
 VSO reran its own [nine receipt tests][receipt-tests]. All nine passed. In cases 4 and 6
 the renewal signature verifies. In case 4, the first receipt is present and its digest
@@ -230,6 +236,9 @@ VSOは各機関に1通ずつ返信し、両方のやり取りを終えた。1機
 このグループの累計は**初回送信88通、追加連絡10通、8機関の担当者からの返信11通**となった。
 上の表に変更はない。
 
+[VSOの2拠点の例](2026-12-21-vap-payment-count.md#各拠点が初めてその版を使ったのはいつか)では、
+一方の起動記録が2通あっても他方の稼働版が分からない理由を説明する。
+
 ### 確認を実施したか
 
 別件で、試験を実施した範囲が報告書から読み取れるか、VSOに相談があった。
@@ -240,6 +249,9 @@ VSOは文面を確認して修正案を返信した。先方の試験は実行�
 そこでVSOは、確認は未実施（`NOT_RUN`）、承諾の有無については判断を留保（`WITHHELD`）と分けて記すよう提案した。
 記録がなく、確認を実施したかも分からない場合は、証拠が得られるまで判定できない（`BLOCKED`）。
 未実施と判断する前に、実行ログを確認する。
+
+[12月21日の続報](2026-12-21-vap-review-findings.md#日本語)では公開草案の項目を試験の説明と照合した。
+ファイル1件の確認と、一括処理した全体の網羅性の確認も分けて扱った。
 
 VSOが自らの[受領記録のテスト9件][receipt-tests]を再実行したところ、全件が想定どおりの結果になった。
 ケース4と6では、どちらも更新記録の署名は有効だった。ケース4では、最初の受領記録から計算したハッシュ値と

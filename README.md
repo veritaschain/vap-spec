@@ -271,6 +271,11 @@ show how fifteen replies from eight teams relate to 53 initial emails.
 The table counts each enquiry once, even when staff reply after an automated notice
 ([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
 
+[Reading the status fields in three Internet-Drafts](./disclosures/2026-12-21-vap-review-findings.md)
+Compare the fields for an unperformed check and an open decision. Trace the dates on
+a sealed artifact and the scope of a file check back to the published revisions
+([日本語](./disclosures/2026-12-21-vap-review-findings.md#日本語)).
+
 [Does a low score explain why a case was closed?](./disclosures/2026-12-20-vap-decision-records.md)
 Compare the original decision with the action record and the later review.
 Two synthetic examples show how missing records affect the conclusion
@@ -312,6 +317,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The [latest reply](./disclosures/2026-12-16-vap-enquiries.md#one-transfer-two-records)
   pointed to public guidance on reporting transfers
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#1件の送金と二つの記録)).
+  [Reproduce the count](./disclosures/2026-12-21-vap-payment-count.md) from three local files.
+  Eight rows refer to one payment request and two display the same settlement.
+  The test balances change once. Compare that receipt with two different amounts
+  ([日本語](./disclosures/2026-12-21-vap-payment-count.md#日本語)).
   The mail service sent [two delay notices for one resend](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
   Delivery remains unconfirmed. Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
