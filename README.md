@@ -262,6 +262,15 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
+Four qualifying days meet one threshold and miss another. The example shows
+how to compare the rule in force with the rule the system used
+([日本語](./disclosures/2026-12-21-vcp-payout-review.md#日本語)).
+The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspondence)
+show how fifteen replies from eight teams relate to 53 initial emails.
+The table counts each enquiry once, even when staff reply after an automated notice
+([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
+
 [Does a low score explain why a case was closed?](./disclosures/2026-12-20-vap-decision-records.md)
 Compare the original decision with the action record and the later review.
 Two synthetic examples show how missing records affect the conclusion
@@ -294,9 +303,12 @@ reuse those records to test separate deadlines for the write, the reply and down
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,127 emails sent and 88 staff replies from 79 of 1,026 institutions as of 10:47 JST on 19 December.
-  The mail service sent [two delay notices for one resend](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes)
-  after the cutoff. Delivery remains unconfirmed. Two letters await submission
+  records 1,128 emails sent and 89 staff replies from 80 of 1,026 institutions as of 10:00 JST on 21 December.
+  The [latest reply](./disclosures/2026-12-16-vap-enquiries.md#one-transfer-two-records)
+  pointed to public guidance on reporting transfers
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#1件の送金と二つの記録)).
+  The mail service sent [two delay notices for one resend](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
+  Delivery remains unconfirmed. Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
   The [separate group of 88 initial emails](./disclosures/2026-12-18-vap-enquiry-updates.md#separate-group)
   is excluded from these figures ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
@@ -374,7 +386,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([results](./experiments/ltep/ca01/first-party-results.md)) | All 58 tests in seven suites passed locally. These cover receipt controls (9), deployment controls (8), attempt coverage and custody (9), execution evidence (9), authority lookups (8), [approval scope](./experiments/ltep/ca01/first-party-results.md#approval-scope) (7) and [retry evidence](./experiments/ltep/ca01/first-party-results.md#retry-evidence) (8). These are first-party, AI-assisted simulations. Independent reproduction is unconfirmed |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 10:47 JST on 19 December, staff at 79 of 1,026 institutions had sent 88 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 10:00 JST on 21 December, staff at 80 of 1,026 institutions had sent 89 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 

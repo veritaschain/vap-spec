@@ -98,8 +98,17 @@ of a software version question. VSO clarified the scope of that question.
 In the other exchange, VSO sent a thank-you. A third office acknowledged
 receipt and assigned a reference. That enquiry still awaits a staff reply.
 
-This group now has nine follow-ups and ten staff replies from seven institutions.
-Neither of the two exchanges added a technical validation result.
+By 19 December, this group had nine follow-ups and ten staff replies from seven
+institutions. Neither of the two exchanges added a technical validation result.
+
+**21 December update.** One more office replied for the first time. The question
+concerned the difference between a software release date and when a site first
+used that release. The office said the proposed test fell outside its remit.
+VSO thanked the office and closed the enquiry. The reply clarified the scope
+of the office’s work and gave no assessment of the test.
+
+The group now has **88 initial emails, ten follow-ups and eleven staff replies
+from eight institutions**. The table above is unchanged.
 
 ## Was the check run?
 
@@ -210,7 +219,16 @@ VSOは各機関に1通ずつ返信し、両方のやり取りを終えた。1機
 対応範囲外との回答があり、VSOは質問の趣旨を補足した。もう1機関にはお礼を伝えた。
 このほか、別の1機関からは受付番号の発行を知らせる事務連絡があり、担当者の回答を待っている。
 
-このグループの累計は追加連絡9通、7機関の担当者からの返信10通となった。今回の2件で新たな技術検証の結果は得られていない。
+12月19日時点の累計は追加連絡9通、7機関の担当者からの返信10通だった。この2件で新たな技術検証の結果は得られていない。
+
+**12月21日追記**
+
+別の1機関から初めて返信があった。ソフトウェアの公開日と各拠点でその版を初めて使った日を
+区別する試験について、担当範囲外との説明を受けた。VSOはお礼を伝えて照会を終えた。
+回答は担当範囲の説明に限られ、試験への評価はなかった。
+
+このグループの累計は**初回送信88通、追加連絡10通、8機関の担当者からの返信11通**となった。
+上の表に変更はない。
 
 ### 確認を実施したか
 
