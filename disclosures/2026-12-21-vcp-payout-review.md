@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**21 December 2026, 20:05 JST (11:05 UTC)** · [日本語](#日本語)
+**21 December 2026, 23:00 JST (14:00 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -46,6 +46,11 @@ thanked a team for suggesting a contact. VSO sent fifteen follow-ups.
 If an enquiry received both an automatic notice and a staff reply,
 it appears only in the first row, regardless of which came first.
 
+After the courtesy reply, the support system automatically closed that ticket.
+VSO filed the notice without replying. The enquiry stays in the first row.
+The closure adds no staff reply or follow-up. It gives no indication that the
+suggested contact reviewed the proposal.
+
 One team initially treated the enquiry as a support request. VSO
 explained that a reviewer would need to identify the rule version and data
 used for a payout decision and asked who reviews technical proposals.
@@ -84,7 +89,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月21日 20時05分（日本時間）時点**
+**2026年12月21日 23時00分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -121,6 +126,10 @@ VSOは取引審査の合否や報酬の支払い可否など、一つの判定�
 10社の担当者から計19通の返信があり、VSOは追加連絡を15通送った。
 担当者からの返信には、VSOが窓口案内にお礼を伝えた後に届いた挨拶1通を含む。
 自動受付と担当者の返信が両方あった場合は、届いた順序にかかわらず表の1行目だけに数えた。
+
+この挨拶が届いた後、同じ案件の受付が自動で終了した。
+VSOは自動終了通知に返信せず、元の照会にまとめて保管した。この1件は引き続き表の1行目に含め、
+担当者の返信もVSOの追加連絡も増やしていない。案内先が提案を検討したかは、この通知からは分からない。
 
 1社は当初、利用者からのサポート依頼として照会を受け付けた。
 VSOは、報酬の支払い判定に使ったルールの版とデータを検証者が特定できるようにする提案だと説明した。

@@ -277,7 +277,7 @@ how to compare the rule in force with the rule the system used
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#日本語)).
 The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspondence)
 show how nineteen replies from ten teams relate to 53 initial emails.
-A proposal sent to a second address stays with the original enquiry
+A second address on one enquiry and an automatic closure on another leave the count unchanged
 ([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
 
 [Reading the status fields in three Internet-Drafts](./disclosures/2026-12-21-vap-review-findings.md)
@@ -322,7 +322,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,130 emails sent and 91 staff replies from 82 of 1,026 institutions as of 20:05 JST on 21 December.
+  records 1,131 emails sent and 92 staff replies from 83 of 1,026 institutions as of 23:00 JST on 21 December.
+  [Did a recorded refusal stop the model?](./disclosures/2026-12-16-vap-enquiries.md#does-the-approval-decision-control-which-model-starts)
+  Compare the decision log with the starts observed in two simulated systems
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#承認がなければモデルの起動を止められるか)).
   [Did the answer arrive in time?](./disclosures/2026-12-16-vap-enquiries.md#did-the-answer-arrive-in-time)
   compares a correct answer received before, at or after a decision
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#回答は判断に間に合ったか)).
@@ -415,7 +418,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 20:05 JST on 21 December, staff at 82 of 1,026 institutions had sent 91 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 23:00 JST on 21 December, staff at 83 of 1,026 institutions had sent 92 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 
