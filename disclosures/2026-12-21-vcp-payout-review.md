@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**21 December 2026, 09:19 JST (00:19 UTC)** · [日本語](#日本語)
+**21 December 2026, 10:00 JST (01:00 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -35,18 +35,22 @@ with the original enquiry.
 
 | Latest information for the enquiry | Enquiries | What happened |
 | --- | ---: | --- |
-| Support replies | 4 | Two teams declined. One said it would pass the public material to another team. VSO asked a fourth whether the suggested channel handles technical proposals. |
-| Automatic acknowledgement only | 12 | A system recorded receipt. No staff reply was identified. |
+| Support replies | 6 | Three teams declined. One offered to share the material internally, one asked for more information and one suggested another contact. |
+| Automatic acknowledgement only | 11 | A system recorded receipt. No staff reply was identified. |
 | Administrative routing and closure | 1 | A routing message and a ticket closure concerned the same request. |
-| No matching response found | 36 | Delivery and review remain unconfirmed. |
+| No matching response found | 35 | Delivery and review remain unconfirmed. |
 | **Total** | **53** | **Initial emails only** |
 
-The four teams sent eight replies, including a closing thank-you. VSO sent
-six follow-ups. VSO thanked the two teams that declined and closed both
-enquiries. Of the other two, one offered to pass the public material along.
-The internal handoff remains unconfirmed. The fourth team asked for more
-information. VSO has yet to reply to that request. No team reported a
-technical evaluation or agreed to start a pilot.
+The six teams sent ten replies, including a closing thank-you. VSO sent
+eight follow-ups. One team replied after an automated acknowledgement.
+The table counts that enquiry only in the first row.
+
+VSO thanked the three teams that declined and closed those enquiries.
+It also thanked the team that suggested another contact. VSO has not sent
+the proposal to that contact. An internal handoff remains unconfirmed in
+one case. In the other, VSO asked whether the suggested channel handles
+technical proposals and has yet to answer a request for more information.
+No team reported a technical evaluation or agreed to start a pilot.
 
 A separate contact form produced an automated routing notice that identified
 the VCP proposal. Form notices are outside the email count. This group is
@@ -60,7 +64,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月21日 9時19分（日本時間）時点**
+**2026年12月21日 10時00分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -88,15 +92,18 @@ VSOは取引審査の合否や報酬の支払い可否など、一つの判定�
 
 | 照会ごとの状況 | 件数 | 経過 |
 | --- | ---: | --- |
-| 担当者から返信あり | 4 | 2社は見送り。1社は公開資料を社内で取り次ぐと回答。残る1社には案内された窓口で技術提案も扱うかを尋ねた。 |
-| 自動受付のみ | 12 | 受付通知が届いた。担当者の回答は未確認。 |
+| 担当者から返信あり | 6 | 3社は見送り。ほかの3社からはそれぞれ、資料の社内共有の申し出、追加情報の依頼、別窓口の案内があった。 |
+| 自動受付のみ | 11 | 受付通知が届いた。担当者の回答は未確認。 |
 | 窓口案内と受付終了 | 1 | 窓口案内と受付終了の通知を同じ依頼にまとめた。 |
-| 対応する返信を確認できず | 36 | 相手に届いたか、内容を確認したかは分からない。 |
+| 対応する返信を確認できず | 35 | 相手に届いたか、内容を確認したかは分からない。 |
 | **合計** | **53** | **初回のメールのみ** |
 
-4社の担当者から、やり取りを締めくくるお礼を含めて計8通の返信があり、VSOは追加連絡を6通送った。
-見送りの2社にはお礼を伝えて照会を終えた。ほかの2社のうち、1社は公開資料の社内共有を申し出た。
-資料が担当部署に届いたかは未確認である。残る1社からは追加情報を求められ、VSOの回答は保留中である。
+6社の担当者から、やり取りを締めくくるお礼を含めて計10通の返信があり、VSOは追加連絡を8通送った。
+うち1社は自動受付の後に担当者から返信があったため、表の1行目だけに数えた。
+
+見送りの3社にはお礼を伝えて照会を終えた。別の窓口を案内した1社にもお礼を伝えた。案内先には送信していない。
+社内共有を申し出た1社については、資料が担当部署に届いたかは未確認である。
+残る1社には案内された窓口で技術提案も扱うかを尋ねた。先方から追加情報を求められ、VSOの回答は保留中である。
 技術評価の報告や試験導入への合意はなかった。
 
 このほかに、問い合わせフォーム経由でVCPの提案に関する窓口の自動案内が届いた。
