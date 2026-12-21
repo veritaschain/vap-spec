@@ -1,11 +1,35 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**21 December 2026, 19:00 JST (10:00 UTC)** · [日本語](#日本語)
+**21 December 2026, 20:05 JST (11:05 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **81 institutions** sent **90 replies**. These include acknowledgements, routing advice
+Staff at **82 institutions** sent **91 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
+
+## Did the answer arrive in time?
+
+A reviewer finds a correct answer in the file. Was it available when the team
+made its decision? In [VSO’s simulation][example], the answer reflects the
+withdrawal of permission at tick 10. The decision comes at tick 12. Only the
+arrival time changes across these three cases.
+
+| Answer arrives | What the record supports |
+| --- | --- |
+| Tick 11 | The answer was available before the decision. Whether the team used it remains open. |
+| Tick 12 | Both events have the same recorded time. Their order is unknown. |
+| Tick 13 | The answer was correct but arrived too late to inform the decision. |
+
+Use identifiers to link the response and decision to the same attempt and approval.
+Keep the arrival time separate from the time the source read the record.
+If receipt and decision share a timestamp, look for a log that records their order.
+[The earlier comparison](#what-can-an-auditor-tell-from-the-arrival-time)
+shows why an answer can also go stale in transit.
+
+On 21 December, one office explained that giving general technical opinions
+fell outside its remit. VSO thanked the office and closed the enquiry opened
+on 16 December. The comparison above is VSO’s own work. The office did not
+assess it.
 
 ## Which versions appeared together?
 
@@ -133,14 +157,14 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 150 | 24 | 30 | 91 | 6 |
 | 15 Dec | 71 | 78 | 4 | 4 | 63 | 1 |
-| 16 Dec | 295 | 312 | 17 | 17 | 272 | 8 |
+| 16 Dec | 295 | 313 | 18 | 18 | 271 | 8 |
 | 17 Dec | 543 | 589 | 36 | 39 | 502 | 9 |
-| **Total** | **1026** | **1129** | **81** | **90** | **928** | **24** |
+| **Total** | **1026** | **1130** | **82** | **91** | **927** | **24** |
 
-- **1,129 emails** comprise 1,026 initial messages, 28 resends or changes of address and 75 follow-ups.
+- **1,130 emails** comprise 1,026 initial messages, 28 resends or changes of address and 76 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **952 enquiries** await a reply. Of these, 928 await a first staff reply and 24 a further reply.
-  Of the 74 outside the waiting list, 57 had a staff reply, 14 had delivery or mailbox issues
+- **951 enquiries** await a reply. Of these, 927 await a first staff reply and 24 a further reply.
+  Of the 75 outside the waiting list, 58 had a staff reply, 14 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
   By 10:47 JST on 19 December, seven delay notices concerned five enquiries. Three original attempts
@@ -173,11 +197,12 @@ and VSO asked about the format. The editor’s second reply confirmed that an
 existing sample would do. VSO thanked the editor in a second follow-up.
 VSO has sent no sample. These exchanges fall outside both counts.
 
-By 18:00 JST on 21 December, the records show [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
-and fourteen follow-ups. Nine teams sent eighteen replies. One team reported
-passing the information to the relevant department. The proposal concerned the
-records needed to review a trading evaluation or payout decision. This group
-falls outside both enquiry counts. No team confirmed a pilot.
+By 20:05 JST on 21 December, VSO had sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
+and fifteen follow-ups. Ten teams sent nineteen replies. Five declined. One team
+reported passing the information to the relevant department. An automatic
+acknowledgement from a second address stays with the original enquiry.
+The proposal concerned records for reviewing a trading evaluation or payout
+decision. This group falls outside both enquiry counts. No team confirmed a pilot.
 
 [Three technical exchanges](2026-12-21-vap-evidence-checks.md) concerned authority,
 evidence of delivery and the scope of a file check. VSO replied in all three
@@ -187,7 +212,7 @@ are separate from both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
-one for 15 December, twelve for 16 December and 29 for 17 December.
+one for 15 December, thirteen for 16 December and 29 for 17 December.
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
 
@@ -532,11 +557,30 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月21日 19時00分（日本時間）時点**
+**2026年12月21日 20時05分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**81機関の担当者から計90通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**82機関の担当者から計91通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
+
+### 回答は判断に間に合ったか
+
+記録に残っている回答が正しくても、判断の時点で担当者がその回答を参照できたとは限らない。
+[VSOの模擬試験][example]では、時点10に許可が撤回され、回答はその変更を正しく反映している。
+判断は時点12に行う。次の3例では回答の到着時刻だけを変えた。
+
+| 回答の到着 | 記録から分かること |
+| --- | --- |
+| 時点11 | 判断前に回答を参照できた。実際に使ったかは分からない。 |
+| 時点12 | 記録上は到着と判断が同時刻で、前後関係は分からない。 |
+| 時点13 | 回答は正しかったが、判断には間に合わなかった。 |
+
+回答と判断が同じ処理と承認を指すことを識別子で確かめる。照会先が記録を読み取った時刻と、回答が届いた時刻を分けて残す。
+到着と判断が同時刻なら、両者の順序を示す記録を探す。
+[以前の比較](#回答の到着時刻から何がわかるか)では、回答が届くまでに情報が古くなる例も扱った。
+
+12月21日、1機関から、一般的な論点について専門的な見解を示すことは所管外との回答があった。
+VSOはお礼を伝え、12月16日に始めた照会を終えた。上記の比較はVSOが行ったもので、先方による評価はなかった。
 
 ### 読者が同時に見られた版はどれか
 
@@ -636,13 +680,13 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 150 | 24 | 30 | 91 | 6 |
 | 12月15日 | 71 | 78 | 4 | 4 | 63 | 1 |
-| 12月16日 | 295 | 312 | 17 | 17 | 272 | 8 |
+| 12月16日 | 295 | 313 | 18 | 18 | 271 | 8 |
 | 12月17日 | 543 | 589 | 36 | 39 | 502 | 9 |
-| **合計** | **1026** | **1129** | **81** | **90** | **928** | **24** |
+| **合計** | **1026** | **1130** | **82** | **91** | **927** | **24** |
 
-- **送信1,129通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡75通。2件ではウェブフォームも利用した。
-- **回答待ち952件**のうち、928件は担当者からの初回返信を、24件は続報を待っている。
-  回答待ちから外した74件のうち、57件は担当者の返信があり、14件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
+- **送信1,130通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡76通。2件ではウェブフォームも利用した。
+- **回答待ち951件**のうち、927件は担当者からの初回返信を、24件は続報を待っている。
+  回答待ちから外した75件のうち、58件は担当者の返信があり、14件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
   不達となった1件の再送分に遅延通知が2通届き、累計は**同じ5件に対して9通**となった。
@@ -669,9 +713,9 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
 見本はまだ送っていない。いずれも両集計の対象外である。
 
-12月21日18時00分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
-追加連絡14通を確認した。9社の担当者から計18通の返信があり、うち1社は担当部署に情報を伝えたと回答した。
-提案は取引審査の合否や報酬の支払い可否を事後に確認するための記録を扱った。
+12月21日20時05分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
+追加連絡15通を確認した。10社の担当者から計19通の返信があり、5社は見送り、1社は担当部署に情報を伝えたと回答した。
+別窓口からの自動受付は元の照会にまとめた。提案は取引審査の合否や報酬の支払い可否を事後に確認するための記録を扱った。
 両集計の対象外で、試行の実施が決まったとの連絡はない。
 
 [三つの技術的なやり取り](2026-12-21-vap-evidence-checks.md#日本語)では、権限、送達の証拠、
@@ -681,7 +725,7 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
-17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が29通。
+17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が13通、17日分が29通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
