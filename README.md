@@ -262,6 +262,14 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
+Four qualifying days meet one threshold and miss another. The example shows
+how to compare the rule in force with the rule the system used
+([日本語](./disclosures/2026-12-21-vcp-payout-review.md#日本語)).
+The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspondence)
+distinguish replies from support staff, automated notices and open enquiries
+([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
+
 [Does a low score explain why a case was closed?](./disclosures/2026-12-20-vap-decision-records.md)
 Compare the original decision with the action record and the later review.
 Two synthetic examples show how missing records affect the conclusion

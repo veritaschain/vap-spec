@@ -118,8 +118,8 @@ columns count enquiries still awaiting a first reply or a further reply from sta
   numbers, acknowledgements of follow-ups, calendar messages and surveys add nothing to this
   count. A standard forwarding message with no confirmed staff author counts as a notice.
 
-VSO separately tracks [88 other initial emails and nine follow-ups][separate]. Seven institutions
-sent ten staff replies in that group. The table and totals above exclude that group.
+By 21 December, VSO had sent [88 other initial emails and ten follow-ups][separate].
+Eight institutions sent eleven staff replies in that group. The table and totals above exclude that group.
 
 After the 10:47 JST cutoff, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
 about interpreting a result after a policy change. One person responded.
@@ -139,6 +139,11 @@ to editors. One automatic reply arrived. An editor then requested a sample
 and VSO asked about the format. The editor’s second reply confirmed that an
 existing sample would do. VSO thanked the editor in a second follow-up.
 VSO has sent no sample. These exchanges fall outside both counts.
+
+On 21 December, VSO sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
+and six follow-ups. Four teams sent eight replies. The proposal concerned the
+records needed to review a trading evaluation or payout decision. This group
+falls outside both enquiry counts. No team confirmed a pilot.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent seven follow-ups for the 14 December row,
@@ -578,7 +583,8 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
   転送の再通知、同じ受付番号の再通知、追加連絡への自動返信、予定の通知、アンケートは重ねて数えない。
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
 
-VSOは別に、[初回のメール88通と追加連絡9通][separate-ja]を追跡している。このグループでは7機関の担当者から計10通の返信があった。上の表と集計には含めていない。
+12月21日時点で、VSOは別に[初回のメール88通と追加連絡10通][separate-ja]を追跡している。
+このグループでは8機関の担当者から計11通の返信があった。上の表と集計には含めていない。
 
 10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
 別途意見を求めた。1人から技術的な回答があり、VSOは当初の結果と再評価の結果を分けて残す案を返信した。
@@ -595,6 +601,10 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 自動返信1通の後に、編集担当者から見本の依頼が1通届いた。VSOは見本の形式を尋ねた。
 編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
 見本はまだ送っていない。いずれも両集計の対象外である。
+
+12月21日、VSOは[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
+追加連絡6通を送った。4社の担当者から計8通の返信があった。提案は取引審査の合否や報酬の支払い可否を
+事後に確認するための記録を扱った。両集計の対象外で、試行の実施が決まったとの連絡はない。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が7通、15日分が1通、16日分が12通、17日分が27通。
