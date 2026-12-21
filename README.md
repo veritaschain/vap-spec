@@ -322,7 +322,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,134 emails sent and 95 staff replies from 84 of 1,026 institutions as of 02:00 JST on 22 December.
+  records 1,135 emails sent and 96 staff replies from 85 of 1,026 institutions as of 03:04 JST on 22 December.
   [Who checks an outsourced model update?](./disclosures/2026-12-16-vap-enquiries.md#who-checks-an-outsourced-model-update)
   Follow one screening request from the approved file to the model a partner loaded
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#委託先が更新したモデルを誰が確認するか)).
@@ -424,7 +424,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 02:00 JST on 22 December, staff at 84 of 1,026 institutions had sent 95 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 03:04 JST on 22 December, staff at 85 of 1,026 institutions had sent 96 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 
