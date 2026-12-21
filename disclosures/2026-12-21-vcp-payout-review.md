@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**21 December 2026, 18:00 JST (09:00 UTC)** · [日本語](#日本語)
+**21 December 2026, 20:05 JST (11:05 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -35,16 +35,16 @@ with the original enquiry.
 
 | Latest information for the enquiry | Enquiries | What happened |
 | --- | ---: | --- |
-| Support replies | 9 | Four teams declined. Three suggested other contacts. One offered to share the material internally. Another reported passing the information to the relevant department. |
+| Support replies | 10 | Five teams declined. Three suggested other contacts. One offered to share the material internally. Another reported passing the information to the relevant department. |
 | Automatic notices only | 11 | Ten enquiries received only an acknowledgement. One also received an automatic closure notice. No staff reply was identified. |
 | Administrative routing and closure | 1 | A routing message and a ticket closure concerned the same request. |
-| No matching response found | 32 | Delivery and review remain unconfirmed. |
+| No matching response found | 31 | Delivery and review remain unconfirmed. |
 | **Total** | **53** | **Initial emails only** |
 
-Nine teams sent eighteen replies, including a courtesy reply after VSO
-thanked a team for suggesting a contact. VSO sent fourteen follow-ups.
-The table counts each enquiry once. A staff reply after an automatic
-acknowledgement counts in the first row only.
+Ten teams sent nineteen replies, including a courtesy reply after VSO
+thanked a team for suggesting a contact. VSO sent fifteen follow-ups.
+If an enquiry received both an automatic notice and a staff reply,
+it appears only in the first row, regardless of which came first.
 
 One team initially treated the enquiry as a support request. VSO
 explained that a reviewer would need to identify the rule version and data
@@ -55,13 +55,19 @@ which may contact VSO if needed.
 A different team offered to share the material internally. VSO has no
 confirmation that it did so.
 
-VSO thanked the four teams that declined and closed those enquiries.
-Of the three teams that suggested other contacts, VSO thanked two
-and described the proposed check to the third. VSO put a separate
-submission on hold in that case. VSO has not sent the proposal to
-any of the three suggested contacts.
+A fifth team declined. That enquiry moved from “No matching response found”
+to “Support replies”.
+VSO thanked the first four teams that declined. No further message went
+to the fifth.
 
-The fourteen follow-ups include an earlier message about the four-day example.
+Of the three teams that suggested other contacts, VSO thanked two.
+VSO explained the proposed check to the third and initially held off on
+a separate submission. VSO later sent the proposal to that team’s suggested
+address. An automatic acknowledgement confirmed receipt. A staff response
+from that address is still pending. The message counts as one follow-up
+on the original enquiry. The other two contacts have not been approached.
+
+The fifteen follow-ups include an earlier message about the four-day example.
 VSO confirmed it from the correspondence history and counted it once.
 
 No team reported a technical evaluation or agreed to start a pilot.
@@ -78,7 +84,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月21日 18時00分（日本時間）時点**
+**2026年12月21日 20時05分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -106,15 +112,15 @@ VSOは取引審査の合否や報酬の支払い可否など、一つの判定�
 
 | 照会ごとの状況 | 件数 | 経過 |
 | --- | ---: | --- |
-| 担当者から返信あり | 9 | 4社は見送り。3社は別の窓口を案内した。1社は資料の社内共有を申し出た。別の1社は担当部署に情報を伝えたと回答した。 |
+| 担当者から返信あり | 10 | 5社は見送り。3社は別の窓口を案内した。1社は資料の社内共有を申し出た。別の1社は担当部署に情報を伝えたと回答した。 |
 | 自動通知のみ | 11 | 10件は自動受付のみ。1件は自動受付の後に自動終了通知も届いた。担当者の回答は未確認。 |
 | 窓口案内と受付終了 | 1 | 窓口案内と受付終了の通知を同じ依頼にまとめた。 |
-| 対応する返信を確認できず | 32 | 相手に届いたか、内容を確認したかは分からない。 |
+| 対応する返信を確認できず | 31 | 相手に届いたか、内容を確認したかは分からない。 |
 | **合計** | **53** | **初回のメールのみ** |
 
-9社の担当者から計18通の返信があり、VSOは追加連絡を14通送った。
+10社の担当者から計19通の返信があり、VSOは追加連絡を15通送った。
 担当者からの返信には、VSOが窓口案内にお礼を伝えた後に届いた挨拶1通を含む。
-自動受付の後に担当者から返信があった1社は、表の1行目だけに数えた。
+自動受付と担当者の返信が両方あった場合は、届いた順序にかかわらず表の1行目だけに数えた。
 
 1社は当初、利用者からのサポート依頼として照会を受け付けた。
 VSOは、報酬の支払い判定に使ったルールの版とデータを検証者が特定できるようにする提案だと説明した。
@@ -123,11 +129,14 @@ VSOは、報酬の支払い判定に使ったルールの版とデータを検�
 
 これとは別に、1社が資料の社内共有を申し出た。実際に共有したかは未確認である。
 
-見送りの4社にはお礼を伝えて照会を終えた。
-別の窓口を案内した3社のうち、2社にはお礼を伝えた。
-残る1社には確認方法を説明し、別窓口への提出を保留した。案内された3か所にはいずれも提案を送っていない。
+新たに1社から見送りの回答があり、該当する1件を「対応する返信を確認できず」から「担当者から返信あり」に移した。
+先に見送りの回答があった4社には、VSOからお礼を伝えた。今回の1社には追加のメールを送っていない。
 
-追加連絡14通には、4日間の例を扱った過去のメール1通を含む。やり取りの履歴で送信を確認し、1通だけ数えた。
+別の窓口を案内した3社のうち、2社にはお礼を伝えた。残る1社には確認方法を説明し、当初は別窓口への提出を保留した。
+その後、案内された窓口に提案を送り、自動受付の通知を受け取った。新しい窓口の担当者からは回答を待っている。
+この送信は元の照会への追加連絡1通として数えた。ほかの2社が案内した窓口には送っていない。
+
+追加連絡15通には、4日間の例を扱った過去のメール1通を含む。やり取りの履歴で送信を確認し、1通だけ数えた。
 
 技術評価の報告や試験導入への合意はなかった。
 
