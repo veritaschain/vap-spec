@@ -151,8 +151,8 @@ and VSO asked about the format. The editor’s second reply confirmed that an
 existing sample would do. VSO thanked the editor in a second follow-up.
 VSO has sent no sample. These exchanges fall outside both counts.
 
-On 21 December, VSO sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
-and eight follow-ups. Six teams sent ten replies. The proposal concerned the
+By 11:00 JST on 21 December, the records show [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
+and nine follow-ups. Six teams sent twelve replies. The proposal concerned the
 records needed to review a trading evaluation or payout decision. This group
 falls outside both enquiry counts. No team confirmed a pilot.
 
@@ -622,8 +622,8 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
 見本はまだ送っていない。いずれも両集計の対象外である。
 
-12月21日、VSOは[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
-追加連絡8通を送った。6社の担当者から計10通の返信があった。提案は取引審査の合否や報酬の支払い可否を
+12月21日11時時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
+追加連絡9通を確認した。6社の担当者から計12通の返信があった。提案は取引審査の合否や報酬の支払い可否を
 事後に確認するための記録を扱った。両集計の対象外で、試行の実施が決まったとの連絡はない。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
