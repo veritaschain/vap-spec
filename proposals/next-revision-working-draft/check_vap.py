@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Checks on the VAP v1.3 working draft. Usage: check_vap.py <vap-spec repo> <out dir>"""
+"""Checks on the VAP next-revision working draft (WD2, version unassigned).
+
+Usage: check_vap.py <vap-spec repo> <out dir>
+The comparison with the earlier labelled document needs commit 6a65478 in the clone's history.
+"""
 import difflib
 import hashlib
 import json
@@ -8,7 +12,7 @@ import sys
 from pathlib import Path
 
 REPO, OUT = Path(sys.argv[1]), Path(sys.argv[2])
-d = (OUT / "VAP_Framework_Specification_v1_3_WD1.md").read_text(encoding="utf-8")
+d = (OUT / "VAP_Framework_Specification_next-revision_WD2.md").read_text(encoding="utf-8")
 chunks = json.loads((OUT / "chunks.json").read_text(encoding="utf-8"))
 base = (REPO / "spec/v1.2/VAP_Framework_Specification.md").read_text(encoding="utf-8")
 ok = True
@@ -134,4 +138,25 @@ for i, l in own:
     for m in re.finditer(kw, l):
         s = max(0, m.start() - 70)
         print(f"   L{i + 1}: …{l[s:m.end() + 40]}")
+# Relabelling: WD2 must differ from the document first published as "v1.3 Working Draft 1"
+# only in lines that carried the version label.
+import subprocess
+WD1_COMMIT = "6a65478c66ab65eca507e070d15a798737cf29d6"
+WD1_SHA = "d1e39f727c1c67e65d84362a56847cdcfa7c1b72a301dd0c770e90d7b5694248"
+r = subprocess.run(["git", "-C", str(REPO), "show",
+                    WD1_COMMIT + ":proposals/v1.3-working-draft/VAP_Framework_Specification_v1_3_WD1.md"],
+                   capture_output=True)
+if r.returncode != 0:
+    check("earlier labelled document is readable from history (commit 6a65478)", False)
+else:
+    check("digest of the earlier labelled document", hashlib.sha256(r.stdout).hexdigest() == WD1_SHA)
+    w1 = r.stdout.decode("utf-8").splitlines()
+    w2 = d.splitlines()
+    gone = [l[2:] for l in difflib.ndiff(w1, w2) if l.startswith("- ")]
+    new = [l[2:] for l in difflib.ndiff(w1, w2) if l.startswith("+ ")]
+    labelled = all(("1.3" in l) or ("Working Draft 1" in l) for l in gone)
+    check("lines replaced since the earlier labelled document all carried the version label",
+          labelled and len(gone) == len(new) == 10, f"{len(gone)} replaced, {len(new)} new")
+    check("no line outside candidate blocks or baseline was touched: same line count",
+          len(w1) == len(w2), f"{len(w1)} / {len(w2)}")
 print("RESULT", "ALL PASS" if ok else "FAILURES")

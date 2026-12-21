@@ -1,7 +1,8 @@
-# VAP v1.3 — Working Draft 1 (unadopted)
+# VAP next revision — Working Draft 2 (version unassigned, unadopted)
 
-**Status:** Working draft of a possible v1.3. Not adopted. **Formal proposal number:** Unassigned.
-**Target release:** Undecided; "1.3" is a working label. **Date:** 2026-12-21 JST.
+**Status:** Working draft for the next revision of the framework specification. Not adopted.
+**Formal proposal number:** Unassigned. **Version and target release:** Unassigned and undecided.
+**Date:** 2026-12-21 JST.
 **Baseline:** VAP v1.2.0 Draft 3, [`spec/v1.2/VAP_Framework_Specification.md`](../../spec/v1.2/VAP_Framework_Specification.md),
 SHA-256 `a35d5e082fd4b2f9921a78b1a71df263018320375e09fa18cf81533a18a19998`, at commit
 [`d1a263b`](https://github.com/veritaschain/vap-spec/tree/d1a263b6600f135de03c147e82e1e5247cfd8747).
@@ -18,9 +19,32 @@ for VAP or any VAP profile. The earlier commercial contract figure was withdrawn
 pending verification; the withdrawal does not establish a count of zero
 ([dated correction](../../disclosures/2026-10-24-commercial-contracts.md)).
 
+## Why this draft carries no version number
+
+This document was first merged on 21 December 2026 (JST) as "VAP v1.3 — Working Draft 1"
+(directory `proposals/v1.3-working-draft/`, file `VAP_Framework_Specification_v1_3_WD1.md`,
+SHA-256 `d1e39f727c1c67e65d84362a56847cdcfa7c1b72a301dd0c770e90d7b5694248`, at commit
+[`6a65478`](https://github.com/veritaschain/vap-spec/tree/6a65478c66ab65eca507e070d15a798737cf29d6/proposals/v1.3-working-draft)).
+The number 1.3 was a working label only. It is removed because:
+
+- v1.2.0 is itself an unreleased draft (Draft 3), so a document named "v1.3" leaves a reader unable
+  to tell which text is current;
+- no decision assigns a version number to the next revision, and every source proposal records its
+  target release as undecided;
+- whether the candidates that change signed or hashed bytes (WD-02, WD-04) belong in a MINOR or a
+  MAJOR revision is itself undecided, so the number would pre-judge that question.
+
+Working Draft 2 differs from the earlier document in ten lines: the title, the status and version
+lines, the change-control line, one row of the open-subjects table, three notes, the revision-history
+row and the closing line. No baseline text and no candidate text is changed, and `chunks.json` is
+byte-identical. `check_vap.py` verifies this against the earlier document read from the repository
+history. The earlier document stays available at the commit linked above. The baseline text itself
+names "VAP v1.3" once, in §9.3, as the version for which a common container format is a candidate;
+that sentence is baseline text and is reproduced unchanged.
+
 ## What this is
 
-[`VAP_Framework_Specification_v1_3_WD1.md`](VAP_Framework_Specification_v1_3_WD1.md) shows the
+[`VAP_Framework_Specification_next-revision_WD2.md`](VAP_Framework_Specification_next-revision_WD2.md) shows the
 existing candidate texts in place, at the clauses of v1.2.0 Draft 3 they target, so that they can be
 read as one document.
 
@@ -52,7 +76,7 @@ WD-01 to WD-12 are local to the draft.
 Subjects with no candidate text are listed in the draft and left open: the resolution invariant (F8),
 deployments without a domain profile (F10), dated declarations of key compromise (F12, second part),
 replacement of a decision (F14), advance commitment of an expected set (P2, remainder), P-256 and the
-algorithm registry (R8), a common Evidence Pack container, and the value of `vap_version` for v1.3.
+algorithm registry (R8), a common Evidence Pack container, and the value of `vap_version` for the next revision.
 
 ## Limits
 
@@ -69,7 +93,7 @@ algorithm registry (R8), a common Evidence Pack container, and the value of `vap
   written implementations on shared vectors a condition of accepting those bytes (see also the
   [register note of 13 December 2026](../CHANGE-002-CANDIDATES.md#vcp-review-status-2026-12-13)).
 - **English only.** No Japanese text, no schema, no test vectors, no change-control document for
-  v1.2 → v1.3 and no compatibility matrix are produced.
+  a revision after v1.2 and no compatibility matrix are produced.
 - **The checks are first-party.** [`check_vap.py`](check_vap.py) was written by the same process that
   assembled the draft. It checks that the copies are verbatim and that the baseline is intact. It does
   not review the candidate requirements themselves.
@@ -81,11 +105,11 @@ algorithm registry (R8), a common Evidence Pack container, and the value of `vap
 
 | File | SHA-256 | Purpose |
 |---|---|---|
-| `VAP_Framework_Specification_v1_3_WD1.md` | `d1e39f727c1c67e65d84362a56847cdcfa7c1b72a301dd0c770e90d7b5694248` | The working draft (184,447 bytes, 2,369 lines; +732 / −12 lines against the baseline) |
-| `build_vap.py` | `0201055d5b2eaf9c034255c6ff28b337bf598894deae0f99d64347f2882041dc` | Assembles the draft from the baseline and the pinned proposal files; stops if a digest or an anchor does not match |
+| `VAP_Framework_Specification_next-revision_WD2.md` | `07ce0bb9e34de0591d7455d75f092356b64da03f8039a4d0055dfe3bea7d68d6` | The working draft (185,220 bytes, 2,369 lines; +732 / −12 lines against the baseline) |
+| `build_vap.py` | `b9355889d36c01bc3ee213644be4d0f71546a964cf40c558f3ee0c534926e2ef` | Assembles the draft from the baseline and the pinned proposal files; stops if a digest or an anchor does not match |
 | `chunks.json` | `285a999ad684e35cc11a722a0af6710a8f2d1b4a33c59097872bc6b065d9112f` | The 19 copied passages, written by `build_vap.py` for the checker |
-| `check_vap.py` | `fb869bd161c308a1ae0875d33b9762e067b4222bf79d38224b0e973eece77d09` | Checks the draft against the baseline and the sources |
-| `check-report-vap.txt` | `def5f340b23ec72ac8c9532dd3802d041a64c6bc6172ffa5c06e921f46681b6d` | Output of `check_vap.py`: 54 checks passed, 0 failed |
+| `check_vap.py` | `e397cfbc43b7649cf3cc7ffa574ad9356a32deeecdead6913ca52caf90683d1f` | Checks the draft against the baseline, the sources and the earlier labelled document |
+| `check-report-vap.txt` | `f37d8ef6c264f1714c22698ea46a6bdf04407e14f3aea73d9d2fc87d9420a0ef` | Output of `check_vap.py`: 57 checks passed, 0 failed |
 
 Source files and digests, as read at commit `d1a263b`:
 
@@ -114,20 +138,22 @@ git -C vap-spec checkout d1a263b6600f135de03c147e82e1e5247cfd8747 -- \
   proposals/integrity-text-candidates/README.md \
   proposals/anchor-statement-candidates/README.md
 
-D=vap-spec/proposals/v1.3-working-draft
+D=vap-spec/proposals/next-revision-working-draft
 python3 $D/build_vap.py vap-spec out
-cmp out/VAP_Framework_Specification_v1_3_WD1.md $D/VAP_Framework_Specification_v1_3_WD1.md
+cmp out/VAP_Framework_Specification_next-revision_WD2.md $D/VAP_Framework_Specification_next-revision_WD2.md
 cmp out/chunks.json $D/chunks.json
 python3 $D/check_vap.py vap-spec $D | diff - $D/check-report-vap.txt
 ```
 
 The `checkout` line restores the baseline and the five source files as they were at `d1a263b`, in case
 any has changed since.
+`check_vap.py` also reads the earlier labelled document from commit `6a65478`, so the clone needs
+full history (a shallow clone fails that one check).
 
 ## Decisions this draft leaves to the maintainer
 
-1. Whether an interim change procedure is put in place for VAP, and which identifier a v1.2 → v1.3
+1. Whether an interim change procedure is put in place for VAP, and which identifier a change document for a revision after v1.2
    change document would carry.
 2. Whether v1.2.0 is finalized before work on a later version continues.
-3. Whether WD-02 and WD-04 belong in a 1.3 or in the next MAJOR version, and in what order relative
+3. Whether WD-02 and WD-04 belong in a MINOR or in the next MAJOR version, and in what order relative
    to VCP-CP-2026-009.

@@ -61,4 +61,7 @@ INFO RFC 2119 key words in notes written for this draft:
    L90: …01 Annex C: generalizing later VCP constructs; INT-005 from SHOULD to MUST | Deferred; preparation not done |
    L540: …**[WD-02, WD-10] INT-008 as written.** INT-008 says each AnchorRecord MUST "bind" the count, the first and last ev
    L795: … the recorded content came to the producer. The candidate reserves an OPTIONAL indication. It proposes no field name o
+PASS digest of the earlier labelled document
+PASS lines replaced since the earlier labelled document all carried the version label — 10 replaced, 10 new
+PASS no line outside candidate blocks or baseline was touched: same line count — 2369 / 2369
 RESULT ALL PASS

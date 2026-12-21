@@ -79,13 +79,15 @@ Row P14 was added on 17 December 2026 (JST). It records gaps found against the
 it contains no candidate text and is not assigned to CHANGE-002. The register's
 baseline and the other rows are unchanged.
 
-A [working draft of a possible v1.3](v1.3-working-draft/README.md) was added on
-21 December 2026 (JST). It shows the candidate text of rows P1, P2, P11, P12 and
-P13 in place, at the clauses of v1.2.0 Draft 3 they target. It is a compilation of
-those rows, not a new proposal: it adds no row, assigns nothing to CHANGE-002,
-opens no review and changes no candidate text. The source proposal files remain
-the place where each candidate is revised. The register's baseline and rows are
-unchanged.
+A [working draft for the next revision](next-revision-working-draft/README.md) was
+added on 21 December 2026 (JST). It shows the candidate text of rows P1, P2, P11,
+P12 and P13 in place, at the clauses of v1.2.0 Draft 3 they target. It is a
+compilation of those rows, not a new proposal: it adds no row, assigns nothing to
+CHANGE-002, opens no review and changes no candidate text. The source proposal
+files remain the place where each candidate is revised. The register's baseline
+and rows are unchanged. The draft was first merged under the working label
+"v1.3 Working Draft 1"; the version number was removed the same day, because no
+version is assigned to the next revision and v1.2.0 is itself unreleased.
 
 ## 3. Core repair questions that need exact text
 
@@ -836,6 +838,7 @@ decision.
 | 2026-12-13 JST | Add the dated note on the VCP decisions and public reviews of 13 December and a comparison of P12 and P13 with the pinned text of VCP-CP-2026-009; update the VCP references in P12 and P13 | None; a record of VCP events and of differences between two unadopted texts; no candidate requirement changed, no VAP review opened, no comment filed in a VCP review |
 | 2026-12-17 JST | Add row P14, an informative record of four gaps (G1–G4) in the -04 Internet-Draft on compromise of the hosting or execution environment, drawn from two public 2026 hosting incidents ([vap-spec #140](https://github.com/veritaschain/vap-spec/issues/140), [#141](https://github.com/veritaschain/vap-spec/pull/141)); the heading of section 2 changes from thirteen to fourteen directories. This log entry was written on 21 December 2026 (JST); the change itself was made on 17 December | None; no candidate text, nothing assigned to CHANGE-002; the register's baseline and the other rows unchanged |
 | 2026-12-21 JST | Add a pointer in section 2 to the v1.3 working draft directory, which shows the candidate text of rows P1, P2, P11, P12 and P13 in place in the v1.2.0 Draft 3 text ([vap-spec #162](https://github.com/veritaschain/vap-spec/pull/162)) | None; no row added, nothing assigned to CHANGE-002, no review opened, no candidate text changed; v1.2.0 Draft 3 remains the current specification |
+| 2026-12-21 JST (relabel) | Rename the working-draft directory to `next-revision-working-draft/` and reissue the document as Working Draft 2 with no version number; update the pointer in section 2. Ten label lines differ from the document first merged as "v1.3 Working Draft 1" in [#162](https://github.com/veritaschain/vap-spec/pull/162) | None; no candidate text or baseline text changed, no row added, nothing assigned to CHANGE-002, no review opened |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,
