@@ -199,6 +199,36 @@ VSO did not run any external test cases. H17 starts with an unknown upper
 bound. How a verifier handles a record with the timestamp itself omitted
 remains an open test.
 
+## Which time is missing?
+
+In a follow-up, VSO asked which protection deadlines a reviewer could
+establish. A check can confirm that a timestamp covers the bytes presented
+to the verifier. A record needed to establish a deadline could still be
+missing from those bytes.
+
+Two existing cases in [VSO’s model][checker] illustrate different gaps.
+The model takes the timing facts as inputs.
+
+| Case | Question | What the reviewer knows | What is missing | Result |
+| --- | --- | --- | --- | --- |
+| H10 | Did the evidence exist before the key could have been compromised? | The evidence existed by day 20. | The earliest possible compromise time. | `INDETERMINATE` |
+| H17 | Did the first renewal meet its deadline? | The renewal had to occur before day 80. | An independent upper bound on the renewal time. | `INDETERMINATE` |
+
+In H10 the reviewer needs the cutoff. In H17 the reviewer needs a time
+to compare with the cutoff. If a required deadline cannot be established
+from any trusted source, VSO would leave continuity unresolved and report
+any successful check of the stored bytes separately.
+
+VSO requested a breakdown by case, recounted the reported outcomes and
+replied that a key reference alone cannot establish which records were
+preserved. For example, a directory may identify the key used to sign an
+approval even when the approval itself is missing. The reviewer still
+needs the rule that specifies which records must be present and what
+substitutes, if any, it permits.
+
+VSO did not run the external software or independently reproduce its results.
+The two rows above come from the same [28 local cases][expected].
+
 ## A check performed by day 101
 
 Suppose a record says the verifier used version 2. A reviewer knows the
@@ -389,6 +419,29 @@ H15では更新日を絞り切れず、H17では上限自体が分からない�
 VSOは[既存の模擬試験][checker]を再実行した。上の4件は再実行した28件の一部で、結果は[公表済みの期待値][expected]と一致した。
 外部の試験ケースは実行していない。H17でモデルに渡すのは時刻の上限が不明という条件である。
 タイムスタンプ自体を省いた記録を検証器がどう扱うかは、今後の試験課題である。
+
+### どの時刻が分からないのか
+
+その後、VSOは証拠の保護期限をどこまで確定できるかを尋ねた。
+手元のデータ全体がタイムスタンプの対象だと確認できても、期限を特定するための記録がその中にあるとは限らない。
+
+[VSOの既存の模擬試験][checker]から、不足する情報が異なる2件を示す。時刻に関する条件はモデルへの入力である。
+
+| ケース | 問い | 分かっていること | 不足している情報 | 判定 |
+| --- | --- | --- | --- | --- |
+| H10 | 鍵が漏えいし得た時点より前に証拠が存在したか | 証拠は20日目までに存在した | 鍵が漏えいし得た最も早い時点 | `INDETERMINATE` |
+| H17 | 1回目の更新は期限に間に合ったか | 80日目に入る前に更新する必要がある | 独立した証拠に基づく更新時刻の上限 | `INDETERMINATE` |
+
+H10では期限が分からず、H17では期限と比べる時刻が分からない。
+必要な期限を信頼できる情報源から確定できない場合、VSOは保護の継続性を判定不能とし、
+保存データについて確認できたことを別に報告する案を示した。
+
+VSOはケース別の結果を依頼し、届いた報告を再集計した上で、鍵を特定できても何が保存されたかは分からないと返信した。
+例えば、承認記録が欠けていても、署名に使う鍵は台帳から特定できる場合がある。
+次に確認するのは、どの記録を必須とし、何を代わりに認めるかを定めた規則である。
+
+VSOは外部のソフトウェアを実行しておらず、その結果も独自には再現していない。
+表の2件は[既存の模擬試験28件][expected]に含まれる。
 
 ### 101日目までに判定したと分かる場合
 

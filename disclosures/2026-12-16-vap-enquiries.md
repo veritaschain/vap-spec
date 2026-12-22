@@ -1,10 +1,10 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 06:03 JST (21:03 UTC on 22 December)** · [日本語](#日本語)
+**23 December 2026, 08:05 JST (23:05 UTC on 22 December)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **96 institutions** sent **108 replies**. These include acknowledgements, routing advice
+Staff at **97 institutions** sent **109 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
 ## Can a public list show which plan a customer approved?
@@ -270,14 +270,14 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 154 | 27 | 34 | 88 | 5 |
 | 15 Dec | 71 | 80 | 4 | 6 | 62 | 1 |
-| 16 Dec | 295 | 318 | 24 | 24 | 265 | 9 |
+| 16 Dec | 295 | 319 | 25 | 25 | 264 | 9 |
 | 17 Dec | 543 | 594 | 41 | 44 | 497 | 12 |
-| **Total** | **1026** | **1146** | **96** | **108** | **912** | **27** |
+| **Total** | **1026** | **1147** | **97** | **109** | **911** | **27** |
 
-- **1,146 emails** comprise 1,026 initial messages, 28 resends or changes of address and 92 follow-ups.
+- **1,147 emails** comprise 1,026 initial messages, 28 resends or changes of address and 93 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **939 enquiries** await a reply. Of these, 912 await a first staff reply and 27 a further reply.
-  Of the 87 outside the waiting list, 69 had a staff reply, 15 had delivery or mailbox issues
+- **938 enquiries** await a reply. Of these, 911 await a first staff reply and 27 a further reply.
+  Of the 88 outside the waiting list, 70 had a staff reply, 15 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
   By 10:47 JST on 19 December, seven delay notices concerned five enquiries. Three original attempts
@@ -289,9 +289,10 @@ columns count enquiries still awaiting a first reply or a further reply from sta
   count. A standard forwarding message with no confirmed staff author counts as a notice.
 
 The [19:58 JST snapshot on 22 December](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) recorded 102 replies from 91 institutions.
-Since then, five institutions have sent their first staff replies. Two
-enquiries began on 14 December, one on 16 December and two on 17 December.
-VSO thanked four offices and closed those enquiries. For the [remaining enquiry](#which-build-generated-the-warning),
+Since then, six institutions have sent their first staff replies. Two enquiries
+began on each of 14, 16 and 17 December. VSO thanked four offices and
+[clarified the scope of the exercise](#can-three-records-cover-only-two-attempts) for a fifth.
+VSO closed those five enquiries. For the [remaining enquiry](#which-build-generated-the-warning),
 VSO sent a clarification and awaits a further reply. Its earlier automated
 receipt was already in the previous count of 151.
 
@@ -329,7 +330,11 @@ for review. That enquiry awaits a reply and falls outside both counts.
 
 In a separate exchange, VSO distinguished the original decision, present
 acceptance and continuity of protection. [Four existing examples](2026-12-19-vap-policy-history.md#was-the-renewal-late)
-show what a renewal time can establish. This exchange falls outside both counts.
+show what a renewal time can establish. In a follow-up, VSO asked
+[which time a reviewer could establish](2026-12-19-vap-policy-history.md#which-time-is-missing)
+and requested the results by case. After reviewing the reported results,
+VSO distinguished identifying a key from establishing that the required
+record was preserved. This exchange falls outside both counts.
 
 On 20 December, VSO sent [two background messages on decision records](2026-12-20-vap-decision-records.md#correspondence)
 to editors. One automatic reply arrived. An editor then requested a sample
@@ -363,7 +368,7 @@ messages fall outside both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent eleven follow-ups for the 14 December row,
-three for 15 December, eighteen for 16 December and 34 for 17 December.
+three for 15 December, nineteen for 16 December and 34 for 17 December.
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
 
@@ -402,6 +407,12 @@ Comparing the identifiers with the dispatcher’s list exposed both the duplicat
 The comparison can only cover the list supplied. If both records omit the same attempt,
 agreement between them cannot reveal it. The separate question of when approval took effect
 requires [evidence of timing][receipts].
+
+VSO used this example to explain the scope of a proposed check. Suppose each
+request should have one final decision. Two log entries for A do not establish
+that a service acted twice. The missing entry for B leaves its outcome unknown.
+To find out what changed in a customer’s account, the reviewer would need a
+separate account record linked to the request. This illustration adds no test.
 
 ## Did the client receive the version the lawyer reviewed?
 
@@ -843,10 +854,10 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 6時03分（日本時間）時点**
+**2026年12月23日 8時05分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**96機関の担当者から計108通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**97機関の担当者から計109通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
 ### 公表された一覧から利用者が承認したプランは分かるか
@@ -1056,13 +1067,13 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 154 | 27 | 34 | 88 | 5 |
 | 12月15日 | 71 | 80 | 4 | 6 | 62 | 1 |
-| 12月16日 | 295 | 318 | 24 | 24 | 265 | 9 |
+| 12月16日 | 295 | 319 | 25 | 25 | 264 | 9 |
 | 12月17日 | 543 | 594 | 41 | 44 | 497 | 12 |
-| **合計** | **1026** | **1146** | **96** | **108** | **912** | **27** |
+| **合計** | **1026** | **1147** | **97** | **109** | **911** | **27** |
 
-- **送信1,146通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡92通。2件ではウェブフォームも利用した。
-- **回答待ち939件**のうち、912件は担当者からの初回返信を、27件は続報を待っている。
-  回答待ちから外した87件のうち、69件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
+- **送信1,147通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡93通。2件ではウェブフォームも利用した。
+- **回答待ち938件**のうち、911件は担当者からの初回返信を、27件は続報を待っている。
+  回答待ちから外した88件のうち、70件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
   不達となった1件の再送分に遅延通知が2通届き、累計は**同じ5件に対して9通**となった。
@@ -1071,8 +1082,9 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
 
 [12月22日19時58分時点の記録](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)では91機関から102通の返信があった。
-その後、5機関の担当者から初めて返信があった。照会開始日別では12月14日が2件、16日が1件、17日が2件だった。
-VSOは4機関にお礼を伝えて照会を終えた。[残る1件](#警告を出したのはどの版か)には補足説明を送り、続報を待っている。
+その後、6機関の担当者から初めて返信があった。照会開始日別では12月14日、16日、17日が各2件だった。
+VSOは4機関にお礼を伝え、もう1機関には[演習で確認できる範囲](#記録が3件でも試行が2件しか残っていないことはあるか)を説明し、計5件の照会を終えた。
+[残る1件](#警告を出したのはどの版か)には補足説明を送り、続報を待っている。
 この照会の自動受付は前回の通知151件に含まれていた。
 
 12月14日に始めた別の照会では、担当者から2通目の返信があり、VSOはお礼を伝えた。
@@ -1103,7 +1115,9 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 この照会は回答待ちで、両集計の対象外である。
 
 別のやり取りで、VSOは当初の判断、現在の受け入れ可否、証拠の保護が続いたかを分けて説明した。
-[既存の4例](2026-12-19-vap-policy-history.md#証拠の更新は期限に遅れたか)で、更新時刻から分かる範囲を示した。このやり取りも両集計から除外した。
+[既存の4例](2026-12-19-vap-policy-history.md#証拠の更新は期限に遅れたか)で、更新時刻から分かる範囲を示した。
+その後、VSOは[どの時刻を確定できるか](2026-12-19-vap-policy-history.md#どの時刻が分からないのか)を尋ね、ケース別の結果を依頼した。
+結果を受け取り、鍵の特定と必要な記録の保全を分けて考えるよう返信した。このやり取りも両集計から除外した。
 
 12月20日、VSOは編集者向けに[判断記録について2通のメール](2026-12-20-vap-decision-records.md#連絡状況)を送った。
 自動返信1通の後に、編集担当者から見本の依頼が1通届いた。VSOは見本の形式を尋ねた。
@@ -1129,7 +1143,7 @@ VSOは表現について説明とお礼を1通ずつ送った。その後、別�
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
-17日13時37分以降の追加連絡は、14日分が11通、15日分が3通、16日分が18通、17日分が34通。
+17日13時37分以降の追加連絡は、14日分が11通、15日分が3通、16日分が19通、17日分が34通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
 ### 編集部からの依頼で何が分かったか
@@ -1163,6 +1177,10 @@ VSOの[模擬試験][attempts]では、処理を依頼する側が3回の試行�
 
 この照合で確認できるのは、比較に使った一覧の範囲に限られる。両方から同じ試行が抜けていれば、照合だけでは気づけない。
 承認と初回利用の先後関係を確かめるには、別に[時刻の裏付け][receipts]が必要になる。
+
+VSOはこの例を使い、提案した照合で何が分かるかを説明した。依頼ごとに最終判断を1件だけ記録する想定である。
+Aの記録が2件あっても、サービスが処理を2回実行したとは限らない。Bの記録が欠けていれば、処理結果は分からない。
+利用者の明細に何が反映されたかを確かめるには、依頼とひも付く明細を別に照合する必要がある。この例は試験件数に加えていない。
 
 ### 依頼人に届いたのは弁護士が確認した版か
 
