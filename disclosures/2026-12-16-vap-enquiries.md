@@ -233,10 +233,12 @@ By 21 December, VSO had sent [88 other initial emails and ten follow-ups][separa
 Eight institutions sent eleven staff replies in that group. The table and totals above exclude that group.
 
 After the 10:47 JST count on 19 December, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
-about interpreting a result after a policy change. Two people responded and
+about interpreting a result after a policy change. Three people responded and
 VSO replied to each. The first exchange concerned preserving the original
 assessment. The second concerned [using it for a decision today](2026-12-19-vap-policy-history.md#can-a-reproducible-result-authorize-a-payment-today).
-Both exchanges fall outside the two enquiry counts.
+On 22 December, the third exchange covered [a change to the payment rule alone](2026-12-19-vap-policy-history.md#what-if-only-the-payment-rule-changes)
+and [how an independent register can reveal a missing request](2026-12-19-vap-policy-history.md#which-requests-should-appear-in-the-log).
+All three exchanges fall outside the two enquiry counts.
 
 A second message asked [which receipt checks a reviewer can report](2026-12-19-vap-receipt-inputs.md)
 when only one comparison input is available. A routing notice and one technical
@@ -872,9 +874,11 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 このグループでは8機関の担当者から計11通の返信があった。上の表と集計には含めていない。
 
 12月19日10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
-別途意見を求めた。2人から技術的な回答があり、VSOはそれぞれに返信した。
+別途意見を求めた。3人から技術的な回答があり、VSOはそれぞれに返信した。
 1人目とは当初の判定結果の保存について、2人目とは[その結果を現在の判断に使えるか](2026-12-19-vap-policy-history.md#過去の判定を再現できれば今の支払いを許可できるか)について
-意見を交わした。いずれも二つの照会集計には含めていない。
+意見を交わした。12月22日、3人目とは[支払い側の基準だけが変わる例](2026-12-19-vap-policy-history.md#支払い側の基準だけが変わるとどうなるか)と
+[受付台帳を使って依頼の欠落を見つける方法](2026-12-19-vap-policy-history.md#ログに残るはずの依頼をどう確かめるか)を取り上げた。
+いずれも二つの照会集計には含めていない。
 
 別の1通では、照合資料が片方しかないときに[受領証の検証結果をどこまで報告できるか](2026-12-19-vap-receipt-inputs.md#日本語)を尋ねた。
 配信に関する事務通知と技術的な回答がそれぞれ1通届いた。VSOは12月21日（日本時間）に、

@@ -29,7 +29,8 @@ VSO also proposed recording which policy the verifier used to assess the
 evidence and which policy the relying party used to act on the result.
 Under this proposal, each check would identify the digest algorithm.
 The archive would retain the exact policy bytes and the inputs needed to
-repeat the check. A new check under a revised policy gets its own result.
+repeat the check. If the verifier reassesses the evidence under a revised
+policy, VSO would preserve that assessment as a separate result.
 If the original policy or required inputs are missing, a reviewer can report
 the earlier result but cannot claim to have reproduced it.
 
@@ -65,6 +66,42 @@ VSO proposed linking the new decision to the original result and recording the
 requested action, current policy version, decision time, outcome and reason.
 The five-minute limit is illustrative. This example describes a proposal for
 VAP. It is separate from the historical policy tests below.
+
+## What if only the payment rule changes?
+
+A third respondent pointed out that the service can change its own rule
+without asking the verifier to reassess the evidence. VSO replied with a
+comparison that holds the time and the assessment constant.
+
+At 11:00 the service considers a result issued at 10:57. Only the maximum
+age allowed by the service varies.
+
+| Maximum age | Age of the same result | Does it meet the age requirement? |
+| --- | --- | --- |
+| Five minutes | Three minutes | Yes, with two minutes to spare. |
+| Two minutes | Three minutes | No, it exceeds the limit by one minute. |
+
+Only one rule governs the actual decision. VSO proposed recording its
+version alongside a reference to the original result. The two rows
+illustrate alternative rules. The verifier issued just one result, and
+meeting the age requirement alone would not establish that a payment went out.
+
+### Which requests should appear in the log?
+
+The same respondent raised a gap that can arise before a service commits
+its records. VSO suggested comparing request identifiers against a separate
+record of what the service accepted.
+
+Suppose every accepted request must have a log entry by the end of a
+reporting period. An independent intake register lists A, B and C for
+that period. The completed log lists A and C. Receipts for A and C alone
+cannot tell a reviewer to look for B. The comparison flags B for
+investigation. It cannot tell the reviewer why B is missing.
+
+A reviewer would first need to check which intake channels and time
+periods the register covers. Requests missing from both sources would
+escape this comparison. Both examples are hypothetical and fall outside
+the tests below.
 
 ## Separate preservation enquiry
 
@@ -131,8 +168,8 @@ VSOは、監査時に観測記録、検証者の判定結果、後から加わ�
 
 また、検証者が証拠を評価した基準と、結果を利用する側が行動を決めた基準を分けて記録するよう提案した。
 判定ごとにダイジェストの計算方法を記録し、当時の基準をバイト単位で保存して、再現に必要な入力も残す。
-改訂後の基準で再評価するときは、結果を別に残す。当時の基準や必要な入力が欠けている場合、過去の判定結果を
-報告することはできても、その判定を再現したとは言えない。
+検証者が改訂後の基準で証拠を再評価したときは、その結果を別に残す。当時の基準や必要な入力が欠けている場合、
+過去の判定結果を報告することはできても、その判定を再現したとは言えない。
 
 VSOは引き続き意見を求めた。これらのやり取りから合意や採用は確認できない。
 
@@ -157,6 +194,34 @@ VSOは引き続き意見を求めた。これらのやり取りから合意や�
 
 VSOは、今回の判断を元の判定結果に結び付け、求められた操作、現行基準の版、判断時刻、結論、理由を記録するよう提案した。
 5分という制限は説明用の仮定である。この例はVAPへの提案であり、以下の模擬試験には含まれない。
+
+### 支払い側の基準だけが変わるとどうなるか
+
+3人目の回答者は、検証者が証拠を再評価しなくても、支払いサービス側は自らの基準を変更できると指摘した。
+VSOは、判定結果と確認時刻を固定して比較する例を返信した。
+
+11時に、10時57分に発行された判定結果を使うとする。支払いサービスが許容する経過時間だけを変えてみる。
+
+| 経過時間の上限 | 同じ判定からの経過時間 | 時間の条件を満たすか |
+| --- | --- | --- |
+| 5分 | 3分 | 満たす。上限まで2分ある。 |
+| 2分 | 3分 | 満たさない。上限を1分超えている。 |
+
+実際の判断に適用する基準は一つである。VSOは、その版と元の判定結果への参照を一緒に記録するよう提案した。
+表の2行は基準を変えた場合の比較で、検証者が発行した判定結果は1件だけである。
+時間の条件を満たしていても、それだけで支払いが実行されたとは分からない。
+
+#### ログに残るはずの依頼をどう確かめるか
+
+同じ回答者は、サービスが記録を確定する前に依頼が抜け落ちる可能性も指摘した。
+VSOは、ログとは独立した受付台帳と依頼の識別子を照合する方法を提案した。
+
+例えば、受け付けた依頼をすべて対象期間の終了までにログに記録する決まりだとする。
+同じ期間の受付台帳にはA、B、Cがあり、確定したログにはAとCがある。
+AとCの受領証だけでは、Bを探す必要があると気付けない。台帳との照合でBが調査対象になるが、欠落の原因までは分からない。
+
+まず、台帳がどの受付経路と期間をカバーしているかを確かめる必要がある。
+両方に残らなかった依頼はこの照合では見つからない。二つの例はいずれも仮定で、以下の試験には含まれない。
 
 ### 長期保全に関する別の照会
 
