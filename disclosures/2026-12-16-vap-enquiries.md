@@ -251,13 +251,15 @@ By 22 December, VSO had sent [88 other initial emails and eleven follow-ups][sep
 Staff at ten institutions sent thirteen replies in that group. The table and totals above exclude that group.
 
 After the 10:47 JST count on 19 December, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
-about interpreting a result after a policy change. Three people sent four
-technical replies. VSO answered all four. The first exchange concerned
+about interpreting a result after a policy change. Three people sent five
+technical replies. VSO answered all five. The first exchange concerned
 preserving the original assessment. The second concerned [using it for a decision today](2026-12-19-vap-policy-history.md#can-a-reproducible-result-authorize-a-payment-today).
 On 22 December, the third exchange covered [a change to the payment rule alone](2026-12-19-vap-policy-history.md#what-if-only-the-payment-rule-changes)
 and [how an independent register can reveal a missing request](2026-12-19-vap-policy-history.md#which-requests-should-appear-in-the-log).
 The third respondent followed up about the reliability of the register.
 VSO explained [what a match across the listed requests can show](2026-12-19-vap-policy-history.md#what-if-every-listed-request-matches).
+In a second follow-up, the same respondent stressed the need to identify the
+revision the service applied. VSO illustrated [what a link to the latest revision leaves open](2026-12-19-vap-policy-history.md#which-revision-did-the-service-apply).
 All three exchanges fall outside the two enquiry counts.
 
 A second message asked [which receipt checks a reviewer can report](2026-12-19-vap-receipt-inputs.md)
@@ -912,11 +914,13 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 このグループでは10機関の担当者から計13通の返信があった。上の表と集計には含めていない。
 
 12月19日10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
-別途意見を求めた。3人から計4通の技術的な回答があり、VSOは4通すべてに返信した。
+別途意見を求めた。3人から計5通の技術的な回答があり、VSOは5通すべてに返信した。
 1人目とは当初の判定結果の保存について、2人目とは[その結果を現在の判断に使えるか](2026-12-19-vap-policy-history.md#過去の判定を再現できれば今の支払いを許可できるか)について
 意見を交わした。12月22日、3人目とは[支払い側の基準だけが変わる例](2026-12-19-vap-policy-history.md#支払い側の基準だけが変わるとどうなるか)と
 [受付台帳を使って依頼の欠落を見つける方法](2026-12-19-vap-policy-history.md#ログに残るはずの依頼をどう確かめるか)を取り上げた。
 3人目から台帳自体の信頼性について補足があり、VSOは[台帳の全件がログにある場合に確認できる範囲](2026-12-19-vap-policy-history.md#台帳の全件がログにあれば何が分かるか)を説明した。
+同じ回答者から、判断時に適用した基準の版を特定する必要があるとの補足があった。
+VSOは[最新版へのリンクだけが残った例](2026-12-19-vap-policy-history.md#支払いの判断に使った基準はどの版か)を返信した。
 いずれも二つの照会集計には含めていない。
 
 別の1通では、照合資料が片方しかないときに[受領証の検証結果をどこまで報告できるか](2026-12-19-vap-receipt-inputs.md#日本語)を尋ねた。

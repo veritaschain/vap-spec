@@ -370,11 +370,14 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   explains how a missing earlier root and a mismatch lead to different findings
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
-  covers four technical replies from three people to one request and VSO’s responses
+  covers five technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).
   [Can a reproducible result authorize a payment today?](./disclosures/2026-12-19-vap-policy-history.md#can-a-reproducible-result-authorize-a-payment-today)
   Compare an assessment that is too old with one whose age is unknown
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#過去の判定を再現できれば今の支払いを許可できるか)).
+  [Which revision did the service apply?](./disclosures/2026-12-19-vap-policy-history.md#which-revision-did-the-service-apply)
+  A link to the latest rule can change after a payment decision
+  ([日本語](./disclosures/2026-12-19-vap-policy-history.md#支払いの判断に使った基準はどの版か)).
   See how [two age limits affect the same result](./disclosures/2026-12-19-vap-policy-history.md#what-if-only-the-payment-rule-changes)
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#支払い側の基準だけが変わるとどうなるか))
   and how an [intake register reveals a missing request](./disclosures/2026-12-19-vap-policy-history.md#which-requests-should-appear-in-the-log)

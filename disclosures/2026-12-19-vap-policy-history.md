@@ -87,6 +87,23 @@ to the original result. Two different policies can both have a version 1.
 The two rows illustrate alternative rules. The verifier issued just one result,
 and meeting the age requirement alone would not establish that a payment went out.
 
+### Which revision did the service apply?
+
+A further reply stressed that a reviewer needs to identify the revision the
+payment service actually used. VSO offered this example.
+
+At 11:00 the service applies revision 7. By 11:05 the link to the current
+policy points to revision 8. What can a reviewer establish at 11:05?
+
+| Record available to the reviewer | Finding about the 11:00 decision |
+| --- | --- |
+| The decision records the policy identifier and revision 7 alongside a reference to the original assessment. | The reviewer knows to retrieve revision 7. The entry alone cannot show that the service enforced it. |
+| Only the link survives. No history connects a revision to the decision. | The applied revision is unknown. Opening the link now retrieves revision 8. |
+
+To check the decision against the rule, the reviewer still needs the text of
+the recorded revision and the inputs the service used. This example concerns
+one decision on an existing assessment. It adds no test case.
+
 ### Which requests should appear in the log?
 
 The same respondent raised a gap that can arise before a service commits
@@ -234,6 +251,22 @@ VSOは、判定結果と確認時刻を固定して比較する例を返信し�
 適用した基準の識別子と版を記録するよう提案した。異なる二つの基準にどちらも第1版があり得るためである。
 表の2行は基準を変えた場合の比較で、検証者が発行した判定結果は1件だけである。
 時間の条件を満たしていても、それだけで支払いが実行されたとは分からない。
+
+#### 支払いの判断に使った基準はどの版か
+
+支払いサービスが実際に適用した版を、後から特定できるようにする必要があるとの補足があった。
+VSOは次の例を返信した。
+
+11時にサービスは第7版を適用した。11時05分には、最新版へのリンクが第8版を指している。
+11時05分に調べると、何が分かるか。
+
+| 確認できる記録 | 11時の判断について分かること |
+| --- | --- |
+| 判断の記録に、元の判定結果への参照とともに、基準の識別子と第7版が残っている。 | 照合すべき版は第7版と分かる。記録だけでは、サービスがその基準どおりに動作したかは分からない。 |
+| リンクだけが残り、判断と版を結ぶ履歴がない。 | 適用した版は不明。今リンクを開くと第8版が表示される。 |
+
+判断が当時の基準に沿っていたかを確かめるには、記録された版の本文と、サービスが判断に使った入力も必要になる。
+この例は既存の判定結果に基づく一つの判断を扱っており、試験件数には含めていない。
 
 #### ログに残るはずの依頼をどう確かめるか
 
