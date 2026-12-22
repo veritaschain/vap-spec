@@ -81,10 +81,11 @@ age allowed by the service varies.
 | Five minutes | Three minutes | Yes, with two minutes to spare. |
 | Two minutes | Three minutes | No, it exceeds the limit by one minute. |
 
-Only one rule governs the actual decision. VSO proposed recording its
-version alongside a reference to the original result. The two rows
-illustrate alternative rules. The verifier issued just one result, and
-meeting the age requirement alone would not establish that a payment went out.
+Only one rule governs the actual decision. In a follow-up, VSO proposed
+recording the policy identifier as well as its version alongside a reference
+to the original result. Two different policies can both have a version 1.
+The two rows illustrate alternative rules. The verifier issued just one result,
+and meeting the age requirement alone would not establish that a payment went out.
 
 ### Which requests should appear in the log?
 
@@ -102,6 +103,28 @@ A reviewer would first need to check which intake channels and time
 periods the register covers. Requests missing from both sources would
 escape this comparison. Both examples are hypothetical and fall outside
 the tests below.
+
+### What if every listed request matches?
+
+The third respondent added that the comparison depends on the quality
+of the intake register itself. VSO proposed reporting which channels and
+period it covers, what supports its completeness and which integrity
+checks, if any, the reviewer performed.
+
+Consider a separate example. For a given day the web register lists two
+requests, W1 and W2. Both appear in the service log. The reviewer has no
+intake register for the mobile app.
+
+| Question | Finding | What supports it |
+| --- | --- | --- |
+| Do the listed web requests appear in the log? | Both match. | W1 and W2 appear in both sources. |
+| Did the register capture every web request? | Unresolved. | The comparison starts with the register. It cannot reveal a request missing from both sources. |
+| Did the log capture every mobile request? | Unassessed. | The reviewer has no list of accepted mobile requests to compare. |
+
+The next step is to check how the service recorded web requests and
+protected the register from changes. Assessing mobile coverage would
+require a source that also covers the app. This is an illustration,
+separate from the tests below.
 
 ## Separate preservation enquiry
 
@@ -207,7 +230,8 @@ VSOは、判定結果と確認時刻を固定して比較する例を返信し�
 | 5分 | 3分 | 満たす。上限まで2分ある。 |
 | 2分 | 3分 | 満たさない。上限を1分超えている。 |
 
-実際の判断に適用する基準は一つである。VSOは、その版と元の判定結果への参照を一緒に記録するよう提案した。
+実際の判断に適用する基準は一つである。VSOは追加の返信で、元の判定結果への参照とともに、
+適用した基準の識別子と版を記録するよう提案した。異なる二つの基準にどちらも第1版があり得るためである。
 表の2行は基準を変えた場合の比較で、検証者が発行した判定結果は1件だけである。
 時間の条件を満たしていても、それだけで支払いが実行されたとは分からない。
 
@@ -222,6 +246,23 @@ AとCの受領証だけでは、Bを探す必要があると気付けない。�
 
 まず、台帳がどの受付経路と期間をカバーしているかを確かめる必要がある。
 両方に残らなかった依頼はこの照合では見つからない。二つの例はいずれも仮定で、以下の試験には含まれない。
+
+#### 台帳の全件がログにあれば何が分かるか
+
+3人目の回答者から、受付台帳自体をどこまで信頼できるかについて補足があった。
+VSOは、台帳が対象とする受付経路と期間、記録に漏れがないと判断する根拠、台帳の改変について実際に確認した範囲を示すよう提案した。
+
+別の例を考える。ある日のウェブ受付台帳にはW1とW2の2件があり、どちらもサービスのログにある。
+検証者の手元にモバイルアプリの受付台帳はない。
+
+| 確認したいこと | 結果 | 根拠 |
+| --- | --- | --- |
+| ウェブ受付台帳の各依頼がログにあるか | 2件とも一致 | 台帳とログの両方にW1とW2がある。 |
+| ウェブ経由の全依頼が台帳に載ったか | 未確定 | 台帳を起点とする照合では、両方から漏れた依頼を見つけられない。 |
+| モバイルアプリ経由の全依頼がログにあるか | 未評価 | アプリで受け付けた依頼の一覧がなく、照合できない。 |
+
+次に、ウェブで受け付けた依頼の記録方法と、台帳の改変を防ぐ仕組みを確認する。
+アプリの記録範囲を評価するには、アプリでの受付を対象にした資料が必要になる。この仮の例は以下の試験に含まれない。
 
 ### 長期保全に関する別の照会
 

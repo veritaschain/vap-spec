@@ -367,7 +367,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   explains how a missing earlier root and a mismatch lead to different findings
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
-  covers three technical replies to one request and VSO’s responses
+  covers four technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).
   [Can a reproducible result authorize a payment today?](./disclosures/2026-12-19-vap-policy-history.md#can-a-reproducible-result-authorize-a-payment-today)
   Compare an assessment that is too old with one whose age is unknown
@@ -376,6 +376,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#支払い側の基準だけが変わるとどうなるか))
   and how an [intake register reveals a missing request](./disclosures/2026-12-19-vap-policy-history.md#which-requests-should-appear-in-the-log)
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#ログに残るはずの依頼をどう確かめるか)).
+  [What if every listed request matches?](./disclosures/2026-12-19-vap-policy-history.md#what-if-every-listed-request-matches)
+  See why matching all listed web requests leaves mobile coverage unassessed
+  ([日本語](./disclosures/2026-12-19-vap-policy-history.md#台帳の全件がログにあれば何が分かるか)).
   A [separate preservation enquiry](./disclosures/2026-12-19-vap-policy-history.md#separate-preservation-enquiry)
   awaits a reply
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#長期保全に関する別の照会)).
