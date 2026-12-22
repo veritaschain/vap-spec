@@ -1,10 +1,10 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 02:00 JST (17:00 UTC on 22 December)** · [日本語](#日本語)
+**23 December 2026, 03:05 JST (18:05 UTC on 22 December)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **94 institutions** sent **106 replies**. These include acknowledgements, routing advice
+Staff at **95 institutions** sent **107 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
 ## Can a public list show which plan a customer approved?
@@ -271,12 +271,12 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | 14 Dec | 117 | 153 | 26 | 33 | 89 | 5 |
 | 15 Dec | 71 | 80 | 4 | 6 | 62 | 1 |
 | 16 Dec | 295 | 318 | 24 | 24 | 265 | 9 |
-| 17 Dec | 543 | 593 | 40 | 43 | 498 | 11 |
-| **Total** | **1026** | **1144** | **94** | **106** | **914** | **26** |
+| 17 Dec | 543 | 594 | 41 | 44 | 497 | 12 |
+| **Total** | **1026** | **1145** | **95** | **107** | **913** | **27** |
 
-- **1,144 emails** comprise 1,026 initial messages, 28 resends or changes of address and 90 follow-ups.
+- **1,145 emails** comprise 1,026 initial messages, 28 resends or changes of address and 91 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **940 enquiries** await a reply. Of these, 914 await a first staff reply and 26 a further reply.
+- **940 enquiries** await a reply. Of these, 913 await a first staff reply and 27 a further reply.
   Of the 86 outside the waiting list, 68 had a staff reply, 15 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
@@ -289,8 +289,11 @@ columns count enquiries still awaiting a first reply or a further reply from sta
   count. A standard forwarding message with no confirmed staff author counts as a notice.
 
 The [19:58 JST snapshot on 22 December](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) recorded 102 replies from 91 institutions.
-Since then, the 14, 16 and 17 December rows have each gained one first staff
-reply and one thank-you from VSO. All three enquiries are closed.
+The 14 and 16 December rows have since gained one first staff reply each.
+The 17 December row has gained two. VSO thanked three offices and closed
+those enquiries. On the [fourth enquiry](#which-build-generated-the-warning), VSO sent a
+clarification and awaits a further reply. The earlier automated receipt
+already counted toward the 151 notices.
 
 A separate enquiry in the 14 December row received a second staff reply.
 VSO acknowledged it. The row gains one staff reply and one outgoing email.
@@ -356,7 +359,7 @@ messages fall outside both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent ten follow-ups for the 14 December row,
-three for 15 December, eighteen for 16 December and 33 for 17 December.
+three for 15 December, eighteen for 16 December and 34 for 17 December.
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
 
@@ -446,10 +449,10 @@ mailbox receiving forwarded mail was full. The notice matched the original
 message but failed sender authentication. Delivery remains uncertain, so VSO set that
 enquiry aside. At 12:06 JST, 50 enquiries awaited a first staff reply and none had received one.
 
-Since then, six institutions in this group have sent seven staff replies, including
-[one clarification about the insurer’s records][quote]. VSO sent five follow-ups,
-bringing the group to 57 emails sent. Of the 46 open enquiries, 44 await a first
-staff reply and two await a further reply.
+Since then, seven institutions in this group have sent eight staff replies,
+including [one clarification about the insurer’s records][quote]. VSO sent
+six follow-ups, bringing the group to 58 emails sent. Of the 46 open
+enquiries, 43 await a first staff reply and three await a further reply.
 
 On 22 December, one office directed VSO to a public filing search. VSO thanked
 the respondent and closed the enquiry. The reply left open whether a particular
@@ -468,6 +471,25 @@ In VSO’s [synthetic test][scope-test], both approvals have valid signatures. C
 the approved manifest digest with the requested one detects a swap. A separate observation
 shows which build started. To establish which build produced the quote, the reviewer
 would also need a record linking that run to the quote. The test used no live insurance data.
+
+### Which build generated the warning?
+
+Suppose a broker records a warning about a possible gap in coverage during
+a client meeting. The tool later changes, but the version number on screen
+stays the same. How could a reviewer check which build produced the warning?
+
+1. Use the meeting note’s reference to find the record for that warning.
+2. Follow the warning to the specific run and identify the software it used.
+3. Compare that build with the one the brokerage approved for this purpose.
+
+If the link to the run is missing, the reviewer cannot identify the build
+from the displayed version alone. Even a match cannot establish whether
+the warning was accurate.
+
+The first staff reply asked for more detail and gave no technical assessment.
+On 23 December, VSO used this hypothetical example to clarify its enquiry
+and asked for public guidance or an example of what a reviewer would check.
+VSO awaits a further reply.
 
 ### Which build produced the renewal score?
 
@@ -812,10 +834,10 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 2時00分（日本時間）時点**
+**2026年12月23日 3時05分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**94機関の担当者から計106通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**95機関の担当者から計107通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
 ### 公表された一覧から利用者が承認したプランは分かるか
@@ -1026,11 +1048,11 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | 12月14日 | 117 | 153 | 26 | 33 | 89 | 5 |
 | 12月15日 | 71 | 80 | 4 | 6 | 62 | 1 |
 | 12月16日 | 295 | 318 | 24 | 24 | 265 | 9 |
-| 12月17日 | 543 | 593 | 40 | 43 | 498 | 11 |
-| **合計** | **1026** | **1144** | **94** | **106** | **914** | **26** |
+| 12月17日 | 543 | 594 | 41 | 44 | 497 | 12 |
+| **合計** | **1026** | **1145** | **95** | **107** | **913** | **27** |
 
-- **送信1,144通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡90通。2件ではウェブフォームも利用した。
-- **回答待ち940件**のうち、914件は担当者からの初回返信を、26件は続報を待っている。
+- **送信1,145通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡91通。2件ではウェブフォームも利用した。
+- **回答待ち940件**のうち、913件は担当者からの初回返信を、27件は続報を待っている。
   回答待ちから外した86件のうち、68件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
@@ -1040,7 +1062,9 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
 
 [12月22日19時58分時点の記録](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)では91機関から102通の返信があった。
-その後、12月14日、16日、17日の各行に、担当者の初回返信とVSOのお礼を各1通加えた。3件とも対応を終えた。
+その後、担当者からの初回返信が12月14日と16日の行で各1通、17日の行で2通増えた。
+VSOは3機関にお礼を伝えて照会を終えた。[残る1件](#警告を出したのはどの版か)は補足説明を送り、続報を待っている。
+この照会の自動受付は通知151件に含まれている。
 
 12月14日に始めた別の照会では、担当者から2通目の返信があり、VSOはお礼を伝えた。
 14日の行に担当者の返信とVSOの送信を各1通加え、返信した機関数は据え置いた。
@@ -1093,7 +1117,7 @@ VSOは表現について説明とお礼を1通ずつ送った。その後、別�
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
-17日13時37分以降の追加連絡は、14日分が10通、15日分が3通、16日分が18通、17日分が33通。
+17日13時37分以降の追加連絡は、14日分が10通、15日分が3通、16日分が18通、17日分が34通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
 ### 編集部からの依頼で何が分かったか
@@ -1168,8 +1192,8 @@ VSOの[模擬送金][payment-pilot]では、事業者側で既にテスト用の
 別の機関への照会では、転送先の容量超過を知らせる通知が届いた。送信原本と対応するものの、通知の送信元認証に失敗した。
 窓口まで届いたか確認できないため、この1件を回答待ちから外した。この時点では50件が初回返信待ちで、担当者からの返信はなかった。
 
-その後、6機関の担当者から、[保険会社の記録についての続報][quote-ja]を含む計7通の返信があった。
-VSOは追加で5通送り、このグループの送信は計57通となった。回答待ち46件のうち44件は初回返信待ち、2件は続報待ちである。
+その後、7機関の担当者から、[保険会社の記録についての続報][quote-ja]を含む計8通の返信があった。
+VSOは追加で6通送り、このグループの送信は計58通となった。回答待ち46件のうち43件は初回返信待ち、3件は続報待ちである。
 
 12月22日、1機関から公開の届出資料を検索できる窓口の案内があり、VSOはお礼を伝えて照会を終えた。
 特定の届出にモデルの改訂履歴が含まれるかは未確認である。仮に改訂履歴がすべてそろっていても、
@@ -1184,6 +1208,21 @@ VSOの[模擬試験][scope-test]では、AとBの承認記録はどちらも署�
 承認対象と起動要求に含まれるファイル一覧のハッシュ値を比べると、承認記録の取り違えが分かる。
 実際に起動した版は別の観測記録で確かめる。個々の見積りまで追うには、その実行と見積りを結ぶ記録も必要になる。
 この試験では実際の保険データは使っていない。
+
+#### 警告を出したのはどの版か
+
+顧客との面談中に、保険仲介業者が補償不足の可能性を示す警告を記録したとする。
+その後、ツールが更新されたが、画面の版番号は変わらなかった。警告を出した版をどう確かめるか。
+
+1. 面談記録の参照番号を使い、その警告の記録を見つける。
+2. 警告から該当する実行記録をたどり、実際に使ったソフトウェアの版を特定する。
+3. その版を、仲介業者がこの用途に承認した版と照合する。
+
+警告と実行記録の対応が分からなければ、表示された版番号だけでは特定できない。
+承認した版と一致しても、警告の内容が正しかったかどうかは別途確認する必要がある。
+
+担当者の初回返信は説明を求めるもので、技術評価は含まれていない。
+12月23日、VSOはこの架空の例で照会の趣旨を補足し、公開指針や点検時の確認事項を尋ねた。続報を待っている。
 
 #### 更新時のスコアを算出したのはどの版か
 
