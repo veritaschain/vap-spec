@@ -35,7 +35,7 @@ with the original enquiry.
 
 | Latest information for the enquiry | Enquiries | What happened |
 | --- | ---: | --- |
-| Support replies | 11 | Five teams declined. Three suggested other contacts. Two offered to share the material internally. Another reported passing the information to the relevant department. |
+| Staff replies | 11 | Five teams declined. Three suggested other contacts. Two offered to share the material internally. Another reported passing the information to the relevant department. |
 | Automatic notices only | 10 | Eight enquiries received acknowledgements only. One also received an automatic closure notice and another a service survey. No staff reply was identified. |
 | Administrative routing and closure | 1 | A routing message and a ticket closure concerned the same request. |
 | No matching response found | 31 | Delivery and review remain unconfirmed. |
@@ -65,12 +65,12 @@ which may contact VSO if needed.
 Two other teams offered to share the proposal internally. Neither has
 confirmed doing so. One of these proposals had already received two
 automatic acknowledgements. The first staff reply moved that one enquiry
-from “Automatic notices only” to “Support replies”. VSO thanked the sender
+from “Automatic notices only” to “Staff replies”. VSO thanked the sender
 and offered to answer questions by email. The team may contact VSO if
 it wishes to explore the proposal.
 
 A fifth team declined. That enquiry moved from “No matching response found”
-to “Support replies”.
+to “Staff replies”.
 VSO thanked the first four teams that declined. No further message went
 to the fifth.
 
@@ -85,6 +85,8 @@ The 16 follow-ups include an earlier message about the four-day example.
 VSO confirmed it from the correspondence history and counted it once.
 
 No team reported a technical evaluation or agreed to start a pilot.
+
+The [11:08 JST snapshot](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-21-vcp-payout-review.md#correspondence) recorded 53 initial emails, 15 follow-ups and 19 staff replies from ten teams.
 
 ### Which records fall outside the email count?
 
@@ -170,6 +172,8 @@ VSOはお礼を伝え、質問にはメールで回答できると返信した�
 追加連絡16通には、4日間の例を扱った過去のメール1通を含む。やり取りの履歴で送信を確認し、1通だけ数えた。
 
 技術評価の報告や試験導入への合意はなかった。
+
+[11時08分時点の記録](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-21-vcp-payout-review.md#連絡状況)では、初回53通、追加連絡15通、10社の担当者からの返信19通だった。
 
 #### メールの集計から何を除いたか
 

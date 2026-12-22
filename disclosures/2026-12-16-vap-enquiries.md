@@ -263,6 +263,8 @@ revision the service applied. VSO illustrated [what a link to the latest revisio
 A third follow-up connected the two examples. VSO explained [which findings the available records still support](2026-12-19-vap-policy-history.md#what-can-the-reviewer-still-report).
 All three exchanges fall outside the two enquiry counts.
 
+The [18:07 JST snapshot](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) recorded five technical replies to the separate policy enquiry. The institutional totals remain unchanged.
+
 A second message asked [which receipt checks a reviewer can report](2026-12-19-vap-receipt-inputs.md)
 when only one comparison input is available. A routing notice and one technical
 reply arrived. VSO replied on 21 December JST, distinguishing a missing input
@@ -925,6 +927,8 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 VSOは[最新版へのリンクだけが残った例](2026-12-19-vap-policy-history.md#支払いの判断に使った基準はどの版か)を返信した。
 さらに同じ回答者から二つの例に共通する指摘があり、VSOは[手元の記録だけで報告できる範囲](2026-12-19-vap-policy-history.md#記録の一部が欠けても何を報告できるか)を説明した。
 いずれも二つの照会集計には含めていない。
+
+[18時07分時点の記録](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)では、別途行った判定基準に関する照会への技術的な回答は5通だった。機関別の集計に変更はない。
 
 別の1通では、照合資料が片方しかないときに[受領証の検証結果をどこまで報告できるか](2026-12-19-vap-receipt-inputs.md#日本語)を尋ねた。
 配信に関する事務通知と技術的な回答がそれぞれ1通届いた。VSOは12月21日（日本時間）に、
