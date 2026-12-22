@@ -1,6 +1,6 @@
 # What did the reviewer actually verify?
 
-**21 December 2026** · [日本語](#日本語)
+**21 December 2026 · Updated 22 December 2026** · [日本語](#日本語)
 
 Suppose a reviewer receives a signed approval for an AI release, a delivery
 record and an invoice. All three mention the same release. The reviewer
@@ -105,9 +105,30 @@ A sender testing both sides of an exchange cannot establish that a
 different recipient accepted the file.
 
 The sender later confirmed recording only the arrival of the message.
-That confirmation leaves acceptance of the file open. The four technical
-follow-ups, this administrative confirmation and both replies stay outside
-the enquiry and pilot counts.
+That confirmation leaves acceptance of the file open.
+
+## What should one audit row show?
+
+Suppose a reviewer exports just one row from the batch example above.
+Would the reader know what passed and what remains open?
+
+| Check performed | Result | Limit of the finding |
+| --- | --- | --- |
+| The reviewer recomputed the digest of file A and checked its inclusion proof against batch root R. | The proof verified under R. | Source completeness remains unassessed. The reviewer did not compare the batch with an independent inventory of eligible files as of the cutoff. |
+
+Keeping the last column with the result lets a reader interpret the row
+without the surrounding report. To assess completeness, the reviewer
+would need to match file identifiers in the batch against the inventory for the same cutoff.
+
+On 22 December, VSO clarified that its comments concerned reporting
+terminology. The correspondent confirmed that scope. VSO thanked the
+correspondent and explained why the two findings belong together.
+This exchange added no test result.
+
+The four technical follow-ups drew two replies from VSO. Separately,
+VSO received two administrative confirmations, one about the link and
+one about wording. VSO sent a clarification and a thank-you about the
+wording. All these messages fall outside the enquiry and pilot counts.
 
 These examples change no VAP or VCP requirement. VSO prepared this note
 with AI assistance.
@@ -118,7 +139,7 @@ with AI assistance.
 
 ### 検証者は何を確認したのか
 
-**2026年12月21日**
+**2026年12月21日公開・12月22日更新**
 
 AIのリリースに関する署名付き承認記録、送達記録、請求書を受け取ったとする。
 どれにも同じリリース名がある。署名対象の文を組み直すと、ハッシュ値が公表値と一致した。
@@ -202,7 +223,25 @@ VeritasChain Standards Organization（VSO）は同じ相手から三つのスレ
 送信者が受領者も兼ねた試験から、別の受領者がそのファイルを受け入れたとはいえない。
 
 後に送信者から、受領の記録をメールの到着に限ったとの確認があった。資料の受入は引き続き保留である。
-追加の技術連絡4通、事務的な確認1通、VSOの返信2通も、照会集計と試行の件数には含めていない。
+
+### 監査記録を1行だけ抜き出しても何が分かるか
+
+先ほどの一括処理の例で、監査記録の1行だけを取り出したとする。
+その行を読んだ人は、何を確認でき、何が未確認かを区別できるだろうか。
+
+| 実施した確認 | 結果 | この結果からは分からないこと |
+| --- | --- | --- |
+| ファイルAのダイジェストを再計算し、バッチのルートRに対して包含証明を検証した。 | ルートRの下にAのダイジェストが含まれることを確認できた。 | 基準時点の独立した原本一覧とは照合していないため、対象ファイルがすべてそろっているかは未評価。 |
+
+結果と一緒に右端の欄も残せば、報告書全体がなくても確認の範囲が分かる。
+漏れの有無を確かめるには、同じ基準時点の原本一覧を用意し、共通の識別子でバッチ内の各ファイルと照合する必要がある。
+
+12月22日、VSOはコメントの対象が報告用語であることを説明した。
+先方から確認の連絡があり、VSOはお礼とともに、確認できたことと未評価の点を併記する理由を伝えた。
+このやり取りで新たな試験結果は加わっていない。
+
+追加の技術連絡4通に対してVSOは2通返信した。これとは別に、リンクの受信と表現について事務的な確認が各1通届いた。
+VSOは表現について説明とお礼を1通ずつ送った。いずれも照会集計と試行の件数には含めていない。
 
 VAP・VCPの要件に変更はない。VSOは本記録の作成にAIを使用した。
 

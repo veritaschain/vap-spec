@@ -321,8 +321,10 @@ No team confirmed a pilot.
 [Three technical exchanges](2026-12-21-vap-evidence-checks.md) concerned authority,
 evidence of delivery and the scope of a file check. VSO replied in all three
 threads. VSO then received [four technical follow-ups](2026-12-21-vap-evidence-checks.md#receipt-of-a-link)
-and replied twice. One administrative confirmation followed. All these messages
-are separate from both enquiry counts and the pilot figures.
+and replied twice. VSO also received two administrative confirmations,
+one about receipt of a link and one about [the scope of a review](2026-12-21-vap-evidence-checks.md#what-should-one-audit-row-show).
+VSO sent a clarification and a thank-you about wording. All these messages
+fall outside both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent nine follow-ups for the 14 December row,
@@ -1010,7 +1012,8 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 [三つの技術的なやり取り](2026-12-21-vap-evidence-checks.md#日本語)では、権限、送達の証拠、
 ファイル検証の対象範囲を扱った。VSOは3件すべてに返信した。
 その後、[追加の技術連絡4通](2026-12-21-vap-evidence-checks.md#リンクの受信と資料の受入)を受け、2通返信した。
-その後、事務的な確認が1通届いた。
+事務的な確認は、リンクの受信と[確認範囲の表現](2026-12-21-vap-evidence-checks.md#監査記録を1行だけ抜き出しても何が分かるか)について各1通届いた。
+VSOは表現について説明とお礼を1通ずつ送った。
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。

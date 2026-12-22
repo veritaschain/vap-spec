@@ -270,6 +270,9 @@ them with the approval experiments
 The [follow-up](./disclosures/2026-12-21-vap-evidence-checks.md#receipt-of-a-link)
 shows how to record receipt of a link while leaving acceptance of the file open
 ([リンクの受信と資料の受入](./disclosures/2026-12-21-vap-evidence-checks.md#リンクの受信と資料の受入)).
+See [what to keep in a single audit entry](./disclosures/2026-12-21-vap-evidence-checks.md#what-should-one-audit-row-show)
+to show which file passed the check and whether the reviewer assessed source completeness
+([日本語](./disclosures/2026-12-21-vap-evidence-checks.md#監査記録を1行だけ抜き出しても何が分かるか)).
 
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
