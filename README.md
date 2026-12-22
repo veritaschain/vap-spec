@@ -327,7 +327,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,143 emails sent and 105 staff replies from 94 of 1,026 institutions as of 01:00 JST on 23 December.
+  records 1,143 emails sent and 105 staff replies from 94 of 1,026 institutions as of 01:05 JST on 23 December.
   [Can a public list show which plan a customer approved?](./disclosures/2026-12-16-vap-enquiries.md#can-a-public-list-show-which-plan-a-customer-approved)
   Compare the same request with a matching approval, a different choice and a missing approval record
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公表された一覧から利用者が承認したプランは分かるか)).
@@ -375,7 +375,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   VSO sent 11 follow-ups and staff at 10 institutions sent 13 replies.
   The figures above exclude this group ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
   [What did the editor request?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-editor-request)
-  See how VSO counted 35 initial emails and one revised submission separately from technical enquiries
+  Two of the 35 submissions drew replies. VSO sent a revised copy to one editor and a question to another
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#編集部からの依頼で何が分かったか)).
 - [Which receipt checks have the inputs they need?](./disclosures/2026-12-19-vap-receipt-inputs.md)
   compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
@@ -466,7 +466,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 01:00 JST on 23 December, staff at 94 of 1,026 institutions had sent 105 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 01:05 JST on 23 December, staff at 94 of 1,026 institutions had sent 105 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 

@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 01:00 JST (16:00 UTC on 22 December)** · [日本語](#日本語)
+**23 December 2026, 01:05 JST (16:05 UTC on 22 December)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -324,7 +324,7 @@ and VSO asked about the format. The editor’s second reply confirmed that an
 existing sample would do. VSO thanked the editor in a second follow-up.
 VSO has sent no sample. These exchanges fall outside both counts.
 
-The [22 December editorial correspondence](#what-did-the-editor-request) is separate from the two
+The [editorial correspondence on 22–23 December](#what-did-the-editor-request) is separate from the two
 enquiry counts and the pilot figures.
 
 By 22:00 JST on 22 December, VSO had sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
@@ -371,6 +371,14 @@ submission. The request provided no technical assessment.
 The revised copy accounts for the one follow-up. Three automatic acknowledgements
 concerned separate web submissions. They confirm receipt only and add nothing
 to the email total.
+
+On 23 December, a second editor suggested an article about the model start
+simulation. VSO asked whether the article would follow the original news
+submission or replace it. VSO awaits clarification. The editor reported
+no publication decision or technical assessment.
+
+Across the 35 submissions, two editors replied and VSO sent two follow-ups.
+The question on 23 December brings the total to **37 outgoing emails**.
 
 ## Can three records cover only two attempts?
 
@@ -798,7 +806,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 1時00分（日本時間）時点**
+**2026年12月23日 1時05分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**94機関の担当者から計105通**の返信を受け取った。
@@ -1056,7 +1064,7 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
 見本はまだ送っていない。いずれも両集計の対象外である。
 
-[12月22日の編集部とのやり取り](#編集部からの依頼で何が分かったか)は、二つの照会集計と試行の件数から除外した。
+[12月22〜23日の編集部とのやり取り](#編集部からの依頼で何が分かったか)は、二つの照会集計と試行の件数から除外した。
 
 12月22日22時00分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
 追加連絡16通を確認した。11社の担当者から計21通の返信があり、5社は見送り、3社は別の窓口を案内した。
@@ -1093,6 +1101,13 @@ VSOは表現について説明とお礼を1通ずつ送った。その後、別�
 
 原稿の差し替えを追加送信1通として数えた。別途ウェブフォームからの投稿に対する自動受付が3通届いた。
 この3通から確認できるのは受領までで、メールの送信通数には含めていない。
+
+12月23日、別の編集担当者からモデルの起動を扱った模擬試験について寄稿の打診があった。
+VSOは、当初のニュース投稿に続く記事を想定しているか、投稿に代わる記事を想定しているかを尋ね、回答を待っている。
+掲載が決まったかどうかは未確認で、技術評価の報告もない。
+
+初回送信35通のうち2通に編集担当者が返信した。VSOからの追加送信は23日の質問を含めて2通で、
+この一連のやり取りでVSOが送ったメールは**計37通**となった。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
