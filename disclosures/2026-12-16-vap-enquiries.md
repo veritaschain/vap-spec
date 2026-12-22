@@ -301,10 +301,8 @@ and VSO asked about the format. The editor’s second reply confirmed that an
 existing sample would do. VSO thanked the editor in a second follow-up.
 VSO has sent no sample. These exchanges fall outside both counts.
 
-On 22 December, VSO sent 16 separate emails to editors about the simulated
-model starts and payments. Three automatic acknowledgements concerned
-separate web submissions. They confirm receipt only. VSO excludes this
-correspondence from both enquiry counts and the pilot figures.
+The [22 December editorial correspondence](#what-did-the-editor-request) is separate from the two
+enquiry counts and the pilot figures.
 
 By 22:00 JST on 22 December, VSO had sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
 and 16 follow-ups. Eleven teams sent 21 replies. Five declined, three suggested
@@ -323,14 +321,33 @@ evidence of delivery and the scope of a file check. VSO replied in all three
 threads. VSO then received [four technical follow-ups](2026-12-21-vap-evidence-checks.md#receipt-of-a-link)
 and replied twice. VSO also received two administrative confirmations,
 one about receipt of a link and one about [the scope of a review](2026-12-21-vap-evidence-checks.md#what-should-one-audit-row-show).
-VSO sent a clarification and a thank-you about wording. All these messages
-fall outside both enquiry counts and the pilot figures.
+VSO sent a clarification and a thank-you about wording. A later recap under
+another subject added no finding and required no further reply. All these
+messages fall outside both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent nine follow-ups for the 14 December row,
 three for 15 December, eighteen for 16 December and 32 for 17 December.
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
+
+## What did the editor request?
+
+On 22 December, VSO sent editors examples of how to check [whether a model started after a refusal](#does-the-approval-decision-control-which-model-starts)
+and [whether two settlement records reflect one payment](2026-12-21-vap-payment-count.md).
+One editor requested the release in plain text. VSO sent the revised copy
+in the same thread. A publication decision remains unconfirmed for that
+submission. The request provided no technical assessment.
+
+| Outgoing email on 22 December (JST) | Initial messages | Follow-ups | Total sent |
+| --- | ---: | ---: | ---: |
+| Through 22:00 | 16 | 0 | 16 |
+| After 22:00 | 19 | 1 | 20 |
+| **Total** | **35** | **1** | **36** |
+
+The revised copy accounts for the one follow-up. Three automatic acknowledgements
+concerned separate web submissions. They confirm receipt only and add nothing
+to the email total.
 
 ## Can three records cover only two attempts?
 
@@ -996,9 +1013,7 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
 見本はまだ送っていない。いずれも両集計の対象外である。
 
-12月22日、VSOはモデルの模擬起動と模擬決済の例を編集部向けに計16通のメールで紹介した。
-このほかに、ウェブフォームからの投稿に対する自動受付が3通届いた。この3通から確認できるのは受領までである。
-これらの連絡は二つの照会集計と試行の件数から除外した。
+[12月22日の編集部とのやり取り](#編集部からの依頼で何が分かったか)は、二つの照会集計と試行の件数から除外した。
 
 12月22日22時00分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
 追加連絡16通を確認した。11社の担当者から計21通の返信があり、5社は見送り、3社は別の窓口を案内した。
@@ -1013,12 +1028,28 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 ファイル検証の対象範囲を扱った。VSOは3件すべてに返信した。
 その後、[追加の技術連絡4通](2026-12-21-vap-evidence-checks.md#リンクの受信と資料の受入)を受け、2通返信した。
 事務的な確認は、リンクの受信と[確認範囲の表現](2026-12-21-vap-evidence-checks.md#監査記録を1行だけ抜き出しても何が分かるか)について各1通届いた。
-VSOは表現について説明とお礼を1通ずつ送った。
+VSOは表現について説明とお礼を1通ずつ送った。その後、別の件名で届いたまとめに新たな所見はなく、追加の返信は不要だった。
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が9通、15日分が3通、16日分が18通、17日分が32通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
+
+### 編集部からの依頼で何が分かったか
+
+12月22日、VSOは[起動を拒否した後にモデルが動いたか](#承認がなければモデルの起動を止められるか)、
+[決済済みの記録2件が同じ支払いを指すか](2026-12-21-vap-payment-count.md#日本語)を確認する例を編集部に紹介した。
+編集担当者からプレーンテキストでの提出を求められ、VSOは同じスレッドで原稿を差し替えた。
+この原稿の掲載可否は未確認で、依頼には技術評価も含まれていない。
+
+| 12月22日の送信時期（日本時間） | 初回送信 | 追加送信 | 送信合計 |
+| --- | ---: | ---: | ---: |
+| 22時00分まで | 16 | 0 | 16 |
+| 22時00分より後 | 19 | 1 | 20 |
+| **合計** | **35** | **1** | **36** |
+
+原稿の差し替えを追加送信1通として数えた。別途ウェブフォームからの投稿に対する自動受付が3通届いた。
+この3通から確認できるのは受領までで、メールの送信通数には含めていない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 

@@ -371,6 +371,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   In a [separate group of 88 initial emails](./disclosures/2026-12-18-vap-enquiry-updates.md#separate-group),
   VSO sent 11 follow-ups and staff at 10 institutions sent 13 replies.
   The figures above exclude this group ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
+  [What did the editor request?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-editor-request)
+  See how VSO counted 35 initial emails and one revised submission separately from technical enquiries
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#編集部からの依頼で何が分かったか)).
 - [Which receipt checks have the inputs they need?](./disclosures/2026-12-19-vap-receipt-inputs.md)
   compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
   explains how a missing earlier root and a mismatch lead to different findings
