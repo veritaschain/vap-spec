@@ -1,6 +1,6 @@
 # Which policy governed the original check?
 
-**19 December 2026 · Updated 22 December 2026** · [日本語](#日本語)
+**19 December 2026 · Updated 23 December 2026** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO) sent one request for technical
 feedback on the Verifiable AI Provenance Framework (VAP). VSO asked two
@@ -169,6 +169,36 @@ sent the enquiry only and awaits a reply.
 
 These exchanges fall outside both [December enquiry counts][counts].
 
+## Was the renewal late?
+
+In a separate technical exchange on 23 December, VSO explained why a reviewer
+should record three findings separately. What did the evidence available at
+the time support? Can the relying party accept the decision today? Did the
+evidence remain protected in the meantime? Learning of a key compromise later
+can change the second answer even when the original record stays the same.
+
+Consider the first renewal in [VSO’s model][model]. It must occur before
+day 80. The second renewal meets its deadline in all four cases below.
+An upper bound of day 81 means the first renewal happened **by** day 81.
+Both day 79 and day 80 fit that description. Only day 79 meets the deadline.
+
+| Case | Evidence for the first renewal | Continuity result |
+| --- | --- | --- |
+| H14 | By day 79, with a matching link to the earlier record | `VALID` |
+| H15 | By day 81, with the same link | `INDETERMINATE` |
+| H17 | No independent upper bound, with the same link | `INDETERMINATE` |
+| H19 | By day 79, but the link conflicts with the earlier record | `INVALID` |
+
+H15 leaves the time range too wide. H17 supplies no upper bound at all.
+To establish a late renewal, a reviewer would need evidence placing it
+on or after day 80.
+
+VSO reran its [existing model cases][checker]. The four results above match
+the [published expectations][expected] and form part of the 28 cases in that run.
+VSO did not run any external test cases. H17 starts with an unknown upper
+bound. How a verifier handles a record with the timestamp itself omitted
+remains an open test.
+
 ## A check performed by day 101
 
 Suppose a record says the verifier used version 2. A reviewer knows the
@@ -335,6 +365,30 @@ VSOは、[長期証拠保全（LTEP）][ltep]と既存の証拠記録・保全�
 LTEPは研究段階の提案である。今回は照会だけを送り、回答を待っている。
 
 いずれのやり取りも[12月の二つの照会集計][counts-ja]の対象外である。
+
+### 証拠の更新は期限に遅れたか
+
+12月23日の別の技術的なやり取りで、VSOは三つの判定を分けて記録する理由を説明した。
+当時の証拠からどこまで判断できたか。今もその判断を受け入れられるか。その間、証拠の保護が続いていたか。
+元の記録が同じでも、後から鍵の漏えいが判明すると、二つ目の答えは変わり得る。
+
+[VSOの模擬試験][model]では、1回目の更新を80日目に入る前に行う必要がある。
+次の4件では、いずれも2回目の更新は期限内に行われた。1回目の更新が**81日目まで**と分かっても、
+79日目と80日目の両方があり得る。この二つのうち期限に間に合うのは79日目だけである。
+
+| ケース | 1回目の更新について分かること | 保護の継続性 |
+| --- | --- | --- |
+| H14 | 79日目までに更新し、直前の記録への参照も一致 | `VALID` |
+| H15 | 81日目までに更新し、参照は一致 | `INDETERMINATE` |
+| H17 | 独立した証拠から更新時刻の上限を確定できず、参照は一致 | `INDETERMINATE` |
+| H19 | 79日目までに更新したが、直前の記録への参照が不一致 | `INVALID` |
+
+H15では更新日を絞り切れず、H17では上限自体が分からない。
+遅れを確定するには、更新が80日目以降だったと示す証拠が必要になる。
+
+VSOは[既存の模擬試験][checker]を再実行した。上の4件は再実行した28件の一部で、結果は[公表済みの期待値][expected]と一致した。
+外部の試験ケースは実行していない。H17でモデルに渡すのは時刻の上限が不明という条件である。
+タイムスタンプ自体を省いた記録を検証器がどう扱うかは、今後の試験課題である。
 
 ### 101日目までに判定したと分かる場合
 

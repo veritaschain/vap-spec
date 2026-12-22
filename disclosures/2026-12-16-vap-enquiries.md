@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 05:00 JST (20:00 UTC on 22 December)** · [日本語](#日本語)
+**23 December 2026, 06:03 JST (21:03 UTC on 22 December)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -326,6 +326,10 @@ from a failed comparison. This exchange falls outside both counts.
 
 VSO also asked [how to submit a preservation comparison](2026-12-19-vap-policy-history.md#separate-preservation-enquiry)
 for review. That enquiry awaits a reply and falls outside both counts.
+
+In a separate exchange, VSO distinguished the original decision, present
+acceptance and continuity of protection. [Four existing examples](2026-12-19-vap-policy-history.md#was-the-renewal-late)
+show what a renewal time can establish. This exchange falls outside both counts.
 
 On 20 December, VSO sent [two background messages on decision records](2026-12-20-vap-decision-records.md#correspondence)
 to editors. One automatic reply arrived. An editor then requested a sample
@@ -839,7 +843,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 5時00分（日本時間）時点**
+**2026年12月23日 6時03分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**96機関の担当者から計108通**の返信を受け取った。
@@ -1097,6 +1101,9 @@ VSOは[最新版へのリンクだけが残った例](2026-12-19-vap-policy-hist
 
 VSOは別途、[長期保全の比較資料をレビューに提出する方法](2026-12-19-vap-policy-history.md#長期保全に関する別の照会)を尋ねた。
 この照会は回答待ちで、両集計の対象外である。
+
+別のやり取りで、VSOは当初の判断、現在の受け入れ可否、証拠の保護が続いたかを分けて説明した。
+[既存の4例](2026-12-19-vap-policy-history.md#証拠の更新は期限に遅れたか)で、更新時刻から分かる範囲を示した。このやり取りも両集計から除外した。
 
 12月20日、VSOは編集者向けに[判断記録について2通のメール](2026-12-20-vap-decision-records.md#連絡状況)を送った。
 自動返信1通の後に、編集担当者から見本の依頼が1通届いた。VSOは見本の形式を尋ねた。
