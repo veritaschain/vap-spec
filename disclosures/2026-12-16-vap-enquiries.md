@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**22 December 2026, 18:07 JST (09:07 UTC)** · [日本語](#日本語)
+**22 December 2026, 19:58 JST (10:58 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -251,8 +251,8 @@ By 22 December, VSO had sent [88 other initial emails and eleven follow-ups][sep
 Staff at ten institutions sent thirteen replies in that group. The table and totals above exclude that group.
 
 After the 10:47 JST count on 19 December, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
-about interpreting a result after a policy change. Three people sent five
-technical replies. VSO answered all five. The first exchange concerned
+about interpreting a result after a policy change. Three people sent six
+technical replies. VSO answered all six. The first exchange concerned
 preserving the original assessment. The second concerned [using it for a decision today](2026-12-19-vap-policy-history.md#can-a-reproducible-result-authorize-a-payment-today).
 On 22 December, the third exchange covered [a change to the payment rule alone](2026-12-19-vap-policy-history.md#what-if-only-the-payment-rule-changes)
 and [how an independent register can reveal a missing request](2026-12-19-vap-policy-history.md#which-requests-should-appear-in-the-log).
@@ -260,7 +260,10 @@ The third respondent followed up about the reliability of the register.
 VSO explained [what a match across the listed requests can show](2026-12-19-vap-policy-history.md#what-if-every-listed-request-matches).
 In a second follow-up, the same respondent stressed the need to identify the
 revision the service applied. VSO illustrated [what a link to the latest revision leaves open](2026-12-19-vap-policy-history.md#which-revision-did-the-service-apply).
+A third follow-up connected the two examples. VSO explained [which findings the available records still support](2026-12-19-vap-policy-history.md#what-can-the-reviewer-still-report).
 All three exchanges fall outside the two enquiry counts.
+
+The [18:07 JST snapshot](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) recorded five technical replies to the separate policy enquiry. The institutional totals remain unchanged.
 
 A second message asked [which receipt checks a reviewer can report](2026-12-19-vap-receipt-inputs.md)
 when only one comparison input is available. A routing notice and one technical
@@ -276,12 +279,13 @@ and VSO asked about the format. The editor’s second reply confirmed that an
 existing sample would do. VSO thanked the editor in a second follow-up.
 VSO has sent no sample. These exchanges fall outside both counts.
 
-By 11:08 JST on 22 December, VSO had sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
-and fifteen follow-ups. Ten teams sent nineteen replies. Five declined. One team
-reported passing the information to the relevant department. An acknowledgement
-from a second address and an automatic closure on another enquiry each stay
-with the original proposal. VSO also matched an automatic survey to an earlier
-acknowledgement. None of these messages adds a staff reply.
+By 19:58 JST on 22 December, VSO had sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
+and 16 follow-ups. Eleven teams sent 20 replies. Five declined, three suggested
+other contacts and two offered to share the proposal internally. One other
+team reported passing the information to the relevant department.
+In one case, two automatic acknowledgements and a later staff reply concerned
+a single proposal. Only the staff reply counts as a response from the team.
+An automatic closure and a survey also stay with their original enquiries.
 VSO also matched [two records outside the email count](2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 to pilot proposals. The proposals concerned records for reviewing a trading
 evaluation or payout decision. This group falls outside both enquiry counts.
@@ -718,7 +722,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月22日 18時07分（日本時間）時点**
+**2026年12月22日 19時58分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**91機関の担当者から計102通**の返信を受け取った。
@@ -914,14 +918,17 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 このグループでは10機関の担当者から計13通の返信があった。上の表と集計には含めていない。
 
 12月19日10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
-別途意見を求めた。3人から計5通の技術的な回答があり、VSOは5通すべてに返信した。
+別途意見を求めた。3人から計6通の技術的な回答があり、VSOは6通すべてに返信した。
 1人目とは当初の判定結果の保存について、2人目とは[その結果を現在の判断に使えるか](2026-12-19-vap-policy-history.md#過去の判定を再現できれば今の支払いを許可できるか)について
 意見を交わした。12月22日、3人目とは[支払い側の基準だけが変わる例](2026-12-19-vap-policy-history.md#支払い側の基準だけが変わるとどうなるか)と
 [受付台帳を使って依頼の欠落を見つける方法](2026-12-19-vap-policy-history.md#ログに残るはずの依頼をどう確かめるか)を取り上げた。
 3人目から台帳自体の信頼性について補足があり、VSOは[台帳の全件がログにある場合に確認できる範囲](2026-12-19-vap-policy-history.md#台帳の全件がログにあれば何が分かるか)を説明した。
 同じ回答者から、判断時に適用した基準の版を特定する必要があるとの補足があった。
 VSOは[最新版へのリンクだけが残った例](2026-12-19-vap-policy-history.md#支払いの判断に使った基準はどの版か)を返信した。
+さらに同じ回答者から二つの例に共通する指摘があり、VSOは[手元の記録だけで報告できる範囲](2026-12-19-vap-policy-history.md#記録の一部が欠けても何を報告できるか)を説明した。
 いずれも二つの照会集計には含めていない。
+
+[18時07分時点の記録](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)では、別途行った判定基準に関する照会への技術的な回答は5通だった。機関別の集計に変更はない。
 
 別の1通では、照合資料が片方しかないときに[受領証の検証結果をどこまで報告できるか](2026-12-19-vap-receipt-inputs.md#日本語)を尋ねた。
 配信に関する事務通知と技術的な回答がそれぞれ1通届いた。VSOは12月21日（日本時間）に、
@@ -935,10 +942,11 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
 見本はまだ送っていない。いずれも両集計の対象外である。
 
-12月22日11時08分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
-追加連絡15通を確認した。10社の担当者から計19通の返信があり、5社は見送り、1社は担当部署に情報を伝えたと回答した。
-別窓口からの自動受付と、別件の自動終了通知はそれぞれ元の照会にまとめた。
-自動アンケートも先に届いた受付通知と同じ照会にまとめた。いずれも担当者の返信件数には含めていない。
+12月22日19時58分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
+追加連絡16通を確認した。11社の担当者から計20通の返信があり、5社は見送り、3社は別の窓口を案内した。
+2社は社内共有を申し出た。別の1社は担当部署に情報を伝えたと回答した。
+同じ提案に自動受付2通と担当者の返信1通が届いたケースでは、担当者の返信だけを回答として数えた。
+自動終了通知とアンケートもそれぞれ元の照会にまとめた。
 このほかに[メール集計の対象外の記録2件](2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)が試行提案に関するものだと確認した。
 提案は取引審査の合否や報酬の支払い可否を事後に確認するための記録を扱った。
 両集計の対象外で、試行の実施が決まったとの連絡はない。
