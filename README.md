@@ -324,7 +324,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,138 emails sent and 100 staff replies from 89 of 1,026 institutions as of 11:08 JST on 22 December.
+  records 1,138 emails sent and 100 staff replies from 89 of 1,026 institutions as of 12:10 JST on 22 December.
   [Did the supplier deliver the file the team tested?](./disclosures/2026-12-16-vap-enquiries.md#did-the-supplier-deliver-the-file-the-team-tested)
   See what a file comparison can establish before deployment and what still needs checking at startup
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#試験したファイルと納品されたファイルは同じか)).
@@ -359,8 +359,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   After two delay notices, [the resend failed](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
   VSO now awaits 919 first replies and 27 further replies. Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
-  The [separate group of 88 initial emails](./disclosures/2026-12-18-vap-enquiry-updates.md#separate-group)
-  is excluded from these figures ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
+  In a [separate group of 88 initial emails](./disclosures/2026-12-18-vap-enquiry-updates.md#separate-group),
+  VSO sent 11 follow-ups and staff at 9 institutions sent 12 replies.
+  The figures above exclude this group ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
 - [Which receipt checks have the inputs they need?](./disclosures/2026-12-19-vap-receipt-inputs.md)
   compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
   explains how a missing earlier root and a mismatch lead to different findings
@@ -441,7 +442,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 11:08 JST on 22 December, staff at 89 of 1,026 institutions had sent 100 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 12:10 JST on 22 December, staff at 89 of 1,026 institutions had sent 100 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 

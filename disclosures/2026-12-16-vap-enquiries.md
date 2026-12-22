@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**22 December 2026, 11:08 JST (02:08 UTC)** · [日本語](#日本語)
+**22 December 2026, 12:10 JST (03:10 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -234,8 +234,8 @@ columns count enquiries still awaiting a first reply or a further reply from sta
   numbers, acknowledgements of follow-ups, calendar messages and surveys add nothing to this
   count. A standard forwarding message with no confirmed staff author counts as a notice.
 
-By 21 December, VSO had sent [88 other initial emails and ten follow-ups][separate].
-Eight institutions sent eleven staff replies in that group. The table and totals above exclude that group.
+By 22 December, VSO had sent [88 other initial emails and eleven follow-ups][separate].
+Staff at nine institutions sent twelve replies in that group. The table and totals above exclude that group.
 
 After the 10:47 JST count on 19 December, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
 about interpreting a result after a policy change. Three people responded and
@@ -697,7 +697,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月22日 11時08分（日本時間）時点**
+**2026年12月22日 12時10分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**89機関の担当者から計100通**の返信を受け取った。
@@ -879,8 +879,8 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
   転送の再通知、同じ受付番号の再通知、追加連絡への自動返信、予定の通知、アンケートは重ねて数えない。
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
 
-12月21日時点で、VSOは別に[初回のメール88通と追加連絡10通][separate-ja]を追跡している。
-このグループでは8機関の担当者から計11通の返信があった。上の表と集計には含めていない。
+12月22日時点で、VSOは別に[初回のメール88通と追加連絡11通][separate-ja]を追跡している。
+このグループでは9機関の担当者から計12通の返信があった。上の表と集計には含めていない。
 
 12月19日10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
 別途意見を求めた。3人から技術的な回答があり、VSOはそれぞれに返信した。
