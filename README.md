@@ -277,6 +277,7 @@ how to compare the rule in force with the rule the system used
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#日本語)).
 The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspondence)
 show how nineteen replies from ten teams relate to 53 initial emails
+and why an automatic survey leaves those figures unchanged
 ([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
 See why [two other records fall outside the email count](./disclosures/2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 ([集計から除いた記録](./disclosures/2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)).
@@ -323,7 +324,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,138 emails sent and 100 staff replies from 89 of 1,026 institutions as of 07:56 JST on 22 December.
+  records 1,138 emails sent and 100 staff replies from 89 of 1,026 institutions as of 11:08 JST on 22 December.
   [Did the supplier deliver the file the team tested?](./disclosures/2026-12-16-vap-enquiries.md#did-the-supplier-deliver-the-file-the-team-tested)
   See what a file comparison can establish before deployment and what still needs checking at startup
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#試験したファイルと納品されたファイルは同じか)).
@@ -355,8 +356,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Eight rows refer to one payment request and two display the same settlement.
   The test balances change once. Compare that receipt with two different amounts
   ([日本語](./disclosures/2026-12-21-vap-payment-count.md#日本語)).
-  The mail service sent [two delay notices for one resend](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
-  Delivery remains unconfirmed. Two letters await submission
+  After two delay notices, [the resend failed](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
+  VSO now awaits 919 first replies and 27 further replies. Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
   The [separate group of 88 initial emails](./disclosures/2026-12-18-vap-enquiry-updates.md#separate-group)
   is excluded from these figures ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
@@ -440,7 +441,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 07:56 JST on 22 December, staff at 89 of 1,026 institutions had sent 100 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 11:08 JST on 22 December, staff at 89 of 1,026 institutions had sent 100 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 

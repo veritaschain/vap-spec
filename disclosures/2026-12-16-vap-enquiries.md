@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**22 December 2026, 07:56 JST (21 December, 22:56 UTC)** · [日本語](#日本語)
+**22 December 2026, 11:08 JST (02:08 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -57,8 +57,7 @@ Measuring the bytes loaded at startup revealed the change.
 
 The invitation counts as one first staff reply. It contained no technical
 assessment. VSO’s response adds one follow-up to the 16 December row.
-This enquiry awaits a further reply. Across all groups in the table,
-947 enquiries await a staff reply.
+This enquiry awaits a further reply.
 
 ## Did the answer arrive in time?
 
@@ -123,9 +122,15 @@ On 19 December at 10:42 JST, VSO resent one enquiry to the published address
 after a connection timeout. The resend brought the email count to 1,127 at
 10:47 JST that day and returned one enquiry to the first-reply queue.
 
-The mail service later sent two delay notices for the same resend.
-The second, on 21 December JST, said automatic retries would continue.
-VSO sent no further message on that enquiry. Delivery remains unconfirmed.
+The mail service sent two delay notices for the resend. On 22 December,
+it reported that delivery had failed after a connection timeout. VSO
+removed one enquiry from the first-reply column for 15 December, the day
+it opened. VSO made no further attempt.
+
+The original email and the resend each generated two delay notices and
+one final failure notice. That is one enquiry, two emails sent and four
+of the nine delay notices across the series. Neither failure counts as
+a reply from staff.
 
 VSO also prepared two letters. One includes a technical annex and awaits a valid
 electronic signature. VSO checked the office address against a government directory
@@ -210,15 +215,15 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | Opened (JST) | Enquiries | Emails sent | Institutions replying | Staff replies | First pending | Further pending |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 151 | 25 | 31 | 90 | 6 |
-| 15 Dec | 71 | 80 | 4 | 6 | 63 | 1 |
+| 15 Dec | 71 | 80 | 4 | 6 | 62 | 1 |
 | 16 Dec | 295 | 315 | 21 | 21 | 268 | 9 |
 | 17 Dec | 543 | 592 | 39 | 42 | 499 | 11 |
-| **Total** | **1026** | **1138** | **89** | **100** | **920** | **27** |
+| **Total** | **1026** | **1138** | **89** | **100** | **919** | **27** |
 
 - **1,138 emails** comprise 1,026 initial messages, 28 resends or changes of address and 84 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **947 enquiries** await a reply. Of these, 920 await a first staff reply and 27 a further reply.
-  Of the 79 outside the waiting list, 62 had a staff reply, 14 had delivery or mailbox issues
+- **946 enquiries** await a reply. Of these, 919 await a first staff reply and 27 a further reply.
+  Of the 80 outside the waiting list, 62 had a staff reply, 15 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
   By 10:47 JST on 19 December, seven delay notices concerned five enquiries. Three original attempts
@@ -254,11 +259,12 @@ and VSO asked about the format. The editor’s second reply confirmed that an
 existing sample would do. VSO thanked the editor in a second follow-up.
 VSO has sent no sample. These exchanges fall outside both counts.
 
-By 09:00 JST on 22 December, VSO had sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
+By 11:08 JST on 22 December, VSO had sent [53 initial emails about a VCP pilot](2026-12-21-vcp-payout-review.md#correspondence)
 and fifteen follow-ups. Ten teams sent nineteen replies. Five declined. One team
 reported passing the information to the relevant department. An acknowledgement
 from a second address and an automatic closure on another enquiry each stay
-with the original proposal. Neither adds a staff reply.
+with the original proposal. VSO also matched an automatic survey to an earlier
+acknowledgement. None of these messages adds a staff reply.
 VSO also matched [two records outside the email count](2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 to pilot proposals. The proposals concerned records for reviewing a trading
 evaluation or payout decision. This group falls outside both enquiry counts.
@@ -691,7 +697,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月22日 7時56分（日本時間）時点**
+**2026年12月22日 11時08分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**89機関の担当者から計100通**の返信を受け取った。
@@ -736,7 +742,7 @@ VSOは、試験したファイルと納品されたファイルのハッシュ�
 起動時に読み込んだファイルからハッシュ値を計算すると、変更を検出できた。
 
 面談の打診を担当者からの初回返信1通として数えた。技術評価は受けていない。
-12月16日の行にVSOの追加連絡1通を加え、この件を続報待ちに移した。表全体の回答待ちは947件となった。
+12月16日の行にVSOの追加連絡1通を加え、この件を続報待ちに移した。
 
 ### 回答は判断に間に合ったか
 
@@ -789,8 +795,11 @@ VSOはお礼を伝えて照会を終えた。12月17日に照会したこの機�
 接続がタイムアウトして配信できなかった1件を、12月19日10時42分に公表窓口へ再送した。
 この1件を初回返信待ちに戻し、同日10時47分時点の送信は計1,127通となった。
 
-その後、同じ再送分について配信遅延の通知が2通届いた。12月21日（日本時間）の2通目では、
-メールサービスが自動で再試行を続けると案内した。この照会についてVSOからの追加送信はなく、配信結果は未確定である。
+再送分に対して配信遅延の通知が2通届いた後、12月22日に接続タイムアウトによる不達が確定した。
+照会を始めた12月15日の行で、初回返信待ちから1件を外した。VSOはその後、新たに送信していない。
+
+初回と再送のそれぞれに遅延通知が2通、最終的な不達通知が1通届いた。
+照会は1件、送信は2通で、この照会の遅延通知4通は全体の9通に含まれる。不達通知は担当者の返信に含めていない。
 
 ほかの2件は書簡を作成した。技術資料を添えた1件は有効な電子署名を待っている。
 もう1件は公表住所を別途確認し、郵送用の書簡を用意した。どちらも未提出で、送信通数、照会機関数、受付件数には加えていない。
@@ -855,14 +864,14 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | 照会開始日（日本時間） | 照会件数 | 送信通数 | 返信した機関数 | 担当者の返信通数 | 初回返信待ち | 続報待ち |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 151 | 25 | 31 | 90 | 6 |
-| 12月15日 | 71 | 80 | 4 | 6 | 63 | 1 |
+| 12月15日 | 71 | 80 | 4 | 6 | 62 | 1 |
 | 12月16日 | 295 | 315 | 21 | 21 | 268 | 9 |
 | 12月17日 | 543 | 592 | 39 | 42 | 499 | 11 |
-| **合計** | **1026** | **1138** | **89** | **100** | **920** | **27** |
+| **合計** | **1026** | **1138** | **89** | **100** | **919** | **27** |
 
 - **送信1,138通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡84通。2件ではウェブフォームも利用した。
-- **回答待ち947件**のうち、920件は担当者からの初回返信を、27件は続報を待っている。
-  回答待ちから外した79件のうち、62件は担当者の返信があり、14件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
+- **回答待ち946件**のうち、919件は担当者からの初回返信を、27件は続報を待っている。
+  回答待ちから外した80件のうち、62件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
   不達となった1件の再送分に遅延通知が2通届き、累計は**同じ5件に対して9通**となった。
@@ -892,9 +901,10 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 編集担当者からの2通目の返信で、既存の見本でよいと分かった。VSOは2通目の返信でお礼を伝えた。
 見本はまだ送っていない。いずれも両集計の対象外である。
 
-12月22日9時00分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
+12月22日11時08分時点で、[VCPの試行について初回のメール53通](2026-12-21-vcp-payout-review.md#連絡状況)と
 追加連絡15通を確認した。10社の担当者から計19通の返信があり、5社は見送り、1社は担当部署に情報を伝えたと回答した。
-別窓口からの自動受付と、別件の自動終了通知はそれぞれ元の照会にまとめ、担当者の返信件数には含めていない。
+別窓口からの自動受付と、別件の自動終了通知はそれぞれ元の照会にまとめた。
+自動アンケートも先に届いた受付通知と同じ照会にまとめた。いずれも担当者の返信件数には含めていない。
 このほかに[メール集計の対象外の記録2件](2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)が試行提案に関するものだと確認した。
 提案は取引審査の合否や報酬の支払い可否を事後に確認するための記録を扱った。
 両集計の対象外で、試行の実施が決まったとの連絡はない。
