@@ -91,15 +91,15 @@ translation records and a web form submission. The phased rollout enquiry left t
 
 ## Separate group
 
-VSO tracks 88 other initial emails outside the table. Since 08:50 JST on 18 December, two
-institutions in this group have sent a first staff reply. VSO replied once
-to each and closed both exchanges. One office declined technical review
+VSO tracks 88 other initial emails outside the table. By the 19 December
+count, two institutions in this group had sent their first staff replies
+since 08:50 JST on 18 December. VSO replied once to each and closed both
+exchanges. One office declined technical review
 of a software version question. VSO clarified the scope of that question.
 In the other exchange, VSO sent a thank-you. A third office acknowledged
 receipt and assigned a reference. That enquiry still awaits a staff reply.
 
-By 19 December, this group had nine follow-ups and ten staff replies from seven
-institutions. Neither of the two exchanges added a technical validation result.
+Neither of the two exchanges added a technical validation result.
 
 **21 December update.** One more office replied for the first time. The question
 concerned the difference between a software release date and when a site first
@@ -107,11 +107,24 @@ used that release. The office said the proposed test fell outside its remit.
 VSO thanked the office and closed the enquiry. The reply clarified the scope
 of the office’s work and gave no assessment of the test.
 
-The group now has **88 initial emails, ten follow-ups and eleven staff replies
-from eight institutions**. The table above is unchanged.
-
 [VSO’s two-site example](2026-12-21-vap-payment-count.md#when-did-a-site-first-use-a-release)
 shows why two copies of a receipt from one site cannot establish which build ran at the other.
+
+**22 December update.** Two more institutions sent their first staff replies.
+VSO replied to one. The other office pointed to general guidance without
+assessing the proposed test. VSO matched that response to the same enquiry
+as an earlier automatic acknowledgement and counted one staff reply.
+VSO sent no follow-up on that enquiry.
+
+The figures below are cumulative. Each institution counts once in the fourth
+column, even when its staff send several replies. These figures stay outside
+the main enquiry totals.
+
+| As of (JST) | Initial emails | VSO follow-ups | Institutions replying | Staff replies |
+| --- | ---: | ---: | ---: | ---: |
+| 19 December | 88 | 9 | 7 | 10 |
+| 21 December | 88 | 10 | 8 | 11 |
+| 22 December | 88 | 11 | 10 | 13 |
 
 ## Was the check run?
 
@@ -220,12 +233,12 @@ VSOの[時刻の例][timing]では、正しい回答でも判断の後に届け�
 
 ### 別集計
 
-上の表に含めていない初回送信88通について、12月18日8時50分以降に2機関の担当者から初めて返信があった。
+上の表に含めていない初回送信88通について、12月18日8時50分から19日の集計までに2機関の担当者から初めて返信があった。
 VSOは各機関に1通ずつ返信し、両方のやり取りを終えた。1機関からはソフトウェアのバージョンに関する技術的な確認は
 対応範囲外との回答があり、VSOは質問の趣旨を補足した。もう1機関にはお礼を伝えた。
 このほか、別の1機関からは受付番号の発行を知らせる事務連絡があり、担当者の回答を待っている。
 
-12月19日時点の累計は追加連絡9通、7機関の担当者からの返信10通だった。この2件で新たな技術検証の結果は得られていない。
+この2件で新たな技術検証の結果は得られていない。
 
 **12月21日追記**
 
@@ -233,11 +246,24 @@ VSOは各機関に1通ずつ返信し、両方のやり取りを終えた。1機
 区別する試験について、担当範囲外との説明を受けた。VSOはお礼を伝えて照会を終えた。
 回答は担当範囲の説明に限られ、試験への評価はなかった。
 
-このグループの累計は**初回送信88通、追加連絡10通、8機関の担当者からの返信11通**となった。
-上の表に変更はない。
-
 [VSOの2拠点の例](2026-12-21-vap-payment-count.md#各拠点が初めてその版を使ったのはいつか)では、
 一方の起動記録が2通あっても他方の稼働版が分からない理由を説明する。
+
+**12月22日追記**
+
+新たに2機関の担当者から初めて返信があり、VSOは一方の機関に返信した。
+もう1機関からは一般向けの資料の案内があり、提案した試験への評価はなかった。
+VSOは先に届いた自動受領通知と同じ照会への回答だと確認し、担当者の返信を1通だけ数えた。
+この照会についてVSOから追加の連絡はしていない。
+
+次の表は各時点の累計を示す。同じ機関の担当者から複数の返信があっても、返信した機関数には1機関として数える。
+いずれも主集計には含めていない。
+
+| 集計日（日本時間） | 初回送信 | VSOの追加連絡 | 返信した機関数 | 担当者の返信通数 |
+| --- | ---: | ---: | ---: | ---: |
+| 12月19日 | 88 | 9 | 7 | 10 |
+| 12月21日 | 88 | 10 | 8 | 11 |
+| 12月22日 | 88 | 11 | 10 | 13 |
 
 ### 確認を実施したか
 

@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**21 December 2026, 20:05 JST (11:05 UTC)** · [日本語](#日本語)
+**22 December 2026, 11:08 JST (02:08 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -36,7 +36,7 @@ with the original enquiry.
 | Latest information for the enquiry | Enquiries | What happened |
 | --- | ---: | --- |
 | Support replies | 10 | Five teams declined. Three suggested other contacts. One offered to share the material internally. Another reported passing the information to the relevant department. |
-| Automatic notices only | 11 | Ten enquiries received only an acknowledgement. One also received an automatic closure notice. No staff reply was identified. |
+| Automatic notices only | 11 | Nine enquiries received only an acknowledgement. One also received an automatic closure notice and another a service survey. No staff reply was identified. |
 | Administrative routing and closure | 1 | A routing message and a ticket closure concerned the same request. |
 | No matching response found | 31 | Delivery and review remain unconfirmed. |
 | **Total** | **53** | **Initial emails only** |
@@ -45,6 +45,16 @@ Ten teams sent nineteen replies, including a courtesy reply after VSO
 thanked a team for suggesting a contact. VSO sent fifteen follow-ups.
 If an enquiry received both an automatic notice and a staff reply,
 it appears only in the first row, regardless of which came first.
+
+After the courtesy reply, the support system automatically closed that ticket.
+VSO filed the notice without replying. The enquiry stays in the first row.
+The closure adds no staff reply or follow-up. It gives no indication that the
+suggested contact reviewed the proposal.
+
+The survey arrived under a different subject but referred to an enquiry
+that had already received an automatic acknowledgement. VSO filed it
+without responding. The survey gives no indication that staff reviewed
+the proposal or closed the enquiry.
 
 One team initially treated the enquiry as a support request. VSO
 explained that a reviewer would need to identify the rule version and data
@@ -72,9 +82,16 @@ VSO confirmed it from the correspondence history and counted it once.
 
 No team reported a technical evaluation or agreed to start a pilot.
 
-A separate contact form produced an automated routing notice that identified
-the VCP proposal. Form notices are outside the email count. This group is
-separate from both [December enquiry counts][counts].
+### Which records fall outside the email count?
+
+VSO matched two other records to pilot proposals. An automatic notice from
+a contact form identified one proposal. For the other, a support record
+preserved VSO’s original request to try VCP on a single decision process.
+A subject line alone would have been insufficient to identify that request.
+
+Neither record establishes that VSO sent another initial email or that
+a staff member reviewed the proposal. The table still covers 53 initial
+emails. All VCP pilot enquiries fall outside both [December enquiry counts][counts].
 
 VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
@@ -84,7 +101,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月21日 20時05分（日本時間）時点**
+**2026年12月22日 11時08分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -113,7 +130,7 @@ VSOは取引審査の合否や報酬の支払い可否など、一つの判定�
 | 照会ごとの状況 | 件数 | 経過 |
 | --- | ---: | --- |
 | 担当者から返信あり | 10 | 5社は見送り。3社は別の窓口を案内した。1社は資料の社内共有を申し出た。別の1社は担当部署に情報を伝えたと回答した。 |
-| 自動通知のみ | 11 | 10件は自動受付のみ。1件は自動受付の後に自動終了通知も届いた。担当者の回答は未確認。 |
+| 自動通知のみ | 11 | 9件は自動受付のみ。自動受付の後に、1件は自動終了通知、別の1件は満足度アンケートが届いた。担当者の回答は未確認。 |
 | 窓口案内と受付終了 | 1 | 窓口案内と受付終了の通知を同じ依頼にまとめた。 |
 | 対応する返信を確認できず | 31 | 相手に届いたか、内容を確認したかは分からない。 |
 | **合計** | **53** | **初回のメールのみ** |
@@ -121,6 +138,13 @@ VSOは取引審査の合否や報酬の支払い可否など、一つの判定�
 10社の担当者から計19通の返信があり、VSOは追加連絡を15通送った。
 担当者からの返信には、VSOが窓口案内にお礼を伝えた後に届いた挨拶1通を含む。
 自動受付と担当者の返信が両方あった場合は、届いた順序にかかわらず表の1行目だけに数えた。
+
+この挨拶が届いた後、同じ案件の受付が自動で終了した。
+VSOは自動終了通知に返信せず、元の照会にまとめて保管した。この1件は引き続き表の1行目に含め、
+担当者の返信もVSOの追加連絡も増やしていない。案内先が提案を検討したかは、この通知からは分からない。
+
+アンケートは別件名で届いたが、先に自動受付の通知が届いた照会と同じものだと確認し、回答せずに保管した。
+アンケートからは、担当者が提案を検討したか、受付が終了したかは分からない。
 
 1社は当初、利用者からのサポート依頼として照会を受け付けた。
 VSOは、報酬の支払い判定に使ったルールの版とデータを検証者が特定できるようにする提案だと説明した。
@@ -140,8 +164,14 @@ VSOは、報酬の支払い判定に使ったルールの版とデータを検�
 
 技術評価の報告や試験導入への合意はなかった。
 
-このほかに、問い合わせフォーム経由でVCPの提案に関する窓口の自動案内が届いた。
-フォームの通知はメールの件数に含めていない。今回の提案は[12月の二つの照会集計][counts-ja]とも分けた。
+#### メールの集計から何を除いたか
+
+VSOは、表のほかに試行提案に関する記録を2件確認した。1件は問い合わせフォームの自動案内で、
+どの提案かを特定できた。もう1件は件名だけでは特定できなかったが、受付記録に残っていた
+VSOの依頼文から、一つの判定業務でVCPを試す提案だと確認できた。
+
+この2件の記録だけでは、VSOが別途メールを送ったか、担当者が提案を検討したかは分からない。
+表の初回メールは引き続き53通である。VCPの試行提案はすべて[12月の二つの照会集計][counts-ja]の対象外とした。
 
 VSOがAIの補助を受けて本記録を作成した。VAPとVCPの要件に変更はない。
 

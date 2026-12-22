@@ -101,8 +101,10 @@ bytes in hand. Neither observation establishes the exact time of signing.
 ## Three other replies
 
 - **Outsourced model update.** An office acknowledged the example without
-  assessing VAP. VSO thanked the team and closed the enquiry. In a separate
-  [CA01 check][artifact], VSO flipped one bit in the synthetic file
+  assessing VAP. VSO thanked the team and closed the enquiry. On 22 December,
+  a [question about responsibilities](2026-12-16-vap-enquiries.md#who-checks-an-outsourced-model-update) reopened it.
+  VSO closed it again that day after the office explained the limits of its remit.
+  In a separate [CA01 check][artifact], VSO flipped one bit in the synthetic file
   representing the model. The change was made in memory.
   All eight record signatures still verified. The file digest disagreed with
   the manifest, deployment record and runtime record.
@@ -248,6 +250,7 @@ VSOは[受領証のテスト9件][receipts]を再実行し、全件が想定ど�
 ### ほかの3件の返信
 
 - **委託先でのモデル更新**　技術評価を伴わない受領の連絡があり、VSOはお礼を伝えて照会を終えた。
+  12月22日、[役割分担についての質問](2026-12-16-vap-enquiries.md#委託先が更新したモデルを誰が確認するか)を受けて照会を再開し、先方から対応範囲の説明を受けて同日中に終了した。
   別途、VSOが[CA01の照合][artifact]でモデルに見立てた模擬ファイルをメモリ上で1ビット変更すると、
   記録の署名8件はすべて有効なまま、ファイルのハッシュ値がマニフェスト、配備記録、実行記録の3か所で一致しなくなった。
 - **送金指図**　事業計画の審査手続きについて案内があった。VSOは[架空の送金例][payment-ja]であることを説明し、

@@ -1,6 +1,6 @@
 # Which policy governed the original check?
 
-**19 December 2026** · [日本語](#日本語)
+**19 December 2026 · Updated 22 December 2026** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO) sent one request for technical
 feedback on the Verifiable AI Provenance Framework (VAP). VSO asked two
@@ -14,7 +14,7 @@ questions.
 
 ## What the reply added
 
-One technical reply suggested treating a runtime observation as evidence
+The first respondent suggested treating a runtime observation as evidence
 when the way it was collected and protected ties it to the system that
 produced it. The respondent proposed linking each result to the policy
 identifier and version, its digest and the time of the check, with the
@@ -29,12 +29,119 @@ VSO also proposed recording which policy the verifier used to assess the
 evidence and which policy the relying party used to act on the result.
 Under this proposal, each check would identify the digest algorithm.
 The archive would retain the exact policy bytes and the inputs needed to
-repeat the check. A new check under a revised policy gets its own result.
+repeat the check. If the verifier reassesses the evidence under a revised
+policy, VSO would preserve that assessment as a separate result.
 If the original policy or required inputs are missing, a reviewer can report
 the earlier result but cannot claim to have reproduced it.
 
-VSO invited further feedback. This exchange records one person’s view and
-a proposal from VSO. It establishes no consensus or adoption.
+VSO invited further feedback. These exchanges establish no consensus or adoption.
+
+## Can a reproducible result authorize a payment today?
+
+On 22 December, a second respondent asked how an automated system should
+decide whether it can still rely on an earlier assessment. VSO replied that
+the system should preserve the original result and record a separate decision
+for the action it is considering now.
+
+The verifier assesses evidence. The relying party applies its own policy to
+the result when deciding whether to act. [RFC 9334, Section 3][roles] describes
+those roles. [Section 10][freshness] explains how a policy can limit the age
+of a result.
+
+Suppose a payment service requires an assessment no more than five minutes
+old. At 11:00, it reproduces the earlier assessment from saved inputs. In this
+example, those inputs suffice to repeat the check even if the original time
+is unknown. Replaying the check does not reset the assessment time.
+
+| Original assessment time | What the service can establish at 11:00 | Action under the example policy |
+| --- | --- | --- |
+| 10:00 | The assessment is 60 minutes old. | Withhold automatic release. The age limit was exceeded. |
+| Unknown, with no other time evidence | The service cannot establish the age. | Withhold automatic release. The age is unknown. |
+
+Both decisions stop the payment from going out automatically. The first
+records a failed requirement. The second records missing evidence. A system
+that stores only the original positive result loses that distinction.
+
+VSO proposed linking the new decision to the original result and recording the
+requested action, current policy version, decision time, outcome and reason.
+The five-minute limit is illustrative. This example describes a proposal for
+VAP. It is separate from the historical policy tests below.
+
+## What if only the payment rule changes?
+
+A third respondent pointed out that the service can change its own rule
+without asking the verifier to reassess the evidence. VSO replied with a
+comparison that holds the time and the assessment constant.
+
+At 11:00 the service considers a result issued at 10:57. Only the maximum
+age allowed by the service varies.
+
+| Maximum age | Age of the same result | Does it meet the age requirement? |
+| --- | --- | --- |
+| Five minutes | Three minutes | Yes, with two minutes to spare. |
+| Two minutes | Three minutes | No, it exceeds the limit by one minute. |
+
+Only one rule governs the actual decision. In a follow-up, VSO proposed
+recording the policy identifier as well as its version alongside a reference
+to the original result. Two different policies can both have a version 1.
+The two rows illustrate alternative rules. The verifier issued just one result,
+and meeting the age requirement alone would not establish that a payment went out.
+
+### Which revision did the service apply?
+
+A further reply stressed that a reviewer needs to identify the revision the
+payment service actually used. VSO offered this example.
+
+At 11:00 the service applies revision 7. By 11:05 the link to the current
+policy points to revision 8. What can a reviewer establish at 11:05?
+
+| Record available to the reviewer | Finding about the 11:00 decision |
+| --- | --- |
+| The decision records the policy identifier and revision 7 alongside a reference to the original assessment. | The reviewer knows to retrieve revision 7. The entry alone cannot show that the service enforced it. |
+| Only the link survives. No history connects a revision to the decision. | The applied revision is unknown. Opening the link now retrieves revision 8. |
+
+To check the decision against the rule, the reviewer still needs the text of
+the recorded revision and the inputs the service used. This example concerns
+one decision on an existing assessment. It adds no test case.
+
+### Which requests should appear in the log?
+
+The same respondent raised a gap that can arise before a service commits
+its records. VSO suggested comparing request identifiers against a separate
+record of what the service accepted.
+
+Suppose every accepted request must have a log entry by the end of a
+reporting period. An independent intake register lists A, B and C for
+that period. The completed log lists A and C. Receipts for A and C alone
+cannot tell a reviewer to look for B. The comparison flags B for
+investigation. It cannot tell the reviewer why B is missing.
+
+A reviewer would first need to check which intake channels and time
+periods the register covers. Requests missing from both sources would
+escape this comparison. Both examples are hypothetical and fall outside
+the tests below.
+
+### What if every listed request matches?
+
+The third respondent added that the comparison depends on the quality
+of the intake register itself. VSO proposed reporting which channels and
+period it covers, what supports its completeness and which integrity
+checks, if any, the reviewer performed.
+
+Consider a separate example. For a given day the web register lists two
+requests, W1 and W2. Both appear in the service log. The reviewer has no
+intake register for the mobile app.
+
+| Question | Finding | What supports it |
+| --- | --- | --- |
+| Do the listed web requests appear in the log? | Both match. | W1 and W2 appear in both sources. |
+| Did the register capture every web request? | Unresolved. | The comparison starts with the register. It cannot reveal a request missing from both sources. |
+| Did the log capture every mobile request? | Unassessed. | The reviewer has no list of accepted mobile requests to compare. |
+
+The next step is to check how the service recorded web requests and
+protected the register from changes. Assessing mobile coverage would
+require a source that also covers the app. This is an illustration,
+separate from the tests below.
 
 ## Separate preservation enquiry
 
@@ -91,8 +198,8 @@ Verifiable AI Provenance Framework（VAP）について技術的な意見を求�
 
 ### 技術的な回答とVSOの返信
 
-技術的な回答が1通あった。実行時の観測記録は、収集・保護の方法からどのシステムが生成したかを
-確認できる場合に、証拠として扱うという意見だった。判定結果には基準の識別子と版、ダイジェスト、
+最初の回答者は、実行時の観測記録をどのシステムが生成したかを収集・保護の方法から確認できる場合に、
+その記録を証拠として扱うよう提案した。判定結果には基準の識別子と版、ダイジェスト、
 判定時刻を結び付け、基準の原文は別に保管する案も示された。
 
 VSOは、監査時に観測記録、検証者の判定結果、後から加わる説明を区別できるようにしたいと返信した。
@@ -101,10 +208,94 @@ VSOは、監査時に観測記録、検証者の判定結果、後から加わ�
 
 また、検証者が証拠を評価した基準と、結果を利用する側が行動を決めた基準を分けて記録するよう提案した。
 判定ごとにダイジェストの計算方法を記録し、当時の基準をバイト単位で保存して、再現に必要な入力も残す。
-改訂後の基準で再評価するときは、結果を別に残す。当時の基準や必要な入力が欠けている場合、過去の判定結果を
-報告することはできても、その判定を再現したとは言えない。
+検証者が改訂後の基準で証拠を再評価したときは、その結果を別に残す。当時の基準や必要な入力が欠けている場合、
+過去の判定結果を報告することはできても、その判定を再現したとは言えない。
 
-VSOは引き続き意見を求めている。ここに記載したのは個人の見解とVSOの提案であり、合意や採用は確認していない。
+VSOは引き続き意見を求めた。これらのやり取りから合意や採用は確認できない。
+
+### 過去の判定を再現できれば今の支払いを許可できるか
+
+12月22日、別の回答者から、過去の判定を今も利用できるか、自動処理を行うシステムはどう判断するのかと
+質問があった。VSOは、当時の判定結果をそのまま残し、今求められている操作について別に判断を記録する案を返信した。
+
+検証者は証拠を評価する。その結果を利用する側は、自らの基準を当てはめて実行の可否を決める。
+[RFC 9334第3節][roles]はこの役割分担を、[第10節][freshness]は結果の古さを基準に照らして判断する方法を説明している。
+
+例えば、支払いの自動実行には直近5分以内の判定が必要だとする。ここでは元の判定時刻が不明でも、
+保存した入力があれば同じ判定を再現できると仮定する。11時に再現しても、元の判定時刻は変わらない。
+
+| 元の判定時刻 | 11時に確認できること | この例での対応 |
+| --- | --- | --- |
+| 10時 | 判定から60分が経過している。 | 許容時間を超えたため、自動実行を見送る。 |
+| 不明で、ほかに時刻の証拠もない | 判定からの経過時間を確かめられない。 | 経過時間が不明のため、自動実行を見送る。 |
+
+どちらも支払いは自動実行されない。前者では条件を満たさないことが分かり、後者では判断に必要な証拠が足りない。
+元の判定で条件を満たしたという記録だけでは、この違いが残らない。
+
+VSOは、今回の判断を元の判定結果に結び付け、求められた操作、現行基準の版、判断時刻、結論、理由を記録するよう提案した。
+5分という制限は説明用の仮定である。この例はVAPへの提案であり、以下の模擬試験には含まれない。
+
+### 支払い側の基準だけが変わるとどうなるか
+
+3人目の回答者は、検証者が証拠を再評価しなくても、支払いサービス側は自らの基準を変更できると指摘した。
+VSOは、判定結果と確認時刻を固定して比較する例を返信した。
+
+11時に、10時57分に発行された判定結果を使うとする。支払いサービスが許容する経過時間だけを変えてみる。
+
+| 経過時間の上限 | 同じ判定からの経過時間 | 時間の条件を満たすか |
+| --- | --- | --- |
+| 5分 | 3分 | 満たす。上限まで2分ある。 |
+| 2分 | 3分 | 満たさない。上限を1分超えている。 |
+
+実際の判断に適用する基準は一つである。VSOは追加の返信で、元の判定結果への参照とともに、
+適用した基準の識別子と版を記録するよう提案した。異なる二つの基準にどちらも第1版があり得るためである。
+表の2行は基準を変えた場合の比較で、検証者が発行した判定結果は1件だけである。
+時間の条件を満たしていても、それだけで支払いが実行されたとは分からない。
+
+#### 支払いの判断に使った基準はどの版か
+
+支払いサービスが実際に適用した版を、後から特定できるようにする必要があるとの補足があった。
+VSOは次の例を返信した。
+
+11時にサービスは第7版を適用した。11時05分には、最新版へのリンクが第8版を指している。
+11時05分に調べると、何が分かるか。
+
+| 確認できる記録 | 11時の判断について分かること |
+| --- | --- |
+| 判断の記録に、元の判定結果への参照とともに、基準の識別子と第7版が残っている。 | 照合すべき版は第7版と分かる。記録だけでは、サービスがその基準どおりに動作したかは分からない。 |
+| リンクだけが残り、判断と版を結ぶ履歴がない。 | 適用した版は不明。今リンクを開くと第8版が表示される。 |
+
+判断が当時の基準に沿っていたかを確かめるには、記録された版の本文と、サービスが判断に使った入力も必要になる。
+この例は既存の判定結果に基づく一つの判断を扱っており、試験件数には含めていない。
+
+#### ログに残るはずの依頼をどう確かめるか
+
+同じ回答者は、サービスが記録を確定する前に依頼が抜け落ちる可能性も指摘した。
+VSOは、ログとは独立した受付台帳と依頼の識別子を照合する方法を提案した。
+
+例えば、受け付けた依頼をすべて対象期間の終了までにログに記録する決まりだとする。
+同じ期間の受付台帳にはA、B、Cがあり、確定したログにはAとCがある。
+AとCの受領証だけでは、Bを探す必要があると気付けない。台帳との照合でBが調査対象になるが、欠落の原因までは分からない。
+
+まず、台帳がどの受付経路と期間をカバーしているかを確かめる必要がある。
+両方に残らなかった依頼はこの照合では見つからない。二つの例はいずれも仮定で、以下の試験には含まれない。
+
+#### 台帳の全件がログにあれば何が分かるか
+
+3人目の回答者から、受付台帳自体をどこまで信頼できるかについて補足があった。
+VSOは、台帳が対象とする受付経路と期間、記録に漏れがないと判断する根拠、台帳の改変について実際に確認した範囲を示すよう提案した。
+
+別の例を考える。ある日のウェブ受付台帳にはW1とW2の2件があり、どちらもサービスのログにある。
+検証者の手元にモバイルアプリの受付台帳はない。
+
+| 確認したいこと | 結果 | 根拠 |
+| --- | --- | --- |
+| ウェブ受付台帳の各依頼がログにあるか | 2件とも一致 | 台帳とログの両方にW1とW2がある。 |
+| ウェブ経由の全依頼が台帳に載ったか | 未確定 | 台帳を起点とする照合では、両方から漏れた依頼を見つけられない。 |
+| モバイルアプリ経由の全依頼がログにあるか | 未評価 | アプリで受け付けた依頼の一覧がなく、照合できない。 |
+
+次に、ウェブで受け付けた依頼の記録方法と、台帳の改変を防ぐ仕組みを確認する。
+アプリの記録範囲を評価するには、アプリでの受付を対象にした資料が必要になる。この仮の例は以下の試験に含まれない。
 
 ### 長期保全に関する別の照会
 
@@ -136,6 +327,8 @@ VSOが[検証コード][checker]の `model_cases()` を実行したところ、H
 記録上の版と照合した例である。実際のサービスで検証者がどの基準を使ったかは分からない。
 VSOがAIの補助を受けて実施した比較であり、外部レビューや採用を示すものではない。
 
+[roles]: https://www.rfc-editor.org/rfc/rfc9334.html#section-3
+[freshness]: https://www.rfc-editor.org/rfc/rfc9334.html#section-10
 [counts]: 2026-12-16-vap-enquiries.md#how-to-read-the-figures
 [counts-ja]: 2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計
 [ltep]: ../proposals/ltep/README.md
