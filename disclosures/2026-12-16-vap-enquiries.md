@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 03:58 JST (18:58 UTC on 22 December)** · [日本語](#日本語)
+**23 December 2026, 05:00 JST (20:00 UTC on 22 December)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -283,7 +283,7 @@ columns count enquiries still awaiting a first reply or a further reply from sta
   By 10:47 JST on 19 December, seven delay notices concerned five enquiries. Three original attempts
   remained unresolved and two had failed. Both later notices concerned a resend
   after one of those failures. The total is now **nine delay notices for the same five enquiries**.
-- **151 enquiries** received at least one automated or standard administrative notice.
+- **152 enquiries** received at least one automated or standard administrative notice.
   VSO counts at most one notice per enquiry. Repeated routing messages, duplicate registration
   numbers, acknowledgements of follow-ups, calendar messages and surveys add nothing to this
   count. A standard forwarding message with no confirmed staff author counts as a notice.
@@ -293,7 +293,7 @@ Since then, five institutions have sent their first staff replies. Two
 enquiries began on 14 December, one on 16 December and two on 17 December.
 VSO thanked four offices and closed those enquiries. For the [remaining enquiry](#which-build-generated-the-warning),
 VSO sent a clarification and awaits a further reply. Its earlier automated
-receipt already counted toward the 151 notices.
+receipt was already in the previous count of 151.
 
 A separate enquiry in the 14 December row received a second staff reply.
 VSO acknowledged it. The row gains one staff reply and one outgoing email.
@@ -421,6 +421,11 @@ VSO had set that enquiry aside and was awaiting a first staff reply on the other
 Four have since replied. One reply prompted VSO to clarify the purpose of the
 [payment example][three]. Another directed VSO to [public guidance](#one-transfer-two-records).
 Of the 42 still open, 40 await a first reply and two a further reply.
+
+Two other enquiries in this group received notices after the 12:26 update.
+A forwarding notice was already in the previous count. An automated registration
+notice brings the group total to four and the overall count from 151 to 152.
+Both enquiries still await a first staff reply.
 
 An AI assistant prepares a transfer. The reviewer approves it, but the payment provider’s
 response never arrives. Should the reviewer mark the payment as failed?
@@ -834,7 +839,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 3時58分（日本時間）時点**
+**2026年12月23日 5時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**96機関の担当者から計108通**の返信を受け取った。
@@ -1057,14 +1062,14 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
   不達となった1件の再送分に遅延通知が2通届き、累計は**同じ5件に対して9通**となった。
-- **151件の照会**に自動通知や定型の事務連絡が届いた。照会ごとに1件まで数えた。
+- **152件の照会**に自動通知や定型の事務連絡が届いた。照会ごとに1件まで数えた。
   転送の再通知、同じ受付番号の再通知、追加連絡への自動返信、予定の通知、アンケートは重ねて数えない。
   担当者が作成したか確認できない定型の転送案内は通知として扱った。
 
 [12月22日19時58分時点の記録](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)では91機関から102通の返信があった。
 その後、5機関の担当者から初めて返信があった。照会開始日別では12月14日が2件、16日が1件、17日が2件だった。
 VSOは4機関にお礼を伝えて照会を終えた。[残る1件](#警告を出したのはどの版か)には補足説明を送り、続報を待っている。
-この照会の自動受付は通知151件に含まれている。
+この照会の自動受付は前回の通知151件に含まれていた。
 
 12月14日に始めた別の照会では、担当者から2通目の返信があり、VSOはお礼を伝えた。
 14日の行に担当者の返信とVSOの送信を各1通加え、返信した機関数は据え置いた。
@@ -1168,6 +1173,9 @@ VSOは、確認した版を特定できる記録と、依頼人が実際に閲�
 12時26分時点でこの1件は到達未確認として保留し、残る44件は担当者からの初回返信を待っていた。
 その後4機関から返信があり、うち1件ではVSOが[送金例][three-ja]の趣旨を補足した。
 別の1件では[公開資料の案内](#1件の送金と二つの記録)があった。回答待ち42件のうち40件は初回返信を、2件は続報を待っている。
+
+12時26分の集計後、別の2件にも通知が届いた。転送案内1件は前回の集計に含めた。今回は受付登録を知らせる自動通知を1件加えた。
+通知を受けた照会はこのグループで計4件、全体では151件から152件に増えた。どちらの照会も担当者からの初回返信を待っている。
 
 AIが作成した送金指図を担当者が承認した。ところが決済事業者からの応答が届かない。
 このとき、送金は失敗したと判断できるだろうか。
