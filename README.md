@@ -276,8 +276,8 @@ Four qualifying days meet one threshold and miss another. The example shows
 how to compare the rule in force with the rule the system used
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#日本語)).
 The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspondence)
-show how nineteen replies from ten teams relate to 53 initial emails
-and why an automatic survey leaves those figures unchanged
+show how 20 replies from 11 teams relate to 53 initial emails and 16 follow-ups.
+Two teams offered to share the proposal internally. One other team reported doing so
 ([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
 See why [two other records fall outside the email count](./disclosures/2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 ([集計から除いた記録](./disclosures/2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)).
@@ -324,7 +324,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,140 emails sent and 102 staff replies from 91 of 1,026 institutions as of 18:07 JST on 22 December.
+  records 1,140 emails sent and 102 staff replies from 91 of 1,026 institutions as of 19:58 JST on 22 December.
   [Can a sequence number settle a tie?](./disclosures/2026-12-16-vap-enquiries.md#can-a-sequence-number-settle-a-tie)
   Compare the order in which two events occurred with the order in which a collector imported them
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#同時刻の記録は連番で順序を確かめられるか)).
@@ -370,7 +370,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   explains how a missing earlier root and a mismatch lead to different findings
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
-  covers five technical replies from three people to one request and VSO’s responses
+  covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).
   [Can a reproducible result authorize a payment today?](./disclosures/2026-12-19-vap-policy-history.md#can-a-reproducible-result-authorize-a-payment-today)
   Compare an assessment that is too old with one whose age is unknown
@@ -385,6 +385,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What if every listed request matches?](./disclosures/2026-12-19-vap-policy-history.md#what-if-every-listed-request-matches)
   See why matching all listed web requests leaves mobile coverage unassessed
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#台帳の全件がログにあれば何が分かるか)).
+  [What can the reviewer still report?](./disclosures/2026-12-19-vap-policy-history.md#what-can-the-reviewer-still-report)
+  See which conclusions a payment record and a web intake register each support
+  ([日本語](./disclosures/2026-12-19-vap-policy-history.md#記録の一部が欠けても何を報告できるか)).
   A [separate preservation enquiry](./disclosures/2026-12-19-vap-policy-history.md#separate-preservation-enquiry)
   awaits a reply
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#長期保全に関する別の照会)).
@@ -451,7 +454,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 18:07 JST on 22 December, staff at 91 of 1,026 institutions had sent 102 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 19:58 JST on 22 December, staff at 91 of 1,026 institutions had sent 102 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 

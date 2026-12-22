@@ -143,6 +143,22 @@ protected the register from changes. Assessing mobile coverage would
 require a source that also covers the app. This is an illustration,
 separate from the tests below.
 
+### What can the reviewer still report?
+
+On 22 December the third respondent drew a parallel between the two examples.
+VSO replied that the reviewer can still identify the original result and
+report the matches for listed requests. The last column shows what a
+reviewer would need to investigate each remaining question.
+
+| Available record | What the reviewer can report | What would support a further finding |
+| --- | --- | --- |
+| A payment decision identifies the original Attestation Result but links only to the latest payment policy. | The original result is identifiable. The policy revision the payment service applied is unknown. | A record tying that decision to the policy identifier and revision the service used. |
+| Both web requests listed for the day appear in the log. | Both listed requests match. The reviewer cannot tell whether the web register is complete, and mobile coverage remains unassessed. | Evidence of how the web register captured requests and a separate source covering mobile intake for that day. |
+
+The payment service can change its rule without a new assessment by the
+verifier. The examples illustrate reporting choices and add no tests.
+In all, three people sent six technical replies to one request. VSO answered all six.
+
 ## Separate preservation enquiry
 
 VSO asked whether it could submit a short comparison of
@@ -296,6 +312,21 @@ VSOは、台帳が対象とする受付経路と期間、記録に漏れがな�
 
 次に、ウェブで受け付けた依頼の記録方法と、台帳の改変を防ぐ仕組みを確認する。
 アプリの記録範囲を評価するには、アプリでの受付を対象にした資料が必要になる。この仮の例は以下の試験に含まれない。
+
+#### 記録の一部が欠けても何を報告できるか
+
+12月22日、3人目の回答者が二つの例の共通点を指摘した。
+VSOは、元の判定結果を特定できることと、台帳に載った依頼の一致は引き続き報告できると返信した。
+表の右端には、残る疑問を調べるために必要な資料を示した。
+
+| 手元の記録 | 報告できること | さらに確認するために必要な資料 |
+| --- | --- | --- |
+| 支払いの判断記録には、元の判定結果（Attestation Result）への参照と支払い基準の最新版へのリンクが残る。 | 元の判定結果は特定できる。支払いサービスが適用した版は不明。 | 当該の判断と、実際に使った基準の識別子および版を結び付ける記録。 |
+| その日のウェブ受付台帳に載る2件がログにある。 | 記載された2件は一致。ウェブ台帳に漏れがないかは未確定で、アプリ経由の依頼は未評価。 | ウェブ台帳への記録方法を確認できる資料と、当日のアプリ経由の受付を確認できる別の資料。 |
+
+支払いサービスは、検証者が改めて判定しなくても支払い基準を変更できる。
+以上は報告方法の例で、試験件数には含めていない。
+一つの照会に3人から計6通の技術的な回答があり、VSOは6通すべてに返信した。
 
 ### 長期保全に関する別の照会
 
