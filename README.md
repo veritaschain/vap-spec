@@ -276,9 +276,10 @@ Four qualifying days meet one threshold and miss another. The example shows
 how to compare the rule in force with the rule the system used
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#日本語)).
 The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspondence)
-show how nineteen replies from ten teams relate to 53 initial emails.
-A second address on one enquiry and an automatic closure on another leave the count unchanged
+show how nineteen replies from ten teams relate to 53 initial emails
 ([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
+See why [two other records fall outside the email count](./disclosures/2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
+([集計から除いた記録](./disclosures/2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)).
 
 [Reading the status fields in three Internet-Drafts](./disclosures/2026-12-21-vap-review-findings.md)
 Compare the fields for an unperformed check and an open decision. Trace the dates on

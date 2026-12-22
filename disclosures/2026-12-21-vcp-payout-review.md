@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**21 December 2026, 23:00 JST (14:00 UTC)** · [日本語](#日本語)
+**22 December 2026, 09:00 JST (00:00 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -77,9 +77,16 @@ VSO confirmed it from the correspondence history and counted it once.
 
 No team reported a technical evaluation or agreed to start a pilot.
 
-A separate contact form produced an automated routing notice that identified
-the VCP proposal. Form notices are outside the email count. This group is
-separate from both [December enquiry counts][counts].
+### Which records fall outside the email count?
+
+VSO matched two other records to pilot proposals. An automatic notice from
+a contact form identified one proposal. For the other, a support record
+preserved VSO’s original request to try VCP on a single decision process.
+A subject line alone would have been insufficient to identify that request.
+
+Neither record establishes that VSO sent another initial email or that
+a staff member reviewed the proposal. The table still covers 53 initial
+emails. All VCP pilot enquiries fall outside both [December enquiry counts][counts].
 
 VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
@@ -89,7 +96,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月21日 23時00分（日本時間）時点**
+**2026年12月22日 9時00分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -149,8 +156,14 @@ VSOは、報酬の支払い判定に使ったルールの版とデータを検�
 
 技術評価の報告や試験導入への合意はなかった。
 
-このほかに、問い合わせフォーム経由でVCPの提案に関する窓口の自動案内が届いた。
-フォームの通知はメールの件数に含めていない。今回の提案は[12月の二つの照会集計][counts-ja]とも分けた。
+#### メールの集計から何を除いたか
+
+VSOは、表のほかに試行提案に関する記録を2件確認した。1件は問い合わせフォームの自動案内で、
+どの提案かを特定できた。もう1件は件名だけでは特定できなかったが、受付記録に残っていた
+VSOの依頼文から、一つの判定業務でVCPを試す提案だと確認できた。
+
+この2件の記録だけでは、VSOが別途メールを送ったか、担当者が提案を検討したかは分からない。
+表の初回メールは引き続き53通である。VCPの試行提案はすべて[12月の二つの照会集計][counts-ja]の対象外とした。
 
 VSOがAIの補助を受けて本記録を作成した。VAPとVCPの要件に変更はない。
 
