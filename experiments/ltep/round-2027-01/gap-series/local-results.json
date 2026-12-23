@@ -1,0 +1,668 @@
+{
+  "contract": "LTEP-ROUND-2027-01-GAP-v0",
+  "scope": "author-side synthetic laboratory; no external implementation, RFC3161/CMS/ERS or conformance claim",
+  "claims": {
+    "matched": 48,
+    "divergent": 0,
+    "unconfirmed": 0,
+    "reasonChecked": 15,
+    "reasonMatched": 15
+  },
+  "cases": [
+    {
+      "id": "M03-control",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M03-variant",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "INVALID",
+          "requiredReason": "ORDINARY_REVOCATION_AT_OR_BEFORE_P",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "ORDINARY_REVOCATION_AT_OR_BEFORE_P"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M04-control",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M04-variant",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "INDETERMINATE",
+          "requiredReason": "NO_CURRENT_STATUS_AS_OF_K",
+          "actual": {
+            "outcome": "INDETERMINATE",
+            "reason": "NO_CURRENT_STATUS_AS_OF_K"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M05-control",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M05-variant",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "INDETERMINATE",
+          "requiredReason": "NO_CURRENT_HISTORY_AS_OF_K",
+          "actual": {
+            "outcome": "INDETERMINATE",
+            "reason": "NO_CURRENT_HISTORY_AS_OF_K"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "INDETERMINATE",
+          "requiredReason": "NO_CURRENT_HISTORY_AS_OF_K",
+          "actual": {
+            "outcome": "INDETERMINATE",
+            "reason": "NO_CURRENT_HISTORY_AS_OF_K"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M06-control",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M06-variant",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "INVALID",
+          "requiredReason": "TERMINAL_PROTECTION_EXPIRED",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "TERMINAL_PROTECTION_EXPIRED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M07-control",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M07-variant",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "INVALID",
+          "requiredReason": "PROOF_UPPER_NOT_BEFORE_GRANT_EXPIRY",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "PROOF_UPPER_NOT_BEFORE_GRANT_EXPIRY"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "INVALID",
+          "requiredReason": "PROOF_UPPER_NOT_BEFORE_GRANT_EXPIRY",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "PROOF_UPPER_NOT_BEFORE_GRANT_EXPIRY"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M08-control",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "M08-variant",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "INVALID",
+          "requiredReason": "RECEIPT_ISSUER_NOT_AUTHORIZED_AT_A",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "RECEIPT_ISSUER_NOT_AUTHORIZED_AT_A"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "INVALID",
+          "requiredReason": "RECEIPT_ISSUER_NOT_AUTHORIZED_AT_A",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "RECEIPT_ISSUER_NOT_AUTHORIZED_AT_A"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "F01-control",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": "CURRENT_GRANT_ADMISSIBLE",
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "F01-variant",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "INVALID",
+          "requiredReason": "COMPROMISE_AT_OR_BEFORE_P",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "COMPROMISE_AT_OR_BEFORE_P"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "F02-control",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "VALID",
+          "requiredReason": "CURRENT_GRANT_ADMISSIBLE",
+          "actual": {
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_ADMISSIBLE"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "VALID",
+          "requiredReason": "DESIGNATED_ROUTE_PROTECTED",
+          "actual": {
+            "outcome": "VALID",
+            "reason": "DESIGNATED_ROUTE_PROTECTED"
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "id": "F02-variant",
+      "checks": [
+        {
+          "axis": "historicalAuthorization",
+          "expected": "VALID",
+          "requiredReason": null,
+          "actual": {
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "currentAdmissibility",
+          "expected": "INVALID",
+          "requiredReason": "OLD_ROOT_APPROVAL_ABSENT",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "OLD_ROOT_APPROVAL_ABSENT"
+          },
+          "status": "MATCH"
+        },
+        {
+          "axis": "preservation",
+          "expected": "INVALID",
+          "requiredReason": "OLD_ROOT_APPROVAL_ABSENT",
+          "actual": {
+            "outcome": "INVALID",
+            "reason": "OLD_ROOT_APPROVAL_ABSENT"
+          },
+          "status": "MATCH"
+        }
+      ]
+    }
+  ],
+  "mutations": {
+    "killed": 8,
+    "total": 8,
+    "details": [
+      {
+        "mutant": "M03-strict-revocation-boundary",
+        "id": "M03-variant",
+        "axis": "currentAdmissibility",
+        "expected": "INVALID",
+        "altered": {
+          "outcome": "VALID",
+          "reason": "CURRENT_GRANT_ADMISSIBLE"
+        },
+        "killed": true
+      },
+      {
+        "mutant": "M04-ignore-status-publication",
+        "id": "M04-variant",
+        "axis": "currentAdmissibility",
+        "expected": "INDETERMINATE",
+        "altered": {
+          "outcome": "VALID",
+          "reason": "CURRENT_GRANT_ADMISSIBLE"
+        },
+        "killed": true
+      },
+      {
+        "mutant": "M05-ignore-history-issue",
+        "id": "M05-variant",
+        "axis": "currentAdmissibility",
+        "expected": "INDETERMINATE",
+        "altered": {
+          "outcome": "VALID",
+          "reason": "CURRENT_GRANT_ADMISSIBLE"
+        },
+        "killed": true
+      },
+      {
+        "mutant": "M06-ignore-terminal-expiry",
+        "id": "M06-variant",
+        "axis": "preservation",
+        "expected": "INVALID",
+        "altered": {
+          "outcome": "VALID",
+          "reason": "DESIGNATED_ROUTE_PROTECTED"
+        },
+        "killed": true
+      },
+      {
+        "mutant": "M07-ignore-accuracy",
+        "id": "M07-variant",
+        "axis": "historicalAuthorization",
+        "expected": "INVALID",
+        "altered": {
+          "outcome": "VALID",
+          "reason": "AUTHORIZATION_REPLAYED"
+        },
+        "killed": true
+      },
+      {
+        "mutant": "M08-ignore-authority-expiry",
+        "id": "M08-variant",
+        "axis": "historicalAuthorization",
+        "expected": "INVALID",
+        "altered": {
+          "outcome": "VALID",
+          "reason": "AUTHORIZATION_REPLAYED"
+        },
+        "killed": true
+      },
+      {
+        "mutant": "F01-apply-future-adverse",
+        "id": "F01-control",
+        "axis": "currentAdmissibility",
+        "expected": "VALID",
+        "altered": {
+          "outcome": "INVALID",
+          "reason": "COMPROMISE_AT_OR_BEFORE_P"
+        },
+        "killed": true
+      },
+      {
+        "mutant": "F02-apply-future-transfer",
+        "id": "F02-control",
+        "axis": "currentAdmissibility",
+        "expected": "VALID",
+        "altered": {
+          "outcome": "INVALID",
+          "reason": "OLD_ROOT_APPROVAL_ABSENT"
+        },
+        "killed": true
+      }
+    ]
+  },
+  "unexpectedCases": []
+}
