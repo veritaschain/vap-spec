@@ -1,0 +1,20 @@
+{
+  "contract": "LTEP-ROUND-2027-01-GAP-v0",
+  "domain": "urn:ltep:round:2027-01:gap",
+  "keys": {
+    "policy": "MCowBQYDK2VwAyEAFXPiSqYORS9J1KvXftSpQ4/GYIBCfM7LWYgS4b0udTM=",
+    "receipt-1": "MCowBQYDK2VwAyEAWKBzeU4M3tUZrOsDCu4kwjLyzR99QHIg1w006+2SCTE=",
+    "status": "MCowBQYDK2VwAyEACGvTY0AVffCueai4bIPGZkyoBD4SRnYCQRGS6qZ1i+k=",
+    "archive": "MCowBQYDK2VwAyEAka2w1MHVmd8SF8zO54wLm0G7PEW0FnTQyHcqrkAQxqY=",
+    "history": "MCowBQYDK2VwAyEASEGZe25ZpeN029XN/oUD8++hoQM7MYxb0Bf565FlK2E=",
+    "root-1": "MCowBQYDK2VwAyEAZQDL230CCp3EQbzjxPY5Y1rJ/uSCGdALSeok0xZADXU=",
+    "root-2": "MCowBQYDK2VwAyEAPFFZxZCIzrgHQKO0hJsCh3f9xyNuF1u1WVKXHmhSEVY=",
+    "root-3": "MCowBQYDK2VwAyEAcYgrb3Hq4oiU6LMMwnaqu0FxPTgx4pCvA9bdH5KW2ig="
+  },
+  "initialRoot": "root-1",
+  "receiptKey": "receipt-1",
+  "grant": "grant-1",
+  "route": "route-1",
+  "completeTransferSignerInventory": true,
+  "assumptions": "Caller pins this separate synthetic context and selects K; no external time, real key status, independent custody or real authority asserted."
+}
