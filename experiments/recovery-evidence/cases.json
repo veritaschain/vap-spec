@@ -1,0 +1,45 @@
+{
+  "payments": {
+    "request": {"payment": "pay-42", "booking": "B7", "payee": "V1", "currency": "USD", "cents": 12500},
+    "client_result": "timeout",
+    "cases": {
+      "P1": {"complete": false, "posted": [], "confirmation": null},
+      "P2": {"complete": false, "posted": [], "confirmation": ["B7", "pay-42"]},
+      "P3": {"complete": false, "posted": [["T1", "pay-42", "V1", "USD", 12500]], "confirmation": null},
+      "P4": {"complete": true, "posted": [["T1", "pay-42", "V1", "USD", 12500], ["T1", "pay-42", "V1", "USD", 12500]], "confirmation": null},
+      "P5": {"complete": true, "posted": [["T1", "pay-42", "V1", "USD", 12500], ["T2", "pay-42", "V1", "USD", 12500]], "confirmation": ["B7", "pay-42"]},
+      "P6": {"complete": true, "posted": [["T1", "pay-42", "V1", "USD", 12500]], "confirmation": ["B8", "pay-42"]},
+      "P7": {"complete": true, "posted": [["T1", "pay-42", "V1", "USD", 12500], ["T1", "pay-42", "V1", "USD", 12501]], "confirmation": ["B7", "pay-42"]},
+      "P8": {"complete": true, "posted": [["T9", "pay-99", "V1", "USD", 12500]], "confirmation": null}
+    }
+  },
+  "orders": {
+    "order": "PO9",
+    "supplier": "V1",
+    "cents": 50000,
+    "currency": "USD",
+    "approved_revision": 3,
+    "cases": {
+      "A1": {"submitted_revision": 3, "decision": "allow", "ledger": "written"},
+      "A2": {"submitted_revision": 4, "decision": "block", "ledger": "absent"},
+      "A3": {"submitted_revision": 3, "decision": "block", "ledger": "absent"},
+      "A4": {"submitted_revision": 4, "decision": "allow", "ledger": "written"},
+      "A5": {"submitted_revision": 4, "decision": "block", "ledger": null},
+      "A6": {"submitted_revision": 4, "decision": "block", "ledger": "written"},
+      "A7": {"submitted_revision": 4, "decision": null, "ledger": "absent"},
+      "A8": {"submitted_revision": null, "decision": "block", "ledger": "absent"}
+    }
+  },
+  "recovery": {
+    "job": "J1",
+    "window": [0, 10],
+    "cases": {
+      "R1": {"completed": ["J1", "build-7"], "coverage": [[0, 5], [5, 10]], "outbound": []},
+      "R2": {"completed": ["J1", "build-7"], "coverage": [[0, 5], [6, 10]], "outbound": []},
+      "R3": {"completed": ["J1", "build-7"], "coverage": [[0, 5], [6, 10]], "outbound": [8]},
+      "R4": {"completed": ["J2", "build-7"], "coverage": [[0, 10]], "outbound": [10]},
+      "R5": {"completed": ["J1", null], "coverage": [], "outbound": []},
+      "R6": {"completed": null, "coverage": [[0, 10]], "outbound": [0]}
+    }
+  }
+}
