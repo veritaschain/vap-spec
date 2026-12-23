@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 09:02 JST (00:02 UTC)** · [日本語](#日本語)
+**23 December 2026, 11:00 JST (02:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -397,7 +397,52 @@ submission or replace it. VSO awaits clarification. The editor reported
 no publication decision or technical assessment.
 
 Across the 35 submissions, two editors replied and VSO sent two follow-ups.
-The question on 23 December brings the total to **37 outgoing emails**.
+Those exchanges account for 37 outgoing emails.
+
+## What did the four new messages cover?
+
+On the morning of 23 December, VSO sent four more emails. Two drew
+automatic acknowledgements. Neither confirmed an editorial decision or
+a technical assessment.
+
+| Material VSO shared | What a reader can check | Response by 10:00 JST |
+| --- | --- | --- |
+| Audit worksheet | Which execution records show how many shares changed hands? Two notifications alone do not establish the number of shares traded. | Automatic acknowledgement |
+| A source for an earlier VCP edition | Does the cited edition match the one the article described? | Automatic acknowledgement |
+| A redacted log | Can a reviewer trace the shared copy to the original and the edits? The copy alone cannot show whether all sensitive values were removed. | No reply |
+| [Model start simulation](#does-the-approval-decision-control-which-model-starts) | Did the model start after a refusal? Match the start observation to the same attempt. A missing observation leaves the outcome open. | No reply |
+
+At 10:00 JST, all four were awaiting a reply from an editor. VSO had sent
+41 emails across 39 threads since 22 December.
+
+## Why do 52 emails appear in 49 threads?
+
+VSO sent ten new submissions and one correction between 10:00 and 11:00 JST.
+The correction distinguished the author of the teaching guide from its
+publisher. It stayed in the original thread, as did the earlier revised
+copy and the question about the proposed article.
+
+| Sent by VSO (JST) | New threads | Follow-ups | Outgoing emails |
+| --- | ---: | ---: | ---: |
+| 22 December | 35 | 1 | 36 |
+| 23 December through 10:00 | 4 | 1 | 5 |
+| 23 December after 10:00 through 11:00 | 10 | 1 | 11 |
+| **Total** | **49** | **3** | **52** |
+
+The ten new submissions posed four kinds of questions.
+
+| Topic | New threads | Question for the reader |
+| --- | ---: | --- |
+| Teaching materials | 4 | Which records show how many shares traded? If a directory entry changed, where did a refund actually go? |
+| Payment records | 2 | Did [two entries](2026-12-21-vap-payment-count.md) reflect one transfer? If the amount stayed the same, which [order revision](../experiments/invoice-review/README.md) did the reviewer approve? |
+| Manuscripts and photos | 2 | Which manuscript version did the permission cover? What can a matching capture record establish about the scene in a photo? |
+| Incident review and evidence delivery | 2 | Did a decision reach the system that could act on it? Do intact records [cover the agreed scope](../experiments/declared-scope-verifier/README.md)? |
+
+One new email drew an automatic acknowledgement and another an out-of-office
+notice. A separate web form acknowledged a classroom exercise about refunds.
+That receipt is outside the email count, as are the three earlier web receipts.
+Editors have replied in two earlier threads. VSO awaits their decisions.
+The new messages add no technical assessments or test results.
 
 ## Can three records cover only two attempts?
 
@@ -857,7 +902,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 9時02分（日本時間）時点**
+**2026年12月23日 11時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1170,7 +1215,49 @@ VSOは、当初のニュース投稿に続く記事を想定しているか、�
 掲載が決まったかどうかは未確認で、技術評価の報告もない。
 
 初回送信35通のうち2通に編集担当者が返信した。VSOからの追加送信は23日の質問を含めて2通で、
-この一連のやり取りでVSOが送ったメールは**計37通**となった。
+ここまでの送信は計37通となった。
+
+### 新たに送った4通で何を紹介したか
+
+12月23日午前、VSOはさらに4通のメールを送った。うち2通に自動受付が届いた。
+いずれも掲載の判断や技術評価には触れていない。
+
+| 紹介した資料 | 読者が確認できること | 10時00分（日本時間）時点の状況 |
+| --- | --- | --- |
+| 監査用のワークシート | 実際に何株の売買が成立したか、どの約定記録で確かめられるか。通知が2件あるだけでは株数は分からない。 | 自動受付 |
+| VCPの旧版の資料 | 記事が扱った版と参照先の版は一致するか。 | 自動受付 |
+| 秘匿化したログ | 共有用コピーから原本と編集履歴をたどれるか。コピーだけでは秘密情報をすべて取り除いたかは分からない。 | 返信なし |
+| [モデル起動の模擬試験](#承認がなければモデルの起動を止められるか) | 拒否後にモデルが起動したか。同じ試行に対応する起動の観測記録を照合する。観測記録がなければ起動の有無は判断できない。 | 返信なし |
+
+10時00分時点で4件とも担当者からの返信を待っていた。12月22日からこの時点までの送信は39スレッドで計41通だった。
+
+### 送信52通に対してスレッドが49件なのはなぜか
+
+10時から11時までに、VSOは新規の提案10通と訂正1通を送った。
+訂正は教材の著者と出版社を区別するためのもので、当初の提案と同じスレッドで送った。
+先の原稿の差し替えと寄稿についての質問も、それぞれ元のスレッドに含めた。
+
+| VSOの送信時期（日本時間） | 新規スレッド | 追加送信 | 送信合計 |
+| --- | ---: | ---: | ---: |
+| 12月22日 | 35 | 1 | 36 |
+| 12月23日10時00分まで | 4 | 1 | 5 |
+| 12月23日10時00分より後、11時00分まで | 10 | 1 | 11 |
+| **合計** | **49** | **3** | **52** |
+
+新規の提案10件を、読者が資料で確認できる問いに沿って4種類に分けた。
+
+| 題材 | 新規スレッド | 読者が確認する問い |
+| --- | ---: | --- |
+| 教材 | 4 | 実際に売買が成立した株数はどの記録で分かるか。返金先の登録内容が後から変わった場合、実際の送金先はどの記録で分かるか。 |
+| 決済記録 | 2 | [2件の記録](2026-12-21-vap-payment-count.md#日本語)が同じ送金を指すか。金額が変わらなくても、承認されたのは[注文書のどの版](../experiments/invoice-review/README.md#日本語)か。 |
+| 原稿と写真 | 2 | 許諾の対象は原稿のどの版か。写真と撮影記録の一致から、写っている状況について何が分かるか。 |
+| 事故の調査と証拠の提出 | 2 | 実行を担うシステムに判断が届いたか。記録の改変が検出されなくても、[合意した提出範囲](../experiments/declared-scope-verifier/RUN-ja.md#結果の読み方)を網羅しているか。 |
+
+新規のメールに対して、自動受付と不在通知が各1通届いた。
+このほかに、返金を題材とする授業案をウェブフォームで紹介し、自動受付が1通届いた。
+先の3通を含め、ウェブ投稿の受付はメールの送信数から除外した。
+編集担当者から返信があったのは先の2件で、掲載の判断を待っている。
+新たな技術評価や試験結果は加わっていない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
