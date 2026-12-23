@@ -1,10 +1,10 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 21:00 JST (12:00 UTC)** · [日本語](#日本語)
+**24 December 2026, 00:03 JST (23 December, 15:03 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **98 institutions** sent **110 replies**. These include acknowledgements, routing advice
+Staff at **98 institutions** sent **111 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
 ## Can a public list show which plan a customer approved?
@@ -96,9 +96,20 @@ The file could still change before startup. In [VSO’s separate simulation][con
 a digest copied from the manifest stayed the same after a file change.
 Measuring the bytes loaded at startup revealed the change.
 
-The invitation counts as one first staff reply. It contained no technical
-assessment. VSO’s response adds one follow-up to the 16 December row.
-This enquiry awaits a further reply.
+In a second reply, the office asked how the exercise would work and
+again suggested a meeting. VSO described three checks by email. The
+exercise uses fictional applications and requires no applicant files.
+
+| Stage | What would the team record or check? |
+| --- | --- |
+| Approval | Record the digest of the tested file, the date and a reference to the test. |
+| Delivery | Compute the digest of the delivered file and record the comparison. If the digests differ, the earlier approval does not cover the delivered file. |
+| Startup | Compute the digest of the file the system actually loads. A match at delivery alone cannot establish what ran. |
+
+VSO asked whether to explain the approval record or the startup check
+in more detail. The office has given no technical assessment. No meeting
+is scheduled. The two staff replies and two VSO follow-ups belong to one
+enquiry in the 16 December row. VSO awaits a further reply.
 
 ## Did the answer arrive in time?
 
@@ -270,11 +281,11 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 155 | 27 | 34 | 88 | 6 |
 | 15 Dec | 71 | 80 | 4 | 6 | 62 | 1 |
-| 16 Dec | 295 | 319 | 25 | 25 | 264 | 9 |
+| 16 Dec | 295 | 320 | 25 | 26 | 264 | 9 |
 | 17 Dec | 543 | 595 | 42 | 45 | 496 | 12 |
-| **Total** | **1026** | **1149** | **98** | **110** | **910** | **28** |
+| **Total** | **1026** | **1150** | **98** | **111** | **910** | **28** |
 
-- **1,149 emails** comprise 1,026 initial messages, 28 resends or changes of address and 95 follow-ups.
+- **1,150 emails** comprise 1,026 initial messages, 28 resends or changes of address and 96 follow-ups.
   VSO also used web forms for two of these enquiries.
 - **938 enquiries** await a reply. Of these, 910 await a first staff reply and 28 a further reply.
   Of the 88 outside the waiting list, 70 had a staff reply, 15 had delivery or mailbox issues
@@ -303,6 +314,10 @@ second reply and later asked whether a reviewer was available. The question
 is which record would show that the deployed version had approval before
 its first use. VSO now awaits a further reply. The two outgoing messages
 concern the same enquiry. No one has confirmed a review or reported a result.
+
+The [file delivery enquiry](#did-the-supplier-deliver-the-file-the-team-tested) also received a second staff reply.
+VSO answered it. Counting both second replies and the seven first replies
+brings the total from 102 to 111. The number of institutions rose from 91 to 98.
 
 By 23 December, VSO had sent [88 other initial emails and twelve follow-ups][separate].
 Staff at eleven institutions sent fourteen replies in that group. The latest reply
@@ -372,7 +387,7 @@ messages fall outside both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
 Since 13:37 JST on 17 December, VSO has sent twelve follow-ups for the 14 December row,
-three for 15 December, nineteen for 16 December and 35 for 17 December.
+three for 15 December, twenty for 16 December and 35 for 17 December.
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
 
@@ -1174,10 +1189,10 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 21時00分（日本時間）時点**
+**2026年12月24日 0時03分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計111通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
 
 ### 公表された一覧から利用者が承認したプランは分かるか
@@ -1253,8 +1268,18 @@ VSOは、試験したファイルと納品されたファイルのハッシュ�
 [VSOの別の模擬試験][controls]では、ファイルを変更した後も、ファイル一覧から転記したハッシュ値は変わらなかった。
 起動時に読み込んだファイルからハッシュ値を計算すると、変更を検出できた。
 
-面談の打診を担当者からの初回返信1通として数えた。技術評価は受けていない。
-12月16日の行にVSOの追加連絡1通を加え、この件を続報待ちに移した。
+同じ機関の担当者は2通目の返信で、演習の手順について詳しい説明を求め、改めて面談を提案した。
+VSOは三つの段階に分けてメールで説明した。架空の申請を使うため、実際の申請者の書類は必要ない。
+
+| 段階 | 何を記録し、何を確認するか |
+| --- | --- |
+| 承認時 | 試験したファイルのハッシュ値、日付、試験記録の参照先を残す。 |
+| 納品時 | 受け取ったファイルのハッシュ値を計算し、照合結果を記録する。値が異なれば、納品されたファイルは先の承認の対象外となる。 |
+| 起動時 | システムが実際に読み込むファイルのハッシュ値を計算する。納品時に一致していても、起動時の一致は別途確認する。 |
+
+VSOは、承認記録と起動時の照合のどちらを詳しく説明すると役立つかを尋ねた。
+先方から技術評価は届いておらず、面談の日程も未定。担当者の返信2通とVSOの追加連絡2通は
+12月16日に始めた同じ照会に含め、引き続き先方の返信を待っている。
 
 ### 回答は判断に間に合ったか
 
@@ -1387,11 +1412,11 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 155 | 27 | 34 | 88 | 6 |
 | 12月15日 | 71 | 80 | 4 | 6 | 62 | 1 |
-| 12月16日 | 295 | 319 | 25 | 25 | 264 | 9 |
+| 12月16日 | 295 | 320 | 25 | 26 | 264 | 9 |
 | 12月17日 | 543 | 595 | 42 | 45 | 496 | 12 |
-| **合計** | **1026** | **1149** | **98** | **110** | **910** | **28** |
+| **合計** | **1026** | **1150** | **98** | **111** | **910** | **28** |
 
-- **送信1,149通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡95通。2件ではウェブフォームも利用した。
+- **送信1,150通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡96通。2件ではウェブフォームも利用した。
 - **回答待ち938件**のうち、910件は担当者からの初回返信を、28件は続報を待っている。
   回答待ちから外した88件のうち、70件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
@@ -1411,6 +1436,10 @@ VSOは5機関にお礼を伝え、もう1機関には[演習で確認できる�
 VSOはお礼を伝え、その後、確認できる人が見つかったかを尋ねた。
 論点は、実際に使ったモデルの版が初回の利用前に承認されていたと、どの記録から確認できるか。
 VSOの送信2通は同じ照会に含め、現在は続報を待っている。確認作業の実施が決まったとの連絡や結果の報告はない。
+
+[納品されたファイルの照合](#試験したファイルと納品されたファイルは同じか)についても担当者から2通目の返信があり、VSOはこれに回答した。
+新たに7機関から初回の返信が、既に回答のあった2機関からそれぞれ2通目の返信が届いた。
+返信数は102通から111通、返信した機関数は91機関から98機関になった。
 
 12月23日時点で、VSOは別に[初回のメール88通と追加連絡12通][separate-ja]を追跡している。
 このグループでは11機関の担当者から計14通の返信があった。直近の回答は所管についての説明で、
@@ -1465,7 +1494,7 @@ VSOは表現について説明とお礼を1通ずつ送った。その後、別�
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
-17日13時37分以降の追加連絡は、14日分が12通、15日分が3通、16日分が19通、17日分が35通。
+17日13時37分以降の追加連絡は、14日分が12通、15日分が3通、16日分が20通、17日分が35通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
 ### 編集部からの依頼で何が分かったか
