@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 13:00 JST (04:00 UTC)** · [日本語](#日本語)
+**23 December 2026, 17:02 JST (08:02 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -268,16 +268,16 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 
 | Opened (JST) | Enquiries | Emails sent | Institutions replying | Staff replies | First pending | Further pending |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 14 Dec | 117 | 154 | 27 | 34 | 88 | 5 |
+| 14 Dec | 117 | 155 | 27 | 34 | 88 | 6 |
 | 15 Dec | 71 | 80 | 4 | 6 | 62 | 1 |
 | 16 Dec | 295 | 319 | 25 | 25 | 264 | 9 |
 | 17 Dec | 543 | 595 | 42 | 45 | 496 | 12 |
-| **Total** | **1026** | **1148** | **98** | **110** | **910** | **27** |
+| **Total** | **1026** | **1149** | **98** | **110** | **910** | **28** |
 
-- **1,148 emails** comprise 1,026 initial messages, 28 resends or changes of address and 94 follow-ups.
+- **1,149 emails** comprise 1,026 initial messages, 28 resends or changes of address and 95 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **937 enquiries** await a reply. Of these, 910 await a first staff reply and 27 a further reply.
-  Of the 89 outside the waiting list, 71 had a staff reply, 15 had delivery or mailbox issues
+- **938 enquiries** await a reply. Of these, 910 await a first staff reply and 28 a further reply.
+  Of the 88 outside the waiting list, 70 had a staff reply, 15 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
   By 10:47 JST on 19 December, seven delay notices concerned five enquiries. Three original attempts
@@ -297,11 +297,12 @@ VSO closed those six enquiries. For the [remaining enquiry](#which-build-generat
 VSO sent a clarification and awaits a further reply. Its earlier automated
 receipt was already in the previous count of 151.
 
-A separate enquiry in the 14 December row received a second staff reply.
-VSO acknowledged it. The row gains one staff reply and one outgoing email.
-The number of institutions stays the same. This enquiry remains open.
-Since VSO has the next step, the count awaiting a further reply falls by one.
-The exchange added no technical assessment.
+On another enquiry opened on 14 December, staff offered to check whether
+a colleague could review a model approval example. VSO acknowledged that
+second reply and later asked whether a reviewer was available. The question
+is which record would show that the deployed version had approval before
+its first use. VSO now awaits a further reply. The two outgoing messages
+concern the same enquiry. No one has confirmed a review or reported a result.
 
 By 22 December, VSO had sent [88 other initial emails and eleven follow-ups][separate].
 Staff at ten institutions sent thirteen replies in that group. The table and totals above exclude that group.
@@ -368,7 +369,7 @@ another subject added no finding and required no further reply. All these
 messages fall outside both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
-Since 13:37 JST on 17 December, VSO has sent eleven follow-ups for the 14 December row,
+Since 13:37 JST on 17 December, VSO has sent twelve follow-ups for the 14 December row,
 three for 15 December, nineteen for 16 December and 35 for 17 December.
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
@@ -508,6 +509,156 @@ Separately, one web form showed a submission in the review queue.
 A second showed no confirmation after submission. Neither adds to the
 email count. No new publication, technical assessment or adoption was
 confirmed. The institutional and pilot figures are unchanged.
+
+## What did the five messages confirm?
+
+Between 13:00 and 14:00 JST on 23 December, VSO received **one staff reply
+and four automated notices** about four submissions.
+
+| Submission | Messages | What VSO learned |
+| --- | ---: | --- |
+| [VCP SDK proposal](#what-did-the-next-16-submissions-add) | 1 | A directory contact said the team planned to review the tool. The reply gave no result. |
+| Trading event viewer | 1 | An automated notice acknowledged the suggestion and marked it for review. |
+| Teaching exercises | 1 | The form returned a copy of the submission. |
+| Incident library | 2 | A copy of the submission and a review notice concerned the same form. |
+
+The SDK reply brought the number of [email proposals](#why-did-86-proposals-produce-87-threads)
+with a staff reply to **three**, including the two earlier editorial replies.
+The four notices concerned three submissions made outside email. VSO sent
+no follow-up and awaits decisions. The totals remain **86 proposals, 87 threads and 90 outgoing emails**. No message confirmed a listing,
+technical assessment or adoption. The institutional and pilot counts are unchanged.
+
+### Can a reviewer tell a changed order from a missing key?
+
+VSO ran the [synthetic order example](https://github.com/veritaschain/vcp-sdk/blob/adc72f0eadd3fb30e462b7d4ed51ec225e178c81/examples/check_order.py)
+locally with the [specified Python SDK](https://github.com/veritaschain/vcp-sdk/tree/59860c5d3180ac8bdc2e8b9df500af7ae2c162f7/python).
+The price is part of the signed event. The verifier receives the trusted key separately.
+
+| Input | Result | What the verifier observed |
+| --- | --- | --- |
+| Original price `151.230`, trusted key supplied | `VALID` | The hash matched and the signature verified. |
+| Price changed to `151.231`, same key | `INVALID` | Both checks detected a mismatch. |
+| Original price `151.230`, no trusted key | `INDETERMINATE` | The hash matched. The verifier lacked a trusted key to check the signature. |
+
+These are VSO’s own results for one event. They leave trade execution
+unresolved. The directory contact reported no test run.
+
+## What does the offline example establish about access?
+
+At 15:00 JST on 23 December, VSO had received one public comment on a
+separate SDK listing proposal. A reviewer asked for primary sources for
+each access condition and for the limits of the development version to
+remain visible.
+
+VSO checked the [SDK guide](https://github.com/veritaschain/vcp-site/blob/cec1e62ea9282be077bd1dfb6298efe772c1798c/vcp/sdk/index.html)
+and the [repository README](https://github.com/veritaschain/vcp-sdk/blob/adc72f0eadd3fb30e462b7d4ed51ec225e178c81/README.md).
+VSO also repeated the [three local order checks](#can-a-reviewer-tell-a-changed-order-from-a-missing-key)
+with the same results. The example ran offline after setup. Neither
+document specified whether a payment card was required. That field
+remains unknown. The run establishes only what this example used.
+
+The next step for a listing is to document each supported claim and
+leave unconfirmed conditions open. The reviewer gave submission guidance
+and reported no test or listing decision.
+
+The notification and the public comment describe **one exchange**.
+At 15:00 JST the [email totals](#why-did-86-proposals-produce-87-threads) stood at 90 messages
+sent in 87 threads about 86 proposals. Three proposals received a staff
+reply by email. The institutional and pilot counts are unchanged.
+
+## Why did 30 proposals take 31 emails?
+
+Between 15:00 and 16:00 JST on 23 December, VSO sent 13 new proposals
+in one round and 17 in another. One mailbox rejected a message. VSO sent
+the same proposal to a second address under a new subject. Both attempts
+count as emails and each opened a thread. The proposal counts once.
+
+| Period (JST) | Proposals | Threads opened | Emails sent |
+| --- | ---: | ---: | ---: |
+| [Through 15:00 on 23 December](#why-did-86-proposals-produce-87-threads) | 86 | 87 | 90 |
+| 15:00 to 16:00 | 30 | 31 | 31 |
+| 16:00 to 16:09 | 5 | 5 | 5 |
+| **22 December to 16:09 on 23 December** | **121** | **123** | **126** |
+
+The 126 emails include four earlier follow-ups and one change of address.
+Two delivery attempts failed across both periods. VSO has no confirmation
+that the second address received the proposal. An automatic absence notice
+on another proposal adds no staff reply. Staff have replied by email on
+**three proposals** by 16:09 JST. VSO awaits replies on all 30 new proposals.
+
+Five more proposals followed by 16:09 JST. One asks how to tell whether an
+agent changed only the field a supervisor approved. A reviewer could compare
+the approval, the arguments the agent sent and the fields the system changed.
+The other four cover image files, queued starts, event counts and software
+builds. All five await replies.
+
+The table groups the 30 proposals sent between 15:00 and 16:00 by their main question.
+
+| Main question | Proposals | What could a reviewer compare? |
+| --- | ---: | --- |
+| Which image did the reviewer see? | 10 | Compare the original file with the copy under review. Record later edits to an AI label separately. |
+| Did a task start after a refusal? | 8 | Check which time windows the observer covered for both direct and queued starts. |
+| Do the records cover the expected events? | 7 | Match identifiers against an independent list. A duplicate can hide an omission in the total. |
+| Which build raised an alert? | 2 | Compare the running build with the approved one, even if both display the same version. |
+| Did approval precede use? | 2 | Compare the earliest evidence of approval with the first deployment record. |
+| What remained open after a cancellation request? | 1 | Match the venue’s response to the order and any partial fills. |
+
+These are questions VSO proposed. No new message confirmed publication,
+technical evaluation or adoption. These submissions fall outside the institutional and pilot counts.
+
+## How did a declined listing affect the count?
+
+A reviewer declined to list a teaching resource. The link alone did
+not fit the programme, and the reviewer could not see how learners
+would use the material. The programme had also paused new digital
+listings. VSO thanked the reviewer and closed the proposal. For future
+materials, VSO took note of the need to specify the intended age group
+and show how to run the exercise.
+
+The exercise asks whether two notifications mean that two transactions
+took place. Learners first list what each notification shows, then name
+the records they would need to count the transactions. The decision
+concerned classroom use and eligibility. It gave no technical assessment
+of VAP or VCP.
+
+The proposal was already in the [16:09 JST count](#why-did-30-proposals-take-31-emails).
+The reply brings the number of proposals with a staff response to **four**.
+VSO’s thank-you added one email to the existing thread. Each of the
+14 new proposals opened a separate thread.
+
+| Activity since 22 December (JST) | Proposals | Threads | Emails sent |
+| --- | ---: | ---: | ---: |
+| Through 16:09 on 23 December | 121 | 123 | 126 |
+| New proposals | 14 | 14 | 14 |
+| Thank-you on an existing proposal | 0 | 0 | 1 |
+| **Total at 17:02** | **135** | **137** | **141** |
+
+| Main question in the 14 new proposals | Proposals | What would the reviewer check? |
+| --- | ---: | --- |
+| Could a queued task start after a refusal? | 3 | Which routes and time windows did the monitor observe? |
+| What happened after a timeout? | 3 | Look up the original request at the destination and check what it accepted or executed. |
+| Which content did the system use? | 3 | Identify the exact input, file or copy the system received. |
+| Did the log cover every request? | 2 | Compare identifiers against an independent list to find omissions and duplicates. |
+| How much did the venue execute? | 2 | Match the released order to its fills and check for repeated reports. |
+| Did approval precede deployment? | 1 | Compare the earliest independent evidence of approval with the deployment record. |
+
+VSO awaits staff replies on the 14 new proposals. Three delivery delays
+concern earlier proposals. Delivery remains unresolved on those three.
+VSO sent no duplicates. Automated notices add no staff replies. The
+institutional and pilot counts are unchanged.
+
+## What if the archive lacks a signed receipt?
+
+A separate technical exchange concerned a timestamp covering every byte
+in a package. Suppose the execution receipt is missing. A reviewer can
+still find a key in the policy, but cannot establish which certificate
+applied to the receipt or when it expired. That expiry could set the
+earliest deadline for the first timestamp.
+
+Under the rule described to VSO, preservation remains **indeterminate**
+if any required signed record is missing. VSO suggested listing the
+required records and documenting this example. VSO did not run the
+other implementation. This exchange falls outside the submission counts.
 
 ## Can three records cover only two attempts?
 
@@ -967,7 +1118,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 13時00分（日本時間）時点**
+**2026年12月23日 17時02分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1178,15 +1329,15 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 
 | 照会開始日（日本時間） | 照会件数 | 送信通数 | 返信した機関数 | 担当者の返信通数 | 初回返信待ち | 続報待ち |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 12月14日 | 117 | 154 | 27 | 34 | 88 | 5 |
+| 12月14日 | 117 | 155 | 27 | 34 | 88 | 6 |
 | 12月15日 | 71 | 80 | 4 | 6 | 62 | 1 |
 | 12月16日 | 295 | 319 | 25 | 25 | 264 | 9 |
 | 12月17日 | 543 | 595 | 42 | 45 | 496 | 12 |
-| **合計** | **1026** | **1148** | **98** | **110** | **910** | **27** |
+| **合計** | **1026** | **1149** | **98** | **110** | **910** | **28** |
 
-- **送信1,148通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡94通。2件ではウェブフォームも利用した。
-- **回答待ち937件**のうち、910件は担当者からの初回返信を、27件は続報を待っている。
-  回答待ちから外した89件のうち、71件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
+- **送信1,149通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡95通。2件ではウェブフォームも利用した。
+- **回答待ち938件**のうち、910件は担当者からの初回返信を、28件は続報を待っている。
+  回答待ちから外した88件のうち、70件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
   不達となった1件の再送分に遅延通知が2通届き、累計は**同じ5件に対して9通**となった。
@@ -1200,9 +1351,10 @@ VSOは5機関にお礼を伝え、もう1機関には[演習で確認できる�
 [残る1件](#警告を出したのはどの版か)には補足説明を送り、続報を待っている。
 この照会の自動受付は前回の通知151件に含まれていた。
 
-12月14日に始めた別の照会では、担当者から2通目の返信があり、VSOはお礼を伝えた。
-14日の行に担当者の返信とVSOの送信を各1通加え、返信した機関数は据え置いた。
-照会は継続中だが、次はVSOが対応するため、続報待ちから1件を外した。新たな技術評価の報告はない。
+12月14日に始めた別の照会では、モデルの承認例を確認できる人がいるか同僚に尋ねると、担当者から2通目の返信があった。
+VSOはお礼を伝え、その後、確認できる人が見つかったかを尋ねた。
+論点は、実際に使ったモデルの版が初回の利用前に承認されていたと、どの記録から確認できるか。
+VSOの送信2通は同じ照会に含め、現在は続報を待っている。確認作業の実施が決まったとの連絡や結果の報告はない。
 
 12月22日時点で、VSOは別に[初回のメール88通と追加連絡11通][separate-ja]を追跡している。
 このグループでは10機関の担当者から計13通の返信があった。上の表と集計には含めていない。
@@ -1256,7 +1408,7 @@ VSOは表現について説明とお礼を1通ずつ送った。その後、別�
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
-17日13時37分以降の追加連絡は、14日分が11通、15日分が3通、16日分が19通、17日分が35通。
+17日13時37分以降の追加連絡は、14日分が12通、15日分が3通、16日分が19通、17日分が35通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
 ### 編集部からの依頼で何が分かったか
@@ -1377,6 +1529,129 @@ VSOの[模擬試験](../experiments/ltep/ca01/first-party-results.md#execution-e
 
 別途、ウェブフォームでの申請1件は画面で審査待ちを確認した。もう1件は送信操作後に受付を確認できなかった。
 どちらもメールの通数には含めていない。新たな掲載、技術評価、採用は確認できず、機関への照会と試行提案の集計にも変更はない。
+
+### 届いた5通から何が分かったか
+
+12月23日13時から14時までに、4件の提案について**担当者からの返信1通と自動通知4通**が届いた。
+
+| 提案した資料 | 通数 | 確認できたこと |
+| --- | ---: | --- |
+| [VCP SDKの掲載提案](#その後の16通で何を紹介したか) | 1 | 掲載窓口の担当者から、ツールを審査する予定との連絡があった。結果の報告はなかった。 |
+| 取引記録の閲覧ツール | 1 | 審査対象として受け付けたという自動通知が届いた。 |
+| 教材の演習 | 1 | フォームに入力した内容の控えが届いた。 |
+| 事例集 | 2 | 申請控えと審査中の通知は、同じフォームでの申請1件に対応していた。 |
+
+[メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)のうち、担当者が返信したのは**3件**。先に編集部から返信があった2件に今回のSDKの提案が加わった。
+自動通知4通はメール以外での申請3件に関するものだった。VSOからの追加送信はなく、各窓口の判断を待っている。
+メールの累計は**提案86件、87スレッド、送信90通**のまま。掲載決定、技術評価、採用のいずれも確認できず、機関への照会と試行提案の集計にも変更はない。
+
+#### 注文の変更と検証用の鍵の不足はどう見分けるか
+
+VSOは[模擬注文の例](https://github.com/veritaschain/vcp-sdk/blob/adc72f0eadd3fb30e462b7d4ed51ec225e178c81/examples/check_order.py)を[指定版のPython SDK](https://github.com/veritaschain/vcp-sdk/tree/59860c5d3180ac8bdc2e8b9df500af7ae2c162f7/python)で実行した。
+価格は署名の対象に含まれる。検証に使う信頼済みの鍵は別に渡す。
+
+| 入力 | 結果 | 検証で分かったこと |
+| --- | --- | --- |
+| 元の価格 `151.230`、信頼済みの鍵あり | `VALID` | イベントのハッシュが一致し、署名検証にも成功した。 |
+| 価格を `151.231` に変更、同じ鍵を使用 | `INVALID` | ハッシュと署名の両方で不一致を検出した。 |
+| 元の価格 `151.230`、信頼済みの鍵なし | `INDETERMINATE` | ハッシュは一致した。署名を検証するための信頼済みの鍵がなかった。 |
+
+これはVSOが1件のイベントを使って実施した試験で、取引が執行されたかどうかは判断できない。先方から試験実施の報告はない。
+
+### オフラインの実行から利用条件はどこまで分かるか
+
+12月23日15時までに、メールとは別に行ったSDKの掲載提案に公開コメントが1件あった。
+担当者から、利用条件ごとに一次資料を示し、開発版の制約を明記するよう案内があった。
+
+VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1e62ea9282be077bd1dfb6298efe772c1798c/vcp/sdk/index.html)と[リポジトリのREADME](https://github.com/veritaschain/vcp-sdk/blob/adc72f0eadd3fb30e462b7d4ed51ec225e178c81/README.md)を確認した。
+[模擬注文の3通りの検証](#注文の変更と検証用の鍵の不足はどう見分けるか)も繰り返し、同じ結果を得た。
+準備後はオフラインで実行できた。決済カードの登録が必要かどうかは、どちらの文書にも明記されていないため不明とした。
+この実行で確認できるのは、今回の例で何を使ったかまでである。
+
+掲載手続きの次の段階では、根拠がある記述に出典を添え、確認できない条件は未確定のままにする。
+担当者からの案内は提出方法に関するもので、試験結果や掲載決定の報告はなかった。
+
+公開コメントと通知メールは**同じやり取り1件**として扱った。
+15時時点の[メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)は86件、87スレッド、送信90通で、うち3件に担当者からメールで返信があった。
+機関への照会と試行提案の集計に変更はない。
+
+### 提案30件に対して送信が31通になった理由
+
+12月23日15時から16時までに、VSOは2回に分けて新規提案を13件、17件送った。
+このうち1件は最初の宛先で受信を拒否されたため、同じ提案を別の窓口に件名を変えて送った。
+送信は2通、スレッドは2件、提案は1件と数えた。
+
+| 期間（日本時間） | 提案数 | 新規スレッド数 | 送信数 |
+| --- | ---: | ---: | ---: |
+| [12月23日15時まで](#提案86件に対してスレッドが87件あるのはなぜか) | 86 | 87 | 90 |
+| 15時から16時まで | 30 | 31 | 31 |
+| 16時から16時9分まで | 5 | 5 | 5 |
+| **12月22日から23日16時9分まで** | **121** | **123** | **126** |
+
+送信126通には、前の集計までの追加連絡4通と今回の宛先変更による再送1通を含む。
+不達は累計2通で、今回の別窓口への到達は未確認。別の提案に届いた不在の自動通知は担当者の返信に含めていない。
+担当者からメールで返信があった提案は累計**3件**。新規30件はすべて回答待ち。
+
+その後、16時9分までに5件を追加で提案した。1件では、AIエージェントが上司の承認した項目だけを変更したかを取り上げた。
+承認記録、エージェントが送った引数、実際に変更された項目を照合する例を示した。
+ほかの4件は画像ファイル、待ち行列からの起動、事象の件数、ソフトウェアのビルドを扱った。5件とも回答待ち。
+
+次の表では、15時から16時までに送った30件を主な問いに沿って1件ずつ数えた。
+
+| 主な問い | 提案数 | 確認する記録 |
+| --- | ---: | --- |
+| 担当者が見たのはどの画像か | 10 | 原本と確認に使った画像を照合し、AIが付けたタグの訂正履歴は別に残す。 |
+| 拒否後に処理が起動したか | 8 | 直接起動と待ち行列経由の起動の両方について、どの時間帯を監視したかを確かめる。 |
+| 想定した事象が記録にそろっているか | 7 | 独立した一覧と識別子を照合する。合計が一致しても重複が欠落を覆い隠すことがある。 |
+| どのビルドが警告を出したか | 2 | 表示上のバージョンが同じでも、稼働中のビルドと承認済みのビルドを照合する。 |
+| 利用開始より前に承認されたか | 2 | 承認を確認できる最初の記録と、初回の導入記録を比べる。 |
+| 取消依頼後に注文がどれだけ残ったか | 1 | 注文に対する取引所の応答と部分約定の記録を照合する。 |
+
+以上はVSOが提案した問いで、掲載決定、技術評価、採用を新たに確認できたものはない。
+これらの提案は機関への照会と試行提案の集計に含めていない。
+
+### 教材の掲載見送りで集計はどう変わったか
+
+教材の掲載提案1件について、担当者から見送りの回答があった。公開教材へのリンクだけでは募集の趣旨に合わず、
+学習者がどのように活用するかも分かりにくいとの説明だった。デジタル教材の新規掲載も休止していた。
+VSOはお礼を伝えてこの提案を終了した。今後の教材では対象学年と授業の進め方を具体的に示す際の参考にする。
+
+演習の問いは、通知が2通あれば取引も2回あったと言えるかどうか。まず通知から読み取れることを整理し、
+次に取引の回数を確かめるための記録を挙げる。今回の判断は授業での活用方法と掲載条件に関するもので、
+VAPやVCPの技術評価は含まれていない。
+
+この提案は[16時9分時点の集計](#提案30件に対して送信が31通になった理由)に含まれていた。
+担当者から返信のあった提案は累計**4件**となり、VSOのお礼は元のスレッドへの送信1通として数えた。
+別に新規提案14件をそれぞれ新しいスレッドで送った。
+
+| 12月22日以降の内訳（日本時間） | 提案数 | スレッド数 | 送信数 |
+| --- | ---: | ---: | ---: |
+| 12月23日16時9分まで | 121 | 123 | 126 |
+| 新規提案 | 14 | 14 | 14 |
+| 既存の提案へのお礼 | 0 | 0 | 1 |
+| **17時2分時点の累計** | **135** | **137** | **141** |
+
+| 新規14件の主な問い | 提案数 | 確認する内容 |
+| --- | ---: | --- |
+| 拒否後に待ち行列から起動した可能性があるか | 3 | どの経路をどの時間帯に監視できていたかを調べる。 |
+| タイムアウト後に何が起きたか | 3 | 受け手側で元の依頼を照会し、受け付けた内容や実行結果を調べる。 |
+| システムが実際に使った内容は何か | 3 | 実際に受け取った入力、ファイル、複製の版を特定する。 |
+| ログにすべての依頼が残っているか | 2 | 独立した一覧と識別子を照合し、欠落と重複を調べる。 |
+| 取引所でどれだけ約定したか | 2 | 発注記録と約定記録を照合し、同じ約定の重複通知を調べる。 |
+| 導入前に承認されていたか | 1 | 承認を示す最初の独立した証拠と導入記録を照合する。 |
+
+新規14件は担当者からの回答待ち。配信遅延の通知3通は以前の提案3件に関するもので、いずれも配信結果は未確定。
+VSOは再送していない。自動通知は担当者の返信に含めず、機関への照会と試行提案の集計にも変更はない。
+
+### 保存資料から署名付きの受領記録が欠けていたらどうなるか
+
+別の技術的なやり取りでは、手元にある全データをタイムスタンプがカバーしている場合を取り上げた。
+実行時の受領記録が欠けていると、ポリシーに鍵が載っていても、その記録に使った証明書と有効期限を特定できない。
+この有効期限が、最初のタイムスタンプを取得すべき最も早い期限を決める場合がある。
+
+先方が説明した判定規則では、必須の署名付き記録が一つでも欠けると、保存状態は**判定不能**になる。
+VSOは必要な記録の一覧とこの例を文書に明記するよう提案した。先方の実装はVSOでは実行していない。
+このやり取りは掲載提案の集計に含めていない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
