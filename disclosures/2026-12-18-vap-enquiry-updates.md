@@ -97,7 +97,7 @@ since 08:50 JST on 18 December. VSO replied once to each and closed both
 exchanges. One office declined technical review
 of a software version question. VSO clarified the scope of that question.
 In the other exchange, VSO sent a thank-you. A third office acknowledged
-receipt and assigned a reference. That enquiry still awaits a staff reply.
+receipt. At that point, VSO was still waiting for a staff reply.
 
 Neither of the two exchanges added a technical validation result.
 
@@ -116,6 +116,12 @@ assessing the proposed test. VSO matched that response to the same enquiry
 as an earlier automatic acknowledgement and counted one staff reply.
 VSO sent no follow-up on that enquiry.
 
+**23 December update.** The office that had sent only a receipt notice by
+19 December sent its first staff reply. It explained that technical
+review of VAP fell outside its remit and suggested other places to ask.
+VSO thanked the office and closed the exchange. The earlier notice and
+the reply concern one enquiry. Only the reply counts as a staff response.
+
 The figures below are cumulative. Each institution counts once in the fourth
 column, even when its staff send several replies. These figures stay outside
 the main enquiry totals.
@@ -125,6 +131,20 @@ the main enquiry totals.
 | 19 December | 88 | 9 | 7 | 10 |
 | 21 December | 88 | 10 | 8 | 11 |
 | 22 December | 88 | 11 | 10 | 13 |
+| 23 December | 88 | 12 | 11 | 14 |
+
+### Does a missing receipt mean the installation failed?
+
+In VSO’s proposed exercise, a rollout list names three simulated devices,
+A, B and C. A sends two installation receipts and C sends one. Counting
+receipts gives three. [Matching the identifiers](2026-12-16-vap-enquiries.md#can-three-records-cover-only-two-attempts)
+shows that none covers B.
+
+B’s installation is **unconfirmed**. The update might have succeeded
+even if the receipt never arrived. To establish a failed attempt, look for
+a failure recorded by the installer for B, the same release and the same
+attempt. A later retry could have a different outcome. The office did
+not assess this example or report a test result.
 
 ## Was the check run?
 
@@ -236,7 +256,7 @@ VSOの[時刻の例][timing]では、正しい回答でも判断の後に届け�
 上の表に含めていない初回送信88通について、12月18日8時50分から19日の集計までに2機関の担当者から初めて返信があった。
 VSOは各機関に1通ずつ返信し、両方のやり取りを終えた。1機関からはソフトウェアのバージョンに関する技術的な確認は
 対応範囲外との回答があり、VSOは質問の趣旨を補足した。もう1機関にはお礼を伝えた。
-このほか、別の1機関からは受付番号の発行を知らせる事務連絡があり、担当者の回答を待っている。
+このほか、別の1機関から受付の事務連絡があった。12月19日時点では担当者の回答を待っていた。
 
 この2件で新たな技術検証の結果は得られていない。
 
@@ -256,6 +276,12 @@ VSOは各機関に1通ずつ返信し、両方のやり取りを終えた。1機
 VSOは先に届いた自動受領通知と同じ照会への回答だと確認し、担当者の返信を1通だけ数えた。
 この照会についてVSOから追加の連絡はしていない。
 
+**12月23日追記**
+
+12月19日時点で受付の連絡だけが届いていた機関から、担当者の初回返信があった。
+VAPの技術評価は所管外との説明があり、ほかの相談先を紹介された。VSOはお礼を伝え、この照会を終えた。
+先の受付通知と今回の回答は同じ照会に対応し、担当者の返信は今回の1通だけを数えた。
+
 次の表は各時点の累計を示す。同じ機関の担当者から複数の返信があっても、返信した機関数には1機関として数える。
 いずれも主集計には含めていない。
 
@@ -264,6 +290,17 @@ VSOは先に届いた自動受領通知と同じ照会への回答だと確認�
 | 12月19日 | 88 | 9 | 7 | 10 |
 | 12月21日 | 88 | 10 | 8 | 11 |
 | 12月22日 | 88 | 11 | 10 | 13 |
+| 12月23日 | 88 | 12 | 11 | 14 |
+
+#### 受領記録がなければインストールは失敗か
+
+VSOが提案した演習では、更新対象の一覧に模擬端末A、B、Cの3台がある。
+インストールの受領記録がAから2通、Cから1通届く。合計は3通でも、
+[識別子を照合する](2026-12-16-vap-enquiries.md#記録が3件でも試行が2件しか残っていないことはあるか)と、Bの記録がないと分かる。
+
+Bへのインストールの成否は**未確認**となる。更新に成功しても受領記録が届かない場合がある。
+失敗を確かめるには、インストーラーが残した失敗記録を探し、端末、更新する版、試行の識別子を照合する。
+その後の再試行では結果が変わり得る。先方からこの例への評価や試験結果の報告はなかった。
 
 ### 確認を実施したか
 
