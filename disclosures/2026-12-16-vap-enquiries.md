@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 17:02 JST (08:02 UTC)** · [日本語](#日本語)
+**23 December 2026, 19:02 JST (10:02 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -467,8 +467,10 @@ answer. The number of threads with an editor’s reply remains **two**.
 VSO awaits decisions on the new submissions.
 
 Two other notices concerned a single directory form. VSO completed the
-domain check. The notices add no email submission and confirm no listing,
-technical assessment or adoption. The institutional and pilot counts are unchanged.
+domain check. The notices added no email submission. At noon, neither
+notice confirmed publication, technical assessment or adoption.
+[VSO later found the public page](#which-submission-led-to-a-public-listing).
+The institutional and pilot counts are unchanged.
 
 ## Why did 86 proposals produce 87 threads?
 
@@ -646,6 +648,35 @@ VSO awaits staff replies on the 14 new proposals. Three delivery delays
 concern earlier proposals. Delivery remains unresolved on those three.
 VSO sent no duplicates. Automated notices add no staff replies. The
 institutional and pilot counts are unchanged.
+
+## Which submission led to a public listing?
+
+A [directory submission made through a form](#what-did-the-next-16-submissions-add)
+led to a public product page. VSO opened the page, found it in the
+directory’s search results and followed the link from the company
+profile to the same page. The two earlier notices and the publication
+notice all concern **one listing**. It falls outside the email count.
+The listing shows that readers can find the tool. It provides no
+independent test result or evidence of adoption.
+
+A separate staff reply directed VSO to a form for suggesting reading
+material. The proposed exercise asks what a reviewer could conclude
+from an incomplete export, a gap in monitoring or conflicting copies
+of a record. VSO thanked the sender and found the submission page.
+The form is the next step if VSO pursues the suggestion. No selection
+or technical review was reported.
+
+This was the **fifth email proposal** to receive a staff reply.
+VSO’s reply stayed in the same thread. A subsequent automatic absence
+notice added no staff reply.
+
+| Email activity since 22 December (JST) | Proposals | Threads | Emails sent | Proposals with a staff reply |
+| --- | ---: | ---: | ---: | ---: |
+| [Through 17:02 on 23 December](#how-did-a-declined-listing-affect-the-count) | 135 | 137 | 141 | 4 |
+| Submission guidance and VSO’s reply | 0 | 0 | 1 | 1 |
+| **Total at 19:02** | **135** | **137** | **142** | **5** |
+
+The institutional and pilot counts are unchanged.
 
 ## What if the archive lacks a signed receipt?
 
@@ -1118,7 +1149,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 17時02分（日本時間）時点**
+**2026年12月23日 19時02分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1494,7 +1525,8 @@ VSOは、当初のニュース投稿に続く記事を想定しているか、�
 編集担当者から返信のあったスレッドは引き続き**2件**。今回の提案は掲載の判断を待っている。
 
 別に届いた通知2通は、掲載フォームでの申請1件に関するものだった。VSOはドメインの確認を済ませた。
-この2通はメールでの提案数に加えていない。掲載、技術評価、採用のいずれも確認できない。
+この2通はメールでの提案数に加えていない。正午時点では掲載、技術評価、採用のいずれも確認できなかった。
+その後、[VSOは公開ページを確認した](#公開掲載を確認できたのはどの申請か)。
 機関への照会と試行提案の集計に変更はない。
 
 ### 提案86件に対してスレッドが87件あるのはなぜか
@@ -1642,6 +1674,29 @@ VAPやVCPの技術評価は含まれていない。
 
 新規14件は担当者からの回答待ち。配信遅延の通知3通は以前の提案3件に関するもので、いずれも配信結果は未確定。
 VSOは再送していない。自動通知は担当者の返信に含めず、機関への照会と試行提案の集計にも変更はない。
+
+### 公開掲載を確認できたのはどの申請か
+
+[フォームから申請したツール](#その後の16通で何を紹介したか)の製品ページが公開された。
+VSOはページを開き、サイト内検索で見つかることと、会社紹介ページからも同じ製品ページに移れることを確認した。
+先の通知2通と今回の公開通知は、いずれも**同じ掲載1件**に関するもの。メールでの提案数には含めていない。
+確認できたのは読者がツールの情報にたどり着けることまでで、第三者による試験結果や採用の報告はない。
+
+別の教材提案には、推薦用のフォームを使うよう担当者から案内があった。
+教材では、出力した記録の欠落、監視の空白、記録の写し同士の矛盾から、それぞれどこまで判断できるかを考える。
+VSOは案内にお礼を伝え、提出ページを確認した。提案を続ける場合の次の手順はフォームからの提出で、
+教材の選定や技術審査の報告はない。
+
+メールでの提案のうち、担当者から返信があったのはこれで**5件目**。VSOは元のスレッドで返信した。
+その後の不在通知は担当者の返信に含めていない。
+
+| 12月22日以降のメールの内訳（日本時間） | 提案数 | スレッド数 | 送信数 | 担当者から返信のあった提案数 |
+| --- | ---: | ---: | ---: | ---: |
+| [12月23日17時2分まで](#教材の掲載見送りで集計はどう変わったか) | 135 | 137 | 141 | 4 |
+| 提出方法の案内とVSOからのお礼 | 0 | 0 | 1 | 1 |
+| **19時2分時点の累計** | **135** | **137** | **142** | **5** |
+
+機関への照会と試行提案の集計に変更はない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
