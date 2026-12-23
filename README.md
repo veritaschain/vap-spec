@@ -327,7 +327,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,148 emails sent and 110 staff replies from 98 of 1,026 institutions as of 13:00 JST on 23 December.
+  records 1,148 emails sent and 110 staff replies from 98 of 1,026 institutions as of 14:00 JST on 23 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
   [Can three records cover only two attempts?](./disclosures/2026-12-16-vap-enquiries.md#can-three-records-cover-only-two-attempts)
   See how one duplicate hides a gap in the total and what a reviewer needs to check the outcome
@@ -385,9 +385,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The figures above exclude this group ([別集計](./disclosures/2026-12-18-vap-enquiry-updates.md#別集計)).
 - [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#why-did-86-proposals-produce-87-threads) on 22–23 December
   covered 86 proposals in 87 threads. VSO sent 90 emails, including four follow-ups.
-  [Two editors replied](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-editor-request).
-  The invited article opened a new thread for an existing proposal
-  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提案86件に対してスレッドが87件あるのはなぜか)).
+  [Three proposals received a staff reply](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-five-messages-confirm).
+  VSO also checked [how a changed order differs from a missing key](./disclosures/2026-12-16-vap-enquiries.md#can-a-reviewer-tell-a-changed-order-from-a-missing-key)
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#届いた5通から何が分かったか)).
 - [Which receipt checks have the inputs they need?](./disclosures/2026-12-19-vap-receipt-inputs.md)
   compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
   explains how a missing earlier root and a mismatch lead to different findings
@@ -486,7 +486,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 13:00 JST on 23 December, staff at 98 of 1,026 institutions had sent 110 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 14:00 JST on 23 December, staff at 98 of 1,026 institutions had sent 110 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 

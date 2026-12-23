@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 13:00 JST (04:00 UTC)** · [日本語](#日本語)
+**23 December 2026, 14:00 JST (05:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -509,6 +509,39 @@ A second showed no confirmation after submission. Neither adds to the
 email count. No new publication, technical assessment or adoption was
 confirmed. The institutional and pilot figures are unchanged.
 
+## What did the five messages confirm?
+
+Between 13:00 and 14:00 JST on 23 December, VSO received **one staff reply
+and four automated notices** about four submissions.
+
+| Submission | Messages | What VSO learned |
+| --- | ---: | --- |
+| [VCP SDK proposal](#what-did-the-next-16-submissions-add) | 1 | A directory contact said the team planned to review the tool. The reply gave no result. |
+| Trading event viewer | 1 | An automated notice acknowledged the suggestion and marked it for review. |
+| Teaching exercises | 1 | The form returned a copy of the submission. |
+| Incident library | 2 | A copy of the submission and a review notice concerned the same form. |
+
+The SDK reply brought the number of [email proposals](#why-did-86-proposals-produce-87-threads)
+with a staff reply to **three**, including the two earlier editorial replies.
+The four notices concerned three submissions made outside email. VSO sent
+no follow-up and awaits decisions. The totals remain **86 proposals, 87 threads and 90 outgoing emails**. No message confirmed a listing,
+technical assessment or adoption. The institutional and pilot counts are unchanged.
+
+### Can a reviewer tell a changed order from a missing key?
+
+VSO ran the [synthetic order example](https://github.com/veritaschain/vcp-sdk/blob/adc72f0eadd3fb30e462b7d4ed51ec225e178c81/examples/check_order.py)
+locally with the [specified Python SDK](https://github.com/veritaschain/vcp-sdk/tree/59860c5d3180ac8bdc2e8b9df500af7ae2c162f7/python).
+The price is part of the signed event. The verifier receives the trusted key separately.
+
+| Input | Result | What the verifier observed |
+| --- | --- | --- |
+| Original price `151.230`, trusted key supplied | `VALID` | The hash matched and the signature verified. |
+| Price changed to `151.231`, same key | `INVALID` | Both checks detected a mismatch. |
+| Original price `151.230`, no trusted key | `INDETERMINATE` | The hash matched. The verifier lacked a trusted key to check the signature. |
+
+These are VSO’s own results for one event. They leave trade execution
+unresolved. The directory contact reported no test run.
+
 ## Can three records cover only two attempts?
 
 In VSO’s [synthetic test][attempts], the dispatcher issued three identifiers, A, B and C.
@@ -967,7 +1000,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 13時00分（日本時間）時点**
+**2026年12月23日 14時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1377,6 +1410,34 @@ VSOの[模擬試験](../experiments/ltep/ca01/first-party-results.md#execution-e
 
 別途、ウェブフォームでの申請1件は画面で審査待ちを確認した。もう1件は送信操作後に受付を確認できなかった。
 どちらもメールの通数には含めていない。新たな掲載、技術評価、採用は確認できず、機関への照会と試行提案の集計にも変更はない。
+
+### 届いた5通から何が分かったか
+
+12月23日13時から14時までに、4件の提案について**担当者からの返信1通と自動通知4通**が届いた。
+
+| 提案した資料 | 通数 | 確認できたこと |
+| --- | ---: | --- |
+| [VCP SDKの掲載提案](#その後の16通で何を紹介したか) | 1 | 掲載窓口の担当者から、ツールを審査する予定との連絡があった。結果の報告はなかった。 |
+| 取引記録の閲覧ツール | 1 | 審査対象として受け付けたという自動通知が届いた。 |
+| 教材の演習 | 1 | フォームに入力した内容の控えが届いた。 |
+| 事例集 | 2 | 申請控えと審査中の通知は、同じフォームでの申請1件に対応していた。 |
+
+[メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)のうち、担当者が返信したのは**3件**。先に編集部から返信があった2件に今回のSDKの提案が加わった。
+自動通知4通はメール以外での申請3件に関するものだった。VSOからの追加送信はなく、各窓口の判断を待っている。
+メールの累計は**提案86件、87スレッド、送信90通**のまま。掲載決定、技術評価、採用のいずれも確認できず、機関への照会と試行提案の集計にも変更はない。
+
+#### 注文の変更と検証用の鍵の不足はどう見分けるか
+
+VSOは[模擬注文の例](https://github.com/veritaschain/vcp-sdk/blob/adc72f0eadd3fb30e462b7d4ed51ec225e178c81/examples/check_order.py)を[指定版のPython SDK](https://github.com/veritaschain/vcp-sdk/tree/59860c5d3180ac8bdc2e8b9df500af7ae2c162f7/python)で実行した。
+価格は署名の対象に含まれる。検証に使う信頼済みの鍵は別に渡す。
+
+| 入力 | 結果 | 検証で分かったこと |
+| --- | --- | --- |
+| 元の価格 `151.230`、信頼済みの鍵あり | `VALID` | イベントのハッシュが一致し、署名検証にも成功した。 |
+| 価格を `151.231` に変更、同じ鍵を使用 | `INVALID` | ハッシュと署名の両方で不一致を検出した。 |
+| 元の価格 `151.230`、信頼済みの鍵なし | `INDETERMINATE` | ハッシュは一致した。署名を検証するための信頼済みの鍵がなかった。 |
+
+これはVSOが1件のイベントを使って実施した試験で、取引が執行されたかどうかは判断できない。先方から試験実施の報告はない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
