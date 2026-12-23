@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 16:09 JST (07:09 UTC)** · [日本語](#日本語)
+**23 December 2026, 17:02 JST (08:02 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -578,13 +578,13 @@ count as emails and each opened a thread. The proposal counts once.
 | [Through 15:00 on 23 December](#why-did-86-proposals-produce-87-threads) | 86 | 87 | 90 |
 | 15:00 to 16:00 | 30 | 31 | 31 |
 | 16:00 to 16:09 | 5 | 5 | 5 |
-| **Total since 22 December** | **121** | **123** | **126** |
+| **22 December to 16:09 on 23 December** | **121** | **123** | **126** |
 
 The 126 emails include four earlier follow-ups and one change of address.
 Two delivery attempts failed across both periods. VSO has no confirmation
 that the second address received the proposal. An automatic absence notice
 on another proposal adds no staff reply. Staff have replied by email on
-**three proposals** to date. VSO awaits replies on all 30 new proposals.
+**three proposals** by 16:09 JST. VSO awaits replies on all 30 new proposals.
 
 Five more proposals followed by 16:09 JST. One asks how to tell whether an
 agent changed only the field a supervisor approved. A reviewer could compare
@@ -605,6 +605,47 @@ The table groups the 30 proposals sent between 15:00 and 16:00 by their main que
 
 These are questions VSO proposed. No new message confirmed publication,
 technical evaluation or adoption. These submissions fall outside the institutional and pilot counts.
+
+## How did a declined listing affect the count?
+
+A reviewer declined to list a teaching resource. The link alone did
+not fit the programme, and the reviewer could not see how learners
+would use the material. The programme had also paused new digital
+listings. VSO thanked the reviewer and closed the proposal. For future
+materials, VSO took note of the need to specify the intended age group
+and show how to run the exercise.
+
+The exercise asks whether two notifications mean that two transactions
+took place. Learners first list what each notification shows, then name
+the records they would need to count the transactions. The decision
+concerned classroom use and eligibility. It gave no technical assessment
+of VAP or VCP.
+
+The proposal was already in the [16:09 JST count](#why-did-30-proposals-take-31-emails).
+The reply brings the number of proposals with a staff response to **four**.
+VSO’s thank-you added one email to the existing thread. Each of the
+14 new proposals opened a separate thread.
+
+| Activity since 22 December (JST) | Proposals | Threads | Emails sent |
+| --- | ---: | ---: | ---: |
+| Through 16:09 on 23 December | 121 | 123 | 126 |
+| New proposals | 14 | 14 | 14 |
+| Thank-you on an existing proposal | 0 | 0 | 1 |
+| **Total at 17:02** | **135** | **137** | **141** |
+
+| Main question in the 14 new proposals | Proposals | What would the reviewer check? |
+| --- | ---: | --- |
+| Could a queued task start after a refusal? | 3 | Which routes and time windows did the monitor observe? |
+| What happened after a timeout? | 3 | Look up the original request at the destination and check what it accepted or executed. |
+| Which content did the system use? | 3 | Identify the exact input, file or copy the system received. |
+| Did the log cover every request? | 2 | Compare identifiers against an independent list to find omissions and duplicates. |
+| How much did the venue execute? | 2 | Match the released order to its fills and check for repeated reports. |
+| Did approval precede deployment? | 1 | Compare the earliest independent evidence of approval with the deployment record. |
+
+VSO awaits staff replies on the 14 new proposals. Three delivery delays
+concern earlier proposals. Delivery remains unresolved on those three.
+VSO sent no duplicates. Automated notices add no staff replies. The
+institutional and pilot counts are unchanged.
 
 ## What if the archive lacks a signed receipt?
 
@@ -1077,7 +1118,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 16時09分（日本時間）時点**
+**2026年12月23日 17時02分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1545,7 +1586,7 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 | [12月23日15時まで](#提案86件に対してスレッドが87件あるのはなぜか) | 86 | 87 | 90 |
 | 15時から16時まで | 30 | 31 | 31 |
 | 16時から16時9分まで | 5 | 5 | 5 |
-| **12月22日からの累計** | **121** | **123** | **126** |
+| **12月22日から23日16時9分まで** | **121** | **123** | **126** |
 
 送信126通には、前の集計までの追加連絡4通と今回の宛先変更による再送1通を含む。
 不達は累計2通で、今回の別窓口への到達は未確認。別の提案に届いた不在の自動通知は担当者の返信に含めていない。
@@ -1568,6 +1609,39 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 
 以上はVSOが提案した問いで、掲載決定、技術評価、採用を新たに確認できたものはない。
 これらの提案は機関への照会と試行提案の集計に含めていない。
+
+### 教材の掲載見送りで集計はどう変わったか
+
+教材の掲載提案1件について、担当者から見送りの回答があった。公開教材へのリンクだけでは募集の趣旨に合わず、
+学習者がどのように活用するかも分かりにくいとの説明だった。デジタル教材の新規掲載も休止していた。
+VSOはお礼を伝えてこの提案を終了した。今後の教材では対象学年と授業の進め方を具体的に示す際の参考にする。
+
+演習の問いは、通知が2通あれば取引も2回あったと言えるかどうか。まず通知から読み取れることを整理し、
+次に取引の回数を確かめるための記録を挙げる。今回の判断は授業での活用方法と掲載条件に関するもので、
+VAPやVCPの技術評価は含まれていない。
+
+この提案は[16時9分時点の集計](#提案30件に対して送信が31通になった理由)に含まれていた。
+担当者から返信のあった提案は累計**4件**となり、VSOのお礼は元のスレッドへの送信1通として数えた。
+別に新規提案14件をそれぞれ新しいスレッドで送った。
+
+| 12月22日以降の内訳（日本時間） | 提案数 | スレッド数 | 送信数 |
+| --- | ---: | ---: | ---: |
+| 12月23日16時9分まで | 121 | 123 | 126 |
+| 新規提案 | 14 | 14 | 14 |
+| 既存の提案へのお礼 | 0 | 0 | 1 |
+| **17時2分時点の累計** | **135** | **137** | **141** |
+
+| 新規14件の主な問い | 提案数 | 確認する内容 |
+| --- | ---: | --- |
+| 拒否後に待ち行列から起動した可能性があるか | 3 | どの経路をどの時間帯に監視できていたかを調べる。 |
+| タイムアウト後に何が起きたか | 3 | 受け手側で元の依頼を照会し、受け付けた内容や実行結果を調べる。 |
+| システムが実際に使った内容は何か | 3 | 実際に受け取った入力、ファイル、複製の版を特定する。 |
+| ログにすべての依頼が残っているか | 2 | 独立した一覧と識別子を照合し、欠落と重複を調べる。 |
+| 取引所でどれだけ約定したか | 2 | 発注記録と約定記録を照合し、同じ約定の重複通知を調べる。 |
+| 導入前に承認されていたか | 1 | 承認を示す最初の独立した証拠と導入記録を照合する。 |
+
+新規14件は担当者からの回答待ち。配信遅延の通知3通は以前の提案3件に関するもので、いずれも配信結果は未確定。
+VSOは再送していない。自動通知は担当者の返信に含めず、機関への照会と試行提案の集計にも変更はない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
