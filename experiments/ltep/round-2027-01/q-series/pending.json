@@ -1,0 +1,10 @@
+{
+  "status": "HOLD",
+  "policy": "No executable inputs or scored expectations. The admission and effect of byte-identical external copies on preservation remain undecided.",
+  "cases": [
+    {"id": "Q01-early-copy", "preservation": null, "scoring": "HOLD"},
+    {"id": "Q01-late-copy", "preservation": null, "scoring": "HOLD"},
+    {"id": "Q02-early-copy", "preservation": null, "scoring": "HOLD"},
+    {"id": "Q02-late-copy", "preservation": null, "scoring": "HOLD"}
+  ]
+}

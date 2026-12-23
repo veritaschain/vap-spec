@@ -1,0 +1,168 @@
+[
+  {
+    "id": "Q01-absent",
+    "contract": "LTEP-ROUND-2027-01-Q-v0",
+    "route": "urn:ltep:q:synthetic-route",
+    "externalCopy": null,
+    "originals": [
+      {
+        "keyId": "item-01",
+        "signedText": "{\"kind\":\"original\",\"role\":\"CMS\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:CMS\"}",
+        "signature": "HE/lDSHTdTcsu26HbTp3rq4/jE0AAqyoFKGYHbzqOvds3G6WNcfPBJhPqdLFfBI4TlkWlBiFpihXLDJ+9LUjBg=="
+      },
+      {
+        "keyId": "item-02",
+        "signedText": "{\"kind\":\"original\",\"role\":\"Certificate\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:Certificate\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:Certificate\\\",\\\"subjectKey\\\":\\\"item-02\\\",\\\"subjectSPKI\\\":\\\"302a300506032b657003210034b4d9043156cb6dcf0beb0a2949b7559c940d2bcb6dbe8c53a9b30278e3a746\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"mzofQT3XYSZLT30utK48ikcjnJQCsM47c3jINaCSAlYJMtQxg5+Lv490hLORO4h4AQxxwaylvDYLaWCau0EXAA==\"}}",
+        "signature": "oaX14ACgr2Ts68HOUUbbqXtJRxLGb+bMOnV7GksX1ylWhZ2HuhHcQ01PZ+t6nMBbb9IOMvCpdqEyr+WuJjwLBA=="
+      },
+      {
+        "keyId": "item-03",
+        "signedText": "{\"kind\":\"original\",\"role\":\"CertificateStatus\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:CertificateStatus\"}",
+        "signature": "BNcfy6/arG7xAbTbyLW0v+W85G6jS2cEmzNrYNGXRM0QBCcDwcSm914YOy72QYnWe1x7tz7JsUTptbcE4+r7DA=="
+      },
+      {
+        "keyId": "item-01",
+        "signedText": "{\"kind\":\"original\",\"role\":\"Document\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:Document\"}",
+        "signature": "TCyC+NFtRb8eCODDBq46H6YSF9MhKCW7bKTKRH1Vik3xi8NMXdB9T2U5nByIn2qEp1ghGRGiCnSMkj3wYQV3Dw=="
+      },
+      {
+        "keyId": "item-04",
+        "signedText": "{\"kind\":\"original\",\"role\":\"ExecutionBindingEvidence\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:ExecutionBindingEvidence\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:ExecutionBindingEvidence\\\",\\\"subjectKey\\\":\\\"item-04\\\",\\\"subjectSPKI\\\":\\\"302a300506032b657003210054b0d81d0fa7d00e4a7d600dfaba6f2b22035b22fe335e17edf5f9aa5bb05074\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"bTfdoJyK2N+YtafbkgB2WoEZDVvF1M7eSHMILzU0iY6JknauvaDp1QQWphiEJFK3L/sNq91xt835SaAuvT4rAg==\"}}",
+        "signature": "qMHGTBLJEnupAlfe8Ya87Fj/BJrHc5WXYdfIjap1EKXx9zPL51ZkdAcrXN+z4Pa7b0Wi3Cm6mwQ3G7xBzwB3Dg=="
+      },
+      {
+        "keyId": "item-06",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OperationPermit\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OperationPermit\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OperationPermit\\\",\\\"subjectKey\\\":\\\"item-06\\\",\\\"subjectSPKI\\\":\\\"302a300506032b6570032100750826c281a4f691a41ffb03ef1b4287568ebfc52ec5cca89d953e5a0093abd5\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"XebVdEfK4XqAuK6yDLUkWNM3KG32Es7VmJzl53ULFcHfSi0cc8MohLwVFAl2QE6VuPHqE08rYBj7ioRH5dWBCA==\"}}",
+        "signature": "abBPk9n8QEzWMx3GpM8Rp5f5PfidD4AbXp1q27EeMr5IInSvJF+WRfs/RB0NC8K/dN9brjzKmAoxTPDIgkNrAg=="
+      },
+      {
+        "keyId": "item-07",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OrganizationApprovalSet\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OrganizationApprovalSet\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OrganizationApprovalSet\\\",\\\"subjectKey\\\":\\\"item-07\\\",\\\"subjectSPKI\\\":\\\"302a300506032b65700321008320a51977d8c38ca8a4927c670df5821e449761945e15e9efb26a1509d230ea\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"Mg6nqnEub1Nd0/scJZbaU6rtHuScMAvUqiFx2ctKbzh4NhZnKHJ7UzEwtgq9ZLB+ZK1ihDBr7UX7Rjbw9SfzBw==\"}}",
+        "signature": "KmuG2PBrpUevpkSD8z8donWh15JwVutYVH6BctpaGYnwPACmYFWurVWNHcqTT80wufcH/lFes5vLwIlR8THECQ=="
+      },
+      {
+        "keyId": "item-08",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OrganizationAuthorization\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OrganizationAuthorization\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OrganizationAuthorization\\\",\\\"subjectKey\\\":\\\"item-08\\\",\\\"subjectSPKI\\\":\\\"302a300506032b65700321006d44f939f829d43598bcdedda90de01db69faa50caa33e8c6c328a4b900d4dac\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"jRUOGAS0ItUE9hh1PljHkbOfeL2uvMkvMNeSHQavlDBR/Qf3HCHVEOq+bp6RNJF/qZj9zlvcW9GOUuMe+WlqDQ==\"}}",
+        "signature": "yrrRrUHd0DnLgtxOneqJlcBrlxoa9glrwy3f5O/o7O3pJZRQe+/MbhIDCsWKJmKhZCrnH/XBgucjQA9q3PS5Bw=="
+      },
+      {
+        "keyId": "item-09",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OrganizationDelegationPath\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OrganizationDelegationPath\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OrganizationDelegationPath\\\",\\\"subjectKey\\\":\\\"item-09\\\",\\\"subjectSPKI\\\":\\\"302a300506032b65700321008b237d788e8eaaef550c6d125823fa45f1fd5fc29b2c88bdf871119471fc1312\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"GFx0fy3ivPA+hI8+3GA2UVM3iV+rvQG4j3MU01K0iYV1LWVsflBpxH7ulPedbVOLjkqU7dEC/MXLuVbDEi3HBw==\"}}",
+        "signature": "JCYpdfgu4hQAHIMNOdSqwXJ52Mht4Lqw8GcRmT5vEo1HYOq44F4+BrZKW2g067VhSE9vkX3kadpkmX1KXHnLAQ=="
+      },
+      {
+        "keyId": "item-10",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OrganizationDelegationStatus\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OrganizationDelegationStatus\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OrganizationDelegationStatus\\\",\\\"subjectKey\\\":\\\"item-10\\\",\\\"subjectSPKI\\\":\\\"302a300506032b6570032100014e4d922c596a380adfc9eed722e835822f1236761693e4babb61e1afbb04f1\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"aBUWbTqp6oHRA7FiJ30wBXC+gVptevN6JpAyZdPlxWv7QpMkHVkv7cOauqytROphtn6leYc8iDDtfvMuAgGxCw==\"}}",
+        "signature": "lQMc2rm08rN5s1agykTggoO1uLXKT01TkPICSRs8Z2pupSOFW+XY43LekFqlhGeYGlWedDz20I6v9ayrgwqyAA=="
+      },
+      {
+        "keyId": "item-11",
+        "signedText": "{\"kind\":\"original\",\"role\":\"RegistrationAuthorization\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:RegistrationAuthorization\"}",
+        "signature": "H0ImIXpJ5X2KFLdWbkWglgF7jFTqgnY+G/t8gHqsYqpL70OjDVDpwasuLkVFCoKBqc3bTRRS7NKFY1EYnS+hDg=="
+      },
+      {
+        "keyId": "item-12",
+        "signedText": "{\"kind\":\"original\",\"role\":\"SIM\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:SIM\"}",
+        "signature": "uT+1Zoz0SyHgY+UK5F6AVdFwKEntTZu0hUTIpP7k9LwBc0Jn5H2ggg7RNQ4PwuKCw1Eh4EtuvJvpBozEO/lnAg=="
+      },
+      {
+        "keyId": "item-13",
+        "signedText": "{\"kind\":\"original\",\"role\":\"SignaturePolicy\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:SignaturePolicy\"}",
+        "signature": "XteyhIZWZLDxln1JkK4IJRzH1UA4OA7XaKkMELXSb911KgKFnAHxjc03RmSXA4PGH/OO6pFE52JGvhuEzUISDg=="
+      }
+    ],
+    "firstProof": {
+      "keyId": "first-tsa",
+      "signedText": "{\"kind\":\"first-proof\",\"route\":\"urn:ltep:q:synthetic-route\",\"packDigest\":\"4663c0d56329e42d81aec7ea49ad99c127fa9a40e720b65a3a23750398bb51be\",\"genTime\":19999,\"accuracy\":1}",
+      "signature": "vAjF4p1kHpecYteZNZHqcoH+ixR6ZZXRA20i3s1iEiCh/8FLrNfB3/HBG21q9QwOiCGCHJbsDqDN9DPMklQ+Dg=="
+    },
+    "renewal": {
+      "keyId": "renewal-tsa",
+      "signedText": "{\"kind\":\"renewal\",\"route\":\"urn:ltep:q:synthetic-route\",\"packDigest\":\"4663c0d56329e42d81aec7ea49ad99c127fa9a40e720b65a3a23750398bb51be\",\"firstProofRef\":\"a423c7ab0230e02d1803e5e72226362002d0a60825cc665e197f7661aa889844\",\"genTime\":59999,\"accuracy\":1}",
+      "signature": "zlVVotKUGSfO3Kype1ly6DWxhp+Mlk9LuTzL2a8Vp7Bks22/DwXOM1GkEgDtdJATGgkQmczHY2tKY7gkui+WAw=="
+    }
+  },
+  {
+    "id": "Q02-absent",
+    "contract": "LTEP-ROUND-2027-01-Q-v0",
+    "route": "urn:ltep:q:synthetic-route",
+    "externalCopy": null,
+    "originals": [
+      {
+        "keyId": "item-01",
+        "signedText": "{\"kind\":\"original\",\"role\":\"CMS\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:CMS\"}",
+        "signature": "HE/lDSHTdTcsu26HbTp3rq4/jE0AAqyoFKGYHbzqOvds3G6WNcfPBJhPqdLFfBI4TlkWlBiFpihXLDJ+9LUjBg=="
+      },
+      {
+        "keyId": "item-02",
+        "signedText": "{\"kind\":\"original\",\"role\":\"Certificate\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:Certificate\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:Certificate\\\",\\\"subjectKey\\\":\\\"item-02\\\",\\\"subjectSPKI\\\":\\\"302a300506032b657003210034b4d9043156cb6dcf0beb0a2949b7559c940d2bcb6dbe8c53a9b30278e3a746\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"mzofQT3XYSZLT30utK48ikcjnJQCsM47c3jINaCSAlYJMtQxg5+Lv490hLORO4h4AQxxwaylvDYLaWCau0EXAA==\"}}",
+        "signature": "oaX14ACgr2Ts68HOUUbbqXtJRxLGb+bMOnV7GksX1ylWhZ2HuhHcQ01PZ+t6nMBbb9IOMvCpdqEyr+WuJjwLBA=="
+      },
+      {
+        "keyId": "item-01",
+        "signedText": "{\"kind\":\"original\",\"role\":\"Document\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:Document\"}",
+        "signature": "TCyC+NFtRb8eCODDBq46H6YSF9MhKCW7bKTKRH1Vik3xi8NMXdB9T2U5nByIn2qEp1ghGRGiCnSMkj3wYQV3Dw=="
+      },
+      {
+        "keyId": "item-04",
+        "signedText": "{\"kind\":\"original\",\"role\":\"ExecutionBindingEvidence\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:ExecutionBindingEvidence\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:ExecutionBindingEvidence\\\",\\\"subjectKey\\\":\\\"item-04\\\",\\\"subjectSPKI\\\":\\\"302a300506032b657003210054b0d81d0fa7d00e4a7d600dfaba6f2b22035b22fe335e17edf5f9aa5bb05074\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"bTfdoJyK2N+YtafbkgB2WoEZDVvF1M7eSHMILzU0iY6JknauvaDp1QQWphiEJFK3L/sNq91xt835SaAuvT4rAg==\"}}",
+        "signature": "qMHGTBLJEnupAlfe8Ya87Fj/BJrHc5WXYdfIjap1EKXx9zPL51ZkdAcrXN+z4Pa7b0Wi3Cm6mwQ3G7xBzwB3Dg=="
+      },
+      {
+        "keyId": "item-05",
+        "signedText": "{\"kind\":\"original\",\"role\":\"ExecutionReceipt\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:ExecutionReceipt\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:ExecutionReceipt\\\",\\\"subjectKey\\\":\\\"item-05\\\",\\\"subjectSPKI\\\":\\\"302a300506032b6570032100e34d3a01b6112e1429ead61668405f4ef4be4f8853abee5079d28ac6c13ffdd0\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":68000}\",\"signature\":\"ZHu1gC2appTIzEUGajm9NhfumJ8xMcnaFnZIn4+Bsj1X04TKBrRJT7FjRkBTyxY62515kNRzDrQ5+ov+Q42oAw==\"}}",
+        "signature": "T/xv0l7W2pYC2o2AVqmhT/x8Jbk1FSz7Jk3Y1LTEuhZLbVydi7cbTk+aXEqVzfDwgK9NLMraeKy8e5RcVWzSAA=="
+      },
+      {
+        "keyId": "item-06",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OperationPermit\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OperationPermit\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OperationPermit\\\",\\\"subjectKey\\\":\\\"item-06\\\",\\\"subjectSPKI\\\":\\\"302a300506032b6570032100750826c281a4f691a41ffb03ef1b4287568ebfc52ec5cca89d953e5a0093abd5\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"XebVdEfK4XqAuK6yDLUkWNM3KG32Es7VmJzl53ULFcHfSi0cc8MohLwVFAl2QE6VuPHqE08rYBj7ioRH5dWBCA==\"}}",
+        "signature": "abBPk9n8QEzWMx3GpM8Rp5f5PfidD4AbXp1q27EeMr5IInSvJF+WRfs/RB0NC8K/dN9brjzKmAoxTPDIgkNrAg=="
+      },
+      {
+        "keyId": "item-07",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OrganizationApprovalSet\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OrganizationApprovalSet\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OrganizationApprovalSet\\\",\\\"subjectKey\\\":\\\"item-07\\\",\\\"subjectSPKI\\\":\\\"302a300506032b65700321008320a51977d8c38ca8a4927c670df5821e449761945e15e9efb26a1509d230ea\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"Mg6nqnEub1Nd0/scJZbaU6rtHuScMAvUqiFx2ctKbzh4NhZnKHJ7UzEwtgq9ZLB+ZK1ihDBr7UX7Rjbw9SfzBw==\"}}",
+        "signature": "KmuG2PBrpUevpkSD8z8donWh15JwVutYVH6BctpaGYnwPACmYFWurVWNHcqTT80wufcH/lFes5vLwIlR8THECQ=="
+      },
+      {
+        "keyId": "item-08",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OrganizationAuthorization\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OrganizationAuthorization\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OrganizationAuthorization\\\",\\\"subjectKey\\\":\\\"item-08\\\",\\\"subjectSPKI\\\":\\\"302a300506032b65700321006d44f939f829d43598bcdedda90de01db69faa50caa33e8c6c328a4b900d4dac\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"jRUOGAS0ItUE9hh1PljHkbOfeL2uvMkvMNeSHQavlDBR/Qf3HCHVEOq+bp6RNJF/qZj9zlvcW9GOUuMe+WlqDQ==\"}}",
+        "signature": "yrrRrUHd0DnLgtxOneqJlcBrlxoa9glrwy3f5O/o7O3pJZRQe+/MbhIDCsWKJmKhZCrnH/XBgucjQA9q3PS5Bw=="
+      },
+      {
+        "keyId": "item-09",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OrganizationDelegationPath\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OrganizationDelegationPath\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OrganizationDelegationPath\\\",\\\"subjectKey\\\":\\\"item-09\\\",\\\"subjectSPKI\\\":\\\"302a300506032b65700321008b237d788e8eaaef550c6d125823fa45f1fd5fc29b2c88bdf871119471fc1312\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"GFx0fy3ivPA+hI8+3GA2UVM3iV+rvQG4j3MU01K0iYV1LWVsflBpxH7ulPedbVOLjkqU7dEC/MXLuVbDEi3HBw==\"}}",
+        "signature": "JCYpdfgu4hQAHIMNOdSqwXJ52Mht4Lqw8GcRmT5vEo1HYOq44F4+BrZKW2g067VhSE9vkX3kadpkmX1KXHnLAQ=="
+      },
+      {
+        "keyId": "item-10",
+        "signedText": "{\"kind\":\"original\",\"role\":\"OrganizationDelegationStatus\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:OrganizationDelegationStatus\",\"certificate\":{\"keyId\":\"certificate-issuer\",\"signedText\":\"{\\\"kind\\\":\\\"signed-certificate-assertion\\\",\\\"serial\\\":\\\"synthetic:OrganizationDelegationStatus\\\",\\\"subjectKey\\\":\\\"item-10\\\",\\\"subjectSPKI\\\":\\\"302a300506032b6570032100014e4d922c596a380adfc9eed722e835822f1236761693e4babb61e1afbb04f1\\\",\\\"notBefore\\\":0,\\\"notAfter\\\":70000}\",\"signature\":\"aBUWbTqp6oHRA7FiJ30wBXC+gVptevN6JpAyZdPlxWv7QpMkHVkv7cOauqytROphtn6leYc8iDDtfvMuAgGxCw==\"}}",
+        "signature": "lQMc2rm08rN5s1agykTggoO1uLXKT01TkPICSRs8Z2pupSOFW+XY43LekFqlhGeYGlWedDz20I6v9ayrgwqyAA=="
+      },
+      {
+        "keyId": "item-11",
+        "signedText": "{\"kind\":\"original\",\"role\":\"RegistrationAuthorization\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:RegistrationAuthorization\"}",
+        "signature": "H0ImIXpJ5X2KFLdWbkWglgF7jFTqgnY+G/t8gHqsYqpL70OjDVDpwasuLkVFCoKBqc3bTRRS7NKFY1EYnS+hDg=="
+      },
+      {
+        "keyId": "item-12",
+        "signedText": "{\"kind\":\"original\",\"role\":\"SIM\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:SIM\"}",
+        "signature": "uT+1Zoz0SyHgY+UK5F6AVdFwKEntTZu0hUTIpP7k9LwBc0Jn5H2ggg7RNQ4PwuKCw1Eh4EtuvJvpBozEO/lnAg=="
+      },
+      {
+        "keyId": "item-13",
+        "signedText": "{\"kind\":\"original\",\"role\":\"SignaturePolicy\",\"route\":\"urn:ltep:q:synthetic-route\",\"opaquePayload\":\"synthetic:SignaturePolicy\"}",
+        "signature": "XteyhIZWZLDxln1JkK4IJRzH1UA4OA7XaKkMELXSb911KgKFnAHxjc03RmSXA4PGH/OO6pFE52JGvhuEzUISDg=="
+      }
+    ],
+    "firstProof": {
+      "keyId": "first-tsa",
+      "signedText": "{\"kind\":\"first-proof\",\"route\":\"urn:ltep:q:synthetic-route\",\"packDigest\":\"e7c6bef53aebeea3e7cdb02fe7db7bef3d84f855447b4dda3f6208faf3c474a0\",\"genTime\":19999,\"accuracy\":1}",
+      "signature": "sE6q5UZHCrWTfo8zqRLR7hkFOmORkP52aeRkqzKiR9RoqdKFtyXSkQvFHbf261jsO2KwViGYHwMN4864+076BQ=="
+    },
+    "renewal": {
+      "keyId": "renewal-tsa",
+      "signedText": "{\"kind\":\"renewal\",\"route\":\"urn:ltep:q:synthetic-route\",\"packDigest\":\"e7c6bef53aebeea3e7cdb02fe7db7bef3d84f855447b4dda3f6208faf3c474a0\",\"firstProofRef\":\"685495979d6d7ffc72f02a600627541e9eff4bd693467e4e8f6b9721060e64a8\",\"genTime\":59999,\"accuracy\":1}",
+      "signature": "BTd4SvgSji4HA3oCcxJeZayMkEIm53bmOmOS8ZNrgkTHWdfJYGEZWo8emw+dxPqQfOSHNv3Jxf1ImFxILkMlAA=="
+    }
+  }
+]

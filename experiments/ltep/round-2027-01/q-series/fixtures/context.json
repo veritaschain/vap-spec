@@ -1,0 +1,127 @@
+{
+  "contract": "LTEP-ROUND-2027-01-Q-v0",
+  "route": "urn:ltep:q:synthetic-route",
+  "knowledgeTime": 90000,
+  "originalRoles": [
+    "CMS",
+    "Certificate",
+    "CertificateStatus",
+    "Document",
+    "ExecutionBindingEvidence",
+    "ExecutionReceipt",
+    "OperationPermit",
+    "OrganizationApprovalSet",
+    "OrganizationAuthorization",
+    "OrganizationDelegationPath",
+    "OrganizationDelegationStatus",
+    "RegistrationAuthorization",
+    "SIM",
+    "SignaturePolicy"
+  ],
+  "deadlineBearingRoles": [
+    "Certificate",
+    "OrganizationAuthorization",
+    "OperationPermit",
+    "ExecutionReceipt",
+    "ExecutionBindingEvidence",
+    "OrganizationDelegationPath",
+    "OrganizationApprovalSet",
+    "OrganizationDelegationStatus"
+  ],
+  "keys": {
+    "item-01": {
+      "spki": "302a300506032b6570032100d62f016a1efd1e4fdf793eb42cd84471e1ba9f0cf04d1287b5cc71f616287cb8",
+      "deadline": 110000
+    },
+    "item-02": {
+      "spki": "302a300506032b657003210034b4d9043156cb6dcf0beb0a2949b7559c940d2bcb6dbe8c53a9b30278e3a746",
+      "deadline": 110000
+    },
+    "item-03": {
+      "spki": "302a300506032b657003210012a41592c8b7c17d4059e7b29b61e8ff96c7415f2f803348f2f017e05b9ea1da",
+      "deadline": 110000
+    },
+    "item-04": {
+      "spki": "302a300506032b657003210054b0d81d0fa7d00e4a7d600dfaba6f2b22035b22fe335e17edf5f9aa5bb05074",
+      "deadline": 110000
+    },
+    "item-05": {
+      "spki": "302a300506032b6570032100e34d3a01b6112e1429ead61668405f4ef4be4f8853abee5079d28ac6c13ffdd0",
+      "deadline": 110000
+    },
+    "item-06": {
+      "spki": "302a300506032b6570032100750826c281a4f691a41ffb03ef1b4287568ebfc52ec5cca89d953e5a0093abd5",
+      "deadline": 110000
+    },
+    "item-07": {
+      "spki": "302a300506032b65700321008320a51977d8c38ca8a4927c670df5821e449761945e15e9efb26a1509d230ea",
+      "deadline": 110000
+    },
+    "item-08": {
+      "spki": "302a300506032b65700321006d44f939f829d43598bcdedda90de01db69faa50caa33e8c6c328a4b900d4dac",
+      "deadline": 110000
+    },
+    "item-09": {
+      "spki": "302a300506032b65700321008b237d788e8eaaef550c6d125823fa45f1fd5fc29b2c88bdf871119471fc1312",
+      "deadline": 110000
+    },
+    "item-10": {
+      "spki": "302a300506032b6570032100014e4d922c596a380adfc9eed722e835822f1236761693e4babb61e1afbb04f1",
+      "deadline": 110000
+    },
+    "item-11": {
+      "spki": "302a300506032b6570032100c86d01ad8b2fb694b22ff60e3c9d9e7ed90db5604772b74450d40913b9a9cbaf",
+      "deadline": 110000
+    },
+    "item-12": {
+      "spki": "302a300506032b657003210019204c8c3ba85ba059cd18ac9017bd02a18da5d10c68fb779a34be43ef067791",
+      "deadline": 110000
+    },
+    "item-13": {
+      "spki": "302a300506032b6570032100e2fe2a39b7326642827d6d82d497622cd6c297fe78270eaa436b01f086b6f3cb",
+      "deadline": 110000
+    },
+    "certificate-issuer": {
+      "spki": "302a300506032b65700321005b6489c9c7fd0dcf50545e7c164886ef40491ec06c7f1b123041797e8117535e",
+      "deadline": 110000
+    },
+    "history-authority": {
+      "spki": "302a300506032b6570032100fec1428673f6afe89264b3807344ae8b269d125a503855202687db5a7128579f",
+      "deadline": 110000
+    },
+    "first-tsa": {
+      "spki": "302a300506032b6570032100555f469c22188e90015bdd85b889678d459f86bdf8f7bd34971b10b9b3858609",
+      "deadline": 110000
+    },
+    "renewal-tsa": {
+      "spki": "302a300506032b65700321002c9b9a42d57adffd50e6eb1da543de93ad97d36d976d2a2b9735e7142f3fb859",
+      "deadline": 100000
+    }
+  },
+  "originalKeys": [
+    "item-01",
+    "item-02",
+    "item-03",
+    "item-04",
+    "item-05",
+    "item-06",
+    "item-07",
+    "item-08",
+    "item-09",
+    "item-10",
+    "item-11",
+    "item-12",
+    "item-13"
+  ],
+  "algorithmDeadlines": {
+    "Ed25519": 120000
+  },
+  "hashDeadlines": {
+    "SHA256": 115000
+  },
+  "history": {
+    "keyId": "history-authority",
+    "signedText": "{\"kind\":\"key-history\",\"issuedAt\":1000,\"coverageUntil\":105000,\"keys\":[{\"keyId\":\"item-01\",\"spki\":\"302a300506032b6570032100d62f016a1efd1e4fdf793eb42cd84471e1ba9f0cf04d1287b5cc71f616287cb8\",\"deadline\":110000},{\"keyId\":\"item-02\",\"spki\":\"302a300506032b657003210034b4d9043156cb6dcf0beb0a2949b7559c940d2bcb6dbe8c53a9b30278e3a746\",\"deadline\":110000},{\"keyId\":\"item-03\",\"spki\":\"302a300506032b657003210012a41592c8b7c17d4059e7b29b61e8ff96c7415f2f803348f2f017e05b9ea1da\",\"deadline\":110000},{\"keyId\":\"item-04\",\"spki\":\"302a300506032b657003210054b0d81d0fa7d00e4a7d600dfaba6f2b22035b22fe335e17edf5f9aa5bb05074\",\"deadline\":110000},{\"keyId\":\"item-05\",\"spki\":\"302a300506032b6570032100e34d3a01b6112e1429ead61668405f4ef4be4f8853abee5079d28ac6c13ffdd0\",\"deadline\":110000},{\"keyId\":\"item-06\",\"spki\":\"302a300506032b6570032100750826c281a4f691a41ffb03ef1b4287568ebfc52ec5cca89d953e5a0093abd5\",\"deadline\":110000},{\"keyId\":\"item-07\",\"spki\":\"302a300506032b65700321008320a51977d8c38ca8a4927c670df5821e449761945e15e9efb26a1509d230ea\",\"deadline\":110000},{\"keyId\":\"item-08\",\"spki\":\"302a300506032b65700321006d44f939f829d43598bcdedda90de01db69faa50caa33e8c6c328a4b900d4dac\",\"deadline\":110000},{\"keyId\":\"item-09\",\"spki\":\"302a300506032b65700321008b237d788e8eaaef550c6d125823fa45f1fd5fc29b2c88bdf871119471fc1312\",\"deadline\":110000},{\"keyId\":\"item-10\",\"spki\":\"302a300506032b6570032100014e4d922c596a380adfc9eed722e835822f1236761693e4babb61e1afbb04f1\",\"deadline\":110000},{\"keyId\":\"item-11\",\"spki\":\"302a300506032b6570032100c86d01ad8b2fb694b22ff60e3c9d9e7ed90db5604772b74450d40913b9a9cbaf\",\"deadline\":110000},{\"keyId\":\"item-12\",\"spki\":\"302a300506032b657003210019204c8c3ba85ba059cd18ac9017bd02a18da5d10c68fb779a34be43ef067791\",\"deadline\":110000},{\"keyId\":\"item-13\",\"spki\":\"302a300506032b6570032100e2fe2a39b7326642827d6d82d497622cd6c297fe78270eaa436b01f086b6f3cb\",\"deadline\":110000}]}",
+    "signature": "VxvVPkSXp4MmE4VgkoQY9ij7VxYGBeP5RC/cHkuAPc0/Jq2cgQcUZE4PBe9kJHNZMUTy7P43XcfFooZdTImPDg=="
+  }
+}

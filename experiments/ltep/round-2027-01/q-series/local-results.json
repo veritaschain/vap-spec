@@ -1,0 +1,71 @@
+{
+  "contract": "LTEP-ROUND-2027-01-Q-v0",
+  "execution": "EXECUTED",
+  "cases": 2,
+  "claimMatches": 6,
+  "claimTotal": 6,
+  "assertionMatches": 30,
+  "assertionTotal": 30,
+  "pendingNotRun": [
+    "Q01-early-copy",
+    "Q01-late-copy",
+    "Q02-early-copy",
+    "Q02-late-copy"
+  ],
+  "observations": [
+    {
+      "id": "Q01-absent",
+      "actual": {
+        "historicalAuthorization": "INDETERMINATE",
+        "currentAdmissibility": "INDETERMINATE",
+        "preservation": "INDETERMINATE",
+        "preservationReason": "ORG_HISTORY_PROOF_UNAVAILABLE",
+        "storedBytesBinding": "VALID",
+        "missingOriginals": [
+          "ExecutionReceipt"
+        ],
+        "missingDeadlineItems": [
+          "ExecutionReceipt"
+        ],
+        "keysInStoredPack": 12,
+        "keysRecoverableFromPolicyAndHistory": 13,
+        "keyOnlyDeadline": 110000,
+        "firstTimestampDeadline": null,
+        "terminalDeadline": 100000,
+        "P": 20000,
+        "R": 60000,
+        "K": 90000
+      },
+      "mismatches": [],
+      "claimMatches": 3,
+      "assertionMatches": 15,
+      "assertionTotal": 15
+    },
+    {
+      "id": "Q02-absent",
+      "actual": {
+        "historicalAuthorization": "INDETERMINATE",
+        "currentAdmissibility": "INDETERMINATE",
+        "preservation": "VALID",
+        "preservationReason": "DESIGNATED_ROUTE_PROTECTED",
+        "storedBytesBinding": "VALID",
+        "missingOriginals": [
+          "CertificateStatus"
+        ],
+        "missingDeadlineItems": [],
+        "keysInStoredPack": 12,
+        "keysRecoverableFromPolicyAndHistory": 13,
+        "keyOnlyDeadline": 110000,
+        "firstTimestampDeadline": 68000,
+        "terminalDeadline": 100000,
+        "P": 20000,
+        "R": 60000,
+        "K": 90000
+      },
+      "mismatches": [],
+      "claimMatches": 3,
+      "assertionMatches": 15,
+      "assertionTotal": 15
+    }
+  ]
+}
