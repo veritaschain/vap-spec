@@ -1,0 +1,34 @@
+{
+  "contract": "LTEP-ROUND-2027-01-GAP-v0",
+  "axes": ["historicalAuthorization", "currentAdmissibility", "preservation"],
+  "cases": {
+    "M03-control": ["VALID", "VALID", "VALID"],
+    "M03-variant": ["VALID", "INVALID", "VALID"],
+    "M04-control": ["VALID", "VALID", "VALID"],
+    "M04-variant": ["VALID", "INDETERMINATE", "VALID"],
+    "M05-control": ["VALID", "VALID", "VALID"],
+    "M05-variant": ["VALID", "INDETERMINATE", "INDETERMINATE"],
+    "M06-control": ["VALID", "VALID", "VALID"],
+    "M06-variant": ["VALID", "VALID", "INVALID"],
+    "M07-control": ["VALID", "VALID", "VALID"],
+    "M07-variant": ["INVALID", "INVALID", "VALID"],
+    "M08-control": ["VALID", "VALID", "VALID"],
+    "M08-variant": ["INVALID", "INVALID", "VALID"],
+    "F01-control": ["VALID", "VALID", "VALID"],
+    "F01-variant": ["VALID", "INVALID", "VALID"],
+    "F02-control": ["VALID", "VALID", "VALID"],
+    "F02-variant": ["VALID", "INVALID", "INVALID"]
+  },
+  "requiredReasons": {
+    "M03-variant": {"currentAdmissibility": "ORDINARY_REVOCATION_AT_OR_BEFORE_P"},
+    "M04-variant": {"currentAdmissibility": "NO_CURRENT_STATUS_AS_OF_K"},
+    "M05-variant": {"currentAdmissibility": "NO_CURRENT_HISTORY_AS_OF_K", "preservation": "NO_CURRENT_HISTORY_AS_OF_K"},
+    "M06-variant": {"preservation": "TERMINAL_PROTECTION_EXPIRED"},
+    "M07-variant": {"historicalAuthorization": "PROOF_UPPER_NOT_BEFORE_GRANT_EXPIRY", "currentAdmissibility": "PROOF_UPPER_NOT_BEFORE_GRANT_EXPIRY"},
+    "M08-variant": {"historicalAuthorization": "RECEIPT_ISSUER_NOT_AUTHORIZED_AT_A", "currentAdmissibility": "RECEIPT_ISSUER_NOT_AUTHORIZED_AT_A"},
+    "F01-control": {"currentAdmissibility": "CURRENT_GRANT_ADMISSIBLE"},
+    "F01-variant": {"currentAdmissibility": "COMPROMISE_AT_OR_BEFORE_P"},
+    "F02-control": {"currentAdmissibility": "CURRENT_GRANT_ADMISSIBLE", "preservation": "DESIGNATED_ROUTE_PROTECTED"},
+    "F02-variant": {"currentAdmissibility": "OLD_ROOT_APPROVAL_ABSENT", "preservation": "OLD_ROOT_APPROVAL_ABSENT"}
+  }
+}
