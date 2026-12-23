@@ -1,0 +1,25 @@
+{
+  "contract": "LTEP-ROUND-2027-01-M-v0",
+  "cases": {
+    "M01-control": {
+      "historicalAuthorization": ["VALID", "AUTHORIZATION_REPLAYED"],
+      "currentAdmissibility": ["INVALID", "COMPROMISE_AT_OR_BEFORE_BOUND"],
+      "preservation": ["VALID", "PROTECTED_THROUGH_REVIEW"]
+    },
+    "M01-variant": {
+      "historicalAuthorization": ["VALID", "AUTHORIZATION_REPLAYED"],
+      "currentAdmissibility": ["VALID", "COMPROMISE_AFTER_BOUND"],
+      "preservation": ["VALID", "PROTECTED_THROUGH_REVIEW"]
+    },
+    "M02-control": {
+      "historicalAuthorization": ["VALID", "AUTHORIZATION_REPLAYED"],
+      "currentAdmissibility": ["VALID", "CURRENT_GRANT_GOOD"],
+      "preservation": ["VALID", "PROTECTED_THROUGH_REVIEW"]
+    },
+    "M02-variant": {
+      "historicalAuthorization": ["VALID", "AUTHORIZATION_REPLAYED"],
+      "currentAdmissibility": ["INVALID", "OLD_ROOT_APPROVAL_ABSENT"],
+      "preservation": ["INVALID", "OLD_ROOT_APPROVAL_ABSENT"]
+    }
+  }
+}

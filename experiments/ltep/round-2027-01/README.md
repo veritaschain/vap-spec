@@ -2,16 +2,45 @@
 
 **Status:** public draft for VSO review; experimental, unadopted LTEP research, not VAP v1.2 or SCITT conformance. Proposed producer: VeritasChain Standards Organization (VSO), with AI-assisted preparation; human review and formal round submission are pending. All objects, dates, roles and keys are synthetic. Nothing here certifies a system, proves actual registration, authenticates historical time or establishes operational independence.
 
-This submission investigates two separate claims about one fixed bare COSE Signed Statement and detached-root Receipt: (1) inclusion under a caller-selected service key; (2) offline reconstruction of the *specified fixture registration checks* at the stipulated historical epoch. A successful receipt does not establish that the issuer was authenticated or that a registration policy was applied. The registration result is not a claim that a service actually executed or enforced the rules. We do not infer inclusion from registration eligibility.
+The full draft comprises **13 R cases and two M pairs**. Run all 38 claim checks with Node.js 24
+from `experiments/ltep/round-2027-01` in a clean checkout of the pinned commit.
 
-## Run from a fresh checkout
+```sh
+node --version
+sha256sum -c SHA256SUMS
+node run-round.mjs > round-output.json
+sha256sum round-output.json
+```
+
+| Series | Input shape | Claims | Frozen expectations |
+|---|---|---:|---|
+| [R01–R13](BYTE-CONTRACT.md) | Bare COSE Statement, detached Receipt, policy and issuer evidence | 13 × 2 = 26 | [expected.json](expected.json) |
+| [M01–M02](m-series/README.md) | R01 plus signed grant, root transfer and renewal records. One control and one variant per pair | 4 × 3 = 12 | [m-series/expected.json](m-series/expected.json) |
+
+**M01** moves a later-discovered compromise one millisecond beyond the first proof bound.
+**M02** retains the successor's approval and removes only the outgoing root's approval.
+The M claims distinguish historical authorization, current admissibility and preservation.
+The two timelines and claim sets remain distinct. The R-only report is unchanged.
+
+The combined runner compares outcomes and required reasons. Exit 0 means all requested checks
+matched on the frozen input, 1 means divergence, and 2 means unconfirmed execution or an input
+identity failure without divergence. Report any identity failure before interpreting results.
+Use `node run-round.mjs m` for the 12 M checks only. This still recomputes R01 as a prerequisite.
+The archived [M report](local-results/m-series.json) records author-side preparation.
+Use `node test.mjs` to run the regression and regeneration tests for both series.
+
+## R-series scope
+
+The R series investigates two separate claims about one fixed bare COSE Signed Statement and detached-root Receipt: (1) inclusion under a caller-selected service key; (2) offline reconstruction of the *specified fixture registration checks* at the stipulated historical epoch. A successful receipt does not establish that the issuer was authenticated or that a registration policy was applied. The registration result is not a claim that a service actually executed or enforced the rules. We do not infer inclusion from registration eligibility.
+
+## Run the R series alone
 
 Requires Node.js 24 (built-in modules; no npm install or network access). The public inputs are committed files, not generated during the verifier run. From this experiment directory (`experiments/ltep/round-2027-01` in vap-spec):
 
 ```sh
 node --version
-node run.mjs > round-output.json
-sha256sum round-output.json
+node run.mjs > r-output.json
+sha256sum r-output.json
 ```
 
 The return code is 0 only when all 26 expected claim-level outcomes and targeted reason checks match; 1 if any observed result diverges; 2 if any check is unconfirmed and none diverges. Preserve the output, including divergence. Do not edit it to make an expected value match. For an independent implementation, read `BYTE-CONTRACT.md` and `fixtures/context.json`, the case directory and `expected.json`; do not use the author verifier as an oracle for computation.
@@ -33,7 +62,7 @@ node test.mjs
 node generate.mjs /tmp/ltep-round-regenerated
 ```
 
-## Expected results
+## R-series expected results
 
 All primary controls R01–R07 and R11–R13 preserve the exact Statement, Receipt, service key and context. R02 and R03 each remove exactly one file, without replacing it with a sentinel; R04 removes both. R05 and R06 introduce genuine authority-signed *current* policy/key material, not altered signatures. R07 changes only the authenticated historical key. R08–R10 are separate proof/statement negative controls.
 
@@ -75,4 +104,4 @@ LAB-v0: 22 local outcomes (5 VALID, 11 INVALID, 6 INDETERMINATE), generated samp
 
 ## Report a run
 
-Use `RUN-REPORT-TEMPLATE.md`. Report the input shape before the result; include implementation, pinned vector commit, both relationship and AAC mode/authorship classifications, ties, facts taken as given, output location and SHA-256. Declare each independently recomputed claim, omit no divergences. One row can summarize the complete R-series run; output retains case-by-case details. Split reports if recomputation pathways or authorship differ. The #15 operation proposal, including the taken-as-given column, is still a proposal as of 2026-12-17; recheck before submission.
+Use [RUN-REPORT-TEMPLATE.md](RUN-REPORT-TEMPLATE.md). Name the series, subset and command you ran. Report the input shape before the result; include implementation, pinned vector commit, both relationship and AAC mode/authorship classifications, ties, facts taken as given, output location and SHA-256. Declare each independently recomputed claim, omit no divergences. One row can summarize the complete R-series run; output retains case-by-case details. Split reports if recomputation pathways or authorship differ. The #15 operation proposal, including the taken-as-given column, is still a proposal as of 2026-12-17; recheck before submission.

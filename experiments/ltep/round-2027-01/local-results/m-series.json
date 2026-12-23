@@ -1,0 +1,234 @@
+{
+  "round": "2027-01",
+  "mode": "m",
+  "input_identity_failures": [],
+  "series": {
+    "M": {
+      "contract": "LTEP-ROUND-2027-01-M-v0",
+      "input_shape": "R01 plus two pairs of signed public JSON records",
+      "facts_taken_as_given": [
+        "R01 signed registration and receipt bytes, synthetic trust pins and registration epoch from the R-series",
+        "Separate synthetic millisecond timeline with supplied initial bound, authority pins and complete signer inventory",
+        "The grant status and specified preservation route both require the successor. No external time or independent custody."
+      ],
+      "checks": {
+        "MATCH": 12,
+        "DIVERGE": 0,
+        "UNCONFIRMED": 0
+      },
+      "result": "ALL_EXPECTATIONS_MATCH",
+      "observations": [
+        {
+          "case_id": "M01-control",
+          "input_shape": {
+            "input_sha256": "95f02df9e04173219a29531b0feb323a2955750f914c138311c71797d224adda",
+            "context_sha256": "7371a8b070482a1f10b2a2ec41e9377631d8e6f0d6b487d17b65dba2d8504c0c",
+            "r01": {
+              "packSha256": "eee9b7f14693240b30f8020327db3f8c784d12ce98fc720c88f0280f2b20e0db",
+              "contextSha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+              "registration": "VALID",
+              "inclusion": "VALID"
+            }
+          },
+          "proofUpper": 20000,
+          "knowledgeTime": 90000,
+          "compromiseStart": 20000,
+          "transfer": {
+            "manifestSha256": "f03471b8c8aaa29e096886623694822caac6b03e05591402ddf20c7ad1b61e86",
+            "old": "MATCH",
+            "next": "MATCH",
+            "issuedAt": 45000,
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "BOTH_ROOTS_APPROVED"
+          },
+          "statusSignature": "MATCH",
+          "archiveSignature": "MATCH",
+          "historicalAuthorization": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED",
+            "expected": "VALID",
+            "expected_reason": "AUTHORIZATION_REPLAYED",
+            "comparison": "MATCH"
+          },
+          "currentAdmissibility": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "COMPROMISE_AT_OR_BEFORE_BOUND",
+            "expected": "INVALID",
+            "expected_reason": "COMPROMISE_AT_OR_BEFORE_BOUND",
+            "comparison": "MATCH"
+          },
+          "preservation": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "PROTECTED_THROUGH_REVIEW",
+            "expected": "VALID",
+            "expected_reason": "PROTECTED_THROUGH_REVIEW",
+            "comparison": "MATCH"
+          }
+        },
+        {
+          "case_id": "M01-variant",
+          "input_shape": {
+            "input_sha256": "5672e02272d97330f35eb90c0ef039aa6b55bbf51fd4040787842c624cfecfc3",
+            "context_sha256": "7371a8b070482a1f10b2a2ec41e9377631d8e6f0d6b487d17b65dba2d8504c0c",
+            "r01": {
+              "packSha256": "eee9b7f14693240b30f8020327db3f8c784d12ce98fc720c88f0280f2b20e0db",
+              "contextSha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+              "registration": "VALID",
+              "inclusion": "VALID"
+            }
+          },
+          "proofUpper": 20000,
+          "knowledgeTime": 90000,
+          "compromiseStart": 20001,
+          "transfer": {
+            "manifestSha256": "f03471b8c8aaa29e096886623694822caac6b03e05591402ddf20c7ad1b61e86",
+            "old": "MATCH",
+            "next": "MATCH",
+            "issuedAt": 45000,
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "BOTH_ROOTS_APPROVED"
+          },
+          "statusSignature": "MATCH",
+          "archiveSignature": "MATCH",
+          "historicalAuthorization": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED",
+            "expected": "VALID",
+            "expected_reason": "AUTHORIZATION_REPLAYED",
+            "comparison": "MATCH"
+          },
+          "currentAdmissibility": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "COMPROMISE_AFTER_BOUND",
+            "expected": "VALID",
+            "expected_reason": "COMPROMISE_AFTER_BOUND",
+            "comparison": "MATCH"
+          },
+          "preservation": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "PROTECTED_THROUGH_REVIEW",
+            "expected": "VALID",
+            "expected_reason": "PROTECTED_THROUGH_REVIEW",
+            "comparison": "MATCH"
+          }
+        },
+        {
+          "case_id": "M02-control",
+          "input_shape": {
+            "input_sha256": "3930cae93059e3450425ee13c02420dd3a24b830f143a65ac4f2aee5b10a5284",
+            "context_sha256": "7371a8b070482a1f10b2a2ec41e9377631d8e6f0d6b487d17b65dba2d8504c0c",
+            "r01": {
+              "packSha256": "eee9b7f14693240b30f8020327db3f8c784d12ce98fc720c88f0280f2b20e0db",
+              "contextSha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+              "registration": "VALID",
+              "inclusion": "VALID"
+            }
+          },
+          "proofUpper": 20000,
+          "knowledgeTime": 90000,
+          "compromiseStart": null,
+          "transfer": {
+            "manifestSha256": "f03471b8c8aaa29e096886623694822caac6b03e05591402ddf20c7ad1b61e86",
+            "old": "MATCH",
+            "next": "MATCH",
+            "issuedAt": 45000,
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "BOTH_ROOTS_APPROVED"
+          },
+          "statusSignature": "MATCH",
+          "archiveSignature": "MATCH",
+          "historicalAuthorization": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED",
+            "expected": "VALID",
+            "expected_reason": "AUTHORIZATION_REPLAYED",
+            "comparison": "MATCH"
+          },
+          "currentAdmissibility": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "CURRENT_GRANT_GOOD",
+            "expected": "VALID",
+            "expected_reason": "CURRENT_GRANT_GOOD",
+            "comparison": "MATCH"
+          },
+          "preservation": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "PROTECTED_THROUGH_REVIEW",
+            "expected": "VALID",
+            "expected_reason": "PROTECTED_THROUGH_REVIEW",
+            "comparison": "MATCH"
+          }
+        },
+        {
+          "case_id": "M02-variant",
+          "input_shape": {
+            "input_sha256": "cb7545b82932b81428cfddd71a9e783a0b04f12ccffe60c5ebd08862af07e867",
+            "context_sha256": "7371a8b070482a1f10b2a2ec41e9377631d8e6f0d6b487d17b65dba2d8504c0c",
+            "r01": {
+              "packSha256": "eee9b7f14693240b30f8020327db3f8c784d12ce98fc720c88f0280f2b20e0db",
+              "contextSha256": "46d55c06facf34fffcd05f91444812ffbb6dac3e06a63445e50497c168880d41",
+              "registration": "VALID",
+              "inclusion": "VALID"
+            }
+          },
+          "proofUpper": 20000,
+          "knowledgeTime": 90000,
+          "compromiseStart": null,
+          "transfer": {
+            "manifestSha256": "f03471b8c8aaa29e096886623694822caac6b03e05591402ddf20c7ad1b61e86",
+            "old": "ABSENT",
+            "next": "MATCH",
+            "issuedAt": 45000,
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "OLD_ROOT_APPROVAL_ABSENT"
+          },
+          "statusSignature": "MATCH",
+          "archiveSignature": "MATCH",
+          "historicalAuthorization": {
+            "execution": "EXECUTED",
+            "outcome": "VALID",
+            "reason": "AUTHORIZATION_REPLAYED",
+            "expected": "VALID",
+            "expected_reason": "AUTHORIZATION_REPLAYED",
+            "comparison": "MATCH"
+          },
+          "currentAdmissibility": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "OLD_ROOT_APPROVAL_ABSENT",
+            "expected": "INVALID",
+            "expected_reason": "OLD_ROOT_APPROVAL_ABSENT",
+            "comparison": "MATCH"
+          },
+          "preservation": {
+            "execution": "EXECUTED",
+            "outcome": "INVALID",
+            "reason": "OLD_ROOT_APPROVAL_ABSENT",
+            "expected": "INVALID",
+            "expected_reason": "OLD_ROOT_APPROVAL_ABSENT",
+            "comparison": "MATCH"
+          }
+        }
+      ]
+    }
+  },
+  "checks": {
+    "MATCH": 12,
+    "DIVERGE": 0,
+    "UNCONFIRMED": 0
+  },
+  "result": "ALL_EXPECTATIONS_MATCH"
+}

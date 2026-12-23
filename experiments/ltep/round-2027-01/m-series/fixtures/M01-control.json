@@ -1,0 +1,17 @@
+{
+  "transfer": {
+    "signedText": "{\"domain\":\"urn:ltep:round:2027-01:m\",\"kind\":\"successor\",\"serial\":2,\"issuedAt\":45000,\"previousSha256\":\"13f0406da43f9837b87edcb2faaff23a1417c769074a9466a982ee3c542964be\",\"successorSpki\":\"302a300506032b6570032100511c34a1a2cb521df16bb246b8de8e7997ce235c7e76b22a3d7503a24819dd8a\"}",
+    "signatures": {
+      "old": "hT+ry6UG5GqbNo1cLDjwZ4wQvZK2fKB7KGn20dQ/c4DHwcfwObs8C8BeSnY45CU8PS+LYihzRCur5k8d4A5jAg==",
+      "next": "4ECOpx1X5tvXo/dgP+vnq9d4wr3LQ5ua829qOUSyH4Yv+J2zB2kAPuqxlka9RUM0GQ220NNrg2+meh50ptaLCg=="
+    }
+  },
+  "status": {
+    "signedText": "{\"domain\":\"urn:ltep:round:2027-01:m\",\"kind\":\"grant-status\",\"grant\":\"grant-1\",\"packSha256\":\"eee9b7f14693240b30f8020327db3f8c784d12ce98fc720c88f0280f2b20e0db\",\"publishedAt\":80000,\"nextUpdate\":110000,\"state\":\"COMPROMISED\",\"compromiseStart\":20000,\"discoveredAt\":75000}",
+    "signature": "Xdzzn334rClNB+GlNL7bf0iehUogSzVAiXtbPOiedAGAk7h8ZkMGOeMBb6+P3e5Hgok5kl9ljabTD4qcUFiuCg=="
+  },
+  "archive": {
+    "signedText": "{\"domain\":\"urn:ltep:round:2027-01:m\",\"kind\":\"renewal\",\"packSha256\":\"eee9b7f14693240b30f8020327db3f8c784d12ce98fc720c88f0280f2b20e0db\",\"renewedAt\":60000,\"firstProtectionUntil\":70000,\"terminalProtectionUntil\":100000}",
+    "signature": "bvhwgaSmaHorWArJU4IRbYExN9bVALg3QKjPbZs+0BS8tpAjVf6PhvKCtLwYBmPEMkF2pXtsWB4fnQ07AtKKAQ=="
+  }
+}

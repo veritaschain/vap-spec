@@ -2,10 +2,11 @@
 
 - Runner name/handle:
 - Date (UTC), environment, runtime/version:
-- Spec / revision: VAP LTEP (unadopted research), LTEP-ROUND-2027-01-v0
+- Spec / revision: VAP LTEP (unadopted research), LTEP-ROUND-2027-01-v0 (R) and LTEP-ROUND-2027-01-M-v0 (M), specify subset
 - Vectors repository and complete commit:
 - Implementation repo/commit/version (and exact adapter source/digest):
-- Input shape (before result): frozen bare COSE Signed Statement, detached-root Receipt, separate caller-pinned service/authority keys and synthetic context; historical policy and issuer auth presence/replacements per R01–R13; state subset and any file-identity failures.
+- Input shape (before result): frozen bare COSE Signed Statement, detached-root Receipt, separate caller-pinned service/authority keys and synthetic context; historical policy and issuer auth presence/replacements per R01–R13; for M01/M02, R01 plus two pairs of signed status, transfer and renewal records with a separately supplied context. State subset and any file-identity failures.
+- M-specific assumptions: synthetic time bounds, pinned roots, completeness of signer inventory and a shared dependency on the successor. State whether R01, the pack digest, each signature, event timing and all three M claims were recomputed. Keep both sides of each pair in the output.
 - Relationship to vectors' author: [author | independent with the author's tooling | independent implementation]
 - AAC mode: [Mode A | Mode B]
 - AAC authorship: [author-produced | independent]
@@ -13,7 +14,7 @@
 - Tie to author (financial, contractual, business or development; none only if true):
 - Facts taken as given (per verification layer; "none" only if nothing was taken as given; blank = unstated). Baseline: fixture-selected public trust pins, identity, expected historical policy/key IDs, assumed epochs and tree size/index; no external trust/history/log verification. Root, inclusion signature, policy/issuer-auth signatures, historical applicability, issuer signature and type rule recomputed by documented runner. If alternate runner imports a Boolean result, root or time rather than recomputing/validating it, explicitly name it and delimit scope.
 - Exact commands, exit statuses, stdout/stderr:
-- Result: e.g. 26 expectations matched / 0 divergences / 0 unconfirmed (ONLY if actually observed); otherwise state per-axis counts, IDs, skipped checks, errors and differences.
+- Result: report observed matches, divergences and unconfirmed checks separately for R (26 possible) and M (12 possible). Include per-axis counts, both controls and variants, IDs, skipped checks, errors and disputed outcomes. State any input identity failure even when judgments agree.
 - Case-by-case output publication URL:
 - SHA-256 of actual output bytes:
 - Disputed cases and explanation:

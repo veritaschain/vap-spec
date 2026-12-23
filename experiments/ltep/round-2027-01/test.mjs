@@ -38,3 +38,4 @@ function inventory(dir){let out={};for(const e of readdirSync(dir,{withFileTypes
 try{node('generate.mjs',join(temp,'fixtures'));assert.deepEqual(inventory(join(temp,'fixtures')),inventory(join(base,'fixtures')));}
 finally{rmSync(temp,{recursive:true,force:true});}
 console.log('PASS: frozen SHA-256 manifest; CA01 8 signatures / 9 digest fields; LAB-v0 22 outcomes; fixed principal inputs; 26/26 R-series outcomes and reason checks; 2 partial-run controls; repeatability; deterministic regeneration');
+process.stdout.write(node('m-series/test.mjs'));

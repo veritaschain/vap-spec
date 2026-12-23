@@ -1,0 +1,19 @@
+{
+  "contract": "LTEP-ROUND-2027-01-M-v0",
+  "domain": "urn:ltep:round:2027-01:m",
+  "grant": "grant-1",
+  "executedAt": 10000,
+  "firstProof": {
+    "genTime": 19999,
+    "accuracy": 1,
+    "packSha256": "eee9b7f14693240b30f8020327db3f8c784d12ce98fc720c88f0280f2b20e0db"
+  },
+  "authorizationExpiresAt": 30000,
+  "knowledgeTime": 90000,
+  "previous": {
+    "serial": 1,
+    "spki": "302a300506032b6570032100d54207da194977dcf46adbfec2bc2e75b52d5a8a42184fedfdc00024f0e3e8da"
+  },
+  "successorSpki": "302a300506032b6570032100511c34a1a2cb521df16bb246b8de8e7997ce235c7e76b22a3d7503a24819dd8a",
+  "inventoryComplete": true
+}
