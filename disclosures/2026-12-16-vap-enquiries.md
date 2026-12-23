@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 14:00 JST (05:00 UTC)** · [日本語](#日本語)
+**23 December 2026, 15:00 JST (06:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -542,6 +542,29 @@ The price is part of the signed event. The verifier receives the trusted key sep
 These are VSO’s own results for one event. They leave trade execution
 unresolved. The directory contact reported no test run.
 
+## What does the offline example establish about access?
+
+At 15:00 JST on 23 December, VSO had received one public comment on a
+separate SDK listing proposal. A reviewer asked for primary sources for
+each access condition and for the limits of the development version to
+remain visible.
+
+VSO checked the [SDK guide](https://github.com/veritaschain/vcp-site/blob/cec1e62ea9282be077bd1dfb6298efe772c1798c/vcp/sdk/index.html)
+and the [repository README](https://github.com/veritaschain/vcp-sdk/blob/adc72f0eadd3fb30e462b7d4ed51ec225e178c81/README.md).
+VSO also repeated the [three local order checks](#can-a-reviewer-tell-a-changed-order-from-a-missing-key)
+with the same results. The example ran offline after setup. Neither
+document specified whether a payment card was required. That field
+remains unknown. The run establishes only what this example used.
+
+The next step for a listing is to document each supported claim and
+leave unconfirmed conditions open. The reviewer gave submission guidance
+and reported no test or listing decision.
+
+The notification and the public comment describe **one exchange**.
+The [email totals](#why-did-86-proposals-produce-87-threads) remain 90 messages
+sent in 87 threads about 86 proposals. Three proposals received a staff
+reply by email. The institutional and pilot counts are unchanged.
+
 ## Can three records cover only two attempts?
 
 In VSO’s [synthetic test][attempts], the dispatcher issued three identifiers, A, B and C.
@@ -1000,7 +1023,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 14時00分（日本時間）時点**
+**2026年12月23日 15時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1438,6 +1461,23 @@ VSOは[模擬注文の例](https://github.com/veritaschain/vcp-sdk/blob/adc72f0e
 | 元の価格 `151.230`、信頼済みの鍵なし | `INDETERMINATE` | ハッシュは一致した。署名を検証するための信頼済みの鍵がなかった。 |
 
 これはVSOが1件のイベントを使って実施した試験で、取引が執行されたかどうかは判断できない。先方から試験実施の報告はない。
+
+### オフラインの実行から利用条件はどこまで分かるか
+
+12月23日15時までに、メールとは別に行ったSDKの掲載提案に公開コメントが1件あった。
+担当者から、利用条件ごとに一次資料を示し、開発版の制約を明記するよう案内があった。
+
+VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1e62ea9282be077bd1dfb6298efe772c1798c/vcp/sdk/index.html)と[リポジトリのREADME](https://github.com/veritaschain/vcp-sdk/blob/adc72f0eadd3fb30e462b7d4ed51ec225e178c81/README.md)を確認した。
+[模擬注文の3通りの検証](#注文の変更と検証用の鍵の不足はどう見分けるか)も繰り返し、同じ結果を得た。
+準備後はオフラインで実行できた。決済カードの登録が必要かどうかは、どちらの文書にも明記されていないため不明とした。
+この実行で確認できるのは、今回の例で何を使ったかまでである。
+
+掲載手続きの次の段階では、根拠がある記述に出典を添え、確認できない条件は未確定のままにする。
+担当者からの案内は提出方法に関するもので、試験結果や掲載決定の報告はなかった。
+
+公開コメントと通知メールは**同じやり取り1件**として扱った。
+[メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)は引き続き86件、87スレッド、送信90通で、うち3件に担当者からメールで返信があった。
+機関への照会と試行提案の集計に変更はない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
