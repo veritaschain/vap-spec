@@ -1,0 +1,569 @@
+{
+  "contract": "LTEP-ROUND-2027-01-GAP-v0",
+  "records": {
+    "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"grant\",\"grant\":\"grant-1\",\"validFrom\":0,\"expiresAt\":30000}",
+      "signatures": [
+        [
+          "policy",
+          "v6XDRmoHeHS9x0wIvnSNAv6Isc1TcXtyck32rvmUblipnoy0e8t5d4oGduGUnG3KbOuDPxkW2MOW/JTxN9lNAw=="
+        ]
+      ]
+    },
+    "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"receipt-authority\",\"issuer\":\"receipt-1\",\"role\":\"RECEIPT_AUTHORITY\",\"validFrom\":0,\"validUntil\":110000}",
+      "signatures": [
+        [
+          "policy",
+          "zUDwCrYiAdkpSrK7r2JuKOtMsVrUadUybogsRMyg/yxIunuFZLm7mXxf4r9R7+1CiNxit/tzHCDqXeZLtCTMBg=="
+        ]
+      ]
+    },
+    "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"receipt\",\"issuer\":\"receipt-1\",\"grant\":\"grant-1\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"executedAt\":10000}",
+      "signatures": [
+        [
+          "receipt-1",
+          "ivy48q8Qdgvq/A/pYtVt9qsT9BwQ6gvQbQr2nfqgqxEf1p+HIWGtduhzHMwjJUEiw6ckJa/82n1Rn5oSWlHhDg=="
+        ]
+      ]
+    },
+    "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"first-proof\",\"receipt\":\"76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"genTime\":19999,\"accuracy\":1}",
+      "signatures": [
+        [
+          "archive",
+          "5mhcw+g8+zHL2pVIKWIP3Jt2dMkUUNcCYcRoYxXQGdHN/9+WjfEHu+liUmjkDhn6dxdDqYExrn9E/8bXxF47BA=="
+        ]
+      ]
+    },
+    "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"renewal\",\"route\":\"route-1\",\"firstProof\":\"3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d\",\"receipt\":\"76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"renewalUpper\":60000,\"firstDeadline\":70000,\"terminalProtectionUntil\":100000}",
+      "signatures": [
+        [
+          "archive",
+          "XFOue1Nl9GtbM5gKMNFv+Jm0UDz4YhozEmyVDLukJ253SiEKLudNQuodOXS9UqTnET6zzMiRloRLTcZSEZocAw=="
+        ]
+      ]
+    },
+    "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"historical-status\",\"target\":\"grant-1\",\"knownAt\":0,\"status\":\"GOOD\"}",
+      "signatures": [
+        [
+          "status",
+          "KJKSLcySj6kig7yfHnpp/xkpQkGgxNpXGIG18MIZEbsog4iwvwJJ0aLyTAPnz3K4eY9W8+vZXNWQPHBXnOUeBg=="
+        ]
+      ]
+    },
+    "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"history\",\"serial\":1,\"issuedAt\":0,\"coverageUntil\":90000}",
+      "signatures": [
+        [
+          "history",
+          "1KrTx87Ne/KazsCtHZCICn8n4ixLGDJHQYDnvk1mB9MseUBrbavNqaI6B0bIaaCQAigF9KXBIO/gXHfFk+zgBw=="
+        ]
+      ]
+    },
+    "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"history\",\"serial\":2,\"issuedAt\":45000,\"coverageUntil\":110000}",
+      "signatures": [
+        [
+          "history",
+          "M0xhknVBkamJV9HgFQAs/OEVm4oATT1ltRAV8tgDL7x+l8JnMsX3WMal74d9lbJZ798HM/t4At7uxNmCE9LrAg=="
+        ]
+      ]
+    },
+    "fba1c12e785b81bf48d34e8a066d4ad9a1e8c23642a97ae2a94f57693578aa5d": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"status\",\"target\":\"grant-1\",\"epoch\":2,\"status\":\"REVOKED\",\"revocationKind\":\"ORDINARY\",\"effectiveTime\":20001,\"publishedAt\":80000,\"nextUpdate\":110000}",
+      "signatures": [
+        [
+          "status",
+          "MD3NrlmXJSyTDt6esC22JWTqBer5pG7IURUw8HkVfbQrIHphiiO+3rd7+bXAfgpqsR8YM11fPmEgc0wfjVbDAA=="
+        ]
+      ]
+    },
+    "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"transfer\",\"serial\":2,\"predecessor\":1,\"oldRoot\":\"root-1\",\"newRoot\":\"root-2\",\"issuedAt\":45000}",
+      "signatures": [
+        [
+          "root-1",
+          "TVWjaXQe2wkLHAeIudCA8Zy9IsGDKk8jeQaTgfClm4D1UhAVN1lCStlLTlY+v1svZ9YBKUS5TFBm6utF6MBoBQ=="
+        ],
+        [
+          "root-2",
+          "1CsYxl8f2PnWYrBC1SG/ctX11Ol59jZIkc10Uhw1/66cq5/mMrBG41rsG8ynyRiXCneYUJbLiNXE0LdrjBphCw=="
+        ]
+      ]
+    },
+    "4ed4ba634fef2c4899dcf9d45164a239349e5c97b358be45f7642ceb0a10e0b3": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"status\",\"target\":\"grant-1\",\"epoch\":2,\"status\":\"REVOKED\",\"revocationKind\":\"ORDINARY\",\"effectiveTime\":20000,\"publishedAt\":80000,\"nextUpdate\":110000}",
+      "signatures": [
+        [
+          "status",
+          "pmPJULZzw45Z+3DgI1tS1UZCvOIkgFnTEuhmbrAuHERiGAXBi3mg91DGlQ7P2kD5sbbJKFD5MKibaHsEEdxQBQ=="
+        ]
+      ]
+    },
+    "bcf0f091e9b5cb46d8917e2708db78deebc046f74043be9634a3c9f631796604": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"status\",\"target\":\"grant-1\",\"epoch\":1,\"status\":\"GOOD\",\"publishedAt\":90000,\"nextUpdate\":110000}",
+      "signatures": [
+        [
+          "status",
+          "XmQsbTXavkDqNqIvsIcejZTBW5FCc2iMaP1QrhHvr8/CWIQziYPslRgGsBQhboIBHoUDzbLzIS698yD35zTSCA=="
+        ]
+      ]
+    },
+    "b9dce6e426b568f5eddccc48c497abc162935843e2bf07ebd6231b6e5e87b6d1": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"status\",\"target\":\"grant-1\",\"epoch\":1,\"status\":\"GOOD\",\"publishedAt\":90001,\"nextUpdate\":110000}",
+      "signatures": [
+        [
+          "status",
+          "fPTbtar47laz0wXuf4xhyXXbiREOoAr2Mv4/ZAAOQhgzhdxz4hjzf9oD2GrJFe9ONMC5AtotWLv6rdtxD7z/Ag=="
+        ]
+      ]
+    },
+    "83a1285f7ea1355e16bc9462941699888f575f38bba89464bc0e0cea9b81eec9": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"history\",\"serial\":2,\"issuedAt\":90000,\"coverageUntil\":110000}",
+      "signatures": [
+        [
+          "history",
+          "Um09XR1+d3fanO60hkU6CUStLsz+HCewtY2vs61BRhf+c+Nk0UseD5FpFzDVNDZ1MNZEcTWzyCYVbm77mzIKAg=="
+        ]
+      ]
+    },
+    "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"status\",\"target\":\"grant-1\",\"epoch\":1,\"status\":\"GOOD\",\"publishedAt\":80000,\"nextUpdate\":110000}",
+      "signatures": [
+        [
+          "status",
+          "KTZnvdeRIICov1lvi8Z/at7XTixQDqeBNnnQjl1UQruUpyOLki/azPlfxrkTvCspbxbZvnayawPczJOmdSnyCA=="
+        ]
+      ]
+    },
+    "d403b73163537abd748b12eb60ea8a9e64f911d5509f7b02ce8c784854246f53": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"history\",\"serial\":2,\"issuedAt\":90001,\"coverageUntil\":110000}",
+      "signatures": [
+        [
+          "history",
+          "GPriyDztQQLtjqqUYgrL4h3vbVez0LqwcalM28azot7mtj+yqfqTCpyY/gBFc78XqB6UbhVZwpB2TJ/GE3/MAQ=="
+        ]
+      ]
+    },
+    "2d2c19e3c7858214073af1ec60224e32535298ff4edfc192a44e771141da4320": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"renewal\",\"route\":\"route-1\",\"firstProof\":\"3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d\",\"receipt\":\"76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"renewalUpper\":60000,\"firstDeadline\":70000,\"terminalProtectionUntil\":90001}",
+      "signatures": [
+        [
+          "archive",
+          "jH31wc1yFG5n//56KQPO73Cog+CLGSy7jfTaT8M1g6IWK6sp2yescZ+HUj+ZngNlQusroU9jvmg2obW4q1aABA=="
+        ]
+      ]
+    },
+    "84a1dfa1fcacf7523a8a7cd8f83b8c8682de6811e52021c86ddb176277144de6": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"renewal\",\"route\":\"route-1\",\"firstProof\":\"3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d\",\"receipt\":\"76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"renewalUpper\":60000,\"firstDeadline\":70000,\"terminalProtectionUntil\":89999}",
+      "signatures": [
+        [
+          "archive",
+          "I1U5+zO66FbFcMKn9/DMqBcj3wfhwKZYc1PMRFq8DZ5cn6pZPKQY1rmThMGaP9g6XBYqidZmtpVreYTu0L5XDw=="
+        ]
+      ]
+    },
+    "3ac61a5e16ca00b02288527693ee9326ba84cf4441d70fc40a1134e75e51fa22": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"first-proof\",\"receipt\":\"76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"genTime\":29998,\"accuracy\":1}",
+      "signatures": [
+        [
+          "archive",
+          "yD3QzTBge/E7rTfXmTdfncKpBE1YEPJqspuJ1QiP5Tm19EHuLGbDedGx/H1DVyky68Ule2g/2n77uZMOgul4CQ=="
+        ]
+      ]
+    },
+    "7c86f55a07c4674064a5677a21da1cef41fa10aac1880a92639eec981808c5ac": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"renewal\",\"route\":\"route-1\",\"firstProof\":\"3ac61a5e16ca00b02288527693ee9326ba84cf4441d70fc40a1134e75e51fa22\",\"receipt\":\"76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"renewalUpper\":60000,\"firstDeadline\":70000,\"terminalProtectionUntil\":100000}",
+      "signatures": [
+        [
+          "archive",
+          "dOJsfwsBXo4aaXylD0Lt1CuhOG3dnWVl6dfay7Q79KD1tKA8aNlIbKVlmhyZJ2AIP2wDlAJEu3/j0pgwNvacDQ=="
+        ]
+      ]
+    },
+    "6e153e5b0bac8d91dc246cfdc92cb5605b5be89d1620964d2819a41eb8a51ec6": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"first-proof\",\"receipt\":\"76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"genTime\":29998,\"accuracy\":3}",
+      "signatures": [
+        [
+          "archive",
+          "9UF+quafGWFm87/bdxaBwX6/FoqFNHzVQMxHKRgWJzDHBAxx5s2Enamfy4NyWQlv0UQx+gDbY2rExNhWdf26Bw=="
+        ]
+      ]
+    },
+    "120a791a7a4e1690ad15c7d0a9b0eb4bf58726494b3406979d8c25a8e5b3dc07": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"renewal\",\"route\":\"route-1\",\"firstProof\":\"6e153e5b0bac8d91dc246cfdc92cb5605b5be89d1620964d2819a41eb8a51ec6\",\"receipt\":\"76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d\",\"actionDigest\":\"fdec6cb73012a9f717066e48fc70a1d184a1aa453ba9df948107662bd9e25196\",\"renewalUpper\":60000,\"firstDeadline\":70000,\"terminalProtectionUntil\":100000}",
+      "signatures": [
+        [
+          "archive",
+          "5wFyel/lQNTbNd1k4W7OJczJkP20h5oYuSUcOVh60nIHjn9aJU8F6vPknbQDxPQ3asAaK94bo0v0jXBJ4vxyCg=="
+        ]
+      ]
+    },
+    "e10b3f34c9e503bfb993ee82fa466e933ea578de37b992cc5d254f2578074eee": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"receipt-authority\",\"issuer\":\"receipt-1\",\"role\":\"RECEIPT_AUTHORITY\",\"validFrom\":0,\"validUntil\":10001}",
+      "signatures": [
+        [
+          "policy",
+          "Nmf6CztuWqfmC4FTFNY+aIcrYzX5xXi8Q42G02DWCFFNzl/TM4wX2oD3B0mqS21KmMuwK7jp/o6590uz8rJwAA=="
+        ]
+      ]
+    },
+    "a77f2c21254baaac7187c70d9809f7d70f0af26054e1e827eb4511dd3d2579ce": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"receipt-authority\",\"issuer\":\"receipt-1\",\"role\":\"RECEIPT_AUTHORITY\",\"validFrom\":0,\"validUntil\":9999}",
+      "signatures": [
+        [
+          "policy",
+          "i4uQHu2efKbYa0oXe/KmDtaF/0AyGZVUiANOupPHkUgcT4mRy9w6f+HU+NxQlX2mxmMO4fVTi6oR6aKWRwF2BA=="
+        ]
+      ]
+    },
+    "aa89d8aadd49ea65dda457e7f3a8ffb7d60823ad46cccaa875d1b8f21b5f6e06": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"status\",\"target\":\"grant-1\",\"epoch\":2,\"status\":\"REVOKED\",\"revocationKind\":\"COMPROMISE\",\"compromiseStart\":19999,\"publishedAt\":90001,\"nextUpdate\":110000}",
+      "signatures": [
+        [
+          "status",
+          "cRkh1s1I6m4w7cngzi2cg1Ccaref+gQ8F+CsxKlRCJzrXCHYdmliEKYBEO5pch5+9KFv1d6qkk2dcJCU9PPnBQ=="
+        ]
+      ]
+    },
+    "41b502d3685eb423fb696e866f5765a8d49df126db84d775ca4ed20d4e135955": {
+      "signedText": "{\"contract\":\"LTEP-ROUND-2027-01-GAP-v0\",\"domain\":\"urn:ltep:round:2027-01:gap\",\"kind\":\"transfer\",\"serial\":3,\"predecessor\":2,\"oldRoot\":\"root-2\",\"newRoot\":\"root-3\",\"issuedAt\":90001}",
+      "signatures": [
+        [
+          "root-3",
+          "lIDgupCLdHkUnDuS725gGow6ZwlEEulDT6EJr+rgs/wTbHLW4dWFuDtG2/GVYDTOSgdPg1TsWvYcwvRjcWudAQ=="
+        ]
+      ]
+    }
+  },
+  "cases": {
+    "M03-control": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "fba1c12e785b81bf48d34e8a066d4ad9a1e8c23642a97ae2a94f57693578aa5d"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M03-variant": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "4ed4ba634fef2c4899dcf9d45164a239349e5c97b358be45f7642ceb0a10e0b3"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M04-control": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "bcf0f091e9b5cb46d8917e2708db78deebc046f74043be9634a3c9f631796604"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M04-variant": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "b9dce6e426b568f5eddccc48c497abc162935843e2bf07ebd6231b6e5e87b6d1"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M05-control": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "83a1285f7ea1355e16bc9462941699888f575f38bba89464bc0e0cea9b81eec9"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M05-variant": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "d403b73163537abd748b12eb60ea8a9e64f911d5509f7b02ce8c784854246f53"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M06-control": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "2d2c19e3c7858214073af1ec60224e32535298ff4edfc192a44e771141da4320",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M06-variant": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "84a1dfa1fcacf7523a8a7cd8f83b8c8682de6811e52021c86ddb176277144de6",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M07-control": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3ac61a5e16ca00b02288527693ee9326ba84cf4441d70fc40a1134e75e51fa22",
+      "renewal": "7c86f55a07c4674064a5677a21da1cef41fa10aac1880a92639eec981808c5ac",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M07-variant": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "6e153e5b0bac8d91dc246cfdc92cb5605b5be89d1620964d2819a41eb8a51ec6",
+      "renewal": "120a791a7a4e1690ad15c7d0a9b0eb4bf58726494b3406979d8c25a8e5b3dc07",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M08-control": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "e10b3f34c9e503bfb993ee82fa466e933ea578de37b992cc5d254f2578074eee",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "M08-variant": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "a77f2c21254baaac7187c70d9809f7d70f0af26054e1e827eb4511dd3d2579ce",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "F01-control": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091",
+        "aa89d8aadd49ea65dda457e7f3a8ffb7d60823ad46cccaa875d1b8f21b5f6e06"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "F01-variant": {
+      "K": 90001,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091",
+        "aa89d8aadd49ea65dda457e7f3a8ffb7d60823ad46cccaa875d1b8f21b5f6e06"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5"
+      ]
+    },
+    "F02-control": {
+      "K": 90000,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5",
+        "41b502d3685eb423fb696e866f5765a8d49df126db84d775ca4ed20d4e135955"
+      ]
+    },
+    "F02-variant": {
+      "K": 90001,
+      "actionText": "{\"operation\":\"synthetic-op-1\",\"grant\":\"grant-1\",\"executedAt\":10000,\"domain\":\"urn:ltep:round:2027-01:gap\"}",
+      "grant": "5b45ab3aef17a7660ba9ebd37a9c195f303537dfeeb0544945af54d6a6f16441",
+      "authority": "5c9185c99651d60b3713929d6b90a66621600df2292f27675d55b75e59b3d711",
+      "receipt": "76c99e0f9cc23d0dabe41ca709309fdb49e26db3b76008e44037e9b5a05ccb8d",
+      "firstProof": "3d9ea8df0a5303e379ee5c7468e7228ce743a405d40fe55f88617ba91d93053d",
+      "renewal": "908bc2a822ddb7386fac1a554abff2a7bedd42df40b256a4816a9b9c3b793702",
+      "historicalStatus": "ea7ff6a336b2f45965f700f00c3a73f47087fcc00859b3cf444d677b2ab9a2a7",
+      "historicalHistory": "320ff82db0158d11b6b325cfe8d17b4c0f91595b2018c01ac01682fdbd53036d",
+      "histories": [
+        "609f2d1f0de5f7627ced721971da96136b57316c8992d004e422f0b41c97535a"
+      ],
+      "statuses": [
+        "a875adf4a786ee4e43f49f4b61778d3e9f2f65834f77a57c6bd0d0c42035a091"
+      ],
+      "transfers": [
+        "67ed2441ee6ca1407166c88ea02a545d77d52676fab37083694ea67c8f695fc5",
+        "41b502d3685eb423fb696e866f5765a8d49df126db84d775ca4ed20d4e135955"
+      ]
+    }
+  }
+}
