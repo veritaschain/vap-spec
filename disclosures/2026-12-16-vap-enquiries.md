@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 11:00 JST (02:00 UTC)** · [日本語](#日本語)
+**23 December 2026, 12:00 JST (03:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -443,6 +443,30 @@ notice. A separate web form acknowledged a classroom exercise about refunds.
 That receipt is outside the email count, as are the three earlier web receipts.
 Editors have replied in two earlier threads. VSO awaits their decisions.
 The new messages add no technical assessments or test results.
+
+## What did the next 16 submissions add?
+
+Between 11:00 and 12:00 JST on 23 December, VSO sent 16 emails to editors
+and directories. Each opened a new thread. This brings the 22–23 December
+total to **68 outgoing emails in 65 threads**, including the three
+[follow-ups counted at 11:00](#why-do-52-emails-appear-in-49-threads).
+
+| Subject | New threads | What a reviewer could check |
+| --- | ---: | --- |
+| Teaching materials | 3 | Which record shows where a refund went? The destination shown today may differ from the one shown at approval. |
+| [Payment records](2026-12-21-vap-payment-count.md) | 3 | In the simulation, a status lookup and a later read of the stored result both showed settlement. The balance changed once. |
+| Photo evidence | 3 | Does the photo match its capture record? Trust in the signing device and the accuracy of the scene require separate evidence. |
+| Authority and execution | 3 | Who authorised the action, what decision did the system record and [did the model start](#does-the-approval-decision-control-which-model-starts)? |
+| Incomplete or edited logs | 2 | Did the export omit a listed result? Which fields did the system [screen before recording](../experiments/secret-value-screening/README.md), and which did it later redact? |
+| VCP tools | 2 | Can a reader preserve the exact timestamp when exchanging data? Can the reviewer distinguish a changed order from a missing verification key? |
+
+Two automated replies acknowledged receipt. A third contained no substantive
+answer. The number of threads with an editor’s reply remains **two**.
+VSO awaits decisions on the new submissions.
+
+Two other notices concerned a single directory form. VSO completed the
+domain check. The notices add no email submission and confirm no listing,
+technical assessment or adoption. The institutional and pilot counts are unchanged.
 
 ## Can three records cover only two attempts?
 
@@ -902,7 +926,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 11時00分（日本時間）時点**
+**2026年12月23日 12時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1258,6 +1282,27 @@ VSOは、当初のニュース投稿に続く記事を想定しているか、�
 先の3通を含め、ウェブ投稿の受付はメールの送信数から除外した。
 編集担当者から返信があったのは先の2件で、掲載の判断を待っている。
 新たな技術評価や試験結果は加わっていない。
+
+### その後の16通で何を紹介したか
+
+12月23日11時から12時までに、VSOは編集部や資料の掲載窓口へ16通を送った。すべて新規スレッドだった。
+[11時までの追加送信3通](#送信52通に対してスレッドが49件なのはなぜか)を含め、12月22〜23日の送信は**65スレッドで計68通**となった。
+
+| 題材 | 新規スレッド | 資料から確認できること |
+| --- | ---: | --- |
+| 教材 | 3 | 実際の返金先はどの記録で分かるか。現在の画面に表示される返金先は、承認時に確認したものと異なる場合がある。 |
+| [決済記録](2026-12-21-vap-payment-count.md#日本語) | 3 | 模擬送金では、結果の照会と保存した結果の再表示の両方で決済済みと表示された。残高の変化は1回だった。 |
+| 写真の記録 | 3 | 写真は撮影記録と一致するか。署名した端末を信頼できるか、写っている状況が事実かを判断するには、それぞれ別の証拠が必要になる。 |
+| 権限と実行 | 3 | 誰が許可し、システムがどの判断を記録したか。[モデルは起動したか](#承認がなければモデルの起動を止められるか)。 |
+| 欠落や編集のあるログ | 2 | 一覧にある結果が出力から抜けていないか。[記録前の秘密情報検査](../experiments/secret-value-screening/README.md#日本語要約)の対象はどの項目か。共有時に伏せたのはどの項目か。 |
+| VCPのツール | 2 | データの受け渡しで時刻の精度を保てるか。注文内容の変更と検証用の鍵がない場合を区別できるか。 |
+
+自動返信3通のうち2通は受領の通知で、残る1通には具体的な回答がなかった。
+編集担当者から返信のあったスレッドは引き続き**2件**。今回の提案は掲載の判断を待っている。
+
+別に届いた通知2通は、掲載フォームでの申請1件に関するものだった。VSOはドメインの確認を済ませた。
+この2通はメールでの提案数に加えていない。掲載、技術評価、採用のいずれも確認できない。
+機関への照会と試行提案の集計に変更はない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
