@@ -319,6 +319,10 @@ ask which write a late confirmation identifies and whether that write met its de
 [Seven comparisons](./experiments/publication-review/for-review/README.md#deadlines)
 reuse those records to test separate deadlines for the write, the reply and downstream processing.
 
+[Did the retry cause a second payment?](./experiments/recovery-evidence/README.md)
+Use the [bilingual worksheet](./experiments/recovery-evidence/worksheet.md) to check payment
+and booking records, changes to an approved order and gaps in network monitoring across 22 synthetic cases.
+
 [Review a USD 500 invoice](./experiments/invoice-review/worksheet.md) on paper or with Node.js.
 Follow a payment back to the vendor record, compare order revisions and distinguish batch acceptance
 from individual outcomes. Use one signed checkpoint to test which comparisons the available records support.
