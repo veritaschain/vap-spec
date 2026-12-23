@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 09:02 JST (00:02 UTC)** · [日本語](#日本語)
+**23 December 2026, 10:00 JST (01:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -397,7 +397,25 @@ submission or replace it. VSO awaits clarification. The editor reported
 no publication decision or technical assessment.
 
 Across the 35 submissions, two editors replied and VSO sent two follow-ups.
-The question on 23 December brings the total to **37 outgoing emails**.
+Those exchanges account for 37 outgoing emails.
+
+## What did the four new messages cover?
+
+On the morning of 23 December, VSO sent four more emails. Two drew
+automatic acknowledgements. Neither confirmed an editorial decision or
+a technical assessment.
+
+| Material VSO shared | What a reader can check | Response by 10:00 JST |
+| --- | --- | --- |
+| Audit worksheet | Which execution records show how many shares changed hands? Two notifications alone do not establish the number of shares traded. | Automatic acknowledgement |
+| A source for an earlier VCP edition | Does the cited edition match the one the article described? | Automatic acknowledgement |
+| A redacted log | Can a reviewer trace the shared copy to the original and the edits? The copy alone cannot show whether all sensitive values were removed. | No reply |
+| [Model start simulation](#does-the-approval-decision-control-which-model-starts) | Did the model start after a refusal? Match the start observation to the same attempt. A missing observation leaves the outcome open. | No reply |
+
+All four await a reply from an editor. The 22–23 December total comes
+to **41 outgoing emails** across 39 threads. Editors have replied in two of the earlier
+threads. The three web receipts above remain separate.
+These messages add no new test results.
 
 ## Can three records cover only two attempts?
 
@@ -857,7 +875,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 9時02分（日本時間）時点**
+**2026年12月23日 10時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1170,7 +1188,23 @@ VSOは、当初のニュース投稿に続く記事を想定しているか、�
 掲載が決まったかどうかは未確認で、技術評価の報告もない。
 
 初回送信35通のうち2通に編集担当者が返信した。VSOからの追加送信は23日の質問を含めて2通で、
-この一連のやり取りでVSOが送ったメールは**計37通**となった。
+ここまでの送信は計37通となった。
+
+### 新たに送った4通で何を紹介したか
+
+12月23日午前、VSOはさらに4通のメールを送った。うち2通に自動受付が届いた。
+いずれも掲載の判断や技術評価には触れていない。
+
+| 紹介した資料 | 読者が確認できること | 10時00分（日本時間）時点の状況 |
+| --- | --- | --- |
+| 監査用のワークシート | 実際に何株の売買が成立したか、どの約定記録で確かめられるか。通知が2件あるだけでは株数は分からない。 | 自動受付 |
+| VCPの旧版の資料 | 記事が扱った版と参照先の版は一致するか。 | 自動受付 |
+| 秘匿化したログ | 共有用コピーから原本と編集履歴をたどれるか。コピーだけでは秘密情報をすべて取り除いたかは分からない。 | 返信なし |
+| [モデル起動の模擬試験](#承認がなければモデルの起動を止められるか) | 拒否後にモデルが起動したか。同じ試行に対応する起動の観測記録を照合する。観測記録がなければ起動の有無は判断できない。 | 返信なし |
+
+4件とも担当者からの返信を待っている。12月22〜23日の送信は39スレッドで**計41通**となった。
+編集担当者から返信があったのは先の2件。前述のウェブ投稿に対する自動受付3通は別に扱った。
+今回の連絡で新たな試験結果は加わっていない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
