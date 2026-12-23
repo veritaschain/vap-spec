@@ -327,7 +327,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,147 emails sent and 109 staff replies from 97 of 1,026 institutions as of 08:05 JST on 23 December.
+  records 1,148 emails sent and 110 staff replies from 98 of 1,026 institutions as of 09:02 JST on 23 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
   [Can three records cover only two attempts?](./disclosures/2026-12-16-vap-enquiries.md#can-three-records-cover-only-two-attempts)
   See how one duplicate hides a gap in the total and what a reviewer needs to check the outcome
@@ -376,7 +376,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The test balances change once. Compare that receipt with two different amounts
   ([日本語](./disclosures/2026-12-21-vap-payment-count.md#日本語)).
   After two delay notices, [the resend failed](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
-  VSO now awaits [911 first replies and 27 further replies](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures).
+  VSO now awaits [910 first replies and 27 further replies](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures).
   On one open enquiry, the next step falls to VSO ([日本語](./disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)).
   Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
@@ -418,6 +418,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which time is missing?](./disclosures/2026-12-19-vap-policy-history.md#which-time-is-missing)
   Compare a missing deadline with an unknown renewal time
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#どの時刻が分からないのか)).
+- [What shows that a provider deleted a copy?](./disclosures/2026-12-16-vap-enquiries.md#what-shows-that-a-provider-deleted-a-copy)
+  Compare what a deadline, a request receipt and a provider’s statement tell a reviewer
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#事業者がどの複製を削除したか何で確認できるか)).
 - [Which copies does a deletion record cover?](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#which-copies-does-a-deletion-record-cover)
   compares four scopes against the same record for active files
   ([日本語](./disclosures/2026-12-19-vap-enquiry-follow-ups.md#削除記録はどの複製を対象にするか)).
@@ -481,7 +484,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 08:05 JST on 23 December, staff at 97 of 1,026 institutions had sent 109 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 09:02 JST on 23 December, staff at 98 of 1,026 institutions had sent 110 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 
