@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 19:02 JST (10:02 UTC)** · [日本語](#日本語)
+**23 December 2026, 20:10 JST (11:10 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -304,8 +304,10 @@ is which record would show that the deployed version had approval before
 its first use. VSO now awaits a further reply. The two outgoing messages
 concern the same enquiry. No one has confirmed a review or reported a result.
 
-By 22 December, VSO had sent [88 other initial emails and eleven follow-ups][separate].
-Staff at ten institutions sent thirteen replies in that group. The table and totals above exclude that group.
+By 23 December, VSO had sent [88 other initial emails and twelve follow-ups][separate].
+Staff at eleven institutions sent fourteen replies in that group. The latest reply
+clarified the office’s remit and left the [technical question](2026-12-18-vap-enquiry-updates.md#does-a-missing-receipt-mean-the-installation-failed)
+unanswered. The table and totals above exclude that group.
 
 After the 10:47 JST count on 19 December, VSO sent a [separate request for feedback](2026-12-19-vap-policy-history.md)
 about interpreting a result after a policy change. Three people sent six
@@ -676,6 +678,9 @@ notice added no staff reply.
 | Submission guidance and VSO’s reply | 0 | 0 | 1 | 1 |
 | **Total at 19:02** | **135** | **137** | **142** | **5** |
 
+By 20:10 JST, a delay notice had arrived for a fourth proposal. Delivery
+remains unconfirmed for all four. Each is already in the table. VSO sent
+no duplicates and counted no staff replies from these notices.
 The institutional and pilot counts are unchanged.
 
 ## What if the archive lacks a signed receipt?
@@ -1149,7 +1154,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 19時02分（日本時間）時点**
+**2026年12月23日 20時10分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1387,8 +1392,9 @@ VSOはお礼を伝え、その後、確認できる人が見つかったかを�
 論点は、実際に使ったモデルの版が初回の利用前に承認されていたと、どの記録から確認できるか。
 VSOの送信2通は同じ照会に含め、現在は続報を待っている。確認作業の実施が決まったとの連絡や結果の報告はない。
 
-12月22日時点で、VSOは別に[初回のメール88通と追加連絡11通][separate-ja]を追跡している。
-このグループでは10機関の担当者から計13通の返信があった。上の表と集計には含めていない。
+12月23日時点で、VSOは別に[初回のメール88通と追加連絡12通][separate-ja]を追跡している。
+このグループでは11機関の担当者から計14通の返信があった。直近の回答は所管についての説明で、
+[インストールの成否をどう確かめるか](2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)は未解決のままだ。上の表と集計には含めていない。
 
 12月19日10時47分の集計後、VSOは[判定基準の変更後に過去の結果をどう読むか](2026-12-19-vap-policy-history.md#日本語)について
 別途意見を求めた。3人から計6通の技術的な回答があり、VSOは6通すべてに返信した。
@@ -1696,7 +1702,8 @@ VSOは案内にお礼を伝え、提出ページを確認した。提案を続�
 | 提出方法の案内とVSOからのお礼 | 0 | 0 | 1 | 1 |
 | **19時2分時点の累計** | **135** | **137** | **142** | **5** |
 
-機関への照会と試行提案の集計に変更はない。
+20時10分までに、別の提案1件にも配信遅延の通知が届いた。配信結果が未確定の4件はすべて上の表に含まれる。
+VSOは再送していない。遅延通知は担当者の返信に含めておらず、機関への照会と試行提案の集計に変更はない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
