@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 16:00 JST (07:00 UTC)** · [日本語](#日本語)
+**23 December 2026, 16:09 JST (07:09 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -268,16 +268,16 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 
 | Opened (JST) | Enquiries | Emails sent | Institutions replying | Staff replies | First pending | Further pending |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 14 Dec | 117 | 154 | 27 | 34 | 88 | 5 |
+| 14 Dec | 117 | 155 | 27 | 34 | 88 | 6 |
 | 15 Dec | 71 | 80 | 4 | 6 | 62 | 1 |
 | 16 Dec | 295 | 319 | 25 | 25 | 264 | 9 |
 | 17 Dec | 543 | 595 | 42 | 45 | 496 | 12 |
-| **Total** | **1026** | **1148** | **98** | **110** | **910** | **27** |
+| **Total** | **1026** | **1149** | **98** | **110** | **910** | **28** |
 
-- **1,148 emails** comprise 1,026 initial messages, 28 resends or changes of address and 94 follow-ups.
+- **1,149 emails** comprise 1,026 initial messages, 28 resends or changes of address and 95 follow-ups.
   VSO also used web forms for two of these enquiries.
-- **937 enquiries** await a reply. Of these, 910 await a first staff reply and 27 a further reply.
-  Of the 89 outside the waiting list, 71 had a staff reply, 15 had delivery or mailbox issues
+- **938 enquiries** await a reply. Of these, 910 await a first staff reply and 28 a further reply.
+  Of the 88 outside the waiting list, 70 had a staff reply, 15 had delivery or mailbox issues
   and three received only procedural notices. The two unsent letters concern one staff reply
   and one procedural notice. Two other procedural notices still await a decision.
   By 10:47 JST on 19 December, seven delay notices concerned five enquiries. Three original attempts
@@ -297,11 +297,12 @@ VSO closed those six enquiries. For the [remaining enquiry](#which-build-generat
 VSO sent a clarification and awaits a further reply. Its earlier automated
 receipt was already in the previous count of 151.
 
-A separate enquiry in the 14 December row received a second staff reply.
-VSO acknowledged it. The row gains one staff reply and one outgoing email.
-The number of institutions stays the same. This enquiry remains open.
-Since VSO has the next step, the count awaiting a further reply falls by one.
-The exchange added no technical assessment.
+On another enquiry opened on 14 December, staff offered to check whether
+a colleague could review a model approval example. VSO acknowledged that
+second reply and later asked whether a reviewer was available. The question
+is which record would show that the deployed version had approval before
+its first use. VSO now awaits a further reply. The two outgoing messages
+concern the same enquiry. No one has confirmed a review or reported a result.
 
 By 22 December, VSO had sent [88 other initial emails and eleven follow-ups][separate].
 Staff at ten institutions sent thirteen replies in that group. The table and totals above exclude that group.
@@ -368,7 +369,7 @@ another subject added no finding and required no further reply. All these
 messages fall outside both enquiry counts and the pilot figures.
 
 The [16 December record at 21:58 JST][earlier] covers only the first row. It is included in the total.
-Since 13:37 JST on 17 December, VSO has sent eleven follow-ups for the 14 December row,
+Since 13:37 JST on 17 December, VSO has sent twelve follow-ups for the 14 December row,
 three for 15 December, nineteen for 16 December and 35 for 17 December.
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
@@ -576,15 +577,22 @@ count as emails and each opened a thread. The proposal counts once.
 | --- | ---: | ---: | ---: |
 | [Through 15:00 on 23 December](#why-did-86-proposals-produce-87-threads) | 86 | 87 | 90 |
 | 15:00 to 16:00 | 30 | 31 | 31 |
-| **Total since 22 December** | **116** | **118** | **121** |
+| 16:00 to 16:09 | 5 | 5 | 5 |
+| **Total since 22 December** | **121** | **123** | **126** |
 
-The 121 emails include four earlier follow-ups and one change of address.
+The 126 emails include four earlier follow-ups and one change of address.
 Two delivery attempts failed across both periods. VSO has no confirmation
 that the second address received the proposal. An automatic absence notice
 on another proposal adds no staff reply. Staff have replied by email on
 **three proposals** to date. VSO awaits replies on all 30 new proposals.
 
-Each proposal appears once under its main question, even if it covered two checks.
+Five more proposals followed by 16:09 JST. One asks how to tell whether an
+agent changed only the field a supervisor approved. A reviewer could compare
+the approval, the arguments the agent sent and the fields the system changed.
+The other four cover image files, queued starts, event counts and software
+builds. All five await replies.
+
+The table groups the 30 proposals sent between 15:00 and 16:00 by their main question.
 
 | Main question | Proposals | What could a reviewer compare? |
 | --- | ---: | --- |
@@ -596,7 +604,7 @@ Each proposal appears once under its main question, even if it covered two check
 | What remained open after a cancellation request? | 1 | Match the venue’s response to the order and any partial fills. |
 
 These are questions VSO proposed. No new message confirmed publication,
-technical evaluation or adoption. The institutional and pilot counts are unchanged.
+technical evaluation or adoption. These submissions fall outside the institutional and pilot counts.
 
 ## What if the archive lacks a signed receipt?
 
@@ -1069,7 +1077,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 16時00分（日本時間）時点**
+**2026年12月23日 16時09分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1280,15 +1288,15 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 
 | 照会開始日（日本時間） | 照会件数 | 送信通数 | 返信した機関数 | 担当者の返信通数 | 初回返信待ち | 続報待ち |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 12月14日 | 117 | 154 | 27 | 34 | 88 | 5 |
+| 12月14日 | 117 | 155 | 27 | 34 | 88 | 6 |
 | 12月15日 | 71 | 80 | 4 | 6 | 62 | 1 |
 | 12月16日 | 295 | 319 | 25 | 25 | 264 | 9 |
 | 12月17日 | 543 | 595 | 42 | 45 | 496 | 12 |
-| **合計** | **1026** | **1148** | **98** | **110** | **910** | **27** |
+| **合計** | **1026** | **1149** | **98** | **110** | **910** | **28** |
 
-- **送信1,148通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡94通。2件ではウェブフォームも利用した。
-- **回答待ち937件**のうち、910件は担当者からの初回返信を、27件は続報を待っている。
-  回答待ちから外した89件のうち、71件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
+- **送信1,149通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡95通。2件ではウェブフォームも利用した。
+- **回答待ち938件**のうち、910件は担当者からの初回返信を、28件は続報を待っている。
+  回答待ちから外した88件のうち、70件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
   12月19日10時47分時点では5件の照会に遅延通知が計7通届いていた。3件は初回の配信結果が未確定で、2件は不達が確定していた。
   不達となった1件の再送分に遅延通知が2通届き、累計は**同じ5件に対して9通**となった。
@@ -1302,9 +1310,10 @@ VSOは5機関にお礼を伝え、もう1機関には[演習で確認できる�
 [残る1件](#警告を出したのはどの版か)には補足説明を送り、続報を待っている。
 この照会の自動受付は前回の通知151件に含まれていた。
 
-12月14日に始めた別の照会では、担当者から2通目の返信があり、VSOはお礼を伝えた。
-14日の行に担当者の返信とVSOの送信を各1通加え、返信した機関数は据え置いた。
-照会は継続中だが、次はVSOが対応するため、続報待ちから1件を外した。新たな技術評価の報告はない。
+12月14日に始めた別の照会では、モデルの承認例を確認できる人がいるか同僚に尋ねると、担当者から2通目の返信があった。
+VSOはお礼を伝え、その後、確認できる人が見つかったかを尋ねた。
+論点は、実際に使ったモデルの版が初回の利用前に承認されていたと、どの記録から確認できるか。
+VSOの送信2通は同じ照会に含め、現在は続報を待っている。確認作業の実施が決まったとの連絡や結果の報告はない。
 
 12月22日時点で、VSOは別に[初回のメール88通と追加連絡11通][separate-ja]を追跡している。
 このグループでは10機関の担当者から計13通の返信があった。上の表と集計には含めていない。
@@ -1358,7 +1367,7 @@ VSOは表現について説明とお礼を1通ずつ送った。その後、別�
 いずれも二つの照会集計と試行の件数から除外した。
 
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
-17日13時37分以降の追加連絡は、14日分が11通、15日分が3通、16日分が19通、17日分が35通。
+17日13時37分以降の追加連絡は、14日分が12通、15日分が3通、16日分が19通、17日分が35通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
 ### 編集部からの依頼で何が分かったか
@@ -1535,13 +1544,18 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 | --- | ---: | ---: | ---: |
 | [12月23日15時まで](#提案86件に対してスレッドが87件あるのはなぜか) | 86 | 87 | 90 |
 | 15時から16時まで | 30 | 31 | 31 |
-| **12月22日からの累計** | **116** | **118** | **121** |
+| 16時から16時9分まで | 5 | 5 | 5 |
+| **12月22日からの累計** | **121** | **123** | **126** |
 
-送信121通には、前の集計までの追加連絡4通と今回の宛先変更による再送1通を含む。
+送信126通には、前の集計までの追加連絡4通と今回の宛先変更による再送1通を含む。
 不達は累計2通で、今回の別窓口への到達は未確認。別の提案に届いた不在の自動通知は担当者の返信に含めていない。
 担当者からメールで返信があった提案は累計**3件**。新規30件はすべて回答待ち。
 
-複数の確認方法を紹介した提案も、主な問いに沿って1件ずつ数えた。
+その後、16時9分までに5件を追加で提案した。1件では、AIエージェントが上司の承認した項目だけを変更したかを取り上げた。
+承認記録、エージェントが送った引数、実際に変更された項目を照合する例を示した。
+ほかの4件は画像ファイル、待ち行列からの起動、事象の件数、ソフトウェアのビルドを扱った。5件とも回答待ち。
+
+次の表では、15時から16時までに送った30件を主な問いに沿って1件ずつ数えた。
 
 | 主な問い | 提案数 | 確認する記録 |
 | --- | ---: | --- |
@@ -1553,7 +1567,7 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 | 取消依頼後に注文がどれだけ残ったか | 1 | 注文に対する取引所の応答と部分約定の記録を照合する。 |
 
 以上はVSOが提案した問いで、掲載決定、技術評価、採用を新たに確認できたものはない。
-機関への照会と試行提案の集計に変更はない。
+これらの提案は機関への照会と試行提案の集計に含めていない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
