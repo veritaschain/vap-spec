@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 20:10 JST (11:10 UTC)** · [日本語](#日本語)
+**23 December 2026, 21:00 JST (12:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -692,9 +692,29 @@ applied to the receipt or when it expired. That expiry could set the
 earliest deadline for the first timestamp.
 
 Under the rule described to VSO, preservation remains **indeterminate**
-if any required signed record is missing. VSO suggested listing the
-required records and documenting this example. VSO did not run the
-other implementation. This exchange falls outside the submission counts.
+if any required signed record is missing.
+
+### Can a key lookup settle the preservation result?
+
+A follow-up explained why a reader’s output differed from the expected
+results. The reader checked whether it could find the key. The rule also
+requires the package to retain each signed record needed to establish
+the first timestamp deadline.
+
+| Missing record | Does the policy list the key? | Expected preservation result in this example |
+| --- | --- | --- |
+| Execution receipt | Yes | `INDETERMINATE` |
+| Certificate status record | Yes | `VALID` |
+
+The receipt supplies evidence of which certificate applied. The status
+record in the second example is not required to establish that deadline.
+Here, `VALID` answers only the preservation question. Whether to accept
+the action today is a separate decision.
+
+VSO suggested listing the required records alongside the receipt example
+and thanked the reviewer for the comparison. The table shows expected
+results. VSO did not run the other implementation. The follow-up adds
+no test result and leaves the enquiry, submission and pilot totals unchanged.
 
 ## Can three records cover only two attempts?
 
@@ -1154,7 +1174,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 20時10分（日本時間）時点**
+**2026年12月23日 21時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1712,8 +1732,23 @@ VSOは再送していない。遅延通知は担当者の返信に含めてお�
 この有効期限が、最初のタイムスタンプを取得すべき最も早い期限を決める場合がある。
 
 先方が説明した判定規則では、必須の署名付き記録が一つでも欠けると、保存状態は**判定不能**になる。
-VSOは必要な記録の一覧とこの例を文書に明記するよう提案した。先方の実装はVSOでは実行していない。
-このやり取りは掲載提案の集計に含めていない。
+
+#### 鍵が見つかれば保存状態を判定できるか
+
+続報で、読み取りプログラムの判定と期待値が異なる理由が分かった。プログラムは鍵を見つけられるかを調べた。
+判定規則では、最初のタイムスタンプの期限を特定するために必要な署名付き記録がすべて残っていることも求めている。
+
+| 欠けた記録 | ポリシーに鍵の記載があるか | この例での保存状態の期待値 |
+| --- | --- | --- |
+| 実行時の受領記録 | あり | `INDETERMINATE`（判定不能） |
+| 証明書の状態記録 | あり | `VALID`（有効） |
+
+受領記録は、どの証明書を使ったかを示す。二つ目の例では、期限の特定に証明書の状態記録を必要としない。
+ここでの「有効」は保存状態だけを指す。現時点でその操作を受け入れるかは別に判断する。
+
+VSOは必須の記録を受領記録の例とともに明記するよう提案し、比較へのお礼を伝えた。
+表に示したのは期待値で、VSOは先方の実装を実行していない。今回の続報で試験結果は増えておらず、
+照会、掲載提案、試行提案の集計にも変更はない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
