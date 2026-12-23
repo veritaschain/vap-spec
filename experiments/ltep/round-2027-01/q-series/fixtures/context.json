@@ -1,0 +1,76 @@
+{
+  "domain": "LTEP-Q-ITEMS-v0",
+  "knowledgeTime": 90000,
+  "policy": {
+    "Certificate": {
+      "spki": "MCowBQYDK2VwAyEAITHtz/vxaiOi7iocDNOmT1Uouzmt0geGr573aS++cZw=",
+      "keyUntil": 130000
+    },
+    "OrganizationAuthorization": {
+      "spki": "MCowBQYDK2VwAyEAGNIDzRdxvBgyW1zm3tLUd19vLb9fPAi/Wyin5ZfidoE=",
+      "keyUntil": 130100
+    },
+    "OperationPermit": {
+      "spki": "MCowBQYDK2VwAyEA+uxGiED27iFu5yN1Jw1kCwHsrRM6fKTa0Nl56WSejGo=",
+      "keyUntil": 130200
+    },
+    "ExecutionReceipt": {
+      "spki": "MCowBQYDK2VwAyEAnIJegd8ka/MQpGcPb+wx49YWFT9/8wRxMK8ocs0z570=",
+      "keyUntil": 130300
+    },
+    "ExecutionBindingEvidence": {
+      "spki": "MCowBQYDK2VwAyEAHfWVw75/4gwaap9LiZVU5KH7sd7clUFJEdfLl57w8vc=",
+      "keyUntil": 130400
+    },
+    "OrganizationDelegationPath": {
+      "spki": "MCowBQYDK2VwAyEAyDrsIFWAwr6LuxmF+9L/DF5zHHcIuKktIaxD/Es0iaU=",
+      "keyUntil": 130500
+    },
+    "OrganizationApprovalSet": {
+      "spki": "MCowBQYDK2VwAyEAcyz9ZZVkhNotPc80ya8Dfq8k7jMW9+LzWdSn8UTWlj0=",
+      "keyUntil": 130600
+    },
+    "OrganizationDelegationStatus": {
+      "spki": "MCowBQYDK2VwAyEA62ZL3kr0oAda9sHVk3hfx2Y5cDpXIAfzMADa9r739Tc=",
+      "keyUntil": 130700
+    },
+    "RegistrationAuthorization": {
+      "spki": "MCowBQYDK2VwAyEAs31dUnI6OuIEnuHeria2k8kje3Q0gCKZM+C7ltx6VlM=",
+      "keyUntil": 130800
+    },
+    "SIM": {
+      "spki": "MCowBQYDK2VwAyEAKJYxO5UKy/tmZkJGcmMr2LtBLQG0uRKd8AY5LeTxCy8=",
+      "keyUntil": 130900
+    },
+    "SignaturePolicy": {
+      "spki": "MCowBQYDK2VwAyEAkBAfOT6iMXO/xhw4rgKQa3ZEU77rcPrVtOplGACgyPU=",
+      "keyUntil": 131000
+    },
+    "CertificateStatus": {
+      "spki": "MCowBQYDK2VwAyEAFYrBS+cWmQvXLXwibDsODOiBqr+4hXNlvd3GB3zQSIk=",
+      "keyUntil": 131100
+    },
+    "CMS": {
+      "spki": "MCowBQYDK2VwAyEASlaveHCBd4Zg1wwKtxa9ZVwBR/HsCH2UViNq88RF3Jk=",
+      "keyUntil": 131200
+    }
+  },
+  "history": {
+    "Certificate": "MCowBQYDK2VwAyEAITHtz/vxaiOi7iocDNOmT1Uouzmt0geGr573aS++cZw=",
+    "OrganizationAuthorization": "MCowBQYDK2VwAyEAGNIDzRdxvBgyW1zm3tLUd19vLb9fPAi/Wyin5ZfidoE=",
+    "OperationPermit": "MCowBQYDK2VwAyEA+uxGiED27iFu5yN1Jw1kCwHsrRM6fKTa0Nl56WSejGo=",
+    "ExecutionReceipt": "MCowBQYDK2VwAyEAnIJegd8ka/MQpGcPb+wx49YWFT9/8wRxMK8ocs0z570=",
+    "ExecutionBindingEvidence": "MCowBQYDK2VwAyEAHfWVw75/4gwaap9LiZVU5KH7sd7clUFJEdfLl57w8vc=",
+    "OrganizationDelegationPath": "MCowBQYDK2VwAyEAyDrsIFWAwr6LuxmF+9L/DF5zHHcIuKktIaxD/Es0iaU=",
+    "OrganizationApprovalSet": "MCowBQYDK2VwAyEAcyz9ZZVkhNotPc80ya8Dfq8k7jMW9+LzWdSn8UTWlj0=",
+    "OrganizationDelegationStatus": "MCowBQYDK2VwAyEA62ZL3kr0oAda9sHVk3hfx2Y5cDpXIAfzMADa9r739Tc=",
+    "RegistrationAuthorization": "MCowBQYDK2VwAyEAs31dUnI6OuIEnuHeria2k8kje3Q0gCKZM+C7ltx6VlM=",
+    "SIM": "MCowBQYDK2VwAyEAKJYxO5UKy/tmZkJGcmMr2LtBLQG0uRKd8AY5LeTxCy8=",
+    "SignaturePolicy": "MCowBQYDK2VwAyEAkBAfOT6iMXO/xhw4rgKQa3ZEU77rcPrVtOplGACgyPU=",
+    "CertificateStatus": "MCowBQYDK2VwAyEAFYrBS+cWmQvXLXwibDsODOiBqr+4hXNlvd3GB3zQSIk=",
+    "CMS": "MCowBQYDK2VwAyEASlaveHCBd4Zg1wwKtxa9ZVwBR/HsCH2UViNq88RF3Jk="
+  },
+  "clock": "MCowBQYDK2VwAyEAN1d0CA+S0kaFbgyPG4IciihMdqqcwhsT0p57bpLEtp4=",
+  "algorithmUntil": 120000,
+  "hashUntil": 110000
+}
