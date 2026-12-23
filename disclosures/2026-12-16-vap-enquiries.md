@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**23 December 2026, 15:00 JST (06:00 UTC)** · [日本語](#日本語)
+**23 December 2026, 16:00 JST (07:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -561,9 +561,55 @@ leave unconfirmed conditions open. The reviewer gave submission guidance
 and reported no test or listing decision.
 
 The notification and the public comment describe **one exchange**.
-The [email totals](#why-did-86-proposals-produce-87-threads) remain 90 messages
+At 15:00 JST the [email totals](#why-did-86-proposals-produce-87-threads) stood at 90 messages
 sent in 87 threads about 86 proposals. Three proposals received a staff
 reply by email. The institutional and pilot counts are unchanged.
+
+## Why did 30 proposals take 31 emails?
+
+Between 15:00 and 16:00 JST on 23 December, VSO sent 13 new proposals
+in one round and 17 in another. One mailbox rejected a message. VSO sent
+the same proposal to a second address under a new subject. Both attempts
+count as emails and each opened a thread. The proposal counts once.
+
+| Period (JST) | Proposals | Threads opened | Emails sent |
+| --- | ---: | ---: | ---: |
+| [Through 15:00 on 23 December](#why-did-86-proposals-produce-87-threads) | 86 | 87 | 90 |
+| 15:00 to 16:00 | 30 | 31 | 31 |
+| **Total since 22 December** | **116** | **118** | **121** |
+
+The 121 emails include four earlier follow-ups and one change of address.
+Two delivery attempts failed across both periods. VSO has no confirmation
+that the second address received the proposal. An automatic absence notice
+on another proposal adds no staff reply. Staff have replied by email on
+**three proposals** to date. VSO awaits replies on all 30 new proposals.
+
+Each proposal appears once under its main question, even if it covered two checks.
+
+| Main question | Proposals | What could a reviewer compare? |
+| --- | ---: | --- |
+| Which image did the reviewer see? | 10 | Compare the original file with the copy under review. Record later edits to an AI label separately. |
+| Did a task start after a refusal? | 8 | Check which time windows the observer covered for both direct and queued starts. |
+| Do the records cover the expected events? | 7 | Match identifiers against an independent list. A duplicate can hide an omission in the total. |
+| Which build raised an alert? | 2 | Compare the running build with the approved one, even if both display the same version. |
+| Did approval precede use? | 2 | Compare the earliest evidence of approval with the first deployment record. |
+| What remained open after a cancellation request? | 1 | Match the venue’s response to the order and any partial fills. |
+
+These are questions VSO proposed. No new message confirmed publication,
+technical evaluation or adoption. The institutional and pilot counts are unchanged.
+
+## What if the archive lacks a signed receipt?
+
+A separate technical exchange concerned a timestamp covering every byte
+in a package. Suppose the execution receipt is missing. A reviewer can
+still find a key in the policy, but cannot establish which certificate
+applied to the receipt or when it expired. That expiry could set the
+earliest deadline for the first timestamp.
+
+Under the rule described to VSO, preservation remains **indeterminate**
+if any required signed record is missing. VSO suggested listing the
+required records and documenting this example. VSO did not run the
+other implementation. This exchange falls outside the submission counts.
 
 ## Can three records cover only two attempts?
 
@@ -1023,7 +1069,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月23日 15時00分（日本時間）時点**
+**2026年12月23日 16時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計110通**の返信を受け取った。
@@ -1476,8 +1522,48 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 担当者からの案内は提出方法に関するもので、試験結果や掲載決定の報告はなかった。
 
 公開コメントと通知メールは**同じやり取り1件**として扱った。
-[メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)は引き続き86件、87スレッド、送信90通で、うち3件に担当者からメールで返信があった。
+15時時点の[メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)は86件、87スレッド、送信90通で、うち3件に担当者からメールで返信があった。
 機関への照会と試行提案の集計に変更はない。
+
+### 提案30件に対して送信が31通になった理由
+
+12月23日15時から16時までに、VSOは2回に分けて新規提案を13件、17件送った。
+このうち1件は最初の宛先で受信を拒否されたため、同じ提案を別の窓口に件名を変えて送った。
+送信は2通、スレッドは2件、提案は1件と数えた。
+
+| 期間（日本時間） | 提案数 | 新規スレッド数 | 送信数 |
+| --- | ---: | ---: | ---: |
+| [12月23日15時まで](#提案86件に対してスレッドが87件あるのはなぜか) | 86 | 87 | 90 |
+| 15時から16時まで | 30 | 31 | 31 |
+| **12月22日からの累計** | **116** | **118** | **121** |
+
+送信121通には、前の集計までの追加連絡4通と今回の宛先変更による再送1通を含む。
+不達は累計2通で、今回の別窓口への到達は未確認。別の提案に届いた不在の自動通知は担当者の返信に含めていない。
+担当者からメールで返信があった提案は累計**3件**。新規30件はすべて回答待ち。
+
+複数の確認方法を紹介した提案も、主な問いに沿って1件ずつ数えた。
+
+| 主な問い | 提案数 | 確認する記録 |
+| --- | ---: | --- |
+| 担当者が見たのはどの画像か | 10 | 原本と確認に使った画像を照合し、AIが付けたタグの訂正履歴は別に残す。 |
+| 拒否後に処理が起動したか | 8 | 直接起動と待ち行列経由の起動の両方について、どの時間帯を監視したかを確かめる。 |
+| 想定した事象が記録にそろっているか | 7 | 独立した一覧と識別子を照合する。合計が一致しても重複が欠落を覆い隠すことがある。 |
+| どのビルドが警告を出したか | 2 | 表示上のバージョンが同じでも、稼働中のビルドと承認済みのビルドを照合する。 |
+| 利用開始より前に承認されたか | 2 | 承認を確認できる最初の記録と、初回の導入記録を比べる。 |
+| 取消依頼後に注文がどれだけ残ったか | 1 | 注文に対する取引所の応答と部分約定の記録を照合する。 |
+
+以上はVSOが提案した問いで、掲載決定、技術評価、採用を新たに確認できたものはない。
+機関への照会と試行提案の集計に変更はない。
+
+### 保存資料から署名付きの受領記録が欠けていたらどうなるか
+
+別の技術的なやり取りでは、手元にある全データをタイムスタンプがカバーしている場合を取り上げた。
+実行時の受領記録が欠けていると、ポリシーに鍵が載っていても、その記録に使った証明書と有効期限を特定できない。
+この有効期限が、最初のタイムスタンプを取得すべき最も早い期限を決める場合がある。
+
+先方が説明した判定規則では、必須の署名付き記録が一つでも欠けると、保存状態は**判定不能**になる。
+VSOは必要な記録の一覧とこの例を文書に明記するよう提案した。先方の実装はVSOでは実行していない。
+このやり取りは掲載提案の集計に含めていない。
 
 ### 記録が3件でも試行が2件しか残っていないことはあるか
 
