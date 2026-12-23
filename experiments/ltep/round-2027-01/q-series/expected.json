@@ -1,0 +1,24 @@
+{
+  "Q01-absent": {
+    "missing": "ExecutionReceipt",
+    "storedKeys": 12,
+    "availableKeys": 13,
+    "storedBytesBinding": "VALID",
+    "firstTimestampDeadline": null,
+    "historicalAuthorization": "INDETERMINATE",
+    "currentAdmissibility": "INDETERMINATE",
+    "preservation": "INDETERMINATE",
+    "preservationReason": "ORG_HISTORY_PROOF_UNAVAILABLE"
+  },
+  "Q02-absent": {
+    "missing": "CertificateStatus",
+    "storedKeys": 12,
+    "availableKeys": 13,
+    "storedBytesBinding": "VALID",
+    "firstTimestampDeadline": 70000,
+    "historicalAuthorization": "INDETERMINATE",
+    "currentAdmissibility": "INDETERMINATE",
+    "preservation": "VALID",
+    "preservationReason": null
+  }
+}
