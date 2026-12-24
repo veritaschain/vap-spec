@@ -1,0 +1,350 @@
+{
+  "D01-diamond-merge": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D02-mixed-hash-join": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D03-join-of-joins": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D04-old-join-then-upgrade": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D05-valid-alternative-to-bad-join": [
+    "VALID",
+    "VALID",
+    [
+      "INVALID",
+      "VALID"
+    ]
+  ],
+  "D06-valid-alternative-to-unresolved": [
+    "VALID",
+    "VALID",
+    [
+      "INDETERMINATE",
+      "VALID"
+    ]
+  ],
+  "D07-all-invalid-optional-routes": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID",
+      "INVALID"
+    ]
+  ],
+  "D08-invalid-and-unresolved-routes": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INVALID",
+      "INDETERMINATE"
+    ]
+  ],
+  "D09-missing-one-parent": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D10-missing-one-observation": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D11-required-parent-row-omitted": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D12-required-parent-observation-row-omitted": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D13-extra-proof-scope-row": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D14-signed-wrong-parent-digest": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D15-wrong-generation": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D16-proof-cannot-join-mixed-hashes": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D17-hash-tree-no-upgrade": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D18-downgrade": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D19-hash-tree-missing-original": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D20-hash-tree-missing-ancestor-observation": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D21-duplicate-parent": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D22-unsorted-parents": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D23-parent-count-limit": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D24-foreign-genesis": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D25-contradictory-time-order": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D26-hash-loss-boundary": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D27-earliest-key-loss": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D28-policy-cutover-ambiguous": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D29-policy-version-mismatch": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D30-wrong-role": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D31-required-original-altered": [
+    "INVALID",
+    "INVALID",
+    [
+      "INVALID",
+      "INVALID"
+    ]
+  ],
+  "D32-required-original-missing": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE",
+      "INDETERMINATE"
+    ]
+  ],
+  "D33-missing-parent-and-bad-sibling": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D34-optional-corruption-does-not-veto": [
+    "VALID",
+    "VALID",
+    [
+      "INVALID",
+      "VALID"
+    ]
+  ],
+  "D35-no-context-pin": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    []
+  ],
+  "D36-bad-context-pin": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    []
+  ],
+  "D37-malformed-pack": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    []
+  ],
+  "D38-node-inventory-limit": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    []
+  ],
+  "D39-cycle-alias": [
+    "INDETERMINATE",
+    "INVALID",
+    [
+      "INVALID"
+    ]
+  ],
+  "D40-redundant-parent-union": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D41-four-parent-boundary": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D42-terminal-key-unaccepted": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D43-hash-context-unaccepted": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    []
+  ],
+  "D44-depth-boundary": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D45-depth-limit": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D46-diamond-lattice": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D47-missing-terminal-valid-alternative": [
+    "VALID",
+    "VALID",
+    [
+      "INDETERMINATE",
+      "VALID"
+    ]
+  ],
+  "D48-old-proof-only-terminal": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ],
+  "D49-current-root-direct": [
+    "VALID",
+    "VALID",
+    [
+      "VALID"
+    ]
+  ],
+  "D50-observer-unaccepted": [
+    "INDETERMINATE",
+    "INDETERMINATE",
+    [
+      "INDETERMINATE"
+    ]
+  ]
+}

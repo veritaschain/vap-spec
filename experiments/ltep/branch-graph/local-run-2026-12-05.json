@@ -1,0 +1,48 @@
+{
+  "contract": "LTEP-BRANCH-LAB-v0",
+  "date_jst": "2026-12-05",
+  "environment": {
+    "python": "3.13.5",
+    "cryptography": "46.0.4"
+  },
+  "cases_matched": 50,
+  "historical_claim": {
+    "VALID": 7,
+    "INVALID": 3,
+    "INDETERMINATE": 40
+  },
+  "closed_candidate_set": {
+    "VALID": 7,
+    "INVALID": 17,
+    "INDETERMINATE": 26
+  },
+  "public_sample": {
+    "routes": [
+      {
+        "nodes": 10,
+        "result": "VALID"
+      },
+      {
+        "nodes": 3,
+        "result": "VALID"
+      }
+    ],
+    "external_time": "NOT_ASSESSED",
+    "same_implementation_recheck": "byte-identical",
+    "context_pin_sha512": "0ea78905998f9a3fa02df61f986493ef527db6cd4f6cd53eec68a33d5a78b5f5ed3f272b842c625a53c6749a7313e0281ad6d6f3c3f942b54b1a3bb86f176d27",
+    "files_sha256": {
+      "offline.json": "227b459bb4372076907bf9c02170da7cff9b3de030bf4e3f7bc8505813ff166b",
+      "recheck.json": "227b459bb4372076907bf9c02170da7cff9b3de030bf4e3f7bc8505813ff166b",
+      "pack.json": "5b5cbdf5f4012f359049c8380de96756f8c76aca2e68f3d5172208e6f8120cef",
+      "context.json": "7efdc1e562732912dc1c14d7ff8a00b1355cdc77a11ec6c44fd7635385bb3480",
+      "report.json": "92dee9919f6ebfb61e0b0a0f3fd6f709afc3f5007d4cb77174fb28681b6537db",
+      "context-pin.txt": "f2f4519106cc81d2bb438abc7f0f5c81c5720a32bc9d3175201b9b56444fa897"
+    }
+  },
+  "source_sha256": {
+    "renewal_graph.py": "6a7b6f40e405f5f0727e5b3d9796ef00fb38a6d9bd8719bc76bcd62778bfca0f",
+    "graph_cases.py": "217ef3cac7b5ab9bbcdbc81869ce145c96b647bce6e4e2f68ac37a66e0f1fa65",
+    "graph_expected.json": "343f415c2caffa910c535457792cd0e2c654fa9ba0a4d062bd24c85f7c7635e0"
+  },
+  "scope": "first-party local synthetic experiment; no independent reproduction, normative adoption, trusted time or production assurance"
+}
