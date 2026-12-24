@@ -10,6 +10,9 @@ VeritasChain Standards Organization (VSO) posed questions like this in its
 [technical enquiries](#enquiries-sent-on-24-december) about the [VAP draft][draft].
 The example below is fictional. VSO wrote it to illustrate what a reviewer can check.
 
+> **[18:17 JST update](2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december)** · 146 enquiry emails
+> and three web submissions across five groups. The four groups below are included in that total.
+
 ## Compare the source and the summary separately
 
 The review record identifies **resolution 7, revision A** and the exact sentence
@@ -133,7 +136,9 @@ address published for a closed form.
 
 The other authority confirmed receipt through its web form. We count this as
 **one form submission**, separately from the emails above.
-One failed email still has no completed replacement submission.
+At 17:05 JST, one failed email in this group still had no completed replacement.
+The [later report](2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december)
+records the subsequent form submission. The failed email stays in this table.
 
 - The first group includes a separate enquiry to another institution in the same jurisdiction after one address failed.
 - The second group covers 18 rail authorities, 4 offices overseeing co-operatives and 2 audit oversight bodies. VSO tailored each question to the authority’s remit.
@@ -156,6 +161,9 @@ VSO publishes aggregate counts here and keeps addresses and correspondence priva
 
 VeritasChain Standards Organization（VSO）は、[VAP草案][draft]に関する技術照会で、
 こうした版の違いをどの記録から確かめられるかを尋ねました。以下はVSOが作成した架空の例です。
+
+> **[18時17分の続報](2026-12-24-vap-property-enquiries.md#12月24日の送信状況)**　全5回で照会メール146通、公式フォーム3件。
+> このページの4回分は続報の合計に含まれます。
 
 ### 原文の版と要約の文言を別々に照合する
 
@@ -266,7 +274,9 @@ VSOは4回に分けて**照会メール計106通**を送りました。送信1�
 フォーム案内のうち1件はフォーム休止中の指定先へメールで再送しました。
 
 もう1件のフォーム案内については、**公式フォームで1件の受付**を確認しました。上表とは別に記録しています。
-不達の残り1件は、別経路での送信が完了していません。
+17時05分時点で、この回の不達の残り1件は別経路での送信が完了していませんでした。
+その後のフォーム送信は[続報](2026-12-24-vap-property-enquiries.md#12月24日の送信状況)に記録しました。
+元のメールはこの表で引き続き不達に数えます。
 
 - 第1回には、1通が宛先不明で戻った後に、その国の別機関へ個別の提案を送った1通を含みます。
 - 第2回は鉄道関係18機関、協同組合関係4機関、監査監督2機関です。各機関の所管に合わせた質問を1通ずつ送りました。

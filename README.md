@@ -285,8 +285,8 @@ Two teams offered to share the proposal internally. One other team reported doin
 [What did the support system close?](./disclosures/2026-12-21-vcp-payout-review.md#what-did-the-support-system-close)
 See what a ticket closure tells us about a proposed trial
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#サポート窓口で終了したのは何か)).
-[Did the warning confirm closure?](./disclosures/2026-12-21-vcp-payout-review.md#did-the-warning-confirm-closure)
-A separate ticket received a warning. Its final status remains unknown
+[Did either warning confirm closure?](./disclosures/2026-12-21-vcp-payout-review.md#did-the-warning-confirm-closure)
+Two other enquiries each drew an acknowledgement and a warning. Neither warning confirms closure
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#終了予告で受付の終了を確認できるか)).
 See why [two other records fall outside the email count](./disclosures/2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 ([集計から除いた記録](./disclosures/2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)).
@@ -336,6 +336,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which floor area did each property portal show?](./disclosures/2026-12-24-vap-property-enquiries.md)
+  Compare an approved AI draft with a copy of each public listing
+  ([日本語](./disclosures/2026-12-24-vap-property-enquiries.md#日本語)).
+  The [18:17 JST update](./disclosures/2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december) includes
+  40 new enquiries to real estate, valuation and housing authorities. On 24 December VSO sent
+  **146 enquiry emails** and used **three web forms**. One staff reply concerned the scope of an office’s work.
 - [Which version of an AI summary did the reviewer see?](./disclosures/2026-12-24-vap-enquiries.md)
   Compare a change to a resolution with a change to the summary sent to members
   ([日本語](./disclosures/2026-12-24-vap-enquiries.md#日本語)).
@@ -345,8 +351,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   See how two changes cancel out ([日本語](./disclosures/2026-12-24-vap-enquiries.md#採点基準を直しても合計点が同じとき)).
   [Can two versions of the data have the same date?](./disclosures/2026-12-24-vap-enquiries.md#can-two-versions-of-the-data-have-the-same-date)
   A correction can leave the reporting date unchanged ([日本語](./disclosures/2026-12-24-vap-enquiries.md#基準日が同じならデータも同じか)).
-  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) counts 106 enquiry emails and one staff reply as of 17:05 JST.
-  VSO sent one thank-you email, bringing the total sent to 107. One confirmed form submission is separate.
+  The [first four groups](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) account for 106 of the 146 enquiry emails above.
+  At 17:05 JST, VSO had received one staff reply, sent one thank-you and submitted one form.
+  The [later report](./disclosures/2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december) includes the same reply and form. The thank-you brings total outbound emails to 147.
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,153 emails sent and 114 staff replies from 99 of 1,026 institutions as of 18:04 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
