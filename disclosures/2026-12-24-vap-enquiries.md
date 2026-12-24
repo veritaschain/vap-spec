@@ -1,6 +1,6 @@
 # Which version of an AI summary did the reviewer see?
 
-**24 December 2026, 10:16 JST (01:16 UTC)** · [日本語](#日本語)
+**24 December 2026, 11:56 JST (02:56 UTC)** · [日本語](#日本語)
 
 A committee checks the minutes of a meeting. Someone then corrects a resolution,
 and an AI tool generates a new summary. Both copies have the same file name
@@ -61,27 +61,58 @@ The same check applies to a corrected time sheet or pension estimate. A new
 calculation can finish while the report still shows an earlier result.
 VSO created the examples using fictional records.
 
+## Can a corrected assessment still show the same total?
+
+An examination board corrects its marking scheme. In this fictional example,
+a script earns **60 points** on both runs. A reviewer wants to know which
+result the board released.
+
+| Record | Marking scheme | Section A | Section B | Total |
+| --- | --- | ---: | ---: | ---: |
+| First run | 1 | 28 | 32 | 60 |
+| Second run | 2 | 30 | 30 | 60 |
+| Published result | Unknown | Unknown | Unknown | 60 |
+
+The two-point gain in A cancels the two-point loss in B. **The total fits both
+runs.** The section marks would show what changed. To identify the run used
+for publication, look for a release record linking this script and result to a
+specific run. To check what a reader saw, compare that record with a separate
+observation of the published page.
+
+Two investment fee schedules can also produce the same charge for a given
+balance. To check which terms produced that figure, a reviewer needs the
+schedule used in the calculation and its effective date.
+
 ## Enquiries sent on 24 December
 
-VSO sent **66 emails** in three groups. Each outgoing email counts once, even
-when a mailbox returned the same automatic acknowledgement twice. Countries
-and territories can appear in more than one group.
+VSO sent **106 emails** in four groups. Each outgoing email appears in one
+column after “Sent”. Repeated notices for the same email count once.
+The table covers email only. Countries and territories can appear in several groups.
 
-An automated message assigned a reference number after the 10:13 JST count.
-It confirmed receipt and left the technical question open. This raised the
-acknowledgement count from 17 to 18. The staff reply count stayed at zero.
+| Group | Sent | Delivery failures | Automatic acknowledgements | Office closures | Form referrals | No notice or reply | Staff replies |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| National institutions in 11 jurisdictions | 12 | 1 | 0 | 0 | 0 | 11 | 0 |
+| Rail, co-operative and audit authorities in 22 jurisdictions | 24 | 0 | 4 | 0 | 0 | 20 | 0 |
+| Employment, labour and pension authorities in 23 jurisdictions | 30 | 0 | 14 | 0 | 0 | 16 | 0 |
+| Securities and education authorities in 23 jurisdictions | 40 | 2 | 5 | 2 | 2 | 29 | 0 |
+| **Total** | **106** | **3** | **23** | **2** | **2** | **76** | **0** |
 
-| Group | Sent | Delivery failures | Automatic acknowledgements | No notice or reply | Staff replies |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| National institutions in 11 jurisdictions | 12 | 1 | 0 | 11 | 0 |
-| Rail, co-operative and audit authorities in 22 jurisdictions | 24 | 0 | 4 | 20 | 0 |
-| Employment, labour and pension authorities in 23 jurisdictions | 30 | 0 | 14 | 16 | 0 |
-| **Total** | **66** | **1** | **18** | **47** | **0** |
+**Why 40 emails for 38 authorities?** VSO approached 12 securities regulators
+and 26 education or qualifications bodies. Two messages failed and two
+mailboxes directed VSO to web forms. VSO sent two further emails to the same
+institutions, one to a different office after a failure and one to the temporary
+address published for a closed form.
+
+The other authority confirmed receipt through its web form. We count this as
+**one form submission**, separately from the emails above.
+One failed email still has no completed replacement submission.
 
 - The first group includes a separate enquiry to another institution in the same jurisdiction after one address failed.
-- The second group covers 18 rail authorities, 4 offices overseeing co-operatives and 2 audit oversight bodies. Each received one question tailored to its remit.
+- The second group covers 18 rail authorities, 4 offices overseeing co-operatives and 2 audit oversight bodies. VSO tailored each question to the authority’s remit.
 - The third group covers 14 equality and employment oversight bodies, 13 labour inspectorates and 3 pension or prudential supervisors. The questions covered hiring decisions, working time records and pension calculations.
-- An automatic acknowledgement confirms a mail system responded. Delivery remains unconfirmed where no notice or reply was observed. VSO recorded no formal acceptance, technical validation or endorsement.
+- One acknowledgement in the third group assigned a reference number. The technical question remains open.
+
+An automatic acknowledgement confirms a mail system responded. Delivery remains unconfirmed where no notice or reply was observed. VSO recorded no formal acceptance, technical validation or endorsement.
 
 These figures exclude the [enquiries opened on 14–17 December][earlier].
 VSO publishes aggregate counts here and keeps addresses and correspondence private.
@@ -90,7 +121,7 @@ VSO publishes aggregate counts here and keeps addresses and correspondence priva
 
 ### 担当者が確認したのはどの版のAI要約か
 
-**2026年12月24日 10:16 JST（01:16 UTC）**
+**2026年12月24日 11:56 JST（02:56 UTC）**
 
 委員会が議事録を確認した後で決議文に訂正が入り、AIが要約を作り直したとします。
 ファイル名も会議日も同じです。委員会の確認は、会員に配布した要約にも及ぶでしょうか。
@@ -142,25 +173,54 @@ R2の完了記録だけでは区別できません。実行時の入力記録を
 勤怠記録や年金見込額を訂正した場合も、再計算が終わってから作った報告書に古い結果が残ることがあります。
 これらはVSOが検討のために作成した例で、照会先のシステムを描写したものではありません。
 
+### 採点基準を直しても合計点が同じとき
+
+試験機関が採点基準を訂正したとします。次の架空の例では、同じ答案を採点し直しても
+**合計は60点**です。公表されたのは、どちらの採点結果でしょうか。
+
+| 記録 | 採点基準 | 大問A | 大問B | 合計 |
+| --- | --- | ---: | ---: | ---: |
+| 初回の採点 | 第1版 | 28点 | 32点 | 60点 |
+| 再採点 | 第2版 | 30点 | 30点 | 60点 |
+| 公表結果 | 不明 | 不明 | 不明 | 60点 |
+
+大問Aで2点増え、大問Bで2点減りました。**合計点だけでは、どちらの結果も当てはまります。**
+大問別の点数からは変更箇所が分かります。公表に使った採点結果を特定するには、答案と
+公表結果を特定の採点処理に結び付ける記録が必要です。実際の表示を確かめるには、
+この記録を、別途取得した公表画面と照合します。
+
+投資手数料の例でも、ある残高で試算すると、新旧の手数料表から同額が出る場合があります。
+どの条件で算出したかを確かめるには、計算に使った手数料表の版と適用日を確認します。
+
 ### 12月24日の送信状況
 
-VSOは3回に分けて**計66通**を送信しました。送信1通に同じ自動返信が複数届いた場合は1件にまとめています。
-同じ国・地域が複数の回に含まれるため、国・地域の数は単純に合算できません。
+VSOは4回に分けて**メール計106通**を送りました。送信1通ごとに状況を1つに分類し、
+同じ照会に届いた重複通知は1件にまとめています。表にフォームは含みません。
+同じ国・地域が複数の回に含まれます。
 
-10時13分の集計後、照会番号が付いた自動返信が1件届きました。受信の確認だけで、技術的な質問への回答はありません。
-このため、自動受付は17件から18件に増え、担当者の回答は0件のままです。
+| 対象 | 送信 | 不達 | 自動受付 | 休業通知 | フォーム案内 | 通知・回答なし | 担当者の回答 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 第1回　11か国の国内機関 | 12 | 1 | 0 | 0 | 0 | 11 | 0 |
+| 第2回　22の国・地域の鉄道・協同組合・監査監督機関 | 24 | 0 | 4 | 0 | 0 | 20 | 0 |
+| 第3回　23の国・地域の雇用・労働・年金関係機関 | 30 | 0 | 14 | 0 | 0 | 16 | 0 |
+| 第4回　23の国・地域の証券・教育関係機関 | 40 | 2 | 5 | 2 | 2 | 29 | 0 |
+| **合計** | **106** | **3** | **23** | **2** | **2** | **76** | **0** |
 
-| 対象 | 送信 | 不達 | 自動受付 | 通知・回答なし | 担当者の回答 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 第1回　11か国の国内機関 | 12 | 1 | 0 | 11 | 0 |
-| 第2回　22の国・地域の鉄道・協同組合・監査監督機関 | 24 | 0 | 4 | 20 | 0 |
-| 第3回　23の国・地域の雇用・労働・年金関係機関 | 30 | 0 | 14 | 16 | 0 |
-| **合計** | **66** | **1** | **18** | **47** | **0** |
+**第4回で38機関に40通を送った理由**
+
+証券規制12機関と教育・資格関係26機関に照会しました。最初の38通のうち2通が不達で、2通には
+フォームを案内する自動返信が届きました。不達のうち1件は同じ機関の別の担当窓口へ、
+フォーム案内のうち1件はフォーム休止中の指定先へメールで再送しました。
+
+もう1件のフォーム案内については、**公式フォームで1件の受付**を確認しました。上表とは別に記録しています。
+不達の残り1件は、別経路での送信が完了していません。
 
 - 第1回には、1通が宛先不明で戻った後に、その国の別機関へ個別の提案を送った1通を含みます。
 - 第2回は鉄道関係18機関、協同組合関係4機関、監査監督2機関です。各機関の所管に合わせた質問を1通ずつ送りました。
 - 第3回は平等・雇用の監督機関14、労働監督機関13、年金・健全性監督機関3です。選考、勤怠、年金計算の各記録について尋ねました。
-- 自動受付で確認できるのはメールシステムの応答です。通知・回答のない分は到達未確認です。正式受理、技術的な検証、推奨はいずれも確認されていません。
+- 第3回の自動受付のうち1件には照会番号が付きました。技術的な質問への回答はまだありません。
+
+自動受付で確認できるのはメールシステムの応答です。通知・回答のない分は到達未確認です。正式受理、技術的な検証、推奨はいずれも確認されていません。
 
 [12月14〜17日に開始した照会][earlier]は、この集計に含みません。宛先と個別の通信内容は非公開です。
 
