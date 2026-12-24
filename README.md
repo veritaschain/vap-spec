@@ -343,9 +343,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
-  [The 20:35 JST report](./disclosures/2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries)
+  [The 22:02 JST report](./disclosures/2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries)
   covers 44 more bodies in 13 countries and territories. The seven groups together account for 242 enquiry
-  emails and three web submissions. Staff replied twice by email and once through a web form.
+  emails and three web submissions. Staff replied five times by email and once through a web form.
+  [Which copy carried the correction?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-copy-carried-the-correction)
+  Check the approved scope and the copy the recipient actually received
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#抜粋版にも訂正が反映されたか)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·
