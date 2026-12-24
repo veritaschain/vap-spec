@@ -12,6 +12,8 @@ Each case starts afresh, even when the same identifiers appear.
 その後の修正は追記します。このページだけでも検討できます。各節に元のJSON記録があります。
 識別子が同じでも各ケースは独立です。
 
+[Additional worksheet on cached summaries / 保存済みの要約と原文訂正の追加課題](revisions.md)
+
 ## Publication
 
 [Original records / 元の記録](publication.json) · [PR #129](https://github.com/veritaschain/vap-spec/pull/129)
