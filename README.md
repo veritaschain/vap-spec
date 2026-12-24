@@ -385,7 +385,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The test balances change once. Compare that receipt with two different amounts
   ([日本語](./disclosures/2026-12-21-vap-payment-count.md#日本語)).
   After two delay notices, [the resend failed](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
-  VSO now awaits [910 first replies and 28 further replies](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures).
+  Of [937 open enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures), 910 await a first staff reply and 27 a further reply.
   VSO asked whether a reviewer was available for one of these open enquiries ([日本語](./disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)).
   Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
