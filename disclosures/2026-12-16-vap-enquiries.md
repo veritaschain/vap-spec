@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**24 December 2026, 09:03 JST (00:03 UTC)** · [日本語](#日本語)
+**24 December 2026, 13:00 JST (04:00 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -637,9 +637,8 @@ technical evaluation or adoption. These submissions fall outside the institution
 A reviewer declined to list a teaching resource. The link alone did
 not fit the programme, and the reviewer could not see how learners
 would use the material. The programme had also paused new digital
-listings. VSO thanked the reviewer and closed the proposal. For future
-materials, VSO took note of the need to specify the intended age group
-and show how to run the exercise.
+listings. VSO thanked the reviewer and closed the request to list the link.
+A [later question about printed materials](#could-printed-materials-qualify) concerns the same proposal.
 
 The exercise asks whether two notifications mean that two transactions
 took place. Learners first list what each notification shows, then name
@@ -698,12 +697,30 @@ notice added no staff reply.
 | --- | ---: | ---: | ---: | ---: |
 | [Through 17:02 on 23 December](#how-did-a-declined-listing-affect-the-count) | 135 | 137 | 141 | 4 |
 | Submission guidance and VSO’s reply | 0 | 0 | 1 | 1 |
-| **Total at 19:02** | **135** | **137** | **142** | **5** |
+| Subtotal at 19:02 on 23 December | 135 | 137 | 142 | 5 |
+| [Question about printed materials](#could-printed-materials-qualify) | 0 | 0 | 1 | 0 |
+| **Total at 13:00 on 24 December** | **135** | **137** | **143** | **5** |
 
-By 20:10 JST, a delay notice had arrived for a fourth proposal. Delivery
+By 20:10 JST on 23 December, a delay notice had arrived for a fourth proposal. Delivery
 remains unconfirmed for all four. Each is already in the table. VSO sent
 no duplicates and counted no staff replies from these notices.
 The institutional and pilot counts are unchanged.
+
+### Could printed materials qualify?
+
+On 24 December, VSO followed up on the [declined digital listing](#how-did-a-declined-listing-affect-the-count).
+VSO adapted the exercise for a secondary school class, with a student
+worksheet and a teacher’s guide. In the revised example, students receive
+three delivery notices. Which numbers identify the notices, and which
+identify the deliveries? Two notices can refer to the same delivery.
+Students can compare the references and explain what else they would need
+to confirm how many deliveries took place.
+
+VSO asked whether providing printed copies free of charge would meet
+the programme’s criteria. The question is still open. The earlier decision
+applies to the link. The follow-up adds one email to the same thread.
+Across the 135 proposals, VSO sent seven follow-ups and one resend,
+bringing the total to 143 emails.
 
 ## What if the archive lacks a signed receipt?
 
@@ -1202,7 +1219,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月24日 9時03分（日本時間）時点**
+**2026年12月24日 13時00分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計112通**の返信を受け取った。
@@ -1718,7 +1735,7 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 
 教材の掲載提案1件について、担当者から見送りの回答があった。公開教材へのリンクだけでは募集の趣旨に合わず、
 学習者がどのように活用するかも分かりにくいとの説明だった。デジタル教材の新規掲載も休止していた。
-VSOはお礼を伝えてこの提案を終了した。今後の教材では対象学年と授業の進め方を具体的に示す際の参考にする。
+VSOはお礼を伝え、リンクの掲載依頼を終えた。その後の[印刷教材についての質問](#印刷した教材なら対象になるか)も同じ提案に含めた。
 
 演習の問いは、通知が2通あれば取引も2回あったと言えるかどうか。まず通知から読み取れることを整理し、
 次に取引の回数を確かめるための記録を挙げる。今回の判断は授業での活用方法と掲載条件に関するもので、
@@ -1766,10 +1783,24 @@ VSOは案内にお礼を伝え、提出ページを確認した。提案を続�
 | --- | ---: | ---: | ---: | ---: |
 | [12月23日17時2分まで](#教材の掲載見送りで集計はどう変わったか) | 135 | 137 | 141 | 4 |
 | 提出方法の案内とVSOからのお礼 | 0 | 0 | 1 | 1 |
-| **19時2分時点の累計** | **135** | **137** | **142** | **5** |
+| 12月23日19時2分時点の小計 | 135 | 137 | 142 | 5 |
+| [印刷教材についての質問](#印刷した教材なら対象になるか) | 0 | 0 | 1 | 0 |
+| **12月24日13時時点の累計** | **135** | **137** | **143** | **5** |
 
-20時10分までに、別の提案1件にも配信遅延の通知が届いた。配信結果が未確定の4件はすべて上の表に含まれる。
+12月23日20時10分までに、別の提案1件にも配信遅延の通知が届いた。配信結果が未確定の4件はすべて上の表に含まれる。
 VSOは再送していない。遅延通知は担当者の返信に含めておらず、機関への照会と試行提案の集計に変更はない。
+
+#### 印刷した教材なら対象になるか
+
+12月24日、VSOは[リンクの掲載が見送られた教材](#教材の掲載見送りで集計はどう変わったか)について追加で問い合わせた。
+高校の授業で使えるように演習を組み直し、生徒用のワークシートと教員用の手引きを用意した。
+改訂した例では、納品通知が3通届く。どの番号が通知を識別し、どの番号が納品を識別するのか。
+2通の通知が同じ納品を指すこともある。生徒は番号を照合し、実際の納品回数を確かめるために
+ほかにどの記録が必要かを考える。
+
+印刷した教材を無償で提供する場合に対象になるかを尋ね、回答を待っている。
+先の見送りはリンクの掲載に関する判断である。今回の質問は元のスレッドへの追加連絡1通として数えた。
+初回の提案135通に追加連絡7通と別の宛先への再送1通を加え、送信数は計143通となった。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

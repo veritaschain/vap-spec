@@ -338,10 +338,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-24-vap-enquiries.md#日本語)).
   [Did a corrected application reach the hiring panel?](./disclosures/2026-12-24-vap-enquiries.md#did-a-corrected-application-reach-the-hiring-panel)
   The same score can come from two different runs ([日本語](./disclosures/2026-12-24-vap-enquiries.md#訂正後の応募情報は選考委員に届いたか)).
-  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) lists 66 emails sent,
-  one delivery failure and 18 automatic acknowledgements as of 10:16 JST. No staff replies had arrived.
+  [Can two marking schemes give the same total?](./disclosures/2026-12-24-vap-enquiries.md#can-a-corrected-assessment-still-show-the-same-total)
+  See how two changes cancel out ([日本語](./disclosures/2026-12-24-vap-enquiries.md#採点基準を直しても合計点が同じとき)).
+  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) covers 106 emails and one confirmed form submission
+  as of 11:56 JST. It separates delivery failures, automatic notices and staff replies.
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,152 emails sent and 112 staff replies from 98 of 1,026 institutions as of 09:03 JST on 24 December.
+  records 1,152 emails sent and 112 staff replies from 98 of 1,026 institutions as of 13:00 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
   [Can three records cover only two attempts?](./disclosures/2026-12-16-vap-enquiries.md#can-three-records-cover-only-two-attempts)
   See how one duplicate hides a gap in the total and what a reviewer needs to check the outcome
@@ -400,10 +402,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does a missing receipt mean the installation failed?](./disclosures/2026-12-18-vap-enquiry-updates.md#does-a-missing-receipt-mean-the-installation-failed)
   Compare the rollout list with receipts from each device and see what evidence would establish a failure
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)).
-- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–23 December
-  covered 135 proposals in 137 threads. VSO sent 142 emails, including six follow-ups and one resend to another address
+- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–24 December
+  covered 135 proposals in 137 threads. VSO sent 143 emails, including seven follow-ups and one resend to another address
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
-  Five proposals received a staff reply. The latest reply explained how to submit a reading suggestion.
+  Five proposals received a staff reply. After a reviewer declined a digital listing, VSO asked
+  [whether printed materials could qualify](./disclosures/2026-12-16-vap-enquiries.md#could-printed-materials-qualify).
+  That question remains open ([日本語](./disclosures/2026-12-16-vap-enquiries.md#印刷した教材なら対象になるか)).
   Delivery remains unconfirmed for four proposals. VSO also confirmed one public listing from a separate form submission.
   The [earlier count](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-five-messages-confirm) separates staff replies from automatic notices.
   VSO also checked [how a changed order differs from a missing key](./disclosures/2026-12-16-vap-enquiries.md#can-a-reviewer-tell-a-changed-order-from-a-missing-key)
@@ -514,7 +518,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 09:03 JST on 24 December, staff at 98 of 1,026 institutions had sent 112 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 13:00 JST on 24 December, staff at 98 of 1,026 institutions had sent 112 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 
