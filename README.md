@@ -333,6 +333,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which floor area did each property portal show?](./disclosures/2026-12-24-vap-property-enquiries.md)
+  Compare an approved AI draft with a copy of each public listing
+  ([日本語](./disclosures/2026-12-24-vap-property-enquiries.md#日本語)).
+  The [18:17 JST update](./disclosures/2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december) includes
+  40 new enquiries to real estate, valuation and housing authorities. On 24 December VSO sent
+  **146 enquiry emails** and used **three web forms**. One staff reply concerned the scope of an office’s work.
 - [Which version of an AI summary did the reviewer see?](./disclosures/2026-12-24-vap-enquiries.md)
   Compare a change to a resolution with a change to the summary sent to members
   ([日本語](./disclosures/2026-12-24-vap-enquiries.md#日本語)).

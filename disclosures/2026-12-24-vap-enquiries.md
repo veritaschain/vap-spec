@@ -10,6 +10,9 @@ VeritasChain Standards Organization (VSO) posed questions like this in its
 [technical enquiries](#enquiries-sent-on-24-december) about the [VAP draft][draft].
 The example below is fictional. VSO wrote it to illustrate what a reviewer can check.
 
+> **[18:17 JST update](2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december)** · 146 enquiry emails
+> and three web submissions across five groups. The four groups below are included in that total.
+
 ## Compare the source and the summary separately
 
 The review record identifies **resolution 7, revision A** and the exact sentence
@@ -128,6 +131,9 @@ VSO publishes aggregate counts here and keeps addresses and correspondence priva
 
 VeritasChain Standards Organization（VSO）は、[VAP草案][draft]に関する技術照会で、
 こうした版の違いをどの記録から確かめられるかを尋ねました。以下はVSOが作成した架空の例です。
+
+> **[18時17分の続報](2026-12-24-vap-property-enquiries.md#12月24日の送信状況)**　全5回で照会メール146通、公式フォーム3件。
+> このページの4回分は続報の合計に含まれます。
 
 ### 原文の版と要約の文言を別々に照合する
 
