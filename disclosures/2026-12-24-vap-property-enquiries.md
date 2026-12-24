@@ -2,6 +2,9 @@
 
 **24 December 2026, 18:17 JST (09:17 UTC)** · [日本語](#日本語) · [Enquiry totals](#enquiries-sent-on-24-december)
 
+> **[19:48 JST update](2026-12-24-vap-professional-review.md#six-groups-of-enquiries)** · 197 enquiry emails and
+> three web submissions across six groups. This report’s figures are included in those totals.
+
 VeritasChain Standards Organization (VSO) sent 40 [VAP][draft] enquiries to real estate,
 valuation and housing authorities in 18 countries and territories. VSO also used official forms to
 submit two earlier enquiries after email delivery failed.
@@ -97,6 +100,8 @@ Of 936 enquiries still open, 909 await a first staff reply and 27 a further repl
 ### 物件の面積は掲載先ごとにどう表示されたか
 
 **2026年12月24日 18時17分（日本時間）時点**　[送信状況](#12月24日の送信状況)
+
+> **[19時48分の続報](2026-12-24-vap-professional-review.md#全6回の送信状況)**　この報告を含む全6回で照会メール197通、公式フォーム3件。
 
 VeritasChain Standards Organization（VSO）は18の国・地域の不動産取引・鑑定・住宅関係40機関に
 [VAP草案][draft]について照会しました。別途、メールが不達だった2機関に公式フォームから提出しました。

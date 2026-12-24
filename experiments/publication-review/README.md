@@ -7,6 +7,10 @@ reading the worked examples. All five exercises are available without Python.
 
 独立検証に参加される方は、解説を読む前に[合成記録と回答欄](for-review/README.md)をご覧ください。Pythonは不要です。
 
+[Supplementary worksheet / 追加の検証シート](for-review/revisions.md) · [Worked examples / 解説](revisions.md)
+Can the same sentence be reused after a correction? Did a hold identify the change?
+原文の訂正後に同じ要約を再利用できるか、保留の理由から版の違いを特定できるかを検討します。
+
 An editor changes a sample plan from **3 exports per week** to **5**. The approval covers 3.
 The gate says **hold**. The publisher says it held the edit. What did the observer see at hour 41?
 

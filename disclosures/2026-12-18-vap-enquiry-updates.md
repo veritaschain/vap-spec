@@ -146,6 +146,29 @@ a failure recorded by the installer for B, the same release and the same
 attempt. A later retry could have a different outcome. The office did
 not assess this example or report a test result.
 
+### What can a later retry establish?
+
+**24 December update.** VSO sent one new enquiry to a different contact
+about the three devices above. VSO asked what evidence would distinguish
+a missing receipt from a failed or successful installation, and who could
+review the proposed exercise. As of 20:09 JST, VSO was awaiting a reply.
+This email falls outside both the group of 88 initial emails and the
+[six groups contacted on 24 December](2026-12-24-vap-professional-review.md#six-groups-of-enquiries).
+
+Suppose B reports success on a retry. The log can pass its integrity checks
+and still leave the first attempt unresolved. Compare these possible records
+for the same device and release. Assume the installer reliably identifies
+each attempt and reports its outcome accurately.
+
+| Record for B | What it establishes about the first attempt |
+| --- | --- |
+| The rollout list names B. Only the retry reports success. | The first outcome remains unknown. |
+| The installer records a failure for the first attempt, then success for the retry. | The first attempt failed. The retry succeeded. |
+| A delayed receipt records success and identifies the first attempt. | The first attempt succeeded even though the receipt arrived late. |
+
+These are illustrative records. VSO proposed the device exercise and has
+no test results to report for it.
+
 ## Was the check run?
 
 In a separate exchange, VSO reviewed how a local test report described its limits.
@@ -301,6 +324,25 @@ VSOが提案した演習では、更新対象の一覧に模擬端末A、B、C�
 Bへのインストールの成否は**未確認**となる。更新に成功しても受領記録が届かない場合がある。
 失敗を確かめるには、インストーラーが残した失敗記録を探し、端末、更新する版、試行の識別子を照合する。
 その後の再試行では結果が変わり得る。先方からこの例への評価や試験結果の報告はなかった。
+
+#### 再試行の記録から何が分かるか
+
+**12月24日追記**　VSOは上の端末3台の例について、別の窓口に新たに1通の照会を送った。
+受領記録が届かない場合に、何を根拠にインストールの失敗や成功を確認できるか、
+また誰に演習案の検討を依頼できるかを尋ねた。日本時間20時09分時点で回答を待っている。
+この1通は、初回送信88通の集計にも[12月24日の全6回の集計](2026-12-24-vap-professional-review.md#全6回の送信状況)にも含めていない。
+
+端末Bから再試行の成功が報告されたとする。ログの完全性を確認できても、初回の成否が分からない場合がある。
+同じ端末に同じ版を導入した場合の記録を比べてみる。ここでは、インストーラーが試行を区別し、
+それぞれの結果を正しく記録すると仮定する。
+
+| 端末Bについて残った記録 | 初回の試行について分かること |
+| --- | --- |
+| 更新対象の一覧にBがあり、再試行の成功だけが記録されている。 | 初回の成否は未確認。 |
+| インストーラーが初回の失敗と再試行の成功をそれぞれ記録した。 | 初回は失敗し、再試行で成功した。 |
+| 遅れて届いた成功の受領記録に、初回の試行を示す識別子がある。 | 受領記録の到着は遅れたが、初回に成功していた。 |
+
+表の記録は説明用の架空の例である。端末を使った演習は提案段階で、報告できる試験結果はない。
 
 ### 確認を実施したか
 
