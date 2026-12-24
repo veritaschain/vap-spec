@@ -335,8 +335,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-24-vap-enquiries.md#日本語)).
   [Did a corrected application reach the hiring panel?](./disclosures/2026-12-24-vap-enquiries.md#did-a-corrected-application-reach-the-hiring-panel)
   The same score can come from two different runs ([日本語](./disclosures/2026-12-24-vap-enquiries.md#訂正後の応募情報は選考委員に届いたか)).
-  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) lists 66 emails sent,
-  one delivery failure and 18 automatic acknowledgements as of 10:16 JST. No staff replies had arrived.
+  [Can two marking schemes give the same total?](./disclosures/2026-12-24-vap-enquiries.md#can-a-corrected-assessment-still-show-the-same-total)
+  See how two changes cancel out ([日本語](./disclosures/2026-12-24-vap-enquiries.md#採点基準を直しても合計点が同じとき)).
+  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) covers 106 emails and one confirmed form submission
+  as of 11:56 JST. It separates delivery failures, automatic notices and staff replies.
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,152 emails sent and 112 staff replies from 98 of 1,026 institutions as of 09:03 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
