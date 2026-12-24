@@ -1,6 +1,6 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**24 December 2026, 18:04 JST (09:04 UTC)** · [日本語](#日本語)
+**25 December 2026, 03:05 JST (18:05 UTC on 24 December)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -759,7 +759,9 @@ notice added no staff reply.
 | Submission guidance and VSO’s reply | 0 | 0 | 1 | 1 |
 | Subtotal at 19:02 on 23 December | 135 | 137 | 142 | 5 |
 | [Question about printed materials](#could-printed-materials-qualify) | 0 | 0 | 1 | 0 |
-| **Total at 13:00 on 24 December** | **135** | **137** | **143** | **5** |
+| Subtotal at 13:00 on 24 December | 135 | 137 | 143 | 5 |
+| [Research tool listing decision](#can-1000-rows-still-leave-100-records-missing) and VSO’s reply | 0 | 0 | 1 | 1 |
+| **Total at 03:05 on 25 December** | **135** | **137** | **144** | **6** |
 
 By 20:10 JST on 23 December, a delay notice had arrived for a fourth proposal. Delivery
 remains unconfirmed for all four. Each is already in the table. VSO sent
@@ -779,8 +781,42 @@ to confirm how many deliveries took place.
 VSO asked whether providing printed copies free of charge would meet
 the programme’s criteria. The question is still open. The earlier decision
 applies to the link. The follow-up adds one email to the same thread.
-Across the 135 proposals, VSO sent seven follow-ups and one resend,
-bringing the total to 143 emails.
+As of 13:00 JST on 24 December, seven follow-ups and one resend had
+brought the total for 135 proposals to 143 emails.
+
+### Can 1,000 rows still leave 100 records missing?
+
+A reviewer read the guide and repository for the [research verifier](#why-do-52-emails-appear-in-49-threads)
+and deferred a production listing. The declared-scope extension remains
+experimental. The examples use synthetic data and simulated external
+time evidence. The reviewer invited an update if the extension is formally
+adopted or a third party independently reproduces the results.
+
+VSO thanked the reviewer in the original thread. This was the sixth
+proposal to receive a staff reply. Across 135 proposals, eight follow-ups
+and one resend brought the total to 144 emails. The separate listing
+obtained through a form is unchanged.
+
+No external run or adoption was reported. For a future update, VSO could
+cite a formal adoption record or an independent report identifying the
+revision, inputs and observed results.
+
+VSO ran the [verifier](https://github.com/veritaschain/vap-spec/tree/8b90c56070221e47cea8c6f5ef7980ccc8e7ce07/experiments/declared-scope-verifier)
+with the pinned dependencies on Python 3.14.3. All 14 synthetic cases
+matched their expected results in both modes. These three cases start
+with the same index of 1,000 expected event IDs.
+
+| Case | Rows supplied | Distinct IDs | Integrity of supplied records | Full batch (INT-008) | Experimental scope |
+| --- | ---: | ---: | --- | --- | --- |
+| 01 | 1,000 | 1,000 | `verified` | `verified` | `met` |
+| 02 | 900 | 900 | `verified` | `failed` | `not_met` |
+| 04 | 1,000 | 900 | `verified` | `failed` | `not_met` |
+
+In case 04, 100 repeated rows restore the row count. The same 100 IDs
+are missing as in case 02. Compare the distinct IDs with the expected
+index and report duplicates separately. The [two modes](../experiments/declared-scope-verifier/README.md#current-requirements-versus-experiment)
+keep the batch check separate from the experimental scope result.
+This first-party run does not establish independent reproduction or full VAP conformance.
 
 ## What if the archive lacks a signed receipt?
 
@@ -1279,7 +1315,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月24日 18時04分（日本時間）時点**
+**2026年12月25日 3時05分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**99機関の担当者から計114通**の返信を受け取った。
@@ -1895,7 +1931,9 @@ VSOは案内にお礼を伝え、提出ページを確認した。提案を続�
 | 提出方法の案内とVSOからのお礼 | 0 | 0 | 1 | 1 |
 | 12月23日19時2分時点の小計 | 135 | 137 | 142 | 5 |
 | [印刷教材についての質問](#印刷した教材なら対象になるか) | 0 | 0 | 1 | 0 |
-| **12月24日13時時点の累計** | **135** | **137** | **143** | **5** |
+| 12月24日13時時点の小計 | 135 | 137 | 143 | 5 |
+| [研究用ツールの掲載判断](#1000行届いても100件不足するのはなぜか)とVSOからのお礼 | 0 | 0 | 1 | 1 |
+| **12月25日3時05分時点の累計** | **135** | **137** | **144** | **6** |
 
 12月23日20時10分までに、別の提案1件にも配信遅延の通知が届いた。配信結果が未確定の4件はすべて上の表に含まれる。
 VSOは再送していない。遅延通知は担当者の返信に含めておらず、機関への照会と試行提案の集計に変更はない。
@@ -1910,7 +1948,35 @@ VSOは再送していない。遅延通知は担当者の返信に含めてお�
 
 印刷した教材を無償で提供する場合に対象になるかを尋ね、回答を待っている。
 先の見送りはリンクの掲載に関する判断である。今回の質問は元のスレッドへの追加連絡1通として数えた。
-初回の提案135通に追加連絡7通と別の宛先への再送1通を加え、送信数は計143通となった。
+12月24日13時時点で初回の提案135通に追加連絡7通と別の宛先への再送1通を加え、送信数は計143通となった。
+
+#### 1,000行届いても100件不足するのはなぜか
+
+[研究用検証ツールの提案](#送信52通に対してスレッドが49件なのはなぜか)について、担当者はガイドとリポジトリを確認し、
+実運用向けツールとしての掲載を見送った。事前に提出範囲を定める拡張はまだ実験段階にあり、
+例では合成データと模擬の外部時刻証明を使っている。拡張の正式採用か第三者による独立再現があれば、
+改めて情報を受け付けるとのことだった。
+
+VSOは元のスレッドでお礼を伝えた。担当者から返信があった提案はこれで**6件目**となる。
+提案135通に追加連絡8通と再送1通を合わせて計144通となった。フォーム経由で確認した別の掲載1件に変更はない。
+
+外部での実行や採用の報告はない。再検討を依頼する場合にVSOが示せる資料としては、正式採用の記録か、
+実行した版、入力、観測結果を明記した第三者の再現報告が考えられる。
+
+VSOはPython 3.14.3と指定版の依存パッケージを使って[検証ツール](https://github.com/veritaschain/vap-spec/tree/8b90c56070221e47cea8c6f5ef7980ccc8e7ce07/experiments/declared-scope-verifier)を実行した。
+二つのモードで合成例14件がすべて想定結果と一致した。次の3例は、いずれも提出対象のイベントID
+1,000件を記載した同じ索引を使っている。
+
+| 例 | 提出行数 | 重複を除いたID数 | 提出記録ごとの整合性 | バッチ全件の提出（INT-008） | 実験上の提出範囲 |
+| --- | ---: | ---: | --- | --- | --- |
+| 01 | 1,000 | 1,000 | `verified` | `verified` | `met` |
+| 02 | 900 | 900 | `verified` | `failed` | `not_met` |
+| 04 | 1,000 | 900 | `verified` | `failed` | `not_met` |
+
+例04では100行が重複し、合計は1,000行に戻るが、例02と同じ100件のIDが欠けている。
+確認者は重複を除いたIDを索引と照合し、重複も別に記録する。
+[二つのモード](../experiments/declared-scope-verifier/RUN-ja.md#二つのモード)では、バッチ全件の提出と実験上の提出範囲の充足を区別する。
+今回のVSOによる実行だけでは、第三者による独立再現やVAP全体への適合は確認できない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
