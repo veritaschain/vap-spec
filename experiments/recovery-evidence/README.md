@@ -63,6 +63,10 @@ at four. A8 has no submitted revision and belongs in neither fraction. Only A2 c
 a recorded block on a changed order with a confirmed absence of a write within the window.
 That pairing alone cannot establish causation.
 
+### Review of A2, A5 and A6
+
+Davorin Popović reported an AI-assisted review of synthetic cases A2, A5 and A6. The reviewer recorded the findings before comparing them with order() at 3288d1e4b3b8. All three blocks fit the approval rule. A2 confirmed no write within the observation window. The outcome in A5 was unknown because the ledger observation was missing. Both return write_observed_despite_block = false, so reports should preserve the ledger field. A6 showed a write, but the records do not establish how it happened or whether it preceded or followed the block. The review covered only these three cases and establishes no result for a live system or the full dataset.
+
 ## What happened between the outage and the retry?
 
 The job is J1. The monitor covers one boundary over ticks `[0, 10)`. An observed event
