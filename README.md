@@ -340,6 +340,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which lot received the extra week?](./disclosures/2026-12-25-vap-public-procurement.md)
+  A tender correction extended one deadline. An AI digest gave both lots the extra week.
+  Compare the approved change with the exact message suppliers received
+  ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#日本語)).
+  [The 25 December procurement report](./disclosures/2026-12-25-vap-public-procurement.md#enquiry-results)
+  counts 54 oversight and policy bodies in 53 countries and territories, including two contacted at a second address.
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
