@@ -331,13 +331,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 ### For Regulators
 
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,149 emails sent and 110 staff replies from 98 of 1,026 institutions as of 20:10 JST on 23 December.
+  records 1,152 emails sent and 112 staff replies from 98 of 1,026 institutions as of 09:03 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
   [Can three records cover only two attempts?](./disclosures/2026-12-16-vap-enquiries.md#can-three-records-cover-only-two-attempts)
   See how one duplicate hides a gap in the total and what a reviewer needs to check the outcome
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録が3件でも試行が2件しか残っていないことはあるか)).
   [Which build generated the warning?](./disclosures/2026-12-16-vap-enquiries.md#which-build-generated-the-warning)
-  Trace a warning from a meeting note to the software that ran, then compare it with the approved build
+  VSO closed this enquiry after a second reply. The example shows how to trace a warning to the build that ran
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#警告を出したのはどの版か)).
   [Can a public list show which plan a customer approved?](./disclosures/2026-12-16-vap-enquiries.md#can-a-public-list-show-which-plan-a-customer-approved)
   Compare the same request with a matching approval, a different choice and a missing approval record
@@ -349,7 +349,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Compare the order in which two events occurred with the order in which a collector imported them
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#同時刻の記録は連番で順序を確かめられるか)).
   [Did the supplier deliver the file the team tested?](./disclosures/2026-12-16-vap-enquiries.md#did-the-supplier-deliver-the-file-the-team-tested)
-  See what a file comparison can establish before deployment and what still needs checking at startup
+  VSO proposed discussing how to check whether the system loaded the file the team tested and approved
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#試験したファイルと納品されたファイルは同じか)).
   [Which build produced the renewal score?](./disclosures/2026-12-16-vap-enquiries.md#which-build-produced-the-renewal-score)
   Follow one score back to the model that ran while two builds were in use
@@ -403,6 +403,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
+  [Can a key lookup settle the preservation result?](./disclosures/2026-12-16-vap-enquiries.md#can-a-key-lookup-settle-the-preservation-result)
+  Compare a missing execution receipt with a missing certificate status record when the policy lists the key in both cases
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#鍵が見つかれば保存状態を判定できるか)).
 - [Which receipt checks have the inputs they need?](./disclosures/2026-12-19-vap-receipt-inputs.md)
   compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
   explains how a missing earlier root and a mismatch lead to different findings
@@ -501,7 +504,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 20:10 JST on 23 December, staff at 98 of 1,026 institutions had sent 110 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 09:03 JST on 24 December, staff at 98 of 1,026 institutions had sent 112 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 
