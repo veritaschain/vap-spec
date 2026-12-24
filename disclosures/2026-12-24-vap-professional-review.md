@@ -68,6 +68,22 @@ This count covers only these six groups. It excludes other correspondence
 and the [enquiries opened on 14–17 December][earlier]. VSO keeps individual
 addresses and correspondence private.
 
+## What happened to the question about marking?
+
+**Update at 19:52 JST, after the email count above.** A staff member replied
+through one of the three web cases. The office passed the proposal to relevant
+colleagues for information and closed the enquiry. The reply confirmed internal
+circulation. It gave no indication that anyone had begun a technical review.
+
+VSO had asked whether marks for each question could reveal two changes that
+cancel out after a correction to a marking scheme. The [worked example][marks]
+shows why the total alone cannot answer that question. The office did not
+comment on the proposed check or request more information.
+
+Across the six groups, VSO has now received **two staff replies**. One came
+by email and one through a web case. The notification email for the web
+response adds no further reply to the count.
+
 ## 日本語
 
 ### 図面を訂正した後も以前の確認は有効か
@@ -131,6 +147,21 @@ VeritasChain Standards Organization（VSO）は、**15の国・地域の50機関
 集計はこの6回が対象です。[12月14〜17日に開始した照会][earlier]や別件の連絡は含みません。
 個別の宛先と通信内容は非公開です。
 
+### 採点の照会にはどのような回答があったか
+
+**メール集計後の19時52分に届いた通知についての追記です。** 公式フォーム3件のうち1件で、
+担当者が窓口のシステムを通じて回答しました。提案は参考情報として関係者に共有され、
+窓口での対応は終了しました。技術的な検討を始めたとの連絡はありません。
+
+VSOが尋ねたのは、採点基準の訂正後に設問別の得点を残せば、ある設問の加点と別の設問の減点が
+相殺されたと確認できるか、という点です。[合計点が変わらない例][marks-ja]でこの違いを説明しています。
+担当者から検証方法についての見解や追加資料の依頼はありませんでした。
+
+これで6回分の**担当者回答は計2件**です。内訳はメール1件と公式フォーム経由1件で、
+フォームの回答を知らせた通知メールは重ねて数えていません。
+
+[marks]: ./2026-12-24-vap-enquiries.md#can-a-corrected-assessment-still-show-the-same-total
+[marks-ja]: ./2026-12-24-vap-enquiries.md#採点基準を直しても合計点が同じとき
 [draft]: https://github.com/veritaschain/vap-spec/blob/478dfbece44988c5c2ffdf8ff64591d2b85c2a5a/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: ../experiments/publication-review/for-review/revisions.md
 [five]: ./2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december
