@@ -1,11 +1,38 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**24 December 2026, 13:00 JST (04:00 UTC)** · [日本語](#日本語)
+**24 December 2026, 14:01 JST (05:01 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **98 institutions** sent **112 replies**. These include acknowledgements, routing advice
+Staff at **98 institutions** sent **113 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
+
+## Did the retry start the model again?
+
+A provider tries to start a model. Attempt A times out, so the provider
+tries again with attempt B. Two receipts arrive. Did B start the model?
+
+In this [example][updates], the receiving system gives each start a unique
+identifier and keeps it when it sends another copy of a receipt. Assume
+the receipts reliably tie each start to the attempt that caused it.
+
+| First receipt | Second receipt | What can the reviewer establish? |
+| --- | --- | --- |
+| A, start S1 | A, start S1 | One observed start. The second copy tells us nothing about B. |
+| A, start S1 | A, start S2 | Two starts, both on A. These receipts leave B’s outcome open. |
+| A, start S1 | B, start S2 | Two starts. The second one belongs to the retry. |
+
+The start identifier answers how many distinct starts the reviewer can see.
+The attempt identifier tells the reviewer which request caused each one.
+To rule out another start, the reviewer also needs complete records for both
+attempts. On 24 December, VSO reran the [12 retry tests](https://github.com/veritaschain/vap-spec/blob/fb693476b5be128106a03d1d6e9d411336391345/experiments/ltep/ca01/retry-evidence.test.mjs) locally.
+All passed using synthetic records.
+
+VSO opened this enquiry on 16 December. Staff asked for more detail on
+18 December. On 24 December, their second reply explained the steps for
+processing an enquiry. VSO asked for a public page or a general enquiries
+channel covering how to document model updates without retaining customer
+messages. An automatic receipt followed. The technical question remains open.
 
 ## Can a public list show which plan a customer approved?
 
@@ -285,11 +312,11 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 155 | 27 | 34 | 88 | 6 |
 | 15 Dec | 71 | 80 | 4 | 6 | 62 | 1 |
-| 16 Dec | 295 | 321 | 25 | 26 | 264 | 9 |
+| 16 Dec | 295 | 322 | 25 | 27 | 264 | 9 |
 | 17 Dec | 543 | 596 | 42 | 46 | 496 | 11 |
-| **Total** | **1026** | **1152** | **98** | **112** | **910** | **27** |
+| **Total** | **1026** | **1153** | **98** | **113** | **910** | **27** |
 
-- **1,152 emails** comprise 1,026 initial messages, 28 resends or changes of address and 98 follow-ups.
+- **1,153 emails** comprise 1,026 initial messages, 28 resends or changes of address and 99 follow-ups.
   VSO also used web forms for two of these enquiries.
 - **937 enquiries** await a reply. Of these, 910 await a first staff reply and 27 a further reply.
   Of the 89 outside the waiting list, 71 had a staff reply, 15 had delivery or mailbox issues
@@ -321,8 +348,10 @@ concern the same enquiry. No one has confirmed a review or reported a result.
 
 The [file delivery enquiry](#did-the-supplier-deliver-the-file-the-team-tested) also received a second staff reply.
 VSO explained the checks and later sent one email proposing meeting times.
-Seven first replies and three second replies brought the
-total from 102 to 112. The number of institutions rose from 91 to 98.
+The [model update enquiry](#did-the-retry-start-the-model-again) also drew a second staff reply.
+VSO’s follow-up kept the enquiry on the waiting list. Its automatic receipt
+adds nothing to the notice count because the original enquiry already had one.
+Seven first replies and four second replies brought the total from 102 to 113. The number of institutions rose from 91 to 98.
 
 By 23 December, VSO had sent [88 other initial emails and twelve follow-ups][separate].
 Staff at eleven institutions sent fourteen replies in that group. The latest reply
@@ -1219,11 +1248,34 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月24日 13時00分（日本時間）時点**
+**2026年12月24日 14時01分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計112通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計113通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
+
+### 再試行でモデルはもう一度起動したか
+
+モデルの起動を要求したところ、最初の試行Aがタイムアウトした。試行Bで再度要求すると、
+受領記録が2通届いた。試行Bでもモデルは起動したのだろうか。
+
+[この例][updates-ja]では、実行先が起動ごとに異なる識別子を付け、同じ受領記録を再送するときは
+識別子を変えない。各起動と、その原因となった試行の対応は信頼できると仮定する。
+
+| 1通目 | 2通目 | 検証者が確認できること |
+| --- | --- | --- |
+| 試行A、起動S1 | 試行A、起動S1 | 観測できた起動は1回。同じ記録がもう1通届いても試行Bの結果は分からない。 |
+| 試行A、起動S1 | 試行A、起動S2 | 起動は2回。いずれも試行Aによるもので、試行Bの結果は分からない。 |
+| 試行A、起動S1 | 試行B、起動S2 | 起動は2回。2回目は再試行によるものだと分かる。 |
+
+起動識別子で観測できた起動の数を、試行識別子で各起動の原因となった要求を確認する。
+ほかに起動がなかったと判断するには、両方の試行を漏れなく記録した証拠も必要になる。
+12月24日、VSOは合成データを使った[再試行のテスト12件](https://github.com/veritaschain/vap-spec/blob/fb693476b5be128106a03d1d6e9d411336391345/experiments/ltep/ca01/retry-evidence.test.mjs)を手元で再実行し、全件が通った。
+
+VSOは12月16日に照会し、18日に担当者から補足説明を求められた。
+24日に届いた2通目の返信は、照会を受け付けるための手続きの案内だった。
+VSOは、利用者のメッセージを保存せずにモデルの更新を記録する方法について、公表資料の参照先か一般の問い合わせ窓口を尋ねた。
+その後、自動受付が届いた。技術上の質問への回答はまだない。
 
 ### 公表された一覧から利用者が承認したプランは分かるか
 
@@ -1445,11 +1497,11 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 155 | 27 | 34 | 88 | 6 |
 | 12月15日 | 71 | 80 | 4 | 6 | 62 | 1 |
-| 12月16日 | 295 | 321 | 25 | 26 | 264 | 9 |
+| 12月16日 | 295 | 322 | 25 | 27 | 264 | 9 |
 | 12月17日 | 543 | 596 | 42 | 46 | 496 | 11 |
-| **合計** | **1026** | **1152** | **98** | **112** | **910** | **27** |
+| **合計** | **1026** | **1153** | **98** | **113** | **910** | **27** |
 
-- **送信1,152通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡98通。2件ではウェブフォームも利用した。
+- **送信1,153通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡99通。2件ではウェブフォームも利用した。
 - **回答待ち937件**のうち、910件は担当者からの初回返信を、27件は続報を待っている。
   回答待ちから外した89件のうち、71件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
@@ -1472,7 +1524,9 @@ VSOの送信2通は同じ照会に含め、現在は続報を待っている。�
 
 [納品されたファイルの照合](#試験したファイルと納品されたファイルは同じか)についても担当者から2通目の返信があった。
 VSOは確認手順を説明し、その後、面談候補を知らせるメールを1通送った。
-初回返信7通と2通目の返信3通を加え、返信数は102通から112通、返信した機関数は91機関から98機関になった。
+[モデル更新の照会](#再試行でモデルはもう一度起動したか)にも2通目の返信があり、VSOが追加で質問したため引き続き回答待ちとした。
+初回の自動受付をすでに数えているため、今回の自動受付で通知件数は増えない。
+初回返信7通と2通目の返信4通を加え、返信数は102通から113通、返信した機関数は91機関から98機関になった。
 
 12月23日時点で、VSOは別に[初回のメール88通と追加連絡12通][separate-ja]を追跡している。
 このグループでは11機関の担当者から計14通の返信があった。直近の回答は所管についての説明で、
