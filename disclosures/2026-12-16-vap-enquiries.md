@@ -1,11 +1,38 @@
 # VAP technical enquiries opened on 14–17 December 2026
 
-**24 December 2026, 09:03 JST (00:03 UTC)** · [日本語](#日本語)
+**24 December 2026, 14:01 JST (05:01 UTC)** · [日本語](#日本語)
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
-Staff at **98 institutions** sent **112 replies**. These include acknowledgements, routing advice
+Staff at **98 institutions** sent **113 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
+
+## Did the retry start the model again?
+
+A provider tries to start a model. Attempt A times out, so the provider
+tries again with attempt B. Two receipts arrive. Did B start the model?
+
+In this [example][updates], the receiving system gives each start a unique
+identifier and keeps it when it sends another copy of a receipt. Assume
+the receipts reliably tie each start to the attempt that caused it.
+
+| First receipt | Second receipt | What can the reviewer establish? |
+| --- | --- | --- |
+| A, start S1 | A, start S1 | One observed start. The second copy tells us nothing about B. |
+| A, start S1 | A, start S2 | Two starts, both on A. These receipts leave B’s outcome open. |
+| A, start S1 | B, start S2 | Two starts. The second one belongs to the retry. |
+
+The start identifier answers how many distinct starts the reviewer can see.
+The attempt identifier tells the reviewer which request caused each one.
+To rule out another start, the reviewer also needs complete records for both
+attempts. On 24 December, VSO reran the [12 retry tests](https://github.com/veritaschain/vap-spec/blob/fb693476b5be128106a03d1d6e9d411336391345/experiments/ltep/ca01/retry-evidence.test.mjs) locally.
+All passed using synthetic records.
+
+VSO opened this enquiry on 16 December. Staff asked for more detail on
+18 December. On 24 December, their second reply explained the steps for
+processing an enquiry. VSO asked for a public page or a general enquiries
+channel covering how to document model updates without retaining customer
+messages. An automatic receipt followed. The technical question remains open.
 
 ## Can a public list show which plan a customer approved?
 
@@ -285,11 +312,11 @@ columns count enquiries still awaiting a first reply or a further reply from sta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 14 Dec | 117 | 155 | 27 | 34 | 88 | 6 |
 | 15 Dec | 71 | 80 | 4 | 6 | 62 | 1 |
-| 16 Dec | 295 | 321 | 25 | 26 | 264 | 9 |
+| 16 Dec | 295 | 322 | 25 | 27 | 264 | 9 |
 | 17 Dec | 543 | 596 | 42 | 46 | 496 | 11 |
-| **Total** | **1026** | **1152** | **98** | **112** | **910** | **27** |
+| **Total** | **1026** | **1153** | **98** | **113** | **910** | **27** |
 
-- **1,152 emails** comprise 1,026 initial messages, 28 resends or changes of address and 98 follow-ups.
+- **1,153 emails** comprise 1,026 initial messages, 28 resends or changes of address and 99 follow-ups.
   VSO also used web forms for two of these enquiries.
 - **937 enquiries** await a reply. Of these, 910 await a first staff reply and 27 a further reply.
   Of the 89 outside the waiting list, 71 had a staff reply, 15 had delivery or mailbox issues
@@ -321,8 +348,10 @@ concern the same enquiry. No one has confirmed a review or reported a result.
 
 The [file delivery enquiry](#did-the-supplier-deliver-the-file-the-team-tested) also received a second staff reply.
 VSO explained the checks and later sent one email proposing meeting times.
-Seven first replies and three second replies brought the
-total from 102 to 112. The number of institutions rose from 91 to 98.
+The [model update enquiry](#did-the-retry-start-the-model-again) also drew a second staff reply.
+VSO’s follow-up kept the enquiry on the waiting list. Its automatic receipt
+adds nothing to the notice count because the original enquiry already had one.
+Seven first replies and four second replies brought the total from 102 to 113. The number of institutions rose from 91 to 98.
 
 By 23 December, VSO had sent [88 other initial emails and twelve follow-ups][separate].
 Staff at eleven institutions sent fourteen replies in that group. The latest reply
@@ -376,6 +405,8 @@ team reported passing the information to the relevant department.
 One proposal received two automatic acknowledgements and two staff replies.
 The same team said it would contact VSO if it needed details. VSO sent no further message.
 An automatic closure and a survey also stay with their original enquiries.
+A [later ticket closure](2026-12-21-vcp-payout-review.md#what-did-the-support-system-close) on 24 December
+left the staff reply count unchanged.
 VSO also matched [two records outside the email count](2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 to pilot proposals. The proposals concerned records for reviewing a trading
 evaluation or payout decision. This group falls outside both enquiry counts.
@@ -635,9 +666,8 @@ technical evaluation or adoption. These submissions fall outside the institution
 A reviewer declined to list a teaching resource. The link alone did
 not fit the programme, and the reviewer could not see how learners
 would use the material. The programme had also paused new digital
-listings. VSO thanked the reviewer and closed the proposal. For future
-materials, VSO took note of the need to specify the intended age group
-and show how to run the exercise.
+listings. VSO thanked the reviewer and closed the request to list the link.
+A [later question about printed materials](#could-printed-materials-qualify) concerns the same proposal.
 
 The exercise asks whether two notifications mean that two transactions
 took place. Learners first list what each notification shows, then name
@@ -696,12 +726,30 @@ notice added no staff reply.
 | --- | ---: | ---: | ---: | ---: |
 | [Through 17:02 on 23 December](#how-did-a-declined-listing-affect-the-count) | 135 | 137 | 141 | 4 |
 | Submission guidance and VSO’s reply | 0 | 0 | 1 | 1 |
-| **Total at 19:02** | **135** | **137** | **142** | **5** |
+| Subtotal at 19:02 on 23 December | 135 | 137 | 142 | 5 |
+| [Question about printed materials](#could-printed-materials-qualify) | 0 | 0 | 1 | 0 |
+| **Total at 13:00 on 24 December** | **135** | **137** | **143** | **5** |
 
-By 20:10 JST, a delay notice had arrived for a fourth proposal. Delivery
+By 20:10 JST on 23 December, a delay notice had arrived for a fourth proposal. Delivery
 remains unconfirmed for all four. Each is already in the table. VSO sent
 no duplicates and counted no staff replies from these notices.
 The institutional and pilot counts are unchanged.
+
+### Could printed materials qualify?
+
+On 24 December, VSO followed up on the [declined digital listing](#how-did-a-declined-listing-affect-the-count).
+VSO adapted the exercise for a secondary school class, with a student
+worksheet and a teacher’s guide. In the revised example, students receive
+three delivery notices. Which numbers identify the notices, and which
+identify the deliveries? Two notices can refer to the same delivery.
+Students can compare the references and explain what else they would need
+to confirm how many deliveries took place.
+
+VSO asked whether providing printed copies free of charge would meet
+the programme’s criteria. The question is still open. The earlier decision
+applies to the link. The follow-up adds one email to the same thread.
+Across the 135 proposals, VSO sent seven follow-ups and one resend,
+bringing the total to 143 emails.
 
 ## What if the archive lacks a signed receipt?
 
@@ -1200,11 +1248,34 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 ## 日本語
 
-**2026年12月24日 9時03分（日本時間）時点**
+**2026年12月24日 14時01分（日本時間）時点**
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
-12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計112通**の返信を受け取った。
+12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**98機関の担当者から計113通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
+
+### 再試行でモデルはもう一度起動したか
+
+モデルの起動を要求したところ、最初の試行Aがタイムアウトした。試行Bで再度要求すると、
+受領記録が2通届いた。試行Bでもモデルは起動したのだろうか。
+
+[この例][updates-ja]では、実行先が起動ごとに異なる識別子を付け、同じ受領記録を再送するときは
+識別子を変えない。各起動と、その原因となった試行の対応は信頼できると仮定する。
+
+| 1通目 | 2通目 | 検証者が確認できること |
+| --- | --- | --- |
+| 試行A、起動S1 | 試行A、起動S1 | 観測できた起動は1回。同じ記録がもう1通届いても試行Bの結果は分からない。 |
+| 試行A、起動S1 | 試行A、起動S2 | 起動は2回。いずれも試行Aによるもので、試行Bの結果は分からない。 |
+| 試行A、起動S1 | 試行B、起動S2 | 起動は2回。2回目は再試行によるものだと分かる。 |
+
+起動識別子で観測できた起動の数を、試行識別子で各起動の原因となった要求を確認する。
+ほかに起動がなかったと判断するには、両方の試行を漏れなく記録した証拠も必要になる。
+12月24日、VSOは合成データを使った[再試行のテスト12件](https://github.com/veritaschain/vap-spec/blob/fb693476b5be128106a03d1d6e9d411336391345/experiments/ltep/ca01/retry-evidence.test.mjs)を手元で再実行し、全件が通った。
+
+VSOは12月16日に照会し、18日に担当者から補足説明を求められた。
+24日に届いた2通目の返信は、照会を受け付けるための手続きの案内だった。
+VSOは、利用者のメッセージを保存せずにモデルの更新を記録する方法について、公表資料の参照先か一般の問い合わせ窓口を尋ねた。
+その後、自動受付が届いた。技術上の質問への回答はまだない。
 
 ### 公表された一覧から利用者が承認したプランは分かるか
 
@@ -1426,11 +1497,11 @@ VSOはまずメールで意見交換できるか尋ね、模擬決済の例を�
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 12月14日 | 117 | 155 | 27 | 34 | 88 | 6 |
 | 12月15日 | 71 | 80 | 4 | 6 | 62 | 1 |
-| 12月16日 | 295 | 321 | 25 | 26 | 264 | 9 |
+| 12月16日 | 295 | 322 | 25 | 27 | 264 | 9 |
 | 12月17日 | 543 | 596 | 42 | 46 | 496 | 11 |
-| **合計** | **1026** | **1152** | **98** | **112** | **910** | **27** |
+| **合計** | **1026** | **1153** | **98** | **113** | **910** | **27** |
 
-- **送信1,152通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡98通。2件ではウェブフォームも利用した。
+- **送信1,153通**の内訳は、初回1,026通、再送や窓口変更28通、追加連絡99通。2件ではウェブフォームも利用した。
 - **回答待ち937件**のうち、910件は担当者からの初回返信を、27件は続報を待っている。
   回答待ちから外した89件のうち、71件は担当者の返信があり、15件は配信や窓口に問題があった。残る3件は事務的な手続きの案内のみだった。
   未提出の書簡2件のうち、1件は担当者の返信を受け、もう1件は手続きの案内を受けて作成した。ほかの手続き案内2件は判断を保留している。
@@ -1453,7 +1524,9 @@ VSOの送信2通は同じ照会に含め、現在は続報を待っている。�
 
 [納品されたファイルの照合](#試験したファイルと納品されたファイルは同じか)についても担当者から2通目の返信があった。
 VSOは確認手順を説明し、その後、面談候補を知らせるメールを1通送った。
-初回返信7通と2通目の返信3通を加え、返信数は102通から112通、返信した機関数は91機関から98機関になった。
+[モデル更新の照会](#再試行でモデルはもう一度起動したか)にも2通目の返信があり、VSOが追加で質問したため引き続き回答待ちとした。
+初回の自動受付をすでに数えているため、今回の自動受付で通知件数は増えない。
+初回返信7通と2通目の返信4通を加え、返信数は102通から113通、返信した機関数は91機関から98機関になった。
 
 12月23日時点で、VSOは別に[初回のメール88通と追加連絡12通][separate-ja]を追跡している。
 このグループでは11機関の担当者から計14通の返信があった。直近の回答は所管についての説明で、
@@ -1496,6 +1569,7 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 2社は社内共有を申し出た。別の1社は担当部署に情報を伝えたと回答した。
 同じ提案に自動受付2通と担当者の返信2通が届いた。2通目も必要に応じて先方から連絡するという内容で、VSOから追加のメールは送っていない。
 自動終了通知とアンケートもそれぞれ元の照会にまとめた。
+その後、12月24日に[別の受付の終了通知](2026-12-21-vcp-payout-review.md#サポート窓口で終了したのは何か)が届いたが、担当者の返信数に変化はない。
 このほかに[メール集計の対象外の記録2件](2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)が試行提案に関するものだと確認した。
 提案は取引審査の合否や報酬の支払い可否を事後に確認するための記録を扱った。
 両集計の対象外で、試行の実施が決まったとの連絡はない。
@@ -1715,7 +1789,7 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 
 教材の掲載提案1件について、担当者から見送りの回答があった。公開教材へのリンクだけでは募集の趣旨に合わず、
 学習者がどのように活用するかも分かりにくいとの説明だった。デジタル教材の新規掲載も休止していた。
-VSOはお礼を伝えてこの提案を終了した。今後の教材では対象学年と授業の進め方を具体的に示す際の参考にする。
+VSOはお礼を伝え、リンクの掲載依頼を終えた。その後の[印刷教材についての質問](#印刷した教材なら対象になるか)も同じ提案に含めた。
 
 演習の問いは、通知が2通あれば取引も2回あったと言えるかどうか。まず通知から読み取れることを整理し、
 次に取引の回数を確かめるための記録を挙げる。今回の判断は授業での活用方法と掲載条件に関するもので、
@@ -1763,10 +1837,24 @@ VSOは案内にお礼を伝え、提出ページを確認した。提案を続�
 | --- | ---: | ---: | ---: | ---: |
 | [12月23日17時2分まで](#教材の掲載見送りで集計はどう変わったか) | 135 | 137 | 141 | 4 |
 | 提出方法の案内とVSOからのお礼 | 0 | 0 | 1 | 1 |
-| **19時2分時点の累計** | **135** | **137** | **142** | **5** |
+| 12月23日19時2分時点の小計 | 135 | 137 | 142 | 5 |
+| [印刷教材についての質問](#印刷した教材なら対象になるか) | 0 | 0 | 1 | 0 |
+| **12月24日13時時点の累計** | **135** | **137** | **143** | **5** |
 
-20時10分までに、別の提案1件にも配信遅延の通知が届いた。配信結果が未確定の4件はすべて上の表に含まれる。
+12月23日20時10分までに、別の提案1件にも配信遅延の通知が届いた。配信結果が未確定の4件はすべて上の表に含まれる。
 VSOは再送していない。遅延通知は担当者の返信に含めておらず、機関への照会と試行提案の集計に変更はない。
+
+#### 印刷した教材なら対象になるか
+
+12月24日、VSOは[リンクの掲載が見送られた教材](#教材の掲載見送りで集計はどう変わったか)について追加で問い合わせた。
+高校の授業で使えるように演習を組み直し、生徒用のワークシートと教員用の手引きを用意した。
+改訂した例では、納品通知が3通届く。どの番号が通知を識別し、どの番号が納品を識別するのか。
+2通の通知が同じ納品を指すこともある。生徒は番号を照合し、実際の納品回数を確かめるために
+ほかにどの記録が必要かを考える。
+
+印刷した教材を無償で提供する場合に対象になるかを尋ね、回答を待っている。
+先の見送りはリンクの掲載に関する判断である。今回の質問は元のスレッドへの追加連絡1通として数えた。
+初回の提案135通に追加連絡7通と別の宛先への再送1通を加え、送信数は計143通となった。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

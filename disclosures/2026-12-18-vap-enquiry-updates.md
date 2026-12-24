@@ -28,7 +28,7 @@ an earlier request for clarification. VSO sent fifteen emails in response to sta
 
 | Topic | Staff reply | VSO’s response or next step |
 | --- | --- | --- |
-| Model update after a timeout | After an earlier automatic acknowledgement, the team asked for more detail. | VSO explained how start identifiers distinguish a repeated confirmation from a second start. It asked for public guidance on keeping deployment records without retaining customer messages. A further reply is pending. |
+| Model update after a timeout | After an earlier automatic acknowledgement, the team asked for more detail. | VSO explained how start identifiers distinguish a repeated confirmation from a second start. It asked for public guidance on keeping deployment records without retaining customer messages. [24 December follow-up](2026-12-16-vap-enquiries.md#did-the-retry-start-the-model-again) |
 | Price before a correction | The office said it would consider the enquiry. | VSO clarified that the seller edits the price. It asked whether a capture should include the seller, product code, page address, earlier price, date, time and time zone. Guidance is pending. |
 | Household electricity estimate | Staff explained how monthly use and household category affect the choice of rates. | VSO thanked the office and proposed checking the rates against the schedule, then using a screen capture to check whether both rates and their hours appeared. |
 | Deletion by a service provider | Staff pointed to general guidance on intermediaries. | VSO thanked the office and explained that a statement covering active files leaves [backup deletion][copies] unresolved. |
@@ -202,7 +202,7 @@ VeritasChain Standards Organization（VSO）が手元で[再試行のテスト8�
 
 | 論点 | 担当者からの回答 | VSOの対応と次の確認事項 |
 | --- | --- | --- |
-| タイムアウト後のモデル更新 | 自動受付の後、担当窓口から詳しい説明を求められた。 | 起動識別子を使って、同じ確認通知の再配信と2回目の起動を区別する例を伝えた。利用者のメッセージを保存せずに配備記録を残す方法について公表資料を尋ね、続報を待っている。 |
+| タイムアウト後のモデル更新 | 自動受付の後、担当窓口から詳しい説明を求められた。 | 起動識別子を使って、同じ確認通知の再配信と2回目の起動を区別する例を伝えた。利用者のメッセージを保存せずに配備記録を残す方法について公表資料を尋ねた。[12月24日の続報](2026-12-16-vap-enquiries.md#再試行でモデルはもう一度起動したか) |
 | 訂正前の販売価格 | 照会を検討するとの連絡があった。 | 価格を訂正するのは販売者だと補足した。画面の記録には販売者、商品コード、ページのURL、訂正前の価格、取得日時とタイムゾーンを含めればよいか尋ね、回答を待っている。 |
 | 家庭向け電気料金の見積もり | 月間使用量と世帯区分が料金単価の選択にどう影響するか説明があった。 | お礼を伝えた。単価の選択は料金表と照合できる。両方の単価と適用時間が表示されたかは、別途画面の記録で確かめる。 |
 | 委託先での削除 | 委託先の管理に関する一般的な資料を案内された。 | お礼とともに、稼働中のファイルだけを対象とした削除報告では[バックアップの削除][copies]は未確認と扱う旨を伝えた。 |
