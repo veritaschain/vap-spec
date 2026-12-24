@@ -285,6 +285,9 @@ Two teams offered to share the proposal internally. One other team reported doin
 [What did the support system close?](./disclosures/2026-12-21-vcp-payout-review.md#what-did-the-support-system-close)
 See what a ticket closure tells us about a proposed trial
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#サポート窓口で終了したのは何か)).
+[Did the warning confirm closure?](./disclosures/2026-12-21-vcp-payout-review.md#did-the-warning-confirm-closure)
+A separate ticket received a warning. Its final status remains unknown
+([日本語](./disclosures/2026-12-21-vcp-payout-review.md#終了予告で受付の終了を確認できるか)).
 See why [two other records fall outside the email count](./disclosures/2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 ([集計から除いた記録](./disclosures/2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)).
 
@@ -340,8 +343,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The same score can come from two different runs ([日本語](./disclosures/2026-12-24-vap-enquiries.md#訂正後の応募情報は選考委員に届いたか)).
   [Can two marking schemes give the same total?](./disclosures/2026-12-24-vap-enquiries.md#can-a-corrected-assessment-still-show-the-same-total)
   See how two changes cancel out ([日本語](./disclosures/2026-12-24-vap-enquiries.md#採点基準を直しても合計点が同じとき)).
-  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) covers 106 emails and one confirmed form submission
-  as of 11:56 JST. It separates delivery failures, automatic notices and staff replies.
+  [Can two versions of the data have the same date?](./disclosures/2026-12-24-vap-enquiries.md#can-two-versions-of-the-data-have-the-same-date)
+  A correction can leave the reporting date unchanged ([日本語](./disclosures/2026-12-24-vap-enquiries.md#基準日が同じならデータも同じか)).
+  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) counts 106 enquiry emails and one staff reply as of 17:05 JST.
+  VSO sent one thank-you email, bringing the total sent to 107. One confirmed form submission is separate.
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,153 emails sent and 113 staff replies from 98 of 1,026 institutions as of 14:01 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
