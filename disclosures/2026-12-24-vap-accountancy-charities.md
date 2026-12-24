@@ -1,6 +1,6 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 25 December 2026, 01:06 JST (16:06 UTC on 24 December)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies)
+**Updated 25 December 2026, 04:57 JST (19:57 UTC on 24 December)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies)
 
 An AI assistant drafts a charity’s annual report. It says
 **“We delivered four kits to the school for $500.”** The treasurer checks the total
@@ -58,7 +58,7 @@ that drew no notice or reply.
 
 After the [sixth report][six], a registrar asked for a formal letter.
 VSO had redirected that enquiry after a delivery failure.
-The letter remains unsent.
+[VSO sent the letter on 25 December](#what-changed-after-the-letter-request).
 
 On 24 December between 20:35 and 22:02 JST, staff replied to three more enquiries that
 previously had no notice or reply. VSO answered each one.
@@ -101,6 +101,20 @@ VSO sent **242 enquiry emails** and **six follow-ups**, or **248 outbound emails
 The three web submissions remain separate. The replies provide no test result
 or endorsement of VAP.
 
+## What changed after the letter request?
+
+VSO sent the requested letter in the original thread for a group 6 enquiry. It asked
+for feedback on a training example or a reference to public guidance.
+In the example, a revision narrows the work area but keeps the same
+instruction number. A reviewer can compare the area in the approved
+revision with the area in the brief the site team received.
+
+As of 04:57 JST on 25 December, VSO had sent **242 enquiry emails** and
+**seven follow-ups**, for **249 outbound emails**. The letter added one
+follow-up. The count remains **eight staff replies** across email and the
+web form. VSO is awaiting a response to the letter. Receipt and technical
+assessment remain unconfirmed.
+
 ## Did the system check approval before posting?
 
 In VSO’s fictional example, a reviewer approves the invoice at 09:55.
@@ -132,7 +146,7 @@ No external test of the example was reported.
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月25日 1時06分（日本時間）時点**　[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)
+**2026年12月25日 4時57分（日本時間）時点**　[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)
 
 公益団体の年次報告書に、AIが**「500ドルで教材4セットを学校に届けました」**と書きました。
 会計担当者が帳簿と突き合わせると、金額は一致しています。このまま公表できるでしょうか。
@@ -180,7 +194,7 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
 **通知も回答もない151通は到達未確認**です。
 
 [第6回の集計][six-ja]の後、不達となった照会を別の窓口へ再送した件で、
-登録官から正式な書簡の提出を求められました。書簡はまだ送っていません。
+登録官から正式な書簡の提出を求められました。[VSOは12月25日に書簡を送りました](#書簡の依頼を受けて何が変わったか)。
 
 12月24日（日本時間）の20時35分から22時02分までに、それまで通知も回答もなかった照会のうち、
 さらに3件に担当者から返信が届きました。VSOは3件すべてに返信しました。
@@ -213,6 +227,17 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
 **担当者のメール7通**と**公式フォーム経由の回答1件**を合わせて**計8件**となりました。
 VSOは**照会メール242通**と**追加連絡6通**の**計248通**を送りました。公式フォームへの提出3件は別に数えています。
 これらの回答からは、VAPの試験結果や推奨は確認できません。
+
+### 書簡の依頼を受けて何が変わったか
+
+VSOは第6回の照会先から求められた書簡を元のスレッドで送り、研修例への意見か、参考になる公開資料の案内を求めました。
+この例では、現場への指示を改訂して作業範囲を狭めても、指示番号は変わりません。
+確認者は、承認済みの改訂版に記された作業範囲と、現場の担当者が受け取った要約の作業範囲を照合できます。
+
+12月25日4時57分（日本時間）時点で、書簡の送信を追加連絡1通として数え、
+**照会メール242通**と**追加連絡7通**で送信は**計249通**になりました。
+担当者の回答はメールと公式フォームを合わせて**計8件**のままです。
+書簡への回答を待っており、受領の連絡も技術評価の報告もまだありません。
 
 ### 記帳の前に承認を確認したか
 
