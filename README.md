@@ -330,6 +330,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which version of an AI summary did the reviewer see?](./disclosures/2026-12-24-vap-enquiries.md)
+  Compare a change to a resolution with a change to the summary sent to members
+  ([日本語](./disclosures/2026-12-24-vap-enquiries.md#日本語)).
+  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) lists 36 emails sent,
+  one delivery failure and four automatic acknowledgements as of 09:55 JST. No staff replies had arrived.
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,152 emails sent and 112 staff replies from 98 of 1,026 institutions as of 09:03 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
