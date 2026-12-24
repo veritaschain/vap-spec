@@ -564,6 +564,11 @@ approval preceded deployment and whether a release gate required it. No test ran
 live workload. The separate [branching renewal graph](https://github.com/veritaschain/vap-spec/pull/102)
 remains an open draft.
 
+**VCP evidence review (24 December 2026).** [Was the entry in the log by the deadline?](./disclosures/2026-12-24-vcp-witness-time.md)
+Two reviewers verify the same signatures. Only one accepts the witness as evidence that
+the checkpoint came from the log. [Compare their findings](./disclosures/2026-12-24-vcp-witness-time.md#one-checkpoint-two-policies)
+([日本語](./disclosures/2026-12-24-vcp-witness-time.md#日本語)). This technical exchange is separate from the enquiry totals.
+
 **VCP change control (15 December 2026).** VCP-PROC-001 took effect and VCP-CP-2026-002 was adopted on
 13 December 2026. CP-2026-003, -008 and -009 are under public review
 ([VCP register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md)).
