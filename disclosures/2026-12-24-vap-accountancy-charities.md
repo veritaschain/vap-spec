@@ -1,6 +1,6 @@
 # Can a $500 invoice show how many kits arrived?
 
-**24 December 2026, 22:02 JST (13:02 UTC)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries)
+**Updated 25 December 2026, 01:06 JST (16:06 UTC on 24 December)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies)
 
 An AI assistant drafts a charity’s annual report. It says
 **“We delivered four kits to the school for $500.”** The treasurer checks the total
@@ -40,7 +40,7 @@ to a licensing support service. VSO did not submit the example as a licensing ca
 
 ## Seven groups of enquiries
 
-| Group | Sent | Failed | Auto receipt | Closure | Other auto | Referral | No notice | Staff reply |
+| Group | Sent | Failed | Auto receipt | Closure | Other auto | Referral | No notice | With a staff reply |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 · National institutions | 12 | 1 | 0 | 0 | 0 | 0 | 11 | 0 |
 | 2 · Rail, co-operatives and audit | 24 | 0 | 4 | 0 | 0 | 0 | 20 | 0 |
@@ -48,37 +48,68 @@ to a licensing support service. VSO did not submit the example as a licensing ca
 | 4 · Securities and education | 40 | 2 | 5 | 2 | 0 | 2 | 29 | 0 |
 | 5 · Real estate, valuation and housing | 40 | 0 | 15 | 2 | 0 | 0 | 23 | 0 |
 | 6 · Architecture, engineering and surveying | 51 | 1 | 5 | 12 | 4 | 0 | 26 | 3 |
-| 7 · Accountancy, charities and social enterprises | 45 | 1 | 8 | 3 | 3 | 1 | 28 | 1 |
-| **Total** | **242** | **5** | **51** | **19** | **7** | **3** | **152** | **5** |
+| 7 · Accountancy, charities and social enterprises | 45 | 1 | 8 | 3 | 3 | 1 | 27 | 2 |
+| **Total** | **242** | **5** | **51** | **19** | **7** | **3** | **151** | **6** |
 
-Each email counts once. A receipt includes an automated message saying a team
+Each enquiry email counts once, even if staff reply twice. A receipt includes an automated message saying a team
 will handle the enquiry. A second holiday notice or account activation message
-for the same ticket does not add another receipt. Delivery remains unconfirmed for **152 emails**
+for the same ticket does not add another receipt. Delivery remains unconfirmed for **151 emails**
 that drew no notice or reply.
 
 After the [sixth report][six], a registrar asked for a formal letter.
 VSO had redirected that enquiry after a delivery failure.
 The letter remains unsent.
 
-Between 20:35 and 22:02 JST, staff replied to three more enquiries that
+On 24 December between 20:35 and 22:02 JST, staff replied to three more enquiries that
 previously had no notice or reply. VSO answered each one.
 
 - **Two replies in group 6** pointed to public guidance. One also raised
   the question of whether a summary suits its intended use. VSO thanked
-  both contacts and closed the exchanges. An automatic receipt for one of
+  both contacts. An automatic receipt for one of
   the thank-you messages adds no further staff reply.
 - **One reply in group 7** acknowledged the invoice exercise and said
   feedback would follow after a break. VSO acknowledged the timing and
   is waiting for that feedback.
 
-The **242 enquiry emails** include messages sent to alternative addresses. Four follow-ups
-bring the total to **246 outbound emails**. The [three web submissions][forms]
+At 22:02 JST on 24 December, VSO had sent **242 enquiry emails**, including
+messages to alternative addresses. Four follow-ups brought the total
+to **246 outbound emails**. The [three web submissions][forms]
 concern existing enquiries. Across both channels there were **six staff replies**,
 five by email and one [through a web form][form-reply]. None confirms
 technical validation, formal acceptance or endorsement.
 
 These figures cover only the seven groups opened on 24 December. They include
 the earlier reports for those groups. Contact details and correspondence remain private.
+
+## Why did six enquiries draw seven email replies?
+
+**25 December 2026, 01:06 JST (16:06 UTC on 24 December)**
+
+- **Group 6.** One person who had pointed to guidance wrote again.
+  The second reply identified a potential training use for the
+  [exercise about tracing a correction](#which-copy-carried-the-correction)
+  to the copy a reader received. VSO sent thanks. An automatic holiday
+  notice followed and adds no staff reply.
+- **Group 7.** A first reply to another enquiry pointed to general
+  resources on audit documentation. The contact had no specific guidance
+  on establishing when an approval check ran and could not review an
+  external exercise. VSO thanked the contact and acknowledged those limits.
+
+The table counts **six enquiries** with a staff reply by email. One drew two
+replies. The **seven staff emails** and **one web reply** make **eight staff replies**.
+VSO sent **242 enquiry emails** and **six follow-ups**, or **248 outbound emails**.
+The three web submissions remain separate. The replies provide no test result
+or endorsement of VAP.
+
+## Did the system check approval before posting?
+
+In VSO’s fictional example, a reviewer approves the invoice at 09:55.
+The system posts it at 10:00. The only recorded approval check runs at 10:01.
+All three times refer to the events themselves on the same clock.
+
+The approval predates posting. To establish that the system checked it
+before posting, a reviewer would need a record of an earlier check linked
+to this entry. The 10:01 record alone leaves that question open.
 
 ## Which copy carried the correction?
 
@@ -101,7 +132,7 @@ No external test of the example was reported.
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月24日 22時02分（日本時間）時点**　[全7回の送信状況](#全7回の送信状況)
+**2026年12月25日 1時06分（日本時間）時点**　[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)
 
 公益団体の年次報告書に、AIが**「500ドルで教材4セットを学校に届けました」**と書きました。
 会計担当者が帳簿と突き合わせると、金額は一致しています。このまま公表できるでしょうか。
@@ -133,7 +164,7 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
 
 ### 全7回の送信状況
 
-| 回・分野 | 送信 | 不達 | 自動受付 | 休業 | その他の自動通知 | 別窓口案内 | 通知なし | 担当者回答 |
+| 回・分野 | 送信 | 不達 | 自動受付 | 休業 | その他の自動通知 | 別窓口案内 | 通知なし | 担当者から返信があった照会 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 第1回　国内機関 | 12 | 1 | 0 | 0 | 0 | 0 | 11 | 0 |
 | 第2回　鉄道・協同組合・監査監督 | 24 | 0 | 4 | 0 | 0 | 0 | 20 | 0 |
@@ -141,31 +172,55 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
 | 第4回　証券・教育 | 40 | 2 | 5 | 2 | 0 | 2 | 29 | 0 |
 | 第5回　不動産取引・鑑定・住宅 | 40 | 0 | 15 | 2 | 0 | 0 | 23 | 0 |
 | 第6回　建築・技術・測量 | 51 | 1 | 5 | 12 | 4 | 0 | 26 | 3 |
-| 第7回　会計・公益団体等 | 45 | 1 | 8 | 3 | 3 | 1 | 28 | 1 |
-| **合計** | **242** | **5** | **51** | **19** | **7** | **3** | **152** | **5** |
+| 第7回　会計・公益団体等 | 45 | 1 | 8 | 3 | 3 | 1 | 27 | 2 |
+| **合計** | **242** | **5** | **51** | **19** | **7** | **3** | **151** | **6** |
 
-1通につき結果を一つだけ計上しました。担当部署が対応すると伝える自動通知は「自動受付」に含みます。
+担当者から複数の返信があっても、照会メール1通につき結果を一つだけ計上しました。担当部署が対応すると伝える自動通知は「自動受付」に含みます。
 同じ案件に付随する休業通知やアカウント有効化の案内は、受付件数に加えていません。
-**通知も回答もない152通は到達未確認**です。
+**通知も回答もない151通は到達未確認**です。
 
 [第6回の集計][six-ja]の後、不達となった照会を別の窓口へ再送した件で、
 登録官から正式な書簡の提出を求められました。書簡はまだ送っていません。
 
-日本時間20時35分から22時02分までに、それまで通知も回答もなかった照会のうち、
+12月24日（日本時間）の20時35分から22時02分までに、それまで通知も回答もなかった照会のうち、
 さらに3件に担当者から返信が届きました。VSOは3件すべてに返信しました。
 
 - **第6回の2件**では公開資料の案内があり、うち1件は要約が利用目的に合うかを判断する点にも触れていました。
-  VSOは双方にお礼を伝え、やり取りを終えました。お礼への自動受付通知1通は担当者回答に加えていません。
+  VSOは双方にお礼を伝えました。お礼への自動受付通知1通は担当者回答に加えていません。
 - **第7回の1件**では、請求書の演習に関する照会を受け付け、休業明けに回答するとの連絡がありました。
   VSOは時期を了承し、演習への意見を待っています。
 
-**照会メール242通**には別窓口への再送を含みます。追加連絡4通を加えた送信総数は**計246通**です。
+12月24日22時02分時点で、別窓口への再送を含む**照会メール242通**と追加連絡4通を合わせて**計246通**を送信しました。
 既存案件の[公式フォーム提出3件][forms-ja]は別に数えています。
 **担当者回答は計6件**で、メール5件と[公式フォーム経由1件][form-reply-ja]です。
 技術的な妥当性の確認、正式受理、推奨はいずれも確認されていません。
 
 対象は12月24日に開始した7回分です。過去の報告にある同日分を含んでいます。
 個別の連絡先と通信内容は公開していません。
+
+### 照会6件に対して担当者の返信が7通あるのはなぜか
+
+**2026年12月25日 1時06分（日本時間、協定世界時では12月24日16時06分）時点**
+
+- **第6回**で公開資料を案内した担当者のうち1人から、同じ照会に2通目の返信が届きました。
+  [読み手が受け取った版まで訂正を追跡する演習](#抜粋版にも訂正が反映されたか)を研修に活用できそうだとの意見でした。
+  VSOはお礼を伝えました。その後の休業通知は自動送信のため、担当者の返信に含めていません。
+- **第7回**の別の照会に初めて返信があり、監査記録に関する一般的な資料を案内されました。
+  承認の確認をいつ行ったかを示すための個別の指針はなく、外部の演習の評価もできないとのことです。
+  VSOは対応範囲を了承し、資料の案内にお礼を伝えました。
+
+表で担当者からメールの返信があった**照会は6件**です。うち1件に返信が2通あったため、
+**担当者のメール7通**と**公式フォーム経由の回答1件**を合わせて**計8件**となりました。
+VSOは**照会メール242通**と**追加連絡6通**の**計248通**を送りました。公式フォームへの提出3件は別に数えています。
+これらの回答からは、VAPの試験結果や推奨は確認できません。
+
+### 記帳の前に承認を確認したか
+
+VSOの架空の例では、担当者が9時55分に請求書を承認し、システムが10時に記帳しました。
+システムが承認を確認した記録は10時01分の1件だけです。時刻はいずれも同じ時計で測った実際の処理時刻です。
+
+承認が記帳より先だったことは分かります。システムが記帳前に承認を確認したと判断するには、
+この仕訳に対応する10時より前の確認記録が必要です。10時01分の記録だけでは、記帳前の確認の有無は分かりません。
 
 ### 抜粋版にも訂正が反映されたか
 

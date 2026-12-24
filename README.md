@@ -343,9 +343,14 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
-  [The 22:02 JST report](./disclosures/2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries)
+  [The 24 December report](./disclosures/2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries)
   covers 44 more bodies in 13 countries and territories. The seven groups together account for 242 enquiry
-  emails and three web submissions. Staff replied five times by email and once through a web form.
+  emails and three web submissions. In the [25 December update](./disclosures/2026-12-24-vap-accountancy-charities.md#why-did-six-enquiries-draw-seven-email-replies),
+  six enquiries had drawn seven staff emails. One web reply brought the total to eight
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#照会6件に対して担当者の返信が7通あるのはなぜか)).
+  [Did the system check approval before posting?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-system-check-approval-before-posting)
+  Compare the time of approval with the time the system checked it
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#記帳の前に承認を確認したか)).
   [Which copy carried the correction?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-copy-carried-the-correction)
   Check the approved scope and the copy the recipient actually received
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#抜粋版にも訂正が反映されたか)).

@@ -2,8 +2,9 @@
 
 **24 December 2026, 19:48 JST (10:48 UTC)** · [日本語](#日本語) · [Six groups of enquiries](#six-groups-of-enquiries)
 
-> [22:02 JST update](./2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries) · The later count includes
-> all six groups below. The three staff replies in group 6 include a request for a formal letter.
+> [Seven groups as of 25 December](./2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries) · The later count includes
+> all six groups below. Three group 6 enquiries drew replies, including a request for a formal letter.
+> [25 December follow-up](./2026-12-24-vap-accountancy-charities.md#why-did-six-enquiries-draw-seven-email-replies) · One of those enquiries drew a second reply.
 
 VeritasChain Standards Organization (VSO) sent [VAP][draft] technical enquiries to
 **50 professional regulators in 15 countries and territories**. They included
@@ -93,8 +94,9 @@ response adds no further reply to the count.
 
 **2026年12月24日 19時48分（日本時間）時点**　[全6回の送信状況](#全6回の送信状況)
 
-> [22時02分の更新](./2026-12-24-vap-accountancy-charities.md#全7回の送信状況)　以下の6回分を含む集計です。
-> 第6回の照会に対する担当者回答は、正式書簡の依頼を含めて3件になりました。
+> [12月25日時点の全7回の集計](./2026-12-24-vap-accountancy-charities.md#全7回の送信状況)　以下の6回分を含みます。
+> 第6回で担当者から返信があった照会は、正式書簡の依頼を含めて3件です。
+> [12月25日の追記](./2026-12-24-vap-accountancy-charities.md#照会6件に対して担当者の返信が7通あるのはなぜか)　うち1件に2通目の返信が届きました。
 
 VeritasChain Standards Organization（VSO）は、**15の国・地域の50機関**に
 [VAP草案][draft]について照会しました。内訳は建築士関係21機関、技術者や複数の専門職を
