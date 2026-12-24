@@ -97,8 +97,10 @@ This is a relevance mapping, not a compliance determination (VAP v1.2 §1.6). Un
 
 - **MiFID II Art. 17 + RTS 6** (Delegated Regulation (EU) 2017/589): algorithmic trading organisational requirements
 - **EU clock-synchronisation rules** (Delegated Regulation (EU) 2025/1155, Articles 11–16; replaced MiFID II RTS 25 — Delegated Regulation (EU) 2017/574 — on 2 March 2026): business-clock synchronisation
-- **CAT Rule 613**: Consolidated Audit Trail (US)
+- **CAT Rule 613**: Consolidated Audit Trail (US). On 20 November 2026 the SEC proposed to rescind Rule 613 and add a new Rule 17a-26 ([File No. S7-2026-40](https://www.sec.gov/rules-regulations/2026/11/s7-2026-40)); the proposal is not final
 - **GDPR Article 22**: Automated decision-making transparency
+
+**Supervisory context (added 25 December 2026).** ESMA's [Supervisory Briefing on Algorithmic Trading in the EU](https://www.esma.europa.eu/sites/default/files/2026-02/ESMA74-1505669079-10311_Supervisory_Briefing_on_Algorithmic_Trading_in_the_EU.pdf) (26 February 2026) is non-binding (paragraph 3). It says that the governance arrangements under Article 1 of RTS 6 will need to integrate AI Act requirements (paragraph 43), that AI-based algorithmic trading is currently outside the AI Act's high-risk use cases (paragraph 46), and that firms should be able to explain how AI affects their algorithms' decisions (paragraph 50). It discusses no AI Act logging requirement. It is listed here as context and is not a source of VAP-AT criteria.
 
 ## Target Audiences
 

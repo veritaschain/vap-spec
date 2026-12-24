@@ -215,7 +215,7 @@ All VAP profiles share this common architecture:
 | Signature | Ed25519 | DEFAULT (ECDSA secp256k1 supported; RSA-2048 deprecated) |
 | Merkle Tree | RFC 6962 (domain-separated) | REQUIRED |
 | External Anchor | TSA / transparency log / blockchain / RFC 9943 transparency service | REQUIRED at all conformance levels |
-| Post-Quantum | ML-DSA (FIPS 204), FN-DSA (FIPS 206, draft) | EXPERIMENTAL — hybrid dual signatures available |
+| Post-Quantum | ML-DSA (FIPS 204), FN-DSA (FIPS 206 — not yet published by NIST; the specification text reads "draft") | EXPERIMENTAL — hybrid dual signatures available |
 
 ---
 
@@ -244,7 +244,7 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 | EU AI Act (Regulation (EU) 2024/1689) | European Union | High-risk classification (Art. 6); record-keeping (Art. 12); human oversight (Art. 14) |
 | MiFID II RTS 6; Delegated Regulation (EU) 2025/1155 | European Union | Algorithmic trading organisational requirements (RTS 6); business-clock synchronisation (Delegated Regulation (EU) 2025/1155, Articles 11–16, which replaced RTS 25 — Delegated Regulation (EU) 2017/574 — on 2 March 2026) |
 | GDPR | European Union | Right to erasure (Art. 17) — crypto-shredding may support, does not determine, compliance |
-| CAT (SEC Rule 613) | United States | Consolidated Audit Trail |
+| CAT (SEC Rule 613) | United States | Consolidated Audit Trail. On 20 November 2026 the SEC proposed to rescind Rule 613 and add a new Rule 17a-26 ([File No. S7-2026-40](https://www.sec.gov/rules-regulations/2026/11/s7-2026-40); comments due 25 January 2027). The proposal is not final and Rule 613 remains in force |
 | NIS2 Directive | European Union | Critical infrastructure |
 
 > **Legal scope (VAP v1.2 §1.6, normative).** VAP and its domain profiles define mechanisms for producing **cryptographically verifiable evidence** of AI system decisions. Conformance to VAP or any profile: (a) does **not** constitute compliance with the EU AI Act, GDPR, MiFID II/III, CAT Rule 613, NIS2, FDA SaMD guidance, or any other law or regulation; (b) does **not** constitute a legal determination that any technical mechanism (including crypto-shredding) satisfies a specific legal obligation; (c) does **not** warrant the correctness, fairness, or safety of the underlying AI decisions — only the integrity, completeness (at anchor granularity), and attributability of their records. VAP generates evidence; competent authorities and courts evaluate it.
