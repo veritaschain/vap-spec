@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**22 December 2026, 22:00 JST (13:00 UTC)** · [日本語](#日本語)
+**24 December 2026, 11:00 JST (02:00 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -68,7 +68,7 @@ automatic acknowledgements. The first staff reply moved that one enquiry
 from “Automatic notices only” to “Staff replies”. VSO thanked the sender
 and offered to answer questions by email. The same team replied again
 to say it would get in touch if it needed details. VSO sent no further
-message. This adds one staff reply to the [19:58 JST count](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-21-vcp-payout-review.md#correspondence)
+message. This adds one staff reply to the [19:58 JST count on 22 December](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-21-vcp-payout-review.md#correspondence)
 of 20. The number of teams and the status of the proposal stay the same.
 
 A fifth team declined. That enquiry moved from “No matching response found”
@@ -88,7 +88,18 @@ VSO confirmed it from the correspondence history and counted it once.
 
 No team reported a technical evaluation or agreed to start a pilot.
 
-The [11:08 JST snapshot](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-21-vcp-payout-review.md#correspondence) recorded 53 initial emails, 15 follow-ups and 19 staff replies from ten teams.
+The [11:08 JST snapshot on 22 December](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-21-vcp-payout-review.md#correspondence) recorded 53 initial emails, 15 follow-ups and 19 staff replies from ten teams.
+
+### What did the support system close?
+
+On 24 December, VSO received an automatic notice that the support system had
+closed a ticket. It concerned one of the two proposals that staff had offered
+to share internally. Whether anyone forwarded the proposal or made a decision
+on the trial remains unknown.
+
+The enquiry stays in the [staff replies row](#correspondence) because staff
+had already replied twice. VSO sent no reply to the notice. The totals remain
+21 staff replies and 16 follow-ups.
 
 ### Which records fall outside the email count?
 
@@ -109,7 +120,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月22日 22時00分（日本時間）時点**
+**2026年12月24日 11時00分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -163,7 +174,7 @@ VSOは、報酬の支払い判定に使ったルールの版とデータを検�
 うち1件には自動受付が2通届いていた。その後、担当者から初めて返信があったため、
 この1件を「自動通知のみ」から「担当者から返信あり」に移した。
 VSOはお礼を伝え、質問にはメールで回答できると返信した。同じ担当窓口から、必要があれば先方から連絡するとの続報があった。
-VSOから追加のメールは送っていない。[19時58分時点の集計](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-21-vcp-payout-review.md#連絡状況)の20通に担当者の返信を1通加えた。
+VSOから追加のメールは送っていない。[12月22日19時58分時点の集計](https://github.com/veritaschain/vap-spec/blob/cfd02ba1321e0a8839ebd1348068db840becdc3b/disclosures/2026-12-21-vcp-payout-review.md#連絡状況)の20通に担当者の返信を1通加えた。
 返信した社数と提案の状況に変更はない。
 
 新たに1社から見送りの回答があり、該当する1件を「対応する返信を確認できず」から「担当者から返信あり」に移した。
@@ -177,7 +188,15 @@ VSOから追加のメールは送っていない。[19時58分時点の集計](h
 
 技術評価の報告や試験導入への合意はなかった。
 
-[11時08分時点の記録](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-21-vcp-payout-review.md#連絡状況)では、初回53通、追加連絡15通、10社の担当者からの返信19通だった。
+[12月22日11時08分時点の記録](https://github.com/veritaschain/vap-spec/blob/383570a5b8d00a436c1465e6299e0db7e3e18962/disclosures/2026-12-21-vcp-payout-review.md#連絡状況)では、初回53通、追加連絡15通、10社の担当者からの返信19通だった。
+
+#### サポート窓口で終了したのは何か
+
+12月24日、社内共有の申し出があった2件のうち1件で、サポート窓口の受付を終了したという自動通知が届いた。
+提案が実際に社内で共有されたか、試行の可否が決まったかは、この通知からは分からない。
+
+この照会にはすでに担当者から2通の返信があり、引き続き[表](#連絡状況)の1行目に含めた。
+VSOは自動通知に返信していない。担当者の返信は計21通、VSOの追加連絡は計16通のままである。
 
 #### メールの集計から何を除いたか
 

@@ -282,6 +282,9 @@ The [VCP enquiry counts](./disclosures/2026-12-21-vcp-payout-review.md#correspon
 show how 21 replies from 11 teams relate to 53 initial emails and 16 follow-ups.
 Two teams offered to share the proposal internally. One other team reported doing so
 ([連絡状況](./disclosures/2026-12-21-vcp-payout-review.md#連絡状況)).
+[What did the support system close?](./disclosures/2026-12-21-vcp-payout-review.md#what-did-the-support-system-close)
+See what a ticket closure tells us about a proposed trial
+([日本語](./disclosures/2026-12-21-vcp-payout-review.md#サポート窓口で終了したのは何か)).
 See why [two other records fall outside the email count](./disclosures/2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 ([集計から除いた記録](./disclosures/2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)).
 
@@ -333,8 +336,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [Which version of an AI summary did the reviewer see?](./disclosures/2026-12-24-vap-enquiries.md)
   Compare a change to a resolution with a change to the summary sent to members
   ([日本語](./disclosures/2026-12-24-vap-enquiries.md#日本語)).
-  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) lists 36 emails sent,
-  one delivery failure and four automatic acknowledgements as of 09:55 JST. No staff replies had arrived.
+  [Did a corrected application reach the hiring panel?](./disclosures/2026-12-24-vap-enquiries.md#did-a-corrected-application-reach-the-hiring-panel)
+  The same score can come from two different runs ([日本語](./disclosures/2026-12-24-vap-enquiries.md#訂正後の応募情報は選考委員に届いたか)).
+  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) lists 66 emails sent,
+  one delivery failure and 18 automatic acknowledgements as of 10:16 JST. No staff replies had arrived.
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,152 emails sent and 112 staff replies from 98 of 1,026 institutions as of 09:03 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.

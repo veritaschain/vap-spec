@@ -376,6 +376,8 @@ team reported passing the information to the relevant department.
 One proposal received two automatic acknowledgements and two staff replies.
 The same team said it would contact VSO if it needed details. VSO sent no further message.
 An automatic closure and a survey also stay with their original enquiries.
+A [later ticket closure](2026-12-21-vcp-payout-review.md#what-did-the-support-system-close) on 24 December
+left the staff reply count unchanged.
 VSO also matched [two records outside the email count](2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 to pilot proposals. The proposals concerned records for reviewing a trading
 evaluation or payout decision. This group falls outside both enquiry counts.
@@ -1496,6 +1498,7 @@ VSOは別途、[長期保全の比較資料をレビューに提出する方法]
 2社は社内共有を申し出た。別の1社は担当部署に情報を伝えたと回答した。
 同じ提案に自動受付2通と担当者の返信2通が届いた。2通目も必要に応じて先方から連絡するという内容で、VSOから追加のメールは送っていない。
 自動終了通知とアンケートもそれぞれ元の照会にまとめた。
+その後、12月24日に[別の受付の終了通知](2026-12-21-vcp-payout-review.md#サポート窓口で終了したのは何か)が届いたが、担当者の返信数に変化はない。
 このほかに[メール集計の対象外の記録2件](2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)が試行提案に関するものだと確認した。
 提案は取引審査の合否や報酬の支払い可否を事後に確認するための記録を扱った。
 両集計の対象外で、試行の実施が決まったとの連絡はない。
