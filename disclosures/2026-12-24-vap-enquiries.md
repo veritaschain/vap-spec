@@ -1,6 +1,6 @@
 # Which version of an AI summary did the reviewer see?
 
-**24 December 2026, 10:13 JST (01:13 UTC)** · [日本語](#日本語)
+**24 December 2026, 10:16 JST (01:16 UTC)** · [日本語](#日本語)
 
 A committee checks the minutes of a meeting. Someone then corrects a resolution,
 and an AI tool generates a new summary. Both copies have the same file name
@@ -67,12 +67,16 @@ VSO sent **66 emails** in three groups. Each outgoing email counts once, even
 when a mailbox returned the same automatic acknowledgement twice. Countries
 and territories can appear in more than one group.
 
+An automated message assigned a reference number after the 10:13 JST count.
+It confirmed receipt and left the technical question open. This raised the
+acknowledgement count from 17 to 18. The staff reply count stayed at zero.
+
 | Group | Sent | Delivery failures | Automatic acknowledgements | No notice or reply | Staff replies |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | National institutions in 11 jurisdictions | 12 | 1 | 0 | 11 | 0 |
 | Rail, co-operative and audit authorities in 22 jurisdictions | 24 | 0 | 4 | 20 | 0 |
-| Employment, labour and pension authorities in 23 jurisdictions | 30 | 0 | 13 | 17 | 0 |
-| **Total** | **66** | **1** | **17** | **48** | **0** |
+| Employment, labour and pension authorities in 23 jurisdictions | 30 | 0 | 14 | 16 | 0 |
+| **Total** | **66** | **1** | **18** | **47** | **0** |
 
 - The first group includes a separate enquiry to another institution in the same jurisdiction after one address failed.
 - The second group covers 18 rail authorities, 4 offices overseeing co-operatives and 2 audit oversight bodies. Each received one question tailored to its remit.
@@ -86,7 +90,7 @@ VSO publishes aggregate counts here and keeps addresses and correspondence priva
 
 ### 担当者が確認したのはどの版のAI要約か
 
-**2026年12月24日 10:13 JST（01:13 UTC）**
+**2026年12月24日 10:16 JST（01:16 UTC）**
 
 委員会が議事録を確認した後で決議文に訂正が入り、AIが要約を作り直したとします。
 ファイル名も会議日も同じです。委員会の確認は、会員に配布した要約にも及ぶでしょうか。
@@ -143,12 +147,15 @@ R2の完了記録だけでは区別できません。実行時の入力記録を
 VSOは3回に分けて**計66通**を送信しました。送信1通に同じ自動返信が複数届いた場合は1件にまとめています。
 同じ国・地域が複数の回に含まれるため、国・地域の数は単純に合算できません。
 
+10時13分の集計後、照会番号が付いた自動返信が1件届きました。受信の確認だけで、技術的な質問への回答はありません。
+このため、自動受付は17件から18件に増え、担当者の回答は0件のままです。
+
 | 対象 | 送信 | 不達 | 自動受付 | 通知・回答なし | 担当者の回答 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 第1回　11か国の国内機関 | 12 | 1 | 0 | 11 | 0 |
 | 第2回　22の国・地域の鉄道・協同組合・監査監督機関 | 24 | 0 | 4 | 20 | 0 |
-| 第3回　23の国・地域の雇用・労働・年金関係機関 | 30 | 0 | 13 | 17 | 0 |
-| **合計** | **66** | **1** | **17** | **48** | **0** |
+| 第3回　23の国・地域の雇用・労働・年金関係機関 | 30 | 0 | 14 | 16 | 0 |
+| **合計** | **66** | **1** | **18** | **47** | **0** |
 
 - 第1回には、1通が宛先不明で戻った後に、その国の別機関へ個別の提案を送った1通を含みます。
 - 第2回は鉄道関係18機関、協同組合関係4機関、監査監督2機関です。各機関の所管に合わせた質問を1通ずつ送りました。
