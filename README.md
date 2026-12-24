@@ -285,6 +285,9 @@ Two teams offered to share the proposal internally. One other team reported doin
 [What did the support system close?](./disclosures/2026-12-21-vcp-payout-review.md#what-did-the-support-system-close)
 See what a ticket closure tells us about a proposed trial
 ([日本語](./disclosures/2026-12-21-vcp-payout-review.md#サポート窓口で終了したのは何か)).
+[Did either warning confirm closure?](./disclosures/2026-12-21-vcp-payout-review.md#did-the-warning-confirm-closure)
+Two other enquiries each drew an acknowledgement and a warning. Neither warning confirms closure
+([日本語](./disclosures/2026-12-21-vcp-payout-review.md#終了予告で受付の終了を確認できるか)).
 See why [two other records fall outside the email count](./disclosures/2026-12-21-vcp-payout-review.md#which-records-fall-outside-the-email-count)
 ([集計から除いた記録](./disclosures/2026-12-21-vcp-payout-review.md#メールの集計から何を除いたか)).
 
@@ -342,7 +345,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·
   [The 19:48 JST report](./disclosures/2026-12-24-vap-professional-review.md#six-groups-of-enquiries)
   covers 50 new professional regulators. Its totals of 197 enquiry emails and three web submissions include
-  the earlier figures below.
+  the earlier figures below. The [19:52 JST update](./disclosures/2026-12-24-vap-professional-review.md#what-happened-to-the-question-about-marking)
+  records a second staff reply, this time through a web form ([日本語](./disclosures/2026-12-24-vap-professional-review.md#採点の照会にはどのような回答があったか)).
 - [Which floor area did each property portal show?](./disclosures/2026-12-24-vap-property-enquiries.md)
   Compare an approved AI draft with a copy of each public listing
   ([日本語](./disclosures/2026-12-24-vap-property-enquiries.md#日本語)).
@@ -356,11 +360,17 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The same score can come from two different runs ([日本語](./disclosures/2026-12-24-vap-enquiries.md#訂正後の応募情報は選考委員に届いたか)).
   [Can two marking schemes give the same total?](./disclosures/2026-12-24-vap-enquiries.md#can-a-corrected-assessment-still-show-the-same-total)
   See how two changes cancel out ([日本語](./disclosures/2026-12-24-vap-enquiries.md#採点基準を直しても合計点が同じとき)).
-  The [24 December report](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) covers 106 emails and one confirmed form submission
-  as of 11:56 JST. It separates delivery failures, automatic notices and staff replies.
+  [Can two versions of the data have the same date?](./disclosures/2026-12-24-vap-enquiries.md#can-two-versions-of-the-data-have-the-same-date)
+  A correction can leave the reporting date unchanged ([日本語](./disclosures/2026-12-24-vap-enquiries.md#基準日が同じならデータも同じか)).
+  The [first four groups](./disclosures/2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december) account for 106 of the 146 enquiry emails in the first five groups.
+  At 17:05 JST, VSO had received one staff reply, sent one thank-you and submitted one form.
+  The [later report](./disclosures/2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december) includes the same reply and form. The thank-you brings total outbound emails to 147 for those five groups.
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
-  records 1,153 emails sent and 113 staff replies from 98 of 1,026 institutions as of 14:01 JST on 24 December.
+  records 1,153 emails sent and 114 staff replies from 99 of 1,026 institutions as of 18:04 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
+  [Which build processed the next batch?](./disclosures/2026-12-16-vap-enquiries.md#which-build-processed-the-next-batch)
+  Compare a model start, a queue assignment and the record of the build that produced a result
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次のバッチを処理したのはどの版か)).
   [Did the retry start the model again?](./disclosures/2026-12-16-vap-enquiries.md#did-the-retry-start-the-model-again)
   Compare two receipts for one start with two starts caused by the same attempt
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#再試行でモデルはもう一度起動したか)).
@@ -411,7 +421,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The test balances change once. Compare that receipt with two different amounts
   ([日本語](./disclosures/2026-12-21-vap-payment-count.md#日本語)).
   After two delay notices, [the resend failed](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
-  Of [937 open enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures), 910 await a first staff reply and 27 a further reply.
+  Of [936 open enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures), 909 await a first staff reply and 27 a further reply.
   VSO asked whether a reviewer was available for one of these open enquiries ([日本語](./disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)).
   Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
@@ -421,6 +431,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does a missing receipt mean the installation failed?](./disclosures/2026-12-18-vap-enquiry-updates.md#does-a-missing-receipt-mean-the-installation-failed)
   Compare the rollout list with receipts from each device and see what evidence would establish a failure
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)).
+  VSO asked a new contact about installation outcomes on 24 December. See [what a later retry can establish](./disclosures/2026-12-18-vap-enquiry-updates.md#what-can-a-later-retry-establish).
+  This separate enquiry awaits a reply ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#再試行の記録から何が分かるか)).
 - [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–24 December
   covered 135 proposals in 137 threads. VSO sent 143 emails, including seven follow-ups and one resend to another address
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
@@ -537,7 +549,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
 | External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
-| [VAP enquiries][enquiries] | As of 14:01 JST on 24 December, staff at 98 of 1,026 institutions had sent 113 replies. None reported validating VAP. |
+| [VAP enquiries][enquiries] | As of 18:04 JST on 24 December, staff at 99 of 1,026 institutions had sent 114 replies. None reported validating VAP. |
 
 [enquiries]: ./disclosures/2026-12-16-vap-enquiries.md
 

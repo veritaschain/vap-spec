@@ -1,6 +1,6 @@
 # Which version of an AI summary did the reviewer see?
 
-**24 December 2026, 11:56 JST (02:56 UTC)** · [日本語](#日本語)
+**24 December 2026, 17:05 JST (08:05 UTC)** · [日本語](#日本語)
 
 A committee checks the minutes of a meeting. Someone then corrects a resolution,
 and an AI tool generates a new summary. Both copies have the same file name
@@ -89,19 +89,47 @@ Two investment fee schedules can also produce the same charge for a given
 balance. To check which terms produced that figure, a reviewer needs the
 schedule used in the calculation and its effective date.
 
+## Can two versions of the data have the same date?
+
+A statement covers contributions through 30 June. In July, the provider
+corrects a June entry and recalculates the estimate. Both versions still show
+30 June as the cutoff. How can a reviewer distinguish a correction to the
+records from a change in assumptions?
+
+In this fictional example, the first calculation used assumptions **A1** and
+contribution records **D1**. The next calculation covers the same period.
+
+| Assumptions used | Contribution records used | What changed since the first calculation? |
+| --- | --- | --- |
+| A2 | D1 | Only the assumptions changed. |
+| A1 | D2 | Only the contribution records changed. |
+| A2 | D2 | Both changed. Version labels alone cannot tell us how much each change affected the result. |
+
+Keep the date and the versions used in each calculation. Link each AI explanation
+to its calculation and result. To identify the explanation sent, check the
+dispatch record for that exact text. A record that the system generated a
+second explanation leaves open which one it sent.
+
 ## Enquiries sent on 24 December
 
-VSO sent **106 emails** in four groups. Each outgoing email appears in one
-column after “Sent”. Repeated notices for the same email count once.
-The table covers email only. Countries and territories can appear in several groups.
+VSO sent **106 enquiry emails** in four groups. Each appears in one column
+after “Sent”. Repeated notices for the same email count once. Countries and
+territories can appear in several groups. The table excludes the form
+submission and VSO’s thank-you email.
 
 | Group | Sent | Delivery failures | Automatic acknowledgements | Office closures | Form referrals | No notice or reply | Staff replies |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | National institutions in 11 jurisdictions | 12 | 1 | 0 | 0 | 0 | 11 | 0 |
 | Rail, co-operative and audit authorities in 22 jurisdictions | 24 | 0 | 4 | 0 | 0 | 20 | 0 |
-| Employment, labour and pension authorities in 23 jurisdictions | 30 | 0 | 14 | 0 | 0 | 16 | 0 |
+| Employment, labour and pension authorities in 23 jurisdictions | 30 | 0 | 14 | 0 | 0 | 15 | 1 |
 | Securities and education authorities in 23 jurisdictions | 40 | 2 | 5 | 2 | 2 | 29 | 0 |
-| **Total** | **106** | **3** | **23** | **2** | **2** | **76** | **0** |
+| **Total** | **106** | **3** | **23** | **2** | **2** | **75** | **1** |
+
+**What did the staff reply establish?** One enquiry moved from “No notice or
+reply” to “Staff replies”. The reply clarified the office’s remit and left
+the technical question unanswered. VSO thanked the office and closed the
+exchange. That brings the email total to **107 sent** across these four groups,
+including the one follow-up. The form submission remains separate.
 
 **Why 40 emails for 38 authorities?** VSO approached 12 securities regulators
 and 26 education or qualifications bodies. Two messages failed and two
@@ -111,7 +139,9 @@ address published for a closed form.
 
 The other authority confirmed receipt through its web form. We count this as
 **one form submission**, separately from the emails above.
-One failed email still has no completed replacement submission.
+At 17:05 JST, one failed email in this group still had no completed replacement.
+The [later report](2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december)
+records the subsequent form submission. The failed email stays in this table.
 
 - The first group includes a separate enquiry to another institution in the same jurisdiction after one address failed.
 - The second group covers 18 rail authorities, 4 offices overseeing co-operatives and 2 audit oversight bodies. VSO tailored each question to the authority’s remit.
@@ -127,7 +157,7 @@ VSO publishes aggregate counts here and keeps addresses and correspondence priva
 
 ### 担当者が確認したのはどの版のAI要約か
 
-**2026年12月24日 11:56 JST（02:56 UTC）**
+**2026年12月24日 17:05 JST（08:05 UTC）**
 
 委員会が議事録を確認した後で決議文に訂正が入り、AIが要約を作り直したとします。
 ファイル名も会議日も同じです。委員会の確認は、会員に配布した要約にも及ぶでしょうか。
@@ -203,19 +233,44 @@ R2の完了記録だけでは区別できません。実行時の入力記録を
 投資手数料の例でも、ある残高で試算すると、新旧の手数料表から同額が出る場合があります。
 どの条件で算出したかを確かめるには、計算に使った手数料表の版と適用日を確認します。
 
+### 基準日が同じならデータも同じか
+
+6月30日までの拠出記録を使って見込額を計算した後、7月に6月分の記録を訂正して再計算しました。
+訂正後も基準日は6月30日です。計算の前提が変わった場合と、拠出記録を訂正した場合を
+どう見分ければよいでしょうか。
+
+この架空の例では、初回の計算に前提条件 **A1** と拠出記録 **D1** を使いました。
+同じ期間を対象に再計算したときの記録を比べます。
+
+| 使用した前提条件 | 使用した拠出記録 | 初回から変わったもの |
+| --- | --- | --- |
+| A2 | D1 | 前提条件だけが変わった。 |
+| A1 | D2 | 拠出記録だけが変わった。 |
+| A2 | D2 | 両方が変わった。版の記録だけでは、各変更が結果にどれだけ影響したかは分からない。 |
+
+基準日とともに、計算ごとに使った前提条件と拠出記録の版を残します。AIが作った説明文を
+それぞれの計算と結果に結び付けます。どの説明文を送ったかは、送信記録に残る文面と照合します。
+説明文を作り直した記録だけでは、どちらを送ったかは分かりません。
+
 ### 12月24日の送信状況
 
-VSOは4回に分けて**メール計106通**を送りました。送信1通ごとに状況を1つに分類し、
-同じ照会に届いた重複通知は1件にまとめています。表にフォームは含みません。
-同じ国・地域が複数の回に含まれます。
+VSOは4回に分けて**照会メール計106通**を送りました。送信1通ごとに状況を1つに分類し、
+同じメールに届いた重複通知は1件にまとめています。同じ国・地域が複数の回に含まれます。
+フォームでの送信とVSOからのお礼のメールは表から除きました。
 
-| 対象 | 送信 | 不達 | 自動受付 | 休業通知 | フォーム案内 | 通知・回答なし | 担当者の回答 |
+| 対象 | 送信 | 不達 | 自動受付 | 休業通知 | フォーム案内 | 通知・回答なし | 担当者の返信 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 第1回　11か国の国内機関 | 12 | 1 | 0 | 0 | 0 | 11 | 0 |
 | 第2回　22の国・地域の鉄道・協同組合・監査監督機関 | 24 | 0 | 4 | 0 | 0 | 20 | 0 |
-| 第3回　23の国・地域の雇用・労働・年金関係機関 | 30 | 0 | 14 | 0 | 0 | 16 | 0 |
+| 第3回　23の国・地域の雇用・労働・年金関係機関 | 30 | 0 | 14 | 0 | 0 | 15 | 1 |
 | 第4回　23の国・地域の証券・教育関係機関 | 40 | 2 | 5 | 2 | 2 | 29 | 0 |
-| **合計** | **106** | **3** | **23** | **2** | **2** | **76** | **0** |
+| **合計** | **106** | **3** | **23** | **2** | **2** | **75** | **1** |
+
+**担当者の返信で分かったこと**
+
+「通知・回答なし」のうち1件を「担当者の返信」に移しました。窓口の担当範囲が分かりましたが、
+技術上の質問への回答はありませんでした。VSOはお礼を伝えてやり取りを終えました。
+この追加連絡1通を含めると、4回分の**送信メールは計107通**です。フォームでの送信は別に数えます。
 
 **第4回で38機関に40通を送った理由**
 
@@ -224,7 +279,9 @@ VSOは4回に分けて**メール計106通**を送りました。送信1通ご�
 フォーム案内のうち1件はフォーム休止中の指定先へメールで再送しました。
 
 もう1件のフォーム案内については、**公式フォームで1件の受付**を確認しました。上表とは別に記録しています。
-不達の残り1件は、別経路での送信が完了していません。
+17時05分時点で、この回の不達の残り1件は別経路での送信が完了していませんでした。
+その後のフォーム送信は[続報](2026-12-24-vap-property-enquiries.md#12月24日の送信状況)に記録しました。
+元のメールはこの表で引き続き不達に数えます。
 
 - 第1回には、1通が宛先不明で戻った後に、その国の別機関へ個別の提案を送った1通を含みます。
 - 第2回は鉄道関係18機関、協同組合関係4機関、監査監督2機関です。各機関の所管に合わせた質問を1通ずつ送りました。

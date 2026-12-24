@@ -1,6 +1,6 @@
 # Which rule did the payout review use?
 
-**24 December 2026, 11:00 JST (02:00 UTC)** · [日本語](#日本語)
+**24 December 2026, 18:56 JST (09:56 UTC)** · [日本語](#日本語)
 
 A trading evaluation records four qualifying days. One version of a rule
 requires three days. A later version requires five. Both versions have
@@ -36,7 +36,7 @@ with the original enquiry.
 | Latest information for the enquiry | Enquiries | What happened |
 | --- | ---: | --- |
 | Staff replies | 11 | Five teams declined. Three suggested other contacts. Two offered to share the material internally. Another reported passing the information to the relevant department. |
-| Automatic notices only | 10 | Eight enquiries received acknowledgements only. One also received an automatic closure notice and another a service survey. No staff reply was identified. |
+| Automatic notices only | 10 | Six received acknowledgements only. After acknowledgement, two received warnings of possible closure, one a closure notice and one a service survey. |
 | Administrative routing and closure | 1 | A routing message and a ticket closure concerned the same request. |
 | No matching response found | 31 | Delivery and review remain unconfirmed. |
 | **Total** | **53** | **Initial emails only** |
@@ -101,6 +101,18 @@ The enquiry stays in the [staff replies row](#correspondence) because staff
 had already replied twice. VSO sent no reply to the notice. The totals remain
 21 staff replies and 16 follow-ups.
 
+### Did the warning confirm closure?
+
+Two other proposals each received an automatic acknowledgement followed by
+a warning that the ticket would close without a response. The warnings used
+similar wording. VSO matched each to its original proposal and filed both
+without replying.
+
+The four notices therefore cover **two enquiries** in the
+[automatic notices row](#correspondence). Neither enquiry has a staff reply.
+To confirm closure, look for a later notice or a change in ticket status.
+Even a confirmed closure would leave the decision on the trial unknown.
+
 ### Which records fall outside the email count?
 
 VSO matched two other records to pilot proposals. An automatic notice from
@@ -120,7 +132,7 @@ VSO prepared this note with AI assistance. It changes no VAP or VCP requirement.
 
 ### 報酬の支払い審査に使ったのはどの版のルールか
 
-**2026年12月24日 11時00分（日本時間）時点**
+**2026年12月24日 18時56分（日本時間）時点**
 
 取引審査の記録には、条件を満たした日が4日ある。旧版のルールでは3日以上、新版では5日以上が必要だ。
 ルールの名称は変わっていない。改訂前の判定を検証するには、何を確認すればよいだろうか。
@@ -149,7 +161,7 @@ VSOは取引審査の合否や報酬の支払い可否など、一つの判定�
 | 照会ごとの状況 | 件数 | 経過 |
 | --- | ---: | --- |
 | 担当者から返信あり | 11 | 5社は見送り。3社は別の窓口を案内した。2社は資料の社内共有を申し出た。別の1社は担当部署に情報を伝えたと回答した。 |
-| 自動通知のみ | 10 | 8件は自動受付のみ。自動受付の後に、1件は自動終了通知、別の1件は満足度アンケートが届いた。担当者の回答は未確認。 |
+| 自動通知のみ | 10 | 6件は自動受付のみ。自動受付の後に終了予告が届いたものが2件、終了通知が1件、満足度アンケートが1件。 |
 | 窓口案内と受付終了 | 1 | 窓口案内と受付終了の通知を同じ依頼にまとめた。 |
 | 対応する返信を確認できず | 31 | 相手に届いたか、内容を確認したかは分からない。 |
 | **合計** | **53** | **初回のメールのみ** |
@@ -197,6 +209,15 @@ VSOから追加のメールは送っていない。[12月22日19時58分時点�
 
 この照会にはすでに担当者から2通の返信があり、引き続き[表](#連絡状況)の1行目に含めた。
 VSOは自動通知に返信していない。担当者の返信は計21通、VSOの追加連絡は計16通のままである。
+
+#### 終了予告で受付の終了を確認できるか
+
+別の試行提案2件に、それぞれ自動受付が届き、その後、返信がなければ受付を終了するという予告が届いた。
+予告の文面は似ていた。VSOはそれぞれを元の提案と照合し、どちらにも返信せず保管した。
+
+このため、通知4通を[表](#連絡状況)の「自動通知のみ」に**照会2件**として数えた。
+どちらも担当者からの返信はない。実際に受付が終了したかは、その後の終了通知か受付状況の変化で確かめる。
+受付の終了が確認できても、それだけでは試行の可否は分からない。
 
 #### メールの集計から何を除いたか
 
