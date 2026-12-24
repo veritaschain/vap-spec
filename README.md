@@ -343,9 +343,17 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
-  [The 20:35 JST report](./disclosures/2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries)
+  [The 24 December report](./disclosures/2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries)
   covers 44 more bodies in 13 countries and territories. The seven groups together account for 242 enquiry
-  emails and three web submissions. Staff replied twice by email and once through a web form.
+  emails and three web submissions. In the [25 December update](./disclosures/2026-12-24-vap-accountancy-charities.md#why-did-six-enquiries-draw-seven-email-replies),
+  six enquiries had drawn seven staff emails. One web reply brought the total to eight
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#照会6件に対して担当者の返信が7通あるのはなぜか)).
+  [Did the system check approval before posting?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-system-check-approval-before-posting)
+  Compare the time of approval with the time the system checked it
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#記帳の前に承認を確認したか)).
+  [Which copy carried the correction?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-copy-carried-the-correction)
+  Check the approved scope and the copy the recipient actually received
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#抜粋版にも訂正が反映されたか)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·
@@ -439,10 +447,14 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)).
   VSO asked a new contact about installation outcomes on 24 December. See [what a later retry can establish](./disclosures/2026-12-18-vap-enquiry-updates.md#what-can-a-later-retry-establish).
   This separate enquiry awaits a reply ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#再試行の記録から何が分かるか)).
-- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–24 December
-  covered 135 proposals in 137 threads. VSO sent 143 emails, including seven follow-ups and one resend to another address
+- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–25 December
+  covered 135 proposals in 137 threads. VSO sent 144 emails, including eight follow-ups and one resend to another address
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
-  Five proposals received a staff reply. After a reviewer declined a digital listing, VSO asked
+  Six proposals received a staff reply. One reviewer deferred a production listing for a research tool.
+  [Can 1,000 rows still leave 100 records missing?](./disclosures/2026-12-16-vap-enquiries.md#can-1000-rows-still-leave-100-records-missing)
+  VSO compared the received IDs with the expected index in three synthetic cases
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#1000行届いても100件不足するのはなぜか)).
+  After a reviewer declined a digital teaching resource, VSO asked
   [whether printed materials could qualify](./disclosures/2026-12-16-vap-enquiries.md#could-printed-materials-qualify).
   That question remains open ([日本語](./disclosures/2026-12-16-vap-enquiries.md#印刷した教材なら対象になるか)).
   Delivery remains unconfirmed for four proposals. VSO also confirmed one public listing from a separate form submission.
@@ -563,6 +575,11 @@ The signatures verify and the digests match. The records still leave open whethe
 approval preceded deployment and whether a release gate required it. No test ran a
 live workload. The separate [branching renewal graph](https://github.com/veritaschain/vap-spec/pull/102)
 remains an open draft.
+
+**VCP evidence review (24 December 2026).** [Was the entry in the log by the deadline?](./disclosures/2026-12-24-vcp-witness-time.md)
+Two reviewers verify the same signatures. Only one accepts the witness as evidence that
+the checkpoint came from the log. [Compare their findings](./disclosures/2026-12-24-vcp-witness-time.md#one-checkpoint-two-policies)
+([日本語](./disclosures/2026-12-24-vcp-witness-time.md#日本語)). This technical exchange is separate from the enquiry totals.
 
 **VCP change control (15 December 2026).** VCP-PROC-001 took effect and VCP-CP-2026-002 was adopted on
 13 December 2026. CP-2026-003, -008 and -009 are under public review
