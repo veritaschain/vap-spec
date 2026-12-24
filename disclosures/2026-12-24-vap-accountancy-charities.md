@@ -1,6 +1,6 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 25 December 2026, 01:06 JST (16:06 UTC on 24 December)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies)
+**Updated 25 December 2026, 04:16 JST (19:16 UTC on 24 December)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies)
 
 An AI assistant drafts a charity’s annual report. It says
 **“We delivered four kits to the school for $500.”** The treasurer checks the total
@@ -58,7 +58,7 @@ that drew no notice or reply.
 
 After the [sixth report][six], a registrar asked for a formal letter.
 VSO had redirected that enquiry after a delivery failure.
-The letter remains unsent.
+At the 22:02 JST count below, VSO had yet to send the letter.
 
 On 24 December between 20:35 and 22:02 JST, staff replied to three more enquiries that
 previously had no notice or reply. VSO answered each one.
@@ -101,6 +101,16 @@ VSO sent **242 enquiry emails** and **six follow-ups**, or **248 outbound emails
 The three web submissions remain separate. The replies provide no test result
 or endorsement of VAP.
 
+### Follow-up to the registrar
+
+At **04:16 JST on 25 December** (19:16 UTC on 24 December), VSO sent the
+requested letter as a PDF in the original thread. It asks for feedback on a
+training example about a revised engineering instruction. This brings the
+24 December groups to **249 outbound emails** (242 original and rerouted enquiries
+plus seven follow-ups). The three web submissions and eight staff replies remain
+separate. The sent copy confirms dispatch. Receipt of the letter is still
+unconfirmed.
+
 ## Did the system check approval before posting?
 
 In VSO’s fictional example, a reviewer approves the invoice at 09:55.
@@ -132,7 +142,7 @@ No external test of the example was reported.
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月25日 1時06分（日本時間）時点**　[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)
+**2026年12月25日 4時16分（日本時間）更新**　[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)
 
 公益団体の年次報告書に、AIが**「500ドルで教材4セットを学校に届けました」**と書きました。
 会計担当者が帳簿と突き合わせると、金額は一致しています。このまま公表できるでしょうか。
@@ -180,7 +190,7 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
 **通知も回答もない151通は到達未確認**です。
 
 [第6回の集計][six-ja]の後、不達となった照会を別の窓口へ再送した件で、
-登録官から正式な書簡の提出を求められました。書簡はまだ送っていません。
+登録官から正式な書簡の提出を求められました。下記の22時02分の集計時点では、書簡は未送信でした。
 
 12月24日（日本時間）の20時35分から22時02分までに、それまで通知も回答もなかった照会のうち、
 さらに3件に担当者から返信が届きました。VSOは3件すべてに返信しました。
@@ -213,6 +223,14 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
 **担当者のメール7通**と**公式フォーム経由の回答1件**を合わせて**計8件**となりました。
 VSOは**照会メール242通**と**追加連絡6通**の**計248通**を送りました。公式フォームへの提出3件は別に数えています。
 これらの回答からは、VAPの試験結果や推奨は確認できません。
+
+#### 登録官への書簡
+
+**12月25日4時16分（日本時間）**、VSOは登録官の依頼に応じて、元の照会への返信に書簡をPDFで添付しました。
+改訂された工事指示の適用範囲を確認する研修例について意見を求めたものです。
+これで12月24日開始分は、**照会メール242通と追加連絡7通の計249通**になりました。
+公式フォームへの提出3件と担当者からの回答8件に変更はありません。
+書簡の送信を確認しました。先方からの受領連絡はまだありません。
 
 ### 記帳の前に承認を確認したか
 

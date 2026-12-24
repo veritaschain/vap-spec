@@ -340,6 +340,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
+  A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
+  Compare the two records with the text that appeared on the profile
+  ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#日本語)).
+  [The 25 December register enquiries](./disclosures/2026-12-25-vap-professional-registers.md#enquiry-results)
+  cover 62 bodies in 23 countries and territories. The report separates automatic notices from staff replies.
 - [Which lot received the extra week?](./disclosures/2026-12-25-vap-public-procurement.md)
   A tender correction extended one deadline. An AI digest gave both lots the extra week.
   Compare the approved change with the exact message suppliers received
