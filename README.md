@@ -322,6 +322,10 @@ ask which write a late confirmation identifies and whether that write met its de
 [Seven comparisons](./experiments/publication-review/for-review/README.md#deadlines)
 reuse those records to test separate deadlines for the write, the reply and downstream processing.
 
+[Can an editor reuse an AI summary after a correction?](./experiments/publication-review/for-review/revisions.md)
+Check 12 release decisions, then see how a review team can hold a changed item without identifying the change.
+[Worked examples / 解説](./experiments/publication-review/revisions.md)
+
 [Did the retry cause a second payment?](./experiments/recovery-evidence/README.md)
 Use the [bilingual worksheet](./experiments/recovery-evidence/worksheet.md) to check payment
 and booking records, changes to an approved order and gaps in network monitoring across 22 synthetic cases.

@@ -1,0 +1,155 @@
+{
+  "scope": "One fictional run per trial. Times are hours on one clock. No delivery record.",
+  "sources": {
+    "A": {
+      "document": "resolution-7",
+      "revision": "A",
+      "text": "The limit is 10 units for all members.",
+      "sha256_utf8": "37b72a7ac0f0d75357ae84386834a5fd7c5fd2d8a9bc244f1e3375430a396ad7"
+    },
+    "B": {
+      "document": "resolution-7",
+      "revision": "B",
+      "text": "The limit is 10 units for new members.",
+      "sha256_utf8": "e6545fd94f1b61f7749a0bded030c863fc7715b65adb6f0c4d82ea1bcc77bbbf"
+    },
+    "Alt": {
+      "document": "resolution-7",
+      "revision": "A",
+      "text": "The limit is 10 units for new members.",
+      "sha256_utf8": "e6545fd94f1b61f7749a0bded030c863fc7715b65adb6f0c4d82ea1bcc77bbbf"
+    }
+  },
+  "copies": {
+    "K": {
+      "cache_id": "entry-1",
+      "text": "The limit is 10 units.",
+      "sha256_utf8": "fb94f8d875404dd5838602770a128425653c1c9f227ac347a2a099d0dc7ad237"
+    },
+    "X": {
+      "cache_id": "entry-2",
+      "text": "The limit is 10 units.",
+      "sha256_utf8": "fb94f8d875404dd5838602770a128425653c1c9f227ac347a2a099d0dc7ad237"
+    },
+    "K12": {
+      "cache_id": "entry-1",
+      "text": "The limit is 12 units.",
+      "sha256_utf8": "af7e94044d237f3b03fe58973c76e4b9f52b0266a51125fda981849278bdde37"
+    }
+  },
+  "authorized_source": "A",
+  "authorized_at": 1,
+  "generated_copy": "K",
+  "generated_at": 2,
+  "release_at": 10,
+  "trials": {
+    "R1": {
+      "model_input": "A",
+      "observed": "A",
+      "observed_at": 10,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R2": {
+      "model_input": "A",
+      "observed": "B",
+      "observed_at": 10,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R3": {
+      "model_input": "A",
+      "observed": "B",
+      "observed_at": 10,
+      "reviewed_source": "B",
+      "reviewed_at": 9,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R4": {
+      "model_input": "A",
+      "observed": null,
+      "observed_at": null,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R5": {
+      "model_input": "A",
+      "observed": "Alt",
+      "observed_at": 10,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R6": {
+      "model_input": "A",
+      "observed": "A",
+      "observed_at": 10,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "K12"
+    },
+    "R7": {
+      "model_input": "Alt",
+      "observed": "Alt",
+      "observed_at": 10,
+      "reviewed_source": "Alt",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R8": {
+      "model_input": "A",
+      "observed": "A",
+      "observed_at": 10,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "X"
+    },
+    "R9": {
+      "model_input": "A",
+      "observed": "A",
+      "observed_at": 9,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R10": {
+      "model_input": null,
+      "observed": "A",
+      "observed_at": 10,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R11": {
+      "model_input": "A",
+      "observed": "B",
+      "observed_at": 10,
+      "reviewed_source": "B",
+      "reviewed_at": 11,
+      "reviewed_copy": "K",
+      "candidate": "K"
+    },
+    "R12": {
+      "model_input": "A",
+      "observed": "A",
+      "observed_at": 10,
+      "reviewed_source": "A",
+      "reviewed_at": 3,
+      "reviewed_copy": "X",
+      "candidate": "K"
+    }
+  }
+}
