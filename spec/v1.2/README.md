@@ -163,6 +163,22 @@ format, policy or verdict rule is changed.
 The [preparation register, §7](../../proposals/CHANGE-002-CANDIDATES.md#7-integrity-questions-from-the-30-november-first-party-review)
 records dependencies on R1–R3, R5, P1 and P12. No proposed outcome is adopted.
 
+Recorded 25 December 2026 (JST) in a first-party, AI-assisted review of
+regulatory and standards references (`main` at
+`f122c0f33d11a262c6ee9f00ceb909d614947f1c`;
+[review record](../../maintenance/2026-12-25/regulatory-reference-review.md)).
+Informative; no requirement, field, conformance level, registry entry or
+mapping is changed, and the specification text is unchanged. The review has
+not been independently reviewed.
+
+| Location | Issue |
+|----------|-------|
+| §1.6, §2.2.1, §12.2 | The text names CAT Rule 613 as a fixed reference. On 20 November 2026 the SEC proposed to rescind Rule 613 of Regulation NMS and to add a new Rule 17a-26, under which substantially the same information would be recorded and reported to the Commission or its designee ([Release No. 34-106950, File No. S7-2026-40](https://www.sec.gov/rules-regulations/2026/11/s7-2026-40); comments due 25 January 2027). It is a proposal: Rule 613 remains in force and these passages are accurate today. If a final rule is adopted as proposed, they would name a rescinded rule. Only the SEC's page for the proposal was read, not the release. |
+| §5.1.4 Regulatory Mapping | Follows the 21 November entry. The replacement text has now been read. [Delegated Regulation (EU) 2025/1155](https://eur-lex.europa.eu/eli/reg_del/2025/1155/oj) repeals RTS 25 with effect from 2 March 2026 (Article 25) and applies Articles 11–16 from that date (Article 26). It also covers systematic internalisers, designated publishing entities, approved publication arrangements and consolidated tape providers (Article 11). For high-frequency algorithmic trading, Annex IV, Table 2 sets a maximum divergence from UTC of 100 microseconds and a timestamp granularity of 0.1 microseconds or better; RTS 25 required 1 microsecond or better. The §5.1.4 row states no accuracy figure, so its only defect is the repealed regulation name. |
+| §4.1.5, §6.1.2, §12.1; the PQC row of [What changed from v1.1](#what-changed-from-v11) | These cite "FN-DSA (FIPS 206, draft)". NIST has published FIPS 203, 204 and 205. Its [project page](https://csrc.nist.gov/projects/post-quantum-cryptography) says standardization of the Falcon signature algorithm is under way, and [NIST IR 8547](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf) §2.1.1 (final, 27 October 2026) says NIST is developing a FIPS for it. Neither records a published draft of FIPS 206, so "draft" reads as if a document can be consulted. The identifier `FALCON512` and the EXPERIMENTAL status are unaffected. The repository README row was reworded on 25 December 2026; the specification text is unchanged. |
+| §11.4 | The ISO/IEC JTC 1/SC 42 row refers to "the relevant FDIS texts". [ISO/IEC 24970](https://www.iso.org/standard/88723.html) (AI system logging) is at stage 60.00, under publication, dated 24 October 2026, with no publication date yet. Its text has not been obtained and no assessment under VSO-GAP-SC42-001 has been made. Once it is published, "FDIS" will no longer describe it. |
+| §12.2 (EU AI Act rows) | The rows are accurate against the OJ text of [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj). Not recorded there: (1) Article 5(1), points (ba) and (bb), and Article 5(1a) and (1b), inserted by that Regulation, apply from 2 December 2026 (Article 113, third paragraph, point (a), as amended); (2) Articles 12, 19, 26 and 73 are not amended by it; (3) [Implementing Decision (EU) 2026/2274](https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj) publishes the reference of the first harmonised standard under the Act, EN 18286:2026 (quality management system), and no harmonised standard on record-keeping has been cited. VAP is not a harmonised standard and carries no presumption of conformity. |
+
 ---
 
 ## Legal scope (§1.6, normative)

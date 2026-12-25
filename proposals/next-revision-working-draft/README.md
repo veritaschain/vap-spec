@@ -100,6 +100,9 @@ algorithm registry (R8), a common Evidence Pack container, and the value of `vap
 - **Not re-verified when the draft was assembled:** the ETSI and RFC texts cited inside the candidate
   texts. P1 cites ETSI EN 319 102-1 as a 2021 draft (V1.2.3) and P13 cites V1.4.1; the two would need
   to be aligned before adoption. Whether FIPS 206 has been published as a final standard was not checked.
+  **Checked 25 December 2026 (JST):** NIST has not published FIPS 206; see §2.3 of the
+  [review record](../../maintenance/2026-12-25/regulatory-reference-review.md). The draft text is
+  unchanged.
 
 ## Files
 
