@@ -64,6 +64,13 @@ This report covers only the enquiries opened on 25 December in Japan.
 The [24 December groups][previous] have their own counts. Individual recipients
 and correspondence remain private.
 
+### Delivery update
+
+**26 December 2026, 08:43 JST** · The mail service reported a delay for one of the
+51 emails with unconfirmed delivery. Automatic retries were still in progress
+at this check. VSO did not send another copy. The total remains **56 emails
+to 54 bodies**.
+
 ## 日本語
 
 ### 締切が一週間延びたのはどのロットか
@@ -115,6 +122,14 @@ VeritasChain Standards Organization（VSO）は、**53の国・地域の公共�
 
 集計対象は日本時間の12月25日に開始した今回分だけです。[12月24日開始分][previous-ja]は別に集計しています。
 個別の宛先と通信内容は非公開です。
+
+### 配信状況の追記
+
+**2026年12月26日 8時43分（日本時間）時点**
+
+当初、到達未確認だった51通のうち1通に配信遅延の通知が届きました。
+メールサービスが再試行中のため、追加送信はしていません。
+送信数は引き続き**54機関へ計56通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/spec/v1.2/VAP_Framework_Specification.md
 [revisions]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/experiments/publication-review/for-review/revisions.md

@@ -68,6 +68,14 @@ in this group by the stated time. The [procurement enquiries][procurement] and
 [earlier groups][previous] have separate counts. Individual correspondence
 and recipient details remain private.
 
+### Delivery update
+
+**26 December 2026, 08:43 JST** · After the snapshot above, one of the 35 emails
+with unconfirmed delivery came back because the mailbox had closed. VSO
+sent the same question once to the specialist contact published by that body.
+Delivery of the replacement remains unconfirmed. This brings the total to
+**63 emails to the same 62 bodies**.
+
 ## 日本語
 
 ### 「本日確認済み」は何を確認したのか
@@ -129,6 +137,14 @@ VeritasChain Standards Organization（VSO）は、[VAP仕様草案][spec]につ�
 担当者の回答、技術評価、正式受理はいずれも確認されていません。
 [同日の公共調達分][procurement-ja]と[前日開始分][previous-ja]は別に集計しています。
 個別の宛先と通信内容は非公開です。
+
+### 配信状況の追記
+
+**2026年12月26日 8時43分（日本時間）時点**
+
+当初、到達未確認だった35通のうち1通について、窓口閉鎖による不達が判明しました。
+同じ機関が公表している専門部署へ1回再送しました。再送分の到達は未確認です。
+これで送信は**同じ62機関へ計63通**になりました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eb5665ebdd4a73e62db9179912407b5919aec1a8/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/eb5665ebdd4a73e62db9179912407b5919aec1a8/experiments/publication-review/for-review/revisions.md
