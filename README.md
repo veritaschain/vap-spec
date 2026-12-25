@@ -340,13 +340,20 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
+  A station invalidated one reading. What can an editor say about the one that remains?
+  Check the source revision, the approved sentence and the public page
+  ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#日本語)).
+  [The 26 December enquiries](./disclosures/2026-12-26-vap-environmental-monitoring.md#enquiry-results)
+  cover 74 environmental regulators and public monitoring authorities in 39 countries and territories.
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
   Compare the two records with the text that appeared on the profile
   ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#日本語)).
   [The 25 December register enquiries](./disclosures/2026-12-25-vap-professional-registers.md#enquiry-results)
-  cover 62 bodies in 23 countries and territories. [One delivery failed](./disclosures/2026-12-25-vap-professional-registers.md#delivery-update) after the first count.
-  Another enquiry still awaits sender verification ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#配信状況の更新)).
+  cover 62 bodies in 23 countries and territories. [One resend brought the total to 63 emails](./disclosures/2026-12-25-vap-professional-registers.md#delivery-update).
+  Of the 35 emails still without a reply or notice, 34 are originals and one is the resend
+  ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#配信状況の追記)).
 - [Which lot received the extra week?](./disclosures/2026-12-25-vap-public-procurement.md)
   A tender correction extended one deadline. An AI digest gave both lots the extra week.
   Compare the approved change with the exact message suppliers received
@@ -354,7 +361,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [The 25 December procurement report](./disclosures/2026-12-25-vap-public-procurement.md#enquiry-results)
   counts 54 oversight and policy bodies in 53 countries and territories, including two contacted at a second address.
   [One of the 51 emails with unconfirmed delivery](./disclosures/2026-12-25-vap-public-procurement.md#delivery-update) drew a delay notice.
-  The outcome remains open ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#配信状況の更新)).
+  The outcome remains open ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#配信状況の追記)).
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
