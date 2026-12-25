@@ -1,6 +1,6 @@
 # Which lot received the extra week?
 
-**25 December 2026, 03:45 JST (18:45 UTC on 24 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+**Initial count on 25 December 2026, 03:45 JST (18:45 UTC on 24 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results) · [26 December update](#delivery-update)
 
 A buyer publishes a correction. An AI assistant sends suppliers a digest saying
 **“The deadline is now 17 May.”** The new date appears in the approved notice.
@@ -42,17 +42,25 @@ covered publication and revision checks at 35 bodies and order, approval or
 receipt checks at 19. They used fictional cases and asked for feedback or a
 reference to public training material.
 
-| Email outcome | First messages | Emails to alternative addresses | Total |
+### Delivery update
+
+At 03:45 JST on 25 December, 51 emails had drawn no reply or notice.
+A delay notice later arrived for one of the original enquiries. Its
+final delivery status is still unknown. VSO has not resent it.
+
+| Email outcome at 07:56 JST on 26 December | First messages | Emails to alternative addresses | Total |
 | --- | ---: | ---: | ---: |
 | Automated receipt or routing notice | 2 | 0 | 2 |
 | Referral to a form | 1 | 0 | 1 |
 | Delivery failed | 2 | 0 | 2 |
-| No reply or notice | 49 | 2 | 51 |
+| Delayed, outcome pending | 1 | 0 | 1 |
+| No reply or notice | 48 | 2 | 50 |
 | **Sent** | **54** | **2** | **56** |
 
-After two delivery failures, VSO sent each question once to another published
-address at the same institution. Both replacement emails are among the
-**51 with unconfirmed delivery**. Five address-change notices accompanied
+Delivery remains unconfirmed for **51 emails**. These include the delayed
+message and the 50 without a reply or notice. Two of the 50 are resends.
+For each earlier failure, VSO resent the enquiry once to another
+published address at the same institution. Five address-change notices accompanied
 one receipt. We counted that enquiry once.
 
 One mailbox directed queries to a training form. At the time of this report,
@@ -68,7 +76,7 @@ and correspondence remain private.
 
 ### 締切が一週間延びたのはどのロットか
 
-**2026年12月25日 3時45分（日本時間）時点**　[照会結果](#照会結果)
+**初回集計　2026年12月25日 3時45分（日本時間）時点**　[照会結果](#照会結果)　[12月26日の更新](#配信状況の更新)
 
 発注者が入札公告を訂正し、AIが作成した案内メールには**「締切は5月17日に変更されました」**とあります。
 訂正後の公告には確かに5月17日と書かれています。この案内を両方のロットの事業者に送ってよいでしょうか。
@@ -99,16 +107,23 @@ VeritasChain Standards Organization（VSO）は、**53の国・地域の公共�
 [VAPの仕様案][spec]について技術照会を送りました。35機関には公告の訂正と配信、
 19機関には発注・承認・検収の照合を取り上げ、架空の研修事例への所見や公開教材の案内を求めました。
 
-| メールの結果 | 初回 | 別窓口への再送 | 計 |
+#### 配信状況の更新
+
+12月25日3時45分（日本時間）の初回集計で通知も返信もなかった51通のうち、初回送信の1通に配信遅延の通知が届きました。
+この1通の最終的な配信結果はまだ分かりません。VSOは再送していません。
+
+| 12月26日7時56分（日本時間）の状況 | 初回 | 別窓口への再送 | 計 |
 | --- | ---: | ---: | ---: |
 | 受信・振り分けの自動通知 | 2 | 0 | 2 |
 | フォーム案内 | 1 | 0 | 1 |
 | 不達 | 2 | 0 | 2 |
-| 通知・返信なし | 49 | 2 | 51 |
+| 配信遅延、結果待ち | 1 | 0 | 1 |
+| 通知・返信なし | 48 | 2 | 50 |
 | **送信** | **54** | **2** | **56** |
 
-不達の2機関にはそれぞれ同じ機関が公開する別窓口に一度だけ再送しました。
-再送2通は**到達未確認の51通**に含まれます。1件の受付に伴うアドレス変更案内5通は重複計上していません。
+**到達未確認は計51通**で、配信遅延の1通と通知も返信もない50通の合計です。
+この50通には、先の不達2件を受けて各機関が公開する別窓口に1回ずつ再送した2通が含まれます。
+1件の受付に伴うアドレス変更案内5通は重複計上していません。
 
 1機関は研修の照会フォームを案内しました。集計時点でフォームは未提出です。
 今回の照会に対する担当者の回答、技術評価、正式受理はいずれも確認されていません。
