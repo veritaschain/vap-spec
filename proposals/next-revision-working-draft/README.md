@@ -103,6 +103,10 @@ algorithm registry (R8), a common Evidence Pack container, and the value of `vap
   **Checked 25 December 2026 (JST):** NIST has not published FIPS 206; see §2.3 of the
   [review record](../../maintenance/2026-12-25/regulatory-reference-review.md). The draft text is
   unchanged.
+- **Out of date since the draft was assembled:** §11.1, reproduced from the baseline, lists SCRAPI as
+  an Internet-Draft. It was published as [RFC 10103](https://www.rfc-editor.org/info/rfc10103) in
+  December 2026; see the [v1.2 known issues](../../spec/v1.2/README.md#known-issues-in-v12-informative).
+  Recorded 25 December 2026 (JST). The draft text is unchanged.
 
 ## Files
 

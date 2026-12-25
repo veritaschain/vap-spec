@@ -678,9 +678,12 @@ VAP profiles are designed to interoperate with IETF transparency work:
 
 - **SCITT** — architecture published as **RFC 9943** (June 2026)
 - **COSE Receipts** — published as **RFC 9942** (June 2026)
+- **SCRAPI** (SCITT Reference APIs) — published as **[RFC 10103](https://www.rfc-editor.org/info/rfc10103)** (December 2026)
 - **RATS** (Remote ATtestation procedureS)
 
-SCRAPI (`draft-ietf-scitt-scrapi`) and CoRIM (`draft-ietf-rats-corim`) remain Internet-Drafts.
+CoRIM (`draft-ietf-rats-corim`) remains an Internet-Draft. The specification text (§11.1) still
+lists SCRAPI as an Internet-Draft; see the
+[v1.2 known issues](spec/v1.2/README.md#known-issues-in-v12-informative).
 
 ---
 
