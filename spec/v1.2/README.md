@@ -179,6 +179,16 @@ not been independently reviewed.
 | §11.4 | The ISO/IEC JTC 1/SC 42 row refers to "the relevant FDIS texts". [ISO/IEC 24970](https://www.iso.org/standard/88723.html) (AI system logging) is at stage 60.00, under publication, dated 24 October 2026, with no publication date yet. Its text has not been obtained and no assessment under VSO-GAP-SC42-001 has been made. Once it is published, "FDIS" will no longer describe it. |
 | §12.2 (EU AI Act rows) | The rows are accurate against the OJ text of [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj). Not recorded there: (1) Article 5(1), points (ba) and (bb), and Article 5(1a) and (1b), inserted by that Regulation, apply from 2 December 2026 (Article 113, third paragraph, point (a), as amended); (2) Articles 12, 19, 26 and 73 are not amended by it; (3) [Implementing Decision (EU) 2026/2274](https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj) publishes the reference of the first harmonised standard under the Act, EN 18286:2026 (quality management system), and no harmonised standard on record-keeping has been cited. VAP is not a harmonised standard and carries no presumption of conformity. |
 
+Recorded 25 December 2026 (JST), after the entries above (`main` at
+`099eb42fbaff83446b5ee2f0834983001e05c8ea`; first-party, AI-assisted).
+Informative; no requirement, field, conformance level, registry entry or
+mapping is changed, and the specification text is unchanged. The entry has
+not been independently reviewed.
+
+| Location | Issue |
+|----------|-------|
+| §11.1 (Non-Normative) | The passage lists SCRAPI (`draft-ietf-scitt-scrapi`) among the components that "remain Internet-Drafts and MUST NOT be cited as published standards". SCRAPI has since been published as [RFC 10103](https://www.rfc-editor.org/info/rfc10103), a Proposed Standard dated December 2026, from `draft-ietf-scitt-scrapi-11` ([RFC Editor announcement](https://mailarchive.ietf.org/arch/msg/scitt/fAOXGNrUgOvaA-V-LQO_Vy8Mo14/), 23 December 2026). For SCRAPI the statement is out of date, and RFC 10103 can be cited as a published RFC. The other two documents named there are still Internet-Drafts: the CCF receipt profile ([`draft-ietf-scitt-receipts-ccf-profile-08`](https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/), in IETF Last Call until 7 January 2027) and CoRIM ([`draft-ietf-rats-corim-12`](https://datatracker.ietf.org/doc/draft-ietf-rats-corim/)). The opt-in requirements in §11.3 refer to RFC 9943 and RFC 9942 only and are unaffected. |
+
 ---
 
 ## Legal scope (§1.6, normative)
