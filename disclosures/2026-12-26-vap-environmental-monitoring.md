@@ -1,0 +1,151 @@
+# Can we publish a daily peak after a correction?
+
+**26 December 2026, 08:43 JST (23:43 UTC on 25 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+An air quality website shows **“Yesterday’s peak at station A was 54 µg/m³.”**
+The station has since invalidated that reading. An editor considers replacing 54 with 38.
+Would that fix the headline?
+
+## Check the claim against the observations
+
+This fictional example uses hourly PM₂.₅ readings. The reviewer has just two
+rows from yesterday and a correction issued this morning. All times are local.
+
+| Record | What the reviewer sees |
+| --- | --- |
+| Yesterday, 09:00 | Station A reported 54 µg/m³, marked provisional. |
+| Yesterday, 10:00 | Station A reported 38 µg/m³, marked valid. |
+| Today, 08:00 | The station marked the 09:00 reading invalid. The 10:00 reading stayed valid. |
+| Today, 08:15 | The editor approved “Station A recorded 38 µg/m³ at 10:00 yesterday.” |
+| Today, 08:20 | A saved copy of the public page shows the AI summary still calling 54 µg/m³ the daily peak. |
+
+**Neither figure supports a daily peak.** The station excluded 54. The other
+reading supports the editor’s sentence about 10:00. The extract says nothing
+about the remaining 22 hours. A reviewer would need the day’s observations
+and the applicable rules for coverage and data quality to check a daily peak.
+
+Two checks matter here. First, match the station, pollutant, interval, unit and
+quality flag to the source revision used for the summary. Then compare the
+approved sentence with a time-stamped copy of what the site displayed.
+The second check catches a stale headline even if the underlying table is current.
+A saved page shows what was available at that time. It cannot tell us who read it.
+
+This example adapts VSO’s [exercise on reusing summaries after a correction][exercise].
+The comparison with a published page is an extension for this example.
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) emailed **74 environmental regulators
+and public monitoring authorities in 39 countries and territories** about the
+[Verifiable AI Provenance Framework (VAP) v1.2.0 Draft 3][spec]. Each email
+used a fictional example relevant to the recipient’s work and asked for a short
+technical comment or a link to public guidance.
+
+| Topic | Bodies | Example question |
+| --- | ---: | --- |
+| Water monitoring | 27 | Did a correction change the unit while leaving the number unchanged? |
+| Air quality | 22 | Did the summary retain a reading the station excluded? |
+| Permits, reporting and other oversight | 25 | Did a condition for one site appear to cover every site? |
+| **Total** | **74** | |
+
+**23 bodies sent 25 automatic messages.** One body sent two acknowledgements.
+Another directed VSO to a form and then confirmed registration of that same
+enquiry. The table counts each body once, using the most specific outcome.
+
+| Outcome at the stated time | Bodies |
+| --- | ---: |
+| Enquiry registered through an official form | 1 |
+| Automated email receipt or routing notice | 15 |
+| Holiday closure notice | 5 |
+| General response information only | 2 |
+| No notice or reply, delivery unconfirmed | 51 |
+| **Total** | **74** |
+
+VSO had seen no delivery failures or staff replies in this group at the cutoff.
+The form receipt confirms registration of a question. There was no indication
+of technical assessment, formal acceptance or endorsement of VAP.
+Individual correspondence and contact details remain private.
+
+### Follow-up on earlier enquiries
+
+After the [professional register report][registers], one closed mailbox rejected
+an email. VSO sent that question once to the body’s published specialist contact.
+The [procurement group][procurement] had one subsequent delivery delay.
+The mail service was retrying it at the cutoff. Both cases stay in their original groups.
+
+## 日本語
+
+### 訂正後の観測値で「日最高値」を公表できるか
+
+**2026年12月26日 8時43分（日本時間）時点**　[照会結果](#照会結果)
+
+大気の観測サイトに、**「昨日の測定局Aの日最高値は54 µg/m³でした」**と表示されています。
+測定局はその後、この観測値を無効にしました。数字を38に差し替えれば、この一文を公表できるでしょうか。
+
+### 何を根拠に書けるか
+
+PM₂.₅の1時間値を使った架空の例です。確認できる観測記録は、昨日の2件と今朝の訂正だけです。
+時刻はすべて現地時間です。
+
+| 記録 | 確認できること |
+| --- | --- |
+| 昨日 9時 | 測定局Aが54 µg/m³を速報値として記録した。 |
+| 昨日 10時 | 同じ測定局が38 µg/m³を有効な値として記録した。 |
+| 今日 8時 | 測定局は9時の値を無効にした。10時の値は引き続き有効。 |
+| 今日 8時15分 | 編集者が「昨日10時の測定局Aの観測値は38 µg/m³でした」という文を承認した。 |
+| 今日 8時20分 | 公開ページの控えでは、AI要約に「日最高値は54 µg/m³」と残っていた。 |
+
+**どちらの値も、日最高値とは確認できません。** 54は集計対象から外れました。
+38について書けるのは、編集者が承認した「昨日10時の観測値」までです。
+残り22時間の状況は、この抜粋からは分かりません。日最高値を確かめるには、
+当日分の観測記録に加えて、必要な観測時間数やデータの品質に関する集計条件を確認します。
+
+確認は2段階です。まず、要約が参照した元データの版を特定し、測定局、測定物質、時間帯、
+単位、品質を示すフラグを照合します。次に、承認した文章と公開時刻が分かる画面の控えを比べます。
+これで、表だけが更新され、見出しに古い数字が残っている場合も見つけられます。
+画面の控えから分かるのは、その時点の表示内容までです。誰が読んだかは分かりません。
+
+この例では、VSOの[訂正後にAI要約を再利用できるかを考える演習][exercise]に、
+実際の表示内容との照合を加えました。
+
+### 照会結果
+
+VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][spec]について、
+**39の国・地域の環境規制当局・公的観測機関74機関**に各1通のメールを送りました。
+担当分野ごとに架空の事例を示し、技術的な所見や公開資料の案内を求めました。
+
+| 分野 | 機関数 | 確認する点の例 |
+| --- | ---: | --- |
+| 水環境 | 27 | 数値が変わらないまま単位だけが訂正されたか |
+| 大気 | 22 | 無効になった値が要約に残っていないか |
+| 許認可・報告など | 25 | ある施設だけに適用する条件を全施設に広げていないか |
+| **合計** | **74** | |
+
+**23機関から自動通知が25通**届きました。1機関から受信確認が2通、別の1機関からは
+フォームの案内と登録完了通知が届きました。同じ照会は1件にまとめ、確認できた段階で集計しました。
+
+| 集計時点の状況 | 機関数 |
+| --- | ---: |
+| 公式フォームで照会登録を確認 | 1 |
+| メール受信・振り分けの自動通知 | 15 |
+| 休業案内 | 5 |
+| 回答時期などの一般案内のみ | 2 |
+| 通知・返信なし、到達未確認 | 51 |
+| **合計** | **74** |
+
+このグループでは集計時点で不達通知、担当者からの回答は届いていません。
+フォームで確認できたのは照会の登録までです。VAPの技術評価、正式受理、採択は確認していません。
+宛先や個別の通信内容は非公開です。
+
+### 以前の照会の経過
+
+[資格登録分の集計][registers-ja]の後、窓口閉鎖による不達が1件判明し、同じ機関が公表している
+専門部署へ1回再送しました。[公共調達分][procurement-ja]では新たに1件の配信遅延が分かり、
+集計時点でメールサービスが再試行中です。いずれも元のグループで管理しています。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
+[exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md
+[registers]: ./2026-12-25-vap-professional-registers.md#delivery-update
+[registers-ja]: ./2026-12-25-vap-professional-registers.md#配信状況の追記
+[procurement]: ./2026-12-25-vap-public-procurement.md#delivery-update
+[procurement-ja]: ./2026-12-25-vap-public-procurement.md#配信状況の追記

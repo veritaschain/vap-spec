@@ -340,6 +340,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
+  A station invalidated one reading. What can an editor say about the one that remains?
+  Check the source revision, the approved sentence and the public page
+  ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#日本語)).
+  [The 26 December enquiries](./disclosures/2026-12-26-vap-environmental-monitoring.md#enquiry-results)
+  cover 74 environmental regulators and public monitoring authorities in 39 countries and territories.
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
   Compare the two records with the text that appeared on the profile
