@@ -72,6 +72,15 @@ a closure, the table records the closure. No staff reply, technical
 assessment, formal acceptance or endorsement was confirmed by the cutoff.
 Addresses and individual correspondence remain private.
 
+### Later acknowledgement
+
+**26 December 2026, 20:08 JST (11:08 UTC).** One additional automated
+acknowledgement arrived at 20:06. This brings the total to **25 bodies**
+with automatic replies, including 14 acknowledgements or routing notices.
+Delivery remained unconfirmed for **59 bodies**, including both alternate
+contacts. The 84 enquiries and 86 sends are unchanged. No staff reply or
+formal acceptance had been confirmed.
+
 The [gambling oversight enquiries][prior] earlier that day are counted separately.
 
 ## 日本語
@@ -141,6 +150,13 @@ AI要約と原記録を照合する方法を提案し、技術的な所見や公
 受信確認と休業案内が同じメールにある場合は休業に分類しました。
 集計時点で担当者からの回答、技術評価、正式受理、採択・推奨は確認していません。
 宛先と個別のやり取りは非公開です。
+
+#### 受信確認の追記
+
+**2026年12月26日 20時08分（日本時間）**　20時06分にもう1機関から自動受信確認が届きました。
+受信確認・振り分け案内は14機関となり、自動通知は合計**25機関**です。
+別窓口に再送した2機関を含む**59機関**は到達未確認です。照会84件、送信86通に変更はありません。
+担当者からの回答や正式受理は引き続き確認していません。
 
 [同日の賭博・宝くじ等の監督機関への照会][prior-ja]は別に集計しています。
 
