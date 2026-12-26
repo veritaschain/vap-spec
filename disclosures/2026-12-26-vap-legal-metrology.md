@@ -1,6 +1,6 @@
 # One load or two?
 
-**26 December 2026, 20:35 JST (11:35 UTC)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+**26 December 2026, 20:37 JST (11:37 UTC)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
 
 An AI summary says **“Two loads delivered 16,000 kg.”** A weighbridge
 has issued two tickets, each showing a net mass of 8,000 kg. What would
@@ -61,10 +61,10 @@ address at the same office, bringing the total to **99 emails for 97 enquiries**
 
 | Latest outcome per office at the cutoff | Offices |
 | --- | ---: |
-| Automated acknowledgement | 2 |
+| Automated acknowledgement | 3 |
 | Automated holiday or absence notice | 4 |
 | Email intake closed, web form still pending | 1 |
-| Delivery unconfirmed, including both replacement emails | 90 |
+| Delivery unconfirmed, including both replacement emails | 89 |
 | **Total** | **97** |
 
 The web form required email verification. No completed form submission
@@ -75,7 +75,7 @@ enquiries][prior] are counted separately.
 
 ## 日本語
 
-**計量票が2枚。荷物も2回届いたのか。**　2026年12月26日 20時35分（日本時間）
+**計量票が2枚。荷物も2回届いたのか。**　2026年12月26日 20時37分（日本時間）
 
 AIの要約に「2回の搬入で合計16,000 kg」とあります。手元には正味量が
 どちらも8,000 kgの計量票が2枚あります。この合計を採用する前に、何を確かめればよいでしょうか。
@@ -128,10 +128,10 @@ VeritasChain Standards Organization（VSO）は、法定計量・取引計量・
 
 | 集計時点の各窓口の状況 | 窓口数 |
 | --- | ---: |
-| 自動受信確認 | 2 |
+| 自動受信確認 | 3 |
 | 休業・不在の自動通知 | 4 |
 | メール受付終了、公式フォームの手続が未完了 | 1 |
-| 到達未確認（再送先2件を含む） | 90 |
+| 到達未確認（再送先2件を含む） | 89 |
 | **合計** | **97** |
 
 公式フォームの1件はメール認証が必要で、送信は完了していません。集計時点で、
