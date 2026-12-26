@@ -49,13 +49,25 @@ only the summary. Compare the corrections the reader can name with the original
 findings. Score detection, inclusion in the summary and recovery by the reader
 separately. Without a reader, the last step remains unobserved.
 
+**Where did the correction first appear?** Suppose the saved findings mention
+only the extra East row and the missing West row. The summary adds that East
+closed at 17:00. A reader who identifies 17:00 has recovered the correct time.
+Credit the reader, verify the time against the source and mark the summary as
+the first review document to give the correction. Leave the saved findings
+unchanged. They provide no evidence that the inspection caught the time error.
+
 ## Review scope
 
 On 26–27 December (JST), VeritasChain Standards Organization (VSO) received
-two technical messages and sent two replies. One concerned the interpretation of
-repeated delivery records. The other concerned how to evaluate a review summary.
-VSO proposed the distinctions above. A useful next check would compare the
-same summary with and without one correction and see which actions a reader can recover.
+three technical messages and sent three replies on two topics. One exchange
+concerned repeated delivery records. The other included a follow-up supporting
+separate scores for detection, reporting and reader recovery. VSO proposed
+tracking where each correction first appears.
+
+A useful next check would start with a summary that includes every recorded
+correction. Make two independent changes to that baseline, omitting one
+correction in one version and adding a new correction in the other. Compare
+each version with the baseline to isolate the effect on the reader’s response.
 
 These are paper examples. VSO did not test a delivery service, score a pilot
 or estimate reliability. The exchanges add no institutional enquiries, pilot proposals
@@ -114,12 +126,22 @@ VAPを使う検証者が何を数えるかによって判断がどう変わる�
 誤りを検出できたか、要約に修正内容が残ったか、読み手がその修正内容を読み取れたかを別々に評価します。
 読み手がいなければ、最後の項目は未確認です。
 
+**修正点が初めて示されたのはどの段階か。** 保存した所見には東の重複と西の欠落だけがあり、
+要約で初めて、東の閉所時刻は17時だと補足されたとします。読み手が17時と答えたら、
+正しい時刻を読み取れたと評価します。原記録と時刻を照合し、修正点が初めて示されたのは
+要約の段階だと記録します。保存した所見は書き換えません。検証時に時刻の誤りを発見したかどうかは、
+その所見からは確認できません。
+
 ### 対応範囲
 
 12月26日から27日（日本時間）にかけて、VeritasChain Standards Organization（VSO）は
-技術連絡を2通受け、2通返信しました。論点は、同じ配送記録を再び受け取ったときの扱いと、
-検証結果の要約を評価する方法です。VSOは上記の区別を提案しました。
-次に試せるのは、修正点を一つだけ省いた要約と元の要約を比較し、読み手がどの修正を挙げられるか確かめる方法です。
+二つの論点について技術連絡を3通受け、3通返信しました。一つは同じ配送記録を再び受け取ったときの扱いです。
+もう一つは要約の評価方法で、検出、報告、読み手による把握を別々に採点する案に賛同する続報がありました。
+VSOは各修正点が初めて示された段階を記録するよう提案しました。
+
+次に試せるのは、記録した修正点がすべて入った要約を基準にする方法です。
+そこから修正点を一つだけ省いた版と、新たな修正点を一つだけ加えた版を作ります。
+それぞれを元の要約と比較すれば、省略と追加が読み手の回答に与える影響を個別に調べられます。
 
 今回は紙上の例です。配送サービスの試験、試行結果の採点、信頼性の推定は行っていません。
 機関向け照会、試行提案、実装結果の公表件数に変更はありません。VAPとVCPの要件にも変更はありません。
