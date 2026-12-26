@@ -262,6 +262,12 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[The system recorded a block. Did anything get through?](./disclosures/2026-12-26-vap-decisions-and-outcomes.md)
+Compare three identical decisions with three different ledger findings. Then trace an approval,
+a payment after a timeout and a corrected AI summary back to the records that support each claim.
+[日本語](./disclosures/2026-12-26-vap-decisions-and-outcomes.md#日本語) ·
+[Blank review sheet / 検証用の記入シート](./experiments/decision-and-outcome-worksheet.md)
+
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
 acceptance and source coverage. Work through the three cases and compare
