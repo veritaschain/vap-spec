@@ -42,6 +42,8 @@ OriginとCopyは公開候補をそれぞれ生成物、審査した要約と照�
 | R11 | match | different | match | match | match | out | hold |
 | R12 | match | match | match | match | different | in | hold |
 
+Mounir Akarkach reported recording his first assessment of synthetic cases R1 and R9 at commit 8b90c5607022 before tracing assess() by hand and recomputing the SHA-256 digests. In R1, the observation at release (hour 10) established revision A. In R9, the only observation was at hour 9, so the revision at release remained unknown. His review involved no Python execution. VSO separately ran revision_review.py and obtained eligible for R1 and unknown for R9. These findings cover only those two synthetic cases.
+
 - **R1–R3, R11.** Keep the earlier approval tied to A. A fresh review of K against B at hour 9
   permits reuse under the worksheet rule. An approval at hour 11 cannot justify a decision at hour 10.
 - **R4, R9, R10.** Ask for the missing release observation, a current observation or the actual model input,
