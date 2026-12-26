@@ -56,6 +56,29 @@ It holds one receipt fixed while varying the statement and earlier checkpoint av
 The two revision questions remain open. The proposal changes no VAP requirement. The [earlier reporting example][report] explains why a report
 should identify the checks a reviewer actually performed.
 
+## Can a reviewer report just one result?
+
+**Reviewed on 27 December 2026 (JST)**
+
+A mailing list comment supported VSO’s proposal to compare the statement
+digest only with inclusion proofs. It also proposed letting each reviewer
+in the [original example](#one-receipt-two-reviewers) report one result.
+
+Both reviewers would still check every proof, require all proofs to yield
+the same newer root and verify the signature on that root.
+
+- With only the signed statement, the first reviewer could report inclusion
+  if the statement’s digest matches every inclusion proof.
+- With only a previously verified earlier root, the second reviewer could
+  report consistency if at least one consistency proof reproduces that root.
+
+Each reviewer would leave the other comparison unassessed. If the newer
+roots disagree, both reviewers must reject the entire receipt.
+
+VSO counted the two copies as one contribution to the discussion. The
+[enquiry counts][counts] are unchanged. VSO will check the next revision
+to see whether it adopts either clarification.
+
 ## Which bytes go into the digest?
 
 **25–27 December 2026 (JST)**
@@ -165,6 +188,28 @@ VSOは当初、技術的な意見を1通送信した。配信経路の一つで�
 同じ受領証について照合に使える文書と過去ルートを変えた。上記の2点は引き続き検討事項で、
 VAPの要件に変更はない。
 [以前の報告例][report-ja]では、実施した確認項目を明記する理由を説明している。
+
+### 片方の結果だけを報告できるか
+
+**2026年12月27日（日本時間）確認**
+
+メーリングリストに、文書のハッシュ値との照合を包含証明に限るというVSOの提案に賛同する
+意見が届いた。[冒頭の例](#同じ受領証を確認する二人の例)の二人が、それぞれ片方の結果だけを
+報告できるようにする案も示された。
+
+この案でも、二人ともすべての証明を調べ、同じ新しいルートが得られることを確認し、
+そのルートに対する署名を検証する。
+
+- 署名付き文書だけを持つ一人目は、文書のハッシュ値がすべての包含証明の値と一致すれば、
+  その文書の包含を報告できる。
+- 検証済みの過去のルートだけを持つ二人目は、少なくとも一つの整合性証明からそのルートを
+  再現できれば、過去の状態との整合性を報告できる。
+
+どちらも、もう片方の照合は未評価とする。新しいルートが一つでも異なれば、
+二人とも受領証全体を拒否する。
+
+VSOは同じ内容の2通を1件の意見として記録した。[照会集計][counts-ja]に変更はない。
+この2点が次の改訂でどう扱われるかを確認する。
 
 ### どのバイト列からハッシュ値を計算するか
 

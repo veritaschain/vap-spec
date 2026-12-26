@@ -558,6 +558,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
   explains how a missing earlier root and a mismatch lead to different findings
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
+  [Can a reviewer report just one result?](./disclosures/2026-12-19-vap-receipt-inputs.md#can-a-reviewer-report-just-one-result)
+  describes a proposal to check every proof and report only the result supported by the available evidence
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#片方の結果だけを報告できるか)).
   [Which bytes go into the digest?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-bytes-go-into-the-digest)
   shows why six encodings can pass the same signature check and give six different digests
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#どのバイト列からハッシュ値を計算するか)).
