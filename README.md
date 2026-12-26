@@ -364,6 +364,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#日本語))
   [The 27 December IP report](./disclosures/2026-12-27-vap-ip-records.md#enquiry-results)
   covers 104 offices in 99 countries and territories plus five regional offices.
+  [The 03:42 JST update](./disclosures/2026-12-27-vap-ip-records.md#later-acknowledgement) records a fifth automatic acknowledgement
+  with a reference number. Delivery remained unconfirmed for 85 offices
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#受信確認の追記)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
