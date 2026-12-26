@@ -1,6 +1,7 @@
 # Can we publish a daily peak after a correction?
 
-**26 December 2026, 08:43 JST (23:43 UTC on 25 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+**26 December 2026, 08:43 JST (23:43 UTC on 25 December)** · [日本語](#日本語) ·
+[Enquiry results](#enquiry-results) · [12:05 update](#delivery-update)
 
 An air quality website shows **“Yesterday’s peak at station A was 54 µg/m³.”**
 The station has since invalidated that reading. An editor considers replacing 54 with 38.
@@ -66,6 +67,25 @@ The form receipt confirms registration of a question. There was no indication
 of technical assessment, formal acceptance or endorsement of VAP.
 Individual correspondence and contact details remain private.
 
+### Delivery update
+
+**26 December 2026, 12:05 JST** · One of the 51 bodies with no earlier notice
+sent an automated receipt for the original enquiry. That brings the total to
+**26 automatic messages from 24 of the same 74 bodies**.
+
+| Outcome | Bodies at 08:43 JST | Bodies at 12:05 JST |
+| --- | ---: | ---: |
+| Registration through an official form | 1 | 1 |
+| Automated email receipt or routing notice | 15 | 16 |
+| Holiday closure notice | 5 | 5 |
+| General response information only | 2 | 2 |
+| No notice or reply, delivery unconfirmed | 51 | 50 |
+| **Total** | **74** | **74** |
+
+The receipt confirms that the system received the enquiry. VSO has received
+no staff replies or delivery failures in this group. The technical questions
+remain open.
+
 ### Follow-up on earlier enquiries
 
 After the [professional register report][registers], one closed mailbox rejected
@@ -77,7 +97,7 @@ The mail service was retrying it at the cutoff. Both cases stay in their origina
 
 ### 訂正後の観測値で「日最高値」を公表できるか
 
-**2026年12月26日 8時43分（日本時間）時点**　[照会結果](#照会結果)
+**2026年12月26日 8時43分（日本時間）時点**　[照会結果](#照会結果)　[12時05分の更新](#配信状況の追記)
 
 大気の観測サイトに、**「昨日の測定局Aの日最高値は54 µg/m³でした」**と表示されています。
 測定局はその後、この観測値を無効にしました。数字を38に差し替えれば、この一文を公表できるでしょうか。
@@ -136,6 +156,24 @@ VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][spec]に�
 このグループでは集計時点で不達通知、担当者からの回答は届いていません。
 フォームで確認できたのは照会の登録までです。VAPの技術評価、正式受理、採択は確認していません。
 宛先や個別の通信内容は非公開です。
+
+### 配信状況の追記
+
+**2026年12月26日 12時05分（日本時間）時点**　8時43分時点で到達未確認だった51機関のうち、
+1機関から元の照会に対する自動受領通知が届きました。照会先は74機関のままで、
+**自動通知は計24機関から26通**になりました。
+
+| 状況 | 8時43分の機関数 | 12時05分の機関数 |
+| --- | ---: | ---: |
+| 公式フォームで照会登録を確認 | 1 | 1 |
+| メール受信・振り分けの自動通知 | 15 | 16 |
+| 休業案内 | 5 | 5 |
+| 回答時期などの一般案内のみ | 2 | 2 |
+| 通知・返信なし、到達未確認 | 51 | 50 |
+| **合計** | **74** | **74** |
+
+今回の通知で確認できたのは、先方のシステムが照会を受信したことまでです。
+このグループでは担当者からの回答も不達通知も届いておらず、技術的な質問は引き続き回答待ちです。
 
 ### 以前の照会の経過
 
