@@ -1,6 +1,6 @@
 # Which receipt checks have the inputs they need?
 
-**19 December 2026** · [日本語](#日本語)
+**19 December 2026** · [日本語](#日本語) · [25–26 December update](#which-bytes-go-into-the-digest)
 
 A receipt can carry two kinds of proof. Inclusion concerns a particular
 signed statement. Consistency asks whether the newer log extends
@@ -41,7 +41,7 @@ the digest from the statement bytes.
 
 ## Status
 
-VSO sent one technical comment. A routing notice said one copy awaited
+VSO first sent one technical comment. A routing notice said one copy awaited
 moderation. One technical reply addressed how to report the comparisons.
 VSO replied with the distinction above. The exchange falls outside both
 [enquiry counts][counts].
@@ -54,8 +54,49 @@ The original exchange used a paper example. On 21 December VSO ran a
 [separate four-entry simulation](../experiments/invoice-review/README.md#receipt-comparison).
 It holds one receipt fixed while varying the statement and earlier checkpoint available for comparison.
 The two revision questions remain open. The proposal changes no VAP requirement. The [earlier reporting example][report] explains why a report
-should identify the checks a reviewer actually performed. VSO prepared
-this note with AI assistance.
+should identify the checks a reviewer actually performed.
+
+## Which bytes go into the digest?
+
+**25–26 December 2026 (JST)**
+
+A reviewer receives a signed statement with a receipt in its unprotected
+header. The issuer’s signature verifies. After removing the receipt, which
+bytes should the reviewer hash to reproduce the digest used at registration?
+
+For a COSE_Sign1 message, the signature check uses a structure containing
+the signing context, protected header, external authenticated data and
+payload. The digest in this example covers the entire encoded statement,
+including the outer tag, array framing and empty unprotected header map.
+
+VSO varied the encoding in two local examples. The examples make no
+assumption that a particular service accepts every encoding.
+
+| Input | What changed | Result |
+| --- | --- | --- |
+| One locally signed example | Two encodings of tag 18 and three ways to encode the four-item array. The empty map stayed fixed. | All six signature checks passed. The six complete byte strings produced six distinct digests. |
+| The outer structure of a sample receipt | Only the bytes used to replace the unprotected header with an empty map. | Three encodings of the same empty map produced three distinct digests. |
+
+The sample came with a synthetic leaf value and no corresponding signed
+statement. The second check compared byte strings only. It could not
+establish inclusion of a particular statement.
+
+In a separate local round trip, VSO replaced each empty map with the same
+temporary header. The resulting bytes no longer showed which map encoding
+the producer had used. Restoring the original encoding reproduced the
+digest in all three cases. The six other pairings gave different digests.
+
+In two follow-up comments, VSO supported using the single byte
+`0xa0` for the empty map at both ends and preserving every other byte,
+including the original tag and array framing. VSO also proposed comparing
+the statement digest only in inclusion proofs while checking the common
+root across both proof types.
+
+Both clarifications remain to be checked in the next revision. These local
+checks do not assess implementation conformance. The two comments leave
+the regulatory enquiry and staff reply counts unchanged.
+
+VSO prepared this note with AI assistance.
 
 ---
 
@@ -63,7 +104,7 @@ this note with AI assistance.
 
 ### 受領証の検証に必要な照合資料はそろっているか
 
-**2026年12月19日**
+**2026年12月19日**　[12月25〜26日の追記](#どのバイト列からハッシュ値を計算するか)
 
 一つの受領証に、包含証明と整合性証明の両方が入っているとする。包含証明で確認したいのは、
 特定の署名付き文書がログに含まれるかどうかだ。整合性証明で確認したいのは、過去の項目を変えずに
@@ -99,7 +140,7 @@ this note with AI assistance.
 
 ### 対応状況
 
-VSOは技術的な意見を1通送信した。配信経路の一つで掲載審査待ちとの事務通知を受けた。
+VSOは当初、技術的な意見を1通送信した。配信経路の一つで掲載審査待ちとの事務通知を受けた。
 別に、照合結果の報告方法について技術的な回答が1通あり、VSOは上記の区別を示して返信した。
 このやり取りは[二つの照会集計][counts-ja]の対象外とした。
 
@@ -111,6 +152,44 @@ VSOは技術的な意見を1通送信した。配信経路の一つで掲載審�
 同じ受領証について照合に使える文書と過去ルートを変えた。上記の2点は引き続き検討事項で、
 VAPの要件に変更はない。
 [以前の報告例][report-ja]では、実施した確認項目を明記する理由を説明している。
+
+### どのバイト列からハッシュ値を計算するか
+
+**2026年12月25〜26日（日本時間）追記**
+
+検証者が受け取った署名付き文書には、非保護ヘッダーに受領証が入っている。
+発行者の署名は検証できた。登録時のハッシュ値を再現するには、受領証を取り除いた後、
+どのバイト列を使えばよいだろうか。
+
+COSE_Sign1 の署名検証では、署名の種別、保護ヘッダー、外部認証データ、
+本文を所定の形式にまとめて使う。
+この例でハッシュ値を計算する対象は、外側のタグ、配列の表現、非保護ヘッダーの空マップを含む
+署名付き文書全体のバイト列だ。
+
+VSOは手元の二つの例で符号化を変えて比較した。特定のサービスがすべての表現を
+受け付けるとは仮定していない。
+
+| 入力 | 変えた箇所 | 結果 |
+| --- | --- | --- |
+| 手元で署名した一つの例 | 空マップの表現を固定し、タグ18の表現2通りと4要素の配列の表現3通りを組み合わせた。 | 6通りとも署名を検証できた。文書全体のハッシュ値は6通りすべて異なった。 |
+| サンプル受領証の外側の構造 | 非保護ヘッダーを空マップに置き換える際のバイト列だけを変えた。 | 同じ空マップの表現3通りで、ハッシュ値も3通りに分かれた。 |
+
+サンプルの葉には合成した値が入り、対応する署名付き文書は付属していない。
+二つ目の確認で比較したのはバイト列だけで、特定の文書の包含は確認できない。
+
+別の復元試験では、3通りの空マップをいずれも同じ一時ヘッダーに差し替えた。
+差し替え後のバイト列からは、作成側が元の空マップをどう表現したか分からない。
+元と同じ表現に戻した3通りではハッシュ値が一致し、残りの6通りでは一致しなかった。
+
+VSOは追加の技術コメントを2通送った。作成側と検証側の双方で空マップを1バイトの
+`0xa0` とし、元のタグと配列の表現を含む他のバイトをすべて保つ案を支持した。
+また、文書のハッシュ値との照合は包含証明に限り、共通のルートが得られるかは
+包含証明と整合性証明の両方で確かめるよう提案した。
+
+次の改訂で、バイト列の復元方法と証明ごとの照合範囲を確認する。
+今回の例で確かめたのはバイト列の復元までで、実装の適合性は評価していない。
+規制当局への照会件数、担当者からの回答件数には加えていない。
+
 VSOがAIの補助を受けてこの記録を作成した。
 
 [counts]: 2026-12-16-vap-enquiries.md#how-to-read-the-figures
