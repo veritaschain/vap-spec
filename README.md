@@ -280,6 +280,11 @@ See [what to keep in a single audit entry](./disclosures/2026-12-21-vap-evidence
 to show which file passed the check and whether the reviewer assessed source completeness
 ([日本語](./disclosures/2026-12-21-vap-evidence-checks.md#監査記録を1行だけ抜き出しても何が分かるか)).
 
+[When should a reviewer count both rows?](./disclosures/2026-12-27-vap-report-review.md)
+A delivery record appears twice. A daily report lists one depot twice and leaves another out.
+Compare the evidence for each event and check which corrections the editor can recover
+([日本語](./disclosures/2026-12-27-vap-report-review.md#日本語) · [Review scope](./disclosures/2026-12-27-vap-report-review.md#review-scope)).
+
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
 how to compare the rule in force with the rule the system used
@@ -352,6 +357,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#日本語))
   [The 26 December metrology report](./disclosures/2026-12-26-vap-legal-metrology.md#enquiry-results)
   covers 97 offices in 44 countries, including 22 offices in Japan.
+  [The 27 December update](./disclosures/2026-12-26-vap-legal-metrology.md#delivery-update) records one delay among the 89 offices
+  where delivery remained unconfirmed ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#配信状況の追記)).
 
 - [Which packs did the notice cover?](./disclosures/2026-12-26-vap-food-safety.md)
   Two pack sizes share one lot number. A corrected notice lists only one size.
@@ -359,6 +366,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#日本語)).
   [The 26 December food safety report](./disclosures/2026-12-26-vap-food-safety.md#enquiry-results)
   covers 84 authorities in 44 countries and territories, with two enquiries sent again to alternate contacts.
+  [The delivery update](./disclosures/2026-12-26-vap-food-safety.md#later-acknowledgement) records automatic notices from 25 authorities
+  and unconfirmed delivery for 59 as of 20:08 JST. No staff replies had arrived
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#受信確認の追記)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -371,18 +381,25 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#日本語)).
   [The 26 December enquiries](./disclosures/2026-12-26-vap-environmental-monitoring.md#enquiry-results)
   cover 74 environmental regulators and public monitoring authorities in 39 countries and territories.
+  [The 27 December update](./disclosures/2026-12-26-vap-environmental-monitoring.md#delivery-update) records a second form registration
+  after a staff member explained where to submit the question. The technical question remains open
+  ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#配信状況の追記)).
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
   Compare the two records with the text that appeared on the profile
   ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#日本語)).
   [The 25 December register enquiries](./disclosures/2026-12-25-vap-professional-registers.md#enquiry-results)
-  cover 62 bodies in 23 countries and territories. The report separates automatic notices from staff replies.
+  cover 62 bodies in 23 countries and territories. [One resend brought the total to 63 emails](./disclosures/2026-12-25-vap-professional-registers.md#delivery-update).
+  Of the 35 emails still without a reply or notice, 34 are originals and one is the resend
+  ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#配信状況の追記)).
 - [Which lot received the extra week?](./disclosures/2026-12-25-vap-public-procurement.md)
   A tender correction extended one deadline. An AI digest gave both lots the extra week.
   Compare the approved change with the exact message suppliers received
   ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#日本語)).
   [The 25 December procurement report](./disclosures/2026-12-25-vap-public-procurement.md#enquiry-results)
   counts 54 oversight and policy bodies in 53 countries and territories, including two contacted at a second address.
+  [One of the 51 emails with unconfirmed delivery](./disclosures/2026-12-25-vap-public-procurement.md#delivery-update) drew a delay notice.
+  The outcome remains open ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#配信状況の追記)).
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
@@ -516,6 +533,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
   explains how a missing earlier root and a mismatch lead to different findings
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
+  [Which bytes go into the digest?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-bytes-go-into-the-digest)
+  shows why six encodings can pass the same signature check and give six different digests
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#どのバイト列からハッシュ値を計算するか)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).

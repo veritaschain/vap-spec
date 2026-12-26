@@ -1,6 +1,7 @@
 # Can we publish a daily peak after a correction?
 
-**26 December 2026, 08:43 JST (23:43 UTC on 25 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+**26 December 2026, 08:43 JST (23:43 UTC on 25 December)** · [日本語](#日本語) ·
+[Enquiry results](#enquiry-results) · [Delivery update](#delivery-update)
 
 An air quality website shows **“Yesterday’s peak at station A was 54 µg/m³.”**
 The station has since invalidated that reading. An editor considers replacing 54 with 38.
@@ -82,11 +83,48 @@ The receipt or routing category rises to 16 and 50 bodies have no notice
 or reply. The total remains 74 bodies. The receipt contained no technical
 assessment.
 
+### Delivery update
+
+The 12:05 and 16:30 counts include the same automated receipt. Each
+column counts each body once. VSO received no staff replies or delivery
+failures in this group by 16:30 JST.
+
+| Outcome | Bodies at 08:43 JST | Bodies at 12:05 JST | Bodies at 16:30 JST |
+| --- | ---: | ---: | ---: |
+| Registration through an official form | 1 | 1 | 1 |
+| Automated email receipt or routing notice | 15 | 16 | 16 |
+| Holiday closure notice | 5 | 5 | 5 |
+| General response information only | 2 | 2 | 2 |
+| No notice or reply, delivery unconfirmed | 51 | 50 | 50 |
+| **Total** | **74** | **74** | **74** |
+
+**27 December 2026, 02:00 JST** · Staff at one of the 16 bodies in the
+email receipt or routing category directed VSO to an official form. VSO
+thanked the office by email and submitted the same question through the
+form. The question asks how to distinguish a correction to a figure from
+a change between reporting periods.
+
+VSO sent 74 initial emails and one thank-you. The automatic reply to that
+thank-you and the form registration notice bring the count to **28 automatic
+messages from the same 24 bodies**.
+The staff reply covered the submission process only. Both registered
+questions await a technical response. VSO has no evidence of formal
+acceptance or endorsement.
+
+| Latest outcome at 02:00 JST | Bodies |
+| --- | ---: |
+| Registered through a form, including one after staff guidance | 2 |
+| Automated email receipt or routing notice only | 15 |
+| Holiday closure notice | 5 |
+| General response information only | 2 |
+| No notice or reply, delivery unconfirmed | 50 |
+| **Total** | **74** |
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
 
-**2026年12月26日 8時43分（日本時間）時点**　[照会結果](#照会結果)
+**2026年12月26日 8時43分（日本時間）時点**　[照会結果](#照会結果)　[配信状況の追記](#配信状況の追記)
 
 大気の観測サイトに、**「昨日の測定局Aの日最高値は54 µg/m³でした」**と表示されています。
 測定局はその後、この観測値を無効にしました。数字を38に差し替えれば、この一文を公表できるでしょうか。
@@ -159,6 +197,41 @@ VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][spec]に�
 8時43分の集計で到達未確認だった51機関のうち、1機関から自動受信確認が届きました。
 これで**24機関から自動通知26通**となり、受信・振り分けは16機関、通知・返信なしは50機関です。
 照会先は引き続き74機関です。今回の通知に技術評価は含まれていません。
+
+### 配信状況の追記
+
+12時05分と16時30分の集計に含まれるのは同じ自動受信確認です。
+各列で同じ機関は1回だけ数えています。16時30分（日本時間）までに、
+このグループでは担当者からの回答も不達通知も届いていません。
+
+| 状況 | 8時43分の機関数 | 12時05分の機関数 | 16時30分の機関数 |
+| --- | ---: | ---: | ---: |
+| 公式フォームで照会登録を確認 | 1 | 1 | 1 |
+| メール受信・振り分けの自動通知 | 15 | 16 | 16 |
+| 休業案内 | 5 | 5 | 5 |
+| 回答時期などの一般案内のみ | 2 | 2 | 2 |
+| 通知・返信なし、到達未確認 | 51 | 50 | 50 |
+| **合計** | **74** | **74** | **74** |
+
+**2026年12月27日 2時（日本時間）時点**
+
+メール受信・振り分けの自動通知があった16機関のうち、1機関の担当者から公式フォームの
+案内が届きました。VSOはメールでお礼を伝え、同じ質問をフォームから提出しました。
+質問は、数値の訂正と、報告期間の違いによる数値の変化をどう見分けるかというものです。
+
+VSOが送信したメールは当初の照会74通とお礼1通です。お礼への自動返信とフォームの
+登録通知を加え、**同じ24機関からの自動通知は28通**です。
+担当者の返信は提出方法の案内に限られます。フォームに登録した2件はいずれも技術回答待ちで、
+正式受理や推奨は確認していません。
+
+| 2時時点の状況 | 機関数 |
+| --- | ---: |
+| フォームで照会登録を確認（うち1機関は担当者の案内後に登録） | 2 |
+| メール受信・振り分けの自動通知のみ | 15 |
+| 休業案内 | 5 |
+| 回答時期などの一般案内のみ | 2 |
+| 通知・返信なし、到達未確認 | 50 |
+| **合計** | **74** |
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

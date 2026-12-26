@@ -1,6 +1,6 @@
 # What did the directory check today?
 
-**25 December 2026, 05:23 JST (20:23 UTC on 24 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+**25 December 2026, 05:23 JST (20:23 UTC on 24 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results) · [26 December update](#delivery-update)
 
 A clinic directory displays **“Registration verified today”** beside a practitioner’s
 name. The page was refreshed this morning. What would you need to see before
@@ -76,11 +76,26 @@ sent the same question once to the specialist contact published by that body.
 Delivery of the replacement remains unconfirmed. This brings the total to
 **63 emails to the same 62 bodies**.
 
+| Outcome at 08:43 JST | Original emails | Resends | Total |
+| --- | ---: | ---: | ---: |
+| Automated receipt or routing notice | 11 | 0 | 11 |
+| Holiday closure notice | 13 | 0 | 13 |
+| General response-time information only | 2 | 0 | 2 |
+| Sender verification pending | 1 | 0 | 1 |
+| Delivery failed | 1 | 0 | 1 |
+| No reply or notice | 34 | 1 | 35 |
+| **Sent** | **62** | **1** | **63** |
+
+The two counts of 35 cover different emails. The later count includes
+34 original messages and the resend. The failed original appears only
+in the failure row. The sender verification request remains open on a
+separate enquiry.
+
 ## 日本語
 
 ### 「本日確認済み」は何を確認したのか
 
-**2026年12月25日 5時23分（日本時間）時点**　[照会結果](#照会結果)
+**2026年12月25日 5時23分（日本時間）時点**　[照会結果](#照会結果)　[12月26日の更新](#配信状況の追記)
 
 診療所の案内サイトで、ある医療従事者の名前の横に**「資格登録は本日確認済み」**と表示されています。
 ページは確かに今朝更新されました。この一文を掲載するには、どんな記録が必要でしょうか。
@@ -145,6 +160,20 @@ VeritasChain Standards Organization（VSO）は、[VAP仕様草案][spec]につ�
 当初、到達未確認だった35通のうち1通について、窓口閉鎖による不達が判明しました。
 同じ機関が公表している専門部署へ1回再送しました。再送分の到達は未確認です。
 これで送信は**同じ62機関へ計63通**になりました。
+
+| 8時43分時点の配信状況 | 初回 | 再送 | 計 |
+| --- | ---: | ---: | ---: |
+| 受信・振り分けの自動通知 | 11 | 0 | 11 |
+| 休業案内 | 13 | 0 | 13 |
+| 回答時期などの一般案内のみ | 2 | 0 | 2 |
+| 送信者の本人確認待ち | 1 | 0 | 1 |
+| 不達 | 1 | 0 | 1 |
+| 通知・返信なし | 34 | 1 | 35 |
+| **送信** | **62** | **1** | **63** |
+
+通知も返信もないメールは前後とも35通ですが、内訳が変わりました。
+今回は初回送信34通と再送1通です。元の不達1通は「不達」にだけ計上しました。
+送信者の本人確認を求められた別の照会は引き続き確認待ちです。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eb5665ebdd4a73e62db9179912407b5919aec1a8/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/eb5665ebdd4a73e62db9179912407b5919aec1a8/experiments/publication-review/for-review/revisions.md

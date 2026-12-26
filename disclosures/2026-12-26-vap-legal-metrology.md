@@ -1,6 +1,7 @@
 # One load or two?
 
-**26 December 2026, 20:37 JST (11:37 UTC)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+**26 December 2026, 20:37 JST (11:37 UTC)** · [日本語](#日本語) · [Enquiry results](#enquiry-results) ·
+[Delivery update](#delivery-update)
 
 An AI summary says **“Two loads delivered 16,000 kg.”** A weighbridge
 has issued two tickets, each showing a net mass of 8,000 kg. What would
@@ -45,9 +46,9 @@ the broader approach to provenance, traceability and accountability.
 VeritasChain Standards Organization (VSO) emailed **97 national, regional
 and local offices in 44 countries**, including **22 in Japan**. The offices
 work in legal metrology, trade measurement, inspection or standards.
-Each received a question about a fictional case and an invitation to
-comment or point to published guidance. The six languages were Japanese,
-English, French, German, Spanish and Portuguese.
+VSO asked each office to comment on a fictional case or point to
+published guidance. The six languages were Japanese, English, French,
+German, Spanish and Portuguese.
 
 | Main question | Offices |
 | --- | ---: |
@@ -73,9 +74,18 @@ formal acceptance or technical assessment at the cutoff. These figures
 describe outreach only. They imply no endorsement. The [food safety
 enquiries][prior] are counted separately.
 
+## Delivery update
+
+**27 December 2026, 02:00 JST** · The mail service reported a delay for
+one original email and said it would retry delivery. Of the **89 offices**
+where delivery remains unconfirmed, one has a delay notice and 88 have
+no reply or notice for the latest attempt. The latter group includes
+both replacement emails. VSO is awaiting the delivery result and has
+sent no further email. The totals remain **99 emails for 97 enquiries**.
+
 ## 日本語
 
-**計量票が2枚。荷物も2回届いたのか。**　2026年12月26日 20時37分（日本時間）
+**計量票が2枚。荷物も2回届いたのか。**　2026年12月26日 20時37分（日本時間）　[配信状況の追記](#配信状況の追記)
 
 AIの要約に「2回の搬入で合計16,000 kg」とあります。手元には正味量が
 どちらも8,000 kgの計量票が2枚あります。この合計を採用する前に、何を確かめればよいでしょうか。
@@ -137,6 +147,15 @@ VeritasChain Standards Organization（VSO）は、法定計量・取引計量・
 公式フォームの1件はメール認証が必要で、送信は完了していません。集計時点で、
 担当者による回答、正式受理、技術評価は確認していません。照会実績は各機関による
 承認や推奨を意味しません。[同日の食品安全分野への照会][prior-ja]は別集計です。
+
+### 配信状況の追記
+
+**2026年12月27日 2時（日本時間）時点**
+
+初回送信の1通について、メールサービスから配信遅延と自動再試行の通知が届きました。
+到達未確認の**89窓口**のうち、1窓口は配信遅延、残る88窓口は直近の送信に対する返信も
+通知もありません。別の宛先へ再送した2件はこの88窓口に含まれます。VSOからの追加送信はなく、
+引き続き**照会97件、メール送信99通**です。自動再試行の結果を待ちます。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/cb3cb863e1d0be417e63663d1e136de87407b372/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/cb3cb863e1d0be417e63663d1e136de87407b372/experiments/publication-review/for-review/revisions.md

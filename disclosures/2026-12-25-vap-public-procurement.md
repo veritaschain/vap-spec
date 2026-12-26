@@ -1,6 +1,6 @@
 # Which lot received the extra week?
 
-**25 December 2026, 03:45 JST (18:45 UTC on 24 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+**25 December 2026, 03:45 JST (18:45 UTC on 24 December)** · [日本語](#日本語) · [Enquiry results](#enquiry-results) · [26 December update](#delivery-update)
 
 A buyer publishes a correction. An AI assistant sends suppliers a digest saying
 **“The deadline is now 17 May.”** The new date appears in the approved notice.
@@ -71,11 +71,24 @@ and correspondence remain private.
 at this check. VSO did not send another copy. The total remains **56 emails
 to 54 bodies**.
 
+| Outcome at 08:43 JST | Original emails | Resends | Total |
+| --- | ---: | ---: | ---: |
+| Automated receipt or routing notice | 2 | 0 | 2 |
+| Referral to a form | 1 | 0 | 1 |
+| Delivery failed | 2 | 0 | 2 |
+| Delayed, final outcome pending | 1 | 0 | 1 |
+| No reply or notice | 48 | 2 | 50 |
+| **Sent** | **54** | **2** | **56** |
+
+Delivery remains unconfirmed for **51 emails**. The delayed message
+and the 50 without a reply or notice make up that total. The two resends
+relate to the earlier failures.
+
 ## 日本語
 
 ### 締切が一週間延びたのはどのロットか
 
-**2026年12月25日 3時45分（日本時間）時点**　[照会結果](#照会結果)
+**2026年12月25日 3時45分（日本時間）時点**　[照会結果](#照会結果)　[12月26日の更新](#配信状況の追記)
 
 発注者が入札公告を訂正し、AIが作成した案内メールには**「締切は5月17日に変更されました」**とあります。
 訂正後の公告には確かに5月17日と書かれています。この案内を両方のロットの事業者に送ってよいでしょうか。
@@ -130,6 +143,18 @@ VeritasChain Standards Organization（VSO）は、**53の国・地域の公共�
 当初、到達未確認だった51通のうち1通に配信遅延の通知が届きました。
 メールサービスが再試行中のため、追加送信はしていません。
 送信数は引き続き**54機関へ計56通**です。
+
+| 8時43分時点の配信状況 | 初回 | 再送 | 計 |
+| --- | ---: | ---: | ---: |
+| 受信・振り分けの自動通知 | 2 | 0 | 2 |
+| フォーム案内 | 1 | 0 | 1 |
+| 不達 | 2 | 0 | 2 |
+| 配信遅延、結果待ち | 1 | 0 | 1 |
+| 通知・返信なし | 48 | 2 | 50 |
+| **送信** | **54** | **2** | **56** |
+
+**到達未確認の51通**の内訳は、遅延1通と通知も返信もない50通です。
+再送2通は先の不達2件に対応しています。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/spec/v1.2/VAP_Framework_Specification.md
 [revisions]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/experiments/publication-review/for-review/revisions.md
