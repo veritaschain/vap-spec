@@ -92,9 +92,10 @@ including the original tag and array framing. VSO also proposed comparing
 the statement digest only in inclusion proofs while checking the common
 root across both proof types.
 
-**Delivery update, 26 December.** The mail service reported a delay for
-one copy of the second comment and said it would retry. The notice gave
-no information about the other copy. Both copies count as one comment.
+**Delivery update, 26 December.** VSO sent the second comment to two
+addresses. The mail service issued a delay notice for each address and
+said it would retry both deliveries. As of 22:00 JST, VSO’s mail records
+showed no delivery confirmation for either address.
 
 Both clarifications remain to be checked in the next revision. These local
 checks do not assess implementation conformance. The two comments leave
@@ -190,9 +191,10 @@ VSOは追加の技術コメントを2通送った。作成側と検証側の双�
 また、文書のハッシュ値との照合は包含証明に限り、共通のルートが得られるかは
 包含証明と整合性証明の両方で確かめるよう提案した。
 
-**12月26日の配信状況。** 2通目のコメントについて、送信先の一つで配信が遅れ、
-メールサービスが自動で再試行するとの通知が届いた。もう一つの送信先への到達状況は
-この通知からは分からない。送信先が二つでも、コメントは1件と数えた。
+**12月26日の配信状況。** VSOは2通目のコメントを二つの宛先に送った。
+メールサービスから宛先ごとに配信遅延の通知が届き、いずれも自動で再試行するとの
+案内があった。22時（日本時間）の時点で、VSOのメール記録ではどちらの宛先への
+到達も確認できていない。
 
 次の改訂で、バイト列の復元方法と証明ごとの照合範囲を確認する。
 今回の例で確かめたのはバイト列の復元までで、実装の適合性は評価していない。
