@@ -73,6 +73,15 @@ an email. VSO sent that question once to the body’s published specialist conta
 The [procurement group][procurement] had one subsequent delivery delay.
 The mail service was retrying it at the cutoff. Both cases stay in their original groups.
 
+### Later acknowledgement
+
+**26 December 2026, 16:30 JST** · An automated receipt arrived after the
+08:43 snapshot for one of the 51 enquiries with unconfirmed delivery.
+The updated count is **26 automatic messages from 24 bodies**.
+The receipt or routing category rises to 16 and 50 bodies have no notice
+or reply. The total remains 74 bodies. The receipt contained no technical
+assessment.
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
@@ -142,6 +151,14 @@ VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][spec]に�
 [資格登録分の集計][registers-ja]の後、窓口閉鎖による不達が1件判明し、同じ機関が公表している
 専門部署へ1回再送しました。[公共調達分][procurement-ja]では新たに1件の配信遅延が分かり、
 集計時点でメールサービスが再試行中です。いずれも元のグループで管理しています。
+
+### 受信確認の追記
+
+**2026年12月26日 16時30分（日本時間）時点**
+
+8時43分の集計で到達未確認だった51機関のうち、1機関から自動受信確認が届きました。
+これで**24機関から自動通知26通**となり、受信・振り分けは16機関、通知・返信なしは50機関です。
+照会先は引き続き74機関です。今回の通知に技術評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

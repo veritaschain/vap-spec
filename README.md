@@ -340,6 +340,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
+  One decision and its correction both say “approved”. An AI handover counts two reviewers.
+  Follow the correction back to the original decision
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#日本語)).
+  [The 26 December gambling oversight report](./disclosures/2026-12-26-vap-gambling-oversight.md#enquiry-results)
+  covers 67 regulatory bodies in 38 countries and territories, including four enquiries sent to alternate contacts.
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
