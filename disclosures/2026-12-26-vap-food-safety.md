@@ -1,0 +1,166 @@
+# Which packs did the notice cover?
+
+**26 December 2026, 20:04 JST (11:04 UTC)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+An AI summary says **“The recall covers lot K17.”** Two packs on a shelf
+carry that code. One weighs 200 g and the other 500 g. Which one does the
+latest notice identify?
+
+## Check the scope before reusing a sentence
+
+This fictional exercise concerns a single product sold in two sizes.
+The times refer to one day. It describes no actual recall.
+
+| Time | Record | What the reviewer can establish |
+| --- | --- | --- |
+| 09:00 | Notice A | The original text lists both sizes of lot K17. |
+| 09:05 | Saved AI summary | The quoted sentence was generated from A. It names the lot but omits the size. |
+| 09:15 | Notice B replaces A | The corrected text lists only the 200 g pack of K17. |
+| 09:20 | Copy of the public page | The page shows the same short sentence with a new update time. |
+
+**Only the 200 g pack appears in B.** The lot number alone cannot express
+that restriction. A precise summary would read **“The revised notice
+covers the 200 g pack of lot K17.”** Nothing here establishes the safety
+of either pack.
+
+The page copy shows what a reader could see at 09:20. It cannot tell us
+whether the editor reused the saved sentence or a model produced the same
+words from B. To distinguish the two, link the published copy to the saved
+entry or generation record, its exact input revision and any approval
+covering that wording. A timestamp on the page cannot supply those links.
+
+**Try one change.** Add a record that an editor checked the sentence
+against B at 09:18. This documents a review, yet the sentence still omits
+the size. A reviewer needs to check both the history of the text and its
+meaning. VSO’s [revision exercise][exercise] explains how to examine the
+history using synthetic records.
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) sent **84 individual technical
+enquiries to 84 food safety, standards and inspection authorities in 44
+countries and territories**. The count includes national and subnational
+bodies. Each enquiry presented a fictional example, proposed a way to
+check an AI summary against the source record using the [Verifiable AI
+Provenance Framework (VAP) v1.2.0 Draft 3][spec] and asked for technical
+feedback or a pointer to public guidance.
+
+| Topic | Bodies | Example question |
+| --- | ---: | --- |
+| Lots and distribution | 29 | Did a correction cover the whole lot or one shipment? |
+| Labels and published text | 25 | Did a translated notice retain the revised wording? |
+| Inspections and authorisations | 30 | Does the record show an inspection or only a booking? |
+| **Total** | **84** | |
+
+Two initial messages failed. One mailbox was full and the other server
+rejected the address. VSO sent each enquiry once more to a different
+published contact at the same authority. Delivery of both replacements
+remains unconfirmed. That brings the total to **86 emails for 84 enquiries**.
+
+| Latest outcome per authority at the cutoff | Bodies |
+| --- | ---: |
+| Automated acknowledgement or routing notice | 13 |
+| Automated confirmation that the enquiry was logged | 1 |
+| Holiday closure or limited availability notice | 8 |
+| General automated guidance or response-time information | 2 |
+| No notice on the latest attempt, delivery unconfirmed | 60 |
+| **Total** | **84** |
+
+The 24 automatic responses came from 24 bodies. The two failure notices
+are counted separately. Where a reply both acknowledged receipt and announced
+a closure, the table records the closure. No staff reply, technical
+assessment, formal acceptance or endorsement was confirmed by the cutoff.
+Addresses and individual correspondence remain private.
+
+### Later acknowledgement
+
+**26 December 2026, 20:08 JST (11:08 UTC).** One additional automated
+acknowledgement arrived at 20:06. This brings the total to **25 bodies**
+with automatic replies, including 14 acknowledgements or routing notices.
+Delivery remained unconfirmed for **59 bodies**, including both alternate
+contacts. The 84 enquiries and 86 sends are unchanged. No staff reply or
+formal acceptance had been confirmed.
+
+The [gambling oversight enquiries][prior] earlier that day are counted separately.
+
+## 日本語
+
+### 回収のお知らせが対象としたのはどのパックか
+
+**2026年12月26日 20時04分（日本時間）**
+
+AIの要約には**「回収対象はロットK17です」**とあります。
+店頭には同じ商品で、どちらもK17と印字された200g入りと500g入りがあります。
+最新のお知らせが対象としているのはどちらでしょうか。
+
+#### 保存済みの一文を再利用する前に
+
+次の表は同じ日の記録を使った架空の演習です。実際の回収情報ではありません。
+
+| 時刻 | 記録 | 確認できること |
+| --- | --- | --- |
+| 09:00 | お知らせの初版A | K17の200g入りと500g入りを両方とも記載。 |
+| 09:05 | 保存したAI要約 | Aを使って冒頭の一文を生成。ロット番号だけが残り、内容量は省略された。 |
+| 09:15 | 訂正版BがAに代わる | 対象はK17の200g入りだけに絞られた。 |
+| 09:20 | 公開ページの保存記録 | 更新時刻は変わったが、要約は冒頭と同じ一文だった。 |
+
+**訂正版Bが対象としたのは200g入りだけです。** ロット番号だけでは2種類を区別できません。
+「訂正版の回収対象はロットK17の200g入りです」と書けば、読み手は対象を特定できます。
+どちらの商品の安全性も、この記録からは判断できません。
+
+公開ページの控えから分かるのは、09時20分に読めた文面です。
+保存済みの一文を再利用した場合も、BからAIが同じ文を生成し直した場合も、表示は同じです。
+この二つを区別するには、公開した文を保存項目や生成記録と結び付け、その入力に使った原文の版と、
+承認があればその対象になった文面をたどれるようにします。ページの更新時刻だけでは区別できません。
+
+**記録を一つ加えてみます。** 09時18分に編集者がBと要約を照合した記録が見つかりました。
+確認作業が行われたことは分かります。それでも、要約には内容量が抜けています。
+文章ができた経緯と、原文の意味が保たれたかは、それぞれ確認する必要があります。
+[VSOの訂正前後の照合演習][exercise]では、架空の記録から文章の経緯をたどれます。
+
+#### 技術照会の結果
+
+VeritasChain Standards Organization（VSO）は、**44の国・地域で食品安全、規格、検査を所管する
+84機関に、技術照会を1件ずつ**送りました。国と地方の機関を含みます。
+各機関の担当分野に合わせた架空の事例を使い、
+[Verifiable AI Provenance Framework（VAP）v1.2.0 Draft 3][spec]に基づいて
+AI要約と原記録を照合する方法を提案し、技術的な所見や公開資料の案内を求めました。
+
+| 分野 | 機関数 | 確認する点の例 |
+| --- | ---: | --- |
+| 対象ロット・流通範囲 | 29 | 訂正の対象はロット全体か、特定の出荷分だけか |
+| 食品表示・公表文の版 | 25 | 訂正後の表現は翻訳版にも反映されたか |
+| 検査・許認可の記録 | 30 | 記録は検査の実施と予約のどちらを示すか |
+| **合計** | **84** | |
+
+初回のメール2通が不達になりました。1通は受信容量の不足、もう1通は受信側による宛先の拒否です。
+それぞれ同じ機関が公開する別窓口に1回ずつ再送しました。再送先への到達はどちらも未確認です。
+**照会は84件、再送を含む送信は86通**です。
+
+| 集計時点での各機関の最終状況 | 機関数 |
+| --- | ---: |
+| 自動受信確認・担当部署への振り分け案内 | 13 |
+| 照会をシステムに記録した旨の自動通知 | 1 |
+| 休業・対応時間の制限に関する案内 | 8 |
+| 一般的な案内・回答時期に関する自動通知 | 2 |
+| 最終送信に対する通知なし、到達未確認 | 60 |
+| **合計** | **84** |
+
+不達通知2通を除き、**24機関から24通の自動通知**が届きました。
+受信確認と休業案内が同じメールにある場合は休業に分類しました。
+集計時点で担当者からの回答、技術評価、正式受理、採択・推奨は確認していません。
+宛先と個別のやり取りは非公開です。
+
+#### 受信確認の追記
+
+**2026年12月26日 20時08分（日本時間）**　20時06分にもう1機関から自動受信確認が届きました。
+受信確認・振り分け案内は14機関となり、自動通知は合計**25機関**です。
+別窓口に再送した2機関を含む**59機関**は到達未確認です。照会84件、送信86通に変更はありません。
+担当者からの回答や正式受理は引き続き確認していません。
+
+[同日の賭博・宝くじ等の監督機関への照会][prior-ja]は別に集計しています。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
+[exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md
+[prior]: ./2026-12-26-vap-gambling-oversight.md#enquiry-results
+[prior-ja]: ./2026-12-26-vap-gambling-oversight.md#日本語

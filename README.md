@@ -340,6 +340,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which packs did the notice cover?](./disclosures/2026-12-26-vap-food-safety.md)
+  Two pack sizes share one lot number. A corrected notice lists only one size.
+  Check which source the AI used and what readers saw
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#日本語)).
+  [The 26 December food safety report](./disclosures/2026-12-26-vap-food-safety.md#enquiry-results)
+  covers 84 authorities in 44 countries and territories, with two enquiries sent again to alternate contacts.
+  [The delivery update](./disclosures/2026-12-26-vap-food-safety.md#later-acknowledgement) records automatic notices from 25 authorities
+  and unconfirmed delivery for 59 as of 20:08 JST. No staff replies had arrived
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#受信確認の追記)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
