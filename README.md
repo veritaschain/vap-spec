@@ -351,6 +351,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
+  A dispatcher approved a timetable change. What can two displays and a message
+  queue tell us about who knew by 08:30?
+  ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#日本語))
+  [The 27 December transport report](./disclosures/2026-12-27-vap-road-and-rail.md#enquiry-results)
+  covers 74 offices in 45 countries and territories.
+
 - [One load or two?](./disclosures/2026-12-26-vap-legal-metrology.md)
   A weighbridge prints two tickets for 8,000 kg. Which record would
   tell a reviewer whether the AI counted a load twice?
