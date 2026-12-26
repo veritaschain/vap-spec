@@ -1,7 +1,7 @@
 # Can we publish a daily peak after a correction?
 
 **26 December 2026, 08:43 JST (23:43 UTC on 25 December)** · [日本語](#日本語) ·
-[Enquiry results](#enquiry-results) · [12:05 update](#delivery-update)
+[Enquiry results](#enquiry-results) · [Delivery update](#delivery-update)
 
 An air quality website shows **“Yesterday’s peak at station A was 54 µg/m³.”**
 The station has since invalidated that reading. An editor considers replacing 54 with 38.
@@ -67,25 +67,6 @@ The form receipt confirms registration of a question. There was no indication
 of technical assessment, formal acceptance or endorsement of VAP.
 Individual correspondence and contact details remain private.
 
-### Delivery update
-
-**26 December 2026, 12:05 JST** · One of the 51 bodies with no earlier notice
-sent an automated receipt for the original enquiry. That brings the total to
-**26 automatic messages from 24 of the same 74 bodies**.
-
-| Outcome | Bodies at 08:43 JST | Bodies at 12:05 JST |
-| --- | ---: | ---: |
-| Registration through an official form | 1 | 1 |
-| Automated email receipt or routing notice | 15 | 16 |
-| Holiday closure notice | 5 | 5 |
-| General response information only | 2 | 2 |
-| No notice or reply, delivery unconfirmed | 51 | 50 |
-| **Total** | **74** | **74** |
-
-The receipt confirms that the system received the enquiry. VSO has received
-no staff replies or delivery failures in this group. The technical questions
-remain open.
-
 ### Follow-up on earlier enquiries
 
 After the [professional register report][registers], one closed mailbox rejected
@@ -93,11 +74,35 @@ an email. VSO sent that question once to the body’s published specialist conta
 The [procurement group][procurement] had one subsequent delivery delay.
 The mail service was retrying it at the cutoff. Both cases stay in their original groups.
 
+### Later acknowledgement
+
+**26 December 2026, 16:30 JST** · An automated receipt arrived after the
+08:43 snapshot for one of the 51 enquiries with unconfirmed delivery.
+The updated count is **26 automatic messages from 24 bodies**.
+The receipt or routing category rises to 16 and 50 bodies have no notice
+or reply. The total remains 74 bodies. The receipt contained no technical
+assessment.
+
+### Delivery update
+
+The 12:05 and 16:30 counts include the same automated receipt. Each
+column counts each body once. VSO received no staff replies or delivery
+failures in this group by 16:30 JST.
+
+| Outcome | Bodies at 08:43 JST | Bodies at 12:05 JST | Bodies at 16:30 JST |
+| --- | ---: | ---: | ---: |
+| Registration through an official form | 1 | 1 | 1 |
+| Automated email receipt or routing notice | 15 | 16 | 16 |
+| Holiday closure notice | 5 | 5 | 5 |
+| General response information only | 2 | 2 | 2 |
+| No notice or reply, delivery unconfirmed | 51 | 50 | 50 |
+| **Total** | **74** | **74** | **74** |
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
 
-**2026年12月26日 8時43分（日本時間）時点**　[照会結果](#照会結果)　[12時05分の更新](#配信状況の追記)
+**2026年12月26日 8時43分（日本時間）時点**　[照会結果](#照会結果)　[配信状況の追記](#配信状況の追記)
 
 大気の観測サイトに、**「昨日の測定局Aの日最高値は54 µg/m³でした」**と表示されています。
 測定局はその後、この観測値を無効にしました。数字を38に差し替えれば、この一文を公表できるでしょうか。
@@ -157,29 +162,34 @@ VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][spec]に�
 フォームで確認できたのは照会の登録までです。VAPの技術評価、正式受理、採択は確認していません。
 宛先や個別の通信内容は非公開です。
 
-### 配信状況の追記
-
-**2026年12月26日 12時05分（日本時間）時点**　8時43分時点で到達未確認だった51機関のうち、
-1機関から元の照会に対する自動受領通知が届きました。照会先は74機関のままで、
-**自動通知は計24機関から26通**になりました。
-
-| 状況 | 8時43分の機関数 | 12時05分の機関数 |
-| --- | ---: | ---: |
-| 公式フォームで照会登録を確認 | 1 | 1 |
-| メール受信・振り分けの自動通知 | 15 | 16 |
-| 休業案内 | 5 | 5 |
-| 回答時期などの一般案内のみ | 2 | 2 |
-| 通知・返信なし、到達未確認 | 51 | 50 |
-| **合計** | **74** | **74** |
-
-今回の通知で確認できたのは、先方のシステムが照会を受信したことまでです。
-このグループでは担当者からの回答も不達通知も届いておらず、技術的な質問は引き続き回答待ちです。
-
 ### 以前の照会の経過
 
 [資格登録分の集計][registers-ja]の後、窓口閉鎖による不達が1件判明し、同じ機関が公表している
 専門部署へ1回再送しました。[公共調達分][procurement-ja]では新たに1件の配信遅延が分かり、
 集計時点でメールサービスが再試行中です。いずれも元のグループで管理しています。
+
+### 受信確認の追記
+
+**2026年12月26日 16時30分（日本時間）時点**
+
+8時43分の集計で到達未確認だった51機関のうち、1機関から自動受信確認が届きました。
+これで**24機関から自動通知26通**となり、受信・振り分けは16機関、通知・返信なしは50機関です。
+照会先は引き続き74機関です。今回の通知に技術評価は含まれていません。
+
+### 配信状況の追記
+
+12時05分と16時30分の集計に含まれるのは同じ自動受信確認です。
+各列で同じ機関は1回だけ数えています。16時30分（日本時間）までに、
+このグループでは担当者からの回答も不達通知も届いていません。
+
+| 状況 | 8時43分の機関数 | 12時05分の機関数 | 16時30分の機関数 |
+| --- | ---: | ---: | ---: |
+| 公式フォームで照会登録を確認 | 1 | 1 | 1 |
+| メール受信・振り分けの自動通知 | 15 | 16 | 16 |
+| 休業案内 | 5 | 5 | 5 |
+| 回答時期などの一般案内のみ | 2 | 2 | 2 |
+| 通知・返信なし、到達未確認 | 51 | 50 | 50 |
+| **合計** | **74** | **74** | **74** |
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

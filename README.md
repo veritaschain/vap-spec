@@ -340,14 +340,20 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
+  One decision and its correction both say “approved”. An AI handover counts two reviewers.
+  Follow the correction back to the original decision
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#日本語)).
+  [The 26 December gambling oversight report](./disclosures/2026-12-26-vap-gambling-oversight.md#enquiry-results)
+  covers 67 regulatory bodies in 38 countries and territories, including four enquiries sent to alternate contacts.
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#日本語)).
   [The 26 December enquiries](./disclosures/2026-12-26-vap-environmental-monitoring.md#enquiry-results)
   cover 74 environmental regulators and public monitoring authorities in 39 countries and territories.
-  [By 12:05 JST](./disclosures/2026-12-26-vap-environmental-monitoring.md#delivery-update), 24 bodies had sent
-  26 automatic notices. VSO had received no staff replies
+  [The delivery update](./disclosures/2026-12-26-vap-environmental-monitoring.md#delivery-update) counts 26 automatic notices
+  from 24 bodies at both 12:05 and 16:30 JST. VSO had received no staff replies
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#配信状況の追記)).
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
