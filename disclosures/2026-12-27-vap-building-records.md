@@ -1,0 +1,124 @@
+# Was the contractor licensed for both trades on 12 May?
+
+**27 December 2026** · [日本語](#日本語) · [Review worksheet][sheet] · [Enquiry results](#enquiry-results)
+
+An AI summary dated 12 May says, **“The contractor renewed both trades on 8 May.
+Both are valid until next April.”** Can a reviewer support either sentence?
+
+This exercise uses an invented register. The dates, trade names and identifiers
+belong to this example. It assumes no rule about what happens while a renewal is pending.
+
+## Read the records in order
+
+| When the reviewer saw it | Record | What it says |
+| --- | --- | --- |
+| 2 May | Register extract E1, current through 30 April | Licence L7 lists roofing through 10 May and painting through 30 June. Both dates are in the current year. |
+| 8 May | Receipt A8 | The office received a renewal application for roofing. |
+| 16 May | Decision D4, issued 15 May | The office renewed roofing under L7, effective 11 May through 30 April of the following year. D4 cites A8. |
+
+**On 12 May**, a reader with E1 and A8 can report a roofing renewal application.
+The end date in E1 has passed. Those records leave the roofing status on 12 May
+unknown. E1 lists painting through 30 June, subject to any change after the extract.
+A8 says nothing about painting.
+
+**On 16 May**, D4 supports a retrospective statement that the roofing renewal covered
+12 May. It still gives no basis for extending the painting entry. Keep the original
+summary and the correction with their respective sources. A later finding cannot
+establish that the AI saw D4 on 12 May.
+
+### Two changes to test
+
+1. Change only D4’s effective date to **17 May**. D4 no longer covers 12 May.
+   The evidence still leaves open whether another record covered that day.
+2. Restore **11 May** and hide the trade in D4. Keep the link to A8.
+   A8 identifies the requested trade. To decide what the office granted, look for
+   the scope of the decision or a record that explicitly incorporates the request.
+
+For each claim, save the issuing authority, licence number, trade, source version,
+date through which the register is current, lookup time and the decision’s stated
+period of effect. Keep the application reference and decision reference separate.
+Use the [review worksheet][sheet] to record both readings and the evidence that
+changed the answer. This illustrates the [Verifiable AI Provenance Framework (VAP)
+v1.2.0 Draft 3][draft] and makes no determination about an actual licence.
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) sent technical enquiries to **53 offices in 30 countries and territories**. The count includes subnational authorities
+and specialist desks. The enquiries asked which public records can support specific
+claims in AI summaries. They covered contractor and practitioner credentials (36),
+project and building control records (13), and versions of rules and technical
+documents (4). No licence applications were made.
+
+| Latest evidence per office, 27 December 2026, 03:38 JST | Offices |
+| --- | ---: |
+| Web form accepted with a reference number, one on screen and one by email | 2 |
+| Automated email with a ticket number | 1 |
+| Other automated acknowledgements or routing notices | 17 |
+| Holiday closure notice | 1 |
+| Sent, delivery unconfirmed | 32 |
+| **Total** | **53** |
+
+VSO initially sent 51 emails and submitted two web forms. Three emails
+bounced. VSO used a different published address once for each of those three
+offices. All three replacements are among the 32 with unconfirmed delivery.
+The total was **54 emails and two forms**. At the cutoff there was no substantive
+technical response or evidence of adoption or endorsement.
+
+## 日本語
+
+### 5月12日に両方の業種で許可が有効だったか
+
+5月12日、AIが「この業者は5月8日に2業種の許可を更新した。どちらも翌年4月まで有効だ」と要約しました。
+手元の記録からどこまで確かめられるでしょうか。
+
+以下の台帳、業種、日付、識別子は架空です。更新申請中の許可がどう扱われるかについては、前提を置きません。
+
+| 読み手が確認した日 | 記録 | 内容 |
+| --- | --- | --- |
+| 5月2日 | 4月30日時点の台帳の写し E1 | 許可番号 L7。屋根工事は当年5月10日まで、塗装工事は当年6月30日まで。 |
+| 5月8日 | 受付控え A8 | 屋根工事の許可更新申請を受け付けた。 |
+| 5月16日 | 5月15日付の決定書 D4 | A8 を参照し、L7 の屋根工事の許可を更新した。有効期間は5月11日から翌年4月30日まで。 |
+
+**5月12日の時点**で確認できるのは、屋根工事の更新申請が受け付けられたことです。
+E1 に記載された期限は過ぎていますが、E1 と A8 だけでは12日の許可の有効性は分かりません。
+塗装工事については、4月30日時点の台帳に6月30日までと記載されています。その後の変更は確認できません。
+A8 の対象に塗装工事は含まれていません。
+
+**5月16日の時点**では、D4 を根拠に、屋根工事の更新後の有効期間に5月12日が含まれていたと説明できます。
+塗装工事の期限が延びたという根拠は依然としてありません。訂正前後の要約と各時点で参照した記録を残します。
+後日見つかった決定書から、12日にAIがその内容を確認していたとは言えません。
+
+### 条件を一つずつ変える
+
+1. D4 の有効期間の開始日だけを **5月17日** に変えます。D4 の対象期間から12日は外れます。
+   別の記録で12日の有効性を確認できる可能性は残ります。
+2. 開始日を **5月11日** に戻し、D4 の業種だけを隠して A8 への参照を残します。
+   A8 で申請した業種を確認できます。決定の対象を確かめるには、対象範囲を示す箇所や、
+   申請内容のとおり許可したと明記した記録を探します。
+
+主張ごとに、許可行政庁、許可番号、業種、資料の版、台帳の基準日、取得日時、決定で示された有効期間を残します。
+申請の受付番号と決定書の番号も分けます。[検証シート][sheet]に、最初の判断と、判断が変わった根拠を記入します。
+これは[VAP v1.2.0 草案第3版][draft]の検証例です。実際の事業者の許可の有効性は判定していません。
+
+### 照会結果
+
+VeritasChain Standards Organization（VSO）は、地方当局や専門部署を含む**30の国・地域の53窓口**に、
+AIの説明を検証する際に参照できる公開記録について技術照会を送りました。
+内訳は、業者・専門家の登録と許可が36件、建設事業・建築確認・完了記録が13件、
+基準・技術文書の版管理が4件です。許可申請は行っていません。
+
+| 2026年12月27日3時38分（日本時間）時点の窓口別状況 | 窓口数 |
+| --- | ---: |
+| 公式フォームで番号付きの受付を確認（画面とメールで各1件） | 2 |
+| メールで受付番号を自動発行 | 1 |
+| その他の自動受信確認・取扱案内 | 17 |
+| 休業案内 | 1 |
+| 送信済みで到達未確認 | 32 |
+| **合計** | **53** |
+
+初回はメール51通と公式フォーム2件です。メールの不達3件はそれぞれ別の公表窓口へ1回ずつ再送し、
+3件とも到達未確認の32件に含めています。再送を含めた送信は**メール54通、フォーム2件**です。
+集計時点で、担当者による技術回答、採用、支持表明は確認していません。
+
+[sheet]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/experiments/decision-and-outcome-worksheet.md
+[draft]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/spec/v1.2/VAP_Framework_Specification.md

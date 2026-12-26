@@ -351,6 +351,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
+  A saved register entry, a renewal receipt and a later decision give different
+  answers depending on when the question is asked.
+  ([日本語](./disclosures/2026-12-27-vap-building-records.md#日本語))
+  [Building and construction enquiries](./disclosures/2026-12-27-vap-building-records.md#enquiry-results)
+  cover 53 offices in 30 countries and territories.
+
 - [Did the office publish a second application?](./disclosures/2026-12-27-vap-ip-records.md)
   Two titles appear under the same publication number. Trace the correction
   and check which date, if any, supports a claim of grant.
