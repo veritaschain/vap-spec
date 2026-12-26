@@ -340,6 +340,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [One load or two?](./disclosures/2026-12-26-vap-legal-metrology.md)
+  A weighbridge prints two tickets for 8,000 kg. Which record would
+  tell a reviewer whether the AI counted a load twice?
+  ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#日本語))
+  [The 26 December metrology report](./disclosures/2026-12-26-vap-legal-metrology.md#enquiry-results)
+  covers 97 offices in 44 countries, including 22 offices in Japan.
+
 - [Which packs did the notice cover?](./disclosures/2026-12-26-vap-food-safety.md)
   Two pack sizes share one lot number. A corrected notice lists only one size.
   Check which source the AI used and what readers saw
