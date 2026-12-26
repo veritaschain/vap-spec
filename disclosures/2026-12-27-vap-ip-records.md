@@ -1,0 +1,134 @@
+# Did the office publish a second application?
+
+**27 December 2026** · [日本語](#日本語) · [Review worksheet][sheet] · [Enquiry results](#enquiry-results)
+
+An AI digest says **“The office published two applications and granted both in June.”**
+The search export contains two rows. One title says *valve* and the other says *valves*.
+What does the second row add to the evidence?
+
+## Follow one record through two releases
+
+This is a fictional register. The identifiers are local to this exercise. The dates are
+in the same year. Each release preserves the office, application reference and publication type.
+
+| Record | Date | What a reader can inspect |
+| --- | --- | --- |
+| Application A17 | 2 February | The office logged one filing. |
+| Publication P42, first release | 3 June | The office published application A17 under the title *Control for a valve*. |
+| Correction C9, second release | 12 June | C9 names P42 and A17, replaces the title with *Control for valves* and leaves the publication type unchanged. |
+| Search export | 14 June | The export contains one row per version of P42. Both rows link to A17. |
+
+**Finding.** The export contains two versions of one published application. C9 explains
+the change of title. None of these records establishes a grant. The supplied records also
+leave open whether a grant occurred elsewhere in the file.
+
+**Test the finding.** Add an entry dated 8 July that explicitly records the grant of A17.
+A reviewer can now report a July grant. The count of applications published in June stays at one.
+If you remove C9 instead, the matching identifiers still connect the rows, but the reason
+for the different titles becomes uncertain. Keep the earlier export so readers can check
+what the AI saw when it produced the original digest.
+
+### Three checks for a reviewer
+
+1. **What was counted?** Record the issuing office, application identifier, publication
+   identifier and document type. Give separate counts for filings, published documents and versions.
+2. **What changed?** Keep the old and new text, the correction reference and the dates
+   of the two releases. Record the time of retrieval separately.
+3. **What supports the verb?** For “published”, cite the publication. For “granted”,
+   point to the decision or register entry that records the grant. Mark missing evidence
+   as unknown and state the limits of the search.
+
+The same questions apply to a trade mark whose list of goods was narrowed, or an image
+licensed for a particular edition. Which list did the reader see? Which edition and use
+did the permission cover? Use one [worksheet][sheet] per claim. These examples illustrate
+the [Verifiable AI Provenance Framework (VAP) v1.2.0 Draft 3][draft]. They offer a way to
+review the sources of an AI statement. They do not establish ownership or legal status.
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) asked for technical observations or public guidance
+from **109 offices**. This includes **104 offices in 99 countries and territories** and
+**five regional offices**. Each office is counted once. Member countries of regional
+organisations do not add to the geographic total.
+
+The questions concerned patent publications and technical information (46), trade marks,
+designs and register histories (49), and copyright, attribution and documented permissions (14).
+Each used a fictional example. VSO made no applications for intellectual property rights.
+
+| Latest evidence for each office at 03:06 JST on 27 December | Offices |
+| --- | ---: |
+| Automated acknowledgement with a reference number | 4 |
+| Other automatic receipt or routing notice | 16 |
+| Successful web form submission with an emailed copy | 1 |
+| Holiday closure with a reply expected after reopening | 1 |
+| Office requested resubmission after reopening | 1 |
+| Sent, delivery still unconfirmed | 86 |
+| **Total** | **109** |
+
+VSO sent 109 initial emails. One recipient rejected delivery and one mailbox had closed.
+The first office acknowledged a replacement email. The second office confirmed submission
+through its web form. These two follow-ups bring the total to 111 transmissions.
+The 26 incoming messages relate to 23 offices, including the two replacement routes.
+No substantive technical reply, adoption or endorsement was recorded at the cutoff.
+
+## 日本語
+
+### 出願は本当に2件あったか
+
+AIが「6月に2件の出願が公開され、どちらも同月に特許が付与された」と要約しました。
+検索結果は2行あり、一方の発明の名称は「弁の制御」、もう一方は「複数の弁の制御」です。
+この2行から、どこまで確かめられるでしょうか。
+
+次の記録と識別子は架空のものです。日付はすべて同じ年で、各版には発行機関、出願番号、文献種別が残っています。
+
+| 記録 | 日付 | 確認できること |
+| --- | --- | --- |
+| 出願 A17 | 2月2日 | 当局が1件の出願を記録した。 |
+| 公開文献 P42 の初版 | 6月3日 | A17 を「弁の制御」という名称で公開した。 |
+| 訂正 C9 と第2版 | 6月12日 | C9 は P42 と A17 を明示し、名称を「複数の弁の制御」に訂正した。文献種別は同じ。 |
+| 検索結果の出力 | 6月14日 | P42 の各版が1行ずつ出力され、両方とも A17 を参照している。 |
+
+**検証結果**　公開された出願は1件で、検索結果にはその2つの版が含まれています。
+名称が異なる理由は C9 で説明できます。ここにある記録だけでは特許付与の有無も時期も分かりません。
+
+**追加の記録で確かめる**　7月8日付で A17 への特許付与を明示した記録が見つかれば、
+7月に付与されたと報告できます。6月に公開された出願は引き続き1件です。
+一方、最初の資料から C9 を取り除くと、2行が同じ出願を指すことは分かっても、名称が異なる理由は不明になります。
+当時のAIが何を参照したかを調べられるよう、要約に使った6月14日の検索結果も残します。
+
+### 検証時の3つの問い
+
+1. **何を数えたか。** 発行機関、出願番号、文献番号、文献種別を残し、出願・公開文献・版ごとに数えます。
+2. **何が変わったか。** 訂正前後の文言、訂正を示す記録、各版の公開日を残します。データを取得した時刻も別に記録します。
+3. **どの記録がその表現を裏付けるか。** 「公開した」なら公開文献を、「特許を付与した」なら付与を示す決定や登録記録を参照します。
+   裏付けが見つからない場合は、確認した範囲と不明な点を書きます。
+
+商標の指定商品が変更された場合は、参照した一覧の版を確認します。画像の利用許諾なら、対象の版と利用方法を確かめます。
+[検証シート][sheet]は確認する主張ごとに1枚使います。この例は[VAP v1.2.0 草案第3版][draft]を使って
+AIの記述の根拠を点検するためのものです。権利の帰属や法的な状態を判定するものではありません。
+
+### 照会結果
+
+VeritasChain Standards Organization（VSO）は、**99の国・地域の104窓口と広域5機関、計109窓口**に、
+技術的な意見や公開資料の案内を求めました。広域機関の加盟国を国・地域数に加算していません。
+
+特許・公報・技術情報が46件、商標・意匠・登録情報が49件、著作権・作品の帰属・利用許諾が14件です。
+いずれも架空の事例を使った照会で、権利の出願手続は行っていません。
+
+| 12月27日3時06分（日本時間）時点の窓口別状況 | 窓口数 |
+| --- | ---: |
+| 受付番号付きの自動応答 | 4 |
+| その他の自動受信確認・転送通知 | 16 |
+| 公式フォームの送信完了と控えメールを確認 | 1 |
+| 休業明けに回答予定 | 1 |
+| 休業明けの再送を指定 | 1 |
+| 送信済みで到達未確認 | 86 |
+| **合計** | **109** |
+
+初回のメール109通のうち、1通は受信拒否、もう1通は旧窓口の受付終了が判明しました。
+前者は別の公式メールで受信を確認し、後者は公式フォームで送信完了を確認しました。
+再提出を含めて送信は計111回です。受信した26通を窓口別にまとめると23件になります。
+集計時点で、担当者による技術回答、採用、支持表明は確認していません。
+
+[sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
+[draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

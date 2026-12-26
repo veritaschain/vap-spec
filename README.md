@@ -351,6 +351,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Did the office publish a second application?](./disclosures/2026-12-27-vap-ip-records.md)
+  Two titles appear under the same publication number. Trace the correction
+  and check which date, if any, supports a claim of grant.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#日本語))
+  [The 27 December IP report](./disclosures/2026-12-27-vap-ip-records.md#enquiry-results)
+  covers 104 offices in 99 countries and territories plus five regional offices.
+
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
   queue tell us about who knew by 08:30?
