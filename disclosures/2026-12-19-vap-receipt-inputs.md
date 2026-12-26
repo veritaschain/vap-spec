@@ -1,6 +1,6 @@
 # Which receipt checks have the inputs they need?
 
-**19 December 2026** · [日本語](#日本語) · [25–26 December update](#which-bytes-go-into-the-digest)
+**19 December 2026** · [日本語](#日本語) · [25–27 December update](#which-bytes-go-into-the-digest)
 
 A receipt can carry two kinds of proof. Inclusion concerns a particular
 signed statement. Consistency asks whether the newer log extends
@@ -58,7 +58,7 @@ should identify the checks a reviewer actually performed.
 
 ## Which bytes go into the digest?
 
-**25–26 December 2026 (JST)**
+**25–27 December 2026 (JST)**
 
 A reviewer receives a signed statement with a receipt in its unprotected
 header. The issuer’s signature verifies. After removing the receipt, which
@@ -101,6 +101,14 @@ Both clarifications remain to be checked in the next revision. These local
 checks do not assess implementation conformance. The two comments leave
 the regulatory enquiry and staff reply counts unchanged.
 
+### Posting status
+
+**27 December 2026, 05:04 JST** · An automated notice from one address
+confirmed that the second comment was awaiting moderation.
+VSO has no confirmation of publication or of delivery
+to the other address. Both delay notices and the moderation notice refer
+to the same comment. VSO is awaiting the decision and has not reposted it.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -109,7 +117,7 @@ VSO prepared this note with AI assistance.
 
 ### 受領証の検証に必要な照合資料はそろっているか
 
-**2026年12月19日**　[12月25〜26日の追記](#どのバイト列からハッシュ値を計算するか)
+**2026年12月19日**　[12月25〜27日の追記](#どのバイト列からハッシュ値を計算するか)
 
 一つの受領証に、包含証明と整合性証明の両方が入っているとする。包含証明で確認したいのは、
 特定の署名付き文書がログに含まれるかどうかだ。整合性証明で確認したいのは、過去の項目を変えずに
@@ -160,7 +168,7 @@ VAPの要件に変更はない。
 
 ### どのバイト列からハッシュ値を計算するか
 
-**2026年12月25〜26日（日本時間）追記**
+**2026年12月25〜27日（日本時間）追記**
 
 検証者が受け取った署名付き文書には、非保護ヘッダーに受領証が入っている。
 発行者の署名は検証できた。登録時のハッシュ値を再現するには、受領証を取り除いた後、
@@ -199,6 +207,14 @@ VSOは追加の技術コメントを2通送った。作成側と検証側の双�
 次の改訂で、バイト列の復元方法と証明ごとの照合範囲を確認する。
 今回の例で確かめたのはバイト列の復元までで、実装の適合性は評価していない。
 規制当局への照会件数、担当者からの回答件数には加えていない。
+
+### 掲載状況
+
+**2026年12月27日 5時04分（日本時間）時点**
+
+一方の宛先から、2通目のコメントを受け付け、掲載審査待ちとする自動通知が届いた。
+掲載の有無と、もう一方の宛先への到達は未確認だ。配信遅延の通知2通と審査待ちの通知1通は
+同じコメントに関するものだ。VSOは再投稿せず、審査結果を待っている。
 
 VSOがAIの補助を受けてこの記録を作成した。
 

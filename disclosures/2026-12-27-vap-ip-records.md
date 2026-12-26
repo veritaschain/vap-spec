@@ -83,6 +83,18 @@ VSO has received **27 messages from 24 offices**. The receipt confirms
 that the office registered an existing enquiry, so the totals remain
 109 offices and 111 transmissions. VSO awaits a technical response.
 
+### Delivery update
+
+**27 December 2026, 05:04 JST** · A delivery report cited a routing failure
+for one of the 85 offices above. The returned copy matched the original
+message identifier, recipient and text. VSO could not authenticate the
+source of the report.
+
+Of the **85 offices** with delivery unconfirmed, **84** have no notice or
+reply and **1** has this unverified failure report. VSO recorded it separately
+from the 27 messages from 24 offices. The totals remain 109 offices,
+111 transmissions and no technical replies. VSO has not resent the enquiry.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -151,6 +163,18 @@ VeritasChain Standards Organization（VSO）は、**99の国・地域の104窓�
 
 受信は合計**24窓口から27通**です。今回の通知は既存の照会に対するもので、
 照会先は109窓口、送信は計111回のままです。確認できたのは照会の登録までで、技術回答を待っています。
+
+### 配信状況の追記
+
+**2026年12月27日 5時04分（日本時間）時点**
+
+上記85窓口のうち1窓口について、配信経路の問題による不達を知らせる通知が届きました。
+返送された控えのメッセージ識別子、宛先、本文は元の照会と一致しました。
+ただし、通知の送信元は認証できませんでした。
+
+到達未確認の**85窓口**の内訳は、通知・返信なしが**84窓口**、送信元未確認の不達通知が
+**1窓口**です。後者は24窓口からの27通とは別に記録しました。照会先は109窓口、送信は計111回、
+技術回答は0件のままです。この照会は再送していません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

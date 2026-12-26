@@ -364,8 +364,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#日本語))
   [The 27 December IP report](./disclosures/2026-12-27-vap-ip-records.md#enquiry-results)
   covers 104 offices in 99 countries and territories plus five regional offices.
-  [The 03:42 JST update](./disclosures/2026-12-27-vap-ip-records.md#later-acknowledgement) records a fifth automatic acknowledgement
-  with a reference number. Delivery remained unconfirmed for 85 offices
+  [The delivery updates](./disclosures/2026-12-27-vap-ip-records.md#later-acknowledgement) record a fifth numbered receipt and
+  a separate failure report. Of 85 offices with delivery unconfirmed, 84 have no notice
+  and one has a report whose source remains unverified
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#受信確認の追記)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
@@ -560,6 +561,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which bytes go into the digest?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-bytes-go-into-the-digest)
   shows why six encodings can pass the same signature check and give six different digests
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#どのバイト列からハッシュ値を計算するか)).
+  [The posting update](./disclosures/2026-12-19-vap-receipt-inputs.md#posting-status) explains what a moderation notice
+  establishes for one of the two addresses ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#掲載状況)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).
