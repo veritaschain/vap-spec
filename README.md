@@ -364,10 +364,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#日本語))
   [The 27 December IP report](./disclosures/2026-12-27-vap-ip-records.md#enquiry-results)
   covers 104 offices in 99 countries and territories plus five regional offices.
-  [The delivery updates](./disclosures/2026-12-27-vap-ip-records.md#later-acknowledgement) record a fifth numbered receipt and
-  a separate failure report. Of 85 offices with delivery unconfirmed, 84 have no notice
-  and one has a report whose source remains unverified
-  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#受信確認の追記)).
+  [One more office issued a reference number](./disclosures/2026-12-27-vap-ip-records.md#later-acknowledgement).
+  The [05:15 JST update](./disclosures/2026-12-27-vap-ip-records.md#delivery-update) lists 84 offices with no reply or notice
+  and one unresolved delivery failure. The source of the failure report remains unverified
+  ([受信確認](./disclosures/2026-12-27-vap-ip-records.md#受信確認の追記) · [配信状況](./disclosures/2026-12-27-vap-ip-records.md#配信状況の追記)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
