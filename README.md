@@ -274,6 +274,11 @@ See [what to keep in a single audit entry](./disclosures/2026-12-21-vap-evidence
 to show which file passed the check and whether the reviewer assessed source completeness
 ([日本語](./disclosures/2026-12-21-vap-evidence-checks.md#監査記録を1行だけ抜き出しても何が分かるか)).
 
+[When should a reviewer count both rows?](./disclosures/2026-12-27-vap-report-review.md)
+A delivery record appears twice. A daily report lists one depot twice and leaves another out.
+Compare the evidence for each event and check which corrections the editor can recover
+([日本語](./disclosures/2026-12-27-vap-report-review.md#日本語) · [Review scope](./disclosures/2026-12-27-vap-report-review.md#review-scope)).
+
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
 how to compare the rule in force with the rule the system used
