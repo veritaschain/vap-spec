@@ -262,6 +262,12 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[The system recorded a block. Did anything get through?](./disclosures/2026-12-26-vap-decisions-and-outcomes.md)
+Compare three identical decisions with three different ledger findings. Then trace an approval,
+a payment after a timeout and a corrected AI summary back to the records that support each claim.
+[日本語](./disclosures/2026-12-26-vap-decisions-and-outcomes.md#日本語) ·
+[Blank review sheet / 検証用の記入シート](./experiments/decision-and-outcome-worksheet.md)
+
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
 acceptance and source coverage. Work through the three cases and compare
@@ -345,6 +351,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [One load or two?](./disclosures/2026-12-26-vap-legal-metrology.md)
+  A weighbridge prints two tickets for 8,000 kg. Which record would
+  tell a reviewer whether the AI counted a load twice?
+  ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#日本語))
+  [The 26 December metrology report](./disclosures/2026-12-26-vap-legal-metrology.md#enquiry-results)
+  covers 97 offices in 44 countries, including 22 offices in Japan.
+  [The 27 December update](./disclosures/2026-12-26-vap-legal-metrology.md#delivery-update) records one delay among the 89 offices
+  where delivery remained unconfirmed ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#配信状況の追記)).
+
 - [Which packs did the notice cover?](./disclosures/2026-12-26-vap-food-safety.md)
   Two pack sizes share one lot number. A corrected notice lists only one size.
   Check which source the AI used and what readers saw
@@ -366,8 +381,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#日本語)).
   [The 26 December enquiries](./disclosures/2026-12-26-vap-environmental-monitoring.md#enquiry-results)
   cover 74 environmental regulators and public monitoring authorities in 39 countries and territories.
-  [The delivery update](./disclosures/2026-12-26-vap-environmental-monitoring.md#delivery-update) counts 26 automatic notices
-  from 24 bodies at both 12:05 and 16:30 JST. VSO had received no staff replies
+  [The 27 December update](./disclosures/2026-12-26-vap-environmental-monitoring.md#delivery-update) records a second form registration
+  after a staff member explained where to submit the question. The technical question remains open
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#配信状況の追記)).
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.

@@ -98,6 +98,28 @@ failures in this group by 16:30 JST.
 | No notice or reply, delivery unconfirmed | 51 | 50 | 50 |
 | **Total** | **74** | **74** | **74** |
 
+**27 December 2026, 02:00 JST** · Staff at one of the 16 bodies in the
+email receipt or routing category directed VSO to an official form. VSO
+thanked the office by email and submitted the same question through the
+form. The question asks how to distinguish a correction to a figure from
+a change between reporting periods.
+
+VSO sent 74 initial emails and one thank-you. The automatic reply to that
+thank-you and the form registration notice bring the count to **28 automatic
+messages from the same 24 bodies**.
+The staff reply covered the submission process only. Both registered
+questions await a technical response. VSO has no evidence of formal
+acceptance or endorsement.
+
+| Latest outcome at 02:00 JST | Bodies |
+| --- | ---: |
+| Registered through a form, including one after staff guidance | 2 |
+| Automated email receipt or routing notice only | 15 |
+| Holiday closure notice | 5 |
+| General response information only | 2 |
+| No notice or reply, delivery unconfirmed | 50 |
+| **Total** | **74** |
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
@@ -190,6 +212,26 @@ VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][spec]に�
 | 回答時期などの一般案内のみ | 2 | 2 | 2 |
 | 通知・返信なし、到達未確認 | 51 | 50 | 50 |
 | **合計** | **74** | **74** | **74** |
+
+**2026年12月27日 2時（日本時間）時点**
+
+メール受信・振り分けの自動通知があった16機関のうち、1機関の担当者から公式フォームの
+案内が届きました。VSOはメールでお礼を伝え、同じ質問をフォームから提出しました。
+質問は、数値の訂正と、報告期間の違いによる数値の変化をどう見分けるかというものです。
+
+VSOが送信したメールは当初の照会74通とお礼1通です。お礼への自動返信とフォームの
+登録通知を加え、**同じ24機関からの自動通知は28通**です。
+担当者の返信は提出方法の案内に限られます。フォームに登録した2件はいずれも技術回答待ちで、
+正式受理や推奨は確認していません。
+
+| 2時時点の状況 | 機関数 |
+| --- | ---: |
+| フォームで照会登録を確認（うち1機関は担当者の案内後に登録） | 2 |
+| メール受信・振り分けの自動通知のみ | 15 |
+| 休業案内 | 5 |
+| 回答時期などの一般案内のみ | 2 |
+| 通知・返信なし、到達未確認 | 50 |
+| **合計** | **74** |
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md
