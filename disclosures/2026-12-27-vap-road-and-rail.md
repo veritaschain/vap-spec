@@ -35,6 +35,25 @@ the attempted publication, the observation and the remaining gap. A rail platfor
 raises the same question. In vehicle inspection, ask which record ties the result to a
 particular vehicle and test, even when the facility has authority to inspect that class.
 
+## Did this vehicle pass?
+
+A staff reply explained why a model search and an individual vehicle check can
+give different answers. A model search gives general information. The decision
+about whether a particular vehicle needs inspection also uses details specific
+to that vehicle. Neither step records the result of a test.
+
+Suppose an AI summary says a van passed inspection. What can the reviewer write?
+
+| Available record | What the reviewer can say |
+| --- | --- |
+| Search result for the model | The model is listed. Whether this van needs inspection is still unknown. |
+| Decision that this van needs inspection | An inspection is required. There is no evidence yet that it took place. |
+| Report for this van showing a pass on test A on 9 June | The van passed test A on 9 June. Test B remains open. |
+
+Check the vehicle identifier, test type, date and result together. A result for
+a different test on the same van leaves the original claim open. The van is a
+fictional example. The reply explained which records to consult.
+
 ## Enquiry results
 
 On 27 December, VeritasChain Standards Organization (VSO) sought technical feedback
@@ -44,9 +63,10 @@ and passenger information (22), and rail operations and passenger services (14).
 The recipients included national and regional regulators, inspection bodies and
 specialist desks. The unit is an office. Several offices may belong to one administration.
 
-| Latest evidence per office at 02:34 JST | Offices |
+| Latest evidence per office at 11:00 JST | Offices |
 | --- | ---: |
-| Automated registration with a reference number | 4 |
+| Staff reply on the technical question | 1 |
+| Automated registration with a reference number only | 3 |
 | Other automatic acknowledgement or routing notice | 14 |
 | Holiday closure notice | 3 |
 | Sent with delivery still unconfirmed | 52 |
@@ -55,13 +75,20 @@ specialist desks. The unit is an office. Several offices may belong to one admin
 
 The first attempts used 73 emails and one official form. Four emails failed and one
 inbox reported it had closed. VSO redirected two enquiries by email and two through
-official forms. Both replacement emails remain in the unconfirmed row. Both forms
+official forms. Both replacement emails remain in the unconfirmed row. Both replacement forms
 returned reference numbers. The 78 actions count as 74 enquiries. Repeated notices from
 one desk count once. A separate follow-up on an earlier enquiry is outside this total.
 
-No substantive reply, formal acceptance or endorsement was recorded for this group
-at the cutoff. The example is VSO's own illustration of the
-[Verifiable AI Provenance Framework (VAP) v1.2.0 Draft 3][draft].
+At 02:34 JST, four offices had issued reference numbers and none had sent a
+substantive reply. One of those four later answered the inspection question.
+Its reply replaces the automatic registration in the table. VSO matched the
+reply to the original enquiry. The mailbox was send-only, so VSO sent no
+follow-up. Staff replies are pending from 72 offices. One office remains
+unreachable through the routes tried.
+
+The reply clarifies how to read inspection records. It provides no assessment,
+formal acceptance or endorsement of VAP. VSO prepared these examples with AI
+assistance to illustrate the [Verifiable AI Provenance Framework (VAP) v1.2.0 Draft 3][draft].
 
 ## 日本語
 
@@ -95,6 +122,23 @@ AIが「8時30分までに乗客全員に変更を知らせた」と要約しま
 鉄道の発車番線変更にも同じ問いが使えます。車両検査では、施設がその区分の車を検査できる場合でも、
 特定の車両と検査結果を結び付ける記録がどれかを確かめます。
 
+### この車両は検査に合格したか
+
+担当者から、型式の検索結果と個別車両の検査要否が異なる場合がある理由について回答がありました。
+型式検索で分かるのは一般的な対象情報です。検査が必要かどうかは、その車両固有の情報も使って判断します。
+どちらの記録からも、検査の結果は分かりません。
+
+AIが「このバンは検査に合格した」と要約したとします。手元の記録からどこまで書けるでしょうか。
+
+| 手元の記録 | 記録から言えること |
+| --- | --- |
+| 型式の検索結果 | この型式が検索結果に載っています。この車両の検査要否は未確認です。 |
+| この車両に検査が必要と判定した記録 | 検査は必要です。実施したかどうかはまだ分かりません。 |
+| この車両の6月9日の検査報告書に検査Aは合格と記載 | 6月9日に検査Aに合格しました。検査Bの結果は未確認です。 |
+
+車両の識別番号、検査の種類、実施日、結果を一緒に照合します。同じ車両でも、別の検査の結果だけでは
+元の主張を裏付けられません。バンは架空の例です。担当者はどの記録を確認すればよいかを説明しました。
+
 ### 照会結果
 
 12月27日、VeritasChain Standards Organization（VSO）は、**45の国・地域の74窓口**に
@@ -102,9 +146,10 @@ AIが「8時30分までに乗客全員に変更を知らせた」と要約しま
 道路運送・旅客案内などが22件、鉄道の運行・旅客サービスなどが14件です。
 国や地方の規制当局、検査機関、専門部署を含みます。同じ行政機関に複数の担当窓口がある場合もあります。
 
-| 2時34分（日本時間）時点の各窓口の状況 | 窓口数 |
+| 11時00分（日本時間）時点の各窓口の状況 | 窓口数 |
 | --- | ---: |
-| 受付番号を自動発行 | 4 |
+| 技術的な質問に担当者が回答 | 1 |
+| 受付番号の自動発行まで確認 | 3 |
 | その他の自動応答・転送案内 | 14 |
 | 休業案内 | 3 |
 | 送信済みで到達は未確認 | 52 |
@@ -116,9 +161,14 @@ AIが「8時30分までに乗客全員に変更を知らせた」と要約しま
 再送メール2件は到達未確認に、再提出したフォーム2件は番号発行済みに含めました。
 送信操作は計78回で、照会先は74窓口です。同じ窓口からの複数の通知は1件とし、過去の別件への再提出は集計から除きました。
 
-集計時点で、このグループからの技術的な回答、正式受理、支持表明は確認していません。
-上の例はVSOが[Verifiable AI Provenance Framework（VAP）v1.2.0 草案第3版][draft]の
-検証方法を説明するために作成しました。
+2時34分時点で受付番号を発行した窓口は4件で、担当者からの回答はありませんでした。
+その後、このうち1件から車両検査について回答があり、元の照会と照合して集計区分を変更しました。
+送信専用のアドレスから届いたため、VSOからの返信はありません。72窓口で担当者の回答を待っており、
+1件は代替経路が確認できず不達のままです。
+
+回答の対象は検査記録の読み方です。VAPに対する評価、正式受理、支持表明は確認していません。
+VSOがAIの補助を受けて、[Verifiable AI Provenance Framework（VAP）v1.2.0 草案第3版][draft]の
+検証方法を説明するために例を作成しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/spec/v1.2/VAP_Framework_Specification.md

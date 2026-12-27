@@ -287,6 +287,9 @@ Compare the evidence for each event and check which corrections the editor can r
 [Did the summary omit a correction?](./disclosures/2026-12-27-vap-report-review.md#did-the-summary-omit-a-correction)
 See how to distinguish a confirmed omission from a gap in the evidence when exporting a review to CSV
 ([日本語](./disclosures/2026-12-27-vap-report-review.md#要約から修正点が抜けていたか)).
+The [four-case review plan](./disclosures/2026-12-27-vap-report-review.md#who-checks-the-rows-and-scores-the-records)
+separates the initial row check from independent scoring once reviewers see the answer key
+([日本語](./disclosures/2026-12-27-vap-report-review.md#行の確認と採点は誰が担当するか)).
 
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
@@ -393,7 +396,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   queue tell us about who knew by 08:30?
   ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#日本語))
   [The 27 December transport report](./disclosures/2026-12-27-vap-road-and-rail.md#enquiry-results)
-  covers 74 offices in 45 countries and territories.
+  covers 74 offices in 45 countries and territories. One office explained
+  [which record shows a vehicle passed](./disclosures/2026-12-27-vap-road-and-rail.md#did-this-vehicle-pass)
+  ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#この車両は検査に合格したか)).
 
 - [One load or two?](./disclosures/2026-12-26-vap-legal-metrology.md)
   A weighbridge prints two tickets for 8,000 kg. Which record would

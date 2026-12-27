@@ -87,18 +87,27 @@ any relevant passages and mark the overall judgment `UNKNOWN`.
 
 ## Review scope
 
-On 26–27 December (JST), VSO received four technical messages and sent four
-replies. One exchange concerned repeated delivery records. Three concerned
+On 26–27 December (JST), VSO received five technical messages and sent five
+replies. One exchange concerned repeated delivery records. Four concerned
 report review. Earlier feedback supported separate scores for detection,
 reporting and reader recovery. VSO proposed recording where each correction
-first appeared. In the latest exchange, VSO confirmed that the revised procedure
-incorporates its suggestion to preserve the evidence for each judgment.
+first appeared and confirmed that the revised procedure preserves evidence
+for each judgment.
 
-The proposed four-case exercise would preserve the inspection findings, the
-writer’s summary, the copy received and the independent reader’s answers for
-all four cases before opening the answer key. VSO asked who would review the
-content, write the summary and read it independently. Responsibility for checking
-the roster and scoring after the key is opened remains undecided.
+### Who checks the rows and scores the records?
+
+VSO agreed to check the expected identifiers against the rows in their original
+order and to score the records independently after the answer key is opened.
+These are separate tasks in the proposed four-case exercise.
+
+1. **Before opening the key**, preserve the inspection findings, final summary,
+   copy received and independent reader’s answers for each of the four cases.
+   The reader sees only the delivered summaries and neutral instructions.
+2. **After opening the key**, each reviewer saves their scores before comparing
+   them. That way, a later agreement cannot hide an initial disagreement.
+
+VSO asked for help recruiting the reader and for confirmation of who will run
+the separate AI sessions for content review and writing. Both points remain open.
 
 A useful next check would start with a summary that includes every recorded
 correction. Make two independent changes to that baseline, omitting one
@@ -197,15 +206,23 @@ VSOは架空の採点データをJSONからCSVに書き出して読み戻しま�
 
 ### 対応範囲
 
-12月26日から27日（日本時間）にかけて、VSOは技術連絡を4通受け、4通返信しました。
-配送記録の重複について1往復、報告書のレビューについて3往復です。
-先のやり取りでは、検出、報告、読み手による把握を別々に採点する案に賛同があり、
-VSOは各修正点が初めて示された段階を記録するよう提案しました。
-今回は、判定ごとに根拠を残すというVSOの提案が改訂案に反映されたことを確認しました。
+12月26日から27日（日本時間）にかけて、VSOは技術連絡を5通受け、5通返信しました。
+配送記録の重複について1往復、報告書のレビューについて4往復です。
+先のやり取りでは、検出、報告、読み手による把握を別々に採点する案に賛同がありました。
+VSOは各修正点が初めて示された段階を記録するよう提案し、改訂案で判定ごとに根拠を残せることを確認しました。
 
-試行案では、4事例すべてについて、検証時の所見、書き手の要約、読み手が受け取った版、
-独立した読み手の回答を確定・保存してから正解表を開きます。VSOは内容の確認者、要約の作成者、
-独立した読み手の候補を尋ねました。一覧との照合と正解表の開封後の採点は、担当者が未定です。
+#### 行の確認と採点は誰が担当するか
+
+VSOは、元の行順を保ったまま識別子を一覧と照合する作業と、正解表を開いた後の独立採点を
+引き受けました。4事例の試行案では、この二つの作業を分けます。
+
+1. **正解表を開く前に**、4事例すべてについて、検証時の所見、最終版の要約、読み手が受け取った版、
+   独立した読み手の回答を確定して保存します。読み手には、届けた要約と中立的な作業指示だけを渡します。
+2. **正解表を開いた後に**、各自が採点結果を保存してから照合します。後で合意に至った場合でも、
+   最初に判断が分かれた箇所を確認できます。
+
+VSOは独立した読み手の募集を依頼しました。内容確認と要約作成に使う別々のAIセッションを
+誰が担当するかについても確認を求めています。どちらも回答待ちです。
 
 次に試せるのは、記録した修正点がすべて入った要約を基準にする方法です。
 そこから修正点を一つだけ省いた版と、新たな修正点を一つだけ加えた版を作ります。
