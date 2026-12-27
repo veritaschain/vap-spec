@@ -43,6 +43,12 @@ two East rows, one showing 17:00 and the other 18:00.
 Count the rows before indexing them by depot. Keep each row’s position so a reviewer
 can check both East entries. There is no West value in the report to assess.
 
+**Same total, two findings.** In a local check, VeritasChain Standards Organization (VSO)
+expected `[A, B, C]` and observed `[A, B, B]`. Both lists have three entries.
+B appears twice at positions `[1, 2]`, counting from zero. C is missing, so its
+list of positions is `[]`. Check the content of each B row separately. There is
+no C row to assess.
+
 A decision to return the report gives the editor no specific instructions.
 Save the findings before writing the summary. Then let a separate reader see
 only the summary. Compare the corrections the reader can name with the original
@@ -56,22 +62,53 @@ Credit the reader, verify the time against the source and mark the summary as
 the first review document to give the correction. Leave the saved findings
 unchanged. They provide no evidence that the inspection caught the time error.
 
+## Did the summary omit a correction?
+
+The reader says nothing about restoring West. Did the writer leave that correction out?
+To find out, check the complete summary the writer saved. To assess what the reader
+could recover, compare the reader’s answer with the copy they received. Keep both versions.
+
+In the revised procedure, each judgment about the summary points to the saved
+message and records the exact passages that support it, when available.
+This lets a reviewer check whether the wording conveys only part of a correction
+or contradicts it.
+
+VSO exported synthetic scores from JSON to CSV and read them back. Two cases
+show why the status matters.
+
+| What the reviewer could check | Status | Excerpts in JSON | Excerpts in CSV |
+| --- | --- | --- | --- |
+| The full summary was checked. It omits the correction. | `ABSENT` | `[]` | `[]` |
+| No text was available to assess. | `UNKNOWN` | `null` | Empty cell |
+
+The first record retained its reference to the complete summary. An empty cell
+alone cannot establish an omission. If only part of the text survives, preserve
+any relevant passages and mark the overall judgment `UNKNOWN`.
+
 ## Review scope
 
-On 26–27 December (JST), VeritasChain Standards Organization (VSO) received
-three technical messages and sent three replies on two topics. One exchange
-concerned repeated delivery records. The other included a follow-up supporting
-separate scores for detection, reporting and reader recovery. VSO proposed
-tracking where each correction first appears.
+On 26–27 December (JST), VSO received four technical messages and sent four
+replies. One exchange concerned repeated delivery records. Three concerned
+report review. Earlier feedback supported separate scores for detection,
+reporting and reader recovery. VSO proposed recording where each correction
+first appeared. In the latest exchange, VSO confirmed that the revised procedure
+incorporates its suggestion to preserve the evidence for each judgment.
+
+The proposed four-case exercise would preserve the inspection findings, the
+writer’s summary, the copy received and the independent reader’s answers for
+all four cases before opening the answer key. VSO asked who would review the
+content, write the summary and read it independently. Responsibility for checking
+the roster and scoring after the key is opened remains undecided.
 
 A useful next check would start with a summary that includes every recorded
 correction. Make two independent changes to that baseline, omitting one
 correction in one version and adding a new correction in the other. Compare
 each version with the baseline to isolate the effect on the reader’s response.
 
-These are paper examples. VSO did not test a delivery service, score a pilot
-or estimate reliability. The exchanges add no institutional enquiries, pilot proposals
-or implementation results to the published counts. They change no VAP or VCP requirement.
+VSO used synthetic data for both local checks. VSO did not run or score the
+four cases, test a delivery service or estimate reliability. The published counts
+of institutional enquiries, pilot proposals and implementation results remain
+unchanged. VAP and VCP requirements also remain unchanged.
 VSO prepared this note with AI assistance.
 
 ---
@@ -120,6 +157,11 @@ VAPを使う検証者が何を数えるかによって判断がどう変わる�
 営業所名をキーにして行をまとめる前に、出現回数を数えます。行の位置を残せば、東の2行をそれぞれ確認できます。
 西は行がないので、時刻の正誤を評価できません。
 
+**総数が同じでも誤りは2件あります。** VeritasChain Standards Organization（VSO）が手元で試した例では、
+一覧の `[A, B, C]` に対して実際の記録は `[A, B, B]` でした。どちらも3件です。
+位置を0から数えると、Bは `[1, 2]` の2か所にあり、Cは0件で位置の一覧は `[]` です。Bの2行はそれぞれ内容を確認します。
+Cは行がないので内容を評価できません。
+
 差し戻しの判断だけでは、編集者は何を直すべきか分かりません。
 要約を書く前に所見を保存し、別の読み手には要約だけを渡します。
 読み手が挙げた修正点と保存済みの所見を照合します。
@@ -132,17 +174,44 @@ VAPを使う検証者が何を数えるかによって判断がどう変わる�
 要約の段階だと記録します。保存した所見は書き換えません。検証時に時刻の誤りを発見したかどうかは、
 その所見からは確認できません。
 
+### 要約から修正点が抜けていたか
+
+読み手が西の行の復元に触れませんでした。書き手は要約にその修正点を記載したのでしょうか。
+書き手が何を書いたかは、保存した要約の全文で確認します。読み手が何を読み取れたかは、
+実際に受け取った版と回答を照合して評価します。両方の版を保存します。
+
+改訂案では、要約に関する判定ごとに、保存したメッセージの参照先と、
+根拠となる箇所があればその原文を記録します。修正内容の一部だけを書いたのか、
+修正内容と矛盾する記述があったのかを、後から確認できます。
+
+VSOは架空の採点データをJSONからCSVに書き出して読み戻しました。
+次の2例から、判定を一緒に記録する理由が分かります。
+
+| 確認できたこと | 判定 | JSONの抜粋欄 | CSVの抜粋欄 |
+| --- | --- | --- | --- |
+| 要約の全文を確認し、修正点の記載がなかった。 | `ABSENT` | `[]` | `[]` |
+| 評価できる本文がなかった。 | `UNKNOWN` | `null` | 空欄 |
+
+1例目では、要約の全文への参照も残りました。空欄だけを根拠に記載漏れとは判断できません。
+本文の一部だけが残っていれば、関連箇所の原文を保存し、全体の判定は `UNKNOWN` とします。
+
 ### 対応範囲
 
-12月26日から27日（日本時間）にかけて、VeritasChain Standards Organization（VSO）は
-二つの論点について技術連絡を3通受け、3通返信しました。一つは同じ配送記録を再び受け取ったときの扱いです。
-もう一つは要約の評価方法で、検出、報告、読み手による把握を別々に採点する案に賛同する続報がありました。
+12月26日から27日（日本時間）にかけて、VSOは技術連絡を4通受け、4通返信しました。
+配送記録の重複について1往復、報告書のレビューについて3往復です。
+先のやり取りでは、検出、報告、読み手による把握を別々に採点する案に賛同があり、
 VSOは各修正点が初めて示された段階を記録するよう提案しました。
+今回は、判定ごとに根拠を残すというVSOの提案が改訂案に反映されたことを確認しました。
+
+試行案では、4事例すべてについて、検証時の所見、書き手の要約、読み手が受け取った版、
+独立した読み手の回答を確定・保存してから正解表を開きます。VSOは内容の確認者、要約の作成者、
+独立した読み手の候補を尋ねました。一覧との照合と正解表の開封後の採点は、担当者が未定です。
 
 次に試せるのは、記録した修正点がすべて入った要約を基準にする方法です。
 そこから修正点を一つだけ省いた版と、新たな修正点を一つだけ加えた版を作ります。
 それぞれを元の要約と比較すれば、省略と追加が読み手の回答に与える影響を個別に調べられます。
 
-今回は紙上の例です。配送サービスの試験、試行結果の採点、信頼性の推定は行っていません。
+手元での二つの確認には架空のデータを使いました。VSOは4事例の試行や採点、配送サービスの試験、
+信頼性の推定を行っていません。
 機関向け照会、試行提案、実装結果の公表件数に変更はありません。VAPとVCPの要件にも変更はありません。
 VSOがAIの補助を受けてこの記録を作成しました。
