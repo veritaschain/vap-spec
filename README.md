@@ -323,6 +323,14 @@ The [correspondence note](./disclosures/2026-12-20-vap-decision-records.md#corre
 lists the editor’s two replies, one automatic reply and VSO’s two follow-ups
 ([連絡状況](./disclosures/2026-12-20-vap-decision-records.md#連絡状況)).
 
+[Did the system make a decision during an outage?](./disclosures/2026-12-27-vap-monitoring-gap.md)
+Start with a gateway receipt. See what a downstream copy of the decision can establish
+and when a reviewer can identify an omission from the export
+([日本語](./disclosures/2026-12-27-vap-monitoring-gap.md#日本語)).
+VSO [sent three research follow-ups](./disclosures/2026-12-27-vap-monitoring-gap.md#research-correspondence)
+and had received no replies to them by 22:00 JST on 27 December
+([研究照会の状況](./disclosures/2026-12-27-vap-monitoring-gap.md#研究照会の状況)).
+
 [Download three PDFs for offline review](./research-distribution/2026-12-14-vap-review/README.md).
 Try the one-page exercise on gaps in decision records, examine the CA01 approval timeline,
 or read the full VAP v1.2.0 Draft 3 specification. The guide includes checksums and
