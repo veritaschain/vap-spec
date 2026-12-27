@@ -284,6 +284,9 @@ to show which file passed the check and whether the reviewer assessed source com
 A delivery record appears twice. A daily report lists one depot twice and leaves another out.
 Compare the evidence for each event and check which corrections the editor can recover
 ([日本語](./disclosures/2026-12-27-vap-report-review.md#日本語) · [Review scope](./disclosures/2026-12-27-vap-report-review.md#review-scope)).
+[Did the summary omit a correction?](./disclosures/2026-12-27-vap-report-review.md#did-the-summary-omit-a-correction)
+See how to distinguish a confirmed omission from a gap in the evidence when exporting a review to CSV
+([日本語](./disclosures/2026-12-27-vap-report-review.md#要約から修正点が抜けていたか)).
 
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
