@@ -111,16 +111,17 @@ The staff reply covered the submission process only. Both registered
 questions await a technical response. VSO has no evidence of formal
 acceptance or endorsement.
 
-### Internal forwarding
+### A question forwarded for review
 
-**27 December 2026, 13:00 JST** · One of the 50 bodies with no earlier notice
-confirmed receipt and forwarded the question internally. VSO thanked the sender
-and is waiting for technical feedback. The reply confirms routing only.
+**27 December 2026, 12:50 JST** · A staff member at one of the 50 offices
+with no previous notice confirmed receipt of a question about a corrected
+sampling location and forwarded it to the relevant department. VSO sent a
+thank-you at 12:58 JST. The technical question remains open.
 
-The question concerns a corrected monitoring location. To check the published
-summary, a reviewer could follow the observation identifier to the corrected
-source and compare its location with the one in a saved copy of the summary.
-The office offered no view on this proposed check.
+VSO proposed a way to check whether the correction reached the public summary.
+Use the sample identifier to find the location on the corrected map, then
+compare it with the location in a saved copy of the summary. The office
+confirmed the referral and offered no view on this check.
 
 | Latest outcome per body on 27 December | 02:00 JST | 13:00 JST |
 | --- | ---: | ---: |
@@ -132,11 +133,12 @@ The office offered no view on this proposed check.
 | No notice or reply, delivery unconfirmed | 50 | 49 |
 | **Total** | **74** | **74** |
 
-The two staff replies concern different enquiries. One body also sent automatic
-notices, so the **28 automatic messages from 24 bodies** and the two staff
-replies represent **25 distinct bodies**. VSO sent 74 initial emails and two
-thank-you emails. The two form submissions repeated existing questions.
-Neither staff reply assessed VAP.
+The two staff replies came from different offices. One of those offices
+also sent automatic notices. Counting it once, **25 of the 74 offices**
+sent at least one notice or reply. The two form submissions concerned
+existing enquiries. VSO sent 76 emails in all, including two thank-you
+messages. Neither staff reply established a technical assessment or
+formal acceptance of VAP.
 
 ## 日本語
 
@@ -242,15 +244,15 @@ VSOが送信したメールは当初の照会74通とお礼1通です。お礼�
 担当者の返信は提出方法の案内に限られます。フォームに登録した2件はいずれも技術回答待ちで、
 正式受理や推奨は確認していません。
 
-### 転送で何が確認できたか
+### 担当部署への転送
 
-**2026年12月27日 13時（日本時間）時点**　それまで通知のなかった50機関のうち、1機関の担当者から
-照会を受け取り、担当部署に転送したとの連絡がありました。VSOは送信者にお礼を伝え、技術回答を待っています。
-今回の連絡で確認できたのは受領と転送までです。
+**2026年12月27日12時50分（日本時間）**、それまで通知がなかった50機関のうち
+1機関の担当者から、採水地点の訂正に関する質問を受け取り、関係部署へ転送したとの
+連絡がありました。VSOは12時58分にお礼を返信しました。技術的な回答は届いていません。
 
-照会の論点は、観測地点の訂正が公表済みの要約に反映されたかどうかです。
-VSOは、観測記録の識別子から訂正後の原資料をたどり、そこに示された地点と保存済みの公表文の地点を
-照合する方法を提案しました。この方法について先方からの見解はまだ届いていません。
+VSOは、訂正内容が公表済みの要約に反映されたかを確認する方法を提案しました。
+試料の識別子から訂正後の地図上の採水地点を特定し、保存しておいた要約に記載された
+地点と照合します。担当者が確認したのは転送までで、この方法への見解は届いていません。
 
 | 12月27日の各機関の状況 | 2時の機関数 | 13時の機関数 |
 | --- | ---: | ---: |
@@ -262,10 +264,10 @@ VSOは、観測記録の識別子から訂正後の原資料をたどり、そ�
 | 通知・返信なし、到達未確認 | 50 | 49 |
 | **合計** | **74** | **74** |
 
-担当者からの返信2通は別々の機関から届きました。このうち1機関は自動通知も送っているため、
-**24機関からの自動通知28通**と担当者の返信2通を合わせると、連絡があったのは**計25機関**です。
-VSOは当初の照会メール74通とお礼のメール2通を送りました。フォームで提出した2件はいずれも既存の照会です。
-担当者の返信2通にVAPの技術評価は含まれていません。
+担当者から返信があった2機関のうち、1機関は自動通知も送っています。
+この重複を除くと、通知または返信があったのは**74機関のうち25機関**です。
+フォームで提出した2件はいずれも既存の照会です。VSOはお礼のメール2通を含めて
+計76通を送信しました。どちらの返信もVAPの技術評価や正式受理を示すものではありません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

@@ -7,7 +7,8 @@ reading the worked examples. All five exercises are available without Python.
 
 独立検証に参加される方は、解説を読む前に[合成記録と回答欄](for-review/README.md)をご覧ください。Pythonは不要です。
 
-[Supplementary worksheet / 追加の検証シート](for-review/revisions.md) · [Worked examples / 解説](revisions.md)
+[Two cases / R1・R9の2例](for-review/r1-r9.md) ·
+[Full worksheet / 全12例](for-review/revisions.md) · [Worked examples / 解説](revisions.md)
 Can the same sentence be reused after a correction? Did a hold identify the change?
 原文の訂正後に同じ要約を再利用できるか、保留の理由から版の違いを特定できるかを検討します。
 

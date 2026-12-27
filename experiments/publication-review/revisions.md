@@ -46,6 +46,8 @@ Mounir Akarkach reported recording his first assessment of synthetic cases R1 an
 
 Irving Martínez Pacheco, Ph.D. (Founder, [Time Solutions Learning (TSL)](https://timesolutionslearning.net), Cochabamba, Bolivia), reported an AI-assisted assessment of two synthetic cases. He judged R1 eligible on the hour-10 observation and approval record, and R9 unknown because the hour-9 observation could not establish the source state at hour 10.
 
+Jameel Ahmed Siddiqui, independent researcher and journalist (ORCID: 0009-0006-9402-6683), reviewed the two synthetic cases from an editor’s perspective. He judged R1 eligible because the hour-10 source matched the reviewed version, and R9 unknown because the hour-9 check could not establish the source version at hour 10. He would check again before publication.
+
 - **R1–R3, R11.** Keep the earlier approval tied to A. A fresh review of K against B at hour 9
   permits reuse under the worksheet rule. An approval at hour 11 cannot justify a decision at hour 10.
 - **R4, R9, R10.** Ask for the missing release observation, a current observation or the actual model input,
@@ -105,5 +107,41 @@ case ID, first finding, cited records and later changes.
 両プログラムは組み込みの合成記録を使い、時計が共通で観測と処理の対応が正しいと仮定します。
 審査者の本人性・意図・理解や配信・閲覧の事実は証明できません。実際の人の能力を測った結果でもありません。
 再現時はコミット、ケースID、最初の判断、参照記録、その後の変更を分けて記録してください。
+
+## R1 and R9
+
+[Two-case worksheet / 2例の検証シート](for-review/r1-r9.md) · [Input records / 入力記録](for-review/revisions.json)
+
+**Compare after writing your answers.** The table below comes from the VSO script.
+The editor cited above also considered the next step of checking the source again.
+The script evaluates only the records available at hour 10.
+
+**初回の判断を記録してから照合してください。** 下表はVSOのスクリプトによる実行結果です。
+上に掲載した編集者の評価では、次に原文を確認するという対応にも触れています。
+スクリプトの判定は、その時点の記録から分かる範囲に限られます。
+
+| Case | `observed_at` | `review_vs_current` | `replay` |
+| --- | --- | --- | --- |
+| R1 | 10 | match | eligible |
+| R9 | 9 | unknown | unknown |
+
+Both approvals cover A and K at hour 3. Only R1 shows A at hour 10. In R9, the hour-9 observation
+leaves the source at hour 10 unresolved. No record establishes a mismatch. An editor may pause
+to check again while keeping the original finding as `unknown`. Neither row establishes delivery.
+
+どちらも時刻3にAとKを承認しています。時刻10にAを観測した記録があるのはR1だけです。
+R9では時刻9の観測から時刻10の原文を確定できず、不一致を示す記録もありません。
+編集者が再確認のため公開を見合わせても、元の判定は `unknown` のまま残します。どちらも配信の事実は未確認です。
+
+From the repository root, the first command prints the shared records and only the two selected trials.
+The second runs VSO's replay. Repeat `--case` to choose rows. Omit it to keep all 12.
+
+リポジトリのルートで実行します。1行目は共通の記録と指定した2例の入力だけを出力し、2行目はVSOの判定を再現します。
+複数の例を選ぶには `--case` を繰り返します。省略すると従来どおり全12例が対象です。
+
+```sh
+python3 experiments/publication-review/revision_review.py --evidence --case R1 --case R9
+python3 experiments/publication-review/revision_review.py --case R1 --case R9
+```
 
 [resolution]: ../../disclosures/2026-12-24-vap-enquiries.md#compare-the-source-and-the-summary-separately
