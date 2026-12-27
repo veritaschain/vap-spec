@@ -1,0 +1,132 @@
+# Does a missing return copy mean the waste went untreated?
+
+**27 December 2026 · [日本語](#日本語) · [Enquiry results](#enquiry-results)**
+
+A reviewer opens an AI summary on 1 April. It says, “The facility failed
+to treat load A by 31 March.” The summary cites an empty field for the
+return copy of a waste manifest. **What does the empty field establish?**
+
+This exercise uses invented records and a fictional reporting period ending
+on 31 March. It illustrates evidence review. It sets no reporting deadline.
+
+## Two views of one shipment
+
+| Visible to the reviewer | Record | What the record says |
+| --- | --- | --- |
+| 30 March | Contract C | The operator plans to send A to North for treatment. |
+| 31 March, 09:10 | Manifest M1 | The generator issued the manifest for A at 09:00. |
+| 31 March, 11:05 | Receipt R1 | North received A at 11:00. The receipt cites M1. |
+| 1 April, 09:00 | Register export E1 | The field for the returned treatment record for M1 is blank. |
+| 1 April, 10:15 | Return copy T2 | North records treatment at 16:00 on 31 March. The manifest is M2 for load B. |
+| 3 April, 08:30 | Return copy T1 | North records treatment of A at 17:00 on 31 March. The manifest is M1. |
+
+Read only the first five rows for the first review. Record each decision
+before moving to the next review.
+
+| Claim | 1 April, 12:00 | 3 April, 09:00 |
+| --- | --- | --- |
+| North received A on 31 March. | Supported by R1. | Still supported by R1. |
+| North treated A by 31 March. | Unknown. T2 concerns B. | T1 reports treatment on 31 March. |
+| The reviewer had a treatment record for A on 1 April. | No such record in this file. | T1 first became visible on 3 April. |
+| Final disposal of any residue is complete. | Unknown. | Still unknown. T1 covers treatment only. |
+
+**Corrected summary for 1 April**
+
+“North recorded receipt of A on 31 March.
+The file contains no matching treatment confirmation as of noon on 1 April.”
+
+**Update on 3 April**
+
+“The return copy for M1 now reports treatment at
+17:00 on 31 March. The file does not establish the fate of any residue.”
+
+Keep the original finding with E1. In the later finding, link T1 to M1
+and retain both the treatment time and the time T1 became visible.
+A count of manifests issued in March, a count of treatments dated in March
+and a count of return copies first seen in March answer different questions.
+For A alone, the final file gives **1, 1 and 0** respectively.
+
+[Draft framework][spec] · [Decision and outcome worksheet][worksheet] ·
+[Earlier exercise on corrected weights](./2026-12-27-vap-waste-tracking.md)
+
+## Enquiry results
+
+VSO sent individual technical questions through official forms to **19 additional
+municipal offices in Japan**. Each question asked for a public
+guide or example that could help a reviewer interpret a record. The case
+above is VSO's own illustration.
+
+| Primary question | Offices |
+| --- | ---: |
+| Which reporting period, location or counting unit applies? | 7 |
+| What confirms a handover or completion of treatment? | 5 |
+| Which activities and facilities does a permit cover? | 5 |
+| How do the contract and the manifest compare? | 2 |
+| **Total** | **19** |
+
+As of **21:49:46 JST on 27 December 2026**, all 19 forms showed completion.
+Thirteen offices also sent confirmation emails. Six had screen confirmation
+only. Seven of the emails reproduced the enquiry text, which matched the
+submitted text after whitespace normalisation. Three enquiries had reference
+numbers. These are overlapping checks on the same 19 submissions.
+
+No staff response, technical assessment or formal acceptance of VAP had been
+confirmed. The count excludes the [earlier 41 email enquiries](./2026-12-27-vap-waste-tracking.md#enquiry-results)
+and all unsent enquiries. It measures how many offices VSO contacted.
+
+## 日本語
+
+### 管理票の返送を確認できなければ、未処理といえるか
+
+4月1日、AIは「3月31日までに搬出分Aは処理されなかった」と要約しました。
+根拠として示されたのは、管理票の処理結果を記録する欄が空白の一覧です。
+**返送の記録が見当たらない時点で、実際の処理状況はどこまで分かるでしょうか。**
+
+以下は3月31日を集計の区切りとする架空の例です。法令上の報告期限を示すものではありません。
+
+| 確認者が参照できた時点 | 資料 | 記録の内容 |
+| --- | --- | --- |
+| 3月30日 | 委託契約 C | Aの処理予定先は北施設。 |
+| 3月31日 09:10 | 管理票 M1 | 排出事業者が09:00にAの管理票を交付。 |
+| 3月31日 11:05 | 受入記録 R1 | 北施設が11:00にAを受入れ。管理票番号はM1。 |
+| 4月1日 09:00 | 一覧 E1 | M1の処理結果の返送欄は空白。 |
+| 4月1日 10:15 | 返送分 T2 | 北施設が3月31日16:00に処理。管理票はM2で、対象はB。 |
+| 4月3日 08:30 | 返送分 T1 | 北施設が3月31日17:00にAを処理。管理票はM1。 |
+
+**4月1日正午の要約**　北施設は3月31日にAを受け入れました。4月1日正午時点の
+資料には、Aの処理終了を確認できる記録がありません。同じ施設から届いたT2はBの記録です。
+Aが処理されたかどうかは未確認です。
+
+**4月3日午前9時の追記**　M1に対応するT1に、3月31日17時にAを処理したとの記載が
+あります。処理後の残さの最終処分については引き続き未確認です。
+
+最初の判断と根拠の一覧E1を残し、追記ではT1とM1をひも付けます。
+処理された時刻と記録を参照できた時刻を分けると、集計の違いも説明できます。
+Aだけを対象に最終時点の資料で集計すると、3月中に交付した管理票は**1件**、
+処理日が3月のものは**1件**、3月中に確認者が初めて参照できた返送分は**0件**です。
+
+### 照会の状況
+
+国内の新たな**19市の担当窓口**に、各自治体の公式フォームから個別に技術照会を送りました。
+公表資料の名称や記入例を尋ねたもので、上の例はVSOが独自に作成しました。
+
+| 照会の主な内容 | 窓口数 |
+| --- | ---: |
+| 報告対象の年度、事業場、集計単位 | 7 |
+| 引渡し、運搬や処分の終了を確認する記録 | 5 |
+| 許可の対象となる事業と施設の範囲 | 5 |
+| 委託契約と管理票の記載の照合 | 2 |
+| **計** | **19** |
+
+2026年12月27日21時49分46秒（日本時間）までに、19件すべてで送信完了画面を確認しました。
+このうち13件は確認メールも受信し、6件は画面でのみ確認できました。
+確認メールのうち7件は、改行や空白を除いて照会本文と一致しました。
+受付番号を確認できたのは3件です。これらの確認件数には重なりがあります。
+
+担当者からの回答、技術評価、VAPの正式受理はいずれも未確認です。
+[前回のメール41件](./2026-12-27-vap-waste-tracking.md#日本語)と未送信分は集計から除外しました。
+
+[照会時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/4273205cba52538be3b144c5a6c20af61398e88d/spec/v1.2/VAP_Framework_Specification.md
+[worksheet]: https://github.com/veritaschain/vap-spec/blob/4273205cba52538be3b144c5a6c20af61398e88d/experiments/decision-and-outcome-worksheet.md
