@@ -1,5 +1,6 @@
 # Can the editor reuse this summary? / 保存済みの要約を再利用できるか
 
+[Review only R1 and R9 / R1・R9の2例だけを確認する](r1-r9.md) ·
 [Inputs / 入力JSON](revisions.json) · [Other exercises / 他の課題](README.md)
 
 The sentence is **“The limit is 10 units.”** A committee has corrected the underlying resolution.
