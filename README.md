@@ -357,6 +357,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
+  Two nights, two units and one renewal receipt. Check each night against the
+  register, then decide what the evidence says about the traveller’s deposit.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-travel-registers.md#enquiry-results)
+  cover 112 additional offices in 29 countries and territories.
+
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
   Compare the two versions before counting how many fixes were verified.
