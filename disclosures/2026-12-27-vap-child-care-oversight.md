@@ -1,0 +1,111 @@
+# Which finding did the inspector verify?
+
+**27 December 2026 · VeritasChain Standards Organization (VSO)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+> “The inspector confirmed both corrections on 12 May.”
+
+An AI summary makes this claim about a fictional child care centre. The operator has submitted a plan for two items, and the public register still lists the centre. What can an editor publish at 10:00? What changes when the inspector corrects a reference at 11:00?
+
+### Review the two versions
+
+All times use the same clock. The records, identifiers and dates are synthetic. They describe no actual centre, child, inspection or local reporting requirement.
+
+| Record | Available to the editor | What the record says |
+| --- | --- | --- |
+| I1 | 2 May | The inspector flags two items. F1 concerns a gate latch. F2 concerns a maintenance log. |
+| P1 | 6 May | The operator proposes a fix for each item by 12 May. |
+| A1 | 7 May | The licensing office acknowledges receipt of P1. |
+| V1 | 12 May, 09:00 | The inspector records “Correction verified on 12 May” and cites F1. |
+| D1 | 12 May, 09:30 | The centre is listed in the directory. The entry has no field for either finding. |
+| V2 | 12 May, 11:00 | The inspector corrects the reference in V1 from F1 to F2. V2 replaces V1. The verification date stays the same. |
+
+First use the records visible at 10:00. Then repeat the check at 11:05, after observing V2. For each finding, write down the record, its version and the words supporting the claim. Keep each observation with its time.
+
+### What the editor can say
+
+| Time | F1 · Gate latch | F2 · Maintenance log | Suggested wording |
+| --- | --- | --- | --- |
+| 10:00 | Supported by V1 | Unverified | “The 09:00 entry records verification of the gate latch.” |
+| 11:05 | Unverified in the corrected record | Supported by V2 | “The corrected entry identifies the maintenance log as the item verified on 12 May.” |
+
+The original sentence overstates the evidence at both times. Counting each version as a separate visit would manufacture a second confirmation. Keep V1 to explain the earlier wording. Cite V2 for the corrected statement. The records leave the actual condition of the latch unresolved.
+
+The plan, its receipt and the directory entry still support the same narrow claims. Recheck sentences that relied on the changed reference, including any claim that **both** items were verified. If an editor has only the 10:00 snapshot at 11:05, that snapshot cannot establish which version is current.
+
+### Applying the exercise
+
+The proposed VAP review records a source version, the cited field, the date of the event and the time the reviewer saw the source for each claim. An editor can use the [decision and outcome worksheet][worksheet] to keep the first answer and any revision separate. The [R1 and R9 exercise][r19] isolates a related question about the time of observation. This illustration adds no requirements to the [VAP draft][spec].
+
+## Enquiry results
+
+On 27 December 2026 VSO emailed **92 additional offices in 19 countries and territories** about checking AI summaries of child care records. Each message asked for a public source that could resolve a fictional example. The examples varied by remit, including licensing dates, inspections and quality ratings. The worked example above is VSO’s own.
+
+The count covers 33 offices in the United States, 22 in Japan, 9 in Canada, 8 in Australia, 6 in the United Kingdom and one in each of 14 other countries and territories. It counts distinct offices, including separate functions within a jurisdiction. It does not measure the number of countries newly contacted.
+
+**Mailbox check at 20:29:45 JST on 27 December 2026**
+
+| Most informative response per office | Offices |
+| --- | ---: |
+| Automated case number | 1 |
+| Other automated acknowledgement | 7 |
+| Out-of-office or holiday notice | 11 |
+| Other automated information | 2 |
+| No response or failure notice observed | 71 |
+| **Total** | **92** |
+
+All 21 replies were automated. A closure notice that also confirmed receipt was counted once. No delivery failure was observed. Delivery to the other 71 offices remains unconfirmed. We observed no staff response, technical assessment, formal acceptance or endorsement.
+
+## 日本語
+
+### 検査担当者が改善を確認したのはどちらか
+
+> 「5月12日、検査担当者は2項目とも改善を確認した」
+
+架空の保育施設について、AIがこう要約しました。事業者は2項目の改善計画を提出し、施設は公開一覧にも載っています。午前10時に公開できるのはどのような文でしょうか。午前11時に検査担当者が項目番号を訂正したら、どこを書き換える必要があるでしょうか。
+
+以下は同じ時間軸上の架空の記録です。実在の施設や子ども、実際の検査や特定の自治体の制度を扱っていません。
+
+| 記録 | 編集者が参照できるようになった日時 | 記録の内容 |
+| --- | --- | --- |
+| I1 | 5月2日 | 検査担当者が門扉の留め具（F1）と保守点検簿（F2）の2点を指摘した。 |
+| P1 | 5月6日 | 事業者が2項目を5月12日までに改善する計画を提出した。 |
+| A1 | 5月7日 | 監督窓口がP1を受け取ったと通知した。 |
+| V1 | 5月12日 9時 | 検査担当者が「5月12日に改善を確認」と記し、F1を参照した。 |
+| D1 | 5月12日 9時30分 | 公開一覧に施設名がある。個別の指摘事項を示す欄はない。 |
+| V2 | 5月12日 11時 | 検査担当者が参照先をF1からF2へ訂正し、V1を差し替えた。確認日は変わっていない。 |
+
+まず10時に参照できた記録だけで判断し、次に11時5分にV2を確認した時点で判断し直します。それぞれの項目について、根拠となる版と記載箇所、資料を見た時刻を残します。
+
+| 判断時点 | F1・門扉の留め具 | F2・保守点検簿 | 公開できる文の例 |
+| --- | --- | --- | --- |
+| 10時 | V1に記載あり | 未確認 | 「9時の記録には、門扉の留め具の改善を確認したとある」 |
+| 11時5分 | 訂正版では未確認 | V2に記載あり | 「訂正版によると、5月12日に改善を確認したのは保守点検簿だった」 |
+
+どちらの時点でも「2項目とも確認した」とは書けません。V1とV2を別々の検査として数えると、確認が1件増えてしまいます。V1は最初の記述を説明するために保存し、訂正後の記述にはV2を引用します。留め具が実際にどうなったかは、この資料からは判断できません。
+
+改善計画の提出、窓口の受領、一覧への掲載については根拠が変わっていません。再確認するのは、参照先の訂正が影響する文と、それを前提とした「2項目とも」といった記述です。11時5分に手元に10時の控えしかなければ、どの版が最新かも確定できません。
+
+今回提案した方法では、要約の一文ごとに資料の版、該当箇所、出来事の日付、資料を確認した時刻を記録します。[判定後の経過を記録するシート][worksheet]に、最初の判断と訂正内容を分けて残せます。[R1とR9の演習][r19]では、原文を確認した時刻が判断に与える影響を取り上げています。この例による[VAP仕様案][spec]の要件変更はありません。
+
+### 技術照会の集計
+
+2026年12月27日、VSOは**19の国・地域の新規92窓口**にメールを1通ずつ送りました。各窓口の担当に合わせ、保育施設の許可期間、検査結果、評価の範囲などに関する架空の例を示し、AIの要約を検証するための公開資料を尋ねました。上の検証例はVSOが作成しました。
+
+内訳は米国33、日本22、カナダ9、豪州8、英国6、ほか14の国・地域に各1窓口です。同一地域の異なる担当部門も含む窓口単位の集計です。今回初めて連絡した国の数は示していません。
+
+**2026年12月27日 20:29:45（日本時間）の確認結果**
+
+| 窓口ごとの主な状況 | 窓口数 |
+| --- | ---: |
+| 受付番号の自動発行 | 1 |
+| その他の自動受信確認 | 7 |
+| 不在・休業案内 | 11 |
+| その他の自動案内 | 2 |
+| 返信・不達通知ともに未確認 | 71 |
+| **合計** | **92** |
+
+返信があった21窓口はすべて自動通知でした。受信確認を兼ねた休業案内などは1窓口にまとめました。不達通知は届いていませんが、残る71窓口への到達は確認できていません。担当者の回答、技術評価、正式な受理、推奨はいずれも確認されていません。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/spec/v1.2/VAP_Framework_Specification.md
+[worksheet]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/experiments/decision-and-outcome-worksheet.md
+[r19]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/experiments/publication-review/for-review/r1-r9.md
