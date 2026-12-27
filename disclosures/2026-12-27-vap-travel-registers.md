@@ -1,0 +1,135 @@
+# Does this registration cover the stay?
+
+**27 December 2026 · VeritasChain Standards Organization (VSO)** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+> “Unit B is registered for your stay, and your deposit is protected.”
+
+An AI booking assistant writes this on 10 June. The host and building match a public register. The traveller wants **Unit B for the nights of 29 and 30 June**. What should the assistant say before the traveller pays?
+
+## Check the unit and each night
+
+The example uses fictional records. The dates are inclusive. A row supports only its named operator, unit and nights. A missing row leaves a claim unverified. These rules apply only to this exercise.
+
+| Evidence available | Operator | Unit | Nights shown | What it represents |
+| --- | --- | --- | --- | --- |
+| Listing L, viewed 10 June | H7 | B | 29 and 30 June | The offer shown to the traveller |
+| Register R1, viewed 10 June | H7 | A | 1–30 June | Entry for the adjacent unit in the same building |
+| Register R2, viewed 10 June | H7 | B | 1–29 June | Entry for the requested unit |
+| Receipt P, viewed 10 June | H7 | B | Extension requested through 30 June | Acknowledgement of an application |
+| Register R3, first seen 18 June | H7 | B | 30 June–31 July | Additional entry for a new period |
+
+For each date of review, write the supporting record ID beside each night. Then identify the record that covers the deposit. Read the answers only after recording your first decision.
+
+| Claim | 10 June | 18 June |
+| --- | --- | --- |
+| Unit B, night of 29 June | R2 supports it | R2 still supports it |
+| Unit B, night of 30 June | Unverified. R1 is for A and P records a request. | R3 supports it |
+| Protection of this deposit | Unverified | Unverified |
+
+**Before payment on 10 June**, the assistant could say “I found a register entry for Unit B on 29 June. I could not verify 30 June or whether the deposit is protected.”
+
+**After the 18 June check**, it could say “The register now covers both nights for Unit B. I still could not verify deposit protection for this booking.”
+
+R3 changes one answer. Keep the first review with the records the assistant could see then. A later entry cannot explain why the assistant made the earlier claim. A reviewer would need separate evidence linking this booking and payment to any protection terms.
+
+## Record the check
+
+Keep the listing ID, the operator and unit identifiers, the relevant dates, the source version and the time it was observed. Record any later correction separately. The [decision and outcome worksheet][sheet] provides space for both decisions. The [R1 and R9 exercise][revision] tests how observation time affects reuse of a summary.
+
+This example illustrates a proposed use of the [Verifiable AI Provenance Framework (VAP) draft][spec]. It does not add a requirement to the specification or describe any jurisdiction’s law.
+
+## Enquiry results
+
+On 27 December 2026, VSO sent individual technical enquiries to **112 additional offices in 29 countries and territories**. Each enquiry asked which public record supports a particular statement by a booking assistant. VSO developed the fictional example above. It contains no regulator feedback.
+
+| Area of responsibility | Offices |
+| --- | ---: |
+| Accommodation registration and permits | 73 |
+| Travel trade registration and traveller protection | 36 |
+| Tourist guide registration | 3 |
+| **Total** | **112** |
+
+The count includes 30 offices in the United States, 27 in Japan, 16 in Canada, 11 in the United Kingdom, two each in Australia, Ireland and South Africa, and one in each of 22 other countries and territories. Separate licensing functions in the same jurisdiction count separately. Some jurisdictions appeared in earlier rounds.
+
+**Mailbox check at 20:54:11 JST on 27 December 2026.** We matched 36 messages to 35 offices. One office sent both a case number and a portal notice. We counted it once under case numbers.
+
+| Status per office | Offices |
+| --- | ---: |
+| Case number issued | 2 |
+| Other automated acknowledgements | 12 |
+| Holiday or absence notices | 8 |
+| Other automatic notices, including one empty reply | 12 |
+| Response time supplied, method of reply unclear | 1 |
+| No response or delivery failure observed | 77 |
+| **Total** | **112** |
+
+One acknowledgement reported forwarding the enquiry to an officer. We saw no delivery failures, substantive technical responses, formal acceptance or endorsement. Delivery remains unconfirmed for the 77 offices with no response.
+
+## 日本語
+
+### この登録で、予約する部屋と宿泊日を確認できるか
+
+> 「B室はご宿泊の両日とも登録済みで、予約金も保護されます」
+
+6月10日、AIの予約アシスタントがこのように案内しました。運営者名と建物は公開登録簿の記載に一致します。旅行者が予約したいのは**B室に6月29日と30日の2泊**です。支払いの前に、どこまで案内できるでしょうか。
+
+以下は架空の記録です。この演習では、各行で確認できるのは記載された運営者・部屋・宿泊日に限り、期間の最終日も含めます。該当する記録が見当たらない場合は未確認とします。
+
+| 資料と確認日 | 運営者 | 部屋 | 対象の宿泊日 | 記録の意味 |
+| --- | --- | --- | --- | --- |
+| 予約画面 L・6月10日 | H7 | B | 6月29日と30日 | 旅行者に提示された条件 |
+| 登録簿 R1・6月10日 | H7 | A | 6月1日〜30日 | 同じ建物の隣室の登録 |
+| 登録簿 R2・6月10日 | H7 | B | 6月1日〜29日 | 希望する部屋の登録 |
+| 受付控え P・6月10日 | H7 | B | 6月30日までの延長を申請 | 申請を受け付けた記録 |
+| 登録簿 R3・6月18日に初めて確認 | H7 | B | 6月30日〜7月31日 | 新しい期間の登録 |
+
+6月10日と18日のそれぞれについて、1泊ずつ根拠になる記録の番号を書き出します。次に、予約金の保護を示す資料を探します。最初の判断を記録してから、下の表と照合してください。
+
+| 確認する内容 | 6月10日の判断 | 6月18日の判断 |
+| --- | --- | --- |
+| B室の6月29日分 | R2で確認 | 引き続きR2で確認 |
+| B室の6月30日分 | 未確認。R1はA室、Pは申請の控え | R3で確認 |
+| 今回支払う予約金の保護 | 未確認 | 未確認 |
+
+**6月10日の支払い前**なら、「B室の6月29日分は登録を確認できました。30日分の登録と、予約金が保護されるかどうかは確認できませんでした」と案内できます。
+
+**6月18日の再確認後**なら、「B室は両日とも登録を確認できました。今回の予約金が保護されるかどうかは引き続き未確認です」と更新できます。
+
+R3によって変わるのは1泊分の判断です。6月10日には何を見ていたかを当時の記録とともに残します。後から確認した登録を、当初の回答の根拠にはできません。予約金の保護を確認するには、この予約と支払いにどの保護条件が適用されるかを示す別の資料が必要です。
+
+### 確認の記録方法
+
+掲載番号、運営者と部屋の識別子、対象日、参照した資料の版、確認時刻を保存し、その後の訂正を追記します。[判定と経過の記録シート][sheet]を使うと、初回と再確認後の判断を分けて記録できます。[R1とR9の演習][revision]では、原文を確認した時刻と要約を再利用できる条件を検討できます。
+
+これは[VAP仕様案][spec]の活用例です。この例による仕様の要件変更はありません。判断基準は演習用です。
+
+### 技術照会の集計
+
+2026年12月27日、VSOは**29の国・地域の新規112窓口**に個別にメールを送りました。予約を支援するAIの記述について、どの公開資料が根拠になるかを尋ねました。上の演習はVSOが作成した架空例です。各当局からの回答は含めていません。
+
+| 担当分野 | 窓口数 |
+| --- | ---: |
+| 宿泊施設の登録・許認可 | 73 |
+| 旅行業の登録・旅行者保護 | 36 |
+| 観光ガイドの登録 | 3 |
+| **合計** | **112** |
+
+内訳は米国30、日本27、カナダ16、英国11、オーストラリア・アイルランド・南アフリカが各2、残る22の国・地域が各1窓口です。同じ地域でも担当業務が異なる窓口は個別に集計しました。過去に別の窓口へ照会した国・地域も含みます。
+
+**2026年12月27日 20:54:11（日本時間）時点**で、35窓口から36通の連絡を確認しました。受付番号とポータルの案内が別々に届いた1窓口は、受付番号の発行にまとめました。
+
+| 窓口ごとの状況 | 窓口数 |
+| --- | ---: |
+| 受付番号の発行 | 2 |
+| その他の自動受信確認 | 12 |
+| 休業・不在案内 | 8 |
+| その他の自動通知（本文が空の1通を含む） | 12 |
+| 回答時期の案内（自動送信かは不明） | 1 |
+| 返信・不達通知ともに未確認 | 77 |
+| **合計** | **112** |
+
+自動受信確認のうち1通には、担当者へ転送済みとの記載がありました。不達通知は届いていません。返信のない77窓口への到達、技術的な回答、正式受理、推奨はいずれも確認できていません。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
+[sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
+[revision]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/publication-review/for-review/r1-r9.md
