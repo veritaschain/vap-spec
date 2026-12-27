@@ -111,14 +111,32 @@ The staff reply covered the submission process only. Both registered
 questions await a technical response. VSO has no evidence of formal
 acceptance or endorsement.
 
-| Latest outcome at 02:00 JST | Bodies |
-| --- | ---: |
-| Registered through a form, including one after staff guidance | 2 |
-| Automated email receipt or routing notice only | 15 |
-| Holiday closure notice | 5 |
-| General response information only | 2 |
-| No notice or reply, delivery unconfirmed | 50 |
-| **Total** | **74** |
+### Internal forwarding
+
+**27 December 2026, 13:00 JST** · One of the 50 bodies with no earlier notice
+confirmed receipt and forwarded the question internally. VSO thanked the sender
+and is waiting for technical feedback. The reply confirms routing only.
+
+The question concerns a corrected monitoring location. To check the published
+summary, a reviewer could follow the observation identifier to the corrected
+source and compare its location with the one in a saved copy of the summary.
+The office offered no view on this proposed check.
+
+| Latest outcome per body on 27 December | 02:00 JST | 13:00 JST |
+| --- | ---: | ---: |
+| Registered through a form, including one after staff guidance | 2 | 2 |
+| Staff confirmed internal forwarding | 0 | 1 |
+| Automated email receipt or routing notice only | 15 | 15 |
+| Holiday closure notice | 5 | 5 |
+| General response information only | 2 | 2 |
+| No notice or reply, delivery unconfirmed | 50 | 49 |
+| **Total** | **74** | **74** |
+
+The two staff replies concern different enquiries. One body also sent automatic
+notices, so the **28 automatic messages from 24 bodies** and the two staff
+replies represent **25 distinct bodies**. VSO sent 74 initial emails and two
+thank-you emails. The two form submissions repeated existing questions.
+Neither staff reply assessed VAP.
 
 ## 日本語
 
@@ -224,14 +242,30 @@ VSOが送信したメールは当初の照会74通とお礼1通です。お礼�
 担当者の返信は提出方法の案内に限られます。フォームに登録した2件はいずれも技術回答待ちで、
 正式受理や推奨は確認していません。
 
-| 2時時点の状況 | 機関数 |
-| --- | ---: |
-| フォームで照会登録を確認（うち1機関は担当者の案内後に登録） | 2 |
-| メール受信・振り分けの自動通知のみ | 15 |
-| 休業案内 | 5 |
-| 回答時期などの一般案内のみ | 2 |
-| 通知・返信なし、到達未確認 | 50 |
-| **合計** | **74** |
+### 転送で何が確認できたか
+
+**2026年12月27日 13時（日本時間）時点**　それまで通知のなかった50機関のうち、1機関の担当者から
+照会を受け取り、担当部署に転送したとの連絡がありました。VSOは送信者にお礼を伝え、技術回答を待っています。
+今回の連絡で確認できたのは受領と転送までです。
+
+照会の論点は、観測地点の訂正が公表済みの要約に反映されたかどうかです。
+VSOは、観測記録の識別子から訂正後の原資料をたどり、そこに示された地点と保存済みの公表文の地点を
+照合する方法を提案しました。この方法について先方からの見解はまだ届いていません。
+
+| 12月27日の各機関の状況 | 2時の機関数 | 13時の機関数 |
+| --- | ---: | ---: |
+| フォームで照会登録を確認（うち1機関は担当者の案内後に登録） | 2 | 2 |
+| 担当者から内部転送の連絡 | 0 | 1 |
+| メール受信・振り分けの自動通知のみ | 15 | 15 |
+| 休業案内 | 5 | 5 |
+| 回答時期などの一般案内のみ | 2 | 2 |
+| 通知・返信なし、到達未確認 | 50 | 49 |
+| **合計** | **74** | **74** |
+
+担当者からの返信2通は別々の機関から届きました。このうち1機関は自動通知も送っているため、
+**24機関からの自動通知28通**と担当者の返信2通を合わせると、連絡があったのは**計25機関**です。
+VSOは当初の照会メール74通とお礼のメール2通を送りました。フォームで提出した2件はいずれも既存の照会です。
+担当者の返信2通にVAPの技術評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

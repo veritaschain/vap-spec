@@ -432,9 +432,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#日本語)).
   [The 26 December enquiries](./disclosures/2026-12-26-vap-environmental-monitoring.md#enquiry-results)
   cover 74 environmental regulators and public monitoring authorities in 39 countries and territories.
-  [The 27 December update](./disclosures/2026-12-26-vap-environmental-monitoring.md#delivery-update) records a second form registration
-  after a staff member explained where to submit the question. The technical question remains open
-  ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#配信状況の追記)).
+  [Staff at one body directed VSO to a form](./disclosures/2026-12-26-vap-environmental-monitoring.md#delivery-update)
+  and [another forwarded an enquiry](./disclosures/2026-12-26-vap-environmental-monitoring.md#internal-forwarding).
+  Both technical questions remain open
+  ([フォームへの案内](./disclosures/2026-12-26-vap-environmental-monitoring.md#配信状況の追記) ·
+  [担当部署への転送](./disclosures/2026-12-26-vap-environmental-monitoring.md#転送で何が確認できたか)).
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
   Compare the two records with the text that appeared on the profile
