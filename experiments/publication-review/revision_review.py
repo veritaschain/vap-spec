@@ -115,7 +115,10 @@ def assess(case: Trial) -> Finding:
     return Finding(run, drift, source, origin, copy, timing, replay)
 
 
-def evidence() -> dict:
+def evidence(cases: dict[str, Trial] | None = None) -> dict:
+    if cases is None:
+        cases = trials()
+
     def records(items):
         return {key: {**asdict(item), "sha256_utf8": digest(item.text)} for key, item in items.items()}
 
@@ -128,17 +131,23 @@ def evidence() -> dict:
         "generated_copy": GENERATED,
         "generated_at": GENERATED_AT,
         "release_at": RELEASE_AT,
-        "trials": {key: asdict(case) for key, case in trials().items()},
+        "trials": {key: asdict(case) for key, case in cases.items()},
     }
 
 
 def main() -> None:
+    cases = trials()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--evidence", action="store_true", help="print only the inputs")
-    if parser.parse_args().evidence:
-        print(json.dumps(evidence(), indent=2))
+    parser.add_argument("--case", action="append", choices=tuple(cases),
+                        help="select a case for either output mode (repeat for more cases)")
+    args = parser.parse_args()
+    if args.case:
+        cases = {key: cases[key] for key in args.case}
+    if args.evidence:
+        print(json.dumps(evidence(cases), indent=2))
         return
-    for key, case in trials().items():
+    for key, case in cases.items():
         print(key, json.dumps(asdict(assess(case))))
 
 

@@ -23,8 +23,8 @@ def table(path, header):
     return rows
 
 
-def export(script):
-    return subprocess.check_output([sys.executable, str(HERE / script), "--evidence"], text=True)
+def export(script, *args):
+    return subprocess.check_output([sys.executable, str(HERE / script), "--evidence", *args], text=True)
 
 
 class ReuseTests(unittest.TestCase):
@@ -46,6 +46,52 @@ class ReuseTests(unittest.TestCase):
     def test_worked_table(self):
         rows = [[key, *astuple(rev.assess(case))] for key, case in rev.trials().items()]
         self.assertEqual(table("revisions.md", "ID"), rows)
+
+    def test_two_case_sheet_matches_input_records(self):
+        packet = json.loads((HERE / "for-review/revisions.json").read_text(encoding="utf-8"))
+        a, k = packet["sources"]["A"], packet["copies"]["K"]
+        path = "for-review/r1-r9.md"
+        self.assertEqual(table(path, "Record / 記録"), [
+            ["A", f'{a["document"]}, {a["revision"]}', a["text"]],
+            ["K", k["cache_id"], k["text"]],
+        ])
+        self.assertIn("| Field / 項目 | R1 | R9 |", (HERE / path).read_text(encoding="utf-8").splitlines())
+        fields = table(path, "Field / 項目")
+        rows = [[label.split("`")[1], left, right] for label, left, right in fields]
+        r1, r9 = (packet["trials"][case] for case in ("R1", "R9"))
+        self.assertEqual(rows, [[key, str(value), str(r9[key])] for key, value in r1.items()])
+        self.assertEqual(r9, {**r1, "observed_at": 9})
+
+    def test_selected_evidence_only_contains_inputs(self):
+        selected = json.loads(export("revision_review.py", "--case", "R1", "--case", "R9"))
+        packet = json.loads((HERE / "for-review/revisions.json").read_text(encoding="utf-8"))
+        packet["trials"] = {key: packet["trials"][key] for key in ("R1", "R9")}
+        self.assertEqual(selected, packet)
+
+    def test_selected_replay_matches_full_output_and_comparison(self):
+        cmd = [sys.executable, str(HERE / "revision_review.py")]
+        full = subprocess.check_output(cmd, text=True).splitlines()
+        self.assertEqual([line.split()[0] for line in full], list(rev.trials()))
+        selected = subprocess.check_output(cmd + ["--case", "R1", "--case", "R9"], text=True).splitlines()
+        self.assertEqual(selected, [line for line in full if line.split()[0] in {"R1", "R9"}])
+        rows = []
+        for line in selected:
+            key, result = line.split(" ", 1)
+            finding = json.loads(result)
+            rows.append([key, str(rev.trials()[key].observed_at), finding["review_vs_current"], finding["replay"]])
+        self.assertEqual(table("revisions.md", "Case"), rows)
+
+    def test_selection_preserves_first_request_order_without_duplicates(self):
+        raw = export("revision_review.py", "--case", "R12", "--case", "R2", "--case", "R12")
+        self.assertEqual(list(json.loads(raw)["trials"]), ["R12", "R2"])
+
+    def test_invalid_case_rejects_the_entire_request(self):
+        for mode in ([], ["--evidence"]):
+            cmd = [sys.executable, str(HERE / "revision_review.py"), *mode, "--case", "R1", "--case", "R99"]
+            result = subprocess.run(cmd, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 2)
+            self.assertIn("R99", result.stderr)
+            self.assertEqual(result.stdout, "")
 
     def test_correction_and_fresh_review_share_the_same_run(self):
         base, old, fresh = (rev.assess(rev.trials()[key]) for key in ("R1", "R2", "R3"))
