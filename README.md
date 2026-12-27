@@ -373,6 +373,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-nursing-registration.md#enquiry-results)
   cover 82 additional offices in 25 countries and territories.
+  The [28 December update](./disclosures/2026-12-27-vap-nursing-registration.md#delivery-update) records one delay
+  among the 60 offices where delivery remained unconfirmed
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#配信状況の追記)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.
