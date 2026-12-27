@@ -357,6 +357,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Did the registered lender send this message?](./disclosures/2026-12-27-vap-lender-registers.md)
+  Compare two registers with the same number, then check what a later
+  contact update can tell you about the original sender.
+  ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-lender-registers.md#enquiry-results)
+  cover 21 additional offices in Japan, New Zealand and the Isle of Man.
+
 - [Does a missing return copy mean the waste went untreated?](./disclosures/2026-12-27-vap-manifest-return.md)
   Check a late record against the right shipment, then count the manifests
   issued, treatments recorded and return copies available in March.
