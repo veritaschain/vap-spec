@@ -1,6 +1,6 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 25 December 2026, 04:16 JST (19:16 UTC on 24 December)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies)
+**Updated 27 December 2026, 09:57 JST (00:57 UTC)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies) · [27 December update](#one-enquiry-two-staff-replies)
 
 An AI assistant drafts a charity’s annual report. It says
 **“We delivered four kits to the school for $500.”** The treasurer checks the total
@@ -40,6 +40,8 @@ to a licensing support service. VSO did not submit the example as a licensing ca
 
 ## Seven groups of enquiries
 
+**Enquiries opened on 24 December, updated through 09:57 JST on 27 December 2026**
+
 | Group | Sent | Failed | Auto receipt | Closure | Other auto | Referral | No notice | With a staff reply |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 · National institutions | 12 | 1 | 0 | 0 | 0 | 0 | 11 | 0 |
@@ -48,12 +50,12 @@ to a licensing support service. VSO did not submit the example as a licensing ca
 | 4 · Securities and education | 40 | 2 | 5 | 2 | 0 | 2 | 29 | 0 |
 | 5 · Real estate, valuation and housing | 40 | 0 | 15 | 2 | 0 | 0 | 23 | 0 |
 | 6 · Architecture, engineering and surveying | 51 | 1 | 5 | 12 | 4 | 0 | 26 | 3 |
-| 7 · Accountancy, charities and social enterprises | 45 | 1 | 8 | 3 | 3 | 1 | 27 | 2 |
-| **Total** | **242** | **5** | **51** | **19** | **7** | **3** | **151** | **6** |
+| 7 · Accountancy, charities and social enterprises | 45 | 1 | 8 | 3 | 3 | 1 | 26 | 3 |
+| **Total** | **242** | **5** | **51** | **19** | **7** | **3** | **150** | **7** |
 
 Each enquiry email counts once, even if staff reply twice. A receipt includes an automated message saying a team
 will handle the enquiry. A second holiday notice or account activation message
-for the same ticket does not add another receipt. Delivery remains unconfirmed for **151 emails**
+for the same ticket does not add another receipt. Delivery remains unconfirmed for **150 emails**
 that drew no notice or reply.
 
 After the [sixth report][six], a registrar asked for a formal letter.
@@ -95,7 +97,7 @@ the earlier reports for those groups. Contact details and correspondence remain 
   on establishing when an approval check ran and could not review an
   external exercise. VSO thanked the contact and acknowledged those limits.
 
-The table counts **six enquiries** with a staff reply by email. One drew two
+At that point, **six enquiries** had drawn staff replies by email. One drew two
 replies. The **seven staff emails** and **one web reply** make **eight staff replies**.
 VSO sent **242 enquiry emails** and **six follow-ups**, or **248 outbound emails**.
 The three web submissions remain separate. The replies provide no test result
@@ -110,6 +112,29 @@ training example about a revised engineering instruction. This brings the
 plus seven follow-ups). The three web submissions and eight staff replies remain
 separate. The sent copy confirms dispatch. Receipt of the letter is still
 unconfirmed.
+
+## One enquiry, two staff replies
+
+**27 December 2026, 09:57 JST**
+
+An AI summary says all invoices were posted because a system accepted the
+batch. A later report shows that the system rejected one invoice. In group 7,
+VSO asked whether this example would help train reviewers.
+
+Staff asked whether the enquiry concerned a real application. VSO explained
+that the invoices were fictional and that no application was involved.
+The office said it does not assess such exercises. VSO closed the enquiry
+without a technical assessment. In the [teaching credential enquiries](2026-12-27-vap-teaching-credentials.md#enquiry-results),
+VSO identified each example as fictional at the outset.
+
+VSO moved **one enquiry** from “No notice” to “With a staff reply”.
+In group 7, three enquiries have now drawn four staff emails. Across all seven groups, **seven enquiries** have drawn
+**nine staff emails**. One separate web reply brings the total to
+**ten staff replies**.
+
+VSO’s clarification was the eighth follow-up. VSO sent **250 emails**
+in all, comprising 242 enquiry emails and eight follow-ups. The three
+web submissions are counted separately.
 
 ## Did the system check approval before posting?
 
@@ -142,7 +167,7 @@ No external test of the example was reported.
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月25日 4時16分（日本時間）更新**　[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)
+**2026年12月27日 9時57分（日本時間）更新**　[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)　[12月27日の追記](#一つの照会に担当者から返信が2通届いた場合)
 
 公益団体の年次報告書に、AIが**「500ドルで教材4セットを学校に届けました」**と書きました。
 会計担当者が帳簿と突き合わせると、金額は一致しています。このまま公表できるでしょうか。
@@ -174,6 +199,8 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
 
 ### 全7回の送信状況
 
+**12月24日に始めた照会を12月27日9時57分（日本時間）まで集計**
+
 | 回・分野 | 送信 | 不達 | 自動受付 | 休業 | その他の自動通知 | 別窓口案内 | 通知なし | 担当者から返信があった照会 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 第1回　国内機関 | 12 | 1 | 0 | 0 | 0 | 0 | 11 | 0 |
@@ -182,12 +209,12 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
 | 第4回　証券・教育 | 40 | 2 | 5 | 2 | 0 | 2 | 29 | 0 |
 | 第5回　不動産取引・鑑定・住宅 | 40 | 0 | 15 | 2 | 0 | 0 | 23 | 0 |
 | 第6回　建築・技術・測量 | 51 | 1 | 5 | 12 | 4 | 0 | 26 | 3 |
-| 第7回　会計・公益団体等 | 45 | 1 | 8 | 3 | 3 | 1 | 27 | 2 |
-| **合計** | **242** | **5** | **51** | **19** | **7** | **3** | **151** | **6** |
+| 第7回　会計・公益団体等 | 45 | 1 | 8 | 3 | 3 | 1 | 26 | 3 |
+| **合計** | **242** | **5** | **51** | **19** | **7** | **3** | **150** | **7** |
 
 担当者から複数の返信があっても、照会メール1通につき結果を一つだけ計上しました。担当部署が対応すると伝える自動通知は「自動受付」に含みます。
 同じ案件に付随する休業通知やアカウント有効化の案内は、受付件数に加えていません。
-**通知も回答もない151通は到達未確認**です。
+**通知も回答もない150通は到達未確認**です。
 
 [第6回の集計][six-ja]の後、不達となった照会を別の窓口へ再送した件で、
 登録官から正式な書簡の提出を求められました。下記の22時02分の集計時点では、書簡は未送信でした。
@@ -219,7 +246,7 @@ VeritasChain Standards Organization（VSO）は、**13の国・地域の44機関
   承認の確認をいつ行ったかを示すための個別の指針はなく、外部の演習の評価もできないとのことです。
   VSOは対応範囲を了承し、資料の案内にお礼を伝えました。
 
-表で担当者からメールの返信があった**照会は6件**です。うち1件に返信が2通あったため、
+この時点で担当者からメールの返信があった**照会は6件**です。うち1件に返信が2通あったため、
 **担当者のメール7通**と**公式フォーム経由の回答1件**を合わせて**計8件**となりました。
 VSOは**照会メール242通**と**追加連絡6通**の**計248通**を送りました。公式フォームへの提出3件は別に数えています。
 これらの回答からは、VAPの試験結果や推奨は確認できません。
@@ -231,6 +258,27 @@ VSOは**照会メール242通**と**追加連絡6通**の**計248通**を送り�
 これで12月24日開始分は、**照会メール242通と追加連絡7通の計249通**になりました。
 公式フォームへの提出3件と担当者からの回答8件に変更はありません。
 書簡の送信を確認しました。先方からの受領連絡はまだありません。
+
+### 一つの照会に担当者から返信が2通届いた場合
+
+**2026年12月27日9時57分（日本時間）時点**
+
+請求書の一括受付を根拠に、AIが全件を記帳済みと要約しました。その後の明細別の報告で、
+請求書1件が拒否されたと分かりました。第7回の照会で、VSOはこの例を要約の確認者向けの
+研修に使えるか尋ねました。
+
+担当者から実際の申請に関する問い合わせか確認がありました。VSOは、請求書は架空で、
+申請もしていないと説明しました。
+担当者からは架空の演習は扱わないとの回答があり、技術評価を受けずに対応を終えました。
+[教員資格に関する照会](2026-12-27-vap-teaching-credentials.md#日本語)では、冒頭で架空の例だと明記しています。
+
+担当者からの返信は2通ですが、表の「通知なし」から「担当者から返信があった照会」に
+移したのは**1件**です。第7回は照会3件に返信4通、全7回では**照会7件**に
+**担当者からのメール9通**となりました。公式フォーム経由の回答1件を合わせると、
+**担当者の回答は計10件**です。
+
+今回の説明はVSOからの8通目の追加連絡です。照会メール242通と追加連絡8通で
+送信は**計250通**となりました。公式フォームへの提出3件は別に数えています。
 
 ### 記帳の前に承認を確認したか
 
