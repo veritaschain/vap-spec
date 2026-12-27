@@ -1,0 +1,177 @@
+# Does the record cover mathematics in Grade 10?
+
+**27 December 2026** · [日本語](#日本語) · [Review worksheet][sheet] · [Enquiry results](#enquiry-results)
+
+An AI assistant writes, **“Teacher T4 held a mathematics credential for
+Grade 10 on 12 May.”** A reviewer searches the register and finds the
+teacher, the subject and the grade. Can the reviewer confirm the sentence?
+
+All records and rules in this exercise are fictional. For this exercise a
+single entry must cover the person, subject, grade and date together.
+Neither an entry nor its absence tells us who actually taught a class.
+
+## Try the check
+
+The reviewer saved extract R1 on 12 May. Each row belongs to T4. Each period
+includes both its start date and its end date.
+
+| Entry | Subject | Grades | Effective period |
+| --- | --- | --- | --- |
+| E1 | Mathematics | 6–8 | 1 April – 30 September |
+| E2 | Computing | 9–12 | 1 April – 30 September |
+
+Write down the entry that supports each claim **before** opening the next
+extract. If no row fits, mark the claim *unverified in R1*.
+
+| Subject on 12 May | Grade 7 | Grade 10 |
+| --- | --- | --- |
+| Mathematics | ? | ? |
+| Computing | ? | ? |
+
+<details>
+<summary>Check R1 and compare a later extract</summary>
+
+R1 supports Grade 7 mathematics through E1 and Grade 10 computing through E2.
+The other two cells remain unverified. Searching for each value separately
+creates two extra combinations. Both would pass a search for the teacher’s
+name, the subject and the grade across the whole file.
+
+On 20 May the reviewer obtains R2. It retains E1 and E2 and adds one entry.
+
+| Entry | Subject | Grades | Effective period |
+| --- | --- | --- | --- |
+| E3 | Mathematics | 9–12 | 10 May – 30 June |
+
+E3 supports the Grade 10 mathematics claim for 12 May. Preserve the first
+finding and record the revision on 20 May, when the reviewer first saw E3.
+The earlier effective date cannot establish that E3 was visible on 12 May.
+
+**Change just one date.** Move E3’s start to 13 May. The same lookup on
+20 May would still show a current Grade 10 mathematics credential. The
+claim for 12 May would again be unverified.
+
+</details>
+
+For each answer, record the extract version, the observation time and the
+specific entry that supports the entire claim. When the evidence is
+incomplete, identify the missing link. The [worksheet][sheet] provides
+separate spaces for the first finding and the revision.
+
+## Enquiry results
+
+The VeritasChain Standards Organization (VSO) sent technical enquiries
+about [VAP v1.2.0 Draft 3][draft] to **83 additional teacher registration
+and licensing offices across 17 countries and territories**. They included
+national bodies, state and provincial offices, and 12 prefectural education
+offices in Japan. VSO asked for public guidance on fictional examples
+tailored to each office. Each enquiry stated up front that it concerned a fictional example.
+This wording addresses a problem in earlier outreach, where a licensing
+office read an example as a possible application. No teacher records were
+requested.
+
+| Country or territory | Offices |
+| --- | ---: |
+| United States, including the District of Columbia | 38 |
+| Japan | 12 |
+| Canada | 11 |
+| Australia | 7 |
+| United Kingdom | 3 |
+| Botswana, Fiji, Ghana, Guam, Ireland, Jamaica, Kenya, Malta, New Zealand, Nigeria, South Africa and Zambia | 1 each |
+| **Total** | **83** |
+
+| Latest evidence per office at 09:51 JST on 27 December 2026 | Offices |
+| --- | ---: |
+| Automated ticket with a visible reference number | 3 |
+| Automated ticket confirmation without a visible number | 1 |
+| Other automatic acknowledgements | 20 |
+| Holiday closure notices | 9 |
+| Other automated guidance | 3 |
+| Sent, delivery unconfirmed | 46 |
+| Delivery failed, no replacement submission | 1 |
+| **Total** | **83** |
+
+VSO sent **86 emails**. Three went to replacement addresses after two
+delivery failures and one notice that a mailbox was no longer monitored.
+The table counts the latest route once per office. One replacement produced
+a ticket and two remain unconfirmed. A separate closed mailbox accounts
+for the unresolved failure. None of the automated notices establishes
+technical review, acceptance or endorsement.
+
+## 日本語
+
+### 5月12日に第10学年の数学を教える資格があったか
+
+AIの要約に「教員T4は、5月12日に第10学年の数学を教える資格を持っていた」とあります。
+登録簿には本人の名前も「数学」も「第10学年」もあります。これだけで要約を裏付けられるでしょうか。
+
+この例の記録と判定ルールはすべて架空です。本人、教科、学年、対象日が同じ登録項目で
+確認できることを条件とします。実際に誰が授業を担当したかは別途確認が必要です。
+
+5月12日に保存した登録簿R1には、T4について次の2項目があります。期間には両端の日を含めます。
+
+| 項目 | 教科 | 学年 | 有効期間 |
+| --- | --- | --- | --- |
+| E1 | 数学 | 第6〜8学年 | 4月1日〜9月30日 |
+| E2 | 情報 | 第9〜12学年 | 4月1日〜9月30日 |
+
+次の表に、根拠になる項目の番号を記入してください。該当する項目が見当たらない場合は
+「R1では未確認」と記します。
+
+| 5月12日の教科 | 第7学年 | 第10学年 |
+| --- | --- | --- |
+| 数学 | ？ | ？ |
+| 情報 | ？ | ？ |
+
+<details>
+<summary>R1の判定と、後から入手した記録を確認する</summary>
+
+第7学年の数学はE1、第10学年の情報はE2が根拠になります。残る2通りは未確認です。
+教員ごとに教科と学年を別々に検索すると、異なる項目の値を組み合わせた2通りまで
+誤って確認済みにしてしまいます。
+
+5月20日に取得したR2には、E1、E2に加えて次の項目がありました。
+
+| 項目 | 教科 | 学年 | 有効期間 |
+| --- | --- | --- | --- |
+| E3 | 数学 | 第9〜12学年 | 5月10日〜6月30日 |
+
+E3があれば、5月12日の第10学年の数学についても確認できます。最初の判定を残し、
+E3を初めて確認した5月20日付で判定を更新します。有効期間の開始日からは、
+5月12日にE3を閲覧できたかどうかは分かりません。
+
+**開始日だけを5月13日に変更します。** 5月20日時点では同じく有効ですが、
+5月12日についての記述は再び未確認になります。
+
+</details>
+
+[照合用ワークシート][sheet]に、登録簿の版、確認日時、記述全体を裏付ける項目の番号を
+残します。確認できなかったときは、どの条件を満たす証拠が足りないかを記します。
+
+### 照会結果
+
+VeritasChain Standards Organization（VSO）は、**17の国・地域にある教員登録・免許関係の
+新規83窓口**に[VAP v1.2.0 Draft 3][draft]の技術照会を送りました。各窓口の所管に合わせて
+架空の事例を示し、確認に使える公開資料を尋ねました。以前の照会で、架空の例が実際の申請と
+受け取られかねないことが分かり、今回は冒頭で架空の例だと明記しました。実在の教員の情報は求めていません。
+
+内訳は米国38（ワシントンDCを含む）、日本12（県教育委員会等）、カナダ11、オーストラリア7、
+英国3です。アイルランド、ガーナ、グアム、ケニア、ザンビア、ジャマイカ、ナイジェリア、
+ニュージーランド、フィジー、ボツワナ、マルタ、南アフリカは各1窓口です。
+
+| 2026年12月27日 09:51（日本時間）時点の最新状況 | 窓口数 |
+| --- | ---: |
+| 受付番号付きの自動登録 | 3 |
+| チケット作成の自動通知、番号の記載なし | 1 |
+| その他の自動受信確認 | 20 |
+| 休業案内 | 9 |
+| その他の自動案内 | 3 |
+| 送信済みで到達未確認 | 46 |
+| 不達、代替経路での提出なし | 1 |
+| **合計** | **83** |
+
+送信は**再送3通を含めて86通**です。不達2件と旧窓口の監視終了1件は別の公式窓口へ再送し、
+各機関の最新の送信先だけを集計しました。再送分のうち1件は受付番号が発行され、2件は到達未確認です。
+ほかに閉鎖済みの宛先が1件あり、不達のままです。技術評価、正式受理、採用や支持表明は確認していません。
+
+[sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
+[draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md

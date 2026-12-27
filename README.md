@@ -351,6 +351,14 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
+  Two entries contain the right subject and grade in different rows.
+  Check four claims, then change one date in a later extract.
+  ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-teaching-credentials.md#enquiry-results)
+  cover 83 additional teacher registration and licensing offices in
+  17 countries and territories.
+
 - [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
   A licence, an assignment and a completion record leave the supervisor
   unidentified. A later site record tests whether the system matches each
