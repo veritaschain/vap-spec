@@ -351,6 +351,14 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
+  A licence, an assignment and a completion record leave the supervisor
+  unidentified. A later site record tests whether the system matches each
+  person to the correct unit.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#日本語))
+  [The follow-up enquiries](./disclosures/2026-12-27-vap-trade-registers.md#enquiry-results)
+  cover 76 additional offices in 16 countries and territories.
+
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different
   answers depending on when the question is asked.

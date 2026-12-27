@@ -1,0 +1,143 @@
+# Who supervised the wiring in Unit 4?
+
+**27 December 2026** · [日本語](#日本語) · [Review worksheet][sheet] · [Enquiry results](#enquiry-results)
+
+On 10 May, an AI assistant writes, **“P17 supervised the wiring in Unit 4 on
+9 May.”** A licence lookup, a work plan and a completion entry all appear
+in its sources. Which part of that sentence can a reviewer verify?
+
+The records below are fictional. The identifiers and licence class belong to
+this exercise. They describe no particular jurisdiction.
+
+## Check the person, the work and the date
+
+| Available to the reviewer | Source | What the source records |
+| --- | --- | --- |
+| 2 May | Register extract R2 | Practitioner P17 holds class E through 30 June. Class E covers this type of work. |
+| 6 May | Plan W8, revision 1 | P17 is assigned to supervise the wiring in Units 3 and 4 on 9 May. |
+| 10 May | Completion entry C9 | Contractor B5 finished the wiring in both units on 9 May. The supervisor field is blank. |
+| 12 May | Signed site record S4, dated 9 May | Under W8, P17 supervised Unit 3 and P28 supervised Unit 4 on 9 May. |
+
+**At the first review, on 10 May**, the sources support three different
+statements. R2 lists P17’s licence, W8 records an assignment and C9 records
+completion by B5. None identifies who actually supervised Unit 4. The blank
+field also leaves open whether anyone supervised the work.
+
+**At the second review, on 12 May**, S4 attributes supervision of Unit 4 to
+P28. Correct the attribution and cite S4. Preserve the earlier answer, its
+sources and the time S4 became available. Its signature date alone cannot
+show that the assistant had access to it on 10 May. P28’s licence status
+remains a separate question.
+
+### Change one field
+
+Remove the unit numbers from S4. The two names still appear on the signed
+record, but a reviewer can no longer assign either person to Unit 4. A system
+that joins records on the work order alone will miss this difference.
+
+For each claim, keep the source version, the unit, the role, the date of the
+work and the time the source was observed. Use the [worksheet][sheet] to
+record the first finding before adding S4. The [earlier contractor example][earlier]
+tests which trade a renewal covers. Here the missing link is between a person
+and a specific task.
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) sent [VAP v1.2.0 Draft 3][draft]
+technical enquiries to **76 additional offices in 16 countries and territories**.
+The unit of counting is a public office, regulatory board or specialist desk.
+Several desks can belong to one government. The questions used fictional
+examples and asked for public guidance. No one applied for a licence through
+these enquiries.
+
+The 76 include 30 building and construction desks omitted from the
+[earlier count of 53][earlier], 14 prefectural desks in Japan responsible
+for electrical work registration or credentials, and 32 other trade licensing,
+inspection and building practitioner desks.
+
+| Countries and territories | Offices |
+| --- | ---: |
+| United States | 19 |
+| Japan | 14 |
+| India | 10 |
+| Canada | 8 |
+| United Kingdom | 6 |
+| New Zealand | 5 |
+| Australia | 4 |
+| Ireland | 2 |
+| Brazil, Chile, Colombia, Guatemala, Hong Kong, Norway, Singapore and South Africa | 1 each |
+| **Total** | **76** |
+
+| Latest evidence per office at 09:25 JST, 27 December 2026 | Offices |
+| --- | ---: |
+| Automatic registration with a reference number | 1 |
+| Other automatic acknowledgements or routing notices | 19 |
+| Holiday closure notices | 3 |
+| Sent, delivery unconfirmed | 53 |
+| **Total** | **76** |
+
+VSO sent **77 emails**. One initial address rejected the message. The
+responsible ministry’s published general enquiries desk returned a holiday
+notice after a single resubmission. That office appears once in the holiday
+row. At the cutoff, no substantive technical reply, adoption or endorsement
+had been confirmed.
+
+## 日本語
+
+### 4号室の配線工事を監督したのは誰か
+
+5月10日、AIは「5月9日に4号室の配線工事を監督したのはP17です」と回答しました。
+根拠として挙げたのは、資格登録簿、作業計画、完了記録です。この回答はどこまで裏付けられるでしょうか。
+
+以下の記録、識別子、資格区分は架空のものです。特定の国や地域の制度を前提にしていません。
+
+| 確認できた日 | 資料 | 記載内容 |
+| --- | --- | --- |
+| 5月2日 | 登録簿の写し R2 | P17は6月30日まで有効な区分Eの資格を持つ。今回の工事は区分Eの範囲に入る。 |
+| 5月6日 | 作業計画 W8 第1版 | 5月9日に3号室と4号室の配線工事を監督する予定者はP17。 |
+| 5月10日 | 完了記録 C9 | 事業者B5が5月9日に両室の配線工事を完了した。監督者欄は空欄。 |
+| 5月12日 | 5月9日付の署名入り現場記録 S4 | W8の工事で、5月9日に3号室を監督したのはP17、4号室はP28。 |
+
+**5月10日時点**で確認できるのは、P17の資格、監督の予定、B5による工事の完了です。
+4号室で実際に誰が監督したかは未確認です。空欄だけで「監督者はいなかった」とも判断できません。
+
+**5月12日時点**では、S4を根拠に4号室の監督者をP28に訂正できます。
+元の回答と参照資料を残し、S4を確認できた時刻を訂正記録に加えます。
+S4の日付は5月9日ですが、AIが10日に参照できたかどうかは分かりません。
+P28の資格の有効性を確かめるには、別途その登録記録が必要です。
+
+**条件を一つ変えて試す**　S4から部屋番号だけを外します。署名入り記録に二人の名前があっても、
+どちらが4号室を監督したのか分からなくなります。作業番号だけでデータを結び付ける方法では、
+この違いを見落とします。
+
+[照合シート][sheet]には、主張ごとに資料の版、部屋番号、役割、作業日、資料を確認した時刻を記入し、
+S4を加える前の判断も残します。[前回の事例][earlier]では更新がどの工種に及ぶかを調べました。
+今回は担当者と実際の作業を結び付ける根拠を確かめます。
+
+### 技術照会の結果
+
+VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][draft]に関する技術照会を
+**16の国・地域の新規76窓口**に送りました。同じ行政機関内の専門部署や地方の担当窓口を含みます。
+架空の事例を示して公開資料の案内を求めました。資格取得や許認可の申請は行っていません。
+
+内訳は、[前回の53窓口][earlier]に含めなかった建築・建設関係の30窓口、日本の電気工事業の登録や
+電気工事士免状を扱う14県の窓口、海外の資格登録・設備検査などを扱う32窓口です。
+
+国・地域別には米国19、日本14、インド10、カナダ8、英国6、ニュージーランド5、オーストラリア4、
+アイルランド2、ブラジル、チリ、コロンビア、グアテマラ、香港、ノルウェー、シンガポール、南アフリカが各1窓口です。
+
+| 2026年12月27日 09:25（日本時間）時点の最新状況 | 窓口数 |
+| --- | ---: |
+| 受付番号付きの自動登録 | 1 |
+| その他の自動受信確認・振り分け案内 | 19 |
+| 休業案内 | 3 |
+| 送信済みで到達未確認 | 53 |
+| **合計** | **76** |
+
+送信は**再送を含めて77通**です。初回の宛先で受信を拒否された1件は、所管省が公表する総合窓口へ
+再送し、休業案内を受け取りました。この照会は休業案内の行に1件だけ計上しました。
+集計時点で、担当者による技術回答、採用、支持表明は確認していません。
+
+[sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
+[draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md
+[earlier]: ./2026-12-27-vap-building-records.md
