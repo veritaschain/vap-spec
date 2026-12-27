@@ -357,6 +357,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Does a missing return copy mean the waste went untreated?](./disclosures/2026-12-27-vap-manifest-return.md)
+  Check a late record against the right shipment, then count the manifests
+  issued, treatments recorded and return copies available in March.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-manifest-return.md#enquiry-results)
+  cover 19 additional municipal offices in Japan.
+
 - [Did the facility recycle all 10 tonnes?](./disclosures/2026-12-27-vap-waste-tracking.md)
   Review a corrected receipt and two recycling records. The quantities add
   up, but one record belongs to a different load.
