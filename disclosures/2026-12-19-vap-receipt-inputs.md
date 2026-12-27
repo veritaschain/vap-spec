@@ -1,6 +1,6 @@
 # Which receipt checks have the inputs they need?
 
-**19 December 2026** · [日本語](#日本語) · [25–26 December update](#which-bytes-go-into-the-digest)
+**19 December 2026** · [日本語](#日本語) · [25–27 December update](#which-bytes-go-into-the-digest)
 
 A receipt can carry two kinds of proof. Inclusion concerns a particular
 signed statement. Consistency asks whether the newer log extends
@@ -56,9 +56,32 @@ It holds one receipt fixed while varying the statement and earlier checkpoint av
 The two revision questions remain open. The proposal changes no VAP requirement. The [earlier reporting example][report] explains why a report
 should identify the checks a reviewer actually performed.
 
+## Can a reviewer report just one result?
+
+**Reviewed on 27 December 2026 (JST)**
+
+A mailing list comment supported VSO’s proposal to compare the statement
+digest only with inclusion proofs. It also proposed letting each reviewer
+in the [original example](#one-receipt-two-reviewers) report one result.
+
+Both reviewers would still check every proof, require all proofs to yield
+the same newer root and verify the signature on that root.
+
+- With only the signed statement, the first reviewer could report inclusion
+  if the statement’s digest matches every inclusion proof.
+- With only a previously verified earlier root, the second reviewer could
+  report consistency if at least one consistency proof reproduces that root.
+
+Each reviewer would leave the other comparison unassessed. If the newer
+roots disagree, both reviewers must reject the entire receipt.
+
+VSO counted the two copies as one contribution to the discussion. The
+[enquiry counts][counts] are unchanged. VSO will check the next revision
+to see whether it adopts either clarification.
+
 ## Which bytes go into the digest?
 
-**25–26 December 2026 (JST)**
+**25–27 December 2026 (JST)**
 
 A reviewer receives a signed statement with a receipt in its unprotected
 header. The issuer’s signature verifies. After removing the receipt, which
@@ -101,6 +124,14 @@ Both clarifications remain to be checked in the next revision. These local
 checks do not assess implementation conformance. The two comments leave
 the regulatory enquiry and staff reply counts unchanged.
 
+### Posting status
+
+**27 December 2026, 05:04 JST** · An automated notice from one address
+confirmed that the second comment was awaiting moderation.
+VSO has no confirmation of publication or of delivery
+to the other address. Both delay notices and the moderation notice refer
+to the same comment. VSO is awaiting the decision and has not reposted it.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -109,7 +140,7 @@ VSO prepared this note with AI assistance.
 
 ### 受領証の検証に必要な照合資料はそろっているか
 
-**2026年12月19日**　[12月25〜26日の追記](#どのバイト列からハッシュ値を計算するか)
+**2026年12月19日**　[12月25〜27日の追記](#どのバイト列からハッシュ値を計算するか)
 
 一つの受領証に、包含証明と整合性証明の両方が入っているとする。包含証明で確認したいのは、
 特定の署名付き文書がログに含まれるかどうかだ。整合性証明で確認したいのは、過去の項目を変えずに
@@ -158,9 +189,31 @@ VSOは当初、技術的な意見を1通送信した。配信経路の一つで�
 VAPの要件に変更はない。
 [以前の報告例][report-ja]では、実施した確認項目を明記する理由を説明している。
 
+### 片方の結果だけを報告できるか
+
+**2026年12月27日（日本時間）確認**
+
+メーリングリストに、文書のハッシュ値との照合を包含証明に限るというVSOの提案に賛同する
+意見が届いた。[冒頭の例](#同じ受領証を確認する二人の例)の二人が、それぞれ片方の結果だけを
+報告できるようにする案も示された。
+
+この案でも、二人ともすべての証明を調べ、同じ新しいルートが得られることを確認し、
+そのルートに対する署名を検証する。
+
+- 署名付き文書だけを持つ一人目は、文書のハッシュ値がすべての包含証明の値と一致すれば、
+  その文書の包含を報告できる。
+- 検証済みの過去のルートだけを持つ二人目は、少なくとも一つの整合性証明からそのルートを
+  再現できれば、過去の状態との整合性を報告できる。
+
+どちらも、もう片方の照合は未評価とする。新しいルートが一つでも異なれば、
+二人とも受領証全体を拒否する。
+
+VSOは同じ内容の2通を1件の意見として記録した。[照会集計][counts-ja]に変更はない。
+この2点が次の改訂でどう扱われるかを確認する。
+
 ### どのバイト列からハッシュ値を計算するか
 
-**2026年12月25〜26日（日本時間）追記**
+**2026年12月25〜27日（日本時間）追記**
 
 検証者が受け取った署名付き文書には、非保護ヘッダーに受領証が入っている。
 発行者の署名は検証できた。登録時のハッシュ値を再現するには、受領証を取り除いた後、
@@ -199,6 +252,14 @@ VSOは追加の技術コメントを2通送った。作成側と検証側の双�
 次の改訂で、バイト列の復元方法と証明ごとの照合範囲を確認する。
 今回の例で確かめたのはバイト列の復元までで、実装の適合性は評価していない。
 規制当局への照会件数、担当者からの回答件数には加えていない。
+
+### 掲載状況
+
+**2026年12月27日 5時04分（日本時間）時点**
+
+一方の宛先から、2通目のコメントを受け付け、掲載審査待ちとする自動通知が届いた。
+掲載の有無と、もう一方の宛先への到達は未確認だ。配信遅延の通知2通と審査待ちの通知1通は
+同じコメントに関するものだ。VSOは再投稿せず、審査結果を待っている。
 
 VSOがAIの補助を受けてこの記録を作成した。
 

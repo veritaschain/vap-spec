@@ -1,6 +1,7 @@
 # Did the office publish a second application?
 
-**27 December 2026** · [日本語](#日本語) · [Review worksheet][sheet] · [Enquiry results](#enquiry-results)
+**27 December 2026** · [日本語](#日本語) · [Review worksheet][sheet] · [Enquiry results](#enquiry-results) ·
+[Later acknowledgement](#later-acknowledgement)
 
 An AI digest says **“The office published two applications and granted both in June.”**
 The search export contains two rows. One title says *valve* and the other says *valves*.
@@ -71,6 +72,33 @@ through its web form. These two follow-ups bring the total to 111 transmissions.
 The 26 incoming messages relate to 23 offices, including the two replacement routes.
 No substantive technical reply, adoption or endorsement was recorded at the cutoff.
 
+### Later acknowledgement
+
+**27 December 2026, 03:42 JST** · One of the 86 offices with unconfirmed
+delivery at 03:06 sent an automated receipt with a reference number.
+A total of **5** offices have now issued a reference number. Delivery
+remains unconfirmed for **85**. All other categories are unchanged.
+
+VSO has received **27 messages from 24 offices**. The receipt confirms
+that the office registered an existing enquiry, so the totals remain
+109 offices and 111 transmissions. VSO awaits a technical response.
+
+### Delivery update
+
+**27 December 2026, 05:15 JST** · By 05:04, VSO had a report of a
+routing failure for one of the 85 offices with unconfirmed delivery.
+The returned copy matched the original message identifier, recipient and
+text. VSO could not authenticate the source of the report.
+
+VSO now tracks that enquiry as **one unresolved delivery failure**.
+The other **84 offices** have sent no reply or notice. Counting this report
+once brings the total to **28 messages concerning 25 offices**, including
+delivery reports.
+
+VSO identified a published alternative address and has not resent the
+enquiry. The totals remain 109 offices, 111 transmissions and no technical
+replies.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -129,6 +157,30 @@ VeritasChain Standards Organization（VSO）は、**99の国・地域の104窓�
 前者は別の公式メールで受信を確認し、後者は公式フォームで送信完了を確認しました。
 再提出を含めて送信は計111回です。受信した26通を窓口別にまとめると23件になります。
 集計時点で、担当者による技術回答、採用、支持表明は確認していません。
+
+### 受信確認の追記
+
+**2026年12月27日 3時42分（日本時間）時点**
+
+3時06分の集計で到達未確認だった86窓口のうち、1窓口から受付番号付きの自動応答が届きました。
+これで受付番号付きの自動応答は**5窓口**、到達未確認は**85窓口**です。その他の内訳に変更はありません。
+
+受信は合計**24窓口から27通**です。今回の通知は既存の照会に対するもので、
+照会先は109窓口、送信は計111回のままです。確認できたのは照会の登録までで、技術回答を待っています。
+
+### 配信状況の追記
+
+**2026年12月27日 5時15分（日本時間）時点**
+
+5時04分時点で、到達未確認の85窓口のうち1窓口について、配信経路の問題による不達通知が
+届いていました。返送された控えのメッセージ識別子、宛先、本文は元の照会と一致しましたが、
+通知の送信元は認証できませんでした。
+
+VSOはこの照会を**未解決の不達1件**として管理しています。残る**84窓口**からは通知も返信も
+届いていません。同じ通知に基づいて分類を変更し、配信通知を含む受信は**25窓口分で計28通**です。
+
+別の公開窓口を確認しましたが、再送はしていません。照会先は109窓口、送信は計111回、
+技術回答は0件のままです。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

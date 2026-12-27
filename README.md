@@ -364,6 +364,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#日本語))
   [The 27 December IP report](./disclosures/2026-12-27-vap-ip-records.md#enquiry-results)
   covers 104 offices in 99 countries and territories plus five regional offices.
+  [One more office issued a reference number](./disclosures/2026-12-27-vap-ip-records.md#later-acknowledgement).
+  The [05:15 JST update](./disclosures/2026-12-27-vap-ip-records.md#delivery-update) lists 84 offices with no reply or notice
+  and one unresolved delivery failure. The source of the failure report remains unverified
+  ([受信確認](./disclosures/2026-12-27-vap-ip-records.md#受信確認の追記) · [配信状況](./disclosures/2026-12-27-vap-ip-records.md#配信状況の追記)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -554,9 +558,14 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   compares two reviewers looking at the same receipt. The [follow-up](./disclosures/2026-12-19-vap-receipt-inputs.md#when-inclusion-matches)
   explains how a missing earlier root and a mismatch lead to different findings
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#日本語)).
+  [Can a reviewer report just one result?](./disclosures/2026-12-19-vap-receipt-inputs.md#can-a-reviewer-report-just-one-result)
+  describes a proposal to check every proof and report only the result supported by the available evidence
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#片方の結果だけを報告できるか)).
   [Which bytes go into the digest?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-bytes-go-into-the-digest)
   shows why six encodings can pass the same signature check and give six different digests
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#どのバイト列からハッシュ値を計算するか)).
+  [The posting update](./disclosures/2026-12-19-vap-receipt-inputs.md#posting-status) explains what a moderation notice
+  establishes for one of the two addresses ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#掲載状況)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).
