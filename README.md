@@ -449,6 +449,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   emails and three web submissions. In the [25 December update](./disclosures/2026-12-24-vap-accountancy-charities.md#why-did-six-enquiries-draw-seven-email-replies),
   six enquiries had drawn seven staff emails. One web reply brought the total to eight
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#照会6件に対して担当者の返信が7通あるのはなぜか)).
+  [One more enquiry drew two replies](./disclosures/2026-12-24-vap-accountancy-charities.md#one-enquiry-two-staff-replies).
+  By 27 December, staff had sent nine emails across seven enquiries and one reply through a web form.
+  VSO sent 250 emails, including eight follow-ups
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#一つの照会に担当者から返信が2通届いた場合)).
   [Did the system check approval before posting?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-system-check-approval-before-posting)
   Compare the time of approval with the time the system checked it
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#記帳の前に承認を確認したか)).
