@@ -288,8 +288,10 @@ Compare the evidence for each event and check which corrections the editor can r
 See how to distinguish a confirmed omission from a gap in the evidence when exporting a review to CSV
 ([日本語](./disclosures/2026-12-27-vap-report-review.md#要約から修正点が抜けていたか)).
 The [four-case review plan](./disclosures/2026-12-27-vap-report-review.md#who-checks-the-rows-and-scores-the-records)
-separates the initial row check from independent scoring once reviewers see the answer key
-([日本語](./disclosures/2026-12-27-vap-report-review.md#行の確認と採点は誰が担当するか)).
+explains who checks the rows and scores the records. See
+[what each participant receives](./disclosures/2026-12-27-vap-report-review.md#what-does-each-participant-receive)
+([役割分担](./disclosures/2026-12-27-vap-report-review.md#行の確認と採点は誰が担当するか) ·
+[各担当者に渡す資料](./disclosures/2026-12-27-vap-report-review.md#各担当者に渡す資料)).
 
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
