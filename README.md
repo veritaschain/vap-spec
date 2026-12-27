@@ -357,6 +357,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
+  A corrected record points to the maintenance log instead of the gate latch.
+  Compare the two versions before counting how many fixes were verified.
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-child-care-oversight.md#enquiry-results)
+  cover 92 additional offices in 19 countries and territories.
+
 - [Was the registration active on 12 May?](./disclosures/2026-12-27-vap-nursing-registration.md)
   Two searches show the same nurse as active. A later correction changes
   the answer for one day while leaving a gap in the registration history.
