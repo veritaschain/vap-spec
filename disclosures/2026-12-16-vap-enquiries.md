@@ -2,8 +2,10 @@
 
 **25 December 2026, 03:05 JST (18:05 UTC on 24 December)** · [日本語](#日本語)
 
-Updates through 28 December cover [email delivery](#what-happened-to-the-four-delayed-emails)
-and the [SDK listing proposal](#why-did-the-sdk-proposal-close). The institutional figures below retain their original date.
+Updates through 28 December cover [email delivery](#what-happened-to-the-four-delayed-emails),
+the [SDK listing proposal](#why-did-the-sdk-proposal-close) and the
+[trading event viewer](#why-was-the-viewer-listing-declined).
+The institutional figures below retain their original date.
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
@@ -613,9 +615,30 @@ and four automated notices** about four submissions.
 
 The SDK reply brought the number of [email proposals](#why-did-86-proposals-produce-87-threads)
 with a staff reply to **three**, including the two earlier editorial replies.
-The four notices concerned three submissions made outside email. VSO sent
-no follow-up and awaits decisions. The totals remain **86 proposals, 87 threads and 90 outgoing emails**. No message confirmed a listing,
-technical assessment or adoption. The institutional and pilot counts are unchanged.
+The four notices concerned three submissions made outside email. At 14:00 JST
+VSO was awaiting decisions and had sent no follow-up. The totals stood at
+**86 proposals, 87 threads and 90 outgoing emails**. No message confirmed
+a listing, technical assessment or adoption. The institutional and pilot counts are unchanged.
+
+### Why was the viewer listing declined?
+
+On 28 December (JST), a reviewer declined to list the trading event viewer.
+The earlier automated notice acknowledged receipt. The reviewer’s comment
+and the closure notice describe **one listing decision** on the same submission.
+
+The reviewer wanted a way to inspect a user’s own trading records.
+VSO checked the [viewer guide][viewer-guide] and [setup instructions][viewer-setup].
+The dashboard opens with simulated events based on VCP v1.0, a superseded version.
+The separate evidence demo needs its own API setup and runs checks on fixed synthetic inputs.
+Those results apply only to the sample records.
+
+The reviewer invited a new submission if users can supply their own records.
+For example, VSO could show which file a user selected, which checks ran
+on that file and how to distinguish the results from sample output.
+The reviewer reported no test on user records. VSO did not run the viewer for this update.
+
+This submission adds no email proposal or staff reply to the email totals.
+The institutional and pilot counts are unchanged.
 
 ### Can a reviewer tell a changed order from a missing key?
 
@@ -1345,7 +1368,8 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 **2026年12月25日 3時05分（日本時間）時点**
 
-12月28日までの追記は、掲載提案の[メールの配信結果](#遅延した4通はどうなったか)と[SDKの掲載手続き](#sdkの掲載提案が終了した理由)に限る。
+12月28日までに、掲載提案の[メールの配信結果](#遅延した4通はどうなったか)、
+[SDKの掲載手続き](#sdkの掲載提案が終了した理由)、[取引記録の閲覧ツールの掲載判断](#閲覧ツールの掲載が見送られた理由)を追記した。
 以下の機関数は当初の集計時点のままとした。
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
@@ -1840,8 +1864,25 @@ VSOの[模擬試験](../experiments/ltep/ca01/first-party-results.md#execution-e
 | 事例集 | 2 | 申請控えと審査中の通知は、同じフォームでの申請1件に対応していた。 |
 
 [メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)のうち、担当者が返信したのは**3件**。先に編集部から返信があった2件に今回のSDKの提案が加わった。
-自動通知4通はメール以外での申請3件に関するものだった。VSOからの追加送信はなく、各窓口の判断を待っている。
-メールの累計は**提案86件、87スレッド、送信90通**のまま。掲載決定、技術評価、採用のいずれも確認できず、機関への照会と試行提案の集計にも変更はない。
+自動通知4通はメール以外での申請3件に関するものだった。14時時点でVSOは追加のメールを送らず、各窓口の判断を待っていた。
+メールの累計は**提案86件、87スレッド、送信90通**だった。掲載決定、技術評価、採用のいずれも確認できず、機関への照会と試行提案の集計にも変更はなかった。
+
+#### 閲覧ツールの掲載が見送られた理由
+
+12月28日（日本時間）、担当者は取引記録の閲覧ツールの掲載を見送った。
+先の自動通知は申請の受領を知らせたものだった。担当者のコメントと終了通知は、同じ申請に対する**1件の掲載判断**を伝えている。
+
+担当者は、利用者が自分の取引記録を確認できることを重視した。
+VSOは[閲覧ツールの説明][viewer-guide]と[設定手順][viewer-setup]を確認した。
+初期設定の画面には旧版のVCP v1.0に基づく模擬データが表示される。
+証拠検証デモは別途APIを設定し、あらかじめ用意した合成データを使って実行する。
+このデモで確認できる範囲は、そのサンプルに限られる。
+
+担当者は、利用者自身の記録を入力できる版であれば再提案できると伝えた。
+例えば、利用者が選んだファイル、そのファイルに対して実行した検証、結果をサンプルの出力と見分ける方法を示すことが考えられる。
+利用者の記録を使った試験の報告はなかった。VSOは今回の確認で閲覧ツールを実行していない。
+
+この申請はメールでの提案数にも、担当者からメールで返信があった件数にも加えていない。機関への照会と試行提案の集計にも変更はない。
 
 #### 注文の変更と検証用の鍵の不足はどう見分けるか
 
@@ -2514,3 +2555,5 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [example]: ../experiments/ltep/ca01/first-party-results.md#authority-lookups
 [tests]: ../experiments/ltep/ca01/authority-lookup.test.mjs
 [criteria]: 2026-10-24-counting-criteria.md#4-submission-to-a-regulatory-authority
+[viewer-guide]: https://github.com/veritaschain/vcp-explorer-gui/blob/0db4cac4192b4d847ba083f6d4f2afa298927bd8/README.md
+[viewer-setup]: https://github.com/veritaschain/vcp-explorer-gui/blob/0db4cac4192b4d847ba083f6d4f2afa298927bd8/docs/EVIDENCE_DEMO_INTEGRATION.md

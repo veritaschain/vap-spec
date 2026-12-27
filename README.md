@@ -598,6 +598,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#遅延した4通はどうなったか)).
   VSO confirmed one public listing from a separate form submission.
   The [earlier count](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-five-messages-confirm) separates staff replies from automatic notices.
+  A directory [declined to list the viewer](./disclosures/2026-12-16-vap-enquiries.md#why-was-the-viewer-listing-declined)
+  and invited a new proposal if users can supply their own trading records
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#閲覧ツールの掲載が見送られた理由)).
   VSO also checked [how a changed order differs from a missing key](./disclosures/2026-12-16-vap-enquiries.md#can-a-reviewer-tell-a-changed-order-from-a-missing-key)
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#届いた5通から何が分かったか)).
   A [separate public comment](./disclosures/2026-12-16-vap-enquiries.md#what-does-the-offline-example-establish-about-access) raised a question about which access conditions the SDK documentation supports
