@@ -120,6 +120,28 @@ acceptance or endorsement.
 | No notice or reply, delivery unconfirmed | 50 |
 | **Total** | **74** |
 
+### A question forwarded for review
+
+**27 December 2026, 12:50 JST** · A staff member at one of the 50 offices
+with no previous notice confirmed receipt of a question about a corrected
+sampling location and forwarded it to the relevant department. VSO sent a
+thank-you at 12:58 JST. The technical question remains open.
+
+This changes one of the 74 existing entries. It brings the number of staff
+contacts in this group to two offices, one for form guidance and one for
+routing. The two thank-you emails bring outgoing email to 76. Neither
+exchange establishes a technical assessment or acceptance of VAP.
+
+| Outcome after the routing reply | Bodies |
+| --- | ---: |
+| Registered through an official form | 2 |
+| Staff confirmed forwarding to the relevant department | 1 |
+| Automated email receipt or routing notice only | 15 |
+| Holiday closure notice | 5 |
+| General response information only | 2 |
+| No notice or reply, delivery unconfirmed | 49 |
+| **Total** | **74** |
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
@@ -231,6 +253,26 @@ VSOが送信したメールは当初の照会74通とお礼1通です。お礼�
 | 休業案内 | 5 |
 | 回答時期などの一般案内のみ | 2 |
 | 通知・返信なし、到達未確認 | 50 |
+| **合計** | **74** |
+
+### 担当部署への転送
+
+**2026年12月27日12時50分（日本時間）**、それまで通知がなかった50機関のうち
+1機関の担当者から、採水地点の訂正に関する質問を受け取り、関係部署へ転送したとの
+連絡がありました。VSOは12時58分にお礼を返信しました。技術的な回答は届いていません。
+
+既存74機関のうち1機関の記録を更新しました。このグループで担当者から連絡があったのは、
+フォームの案内と今回の転送確認の計2機関です。お礼のメール2通を加え、送信は計76通です。
+いずれも、VAPの技術評価や正式受理を示すものではありません。
+
+| 転送の連絡を反映した状況 | 機関数 |
+| --- | ---: |
+| 公式フォームでの照会登録 | 2 |
+| 担当者から関係部署への転送を確認 | 1 |
+| メール受信・振り分けの自動通知のみ | 15 |
+| 休業案内 | 5 |
+| 回答時期などの一般案内のみ | 2 |
+| 通知・返信なし、到達未確認 | 49 |
 | **合計** | **74** |
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
