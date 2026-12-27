@@ -593,12 +593,18 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   After a reviewer declined a digital teaching resource, VSO asked
   [whether printed materials could qualify](./disclosures/2026-12-16-vap-enquiries.md#could-printed-materials-qualify).
   That question remains open ([日本語](./disclosures/2026-12-16-vap-enquiries.md#印刷した教材なら対象になるか)).
-  Delivery remains unconfirmed for four proposals. VSO also confirmed one public listing from a separate form submission.
+  [Six of the 144 emails failed](./disclosures/2026-12-16-vap-enquiries.md#what-happened-to-the-four-delayed-emails),
+  including all four that had delay notices
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#遅延した4通はどうなったか)).
+  VSO confirmed one public listing from a separate form submission.
   The [earlier count](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-five-messages-confirm) separates staff replies from automatic notices.
   VSO also checked [how a changed order differs from a missing key](./disclosures/2026-12-16-vap-enquiries.md#can-a-reviewer-tell-a-changed-order-from-a-missing-key)
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#届いた5通から何が分かったか)).
   A [separate public comment](./disclosures/2026-12-16-vap-enquiries.md#what-does-the-offline-example-establish-about-access) raised a question about which access conditions the SDK documentation supports
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#オフラインの実行から利用条件はどこまで分かるか)).
+  The reviewer [closed that proposal](./disclosures/2026-12-16-vap-enquiries.md#why-did-the-sdk-proposal-close)
+  after receiving no further submission. The reviewer reported no technical assessment
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#sdkの掲載提案が終了した理由)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).

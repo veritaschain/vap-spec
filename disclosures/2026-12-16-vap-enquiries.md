@@ -2,6 +2,9 @@
 
 **25 December 2026, 03:05 JST (18:05 UTC on 24 December)** · [日本語](#日本語)
 
+Updates through 28 December cover [email delivery](#what-happened-to-the-four-delayed-emails)
+and the [SDK listing proposal](#why-did-the-sdk-proposal-close). The institutional figures below retain their original date.
+
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
 Staff at **99 institutions** sent **114 replies**. These include acknowledgements, routing advice
@@ -643,14 +646,23 @@ with the same results. The example ran offline after setup. Neither
 document specified whether a payment card was required. That field
 remains unknown. The run establishes only what this example used.
 
-The next step for a listing is to document each supported claim and
-leave unconfirmed conditions open. The reviewer gave submission guidance
-and reported no test or listing decision.
+The reviewer explained how to submit a change and had yet to report
+a test or a listing decision.
 
 The notification and the public comment describe **one exchange**.
 At 15:00 JST the [email totals](#why-did-86-proposals-produce-87-threads) stood at 90 messages
 sent in 87 threads about 86 proposals. Three proposals received a staff
 reply by email. The institutional and pilot counts are unchanged.
+
+### Why did the SDK proposal close?
+
+On 27 December the reviewer closed the proposal after receiving no
+follow-up or proposed change. The comment and the closure notice record
+one administrative decision. The reviewer reported no technical assessment.
+
+VSO can still submit a change or ask to reopen the proposal. Any new
+submission should cite a source for each access condition and leave
+unverified conditions open. This proposal remains outside the email totals.
 
 ## Why did 30 proposals take 31 emails?
 
@@ -727,8 +739,8 @@ VSO’s thank-you added one email to the existing thread. Each of the
 | How much did the venue execute? | 2 | Match the released order to its fills and check for repeated reports. |
 | Did approval precede deployment? | 1 | Compare the earliest independent evidence of approval with the deployment record. |
 
-VSO awaits staff replies on the 14 new proposals. Three delivery delays
-concern earlier proposals. Delivery remains unresolved on those three.
+At 17:02 JST, VSO was awaiting staff replies on the 14 new proposals.
+The mail service had reported delays on three earlier emails.
 VSO sent no duplicates. Automated notices add no staff replies. The
 institutional and pilot counts are unchanged.
 
@@ -763,10 +775,26 @@ notice added no staff reply.
 | [Research tool listing decision](#can-1000-rows-still-leave-100-records-missing) and VSO’s reply | 0 | 0 | 1 | 1 |
 | **Total at 03:05 on 25 December** | **135** | **137** | **144** | **6** |
 
-By 20:10 JST on 23 December, a delay notice had arrived for a fourth proposal. Delivery
-remains unconfirmed for all four. Each is already in the table. VSO sent
-no duplicates and counted no staff replies from these notices.
-The institutional and pilot counts are unchanged.
+### What happened to the four delayed emails?
+
+By 20:10 JST on 23 December, the mail service had reported delays on
+four emails in the table. Each generated a second delay notice on
+25 December and a final failure notice on 26 December. VSO matched
+each notice to the original email and counted each send once.
+
+| Email status | 23 December, 20:10 JST | 28 December, 05:36 JST |
+| --- | ---: | ---: |
+| Failed delivery | 2 | 6 |
+| Delay with no final result | 4 | 0 |
+
+Of the 144 emails, **six failed**, including the two earlier failures.
+Where VSO used a second address, the first failure leaves delivery
+to that second address unconfirmed.
+The absence of a failure notice alone cannot establish receipt.
+
+VSO did not resend the four delayed emails. The totals remain **144 emails**
+in **137 threads** for **135 proposals**, with staff replies on **six proposals**.
+Delivery notices add no staff replies. Institutional and pilot counts are unchanged.
 
 ### Could printed materials qualify?
 
@@ -1317,6 +1345,9 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 **2026年12月25日 3時05分（日本時間）時点**
 
+12月28日までの追記は、掲載提案の[メールの配信結果](#遅延した4通はどうなったか)と[SDKの掲載手続き](#sdkの掲載提案が終了した理由)に限る。
+以下の機関数は当初の集計時点のままとした。
+
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**99機関の担当者から計114通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
@@ -1835,12 +1866,20 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 準備後はオフラインで実行できた。決済カードの登録が必要かどうかは、どちらの文書にも明記されていないため不明とした。
 この実行で確認できるのは、今回の例で何を使ったかまでである。
 
-掲載手続きの次の段階では、根拠がある記述に出典を添え、確認できない条件は未確定のままにする。
-担当者からの案内は提出方法に関するもので、試験結果や掲載決定の報告はなかった。
+担当者から変更案の提出方法について案内があった。この時点で試験結果や掲載決定の報告はなかった。
 
 公開コメントと通知メールは**同じやり取り1件**として扱った。
 15時時点の[メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)は86件、87スレッド、送信90通で、うち3件に担当者からメールで返信があった。
 機関への照会と試行提案の集計に変更はない。
+
+#### SDKの掲載提案が終了した理由
+
+12月27日、担当者は追加の連絡も変更案の提出もなかったため、この掲載提案の手続きを終了した。
+担当者のコメントと終了通知は、同じ手続き上の判断を伝えている。技術評価の報告はなかった。
+
+VSOは今後も変更案を提出するか、手続きの再開を求めることができる。
+改めて提出する場合は利用条件ごとに出典を示し、確認できない条件は未確定のままにする。
+この提案は引き続きメールの集計に含めない。
 
 ### 提案30件に対して送信が31通になった理由
 
@@ -1907,7 +1946,7 @@ VAPやVCPの技術評価は含まれていない。
 | 取引所でどれだけ約定したか | 2 | 発注記録と約定記録を照合し、同じ約定の重複通知を調べる。 |
 | 導入前に承認されていたか | 1 | 承認を示す最初の独立した証拠と導入記録を照合する。 |
 
-新規14件は担当者からの回答待ち。配信遅延の通知3通は以前の提案3件に関するもので、いずれも配信結果は未確定。
+17時02分時点で、新規14件は担当者の回答待ちだった。以前の提案3件について配信遅延の通知が届いていた。
 VSOは再送していない。自動通知は担当者の返信に含めず、機関への照会と試行提案の集計にも変更はない。
 
 ### 公開掲載を確認できたのはどの申請か
@@ -1935,8 +1974,23 @@ VSOは案内にお礼を伝え、提出ページを確認した。提案を続�
 | [研究用ツールの掲載判断](#1000行届いても100件不足するのはなぜか)とVSOからのお礼 | 0 | 0 | 1 | 1 |
 | **12月25日3時05分時点の累計** | **135** | **137** | **144** | **6** |
 
-12月23日20時10分までに、別の提案1件にも配信遅延の通知が届いた。配信結果が未確定の4件はすべて上の表に含まれる。
-VSOは再送していない。遅延通知は担当者の返信に含めておらず、機関への照会と試行提案の集計に変更はない。
+#### 遅延した4通はどうなったか
+
+12月23日20時10分までに、上の表に含まれるメール4通について配信遅延の通知が届いた。
+各メールについて25日に再び遅延通知が届き、26日に最終的な不達通知が届いた。
+VSOは各通知を元のメールと照合し、送信1回につき1通と数えた。
+
+| メールの配信状況 | 12月23日20時10分（日本時間） | 12月28日5時36分（日本時間） |
+| --- | ---: | ---: |
+| 不達が確定した通数 | 2 | 6 |
+| 遅延通知後に結果が未確定の通数 | 4 | 0 |
+
+**不達6通**には、先に不達が確定した2通を含む。別の宛先に再送した場合、初回の不達だけでは再送先への到達は分からない。
+不達通知がない場合も、それだけで相手が受領したとは言えない。
+
+VSOは遅延した4通を再送していない。累計は**提案135件、137スレッド、送信144通**で、
+担当者から返信があった提案は**6件**のまま。配信通知は担当者の返信に含めていない。
+機関への照会と試行提案の集計にも変更はない。
 
 #### 印刷した教材なら対象になるか
 
