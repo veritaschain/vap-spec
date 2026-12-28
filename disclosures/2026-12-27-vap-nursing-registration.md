@@ -146,6 +146,19 @@ unconfirmed, including the earlier delay. The **28 notifications** across all
 routes remain separate from staff replies. VSO sent **86 emails**
 (84 enquiry emails and 2 replies).
 
+## What did forwarding establish?
+
+A staff member passed the question to supervisors. VSO thanked the sender and is
+waiting for guidance. In the fictional example, an expired printout and a later active
+result leave the intervening weeks open. The next step is to identify a dated record
+that covers those weeks.
+
+By **04:05 JST on 29 December 2026**, staff at **3 of 82 offices** had replied.
+Two gave guidance about records and **1** reported forwarding the question.
+**22** offices had sent automatic notices only and **57** deliveries remained unconfirmed.
+The **28 notifications** across all routes remain separate. VSO sent **87 emails**
+(84 enquiry emails and 3 replies).
+
 ## 日本語
 
 ### 5月12日も登録は有効だったか
@@ -270,6 +283,17 @@ VSOは個人の免許を調べていません。
 **2026年12月29日3時05分**（日本時間）までに、**82窓口中2窓口**から担当者の回答がありました。
 自動通知のみが**22窓口**、先の配信遅延を含む到達未確認が**58窓口**です。
 全送信経路の通知**28通**と担当者の返信は分けて数えました。VSOは照会84通と返信2通の**計86通**を送りました。
+
+### 照会の転送で何が分かったか
+
+担当者が質問を上司に転送したと知らせてくれました。VSOはお礼を伝え、案内を待っています。
+架空の例では、期限が切れた免許の印刷記録と、その後に有効と表示された検索結果があります。
+その間の数週間は未確認です。次に、この期間を含む日付のある記録を特定する必要があります。
+
+**2026年12月29日4時05分**（日本時間）までに、**82窓口中3窓口**から担当者の返信がありました。
+2窓口は記録の読み方を案内し、**1窓口**は転送を知らせました。自動通知のみが**22窓口**、
+到達未確認が**57窓口**です。全送信経路の通知**28通**は別に数えています。
+VSOは照会84通と返信3通の**計87通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md

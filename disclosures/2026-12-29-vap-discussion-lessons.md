@@ -181,11 +181,16 @@ Assume a common clock, no later conflicting evidence and that all other checks p
 | A | Reply in 1 second, age 61 seconds | Stale | Leave the decision open. |
 | B | No reply within 3 seconds | Lookup attempted, age unknown | Leave the decision open. |
 | C | Reply in 1 second, age 60 seconds | Meets the age limit | Proceed. |
-| D | Repeat A or B with a temporary hold available | Keep the original finding from A or B | Place the item on hold. |
+| D | Repeat A or B with a possible hold | Keep the finding from A or B | Leave the original action undecided. Assess the hold separately. |
 
 A log that records only “on hold” loses the reason. For A, the reviewer needs a newer
 assertion. For B, the reviewer first needs a response. If the service never started
 the lookup, neither observation applies.
+
+A follow-up clarified D. Give the hold its own decision and record the rule that
+allows it. Authorizing a hold leaves the original action unresolved. If another
+finding requires escalation, record the timeout too and wait for the reviewer’s
+decision before starting either action.
 
 ### 9. Should a reviewer remove repeated rows?
 
@@ -196,6 +201,34 @@ VSO's [worked example](2026-12-27-vap-report-review.md) expects `[A, B, C]` and 
 Preserve positions before indexing by identifier.
 Record who found the omission, what the editor included and what a later reader could recover.
 That last question stays open until a reader tries.
+
+#### Did the writer reject a retry?
+
+VSO asked how a reader could spot a rejected retry after a rollback. A proposed design
+would save rejections separately. VSO tested the question in a small local model with
+Python 3.14.3 and SQLite 3.50.4. The proposed implementation remains untested here.
+
+In each run, a writer credited 7 units to one fictional item at tick 2. A unique constraint
+on the item rejected any second credit at tick 4. After closing the writer, VSO opened a
+read-only connection and selected rows whose simulated visibility time was **at or before**
+the cutoff. Each cell below counts visible rejections. Every query also returned one credit.
+
+| Run | What the writer did | Tick 5 | Tick 6 |
+| --- | --- | ---: | ---: |
+| A | Made no second attempt | 0 | 0 |
+| B | Rolled back the rejected retry and kept no record of it | 0 | 0 |
+| C | After rollback, committed a separate rejection record visible at tick 5 | 1 | 1 |
+| D | As in C, with the rejection visible from tick 6 | 0 | 1 |
+
+At tick 5 the reader saw identical rows in A, B and D. Only the test setup tells us that A
+had no retry. The extra row in C shows a rejection at the inclusive cutoff. A failure
+between rollback and the separate commit could still leave the reader with B’s view.
+
+The discussion also suggested a comparison for a later review. Keep the credit, the retry
+record and the receiving team’s acknowledgement fixed. Give both reviewers evidence that
+the fix worked. Give only the second reviewer a dated decision by someone authorized to
+close the finding. Both can report an effective fix. Only the second can confirm closure.
+This comparison is a proposal. The SQLite runs covered credits and rejections only.
 
 ### 10. Does a certificate valid through 2027 cover the 2027 harvest?
 
@@ -381,10 +414,14 @@ VSOは、照会にかかった時間と、判断時点で回答中の情報が�
 | A | 1秒で返答、発行から61秒 | 期限超過 | 判断を確定しない。 |
 | B | 3秒以内に返答なし | 照会済み、情報の新しさは不明 | 判断を確定しない。 |
 | C | 1秒で返答、発行から60秒 | 期限内 | 処理を進める。 |
-| D | 一時保留が可能な条件でAかBを繰り返す | AかBの判定をそのまま残す | 処理を一時保留する。 |
+| D | 一時保留を検討できる条件でAかBを繰り返す | AかBの判定をそのまま残す | 元の処理は未確定のまま、一時保留の可否を別に判断する。 |
 
 「保留」とだけ記録すると理由が失われます。Aではより新しい情報が必要で、Bではまず返答が必要です。
 照会自体を始めていなければ、どちらにも該当しません。
+
+その後の議論でDの扱いが明確になりました。一時保留の可否を独立に判断し、根拠とした規則を残します。
+保留を認めても、元の処理の可否は未確定です。別の問題で上位者の判断が必要なら、
+照会の時間切れも記録し、判断を受けるまでどちらの処理も開始しません。
 
 #### 9. 重複する行は消してよいか
 
@@ -394,6 +431,33 @@ VSOは、照会にかかった時間と、判断時点で回答中の情報が�
 [VSOの例](2026-12-27-vap-report-review.md#日本語)では、必要な行は `[A, B, C]` で、届いた行は `[A, B, B]` でした。
 識別子でまとめる前に行の位置を保存します。見つけた不備、編集者が要約に書いたこと、読み手が要約から拾えたことを分けて記録します。
 読み手が実際に試すまで、最後の項目は未確認です。
+
+##### 再試行は拒否されたのか
+
+VSOは、ロールバック後に読み手が再試行の拒否をどう見分けられるかを尋ねました。
+議論では拒否の記録を別に保存する案が出ました。VSOはPython 3.14.3とSQLite 3.50.4で
+小さなモデルを作り、手元で4通りを確認しました。提案された実装自体は検証していません。
+
+各回とも、架空の同一項目に時点2で7単位を計上しました。時点4に再試行した場合は、
+項目の一意性制約で2回目の計上が拒否されます。書き込み側を閉じ、読み取り専用の接続で、
+模擬した参照可能時刻が**締切以前（締切を含む）**の行を取り出しました。
+表の数値は読み手が確認できた拒否の件数です。計上済みの行はどの照会でも1件でした。
+
+| 例 | 書き込み側の動き | 時点5 | 時点6 |
+| --- | --- | ---: | ---: |
+| A | 再試行しなかった | 0 | 0 |
+| B | 拒否された再試行をロールバックし、記録を残さなかった | 0 | 0 |
+| C | ロールバック後に拒否を別途記録し、時点5から参照可能にした | 1 | 1 |
+| D | Cと同じ記録を時点6から参照可能にした | 0 | 1 |
+
+時点5ではA、B、Dで読めた行が同じでした。Aで再試行がなかったと分かるのは実験条件を知っているからです。
+Cでは締切ちょうどの拒否記録を確認できました。ロールバックから別の記録が確定するまでの間に
+障害が起きれば、読み手にはBと同じ状況が残り得ます。
+
+議論をもとに次の比較を提案します。計上、再試行、担当部署の引き受けの記録を同じにして、
+是正策が効いたことを示す資料を二人の読み手に渡します。終結の権限を持つ人が日付を付けて
+終結を認めた記録は二人目にだけ渡します。どちらも是正の効果を確認できますが、終結まで
+確認できるのは二人目です。今回SQLiteで確かめたのは計上と拒否の記録だけです。
 
 #### 10. 2027年まで有効な証明書は2027年の収穫も対象にするか
 

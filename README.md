@@ -284,6 +284,9 @@ Keep the amounts fixed and change the source of the request identifiers.
 [Was the reply late or the information old?](./disclosures/2026-12-29-vap-discussion-lessons.md#was-the-reply-late-or-the-information-old)
 A quick reply can contain old information. Test the two limits separately.
 ([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#返答の遅れと情報の古さをどう区別するか)).
+[Did the writer reject a retry?](./disclosures/2026-12-29-vap-discussion-lessons.md#did-the-writer-reject-a-retry)
+One credit appears in all four SQLite runs. Look for a separate record of the retry.
+([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#再試行は拒否されたのか)).
 
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
@@ -431,6 +434,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Who supervised the trainee?](./disclosures/2026-12-28-vap-branch-records.md#who-supervised-the-trainee)
   Two names on one report give a reviewer a place to start. Look for the recorded relationship.
   ([日本語](./disclosures/2026-12-28-vap-branch-records.md#研修中の鑑定人を誰が監督したか)).
+  [Which firm did the salesperson represent?](./disclosures/2026-12-28-vap-branch-records.md#which-firm-did-the-salesperson-represent)
+  A start date for the latest affiliation leaves earlier affiliations open.
+  ([日本語](./disclosures/2026-12-28-vap-branch-records.md#掲載日の所属先はどこか)).
 
 - [Which brokerage did the agent represent on 7 May?](./disclosures/2026-12-28-vap-property-credentials.md)
   A listing names one firm. A later register search names another.
@@ -640,6 +646,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which unit does the entry cover?](./disclosures/2026-12-27-vap-travel-registers.md#which-unit-does-the-entry-cover)
   Try two units at the same street address.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#登録がどの部屋を指すか)).
+  [Which bedrooms does the permit cover?](./disclosures/2026-12-27-vap-travel-registers.md#which-bedrooms-does-the-permit-cover)
+  Compare the number of rooms first, then check which rooms the permit identifies.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#許可の対象はどの寝室か)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -675,6 +684,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What happened between the two searches?](./disclosures/2026-12-27-vap-nursing-registration.md#what-happened-between-the-two-searches)
   Two matching results leave the intervening weeks open.
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#二度の検索の間に何があったか)).
+  [What did forwarding establish?](./disclosures/2026-12-27-vap-nursing-registration.md#what-did-forwarding-establish)
+  A staff member forwarded the question. The dates still need evidence.
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#照会の転送で何が分かったか)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.
@@ -724,6 +736,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which trade does the expiry date cover?](./disclosures/2026-12-27-vap-trade-registers.md#which-trade-does-the-expiry-date-cover)
   Check the trade in the licence record before applying the date to electrical work.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#有効期限はどの業種の免許に対応するか)).
+  [What did the acknowledgement register?](./disclosures/2026-12-27-vap-trade-registers.md#what-did-the-acknowledgement-register)
+  Keep the enquiry date separate from dates on a credential.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#受付通知が記録したのは何か)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different

@@ -219,6 +219,22 @@ By **03:05 JST on 29 December 2026**, staff at **10 of 112 offices** had replied
 uncertain origin and **67** had sent no reply or failure notice. VSO sent
 **123 emails** (112 enquiries and 11 replies).
 
+## Which bedrooms does the permit cover?
+
+An office directed VSO to a guide that distinguishes permit types by bedroom count.
+VSO thanked the office and described two checks for a fictional listing.
+
+Suppose the permit allows two bedrooms and names the front and rear rooms. The listing
+offers the front room and the attic. The count agrees, but the attic falls outside the
+named pair. Now hide the room names on the permit. The count still agrees. Leave the
+attic’s status unverified until a record identifies the rooms. The example uses invented
+rooms and limits. VSO reviewed no actual booking.
+
+By **04:05 JST on 29 December 2026**, staff at **11 of 112 offices** had replied.
+The latest office had already sent an automatic notice. This leaves **33** with automatic
+notices only, **1** with a timing notice of uncertain origin and **67** with no reply or
+failure notice. VSO sent **124 emails** (112 enquiries and 12 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -408,6 +424,21 @@ VSOはお礼を伝え、実在する住居の詳細は必要ないと回答し�
 **2026年12月29日3時05分**（日本時間）までに、**112窓口中10窓口**から担当者の回答がありました。
 自動通知のみが**34窓口**、自動送信か不明な回答時期の案内が**1窓口**、
 返信も配信失敗通知もないのが**67窓口**です。VSOは照会112通と返信11通の**計123通**を送りました。
+
+### 許可の対象はどの寝室か
+
+窓口から、寝室数で許可の種類を区別する手引きの案内がありました。
+VSOはお礼を伝え、架空の広告で二つの点を確認する方法を説明しました。
+
+許可書は手前と奥の寝室2室を指定し、広告には手前の部屋と屋根裏部屋があるとします。
+数は一致しても、屋根裏部屋は指定された2室に含まれません。次に許可書の部屋名だけを隠します。
+数は引き続き一致しますが、部屋を特定できる資料が見つかるまで屋根裏部屋の扱いは未確認です。
+部屋も上限も架空の設定で、VSOは実際の予約を調べていません。
+
+**2026年12月29日4時05分**（日本時間）までに、**112窓口中11窓口**から担当者の回答がありました。
+今回の窓口からは先に自動通知が届いていました。自動通知のみは**33窓口**となり、
+自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**67窓口**です。
+VSOは照会112通と返信12通の**計124通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

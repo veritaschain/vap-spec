@@ -74,6 +74,23 @@ VSO had a form confirmation only. VSO submitted **10 forms** and sent
 **1** thank-you email. The reply explained the record and gave no
 assessment of VAP.
 
+## Which firm did the salesperson represent?
+
+An office explained that the public lookup can show the start of the most recent
+affiliation when applicable. It gives no history of earlier affiliations. VSO thanked
+the office and explained why the search date and the start date need separate fields.
+
+Suppose a listing appeared on 3 June. A lookup on 20 June shows a salesperson’s latest
+affiliation began on 10 June. That entry cannot tell a reviewer which firm the person
+represented on 3 June. Even an earlier spell with the same firm would need its own
+record covering that day.
+
+By **04:05 JST on 29 December 2026**, staff at **2 of 10 offices** had replied.
+The second office had also sent a form receipt. An automatic message after VSO’s
+thank-you came from the same office. **1** other office sent an automatic email only
+and **7** showed only a form confirmation. VSO submitted **10 forms** and sent
+**2 replies**. The **3 automated emails** came from two offices.
+
 ## 日本語
 
 ### 6月8日時点の東支店の所在地はどこか
@@ -139,6 +156,20 @@ VSOはお礼を伝え、架空の事例でその欄をどう根拠にするか�
 自動メールのみが**2窓口**、フォームの送信確認のみが**7窓口**です。VSOはフォームで
 **10件**提出し、お礼のメールを**1通**送りました。回答は記録の読み方に関するもので、
 VAPの評価は含まれていません。
+
+### 掲載日の所属先はどこか
+
+窓口によると、公開検索には該当する場合に直近の所属開始日が表示されます。過去の所属履歴は
+表示されません。VSOはお礼を伝え、検索日と所属開始日を別々の欄に残す理由を説明しました。
+
+架空の物件情報の掲載日は6月3日です。6月20日に検索すると、担当者の直近の所属開始日は
+6月10日でした。この記録から6月3日の所属先は特定できません。過去にも同じ会社に所属していた
+可能性を確かめるには、その日を含む別の記録が必要です。
+
+**2026年12月29日4時05分**（日本時間）までに、**10窓口中2窓口**から担当者の回答がありました。
+2窓口目からはフォームの受付通知も届いており、お礼への自動返信も同じ窓口からです。
+ほかに自動メールのみが**1窓口**、フォームの送信確認のみが**7窓口**です。
+VSOはフォームで**10件**提出し、メールで**2通**返信しました。自動メールは2窓口から**計3通**届きました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f050c74db93553653f801131cd538ea01f4f9355/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/f050c74db93553653f801131cd538ea01f4f9355/experiments/decision-and-outcome-worksheet.md
