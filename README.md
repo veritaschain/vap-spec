@@ -392,6 +392,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [The download link expired. Did the permit expire too?](./disclosures/2026-12-29-vap-permit-dates.md)
+  Check which claim loses its evidence when a saved permit goes missing.
+  ([日本語](./disclosures/2026-12-29-vap-permit-dates.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-permit-dates.md#enquiry-results) cover 44 desks in Japan and the United States.
+
 - [Which plots do the completion reports cover?](./disclosures/2026-12-29-vap-partial-completion.md)
   Compare two filings with a four-plot map. Test an overlap, a late filing and a revised boundary.
   ([日本語](./disclosures/2026-12-29-vap-partial-completion.md#日本語))
