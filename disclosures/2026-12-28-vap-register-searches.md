@@ -1,0 +1,156 @@
+# What does a search with no matches establish?
+
+**28 December 2026** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+A directory is about to publish **“The dietitian has no license.”**
+The editor has a screenshot showing zero matches. What else should the
+editor ask for?
+
+## Repeat the search with one change
+
+In this fictional register, D17 identifies one dietetics license. A clinic
+profile links to D17 and gives its own address in East. The register's
+city field describes the address on the license record. The clinic and
+the license holder can have different addresses.
+
+| Check | Register version | License | City filter | Response |
+| --- | --- | --- | --- | --- |
+| A, 10:00 | 8 April | D17 | East | Completed, zero matches |
+| B, 10:02 | 8 April | D17 | None | Completed, one match. D17 is active and lists West. |
+| C, 10:04 | Unknown | D17 | None | Request timed out before a response arrived |
+
+**A** supports a narrow statement. No entry matched both conditions.
+The screenshot alone leaves the license status unresolved.
+
+**B** changes only the city filter on the same register version. A
+defensible correction is **“The 8 April register lists D17 as active
+in West.”** To connect D17 to the person on the clinic page, compare the
+holder details with the profile. The number on that page could be wrong.
+
+**C** adds no evidence about the license. Record the timeout and leave
+the match count empty. Substituting zero would turn a failed request
+into a claim about the register.
+
+### What to keep for review
+
+Keep the original AI sentence, the register and version, the lookup
+time, the fields and filters used, the response state and any returned
+count. Record the correction separately. If the register changed between
+A and B, the reviewer can no longer attribute the difference to the
+city filter alone.
+
+The [VAP review worksheet][worksheet] has space for the initial finding
+and a later correction. The [earlier case][previous] shows how to check
+a credential on a particular date. Both examples use
+[VAP v1.2.0 Draft 3][spec].
+
+## Enquiry results
+
+The VeritasChain Standards Organization (VSO) sent **66 individual
+emails to 66 regulatory offices in eight jurisdictions** on 28 December.
+Each office was asked for a public reference or search instruction
+related to a fictional AI summary. No individual license check was
+requested.
+
+| Main question | Psychology | Chiropractic | Dietetics and nutrition | Total |
+| --- | ---: | ---: | ---: | ---: |
+| What could explain a search with no matches? | 9 | 8 | 8 | 25 |
+| Which title or qualification does the record support? | 6 | 6 | 9 | 21 |
+| Which date or period does the result cover? | 7 | 7 | 6 | 20 |
+| **Offices** | **22** | **21** | **23** | **66** |
+
+VSO contacted 46 offices in the United States, 12 in Canada, three in
+New Zealand and one each in Barbados, Bermuda, Hong Kong, Malta and
+the United Kingdom. Some jurisdictions were included in earlier rounds
+on other subjects.
+
+VSO checked every recipient and message body in sent mail. By **19:38:08 JST
+on 28 December**, VSO had matched **20 authenticated automatic replies**
+to 20 offices. Eight acknowledged receipt, eight gave holiday or absence
+information and four provided instructions or response times. Each office
+appears once. A notice that also confirmed receipt counts as an acknowledgement.
+
+Four of the 20 replies lacked message references. VSO matched the
+authenticated sender address and the original subject in each case.
+Three others came from a different mailbox at the same domain and
+referenced the original message.
+
+One further notice matched the subject and original message identifier
+but failed sender authentication. VSO left receipt unconfirmed for that
+office. The other **45 offices** had sent no observed reply or failure
+notice. VSO had seen no delivery failure, staff answer, technical
+assessment or formal acceptance in this round. Automated notices do
+not indicate endorsement. Contact details and correspondence remain private.
+
+## 日本語
+
+### 名簿検索で該当なし。どこまで言えるか
+
+ある紹介サイトが、検索結果が0件だった画面を根拠に「この栄養士は免許を持っていない」と
+掲載しようとしています。編集者は、公開する前に何を確認すべきでしょうか。
+
+架空の名簿で、D17は一つの栄養士免許を指す番号です。クリニックの紹介ページには
+D17と、クリニックの所在地である東市が載っています。一方、名簿の市名は免許に
+登録された住所を指します。両者が同じとは限りません。
+
+| 照会と時刻 | 名簿の版 | 免許番号 | 市の指定 | 結果 |
+| --- | --- | --- | --- | --- |
+| A　10時00分 | 4月8日版 | D17 | 東市 | 検索完了。該当0件。 |
+| B　10時02分 | 4月8日版 | D17 | なし | 検索完了。該当1件。D17は有効で、登録地は西市。 |
+| C　10時04分 | 不明 | D17 | なし | 応答を受け取る前にタイムアウト。 |
+
+**A** から分かるのは、二つの条件を同時に満たす記録がなかったことです。
+免許の有無はまだ分かりません。
+
+**B** では名簿の版を変えず、市の指定だけを外しました。記事には、
+**「4月8日版の名簿で、免許D17は有効と表示され、登録地は西市だった」**と書けます。
+紹介ページの番号に誤記がある可能性もあるので、本人の資格として紹介する前に
+名簿の名義とプロフィールを照合します。
+
+**C** は免許について新しい情報を与えません。タイムアウトを記録し、該当件数は空欄にします。
+ここに0を入れると、通信の失敗が「名簿に該当なし」という記録に変わってしまいます。
+
+#### 再確認できるように残す項目
+
+AIの原文、名簿名と版、照会時刻、検索項目と絞り込み条件、処理の成否、返された件数を残し、
+訂正文は別に保存します。AとBの間に名簿が更新された場合、市の指定だけが結果を変えたと
+断定することはできません。
+
+[検証用ワークシート][worksheet]に最初の判断とその後の修正を記入できます。
+[前回の例][previous-ja]では、ある時点での資格の確認方法を扱いました。
+どちらも[VAP v1.2.0 Draft 3][spec]を使った検証例です。
+
+### 照会結果
+
+12月28日、VeritasChain Standards Organization（VSO）は、**8つの国・地域の66窓口**に
+1通ずつメールを送りました。架空のAI要約を示し、各窓口の所管に応じて、参照できる公開資料や
+検索方法を尋ねました。実在する個人の免許照会は依頼していません。
+
+| 主な照会内容 | 心理職 | カイロプラクティック | 栄養士・栄養分野 | 計 |
+| --- | ---: | ---: | ---: | ---: |
+| 該当なしと表示された際に何を確認するか | 9 | 8 | 8 | 25 |
+| 記録が裏付ける職名や資格は何か | 6 | 6 | 9 | 21 |
+| 検索結果がどの時点・期間を示すか | 7 | 7 | 6 | 20 |
+| **窓口数** | **22** | **21** | **23** | **66** |
+
+米国46、カナダ12、ニュージーランド3、バルバドス、バミューダ、香港、マルタ、
+英国が各1窓口です。過去に別分野で照会した国・地域も含みます。
+
+送信済みの全件で宛先と本文を確認しました。**12月28日19時38分08秒（日本時間）**時点で、
+**20窓口から送信元を認証できた自動返信**がありました。受信確認8件、休業・不在の案内8件、
+手続や回答時間の案内4件です。1窓口を1件とし、受信確認と休業案内を兼ねるものは
+受信確認に含めました。
+
+このうち4件は返信元を示す参照情報がなかったため、認証済みの送信元アドレスと元の照会の
+件名で照合しました。別の3件は同じドメインの別アドレスから届き、元のメールへの参照が
+一致しました。
+
+ほかに1件、件名と元のメールの識別情報が一致したものの、送信元の認証を通らなかった通知があり、
+この窓口の受信は未確認としました。残る**45窓口**では返信も不達通知も確認していません。
+今回の照会で不達通知、担当者からの回答、技術評価、正式受理は確認されていません。
+自動返信はVAPへの支持を示すものではありません。連絡先と個別の通信内容は非公開です。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
+[worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md
+[previous]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/disclosures/2026-12-28-vap-therapy-registers.md
+[previous-ja]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/disclosures/2026-12-28-vap-therapy-registers.md#日本語
