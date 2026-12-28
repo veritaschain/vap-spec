@@ -262,6 +262,12 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[Did the agent write to the live page?](./experiments/publication-review/for-review/destinations.md)
+An editor authorized a preview. The same AI summary appears on the live page before and after a retry.
+Use 12 synthetic service exports to check where the writes landed and when permission expired.
+[Worked examples](./disclosures/2026-12-29-vap-publication-review.md) ·
+[日本語](./disclosures/2026-12-29-vap-publication-review.md#日本語)
+
 [The system recorded a block. Did anything get through?](./disclosures/2026-12-26-vap-decisions-and-outcomes.md)
 Compare three identical decisions with three different ledger findings. Then trace an approval,
 a payment after a timeout and a corrected AI summary back to the records that support each claim.

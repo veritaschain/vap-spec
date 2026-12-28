@@ -12,6 +12,10 @@ reading the worked examples. All five exercises are available without Python.
 Can the same sentence be reused after a correction? Did a hold identify the change?
 原文の訂正後に同じ要約を再利用できるか、保留の理由から版の違いを特定できるかを検討します。
 
+[Which page did the service write to? / 実際の書き込み先はどちらか](for-review/destinations.md)
+Compare 12 destination and retry cases with the same visible text.
+[Review questions and results / 論点と検証結果](../../disclosures/2026-12-29-vap-publication-review.md)
+
 An editor changes a sample plan from **3 exports per week** to **5**. The approval covers 3.
 The gate says **hold**. The publisher says it held the edit. What did the observer see at hour 41?
 
