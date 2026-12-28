@@ -899,6 +899,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Whose permit is it?](./disclosures/2026-12-26-vap-food-safety.md#whose-permit-is-it)
   A shop keeps its address. Check who holds the permit before carrying its status into a new listing.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#営業者が替わった後の許可は誰のものか)).
+  [Which run does the code identify?](./disclosures/2026-12-26-vap-food-safety.md#which-run-does-the-code-identify)
+  A bulletin drops the last character. Two production runs now share the displayed code.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#末尾が欠けた製造コードでどの製造分を特定できるか)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision

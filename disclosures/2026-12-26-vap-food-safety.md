@@ -187,6 +187,34 @@ reply to VSO’s thanks adds no further office or staff answer. The
 published exchanges account for **91 emails** from VSO (84 initial
 enquiries, 2 replacements and 5 replies).
 
+## Which run does the code identify?
+
+An office explained that it does not offer consultations and pointed
+to public information on food labelling and licensing. VSO thanked the
+office and confirmed that the comparison below is VSO’s own exercise.
+The office did not assess the example or VAP.
+
+In this fictional example, the packages carry **R42A** and **R42B**.
+The saved notice names **R42B**. The AI bulletin shows **R42**.
+
+| Evidence | What a reviewer can establish |
+| --- | --- |
+| Bulletin and packages | Both codes start with R42. The bulletin alone cannot distinguish the runs. |
+| Add the dated notice | The notice identifies R42B. The bulletin omits the character that selects that run. |
+
+Keep the complete package codes, the notice revision and the distributed
+bulletin together. To find where the character disappeared, compare the
+input, the generated text and the displayed version. The published
+shortening alone cannot identify which step removed it.
+
+**Published exchanges at 07:01 JST on 29 December 2026.** Of the **84**
+bodies contacted, **4** provided guidance or public references, **2**
+forwarded enquiries and **23** appear with automatic notices only.
+This office moved from automatic notices to public references. A second
+automatic acknowledgement after VSO’s thanks adds no office or staff
+reply. VSO sent **92 emails** in the published exchanges (84 initial
+enquiries, 2 replacements and 6 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -347,6 +375,29 @@ VSOは当初の照会84通、代替宛先への送信2通、返信4通の**計90
 案内が**3機関**、転送が**2機関**、自動通知のみが**24機関**です。今回の窓口からは
 先に休業通知が届いていました。お礼に対する自動返信で機関数や担当者回答数は増えません。
 公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信5通の**計91通**です。
+
+### 末尾が欠けた製造コードでどの製造分を特定できるか
+
+窓口から、個別相談には対応していないとの説明と、食品表示や許可に関する公開資料の案内が
+ありました。VSOはお礼を伝え、以下の比較はVSO独自の演習として扱うと回答しました。
+窓口はこの例やVAPを評価していません。
+
+架空の例で、二つの包装にはそれぞれ **R42A** と **R42B** が印字されています。
+保存した告知には **R42B**、AIを使って配信した記事には **R42** とあります。
+
+| 手元の記録 | 確認できること |
+| --- | --- |
+| 配信記事と包装 | どちらのコードもR42で始まる。記事だけでは製造分を区別できない。 |
+| 日付の分かる告知を追加 | 告知が指定しているのはR42B。記事では製造分を区別する末尾の文字が抜けている。 |
+
+包装のコード全文、告知の版、配信時の記事を一緒に残します。どこで文字が抜けたかを調べるには、
+入力、生成した文章、表示した内容を比べます。配信結果だけでは、どの段階で抜けたかは分かりません。
+
+**2026年12月29日7時01分（日本時間）時点の公開分**では、照会先**84機関**のうち、
+確認方法や公開資料の案内が**4機関**、転送が**2機関**、自動通知のみが**23機関**です。
+今回の窓口は自動通知のみから公開資料の案内に移しました。お礼に対する再度の自動受付で
+機関数や担当者回答数は増えません。公開分のVSOの送信は当初の照会84通、代替宛先への
+送信2通、返信6通の**計92通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md
