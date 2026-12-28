@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [What does a search with no matches establish?](./disclosures/2026-12-28-vap-register-searches.md)
+  Repeat a license search with one filter removed. Compare the result
+  with a timed-out request and decide what the directory can publish.
+  ([日本語](./disclosures/2026-12-28-vap-register-searches.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-register-searches.md#enquiry-results)
+  cover 66 regulatory offices in eight jurisdictions.
+
 - [Was the therapist licensed on the visit date?](./disclosures/2026-12-28-vap-therapy-registers.md)
   Compare the visit log with a later lookup and the license history.
   What changes if the effective date turns out to be an upload date?
