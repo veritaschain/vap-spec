@@ -178,6 +178,13 @@ Arrival at the new mailbox is unconfirmed. No staff reply or delivery
 failure was observed for these 30 emails by that time. Sending and automatic
 notices do not establish formal acceptance, technical review or endorsement.
 
+At **14:10 JST**, a sixth office had acknowledged receipt automatically.
+The reply came from another government domain and matched the original
+subject and function. VSO counted it against the same enquiry. The afternoon
+total remained **30 emails**. The six notices comprised three acknowledgements,
+two absence notices and one forwarding notice. No staff reply or delivery
+failure had appeared for this round.
+
 [Draft at dispatch][round3spec] · [Review worksheet][round3sheet]
 
 ## 日本語
@@ -331,6 +338,12 @@ VAPの技術評価は含まれていません。
 受信通知2通、不在通知2通、新窓口への転送案内1通です。転送先への到達は未確認で、
 再送はしていません。午後の30通について、同時点で担当者からの回答や不達通知は
 確認していません。送信と自動通知だけでは正式受理、技術評価、推奨の有無は分かりません。
+
+**14時10分（日本時間）時点**で、さらに1窓口から受信通知を確認しました。
+送信先とは異なる行政機関のドメインから届きましたが、件名と担当業務が一致したため、
+元の照会に紐付けました。午後の送信数は**30通**のままです。自動通知は6窓口から
+計6通で、受信3通、不在2通、転送案内1通です。担当者の回答や不達通知は
+この時点でも確認していません。
 
 [午後の送信時の仕様案][round3spec] · [検証用ワークシート][round3sheet]
 
