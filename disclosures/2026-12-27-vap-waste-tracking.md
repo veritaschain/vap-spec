@@ -97,6 +97,22 @@ up from 4. The other **36** had sent no reply or notice. VSO sent **46 emails** 
 how to find a field. It gives no assessment of VAP. The next group of
 50 offices has its own count.
 
+## When did treatment take place?
+
+A sixth office in the 27 December group had no public guidance that
+explained when to count both receipt and treatment. VSO thanked the
+office and explained how it would check a shipment received near the
+end of one reporting year and treated in the next.
+
+The receipt establishes when the shipment arrived. To assign the
+quantity to a year of treatment, look for a treatment date linked to
+that shipment. An annual total alone cannot supply that link.
+
+At **16:08 JST on 28 December**, staff at **6 of 41 offices** had replied.
+The other **35** had sent no reply or notice. VSO sent **47 emails**
+(41 enquiries and 6 replies). This exchange gave no assessment of VAP.
+The two rounds started on 28 December have separate counts.
+
 ### 28 December 2026 · 50 further enquiries
 
 VSO checked 50 additional messages in the sending account, one per office.
@@ -277,6 +293,19 @@ P2では、再生利用の時刻と記録が参照可能になった時刻の両
 **12月28日10時02分（日本時間）時点**で、**41窓口**のうち担当者から回答のあった窓口は4から**5**に増えました。
 残る**36窓口**からは返信も通知も確認していません。VSOの送信は初回照会41通と返信5通の**計46通**です。
 今回の回答は項目の確認方法に関するもので、VAPの評価は示されていません。次の50窓口は別に集計しています。
+
+### 受入れと処分の年度が異なるとき
+
+12月27日の照会に対し、新たに1窓口から、受入量と処分量の計上時期をともに確認できる
+公表資料は保有していないとの回答がありました。VSOはお礼を伝え、年度末に受け入れて
+翌年度に処分した場合の確認方法を説明しました。
+
+受入記録から分かるのは、搬入された日です。処分量をどの年度に含めるかを確かめるには、
+その搬入に対応する処分日の記録を探します。年間の合計だけでは個別の搬入との対応は分かりません。
+
+**12月28日16時08分（日本時間）時点**で、**41窓口のうち6窓口**から担当者の回答があり、
+**35窓口**からは返信も通知もありません。VSOは照会41通と返信6通の**計47通**を送りました。
+今回の回答にVAPの評価は含まれていません。12月28日に開始した2回の照会は別集計です。
 
 ### 2026年12月28日の追加照会
 

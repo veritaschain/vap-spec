@@ -136,6 +136,26 @@ VSO’s clarification was the eighth follow-up. VSO sent **250 emails**
 in all, comprising 242 enquiry emails and eight follow-ups. The three
 web submissions are counted separately.
 
+## Did the hours change?
+
+An AI report flags fewer discrepancies after a change to a standby
+entry. The total hours stay the same. In this fictional example, a
+reviewer can compare the start and end times for the affected interval,
+the category assigned to it and the rule used in each report.
+
+An office in group 3 forwarded VSO's question to a specialist team.
+VSO sent thanks and awaits a reply about the example. The referral
+confirms routing only. It gives no technical assessment of VAP.
+
+At **16:08 JST on 28 December**, **2 of 30** enquiries in group 3 had
+drawn staff replies, **14** had automatic acknowledgements only and
+**14** had no notice or reply. VSO sent **32 emails** in this group.
+
+Across the **7 groups** opened on 24 December, **8 enquiries** had drawn
+**10 staff emails**. With **1** separate web reply, the total was **11**
+staff replies. VSO sent **251 emails** (242 enquiries and 9 follow-ups).
+The **3** web submissions remain separate.
+
 ## Did the system check approval before posting?
 
 In VSO’s fictional example, a reviewer approves the invoice at 09:55.
@@ -279,6 +299,22 @@ VSOは**照会メール242通**と**追加連絡6通**の**計248通**を送り�
 
 今回の説明はVSOからの8通目の追加連絡です。照会メール242通と追加連絡8通で
 送信は**計250通**となりました。公式フォームへの提出3件は別に数えています。
+
+### 勤務時間と区分のどちらが変わったか
+
+待機時間の記録を変更した後、勤務時間の合計は同じでも、AIが指摘した不一致が減りました。
+この架空の例では、変更した時間帯の開始・終了時刻、勤務区分、各報告で使った判定規則を
+変更前後で照合します。
+
+第3回の照会先から、担当部署に質問を転送したと連絡がありました。VSOはお礼を伝え、
+事例についての回答を待っています。確認できたのは転送までで、VAPの技術評価は含まれていません。
+
+**12月28日16時08分（日本時間）時点**で、第3回の**30件のうち2件**に担当者から返信があり、
+自動受付のみが**14件**、通知も返信もないものが**14件**です。VSOの送信は第3回で**計32通**です。
+
+12月24日に開始した**全7回**では、**8件**の照会に担当者から**10通**のメールが届きました。
+別にウェブ経由の回答が**1件**あり、担当者からの返信は**計11件**です。
+VSOの送信は照会242通とその後の連絡9通の**計251通**です。フォームでの提出**3件**は別に数えています。
 
 ### 記帳の前に承認を確認したか
 

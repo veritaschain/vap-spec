@@ -135,6 +135,24 @@ separate. VSO's reply brought the total to **112 transmissions**
 (111 emails and 1 form). This was the first staff response in this group.
 It identified a source and gave no assessment of the proposed method or VAP.
 
+## Does a similar image show an amendment?
+
+In a fictional example, an image search returns similar logos filed by
+different applicants. An AI summary calls one a revision of the other.
+To support that statement, a reviewer would need an amendment record
+linking the two images to the same application. A visual match alone
+leaves the relationship unverified.
+
+A second office asked to see the search results and the AI summary.
+VSO clarified that both were fictional and asked where to find public
+guidance on the application history. That question remains open.
+
+At **16:08 JST on 28 December**, VSO had received **31 messages concerning
+28 of 109 offices**, including delivery reports. **81** had sent no reply
+or notice. **1** delivery failure remained unresolved. VSO had made
+**113 transmissions** (112 emails and 1 form). The **2** staff responses
+were a source referral and a request for details. Neither assessed VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -246,6 +264,21 @@ VSOはお礼を伝え、要約の根拠をどうたどるか説明しました�
 **109窓口**のうち、返信も通知もないのは**82窓口**です。**未解決の不達1件**は別に集計しています。
 VSOの返信を含め、送信はメール111通とフォーム1件の**計112回**です。
 この集計で初めて届いた担当者の回答は参照先の案内で、提案した方法やVAPへの評価は含まれていません。
+
+### 画像が似ていれば補正といえるか
+
+架空の例で、画像検索に異なる出願人の似たロゴが2点表示され、AIが一方をもう一方の
+補正後の図と説明しました。この説明を裏付けるには、同じ出願の補正履歴から、
+どの図をどの図に差し替えたかを確認する必要があります。見た目の類似だけでは未確認です。
+
+2窓口目の担当者から、検索結果とAIの要約を確認したいとの連絡がありました。
+VSOは両方とも架空の例だと説明し、出願履歴の確認方法を示す公開資料について尋ねました。
+引き続き回答を待っています。
+
+**12月28日16時08分（日本時間）時点**で、不達通知を含む受信は**109窓口のうち28窓口に関する31通**です。
+返信も通知もないのは**81窓口**で、未解決の不達は**1件**です。VSOの送信はメール112通と
+フォーム1件の**計113回**です。担当者からの**2件**は参照先の案内と詳細の確認依頼で、
+いずれもVAPの評価は含みません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

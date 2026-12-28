@@ -418,6 +418,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What does a blank site entry establish?](./disclosures/2026-12-27-vap-manifest-return.md#what-does-a-blank-site-entry-establish)
   A carrier can appear in a permit register even when its transfer sites do not.
   ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#積替え保管場所が検索結果に出ないとき)).
+  [Which records does the count include?](./disclosures/2026-12-27-vap-manifest-return.md#which-records-does-the-count-include)
+  Check the scope of a count before using it as a total across reporting channels.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#紙の交付枚数に電子分も含まれるか)).
 
 - [Did the facility recycle all 10 tonnes?](./disclosures/2026-12-27-vap-waste-tracking.md)
   Review a corrected receipt and two recycling records. The quantities add
@@ -439,6 +442,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Where does the permit show storage?](./disclosures/2026-12-27-vap-waste-tracking.md#where-does-the-permit-show-storage)
   A fifth office explained why a search result alone cannot settle a storage question.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#積替え保管の許可をどこで確かめるか)).
+  [When did treatment take place?](./disclosures/2026-12-27-vap-waste-tracking.md#when-did-treatment-take-place)
+  Check the treatment date before assigning a year to a quantity.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#受入れと処分の年度が異なるとき)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -455,6 +461,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which terms applied to the booking?](./disclosures/2026-12-27-vap-travel-registers.md#which-terms-applied-to-the-booking)
   Check the version shown at booking separately from the operator's registration.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#予約に適用された約款はどの版か)).
+  [Which list supports a licence claim?](./disclosures/2026-12-27-vap-travel-registers.md#which-list-supports-a-licence-claim)
+  Match the property and date to the list that records the relevant procedure.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#届出と許可のどちらを確認したか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -530,6 +539,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which date did the AI use?](./disclosures/2026-12-27-vap-ip-records.md#which-date-did-the-ai-use)
   Keep the version the AI used and check registration separately.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#aiが参照したのは何の日付か)).
+  [Does a similar image show an amendment?](./disclosures/2026-12-27-vap-ip-records.md#does-a-similar-image-show-an-amendment)
+  A search can find a similar logo. The application history must supply the link.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#画像が似ていれば補正といえるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -610,6 +622,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   By 27 December, staff had sent nine emails across seven enquiries and one reply through a web form.
   VSO sent 250 emails, including eight follow-ups
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#一つの照会に担当者から返信が2通届いた場合)).
+  [Did the hours change?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-hours-change)
+  The total can stay the same when a standby entry changes category.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#勤務時間と区分のどちらが変わったか)).
   [Did the system check approval before posting?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-system-check-approval-before-posting)
   Compare the time of approval with the time the system checked it
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#記帳の前に承認を確認したか)).

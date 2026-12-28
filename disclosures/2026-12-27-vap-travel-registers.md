@@ -119,6 +119,22 @@ guidance. **34** had sent automatic notices only and **1** had sent a
 timing notice of unclear origin. For **73**, VSO had seen neither a reply
 nor a delivery failure. VSO sent **116 emails** (112 enquiries and 4 replies).
 
+## Which list supports a licence claim?
+
+A fifth office pointed to separate lists for home-sharing notifications
+and lodging licences. VSO thanked the office and explained that it would
+record which list the AI used and the date that list covered.
+
+For a claim that a property held a licence on the booking date, match
+the property to the licence list for that date. A notification entry
+alone leaves the licence status open. VSO checked no individual property.
+
+At **16:08 JST on 28 December**, **5 of 112 offices** had provided staff
+guidance, **34** had sent automatic notices only and **1** had sent a
+timing notice of unclear origin. For **72**, VSO had seen neither a reply
+nor a failure notice. VSO sent **117 emails** (112 enquiries and 5 replies).
+The latest response identified sources and gave no assessment of VAP.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -225,6 +241,20 @@ VSOの例では、まず住宅の所在地から届出先を特定し、その�
 **12月28日15時09分（日本時間）時点**で、**112窓口のうち4窓口**から担当者の案内がありました。
 自動通知のみが**34窓口**、自動送信かどうか不明の回答時期の案内が**1窓口**、
 返信も不達通知もないのが**73窓口**です。VSOの送信は照会112通と返信4通の**計116通**です。
+
+### 届出と許可のどちらを確認したか
+
+5窓口目の担当者から、住宅宿泊事業の届出一覧と旅館業の許可施設一覧の案内がありました。
+VSOはお礼を伝え、AIが参照した一覧の種類と基準日を記録する旨を返信しました。
+
+予約日に旅館業の許可があったという説明を確かめるには、その日を対象とする許可施設一覧で
+同じ施設を照合します。届出一覧の記載だけでは許可の有無は未確認です。
+VSOは個別の施設を調べていません。
+
+**12月28日16時08分（日本時間）時点**で、**112窓口のうち5窓口**から担当者の案内がありました。
+自動通知のみが**34窓口**、自動送信かどうか不明の回答時期の案内が**1窓口**、
+返信も不達通知もないのが**72窓口**です。VSOの送信は照会112通と返信5通の**計117通**です。
+今回の案内は参照先に関するもので、VAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
