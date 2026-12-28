@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which apple lots does the certificate cover?](./disclosures/2026-12-28-vap-agricultural-labels.md)
+  Match the product and packing site to the certificate in force on the
+  packing date. Check what a later amendment changes for each lot.
+  ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-agricultural-labels.md#enquiry-results)
+  cover 33 emails to public offices in 17 countries.
+
 - [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
   Check a contractor register and a set of completion reports. One report
   arrives in July for work done in June. What can the reviewer now confirm?
