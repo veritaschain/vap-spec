@@ -107,6 +107,11 @@ algorithm registry (R8), a common Evidence Pack container, and the value of `vap
   an Internet-Draft. It was published as [RFC 10103](https://www.rfc-editor.org/info/rfc10103) in
   December 2026; see the [v1.2 known issues](../../spec/v1.2/README.md#known-issues-in-v12-informative).
   Recorded 25 December 2026 (JST). The draft text is unchanged.
+- **Wording to correct:** §11.4 and Appendix D (F-1), reproduced from the baseline, say that the
+  ITU-T SG17 liaison statement was "returned by the TSB". The emails record that SG17 planned no
+  follow-up and that the document was not registered; see the
+  [correspondence record](../../disclosures/2026-12-28-itu-t-correspondence.md).
+  Recorded 28 December 2026 (JST). The draft text is unchanged.
 
 ## Files
 
