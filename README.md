@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
+  Two records name the same broker. Test what a later team roster can establish about an earlier date.
+  ([日本語](./disclosures/2026-12-29-vap-register-relationships.md#日本語))
+  [Nine replies to earlier enquiries](./disclosures/2026-12-29-vap-register-relationships.md#what-we-learned-from-nine-earlier-enquiries)
+  identify useful records and their limits.
+  [New enquiries](./disclosures/2026-12-29-vap-register-relationships.md#enquiry-results) cover 16 offices in Japan and six US boards.
+
 - [Which trade received the score of 814?](./disclosures/2026-12-29-vap-contractor-scores.md)
   An AI summary gives a paving contractor the score from a different row.
   Hide the paving score and check what the remaining records support.
