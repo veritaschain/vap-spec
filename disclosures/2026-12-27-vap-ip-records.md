@@ -213,6 +213,38 @@ staff responses. **78** had sent no reply or notice and **1** delivery
 failure remained unresolved. VSO made **117 transmissions** (116 emails
 and 1 form). Neither of the two new responses assessed VAP.
 
+## Which document contains the passage?
+
+In a fictional example, an AI report attributes a sentence to one patent
+publication. A search finds the wording in a translation of another
+document in the same family. Record the publication identifier, language
+and location of the passage for each copy. If the words appear only in
+the translation, cite that version and leave the attribution to the
+first publication unverified.
+
+An automated receipt assigned a reference to this existing enquiry.
+VSO matched it to the original message and awaits guidance. The receipt
+supplied no answer to the citation question and no assessment of VAP.
+
+## Did the correction add an application?
+
+Another office recommended its official bulletin and online search
+service. It also explained that it had no means to validate the accuracy
+of AI responses. VSO thanked the office and described a check for the
+fictional example.
+
+Compare the original notice and the correction with the application
+record. If both notices identify the same application and the correction
+changes only the applicant's name, record one application and the corrected
+name. Keep both issue references so a reader can repeat the comparison.
+
+At **19:04 JST on 28 December**, VSO had received **39 messages concerning
+33 of 109 offices**, including delivery reports. **8** offices had issued
+references and **7** had sent staff responses. VSO tracks these counts
+separately. **76** offices had sent no reply or notice. The **1** unresolved
+delivery failure remains among the 33. VSO made **118 transmissions**
+(117 emails and 1 form). The guidance gave no assessment of VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -383,6 +415,30 @@ VSOはお礼を伝え、2件の出願番号と公開文献の識別子をそれ�
 **12月28日18時35分（日本時間）時点**で、**109窓口のうち31窓口**について配信通知を含む**37通**を受信しました。
 担当者からの連絡は**6窓口**、返信も通知もないのは**78窓口**、未解決の不達は**1件**です。
 VSOの送信はメール116通とフォーム1件の**計117回**です。今回の2窓口からの回答にVAPの評価は含まれていません。
+
+### 引用した一節はどの文献にあるか
+
+架空の例では、AIがある特許公報から引用したとする一節が、同じ特許ファミリーに属する
+別の文献の翻訳版で見つかりました。両方の文献について、公開文献の識別子、言語、該当箇所を記録します。
+その表現が翻訳版でしか確認できなければ、出典はその翻訳版とし、最初の公報からの引用かどうかは未確認とします。
+
+この照会に管理番号を付けた旨の自動通知が届きました。VSOは元の照会との対応を確認し、
+回答を待っています。通知に引用方法への回答やVAPの評価は含まれていません。
+
+### 訂正で出願がもう1件増えたか
+
+別の窓口から、公式公報とオンライン検索サービスの案内がありました。
+AI回答の正確性を検証する手段は持ち合わせていないとの説明もありました。
+VSOはお礼を伝え、架空の事例での確認方法を説明しました。
+
+最初の公告と訂正の内容を出願記録と照合します。両方の出願番号が同じで、
+訂正されたのが出願人の名称だけなら、出願は1件と数え、名称の訂正を記録します。
+読者が照合を再現できるよう、両方の公報の掲載号を残します。
+
+**12月28日19時04分（日本時間）時点**で、**109窓口のうち33窓口**について配信通知を含む**39通**を受信しました。
+管理番号を発行した**8窓口**と、担当者から連絡があった**7窓口**は別々に集計しています。
+返信も通知もないのは**76窓口**で、未解決の不達**1件**は33窓口に含まれます。
+VSOの送信はメール117通とフォーム1件の**計118回**です。先方の案内にVAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

@@ -132,6 +132,23 @@ VSO would keep the site identifier, visit record and exact sentence
 together. A defensible summary is **“The record documents an inspection
 of warehouse W2.”** A claim about another site needs its own evidence.
 
+## How will the summary identify the site?
+
+VSO thanked the office for the guidance above and explained how it
+would make the scope clear. The summary would name warehouse W2. Its
+site code would link the statement to the inspection record, so a
+reader could check which premises the inspector visited.
+
+VSO also replied to the second referral about the translation of a
+notice. Both referrals still await answers. The warehouse guidance
+counts once, even though the exchange now includes a reply from VSO.
+
+At **19:04 JST on 28 December**, **1 of 84 bodies** had commented on the
+example, **2** had confirmed referrals and **25** had sent only automatic
+notices. Delivery remained unconfirmed for **56**. VSO sent **89 emails**
+(84 initial enquiries, 2 replacements and 3 replies). These exchanges
+provided no assessment of VAP.
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -249,6 +266,19 @@ AIは「事業者の業務全体が検査を受けた」と要約しました。
 VSOの検証例では、事業所の識別子、訪問記録、AIが生成した一文を対応付けます。
 この資料から書けるのは**「記録には倉庫W2の検査が記載されている」**までです。
 他の事業所に言及するには、その範囲を示す資料が必要です。
+
+### 要約で検査対象の事業所をどう示すか
+
+VSOは上記の助言にお礼を伝え、検査範囲をどう明示するか説明しました。
+要約には倉庫W2を明記し、事業所コードを使って該当する検査記録を参照できるようにします。
+これで読者は、検査員が訪れた事業所を確認できます。
+
+VSOは、注意喚起の翻訳に関する2件目の取次ぎにも返信しました。取次ぎ2件はいずれも回答待ちです。
+倉庫の事例については、VSOが返信した後も、先方からの助言を1件として数えています。
+
+**12月28日19時04分（日本時間）時点**で、**84機関のうち1機関**から設例への助言があり、
+**2機関**が取次ぎを連絡し、**25機関**は自動通知のみでした。**56機関**は到達未確認です。
+VSOの送信は初回84通、代替窓口宛て2通、返信3通の**計89通**です。VAPへの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md
