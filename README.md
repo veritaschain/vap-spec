@@ -386,10 +386,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   packing date. Check what a later amendment changes for each lot.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-agricultural-labels.md#enquiry-results)
-  cover 33 emails to public offices in 17 countries.
+  cover 35 emails to public offices in 17 countries (33 enquiries and 2 replies).
   [What does a conversion date establish?](./disclosures/2026-12-28-vap-agricultural-labels.md#what-does-a-conversion-date-establish)
   Check which product the record covers and when the stated labelling status applied.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#転換開始日から何が分かるか)).
+  [Does the entry cover the 2027 harvest?](./disclosures/2026-12-28-vap-agricultural-labels.md#does-the-entry-cover-the-2027-harvest)
+  Compare the date on the certificate with the date beside the parcel.
+  ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#2027年の収穫分も対象か)).
 
 - [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
   Check a contractor register and a set of completion reports. One report

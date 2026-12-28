@@ -2,6 +2,8 @@
 
 **28 December 2026 · [日本語](#日本語) · [Enquiry results](#enquiry-results)**
 
+[The 2027 harvest](#does-the-entry-cover-the-2027-harvest) · [2027年の収穫分](#2027年の収穫分も対象か)
+
 A distributor receives **320 cartons** of apples from one supplier.
 An AI summary says all 320 were packed under the supplier’s quality
 certificate. The latest directory entry lists both packing sites.
@@ -110,6 +112,25 @@ to the status. A parcel entry alone leaves the label on a particular
 shipment unresolved. For that claim, look for a link from the lot to
 the covered harvest and check the wording applicable on the relevant date.
 
+### Does the entry cover the 2027 harvest?
+
+At **19:30 JST on 28 December**, VSO thanked the office for the two
+examples and explained how it would check an AI summary of a later harvest.
+
+- **First certificate.** The entry names the parcels and lists both the
+  2026 and 2027 harvests as in conversion.
+- **Second certificate.** The certificate gives an overall expiry date of
+  **31 December 2027**. The entry for the land in conversion ends a year
+  earlier, on **31 December 2026**.
+
+For the second example, VSO would leave the status of the **2027 harvest**
+unverified until a record covers both the parcel and the harvest year.
+The earlier end date alone cannot tell the reviewer what status followed.
+
+VSO sent **35 emails** in this round (33 enquiries and 2 replies).
+Both staff messages came from **one office**. Its guidance concerned
+how to read a certificate. It gave no assessment of VAP.
+
 ## 日本語
 
 ### どのりんごが認証の対象か
@@ -200,6 +221,22 @@ VSOは照会33通と返信1通の**計34通**を送りました。資料の案�
 対応しています。証明書を横に読み、対象、適用基準、状態、有効期限を一組で記録し、
 状態に付いた注記も確認します。区画の記載だけでは、特定の出荷品の表示は判断できません。
 出荷ロットが対象の収穫物に結び付くか、該当日にどの表示が適用されるかを確認します。
+
+#### 2027年の収穫分も対象か
+
+**12月28日19時30分（日本時間）**、VSOは担当者に証明書の例を2点送っていただいたお礼を伝え、
+翌年の収穫分についてAIの要約をどう確認するか説明しました。
+
+- **1点目**では、対象区画が明記され、2026年と2027年の収穫分はいずれも「転換中」と記載されています。
+- **2点目**では、証明書全体の有効期限は**2027年12月31日**ですが、
+  対象農地の「転換中」の記載は1年前の**2026年12月31日**までです。
+
+2点目の例では、区画と収穫年の両方を確認できる記録が得られるまで、
+**2027年の収穫分**の状態は未確認とします。「転換中」の記載が終わる日だけでは、
+その後の状態は判断できません。
+
+VSOがこの回に送ったメールは、照会33通と返信2通の**計35通**です。
+担当者からの返信は**1窓口から2通**で、証明書の読み方に関する案内にVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/experiments/decision-and-outcome-worksheet.md
