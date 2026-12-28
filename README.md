@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which trade received the score of 814?](./disclosures/2026-12-29-vap-contractor-scores.md)
+  An AI summary gives a paving contractor the score from a different row.
+  Hide the paving score and check what the remaining records support.
+  ([日本語](./disclosures/2026-12-29-vap-contractor-scores.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-contractor-scores.md#enquiry-results)
+  cover 12 offices in Japan and three licensing boards in two US states.
+
 - [Which address belonged to the branch on 8 June?](./disclosures/2026-12-28-vap-branch-records.md)
   An AI summary pairs the head office address with the date a branch filed a notice.
   Hide the move date and check which claims the documents still support.
