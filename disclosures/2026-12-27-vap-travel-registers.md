@@ -166,6 +166,21 @@ guidance, **34** had sent automatic notices only and **1** had sent a timing not
 of unclear origin. For **70**, VSO had seen neither a reply nor a failure
 notice. VSO sent **119 emails** (112 enquiries and 7 replies).
 
+## Does the registration cover the whole home?
+
+An office pointed VSO to its registration guide. VSO thanked the
+office and explained how it would check a fictional listing.
+The host registered part of a home. An AI summary offers the whole
+home for a stay without the host. Check the space covered by the
+registration and the conditions on the host’s presence separately.
+The partial registration alone leaves the advertised stay unverified.
+
+By **01:20 JST on 29 December 2026**, **8 of 112 offices** had provided
+staff guidance, **34** had sent automatic notices only and **1** had
+sent a timing notice of unclear origin. **69** had sent no reply or
+failure notice. Including the latest thank-you, VSO sent **120 emails**
+(112 enquiries and 8 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -311,6 +326,18 @@ VSOは個別の施設を調べていません。
 自動通知のみが**34窓口**、自動送信か不明な回答時期の案内が**1窓口**です。
 **70窓口**からは返信も配信失敗通知も届いていません。
 VSOの送信は照会112通と返信7通の**計119通**です。
+
+### 住宅全体での宿泊まで登録の対象か
+
+窓口から登録手続きの案内があり、VSOはお礼を伝え、架空の物件情報を確認する方法を
+説明しました。住宅の一部を登録したのに、AIの要約はホストが不在でも住宅全体に
+泊まれるとしています。登録の対象となる空間とホストの在宅に関する条件を分けて確認します。
+一部の登録だけでは、広告どおりに宿泊できるかは未確認です。
+
+**2026年12月29日1時20分**（日本時間）までに、**112窓口中8窓口**から担当者の案内があり、
+自動通知のみが**34窓口**、自動送信か不明な回答時期の案内が**1窓口**でした。
+**69窓口**からは返信も配信失敗通知も届いていません。
+今回のお礼を含めたVSOの送信は照会112通と返信8通の**計120通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

@@ -159,6 +159,21 @@ office already counted. **35** offices had sent automatic notices only,
 **45** deliveries were unconfirmed and **1** failure remained open.
 VSO sent **90 emails** (86 enquiry emails and 4 replies).
 
+## Which grades did the new certificate cover?
+
+An office identified a public lookup for endorsements and grade
+ranges. VSO thanked the office and described how to check a transfer.
+In the example, an AI summary copies the grades from an earlier
+certificate. Keep those grades with the issuing jurisdiction until
+the new entry confirms the range it covers. A reviewer can record
+the earlier range while leaving the new one unverified.
+
+By **01:20 JST on 29 December 2026**, **3 of 83 offices** had sent
+**5 staff replies**. **35** offices had sent automatic notices only,
+**44** deliveries remained unconfirmed and **1** failure was unresolved.
+Including the latest thank-you, VSO sent **91 emails** (86 enquiry
+emails and 5 replies). VSO checked no individual teacher’s record.
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -282,6 +297,18 @@ VSOはお礼を伝え、要約が指す日に認定が有効だったか、学�
 **計4通**届きました。今回は既に数えた窓口からの追加回答です。自動通知のみが**35窓口**、
 到達未確認が**45窓口**、配信失敗の未解消が**1窓口**です。
 VSOは照会86通と返信4通の**計90通**を送りました。
+
+### 移転先の資格が対象とする学年はどこで確認するか
+
+別の窓口から、認定内容と対象学年を確認できる公開検索の案内がありました。
+VSOはお礼を伝え、移転時の確認方法を説明しました。架空の例ではAIが以前の資格証明書から
+対象学年を転記しています。その範囲は元の資格を発行した地域の記録に残し、
+移転先の登録情報で対象学年が確認できるまで、新たな資格の範囲は未確認とします。
+
+**2026年12月29日1時20分**（日本時間）までに、**83窓口中3窓口**から担当者の返信が
+**計5通**届きました。自動通知のみが**35窓口**、到達未確認が**44窓口**、
+配信失敗の未解消が**1窓口**です。今回のお礼を含めたVSOの送信は照会86通と返信5通の
+**計91通**です。VSOは個別の教員の登録を調べていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md

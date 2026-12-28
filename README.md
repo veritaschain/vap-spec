@@ -539,6 +539,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the permit change take effect?](./disclosures/2026-12-27-vap-waste-tracking.md#when-did-the-permit-change-take-effect)
   A public notice describes a proposed change. Look for the dated decision covering that activity.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#許可の変更はいつ発効したか)).
+  [What does the transporter registration cover?](./disclosures/2026-12-27-vap-waste-tracking.md#what-does-the-transporter-registration-cover)
+  The registration gives dates for transport. A claim about treatment needs evidence for the site.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#運搬業の登録から処理施設の権限まで分かるか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -564,6 +567,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Whose permit covers the stay?](./disclosures/2026-12-27-vap-travel-registers.md#whose-permit-covers-the-stay)
   An old listing can still display a permit after a property changes hands.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#宿泊日に有効な許可は誰のものか)).
+  [Does the registration cover the whole home?](./disclosures/2026-12-27-vap-travel-registers.md#does-the-registration-cover-the-whole-home)
+  Check both the space covered by the entry and whether the host will be present.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#住宅全体での宿泊まで登録の対象か)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -616,6 +622,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which dates cover the endorsement?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-dates-cover-the-endorsement)
   Check the dates on the certificate separately from the steps for submitting it.
   ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#認定の有効期間はどの日付で確かめるか)).
+  [Which grades did the new certificate cover?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-grades-did-the-new-certificate-cover)
+  Check the grade range in the receiving jurisdiction before carrying it over from another certificate.
+  ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#移転先の資格が対象とする学年はどこで確認するか)).
 
 - [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
   A licence, an assignment and a completion record leave the supervisor

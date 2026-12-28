@@ -234,6 +234,22 @@ notices only and **23** had sent no reply or notice. VSO sent
 **31 emails** in this round (30 enquiries and 1 reply).
 The three rounds still account for **121** initial enquiries.
 
+## What does the transporter registration cover?
+
+A second office in the morning round directed VSO to a public
+transporter profile for the effective and expiry dates. VSO thanked
+the office and explained how it would use those dates in the example.
+They establish the registration period for transport. To say that
+the business may also treat waste at its depot, look for a record
+covering treatment at that site. That question remains open.
+
+By **01:20 JST on 29 December 2026**, staff at **2 of 50 offices** had
+replied. Both had already sent automatic notices. The **12 automatic
+messages** still came from **11 offices**, leaving **9** with automatic
+notices only and **39** with neither. Including the latest thank-you,
+VSO sent **52 emails** (50 enquiries and 2 replies) in the morning
+round. The afternoon totals are unchanged.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -432,6 +448,18 @@ VSOはお礼を伝え、公文書の請求は行っていません。
 担当者の返信があり、自動通知のみが**6窓口**、返信も通知もないのが**23窓口**です。
 VSOはこの回で照会30通と返信1通の**計31通**を送りました。
 3回の当初照会は引き続き**計121通**です。
+
+### 運搬業の登録から処理施設の権限まで分かるか
+
+午前の照会先のうち、別の窓口から、運搬業の登録の発効日と有効期限を公開の登録情報で
+確認できると案内がありました。VSOはお礼を伝え、架空の例での日付の使い方を説明しました。
+この日付で分かるのは運搬業の登録期間です。事業者が自社の拠点で廃棄物の処理もできると
+記すには、その場所での処理を対象とする記録が必要です。処理の権限は未確認です。
+
+**2026年12月29日1時20分**（日本時間）までに、午前の**50窓口中2窓口**から担当者の回答があり、
+いずれも既に自動通知を送った窓口でした。自動通知は引き続き**11窓口から12通**で、
+自動通知のみが**9窓口**、どちらもないのが**39窓口**です。
+今回のお礼を含めた午前の回の送信は照会50通と返信2通の**計52通**です。午後の集計は変わりません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md
