@@ -1,0 +1,95 @@
+# Which brokerage did the agent represent on 7 May?
+
+[日本語](#日本語) · [Enquiry results](#enquiry-results) · [Earlier example on listing revisions][previous]
+
+An AI summary of a 7 May advertisement says the agent represented **South**.
+The archived advertisement names **North**. Which name can an editor publish?
+
+## Repair the claim in two steps
+
+This fictional example shows how a reviewer can use the [Verifiable AI Provenance Framework (VAP)][spec]
+to record what was known at each decision. The names and register entries are invented.
+
+| Evidence available to the editor | What the evidence supports |
+| --- | --- |
+| 7 May · An archived listing shows agent A29 under North’s logo. | The listing displayed North’s name. The logo alone leaves the affiliation open. |
+| 14 May · A public lookup for A29 shows South in a field labelled “Current brokerage”. Both firms have active entries. | The lookup identifies South on 14 May. It gives no start date. |
+| 16 May · A dated history for A29 shows North through 9 May and South from 10 May. | The history supports North on 7 May and explains why the later lookup showed South. |
+
+**On 14 May**, save the original AI wording and the dated lookup. The editor can write
+“The 7 May listing names North. The register showed South on 14 May.”
+Leave the agent’s affiliation on 7 May open if the register offers no history.
+
+**On 16 May**, add the newly available history and record the effective dates separately
+from the date the editor found them. The editor can now write
+“The register records A29 with North on 7 May and a move to South on 10 May.”
+
+**Check the public result.** Save a dated copy of the listing after the edit. If a second portal
+still says South on 7 May, keep that discrepancy open. Use the [decision and outcome worksheet][worksheet]
+to record what each portal displayed and when it was checked.
+
+## Enquiry results
+
+On 28 December 2026, VeritasChain Standards Organization (VSO) contacted **12 real estate
+licensing offices in 12 US states**. Each enquiry asked where an editor could check a
+specific claim in an AI summary using public information.
+
+| Question | Emails | Web forms | Offices |
+| --- | ---: | ---: | ---: |
+| What evidence connects a salesperson to a brokerage? | 4 | 1 | 5 |
+| Which license title or holder does the entry identify? | 4 | 0 | 4 |
+| Which period does the license information cover? | 3 | 0 | 3 |
+| **Total** | **11** | **1** | **12** |
+
+At **20:10:12 JST**, VSO had checked all 11 emails against the sent copies and seen
+one submission confirmation on the official form. The confirmation records a submission.
+No staff reply, email acknowledgement or delivery failure had been observed for this group.
+Delivery to the 11 email recipients remains unconfirmed. VSO has no evidence of formal
+acceptance, technical assessment or endorsement. The figures exclude unsent enquiries
+and the [earlier property enquiries][previous].
+
+## 日本語
+
+### 5月7日の掲載時点で、担当者はどの仲介会社に所属していたか
+
+5月7日の物件広告をAIが要約し、「担当者の所属は南社」と書きました。
+保存していた広告には北社の名前があります。編集者はどこまで断定できるでしょうか。
+
+以下は、判断の時点ごとにどの資料を使えたかを[VAPの仕様草案][spec]に沿って記録するための架空例です。
+会社名、登録番号、登録履歴はすべて架空です。
+
+| 編集者が確認した資料 | その時点で確認できること |
+| --- | --- |
+| 5月7日 · 保存した広告に北社のロゴと担当者A29の名前が並ぶ | 広告に北社が表示されていた。ロゴだけでは所属は分からない。 |
+| 5月14日 · A29の登録簿の「現在の所属先」欄は南社。両社とも登録は有効 | 14日の表示は南社。所属の開始日は分からない。 |
+| 5月16日 · A29の履歴に、9日まで北社、10日から南社とある | 7日の登録上の所属先は北社。14日に南社と表示された理由も説明できる。 |
+
+**5月14日の修正**　AIの原文と照会日の分かる登録簿の記録を残し、「7日の広告には北社と記載され、14日の登録簿には南社と表示された」と書きます。
+履歴を確認できなければ、7日の所属は未確認のままにします。
+
+**5月16日の追記**　履歴を確認した日と異動の発効日を別々に記録します。
+ここで初めて「登録履歴によると、A29は7日に北社に所属し、10日に南社へ移った」と書けます。
+
+**掲載後の確認**　修正後に読者が見た画面も日時とともに保存します。別の掲載先が7日の所属を南社と表示し続けていたら、差異が残っています。
+[掲載内容の修正例][previous-ja]と[判定後の確認シート][worksheet]を使って、掲載先ごとに表示内容と確認時刻を記録します。
+
+### 照会結果
+
+2026年12月28日、VeritasChain Standards Organization（VSO）は**米国12州の不動産免許担当12窓口**に、
+AIの要約にある記述を確認する際に参照できる公開資料を尋ねました。
+
+| 確認したいこと | メール | 公式フォーム | 窓口数 |
+| --- | ---: | ---: | ---: |
+| 担当者と仲介会社の所属関係を示す根拠 | 4 | 1 | 5 |
+| 免許の正式な区分と名義人 | 4 | 0 | 4 |
+| 免許情報が示す期間 | 3 | 0 | 3 |
+| **合計** | **11** | **1** | **12** |
+
+**日本時間20時10分12秒時点**で、送信済みメール11通の原本と公式フォーム1件の送信完了表示を確認しました。
+今回の12窓口から担当者の回答、メールでの受信確認、不達通知はいずれも届いておらず、メール11通の到達は未確認です。
+正式受理、技術審査、推奨を示す連絡はありません。未送信分と[前回の不動産分野の照会][previous-ja]は今回の集計から除外しました。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/0166372292dc86d4384f63fe2482a549dd0c8f17/spec/v1.2/VAP_Framework_Specification.md
+[worksheet]: https://github.com/veritaschain/vap-spec/blob/0166372292dc86d4384f63fe2482a549dd0c8f17/experiments/decision-and-outcome-worksheet.md
+[previous]: https://github.com/veritaschain/vap-spec/blob/0166372292dc86d4384f63fe2482a549dd0c8f17/disclosures/2026-12-24-vap-property-enquiries.md
+[previous-ja]: https://github.com/veritaschain/vap-spec/blob/0166372292dc86d4384f63fe2482a549dd0c8f17/disclosures/2026-12-24-vap-property-enquiries.md#日本語
