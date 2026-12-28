@@ -82,6 +82,10 @@ coverage across the full interval.
 | R5 | Yes | Unknown | Unknown. The build ID and monitoring data are missing. |
 | R6 | No | Unknown | Observed at tick 0. |
 
+Natia Gotsiridze reported reviewing all 22 synthetic cases in PR #181 and running the supplied offline checker. Her review highlighted how the evidence limits each conclusion. In P4, two identical records share one transaction ID and are counted as one matching posting rather than two separate payments. In A6, the records show both a block decision and a ledger write, but leave the cause unresolved. R2 and R3 have the same monitoring gap. In R2, whether outbound traffic occurred remains unknown. In R3, the monitor recorded an outbound event at tick 8.
+
+VSO reran review.py at commit 3288d1e4b3b8. After accounting for one abbreviated field name, the checker values in her worksheet matched VSO’s output for all 22 cases. VSO did not observe her run. This comparison covers only the supplied synthetic records and establishes no result for a production system.
+
 ## 日本語
 
 VSOがVAPの研究用に作成し、AIの支援を受けてローカルで確認した合成22例です。外部による独立再現は未確認です。
