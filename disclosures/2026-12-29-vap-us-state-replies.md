@@ -84,6 +84,10 @@ We would use the manifest to support the 2026 shipment date and record the 2027 
 separately. The explanation about the reporting year came from staff. A citation to the
 guide alone would miss that distinction.
 
+**Later staff clarification (29 December, 01:58 JST).** Staff confirmed that the generator uses the manifest
+to enter shipment dates and quantities. The 2027 filing date of a 2026 report documents the submission.
+See the [worked example](2026-12-29-vap-referenced-records.md#a-separate-clarification-on-an-earlier-enquiry). This message came after the count below and concerns the same enquiry.
+
 ### Ohio
 
 *Was there a second expense?*
@@ -202,6 +206,8 @@ EIの記録しかなければ、分かるのはEIの認証日までです。PE�
 **VSOの返信**　2026年12月に出荷し、2027年に報告した例を挙げました。
 2026年の出荷日は廃棄物管理票で裏付け、2027年の提出日は別に記録します。
 報告年の扱いについての説明は担当者から得たもので、操作手引だけを出典にはできません。
+
+**担当者の補足（12月29日 1時58分、日本時間）**　排出事業者は廃棄物管理票に基づいて出荷日と数量を入力するとの確認がありました。2026年分の報告書にある2027年の日付は提出日です。下記の集計時点より後の同じ照会への回答です。[検証例](2026-12-29-vap-referenced-records.md#以前の照会への補足)
 
 #### オハイオ州
 

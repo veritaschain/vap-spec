@@ -378,6 +378,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Does a missing attachment mean the plan was never filed?](./disclosures/2026-12-29-vap-referenced-records.md)
+  Test a reference to an earlier drawing against two premises, a revision and a later copy.
+  ([日本語](./disclosures/2026-12-29-vap-referenced-records.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-referenced-records.md#enquiry-results) cover 29 new offices.
+  [A separate clarification](./disclosures/2026-12-29-vap-referenced-records.md#a-separate-clarification-on-an-earlier-enquiry) identifies the record behind a shipment date.
+
 - [Seven US state offices replied. What could VSO verify?](./disclosures/2026-12-29-vap-us-state-replies.md)
   Compare the guidance with VSO’s follow-ups on credentials, waste records and a charity’s expenses.
   These seven exchanges trace back to existing enquiries.

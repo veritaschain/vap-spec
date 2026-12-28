@@ -51,6 +51,8 @@ Five earlier enquiries produced the following checks. These are VSO’s interpre
 
 These examples apply the [VAP draft][spec] for discussion. They introduce no new conformance requirement.
 
+**Later clarification.** The [follow-up on shipment dates](2026-12-29-vap-us-state-replies.md#oregon) identifies the manifest as the source for shipment date and quantity. This is the same exchange counted above.
+
 ## Follow-up on the public search
 
 By **01:54 JST on 29 December 2026**, VSO had sent [one follow-up](2026-12-29-vap-us-state-replies.md#west-virginia)
@@ -103,6 +105,8 @@ AIが「事業者Kは6月12日に登録を更新した」と書きました。�
 - **年をまたぐ出荷**　対象年に行った出荷をその年の報告に含めるとの回答でした。[操作手引][guide]だけでは、年末の出荷日と年明けの受領日の食い違いをどの欄で解決するかまでは分かりません。両方の日付を残し、判断が必要な事例を明記します。
 
 以上は[VAP仕様案][spec]の検討例です。適合要件の追加はありません。
+
+**集計後の補足**　[出荷日に関する続報](2026-12-29-vap-us-state-replies.md#オレゴン州)で、出荷日と数量を確認する資料は廃棄物管理票であることが分かりました。上記と同じ照会への回答です。
 
 ### 公開検索についての返信
 
