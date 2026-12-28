@@ -192,6 +192,49 @@ support the licence lookup. It cannot establish who will be present on either ni
 Keep the applicable hosting condition, the listing’s promise and any evidence of actual
 presence in separate fields. VSO proposed this check. The enquiry involved no real booking.
 
+Staff clarified that the host must live on site throughout the stay under the
+rules described in the guide. VSO thanked the office for both explanations.
+A listing that promises a stay without the host conflicts with that condition.
+The reviewer can flag the conflict before anyone books. Who was actually
+present during a particular stay remains unknown.
+
+By **02:30 JST on 29 December 2026**, staff at **9 of 112 offices** had replied.
+Both messages about host presence came from one office. **34** offices had sent
+automatic notices only, **1** had sent a timing notice that may have been automatic and
+**68** had sent no reply or failure notice. VSO sent **122 emails**
+(112 enquiries and 10 replies).
+
+## Which unit does the entry cover?
+
+Another office explained that it cannot release information identifying the exact unit.
+VSO thanked the office and confirmed that the example needs no details of a real home.
+
+Suppose a building has two flats. Change only the flat in the advertisement and repeat
+the comparison with a public entry that identifies the building. Both ads still match
+the street address. Record the building match and leave the unit unverified.
+The absence of a unit number gives no reason to declare either flat unregistered.
+
+By **03:05 JST on 29 December 2026**, staff at **10 of 112 offices** had replied.
+**34** offices had sent automatic notices only, **1** had sent a timing notice of
+uncertain origin and **67** had sent no reply or failure notice. VSO sent
+**123 emails** (112 enquiries and 11 replies).
+
+## Which bedrooms does the permit cover?
+
+An office directed VSO to a guide that distinguishes permit types by bedroom count.
+VSO thanked the office and described two checks for a fictional listing.
+
+Suppose the permit allows two bedrooms and names the front and rear rooms. The listing
+offers the front room and the attic. The count agrees, but the attic falls outside the
+named pair. Now hide the room names on the permit. The count still agrees. Leave the
+attic’s status unverified until a record identifies the rooms. The example uses invented
+rooms and limits. VSO reviewed no actual booking.
+
+By **04:05 JST on 29 December 2026**, staff at **11 of 112 offices** had replied.
+The latest office had already sent an automatic notice. This leaves **33** with automatic
+notices only, **1** with a timing notice of uncertain origin and **67** with no reply or
+failure notice. VSO sent **124 emails** (112 enquiries and 12 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -359,6 +402,43 @@ VSOの送信は照会112通と返信7通の**計119通**です。
 VSOの検証例では、架空の予約の宿泊日だけを変えます。同じ日に参照した登録簿から、
 どちらの宿泊日に誰が在宅するかは判定できません。ホストの在宅に関する規則、広告の記載、
 当日の在宅を示す資料を分けて記録します。実際の予約についての照会はしていません。
+
+担当者から、手引きが示す条件では宿泊期間を通じてホストがその住居に居住する必要があるとの補足がありました。
+VSOは資料の案内と補足の両方にお礼を伝えました。「ホスト不在で宿泊できる」とする広告はこの条件と矛盾します。
+予約前に指摘できるのはこの矛盾です。実際に誰が滞在したかは未確認です。
+
+**2026年12月29日2時30分**（日本時間）時点で、**112窓口中9窓口**から担当者の回答がありました。
+ホストの在宅に関する2通は同じ窓口からの回答です。自動通知のみが**34窓口**、
+自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**68窓口**です。
+VSOは照会112通と返信10通の**計122通**を送りました。
+
+### 登録がどの部屋を指すか
+
+別の窓口から、部屋を特定できる情報は公開できないとの説明がありました。
+VSOはお礼を伝え、実在する住居の詳細は必要ないと回答しました。
+
+架空の建物に部屋が二つあるとします。広告に載せる部屋だけを変え、建物まで分かる公開情報と
+もう一度照合します。どちらの広告でも所在地は一致します。建物の一致を記録し、部屋の一致は
+未確認とします。部屋番号が非公開であることから、どちらかが未登録とは判断できません。
+
+**2026年12月29日3時05分**（日本時間）までに、**112窓口中10窓口**から担当者の回答がありました。
+自動通知のみが**34窓口**、自動送信か不明な回答時期の案内が**1窓口**、
+返信も配信失敗通知もないのが**67窓口**です。VSOは照会112通と返信11通の**計123通**を送りました。
+
+### 許可の対象はどの寝室か
+
+窓口から、寝室数で許可の種類を区別する手引きの案内がありました。
+VSOはお礼を伝え、架空の広告で二つの点を確認する方法を説明しました。
+
+許可書は手前と奥の寝室2室を指定し、広告には手前の部屋と屋根裏部屋があるとします。
+数は一致しても、屋根裏部屋は指定された2室に含まれません。次に許可書の部屋名だけを隠します。
+数は引き続き一致しますが、部屋を特定できる資料が見つかるまで屋根裏部屋の扱いは未確認です。
+部屋も上限も架空の設定で、VSOは実際の予約を調べていません。
+
+**2026年12月29日4時05分**（日本時間）までに、**112窓口中11窓口**から担当者の回答がありました。
+今回の窓口からは先に自動通知が届いていました。自動通知のみは**33窓口**となり、
+自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**67窓口**です。
+VSOは照会112通と返信12通の**計124通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

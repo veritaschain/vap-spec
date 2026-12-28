@@ -115,6 +115,65 @@ had sent a notice whose origin VSO could not verify. **43** had sent no
 reply or failure notice. VSO sent **69 emails** (66 enquiries and 3 replies).
 The office identified a source. VSO did not check a person’s licence.
 
+## Was the licence active on the service date?
+
+A fourth office pointed VSO to the public search and asked what the enquiry meant.
+VSO gave a fictional service date and asked whether the search shows dates or a history
+that covers it. At 02:30 JST, VSO was waiting for the list of fields.
+The question requires no personal lookup.
+
+Try two histories. In one, the licence was active in March. In the other, it first
+took effect in April. Both can show an active licence today. A current status alone
+cannot decide between them. Look for a record covering the day of service.
+
+By **02:30 JST on 29 December 2026**, staff at **4 of 66 offices** had replied.
+**19** had sent authenticated automatic notices only, **1** had sent a notice of
+unverified origin and **42** had sent no reply or failure notice. VSO sent
+**70 emails** (66 enquiries and 4 replies), including the clarification.
+
+## What did the two dates resolve?
+
+The same office confirmed that the search shows the original licensure date and
+the expiry date. VSO thanked the office and explained how it would use those fields.
+This answered the question about the search. No individual licence was checked.
+
+For the March example above, first issue in April rules out coverage by that licence
+in March. First issue in January and expiry in December put the service date within
+the range. A gap could still include that day. Check the status history before
+reporting that the licence was active then.
+
+By **03:05 JST on 29 December 2026**, the number of offices with staff replies remained
+**4 of 66**. **19** had sent authenticated automatic notices only, **1** had sent a
+notice of unverified origin and **42** had sent no reply or failure notice.
+VSO sent **71 emails** (66 enquiries and 5 replies).
+
+## What did the name search miss?
+
+VSO clarified the question with a fictional nickname and thanked the office
+after a follow-up. The exercise below is VSO’s own example. It describes
+no particular search service.
+
+A directory lists a psychologist as **Max Vale** and gives license **P17**.
+Use one version of a fictional register with exact matches in each field.
+
+| Field selected | Value entered | Result | What the reviewer can report |
+| --- | --- | --- | --- |
+| Given name | Max | 0 matches | No entry has that exact given name. |
+| Family name | Vale | 2 matches, P17 and P42 | The surname leaves two candidates. |
+| License number | P17 | 1 match, Maxwell Vale, active | The register lists P17 as active on the lookup date. |
+
+Keep each field and value with its result. The first search cannot support
+a claim that the psychologist is unlicensed. The last one establishes the
+status of P17. Before attributing it to the person in the directory, check
+that the profile and the register identify the same holder.
+
+By **04:39 JST on 29 December 2026**, staff at **5 of 66 offices** had replied.
+One office moved from automatic notices only to staff replies. VSO counted
+it once across the clarification, the follow-up and repeated notices.
+**18** offices sent authenticated automatic notices only,
+**1** sent a notice of unverified origin and **42** sent no reply or failure
+notice. VSO sent **73 emails** (66 enquiries and 7 replies).
+
 ## 日本語
 
 ### 名簿検索で該当なし。どこまで言えるか
@@ -209,6 +268,58 @@ AIの原文、名簿名と版、照会時刻、検索項目と絞り込み条件
 ありました。送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
 返信も配信失敗通知もないのが**43窓口**です。VSOの送信は照会66通と返信3通の**計69通**です。
 先方は参照先を案内しました。VSOは個人の免許を照会していません。
+
+### サービス提供日に免許は有効だったか
+
+4窓口目の担当者から公開検索の案内と、照会の意図を確認したいとの連絡がありました。
+VSOは架空のサービス提供日を示し、その日を含む期間や履歴が検索結果に表示されるかを尋ねました。
+日本時間2時30分の時点では、検索項目についての回答を待っていました。個人の免許を調べる必要はありません。
+
+3月に免許が有効だった場合と、4月に初めて有効になった場合を比べます。
+今検索するとどちらも有効と表示され得ます。現在の状態だけでは区別できないため、
+サービス提供日を含む期間の記録を探します。
+
+**2026年12月29日2時30分**（日本時間）時点で、**66窓口中4窓口**から担当者の回答がありました。
+送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
+返信も配信失敗通知もないのが**42窓口**です。VSOの送信は今回の補足を含め、照会66通と返信4通の**計70通**です。
+
+### 二つの日付で何が分かったか
+
+同じ窓口から、公開検索で初回の免許取得日と有効期限が分かると回答がありました。
+VSOはお礼と二つの日付の使い方を伝えました。検索項目についての質問は解決しました。
+個人の免許は調べていません。
+
+上の3月の例では、初回の免許取得が4月なら、その免許は3月のサービス提供日を対象にできません。
+初回の取得が1月で期限が12月なら、提供日はその範囲に入ります。ただし途中で無効だった期間に
+提供日が含まれる可能性があるため、当日有効だったと記載するには状態の履歴を確認します。
+
+**2026年12月29日3時05分**（日本時間）時点で、担当者から回答のあった窓口は**66窓口中4窓口**のままです。
+送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
+返信も配信失敗通知もないのが**42窓口**です。VSOは照会66通と返信5通の**計71通**を送りました。
+
+### 名前での検索は何を見落としたか
+
+VSOは架空の愛称を例に質問の意図を補足し、追加の回答にお礼を伝えました。
+以下はVSOが作成した演習です。特定の検索サービスの仕様を示すものではありません。
+
+心理職の紹介ページに **Max Vale**、免許番号 **P17** とあるとします。
+同じ版の架空の登録簿で、指定した欄に完全一致する値を検索します。
+
+| 検索欄 | 入力値 | 結果 | 確認できたこと |
+| --- | --- | --- | --- |
+| 名 | Max | 0件 | 名が入力値に完全一致する登録はない。 |
+| 姓 | Vale | 2件、P17とP42 | 姓だけでは候補が2件残る。 |
+| 免許番号 | P17 | 1件、Maxwell Vale、有効 | 検索日に登録簿でP17は有効と表示された。 |
+
+検索欄と入力値を結果ごとに残します。最初の検索だけで無免許とは判断できません。
+最後に確認できたのはP17の状態です。紹介ページの人物の免許と判断するには、
+ページの人物と登録簿の名義人が一致するかを別途確認します。
+
+**2026年12月29日4時39分**（日本時間）までに、**66窓口中5窓口**から担当者の返信がありました。
+質問の補足と追加の回答は、それまで自動通知のみだった同じ窓口とのやり取りです。
+繰り返し届いた自動通知も含めて1窓口と数えます。送信元を確認できた自動通知のみが**18窓口**、
+送信元未確認の通知が**1窓口**、返信も配信失敗通知もないのが**42窓口**です。
+VSOは照会66通と返信7通の**計73通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md

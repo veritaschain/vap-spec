@@ -264,6 +264,30 @@ By **01:54 JST on 29 December 2026**, two more offices had replied to the
 
 Neither reply adds an initial enquiry. The three rounds still cover **121** initial enquiries.
 
+## One shipment, three dates
+
+The same office sent two clarifications. The person preparing the annual report
+copies the shipment date and quantity from the manifest. The manifest also
+records receipt and identifies the parties and the waste. VSO thanked the office
+and explained how the two dates on one manifest can fall in different years.
+
+In this fictional example, the reviewer has one manifest for a single load.
+
+| Record | Date | What happened |
+| --- | --- | --- |
+| Manifest, shipment field | 30 December | The load left the generator. |
+| Same manifest, receipt field | 2 January | The destination received the load. |
+| Filing confirmation | 10 February | The generator submitted the annual report. |
+
+Count one shipment. Check the quantity in the report against the manifest for
+that load. If the two amounts differ, flag the difference even when the dates
+agree. The filing confirmation cannot resolve it.
+
+By **02:30 JST on 29 December 2026**, staff at **3 of 50 offices** in the
+morning round had sent **5 messages**. **9** offices had sent automatic notices
+only and **38** had sent neither. VSO sent **55 emails** (50 enquiries and
+5 replies). The three rounds still cover **121 initial enquiries**.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -488,6 +512,27 @@ VSOはそれぞれに1通ずつ返信しました。
   VSOは照会30通と返信2通の**計32通**を送りました。
 
 当初の照会数は3回合わせて**121件**のままです。
+
+### 一つの出荷に三つの日付
+
+同じ窓口から補足が2通届きました。年次報告の作成者は、廃棄物管理票から出荷日と数量を転記します。
+管理票には受領日、関係者の識別情報、廃棄物の種類も記載されます。VSOはお礼を伝え、
+同じ管理票の出荷日と受領日が年をまたぐ例を説明しました。
+
+次の架空の例では、一つの出荷に対応する管理票が1枚あります。
+
+| 記録 | 日付 | 確認できる出来事 |
+| --- | --- | --- |
+| 管理票の出荷日欄 | 12月30日 | 排出事業者が出荷した。 |
+| 同じ管理票の受領日欄 | 1月2日 | 搬入先が受け取った。 |
+| 提出控え | 2月10日 | 排出事業者が年次報告書を提出した。 |
+
+出荷は1件です。報告書の数量を、その出荷の管理票と照合します。日付が合っていても、
+数量が異なれば差異を記録します。提出控えからはどちらの数量が正しいか判断できません。
+
+**2026年12月29日2時30分**（日本時間）までに、午前の**50窓口中3窓口**から担当者の回答が**計5通**届きました。
+自動通知のみが**9窓口**、どちらもないのが**38窓口**です。VSOの送信は照会50通と返信5通の**計55通**です。
+3回の当初照会は引き続き**計121件**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md

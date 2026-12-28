@@ -174,6 +174,18 @@ sent **6 replies**. **23 offices** had sent automatic notices only
 and **48** deliveries remained unconfirmed. VSO sent **83 emails**
 (77 initial and replacement messages plus 6 replies).
 
+## What did the acknowledgement register?
+
+An automatic message confirmed that an office had logged the enquiry. VSO filed it
+without replying. The notice dates the correspondence. It supplies neither the date
+of first professional registration nor the issue date of a certificate. The question
+about those fields remains open.
+
+By **04:05 JST on 29 December 2026**, staff at **5 of 76 offices** had sent **6 replies**.
+The new acknowledgement brings the number of offices with automatic notices only to
+**24**. Delivery remained unconfirmed for **47**. VSO’s total stayed at **83 emails**
+(77 initial and replacement messages plus 6 replies).
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -300,6 +312,16 @@ VSOは個別の免許を検索していません。
 **2026年12月29日1時14分**（日本時間）時点で、**76窓口中5窓口**の担当者から
 **計6通**の返信がありました。自動通知のみが**23窓口**、到達未確認が**48窓口**です。
 VSOは再送を含む77通と返信6通の**計83通**を送りました。
+
+### 受付通知が記録したのは何か
+
+照会を受け付けたという自動通知が届きました。VSOは返信せず、通知を保存しました。
+通知の日付は照会を受け付けた日です。資格の初回登録日も証明書の交付日もこの通知からは
+分かりません。二つの日付を見分ける欄については引き続き回答を待っています。
+
+**2026年12月29日4時05分**（日本時間）までに、**76窓口中5窓口**の担当者から
+**計6通**の返信がありました。今回の受付で自動通知のみが**24窓口**となり、到達未確認は
+**47窓口**です。VSOの送信は再送を含む77通と返信6通の**計83通**のままです。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md

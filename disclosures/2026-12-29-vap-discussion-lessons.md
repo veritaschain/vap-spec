@@ -54,6 +54,20 @@ and the person responsible for investigating a discrepancy in separate fields.
 
 </details>
 
+#### What if the gateway supplies every label?
+
+In a follow-up, VSO asked how to score D when only the person running the test knows
+that the labels were swapped. The reviewer sees agreement but cannot verify the split.
+
+Now keep the numbers in A and B and let the meter copy the gateway’s labels without
+checking them. **Both allocations are now unverified.** In A the rows still agree.
+In B the rows still disagree, but the reviewer can no longer say which grant, if either,
+was overcharged. The total remains 11 in both cases.
+
+The proposed check records three facts for each reading. Who measured the quantity?
+Who supplied the request identifier? How did the meter check that identifier against
+the request it served? Record responsibility for investigating a discrepancy separately.
+
 ### 2. Which draft entered the queue?
 
 A reviewer asked how to establish which model ran. VSO proposed a second test where the reviewer
@@ -153,6 +167,31 @@ be identified. A link to the current policy left the revision applied at the tim
 Keep the policy identifier and revision with the decision. When later evidence changes the
 assessment, retain the earlier finding and date the new one.
 
+#### Was the reply late or the information old?
+
+VSO proposed recording how long a lookup took and how old the returned assertion
+was at the decision time. A follow-up added a fourth case to test what the service
+does with an unresolved finding. These are proposed checks with fictional limits.
+
+Allow 3 seconds for a reply and accept an assertion up to **60 seconds old**, inclusive.
+Assume a common clock, no later conflicting evidence and that all other checks pass.
+
+| Case | Observation | Evidence finding | Action in this example |
+| --- | --- | --- | --- |
+| A | Reply in 1 second, age 61 seconds | Stale | Leave the decision open. |
+| B | No reply within 3 seconds | Lookup attempted, age unknown | Leave the decision open. |
+| C | Reply in 1 second, age 60 seconds | Meets the age limit | Proceed. |
+| D | Repeat A or B with a possible hold | Keep the finding from A or B | Leave the original action undecided. Assess the hold separately. |
+
+A log that records only “on hold” loses the reason. For A, the reviewer needs a newer
+assertion. For B, the reviewer first needs a response. If the service never started
+the lookup, neither observation applies.
+
+A follow-up clarified D. Give the hold its own decision and record the rule that
+allows it. Authorizing a hold leaves the original action unresolved. If another
+finding requires escalation, record the timeout too and wait for the reviewer’s
+decision before starting either action.
+
 ### 9. Should a reviewer remove repeated rows?
 
 A delivery discussion and a report review gave two different reasons to keep the original rows.
@@ -162,6 +201,34 @@ VSO's [worked example](2026-12-27-vap-report-review.md) expects `[A, B, C]` and 
 Preserve positions before indexing by identifier.
 Record who found the omission, what the editor included and what a later reader could recover.
 That last question stays open until a reader tries.
+
+#### Did the writer reject a retry?
+
+VSO asked how a reader could spot a rejected retry after a rollback. A proposed design
+would save rejections separately. VSO tested the question in a small local model with
+Python 3.14.3 and SQLite 3.50.4. The proposed implementation remains untested here.
+
+In each run, a writer credited 7 units to one fictional item at tick 2. A unique constraint
+on the item rejected any second credit at tick 4. After closing the writer, VSO opened a
+read-only connection and selected rows whose simulated visibility time was **at or before**
+the cutoff. Each cell below counts visible rejections. Every query also returned one credit.
+
+| Run | What the writer did | Tick 5 | Tick 6 |
+| --- | --- | ---: | ---: |
+| A | Made no second attempt | 0 | 0 |
+| B | Rolled back the rejected retry and kept no record of it | 0 | 0 |
+| C | After rollback, committed a separate rejection record visible at tick 5 | 1 | 1 |
+| D | As in C, with the rejection visible from tick 6 | 0 | 1 |
+
+At tick 5 the reader saw identical rows in A, B and D. Only the test setup tells us that A
+had no retry. The extra row in C shows a rejection at the inclusive cutoff. A failure
+between rollback and the separate commit could still leave the reader with B’s view.
+
+The discussion also suggested a comparison for a later review. Keep the credit, the retry
+record and the receiving team’s acknowledgement fixed. Give both reviewers evidence that
+the fix worked. Give only the second reviewer a dated decision by someone authorized to
+close the finding. Both can report an effective fix. Only the second can confirm closure.
+This comparison is a proposal. The SQLite runs covered credits and rejections only.
 
 ### 10. Does a certificate valid through 2027 cover the 2027 harvest?
 
@@ -233,6 +300,18 @@ Dでゲートウェイが識別子を入れ替えて依頼を転送したとし�
 利用量を測った主体、識別子の出所、差額の調査担当者は別々の欄に記録します。
 
 </details>
+
+##### すべての識別子をゲートウェイが渡したら
+
+VSOは、Dで識別子の入れ替えを知っているのがテスト実施者だけなら、検証者はどう判定するかを尋ねました。
+検証者には明細が一致して見えますが、配賦の正しさは未確認です。
+
+AとBの数値を変えずに、計測側がゲートウェイの識別子を照合せずに転記したとします。
+**どちらも配賦は未確認**になります。Aでは明細が一致し、Bでは差が残ります。
+ただしBで、過大請求があったか、あったとすればどちらの利用枠かは判断できません。合計はどちらも11単位です。
+
+この検証案では、計測値ごとに、利用量を測った主体、依頼の識別子を渡した主体、
+計測側がその識別子を実際に処理した依頼と照合した方法を記録します。差額の調査担当者は別に記録します。
 
 #### 2. 送信キューに入った下書きはどちらか
 
@@ -321,6 +400,29 @@ VSOは[個人への帰属](2026-12-21-vap-evidence-checks.md#日本語)も問い
 元のアテステーション結果は特定できても、最新版を指すリンクだけでは、決済時に適用した版は不明です。
 判断の記録に規則の識別子と版を残します。後から判明した事実で評価が変わったときは、当時の判断を残し、再評価の日付を添えます。
 
+##### 返答の遅れと情報の古さをどう区別するか
+
+VSOは、照会にかかった時間と、判断時点で回答中の情報が発行から何秒たっていたかを
+別々に記録するよう提案しました。議論の中で、判定を確定できないときの対応を調べる
+4番目の例が加わりました。以下は架空の制限値を使う検証案です。
+
+返答を3秒待ち、情報は発行から**60秒以内**なら期限内とします。各時刻は同じ時計を基準とし、
+判断と矛盾する新たな証拠はなく、他の確認にはすべて合格したと仮定します。
+
+| 例 | 観測したこと | 根拠の判定 | この例での対応 |
+| --- | --- | --- | --- |
+| A | 1秒で返答、発行から61秒 | 期限超過 | 判断を確定しない。 |
+| B | 3秒以内に返答なし | 照会済み、情報の新しさは不明 | 判断を確定しない。 |
+| C | 1秒で返答、発行から60秒 | 期限内 | 処理を進める。 |
+| D | 一時保留を検討できる条件でAかBを繰り返す | AかBの判定をそのまま残す | 元の処理は未確定のまま、一時保留の可否を別に判断する。 |
+
+「保留」とだけ記録すると理由が失われます。Aではより新しい情報が必要で、Bではまず返答が必要です。
+照会自体を始めていなければ、どちらにも該当しません。
+
+その後の議論でDの扱いが明確になりました。一時保留の可否を独立に判断し、根拠とした規則を残します。
+保留を認めても、元の処理の可否は未確定です。別の問題で上位者の判断が必要なら、
+照会の時間切れも記録し、判断を受けるまでどちらの処理も開始しません。
+
 #### 9. 重複する行は消してよいか
 
 配信に関する議論と報告書のレビューから、元の行を残す2つの理由が見えてきました。
@@ -329,6 +431,33 @@ VSOは[個人への帰属](2026-12-21-vap-evidence-checks.md#日本語)も問い
 [VSOの例](2026-12-27-vap-report-review.md#日本語)では、必要な行は `[A, B, C]` で、届いた行は `[A, B, B]` でした。
 識別子でまとめる前に行の位置を保存します。見つけた不備、編集者が要約に書いたこと、読み手が要約から拾えたことを分けて記録します。
 読み手が実際に試すまで、最後の項目は未確認です。
+
+##### 再試行は拒否されたのか
+
+VSOは、ロールバック後に読み手が再試行の拒否をどう見分けられるかを尋ねました。
+議論では拒否の記録を別に保存する案が出ました。VSOはPython 3.14.3とSQLite 3.50.4で
+小さなモデルを作り、手元で4通りを確認しました。提案された実装自体は検証していません。
+
+各回とも、架空の同一項目に時点2で7単位を計上しました。時点4に再試行した場合は、
+項目の一意性制約で2回目の計上が拒否されます。書き込み側を閉じ、読み取り専用の接続で、
+模擬した参照可能時刻が**締切以前（締切を含む）**の行を取り出しました。
+表の数値は読み手が確認できた拒否の件数です。計上済みの行はどの照会でも1件でした。
+
+| 例 | 書き込み側の動き | 時点5 | 時点6 |
+| --- | --- | ---: | ---: |
+| A | 再試行しなかった | 0 | 0 |
+| B | 拒否された再試行をロールバックし、記録を残さなかった | 0 | 0 |
+| C | ロールバック後に拒否を別途記録し、時点5から参照可能にした | 1 | 1 |
+| D | Cと同じ記録を時点6から参照可能にした | 0 | 1 |
+
+時点5ではA、B、Dで読めた行が同じでした。Aで再試行がなかったと分かるのは実験条件を知っているからです。
+Cでは締切ちょうどの拒否記録を確認できました。ロールバックから別の記録が確定するまでの間に
+障害が起きれば、読み手にはBと同じ状況が残り得ます。
+
+議論をもとに次の比較を提案します。計上、再試行、担当部署の引き受けの記録を同じにして、
+是正策が効いたことを示す資料を二人の読み手に渡します。終結の権限を持つ人が日付を付けて
+終結を認めた記録は二人目にだけ渡します。どちらも是正の効果を確認できますが、終結まで
+確認できるのは二人目です。今回SQLiteで確かめたのは計上と拒否の記録だけです。
 
 #### 10. 2027年まで有効な証明書は2027年の収穫も対象にするか
 
