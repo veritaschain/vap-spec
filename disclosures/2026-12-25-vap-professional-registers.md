@@ -88,8 +88,17 @@ Delivery of the replacement remains unconfirmed. This brings the total to
 
 The two counts of 35 cover different emails. The later count includes
 34 original messages and the resend. The failed original appears only
-in the failure row. The sender verification request remains open on a
-separate enquiry.
+in the failure row. At that cutoff, a separate enquiry still awaited
+sender verification.
+
+### Sender confirmation sent
+
+At **18:43 JST on 28 December**, VSO replied to the verification
+message with the subject unchanged. The sender confirmed requesting
+the enquiry about a practitioner search. This adds one follow-up to
+the 63 enquiry emails, for **64 emails to the same 62 bodies**.
+The reply does not establish whether the original question reached
+the register or whether anyone reviewed it.
 
 ## 日本語
 
@@ -173,7 +182,14 @@ VeritasChain Standards Organization（VSO）は、[VAP仕様草案][spec]につ�
 
 通知も返信もないメールは前後とも35通ですが、内訳が変わりました。
 今回は初回送信34通と再送1通です。元の不達1通は「不達」にだけ計上しました。
-送信者の本人確認を求められた別の照会は引き続き確認待ちです。
+この集計時点では、別の照会1件で送信者の本人確認が残っていました。
+
+### 送信者の確認依頼に返信
+
+**12月28日18時43分（日本時間）**、VSOは元の件名を変えずに返信し、
+専門職の登録情報の検索に関する照会が本人の依頼によるものだと伝えました。
+照会メール63通に確認の返信1通を加え、**同じ62機関に計64通**を送りました。
+元の照会が登録機関に届いたか、担当者が内容を確認したかは、まだ分かりません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eb5665ebdd4a73e62db9179912407b5919aec1a8/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/eb5665ebdd4a73e62db9179912407b5919aec1a8/experiments/publication-review/for-review/revisions.md

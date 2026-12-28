@@ -83,9 +83,18 @@ whether the player read the warning.
 
 At **18:02 JST on 28 December**, one of the **67** bodies had directed
 VSO to its contact form. VSO sent **1** reply thanking the office for
-the instructions. VSO submitted no form. This update covers that exchange
+the instructions. At that point VSO had yet to submit the form.
+This update covers that exchange
 alone. The office explained how to submit a question and gave no technical
 answer or assessment of VAP.
+
+### One question, two records of receipt
+
+At **18:42 JST on 28 December**, VSO submitted the question above through
+the recommended form. The completion page and the acknowledgement email
+refer to **one form submission** to an existing contact. VSO described
+a fictional warning and asked for public guidance. The office confirmed
+receipt. The question about evidence of display remains open.
 
 ## 日本語
 
@@ -161,9 +170,15 @@ AIの要約に「利用者が警告を見た」とあれば、まず同じメッ
 表示を確認できても、本人が読んだかどうかは未確認です。
 
 **12月28日18時02分（日本時間）時点**で、**67機関**のうち1機関から専用フォームの案内があり、
-VSOはお礼のメールを**1通**返信しました。フォームの送信は行っていません。
+VSOはお礼のメールを**1通**返信しました。この時点ではフォームは未送信でした。
 この追記の集計対象は当該のやり取りに限ります。案内は受付方法に関するもので、
 技術的な回答やVAPの評価は含まれていません。
+
+### 質問は1件、受付の記録は2つ
+
+**12月28日18時42分（日本時間）**、VSOは案内されたフォームから、架空の警告表示の例について
+公開資料の案内を求めました。完了画面と受付メールは、既存の照会先への**同じ1件の送信**を示します。
+当局から受信確認が届きました。表示の証拠に関する質問への回答はまだありません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md
