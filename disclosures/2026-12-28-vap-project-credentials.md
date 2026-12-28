@@ -78,11 +78,8 @@ on 28 December**, automated messages matched enquiries to **12 offices**.
 | No reply or failure notice observed | 62 |
 | **Total** | **75** |
 
-One mailbox directed enquiries to a contact form. Two confirmations in
-different categories arrived eight seconds apart for the same subject
-and question. VSO could trace one to this submission. The origin of the
-other submission was unclear. Both confirmations count as **one office**
-in the first row. The routing notice adds no further office.
+[Both form confirmations](#one-enquiry-two-form-submissions) came from one of the four
+offices in the first row. The automatic referral to the form adds no further office.
 
 The separate portal invitation lacked the question or a reference to
 the outgoing message. It came from the same domain shortly after the
@@ -91,6 +88,28 @@ enquiry. VSO excluded it from the 12 matched offices.
 No delivery failure, staff answer, technical assessment or formal acceptance
 was observed by the cutoff. An acknowledgement records receipt only.
 VSO has omitted correspondence, ticket numbers and contact details.
+
+### One enquiry, two form submissions
+
+In VSO’s fictional example, an AI summary uses a current licence lookup
+to say that an engineer held an active licence when a plan was revised
+the previous year. VSO asked which public dates or guidance could help
+a reader check that claim.
+
+VSO proposes recording the plan revision date, the lookup date and the
+period covered by the register entry separately. If the entry shows
+only the status on the lookup date, the earlier status remains unverified.
+
+An automatic reply directed VSO to the office’s contact form. Both
+submissions showed a success message. The two confirmations arrived
+eight seconds apart. VSO matched each to a submission by comparing
+the category, question and links. The general enquiry linked to the
+[drawing example][previous]. The engineering submission also linked
+to the [VAP draft][spec].
+
+The two form submissions and their automatic confirmations concern
+**one enquiry at one office**. The office has acknowledged receipt.
+The question about the revision date remains open.
 
 ## 日本語
 
@@ -157,23 +176,38 @@ AIが配置図を「測量士は登録番号F12を持ち、5月12日に改訂C�
 
 | 窓口ごとの状況 | 窓口数 |
 | --- | ---: |
-| 受信確認（受付番号の発行1件、フォームでの受付1件を含む） | 4 |
+| 受信確認（受付番号の発行1件、フォームでの受付1窓口を含む） | 4 |
 | 手続や回答時間の案内 | 5 |
 | 休業や対応時間の制限に関する案内 | 3 |
 | ポータルへの招待のみ。照会の受信は未確認 | 1 |
 | 返信も不達通知も未確認 | 62 |
 | **計** | **75** |
 
-1窓口から、メールに代えて公式フォームを使うよう案内がありました。
-同じ件名と質問について、異なる区分の確認メールが8秒差で2通届きました。
-うち1通を今回のフォーム送信と照合しました。もう1通がどの操作で送信されたかは不明です。
-どちらも表の受信確認に含まれる**同じ1窓口**で、移行案内も別の窓口には数えていません。
+[フォームの受付メール2通](#一つの照会に対する2回のフォーム送信)は、表の受信確認4窓口のうち同じ1窓口から届きました。
+フォームへの案内も同じ窓口からの自動返信です。
 
 別の窓口では、照会直後に同じドメインからポータルへの招待が届きましたが、
 質問や元のメールへの参照がなく、照合済みの12窓口からは除外しました。
 
 この時点で不達通知、担当者からの回答、技術評価、正式受理は確認していません。
 受信確認は照会が届いたことだけを示します。通信の原文、受付番号、個別の連絡先は非公開です。
+
+#### 一つの照会に対する2回のフォーム送信
+
+VSOは、現在の登録状況を根拠に「前年の図面改訂日にも技術者の免許が有効だった」と
+AIが要約する架空の例を示しました。この記述を検証するには、公開資料のどの日付や
+手引きを参照すればよいかを尋ねました。
+
+VSOの提案は、図面の改訂日、名簿の検索日、登録情報が対象とする期間を分けて記録することです。
+検索日時点の状態しか分からない場合は、改訂日の免許の有効性を未確認とします。
+
+メールの自動返信で案内された公式フォームでは、2回とも送信完了の画面を確認しました。
+受付メールは8秒差で2通届き、区分と質問文、記載したリンクから、それぞれの送信と照合できました。
+一般照会には[図面の例][previous-ja]へのリンクを、技術者向けの照会にはそれに加えて
+[VAP草案][spec]へのリンクを添えました。
+
+フォーム送信2回と自動受付メール2通は、**同じ1窓口への照会1件**に対応します。
+照会の到着は確認できました。改訂日時点の有効性を確かめる方法については回答待ちです。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md

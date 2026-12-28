@@ -373,6 +373,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-project-credentials.md#enquiry-results)
   cover 75 regulatory offices in 11 jurisdictions.
+  [One enquiry, two form submissions](./disclosures/2026-12-28-vap-project-credentials.md#one-enquiry-two-form-submissions)
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#一つの照会に対する2回のフォーム送信))
+  explains how VSO counted two receipts for a question about licence history.
 
 - [What does a search with no matches establish?](./disclosures/2026-12-28-vap-register-searches.md)
   Repeat a license search with one filter removed. Compare the result
