@@ -174,6 +174,19 @@ By **01:20 JST on 29 December 2026**, **3 of 83 offices** had sent
 Including the latest thank-you, VSO sent **91 emails** (86 enquiry
 emails and 5 replies). VSO checked no individual teacher’s record.
 
+## Two teacher enquiries
+
+One team identified [the requirements for a subject endorsement](2026-12-29-vap-us-state-replies.md#utah).
+Another explained [the limits of its public search options](2026-12-29-vap-us-state-replies.md#washington).
+VSO discussed how to document an actual award or renewal in each case.
+
+By **01:54 JST on 29 December 2026**, **5 of 83 offices** had sent
+**7 staff replies**. One of the two new respondents had previously sent an
+automatic notice. The other had sent no notice. That left **34** offices
+with automatic notices only, **43** unconfirmed deliveries and **1** unresolved
+failure. VSO sent **93 emails** (86 enquiries and 7 replies). An automatic
+acknowledgement of a thank-you adds no further staff response.
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -309,6 +322,17 @@ VSOはお礼を伝え、移転時の確認方法を説明しました。架空�
 **計5通**届きました。自動通知のみが**35窓口**、到達未確認が**44窓口**、
 配信失敗の未解消が**1窓口**です。今回のお礼を含めたVSOの送信は照会86通と返信5通の
 **計91通**です。VSOは個別の教員の登録を調べていません。
+
+### 教員資格に関する2件の回答
+
+一方の窓口は[教科別の追加認定の要件](2026-12-29-vap-us-state-replies.md#ユタ州)を案内し、
+もう一方は[公開検索がないこと](2026-12-29-vap-us-state-replies.md#ワシントン州)を説明しました。
+VSOは、それぞれの返信で実際の認定や更新を確かめる方法を説明しました。
+
+**2026年12月29日1時54分**（日本時間）までに、**83窓口中5窓口**から担当者の回答が**計7通**届きました。
+新たな2窓口のうち、以前に自動通知があったのは1窓口で、もう1窓口は通知がありませんでした。
+これで自動通知のみが**34窓口**、到達未確認が**43窓口**、配信失敗の未解消が**1窓口**です。
+VSOは照会86通と返信7通の**計93通**を送りました。お礼に対する自動返信を担当者の回答には含めていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md

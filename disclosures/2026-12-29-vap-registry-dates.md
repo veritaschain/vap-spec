@@ -51,6 +51,14 @@ Five earlier enquiries produced the following checks. These are VSO’s interpre
 
 These examples apply the [VAP draft][spec] for discussion. They introduce no new conformance requirement.
 
+## Follow-up on the public search
+
+By **01:54 JST on 29 December 2026**, VSO had sent [one follow-up](2026-12-29-vap-us-state-replies.md#west-virginia)
+to the office that explained the public search. VSO clarified that the
+example needed no individual verification. The form copy, the staff reply and our
+thank-you concern the same enquiry. The totals remain **31** confirmed
+forms, **10** automated receipts and **1** staff reply.
+
 ## 日本語
 
 ### 名簿の更新日から登録更新日を判断できるか
@@ -95,6 +103,13 @@ AIが「事業者Kは6月12日に登録を更新した」と書きました。�
 - **年をまたぐ出荷**　対象年に行った出荷をその年の報告に含めるとの回答でした。[操作手引][guide]だけでは、年末の出荷日と年明けの受領日の食い違いをどの欄で解決するかまでは分かりません。両方の日付を残し、判断が必要な事例を明記します。
 
 以上は[VAP仕様案][spec]の検討例です。適合要件の追加はありません。
+
+### 公開検索についての返信
+
+**2026年12月29日1時54分**（日本時間）までに、公開検索の案内を受けた窓口に
+[VSOから1通返信](2026-12-29-vap-us-state-replies.md#ウェストバージニア州)し、
+個人の証明書は不要と伝えました。フォームの控え、担当者回答、お礼は一つの照会に対応します。
+送信確認済みのフォーム**31件**、自動通知**10通**、担当者回答**1件**の集計は変わりません。
 
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/experiments/decision-and-outcome-worksheet.md
 [review]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/disclosures/2026-12-29-vap-publication-review.md

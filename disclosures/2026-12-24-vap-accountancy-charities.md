@@ -1,6 +1,7 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 29 December 2026, 00:03 JST (15:03 UTC on 28 December)** · [28 December update](#what-did-the-signature-request-confirm) ·
+**Updated 29 December 2026, 01:54 JST (16:54 UTC on 28 December)** ·
+[28 December update](#what-did-the-signature-request-confirm) ·
 [Signature options](#which-signatures-did-the-registrar-specify)
 
 [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies) · [27 December update](#one-enquiry-two-staff-replies)
@@ -289,11 +290,25 @@ replies by email. With **1** web reply, the total was **17**.
 VSO sent **258 emails** (242 enquiry emails and 16 follow-ups)
 and submitted **3** forms.
 
+## Two deductions and one posting
+
+A charity office supplied training materials on financial oversight.
+VSO thanked the office and suggested a [second review of the deductions](2026-12-29-vap-us-state-replies.md#ohio).
+The reviewer would look for evidence of a second expense before using the
+reported net proceeds. The two training resources came with one staff email.
+
+At **01:54 JST on 29 December 2026**, **6** enquiries in group **7**
+had drawn **7** staff emails. Across the **7** groups opened on
+**24 December**, **13** enquiries had drawn **17** distinct staff emails.
+With **1** separate web reply, that makes **18** staff replies.
+VSO sent **259 emails** (242 enquiry emails and 17 follow-ups) and
+submitted **3** forms.
+
 ## 日本語
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月29日 0時03分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
+**2026年12月29日 1時54分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
 
 [全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)　[12月27日の追記](#一つの照会に担当者から返信が2通届いた場合)
 
@@ -527,6 +542,17 @@ VSOは照会242通と追加連絡15通の**計257通**を送り、別にフォ�
 メール**6通**が届きました。**12月24日**に開始した**全7回**では、照会**12件**に対し
 重複を除くメールでの返信が**16件**、ウェブ経由が**1件**で、担当者の返信は**計17件**です。
 VSOは照会242通と追加連絡16通の**計258通**を送り、別にフォームで**3件**提出しました。
+
+### 一つの記帳と二つの控除
+
+慈善団体の監督に関する研修資料が届きました。VSOはお礼を伝え、
+[別の確認者が控除の根拠を調べる方法](2026-12-29-vap-us-state-replies.md#オハイオ州)を提案しました。
+純収益額を採用する前に、2件目の支出を裏付ける記録を探します。研修資料2点は担当者の回答1通に含まれます。
+
+**2026年12月29日1時54分**（日本時間）時点で、**第7回**の照会**6件**に担当者の回答が**7通**届きました。
+**12月24日**に始めた**全7回**では照会**13件**に担当者からのメールが重複を除いて**17通**、
+ウェブ経由の**1件**を合わせて**計18件**です。VSOは照会242通と追加連絡17通の**計259通**を送り、
+別にフォームで**3件**提出しました。
 
 [draft]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/experiments/invoice-review/worksheet.md

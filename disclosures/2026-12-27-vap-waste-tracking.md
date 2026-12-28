@@ -250,6 +250,20 @@ notices only and **39** with neither. Including the latest thank-you,
 VSO sent **52 emails** (50 enquiries and 2 replies) in the morning
 round. The afternoon totals are unchanged.
 
+## One reply in each round
+
+By **01:54 JST on 29 December 2026**, two more offices had replied to the
+28 December enquiries. VSO answered each office once.
+
+- **Morning.** [Shipment year](2026-12-29-vap-us-state-replies.md#oregon).
+  Staff at **3 of 50** offices had replied. **9** offices had sent automatic
+  notices only and **38** had sent neither. VSO sent **53 emails** (50 enquiries and 3 replies).
+- **Afternoon.** [Unit and activity](2026-12-29-vap-us-state-replies.md#texas).
+  Staff at **2 of 30** offices had replied. **6** offices had sent automatic
+  notices only and **22** had sent neither. VSO sent **32 emails** (30 enquiries and 2 replies).
+
+Neither reply adds an initial enquiry. The three rounds still cover **121** initial enquiries.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -460,6 +474,20 @@ VSOはこの回で照会30通と返信1通の**計31通**を送りました。
 いずれも既に自動通知を送った窓口でした。自動通知は引き続き**11窓口から12通**で、
 自動通知のみが**9窓口**、どちらもないのが**39窓口**です。
 今回のお礼を含めた午前の回の送信は照会50通と返信2通の**計52通**です。午後の集計は変わりません。
+
+### 午前と午後の照会に各1件の回答
+
+**2026年12月29日1時54分**（日本時間）までに、12月28日の午前と午後の照会に各1窓口から新たに回答があり、
+VSOはそれぞれに1通ずつ返信しました。
+
+- **午前**　[出荷の報告年](2026-12-29-vap-us-state-replies.md#オレゴン州)。
+  **50窓口中3窓口**から担当者の回答があり、自動通知のみが**9窓口**、どちらもないのが**38窓口**です。
+  VSOは照会50通と返信3通の**計53通**を送りました。
+- **午後**　[対象の設備と活動](2026-12-29-vap-us-state-replies.md#テキサス州)。
+  **30窓口中2窓口**から担当者の回答があり、自動通知のみが**6窓口**、どちらもないのが**22窓口**です。
+  VSOは照会30通と返信2通の**計32通**を送りました。
+
+当初の照会数は3回合わせて**121件**のままです。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md
