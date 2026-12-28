@@ -485,6 +485,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the two dates resolve?](./disclosures/2026-12-28-vap-register-searches.md#what-did-the-two-dates-resolve)
   Check whether the licence had been issued by the service date.
   ([日本語](./disclosures/2026-12-28-vap-register-searches.md#二つの日付で何が分かったか)).
+  [What did the name search miss?](./disclosures/2026-12-28-vap-register-searches.md#what-did-the-name-search-miss)
+  Try a nickname, a surname and a license number against the same register.
+  ([日本語](./disclosures/2026-12-28-vap-register-searches.md#名前での検索は何を見落としたか)).
 
 - [Was the therapist licensed on the visit date?](./disclosures/2026-12-28-vap-therapy-registers.md)
   Compare the visit log with a later lookup and the license history.
@@ -492,6 +495,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-therapy-registers.md#enquiry-results)
   cover 55 regulatory offices in four jurisdictions.
+  [Do two listings mean two PTs?](./disclosures/2026-12-28-vap-therapy-registers.md#do-two-listings-mean-two-pts)
+  Count each practitioner once and check each workplace separately.
+  ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#掲載先が2か所なら理学療法士は何人か)).
 
 - [How many specialists does the directory show?](./disclosures/2026-12-28-vap-dental-optical-registers.md)
   Two locations share an identifier. Check whether it belongs to a person or a practice

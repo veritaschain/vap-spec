@@ -147,6 +147,33 @@ By **03:05 JST on 29 December 2026**, the number of offices with staff replies r
 notice of unverified origin and **42** had sent no reply or failure notice.
 VSO sent **71 emails** (66 enquiries and 5 replies).
 
+## What did the name search miss?
+
+VSO clarified the question with a fictional nickname and thanked the office
+after a follow-up. The exercise below is VSO’s own example. It describes
+no particular search service.
+
+A directory lists a psychologist as **Max Vale** and gives license **P17**.
+Use one version of a fictional register with exact matches in each field.
+
+| Field selected | Value entered | Result | What the reviewer can report |
+| --- | --- | --- | --- |
+| Given name | Max | 0 matches | No entry has that exact given name. |
+| Family name | Vale | 2 matches, P17 and P42 | The surname leaves two candidates. |
+| License number | P17 | 1 match, Maxwell Vale, active | The register lists P17 as active on the lookup date. |
+
+Keep each field and value with its result. The first search cannot support
+a claim that the psychologist is unlicensed. The last one establishes the
+status of P17. Before attributing it to the person in the directory, check
+that the profile and the register identify the same holder.
+
+By **04:39 JST on 29 December 2026**, staff at **5 of 66 offices** had replied.
+One office moved from automatic notices only to staff replies. VSO counted
+it once across the clarification, the follow-up and repeated notices.
+**18** offices sent authenticated automatic notices only,
+**1** sent a notice of unverified origin and **42** sent no reply or failure
+notice. VSO sent **73 emails** (66 enquiries and 7 replies).
+
 ## 日本語
 
 ### 名簿検索で該当なし。どこまで言えるか
@@ -269,6 +296,30 @@ VSOはお礼と二つの日付の使い方を伝えました。検索項目に�
 **2026年12月29日3時05分**（日本時間）時点で、担当者から回答のあった窓口は**66窓口中4窓口**のままです。
 送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
 返信も配信失敗通知もないのが**42窓口**です。VSOは照会66通と返信5通の**計71通**を送りました。
+
+### 名前での検索は何を見落としたか
+
+VSOは架空の愛称を例に質問の意図を補足し、追加の回答にお礼を伝えました。
+以下はVSOが作成した演習です。特定の検索サービスの仕様を示すものではありません。
+
+心理職の紹介ページに **Max Vale**、免許番号 **P17** とあるとします。
+同じ版の架空の登録簿で、指定した欄に完全一致する値を検索します。
+
+| 検索欄 | 入力値 | 結果 | 確認できたこと |
+| --- | --- | --- | --- |
+| 名 | Max | 0件 | 名が入力値に完全一致する登録はない。 |
+| 姓 | Vale | 2件、P17とP42 | 姓だけでは候補が2件残る。 |
+| 免許番号 | P17 | 1件、Maxwell Vale、有効 | 検索日に登録簿でP17は有効と表示された。 |
+
+検索欄と入力値を結果ごとに残します。最初の検索だけで無免許とは判断できません。
+最後に確認できたのはP17の状態です。紹介ページの人物の免許と判断するには、
+ページの人物と登録簿の名義人が一致するかを別途確認します。
+
+**2026年12月29日4時39分**（日本時間）までに、**66窓口中5窓口**から担当者の返信がありました。
+質問の補足と追加の回答は、それまで自動通知のみだった同じ窓口とのやり取りです。
+繰り返し届いた自動通知も含めて1窓口と数えます。送信元を確認できた自動通知のみが**18窓口**、
+送信元未確認の通知が**1窓口**、返信も配信失敗通知もないのが**42窓口**です。
+VSOは照会66通と返信7通の**計73通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md
