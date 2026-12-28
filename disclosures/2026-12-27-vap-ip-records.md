@@ -180,7 +180,7 @@ Two publications both contain a Figure 4. A component label changes
 between them. In this fictional example, the AI cites the earlier
 publication but shows the later drawing.
 
-An office pointed VSO to WIPO Standard ST.16 for document kind codes.
+An office pointed VSO to [WIPO Standard ST.16][kind] for document kind codes.
 VSO thanked the office and described a way to reproduce the citation.
 Keep the publication number and kind code together with the page and
 figure number in the copy the AI used. Compare the label in that copy
@@ -199,6 +199,13 @@ number separate from the published document identifier and cite the
 register entry for the relationship. A matching title can help find
 records. A reader with only the export cannot tell whether the
 applications are related.
+
+A reviewer can repeat the check in two steps. First, read the export
+alone and record the relationship as **unknown** if it lacks the
+reference. Then open the register extract. On page 2, under **Document
+family**, compare **Parent documents** with the patent application
+number. Record the field, the source version and the time of the check.
+A missing field in one export cannot rule out a parent application.
 
 At **18:35 JST on 28 December**, VSO had received **37 messages concerning
 31 of 109 offices**, including delivery reports. **6** offices had sent
@@ -354,7 +361,7 @@ VSOはお礼を伝え、更新の対象となった意匠を特定できる記�
 架空の例では、2つの公報にどちらも図4があり、部品の表示が異なります。
 AIは先の公報を引用しながら、後の公報の図を表示しました。
 
-担当者から文献種別コードに関するWIPO標準ST.16の案内があり、VSOはお礼とともに引用の再現方法を伝えました。
+担当者から文献種別コードに関する[WIPO標準ST.16][kind]の案内があり、VSOはお礼とともに引用の再現方法を伝えました。
 AIが参照した公報の写しに、公開番号、文献種別コード、ページ、図番号を対応付けて保存します。
 図番号だけではどちらの図か分からないため、その写しの部品の表示とAIが示した表示を比較します。
 
@@ -368,9 +375,15 @@ VSOはお礼を伝え、2件の出願番号と公開文献の識別子をそれ�
 登録情報を引用すると回答しました。名称の一致は検索の手掛かりになります。
 親出願の番号を含まない出力だけを見た場合、両者の関係は未確認です。
 
+この例は二段階で検証できます。まず出力ファイルだけを読み、親出願への参照がなければ
+関係を**不明**と記録します。次に登録情報の抜粋を開き、2ページ目の **Document family** にある
+**Parent documents** の値を特許出願番号と照合します。確認した欄、資料の版、確認日時を残します。
+一つの出力に記載がないことだけでは、親出願が存在しないとは言えません。
+
 **12月28日18時35分（日本時間）時点**で、**109窓口のうち31窓口**について配信通知を含む**37通**を受信しました。
 担当者からの連絡は**6窓口**、返信も通知もないのは**78窓口**、未解決の不達は**1件**です。
 VSOの送信はメール116通とフォーム1件の**計117回**です。今回の2窓口からの回答にVAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
+[kind]: https://www.wipo.int/documents/d/standards/docs-en-03-16-01.pdf

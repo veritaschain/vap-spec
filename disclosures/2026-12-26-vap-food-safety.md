@@ -111,6 +111,27 @@ confirmed referrals, **25** had sent automatic notices only and delivery
 remained unconfirmed for **57**. VSO had sent **87 emails** (84 initial
 enquiries, 2 replacements and 1 reply). Neither referral assessed VAP.
 
+## Which warehouse did the inspector visit?
+
+Two warehouses trade under one name. The inspection record names **W2**.
+An AI summary says the inspectors checked the whole business.
+
+At **18:46 JST on 28 December**, a food safety authority replied that a
+summary should reflect the scope recorded in the original documents.
+A visit to a single unit should not give the impression that inspectors
+examined every operation. This was guidance on the example. The office
+gave no assessment of VAP.
+
+| Question for the reviewer | What the visit record supports |
+| --- | --- |
+| Did the inspection cover W2? | Yes. The record names W2. |
+| Did it also cover W1? | Unknown. The shared trading name cannot establish that. |
+| Did W2 pass? | The scope of the visit alone gives no result. Check the findings. |
+
+VSO would keep the site identifier, visit record and exact sentence
+together. A defensible summary is **“The record documents an inspection
+of warehouse W2.”** A claim about another site needs its own evidence.
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -209,6 +230,25 @@ VAPの技術評価は報告されていません。
 **12月28日18時02分（日本時間）時点**で、**84機関のうち2機関**が取次ぎを連絡し、**25機関**が自動通知のみ、
 **57機関**が到達未確認です。VSOは初回84通、代替窓口宛て2通、返信1通の**計87通**を送りました。
 いずれの取次ぎにもVAPの評価は含まれていません。
+
+### 検査を受けたのはどの倉庫か
+
+同じ屋号を使う倉庫が2か所あります。検査記録にあるのは**倉庫W2**だけですが、
+AIは「事業者の業務全体が検査を受けた」と要約しました。
+
+**12月28日18時46分（日本時間）**、食品安全当局から、原資料が示す検査範囲を
+要約に正確に反映し、一つの事業所の検査を事業者全体の検査と誤解させないことが
+重要だとの回答がありました。設例への助言で、VAPの評価は含まれていません。
+
+| 検証する問い | 訪問記録から言えること |
+| --- | --- |
+| W2は検査対象だったか | 記録にW2の記載があります。 |
+| W1も対象だったか | 不明です。屋号の一致だけでは確認できません。 |
+| W2は合格したか | 対象範囲だけでは結果は分かりません。検査所見を確認します。 |
+
+VSOの検証例では、事業所の識別子、訪問記録、AIが生成した一文を対応付けます。
+この資料から書けるのは**「記録には倉庫W2の検査が記載されている」**までです。
+他の事業所に言及するには、その範囲を示す資料が必要です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

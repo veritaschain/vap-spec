@@ -1,6 +1,6 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 28 December 2026, 18:35 JST (09:35 UTC)** · [28 December update](#what-did-the-signature-request-confirm)
+**Updated 28 December 2026, 18:44 JST (09:44 UTC)** · [28 December update](#what-did-the-signature-request-confirm)
 
 [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies) · [27 December update](#one-enquiry-two-staff-replies)
 
@@ -163,9 +163,8 @@ The **3** web submissions remain separate.
 The office that requested a written enquiry about revised site
 instructions asked VSO to provide a signed copy. This confirms that
 the earlier submission reached the office. VSO asked which signature
-format the office accepts. That question is open. VSO has sent no
-signed copy and has received no technical assessment of the exercise
-or VAP.
+format the office accepts. At the 18:35 cutoff, VSO was still awaiting
+a reply and had yet to send a signed copy.
 
 At **18:35 JST on 28 December**, the same **3 enquiries** in group 6
 had drawn **5 staff emails**. Across all **7 groups** opened on
@@ -173,6 +172,15 @@ had drawn **5 staff emails**. Across all **7 groups** opened on
 separate web reply, the total was **12 staff replies**. VSO sent
 **252 emails** (242 enquiry emails and 10 follow-ups). The **3** web
 submissions remain separate.
+
+### Signed copy sent
+
+At **18:44 JST on 28 December**, VSO sent the letter again in the
+same thread with a dated, typed signature on the PDF. The enquiry
+and the training example stayed the same. This brings the seven groups
+to **253 emails** (242 enquiry emails and 11 follow-ups). The 3 web
+submissions remain separate. The sent copy confirms dispatch. Acceptance
+of the signature format and technical feedback are still pending.
 
 ## Did the system check approval before posting?
 
@@ -339,13 +347,20 @@ VSOの送信は照会242通とその後の連絡9通の**計251通**です。フ
 ### 署名の依頼から何が確認できたか
 
 現場指示の改訂に関する照会で、先に書面を求めた窓口から、署名を入れて再提出するよう連絡がありました。
-この連絡で前回の書面の到着を確認できました。VSOは受け付け可能な署名形式を尋ね、回答を待っています。
-署名済みの書面は未送付で、演習やVAPに関する技術評価も受けていません。
+この連絡で前回の書面の到着を確認できました。VSOは受け付け可能な署名形式を尋ねました。
+18時35分の集計時点では回答待ちで、署名を付けた書面は未送付でした。
 
 **12月28日18時35分（日本時間）時点**で、第6回の同じ**照会3件**に担当者から**5通**のメールが届きました。
 12月24日に開始した**全7回**では、**照会8件**に対して**担当者のメール11通**となり、
 ウェブ経由の回答**1件**を合わせて**計12件**です。
 VSOは照会242通とその後の連絡10通の**計252通**を送りました。フォームへの提出**3件**は別に数えています。
+
+#### 署名を付けた書簡を再送
+
+**12月28日18時44分（日本時間）**、VSOは日付とテキスト形式の署名を記したPDFを
+元のスレッドで再送しました。照会内容と研修例は同じです。
+全7回の送信は照会242通と追加連絡11通の**計253通**で、フォームへの提出3件は別に数えます。
+確認できたのは書簡の送信までです。署名形式の受理と技術的な回答は未確認です。
 
 ### 記帳の前に承認を確認したか
 

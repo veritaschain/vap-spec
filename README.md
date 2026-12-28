@@ -610,6 +610,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which version did the translator use?](./disclosures/2026-12-26-vap-food-safety.md#which-version-did-the-translator-use)
   Check the corrected wording against the source that the translator actually used.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#翻訳の元になったのはどの版か)).
+  [Which warehouse did the inspector visit?](./disclosures/2026-12-26-vap-food-safety.md#which-warehouse-did-the-inspector-visit)
+  A shared trading name cannot extend a site inspection to a second warehouse.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#検査を受けたのはどの倉庫か)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -619,6 +622,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Was the warning displayed?](./disclosures/2026-12-26-vap-gambling-oversight.md#was-the-warning-displayed)
   Look for a display record tied to the warning that the system prepared.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#警告は画面に表示されたか)).
+  [One question, two records of receipt](./disclosures/2026-12-26-vap-gambling-oversight.md#one-question-two-records-of-receipt)
+  The completion page and email refer to the same form.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#質問は1件受付の記録は2つ)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
@@ -637,8 +643,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#日本語)).
   [The 25 December register enquiries](./disclosures/2026-12-25-vap-professional-registers.md#enquiry-results)
   cover 62 bodies in 23 countries and territories. [One resend brought the total to 63 emails](./disclosures/2026-12-25-vap-professional-registers.md#delivery-update).
-  Of the 35 emails still without a reply or notice, 34 are originals and one is the resend
+  At that cutoff, 34 originals and the resend had no reply or notice
   ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#配信状況の追記)).
+  [Sender confirmation sent](./disclosures/2026-12-25-vap-professional-registers.md#sender-confirmation-sent)
+  The verification reply brings the total to 64 emails to the same 62 bodies.
+  ([日本語](./disclosures/2026-12-25-vap-professional-registers.md#送信者の確認依頼に返信)).
 - [Which lot received the extra week?](./disclosures/2026-12-25-vap-public-procurement.md)
   A tender correction extended one deadline. An AI digest gave both lots the extra week.
   Compare the approved change with the exact message suppliers received
@@ -674,6 +683,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the signature request confirm?](./disclosures/2026-12-24-vap-accountancy-charities.md#what-did-the-signature-request-confirm)
   A second message about one submission changes the reply count while the enquiry count stays the same.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#署名の依頼から何が確認できたか)).
+  [Signed copy sent](./disclosures/2026-12-24-vap-accountancy-charities.md#signed-copy-sent)
+  The office has yet to confirm whether the signature format is acceptable.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#署名を付けた書簡を再送)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·

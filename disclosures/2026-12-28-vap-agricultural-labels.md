@@ -81,8 +81,8 @@ the [earlier water enquiries][water].
 
 ## What does a conversion date establish?
 
-An office pointed VSO to public guidance on labelling during conversion
-to organic farming. VSO thanked the office and explained how it would
+An office pointed VSO to [Article 20 of the Organic Farming Ordinance][conversion]
+on labelling during conversion to organic farming. VSO thanked the office and explained how it would
 check the fictional summary.
 
 A farm record gives the date conversion began. An AI summary uses that
@@ -166,7 +166,7 @@ VAPへの支持・承認は確認されていません。
 
 ### 転換開始日から何が分かるか
 
-有機農業への転換期間中の表示について、担当者から公開資料の案内がありました。
+有機農業への転換期間中の表示について、担当者から[有機農業令第20条][conversion]の案内がありました。
 VSOはお礼を伝え、架空のAI要約をどう確認するか説明しました。
 
 農場の記録にあるのは、転換を始めた日です。AIはその日から全商品に有機表示ができたと要約しました。
@@ -181,3 +181,4 @@ VSOは照会33通と返信1通の**計34通**を送りました。資料の案�
 [spec]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/experiments/decision-and-outcome-worksheet.md
 [water]: ./2026-12-28-vap-water-records.md#which-date-does-the-register-show
+[conversion]: https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/en#art_20
