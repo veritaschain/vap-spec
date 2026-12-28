@@ -99,6 +99,22 @@ VSO identified a published alternative address and has not resent the
 enquiry. The totals remain 109 offices, 111 transmissions and no technical
 replies.
 
+## How many designs do the views represent?
+
+An office acknowledged an enquiry about a fictional AI index that counts
+three views in one publication as three designs. The receipt refers to
+the original enquiry. It leaves the technical question open. A reviewer
+would need to see which design identifier each view belongs to before
+counting distinct designs. VSO sent no further message and awaits guidance.
+
+At **13:00 JST on 28 December**, the receipt brought the total to
+**29 incoming messages concerning 26 offices**, including delivery
+reports. **6 offices** had issued a reference. The first 5 had done
+so automatically. **83 offices** had sent no reply or notice. The
+**1 unresolved delivery failure** remains separate. VSO still counts
+**109 offices and 111 transmissions** (110 emails and 1 form).
+VSO received **0 technical answers**. No office reported assessing VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -181,6 +197,19 @@ VSOはこの照会を**未解決の不達1件**として管理しています。
 
 別の公開窓口を確認しましたが、再送はしていません。照会先は109窓口、送信は計111回、
 技術回答は0件のままです。
+
+### 複数の図から意匠の数は分かるか
+
+1窓口から、架空のAI索引が一つの公報にある3方向の図を3件の意匠と数えた例について、
+元の照会に対応する受信確認が届きました。意匠の件数を確かめるには、
+各図がどの意匠の識別子に対応するかを調べる必要があります。
+この点の説明はまだなく、VSOは追加のメールを送らずに回答を待っています。
+
+**12月28日13時00分（日本時間）時点**で、配信通知を含む受信は**26窓口分で計29通**です。
+管理番号が発行されたのは、先の自動応答5窓口を含む**6窓口**です。
+返信も通知もない**83窓口**と、**未解決の不達1件**は分けて集計しています。
+照会先は**109窓口**、送信はメール110通とフォーム1件の**計111回**で変わりません。
+技術回答は**0件**で、VAPの評価も報告されていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

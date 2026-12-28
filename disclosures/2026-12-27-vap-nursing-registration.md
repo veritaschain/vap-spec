@@ -102,6 +102,17 @@ notifications. No staff answer, technical assessment or formal acceptance
 of VAP was recorded in this group by the cutoff. Contact details and
 individual correspondence remain private.
 
+## Delivery update
+
+**28 December 2026, 01:00 JST.** Delivery remained unconfirmed for **60 offices**.
+The mail service reported a delay for one of them and said it would retry.
+VSO received no notice for the other 59 on the latest route. The delay
+concerns a different office from the one that changed its address.
+
+The new delay notice brings the total from 27 to **28 notifications** across
+all routes. VSO sent **84 emails to 82 offices**. No staff reply has arrived.
+VSO is waiting for the result of the automatic retry.
+
 ## 日本語
 
 ### 5月12日も登録は有効だったか
@@ -186,6 +197,17 @@ H1に代わる履歴H2を公表します。表の適用期間は両端の日を�
 後者は休業案内にまとめました。旧窓口の不達通知と移転案内は別に各1通です。
 このグループでは担当者の回答、技術評価、VAPの正式受理はいずれも確認していません。
 個別の通信内容と連絡先は非公開です。
+
+### 配信状況の追記
+
+**2026年12月28日 1時（日本時間）** 時点で、到達未確認は引き続き**60窓口**です。
+このうち1窓口へのメールについて、メールサービスから配信遅延と自動再試行の通知が届きました。
+残る59窓口は直近の送信に対する通知がありません。配信が遅れている窓口と、先に移転案内が
+届いた窓口は別です。
+
+全送信経路を合わせた通知は、今回の遅延通知で27通から**28通**になりました。
+VSOからの送信は**82窓口に計84通**で、担当者からの回答はまだありません。
+自動再試行の結果を待っています。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md

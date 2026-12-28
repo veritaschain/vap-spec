@@ -98,6 +98,38 @@ No staff answer, technical review, acceptance or endorsement of VAP had
 been confirmed. Feedback forms may receive no individual response.
 The totals exclude unsent enquiries and the [previous municipal submissions](./2026-12-27-vap-manifest-return.md#enquiry-results).
 
+## When did the last lookup succeed?
+
+One office pointed to a published register and a search service covering
+several types of provider. VSO would record when the last successful search
+found a match and whether the current search completed. If the new search
+fails, the earlier match alone leaves current registration unconfirmed.
+
+A second office expects to respond in January 2027 or later. VSO thanked
+the office and is waiting to hear how to distinguish a list of documents
+available for inspection from evidence of a lender's status on a given date.
+
+At **11:07 JST on 28 December**, the **21 forms** comprised **1** with
+source guidance, **1** with a staff update on timing, **3** with automated
+emails only and **16** with a completion screen only. The 4 automatic
+emails came from 3 offices. VSO sent **2 replies** by email. VSO checked
+no individual lender. Neither reply from staff reported a VAP assessment.
+
+## Does the list include branches?
+
+A third office explained that its online list gives the principal place
+of business. The register available for public inspection also covers
+branches. VSO replied that if an advertised branch is missing from the
+online list, the next step is to check the register. Until then the
+branch's status remains unconfirmed.
+
+At **12:02 JST on 28 December**, **2 of 21 offices** had explained where to
+look and **1** had given a timeframe for a response. Another **3** had sent
+automated emails only. For **15**, the only evidence was the completion
+screen. VSO submitted **21 forms** and sent **3 replies** by email. VSO
+still awaits the answer from the office that gave a timeframe. VSO checked
+no individual branch. The latest reply gave no assessment of VAP.
+
 ## 日本語
 
 ### 登録番号が一致したら、その業者から届いたといえるか
@@ -174,6 +206,33 @@ The totals exclude unsent enquiries and the [previous municipal submissions](./2
 担当者からの回答、技術評価、VAPの正式受理や推奨はいずれも未確認です。
 意見・要望の窓口では個別回答がない場合があります。
 未送信分と[前回の市への照会](./2026-12-27-vap-manifest-return.md#日本語)は集計から除きました。
+
+### 最後に検索できたのはいつか
+
+1窓口から登録一覧と、複数の業種を対象にした検索サービスの案内がありました。
+VSOの例では、最後に登録を確認できた日時と、今回の検索が完了したかを別々に記録します。
+今回の検索が失敗した場合、過去の一致だけでは現在の登録状況を確認できません。
+
+別の窓口から、回答は2027年1月以降になるとの連絡がありました。VSOはお礼を伝え、
+縦覧できる書類の一覧と、特定日時点での個別業者の登録を示す資料の区別について回答を待っています。
+
+**12月28日11時07分（日本時間）時点**で、フォーム**21件**のうち、担当者からの参照先案内が**1件**、
+回答時期の連絡が**1件**、自動メールのみが**3件**、送信完了画面のみが**16件**です。
+自動メール4通は3窓口から届きました。VSOはメールで**2通**返信しました。
+個別業者の登録は確認していません。VAPの評価は報告されていません。
+
+### 公開一覧に営業所も載るか
+
+3番目の窓口から、ウェブの一覧には主たる事業所の所在地が掲載され、
+一般の閲覧に供されている登録簿には営業所の所在地も載っているとの説明がありました。
+VSOは、広告にある営業所が一覧に見当たらない場合、登録簿を確認できるまで
+その営業所の登録状況について判断を保留すると伝えました。
+
+**12月28日12時02分（日本時間）時点**で、**21窓口のうち2窓口**から参照先の案内があり、
+**1窓口**からは回答時期の連絡がありました。自動メールのみが**3窓口**、送信完了画面のみが
+**15窓口**です。VSOの送信はフォーム**21件**とメールでの返信**3通**です。
+回答時期の連絡があった窓口からは引き続き回答を待っています。個別の営業所は確認していません。
+今回の回答にVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/experiments/decision-and-outcome-worksheet.md

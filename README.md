@@ -288,8 +288,10 @@ Compare the evidence for each event and check which corrections the editor can r
 See how to distinguish a confirmed omission from a gap in the evidence when exporting a review to CSV
 ([日本語](./disclosures/2026-12-27-vap-report-review.md#要約から修正点が抜けていたか)).
 The [four-case review plan](./disclosures/2026-12-27-vap-report-review.md#who-checks-the-rows-and-scores-the-records)
-separates the initial row check from independent scoring once reviewers see the answer key
-([日本語](./disclosures/2026-12-27-vap-report-review.md#行の確認と採点は誰が担当するか)).
+explains who checks the rows and scores the records. See
+[what each participant receives](./disclosures/2026-12-27-vap-report-review.md#what-does-each-participant-receive)
+([役割分担](./disclosures/2026-12-27-vap-report-review.md#行の確認と採点は誰が担当するか) ·
+[各担当者に渡す資料](./disclosures/2026-12-27-vap-report-review.md#各担当者に渡す資料)).
 
 [Which rule did the payout review use?](./disclosures/2026-12-21-vcp-payout-review.md)
 Four qualifying days meet one threshold and miss another. The example shows
@@ -320,6 +322,14 @@ Two synthetic examples show how missing records affect the conclusion
 The [correspondence note](./disclosures/2026-12-20-vap-decision-records.md#correspondence)
 lists the editor’s two replies, one automatic reply and VSO’s two follow-ups
 ([連絡状況](./disclosures/2026-12-20-vap-decision-records.md#連絡状況)).
+
+[Did the system make a decision during an outage?](./disclosures/2026-12-27-vap-monitoring-gap.md)
+Start with a gateway receipt. See what a downstream copy of the decision can establish
+and when a reviewer can identify an omission from the export
+([日本語](./disclosures/2026-12-27-vap-monitoring-gap.md#日本語)).
+VSO [sent three research follow-ups](./disclosures/2026-12-27-vap-monitoring-gap.md#research-correspondence)
+and had received no replies to them by 22:00 JST on 27 December
+([研究照会の状況](./disclosures/2026-12-27-vap-monitoring-gap.md#研究照会の状況)).
 
 [Download three PDFs for offline review](./research-distribution/2026-12-14-vap-review/README.md).
 Try the one-page exercise on gaps in decision records, examine the CA01 approval timeline,
@@ -363,6 +373,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-lender-registers.md#enquiry-results)
   cover 21 additional offices in Japan, New Zealand and the Isle of Man.
+  [When did the last lookup succeed?](./disclosures/2026-12-27-vap-lender-registers.md#when-did-the-last-lookup-succeed)
+  An earlier match leaves current registration open if a new search fails.
+  ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#最後に検索できたのはいつか)).
+  [Does the list include branches?](./disclosures/2026-12-27-vap-lender-registers.md#does-the-list-include-branches)
+  Check which locations the list covers before drawing a conclusion about a branch.
+  ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#公開一覧に営業所も載るか)).
 
 - [Does a missing return copy mean the waste went untreated?](./disclosures/2026-12-27-vap-manifest-return.md)
   Check a late record against the right shipment, then count the manifests
@@ -370,6 +386,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-manifest-return.md#enquiry-results)
   cover 19 additional municipal offices in Japan.
+  [Which event does the date record?](./disclosures/2026-12-27-vap-manifest-return.md#which-event-does-the-date-record)
+  One office identified the source for examples of how to read the electronic record.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#日付はどの出来事を示すか)).
+  [Which facility and which stage?](./disclosures/2026-12-27-vap-manifest-return.md#which-facility-and-which-stage)
+  Check each facility separately and trace the residue through final disposal.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#どの施設のどの工程を確認できるか)).
+  [Which shipment does the report cover?](./disclosures/2026-12-27-vap-manifest-return.md#which-shipment-does-the-report-cover)
+  A reviewer needs a report tied to the shipment, even if the operator can use the system.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#この搬入に対応する処分終了報告はあるか)).
 
 - [Did the facility recycle all 10 tonnes?](./disclosures/2026-12-27-vap-waste-tracking.md)
   Review a corrected receipt and two recycling records. The quantities add
@@ -378,6 +403,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Enquiry results](./disclosures/2026-12-27-vap-waste-tracking.md#enquiry-results)
   list 41 offices in Japan contacted on 27 December and 50 more across
   nine countries and territories on 28 December.
+  [What does each waste record establish?](./disclosures/2026-12-27-vap-waste-tracking.md#what-does-each-waste-record-establish)
+  Four offices explained how to check permits, disposal records and figures for waste generation.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#廃棄物の記録からどこまで分かるか)).
+  [Where does the permit show storage?](./disclosures/2026-12-27-vap-waste-tracking.md#where-does-the-permit-show-storage)
+  A fifth office explained why a search result alone cannot settle a storage question.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#積替え保管の許可をどこで確かめるか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -385,6 +416,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-travel-registers.md#enquiry-results)
   cover 112 additional offices in 29 countries and territories.
+  [What does an accommodation list establish?](./disclosures/2026-12-27-vap-travel-registers.md#what-does-an-accommodation-list-establish)
+  Two offices explained where to look for a filing and how to read a list of new permits.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#宿泊施設一覧の対象をどう読むか)).
+  [Which office covers the property?](./disclosures/2026-12-27-vap-travel-registers.md#which-office-covers-the-property)
+  A property can fall outside the area covered by the list a reviewer searched.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#どの窓口の一覧を確認するか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -392,6 +429,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-child-care-oversight.md#enquiry-results)
   cover 92 additional offices in 19 countries and territories.
+  [How many places are available this month?](./disclosures/2026-12-27-vap-child-care-oversight.md#how-many-places-are-available-this-month)
+  A difference between capacity and past enrolment cannot establish current availability.
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#今月の受入可能数は分かるか)).
+  [Which age group has places?](./disclosures/2026-12-27-vap-child-care-oversight.md#which-age-group-has-places)
+  The next check is whether the source covers the requested month and age group.
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#どの年齢の子どもを受け入れられるか)).
 
 - [Was the registration active on 12 May?](./disclosures/2026-12-27-vap-nursing-registration.md)
   Two searches show the same nurse as active. A later correction changes
@@ -399,6 +442,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-nursing-registration.md#enquiry-results)
   cover 82 additional offices in 25 countries and territories.
+  The [28 December update](./disclosures/2026-12-27-vap-nursing-registration.md#delivery-update) records one delay
+  among the 60 offices where delivery remained unconfirmed
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#配信状況の追記)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.
@@ -407,6 +453,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Enquiry results](./disclosures/2026-12-27-vap-teaching-credentials.md#enquiry-results)
   cover 83 additional teacher registration and licensing offices in
   17 countries and territories.
+  [Which certificate supports the claim?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-certificate-supports-the-claim)
+  VSO checked how a directory groups subjects and dates under each certificate.
+  ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#どの資格が教科と期間を裏付けるか)).
 
 - [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
   A licence, an assignment and a completion record leave the supervisor
@@ -415,6 +464,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#日本語))
   [The follow-up enquiries](./disclosures/2026-12-27-vap-trade-registers.md#enquiry-results)
   cover 76 additional offices in 16 countries and territories.
+  [Whose number is it?](./disclosures/2026-12-27-vap-trade-registers.md#whose-number-is-it)
+  One office explained why a number alone cannot distinguish a person from a business.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#誰の番号か)).
+  [When did registration begin?](./disclosures/2026-12-27-vap-trade-registers.md#when-did-registration-begin)
+  VSO clarified why the issue date on a copy leaves the original registration date open.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#初回登録日はいつか)).
+  [What if the issue date is unpublished?](./disclosures/2026-12-27-vap-trade-registers.md#what-if-the-issue-date-is-unpublished)
+  VSO clarified that the date was hypothetical. The first registration date remains unknown.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#交付日が公表されていない場合)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different
@@ -433,6 +491,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The [05:15 JST update](./disclosures/2026-12-27-vap-ip-records.md#delivery-update) lists 84 offices with no reply or notice
   and one unresolved delivery failure. The source of the failure report remains unverified
   ([受信確認](./disclosures/2026-12-27-vap-ip-records.md#受信確認の追記) · [配信状況](./disclosures/2026-12-27-vap-ip-records.md#配信状況の追記)).
+  [How many designs do the views represent?](./disclosures/2026-12-27-vap-ip-records.md#how-many-designs-do-the-views-represent)
+  A receipt confirms delivery. Counting designs requires a link from each view to its design.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#複数の図から意匠の数は分かるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -451,6 +512,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   covers 97 offices in 44 countries, including 22 offices in Japan.
   [The 27 December update](./disclosures/2026-12-26-vap-legal-metrology.md#delivery-update) records one delay among the 89 offices
   where delivery remained unconfirmed ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#配信状況の追記)).
+  [Which scale was at the inspection site?](./disclosures/2026-12-26-vap-legal-metrology.md#which-scale-was-at-the-inspection-site)
+  A mobile scale can appear at several sites. Its serial number and location answer different questions.
+  ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#検査当日にその場所にあったはかりはどれか)).
 
 - [Which packs did the notice cover?](./disclosures/2026-12-26-vap-food-safety.md)
   Two pack sizes share one lot number. A corrected notice lists only one size.
@@ -461,6 +525,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [The delivery update](./disclosures/2026-12-26-vap-food-safety.md#later-acknowledgement) records automatic notices from 25 authorities
   and unconfirmed delivery for 59 as of 20:08 JST. No staff replies had arrived
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#受信確認の追記)).
+  [What did the referral confirm?](./disclosures/2026-12-26-vap-food-safety.md#what-did-the-referral-confirm)
+  The question about pack descriptions in two languages is still open.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#転送の連絡で確認できたこと)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -541,6 +608,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,153 emails sent and 114 staff replies from 99 of 1,026 institutions as of 18:04 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
+  [Which enquiry does a receipt cover?](./disclosures/2026-12-16-vap-enquiries.md#which-enquiry-does-a-receipt-cover)
+  One automatic notice could relate to two enquiries. VSO left it unassigned.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受信通知はどの照会に対応するか)).
   [Which build processed the next batch?](./disclosures/2026-12-16-vap-enquiries.md#which-build-processed-the-next-batch)
   Compare a model start, a queue assignment and the record of the build that produced a result
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次のバッチを処理したのはどの版か)).
@@ -606,8 +676,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)).
   VSO asked a new contact about installation outcomes on 24 December. See [what a later retry can establish](./disclosures/2026-12-18-vap-enquiry-updates.md#what-can-a-later-retry-establish).
   This separate enquiry awaits a reply ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#再試行の記録から何が分かるか)).
-- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–25 December
-  covered 135 proposals in 137 threads. VSO sent 144 emails, including eight follow-ups and one resend to another address
+- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–28 December
+  covered 135 proposals in 137 threads. VSO sent 145 emails, including nine follow-ups and one resend to another address
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
   Six proposals received a staff reply. One reviewer deferred a production listing for a research tool.
   [Can 1,000 rows still leave 100 records missing?](./disclosures/2026-12-16-vap-enquiries.md#can-1000-rows-still-leave-100-records-missing)
@@ -615,13 +685,22 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#1000行届いても100件不足するのはなぜか)).
   After a reviewer declined a digital teaching resource, VSO asked
   [whether printed materials could qualify](./disclosures/2026-12-16-vap-enquiries.md#could-printed-materials-qualify).
-  That question remains open ([日本語](./disclosures/2026-12-16-vap-enquiries.md#印刷した教材なら対象になるか)).
-  Delivery remains unconfirmed for four proposals. VSO also confirmed one public listing from a separate form submission.
+  The reviewer is checking eligibility with another team ([日本語](./disclosures/2026-12-16-vap-enquiries.md#印刷した教材なら対象になるか)).
+  [Six of the first 144 emails failed](./disclosures/2026-12-16-vap-enquiries.md#what-happened-to-the-four-delayed-emails),
+  including all four that had delay notices
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#遅延した4通はどうなったか)).
+  VSO confirmed one public listing from a separate form submission.
   The [earlier count](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-five-messages-confirm) separates staff replies from automatic notices.
+  A directory [declined to list the viewer](./disclosures/2026-12-16-vap-enquiries.md#why-was-the-viewer-listing-declined)
+  and invited a new proposal if users can supply their own trading records
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#閲覧ツールの掲載が見送られた理由)).
   VSO also checked [how a changed order differs from a missing key](./disclosures/2026-12-16-vap-enquiries.md#can-a-reviewer-tell-a-changed-order-from-a-missing-key)
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#届いた5通から何が分かったか)).
   A [separate public comment](./disclosures/2026-12-16-vap-enquiries.md#what-does-the-offline-example-establish-about-access) raised a question about which access conditions the SDK documentation supports
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#オフラインの実行から利用条件はどこまで分かるか)).
+  The reviewer [closed that proposal](./disclosures/2026-12-16-vap-enquiries.md#why-did-the-sdk-proposal-close)
+  after receiving no further submission. The reviewer reported no technical assessment
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#sdkの掲載提案が終了した理由)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).

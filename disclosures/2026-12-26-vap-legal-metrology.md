@@ -83,6 +83,23 @@ no reply or notice for the latest attempt. The latter group includes
 both replacement emails. VSO is awaiting the delivery result and has
 sent no further email. The totals remain **99 emails for 97 enquiries**.
 
+## Which scale was at the inspection site?
+
+One office said the question fell outside its remit and suggested a
+technical advice service. VSO thanked the office and clarified the
+example. When a scale moves between sites, a reviewer would check which
+serial number appears on the record and where that instrument was used on the
+inspection date. The office gave no technical opinion on this approach or
+on VAP. VSO sent no new enquiry to the suggested service.
+
+At **12:02 JST on 28 December**, **1 of 97 offices** had sent a staff
+response, **3** had acknowledged receipt automatically, **4** had sent
+automatic absence notices and **1** still required a web form. Delivery
+remained unconfirmed for **88**. Two delay notices concern the same
+original email, which the mail service is retrying. The other **87** had
+sent no reply or notice for the latest attempt. VSO sent **100 emails**
+(97 initial enquiries, 2 replacements and 1 reply).
+
 ## 日本語
 
 **計量票が2枚。荷物も2回届いたのか。**　2026年12月26日 20時37分（日本時間）　[配信状況の追記](#配信状況の追記)
@@ -156,6 +173,19 @@ VeritasChain Standards Organization（VSO）は、法定計量・取引計量・
 到達未確認の**89窓口**のうち、1窓口は配信遅延、残る88窓口は直近の送信に対する返信も
 通知もありません。別の宛先へ再送した2件はこの88窓口に含まれます。VSOからの追加送信はなく、
 引き続き**照会97件、メール送信99通**です。自動再試行の結果を待ちます。
+
+### 検査当日にその場所にあったはかりはどれか
+
+1窓口から、質問は担当業務の範囲外であるとの説明と、技術相談先の紹介がありました。
+VSOはお礼を伝え、はかりを複数の場所で使う例を補足しました。記録にどの製造番号が載っているかと、
+そのはかりを検査当日にどこで使ったかを別々に確認する想定です。
+この方法やVAPについて先方から技術的な見解は示されていません。紹介先への新たな照会はしていません。
+
+**12月28日12時02分（日本時間）時点**で、**97窓口のうち1窓口**から担当者の回答がありました。
+自動受信確認が**3窓口**、休業・不在の自動通知が**4窓口**、フォーム手続が未完了のものが**1窓口**です。
+到達未確認の**88窓口**のうち、配信遅延の通知2通は同じ初回メール1通に対するもので、
+メールサービスが再試行中です。残る**87窓口**では直近の送信に対する返信も通知もありません。
+VSOの送信は初回照会97通、別の宛先への再送2通、返信1通の**計100通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/cb3cb863e1d0be417e63663d1e136de87407b372/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/cb3cb863e1d0be417e63663d1e136de87407b372/experiments/publication-review/for-review/revisions.md

@@ -74,6 +74,60 @@ No staff response, technical assessment or formal acceptance of VAP had been
 confirmed. The count excludes the [earlier 41 email enquiries](./2026-12-27-vap-waste-tracking.md#enquiry-results)
 and all unsent enquiries. It measures how many offices VSO contacted.
 
+## Which event does the date record?
+
+One office directed VSO to the operator of the electronic manifest
+system for examples. VSO thanked the office and identified three
+dates to check separately. Registration records when an entry was
+made. The reviewer still needs the fields for completion of treatment
+and completion of final disposal. The referral alone establishes
+neither outcome.
+
+At **10:02 JST on 28 December**, **1 of 19 offices** had sent a staff
+reply. The other **18** had submission confirmations only. The referral
+and an earlier automatic confirmation concern the same form. VSO sent
+**1 email** in reply. The total remains **19 forms**. The next check is
+to compare the three fields in a published example. VSO sent no new
+enquiry about this case. The office reported no technical assessment.
+
+## Which facility and which stage?
+
+Two more offices replied to the original forms. VSO thanked both and
+explained how it would use the guidance in the exercise.
+
+- One office pointed to a list of disposal operators. Check the treatment
+  methods and waste types for each facility. If the list gives only an
+  operator's details, leave each site's scope unconfirmed.
+- Another office said it publishes no worked example. Delivery to an
+  intermediate facility establishes where transport ended. Treatment and
+  final disposal of the residue each need their own record. The absence
+  of a published example says nothing about whether either event occurred.
+
+At **11:07 JST on 28 December**, **3 of 19 offices** had sent staff replies.
+For **16**, the only evidence was confirmation of submission. VSO submitted
+**19 forms** and sent **3 replies** by email. VSO checked no individual
+facility or shipment. No office reported an assessment of VAP.
+
+## Which shipment does the report cover?
+
+Two more offices responded to the original forms.
+
+- One pointed to a manual showing how the electronic system works.
+  Registration lets an operator use the system. VSO explained how an
+  AI summary could overstate that fact. To say the operator reported
+  completion, a reviewer needs a report linked to the shipment. Without
+  that link, whether the operator filed the report remains unknown.
+- The other office has no worked example separating return of a manifest
+  copy from the waste producer's own check on treatment. A reviewer can
+  record what each source shows even if the copy is missing. The reply
+  came through a one-way channel. VSO made no further submission.
+
+At **12:02 JST on 28 December**, **5 of 19 offices** had sent staff
+responses. For **14**, VSO had confirmation of submission only. The earlier
+receipt and the answer through the one-way channel concern the same form.
+VSO submitted **19 forms** and sent **4 replies** by email. VSO checked
+no individual shipment. Neither office reported an assessment of VAP.
+
 ## 日本語
 
 ### 管理票の返送を確認できなければ、未処理といえるか
@@ -125,6 +179,50 @@ Aだけを対象に最終時点の資料で集計すると、3月中に交付し
 
 担当者からの回答、技術評価、VAPの正式受理はいずれも未確認です。
 [前回のメール41件](./2026-12-27-vap-waste-tracking.md#日本語)と未送信分は集計から除外しました。
+
+### 日付はどの出来事を示すか
+
+1窓口から、記載例の問い合わせ先として電子マニフェストの運用主体を案内されました。
+VSOはお礼を伝え、登録日、処分終了日、最終処分終了日を別々に確認する旨を返信しました。
+登録日から分かるのは登録した時点までです。問い合わせ先の案内だけでは、処分と最終処分の
+いずれの終了も確認できません。
+
+**12月28日10時02分（日本時間）時点**で、**19窓口のうち1窓口**から担当者の返信がありました。
+残る**18窓口**は送信完了の確認のみです。先の自動通知と今回の案内は同じフォームに対応します。
+VSOの返信はメール**1通**で、フォーム送信数は**19件**のままです。次の確認点は公表された
+記載例で3つの欄を照合することです。新たな照会はしておらず、技術評価も受けていません。
+
+### どの施設のどの工程を確認できるか
+
+フォームで照会した先のうち、さらに2窓口から回答がありました。
+VSOはそれぞれにお礼を伝え、架空の事例での確認方法を説明しました。
+
+- 一方の窓口から、処分業者一覧の案内がありました。処分方法と取扱品目は施設ごとに照合します。
+  事業者単位の情報しか分からなければ、施設ごとの取扱範囲は未確認とします。
+- もう一方の窓口では、管理票の記入例を公表していないとのことです。
+  中間処理施設までの運搬が完了しても、処理と残さの最終処分にはそれぞれの記録が必要です。
+  記入例の有無から実際に処理や処分が行われたかは判断できません。
+
+**12月28日11時07分（日本時間）時点**で、**19窓口のうち3窓口**から担当者の返信があり、
+**16窓口**では送信完了の確認にとどまっています。VSOはフォーム**19件**を送信し、
+メールで**3通**返信しました。個別の施設や運搬の実績は確認していません。VAPの評価は報告されていません。
+
+### この搬入に対応する処分終了報告はあるか
+
+フォームで照会した先のうち、さらに2窓口から回答がありました。
+
+- 一方の窓口から、電子マニフェストの運用の流れを示すマニュアルの案内がありました。
+  利用登録で分かるのは、その業者がシステムを使えることです。VSOは、AIがそこから
+  個別の処分終了報告まで済んだと推測する例を説明しました。対象の搬入に対応する報告を
+  確認できなければ、報告の有無は未確認とします。
+- もう一方の窓口には、管理票の返送状況と排出事業者が別途確認した処理状況を
+  書き分けた記入例はないとのことです。返送を確認できない場合も、各資料から分かることを
+  別々に記録できます。回答は送信専用の窓口から届き、VSOは追加の照会をしていません。
+
+**12月28日12時02分（日本時間）時点**で、**19窓口のうち5窓口**から担当者の回答があり、
+**14窓口**では送信完了の確認にとどまっています。先の受信通知と送信専用窓口からの回答は
+同じフォームへの連絡です。VSOの送信はフォーム**19件**とメールでの返信**4通**です。
+個別の搬入は確認していません。今回の2窓口からVAPの評価は報告されていません。
 
 [照会時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
 

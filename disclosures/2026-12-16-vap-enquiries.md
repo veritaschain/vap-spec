@@ -2,6 +2,11 @@
 
 **25 December 2026, 03:05 JST (18:05 UTC on 24 December)** · [日本語](#日本語)
 
+Updates through 28 December cover [email delivery](#what-happened-to-the-four-delayed-emails),
+the [SDK listing proposal](#why-did-the-sdk-proposal-close) and the
+[trading event viewer](#why-was-the-viewer-listing-declined).
+The institutional figures below retain their original date.
+
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
 Staff at **99 institutions** sent **114 replies**. These include acknowledgements, routing advice
@@ -458,6 +463,19 @@ Since 13:37 JST on 17 December, VSO has sent 12 follow-ups for the 14 December r
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
 
+## Which enquiry does a receipt cover?
+
+At **13:00 JST on 28 December**, VSO had one automatic notice that could
+relate to either of two VAP enquiries. Both went to the same institution.
+The notice carried a new reference but no link to the original message
+and no description of the question. The date alone cannot tell a reviewer
+which enquiry the institution received.
+
+VSO left the notice unassigned and sent no reply. The count remains
+**152 enquiries** with administrative notices in this series. A later
+message that links the reference to a particular question would let VSO
+revisit the match. The notice provides no technical assessment.
+
 ## What did the editor request?
 
 On 22 December, VSO sent editors examples of how to check [whether a model started after a refusal](#does-the-approval-decision-control-which-model-starts)
@@ -610,9 +628,30 @@ and four automated notices** about four submissions.
 
 The SDK reply brought the number of [email proposals](#why-did-86-proposals-produce-87-threads)
 with a staff reply to **three**, including the two earlier editorial replies.
-The four notices concerned three submissions made outside email. VSO sent
-no follow-up and awaits decisions. The totals remain **86 proposals, 87 threads and 90 outgoing emails**. No message confirmed a listing,
-technical assessment or adoption. The institutional and pilot counts are unchanged.
+The four notices concerned three submissions made outside email. At 14:00 JST
+VSO was awaiting decisions and had sent no follow-up. The totals stood at
+**86 proposals, 87 threads and 90 outgoing emails**. No message confirmed
+a listing, technical assessment or adoption. The institutional and pilot counts are unchanged.
+
+### Why was the viewer listing declined?
+
+On 28 December (JST), a reviewer declined to list the trading event viewer.
+The earlier automated notice acknowledged receipt. The reviewer’s comment
+and the closure notice describe **one listing decision** on the same submission.
+
+The reviewer wanted a way to inspect a user’s own trading records.
+VSO checked the [viewer guide][viewer-guide] and [setup instructions][viewer-setup].
+The dashboard opens with simulated events based on VCP v1.0, a superseded version.
+The separate evidence demo needs its own API setup and runs checks on fixed synthetic inputs.
+Those results apply only to the sample records.
+
+The reviewer invited a new submission if users can supply their own records.
+For example, VSO could show which file a user selected, which checks ran
+on that file and how to distinguish the results from sample output.
+The reviewer reported no test on user records. VSO did not run the viewer for this update.
+
+This submission adds no email proposal or staff reply to the email totals.
+The institutional and pilot counts are unchanged.
 
 ### Can a reviewer tell a changed order from a missing key?
 
@@ -643,14 +682,23 @@ with the same results. The example ran offline after setup. Neither
 document specified whether a payment card was required. That field
 remains unknown. The run establishes only what this example used.
 
-The next step for a listing is to document each supported claim and
-leave unconfirmed conditions open. The reviewer gave submission guidance
-and reported no test or listing decision.
+The reviewer explained how to submit a change and had yet to report
+a test or a listing decision.
 
 The notification and the public comment describe **one exchange**.
 At 15:00 JST the [email totals](#why-did-86-proposals-produce-87-threads) stood at 90 messages
 sent in 87 threads about 86 proposals. Three proposals received a staff
 reply by email. The institutional and pilot counts are unchanged.
+
+### Why did the SDK proposal close?
+
+On 27 December the reviewer closed the proposal after receiving no
+follow-up or proposed change. The comment and the closure notice record
+one administrative decision. The reviewer reported no technical assessment.
+
+VSO can still submit a change or ask to reopen the proposal. Any new
+submission should cite a source for each access condition and leave
+unverified conditions open. This proposal remains outside the email totals.
 
 ## Why did 30 proposals take 31 emails?
 
@@ -727,8 +775,8 @@ VSO’s thank-you added one email to the existing thread. Each of the
 | How much did the venue execute? | 2 | Match the released order to its fills and check for repeated reports. |
 | Did approval precede deployment? | 1 | Compare the earliest independent evidence of approval with the deployment record. |
 
-VSO awaits staff replies on the 14 new proposals. Three delivery delays
-concern earlier proposals. Delivery remains unresolved on those three.
+At 17:02 JST, VSO was awaiting staff replies on the 14 new proposals.
+The mail service had reported delays on three earlier emails.
 VSO sent no duplicates. Automated notices add no staff replies. The
 institutional and pilot counts are unchanged.
 
@@ -761,12 +809,31 @@ notice added no staff reply.
 | [Question about printed materials](#could-printed-materials-qualify) | 0 | 0 | 1 | 0 |
 | Subtotal at 13:00 on 24 December | 135 | 137 | 143 | 5 |
 | [Research tool listing decision](#can-1000-rows-still-leave-100-records-missing) and VSO’s reply | 0 | 0 | 1 | 1 |
-| **Total at 03:05 on 25 December** | **135** | **137** | **144** | **6** |
+| Subtotal at 03:05 on 25 December | 135 | 137 | 144 | 6 |
+| [Update on printed materials](#could-printed-materials-qualify) and VSO’s reply | 0 | 0 | 1 | 0 |
+| **Total at 09:12 on 28 December** | **135** | **137** | **145** | **6** |
 
-By 20:10 JST on 23 December, a delay notice had arrived for a fourth proposal. Delivery
-remains unconfirmed for all four. Each is already in the table. VSO sent
-no duplicates and counted no staff replies from these notices.
-The institutional and pilot counts are unchanged.
+### What happened to the four delayed emails?
+
+By 20:10 JST on 23 December, the mail service had reported delays on
+four emails in the table. Each generated a second delay notice on
+25 December and a final failure notice on 26 December. VSO matched
+each notice to the original email and counted each send once.
+
+| Email status | 23 December, 20:10 JST | 28 December, 05:36 JST |
+| --- | ---: | ---: |
+| Failed delivery | 2 | 6 |
+| Delay with no final result | 4 | 0 |
+
+Of the first 144 emails, **six failed**, including the two earlier failures.
+Where VSO used a second address, the first failure leaves delivery
+to that second address unconfirmed.
+The absence of a failure notice alone cannot establish receipt.
+
+VSO did not resend the four delayed emails. At 05:36 JST on 28 December,
+VSO had sent **144 emails** in **137 threads** for **135 proposals**, with
+staff replies on **six proposals**.
+Delivery notices add no staff replies. Institutional and pilot counts are unchanged.
 
 ### Could printed materials qualify?
 
@@ -784,6 +851,13 @@ applies to the link. The follow-up adds one email to the same thread.
 As of 13:00 JST on 24 December, seven follow-ups and one resend had
 brought the total for 135 proposals to 143 emails.
 
+On **28 December**, the reviewer said that another team needed to check
+eligibility and that the enquiry would continue in the new year. VSO
+thanked the reviewer and is waiting for an answer. The update concerns the same proposal.
+The reviewer has yet to decide whether to list the printed materials.
+VSO’s ninth follow-up brought the total to **145 emails**. The number
+of proposals with a staff reply remains **six**.
+
 ### Can 1,000 rows still leave 100 records missing?
 
 A reviewer read the guide and repository for the [research verifier](#why-do-52-emails-appear-in-49-threads)
@@ -793,8 +867,8 @@ time evidence. The reviewer invited an update if the extension is formally
 adopted or a third party independently reproduces the results.
 
 VSO thanked the reviewer in the original thread. This was the sixth
-proposal to receive a staff reply. Across 135 proposals, eight follow-ups
-and one resend brought the total to 144 emails. The separate listing
+proposal to receive a staff reply. By 25 December, eight follow-ups
+and one resend had brought the total to 144 emails. The separate listing
 obtained through a form is unchanged.
 
 No external run or adoption was reported. For a future update, VSO could
@@ -1317,6 +1391,10 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 **2026年12月25日 3時05分（日本時間）時点**
 
+12月28日までに、掲載提案の[メールの配信結果](#遅延した4通はどうなったか)、
+[SDKの掲載手続き](#sdkの掲載提案が終了した理由)、[取引記録の閲覧ツールの掲載判断](#閲覧ツールの掲載が見送られた理由)を追記した。
+以下の機関数は当初の集計時点のままとした。
+
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**99機関の担当者から計114通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
@@ -1677,6 +1755,16 @@ VSOは表現について説明とお礼を1通ずつ送った。その後、別�
 17日13時37分以降の追加連絡は、14日分が12通、15日分が3通、16日分が21通、17日分が36通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
 
+### 受信通知はどの照会に対応するか
+
+**12月28日13時00分（日本時間）時点**で、同一機関に送ったVAPの照会2件のどちらに
+対応するか分からない自動通知が1通あった。通知には新しい管理番号があったが、
+元のメールとの対応や質問の内容は示されていなかった。受信日時だけではどちらの照会が届いたかを特定できない。
+
+VSOはこの通知をどちらの照会にも計上せず、返信も送らなかった。この集計で事務連絡を受けた照会は
+**152件**のまま。後続の連絡で管理番号と質問の対応が分かれば再照合する。
+この通知に技術評価は含まれていない。
+
 ### 編集部からの依頼で何が分かったか
 
 12月22日、VSOは[起動を拒否した後にモデルが動いたか](#承認がなければモデルの起動を止められるか)、
@@ -1809,8 +1897,25 @@ VSOの[模擬試験](../experiments/ltep/ca01/first-party-results.md#execution-e
 | 事例集 | 2 | 申請控えと審査中の通知は、同じフォームでの申請1件に対応していた。 |
 
 [メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)のうち、担当者が返信したのは**3件**。先に編集部から返信があった2件に今回のSDKの提案が加わった。
-自動通知4通はメール以外での申請3件に関するものだった。VSOからの追加送信はなく、各窓口の判断を待っている。
-メールの累計は**提案86件、87スレッド、送信90通**のまま。掲載決定、技術評価、採用のいずれも確認できず、機関への照会と試行提案の集計にも変更はない。
+自動通知4通はメール以外での申請3件に関するものだった。14時時点でVSOは追加のメールを送らず、各窓口の判断を待っていた。
+メールの累計は**提案86件、87スレッド、送信90通**だった。掲載決定、技術評価、採用のいずれも確認できず、機関への照会と試行提案の集計にも変更はなかった。
+
+#### 閲覧ツールの掲載が見送られた理由
+
+12月28日（日本時間）、担当者は取引記録の閲覧ツールの掲載を見送った。
+先の自動通知は申請の受領を知らせたものだった。担当者のコメントと終了通知は、同じ申請に対する**1件の掲載判断**を伝えている。
+
+担当者は、利用者が自分の取引記録を確認できることを重視した。
+VSOは[閲覧ツールの説明][viewer-guide]と[設定手順][viewer-setup]を確認した。
+初期設定の画面には旧版のVCP v1.0に基づく模擬データが表示される。
+証拠検証デモは別途APIを設定し、あらかじめ用意した合成データを使って実行する。
+このデモで確認できる範囲は、そのサンプルに限られる。
+
+担当者は、利用者自身の記録を入力できる版であれば再提案できると伝えた。
+例えば、利用者が選んだファイル、そのファイルに対して実行した検証、結果をサンプルの出力と見分ける方法を示すことが考えられる。
+利用者の記録を使った試験の報告はなかった。VSOは今回の確認で閲覧ツールを実行していない。
+
+この申請はメールでの提案数にも、担当者からメールで返信があった件数にも加えていない。機関への照会と試行提案の集計にも変更はない。
 
 #### 注文の変更と検証用の鍵の不足はどう見分けるか
 
@@ -1835,12 +1940,20 @@ VSOは[SDKの案内ページ](https://github.com/veritaschain/vcp-site/blob/cec1
 準備後はオフラインで実行できた。決済カードの登録が必要かどうかは、どちらの文書にも明記されていないため不明とした。
 この実行で確認できるのは、今回の例で何を使ったかまでである。
 
-掲載手続きの次の段階では、根拠がある記述に出典を添え、確認できない条件は未確定のままにする。
-担当者からの案内は提出方法に関するもので、試験結果や掲載決定の報告はなかった。
+担当者から変更案の提出方法について案内があった。この時点で試験結果や掲載決定の報告はなかった。
 
 公開コメントと通知メールは**同じやり取り1件**として扱った。
 15時時点の[メールでの提案](#提案86件に対してスレッドが87件あるのはなぜか)は86件、87スレッド、送信90通で、うち3件に担当者からメールで返信があった。
 機関への照会と試行提案の集計に変更はない。
+
+#### SDKの掲載提案が終了した理由
+
+12月27日、担当者は追加の連絡も変更案の提出もなかったため、この掲載提案の手続きを終了した。
+担当者のコメントと終了通知は、同じ手続き上の判断を伝えている。技術評価の報告はなかった。
+
+VSOは今後も変更案を提出するか、手続きの再開を求めることができる。
+改めて提出する場合は利用条件ごとに出典を示し、確認できない条件は未確定のままにする。
+この提案は引き続きメールの集計に含めない。
 
 ### 提案30件に対して送信が31通になった理由
 
@@ -1907,7 +2020,7 @@ VAPやVCPの技術評価は含まれていない。
 | 取引所でどれだけ約定したか | 2 | 発注記録と約定記録を照合し、同じ約定の重複通知を調べる。 |
 | 導入前に承認されていたか | 1 | 承認を示す最初の独立した証拠と導入記録を照合する。 |
 
-新規14件は担当者からの回答待ち。配信遅延の通知3通は以前の提案3件に関するもので、いずれも配信結果は未確定。
+17時02分時点で、新規14件は担当者の回答待ちだった。以前の提案3件について配信遅延の通知が届いていた。
 VSOは再送していない。自動通知は担当者の返信に含めず、機関への照会と試行提案の集計にも変更はない。
 
 ### 公開掲載を確認できたのはどの申請か
@@ -1933,10 +2046,27 @@ VSOは案内にお礼を伝え、提出ページを確認した。提案を続�
 | [印刷教材についての質問](#印刷した教材なら対象になるか) | 0 | 0 | 1 | 0 |
 | 12月24日13時時点の小計 | 135 | 137 | 143 | 5 |
 | [研究用ツールの掲載判断](#1000行届いても100件不足するのはなぜか)とVSOからのお礼 | 0 | 0 | 1 | 1 |
-| **12月25日3時05分時点の累計** | **135** | **137** | **144** | **6** |
+| 12月25日3時05分時点の小計 | 135 | 137 | 144 | 6 |
+| [印刷教材に関する経過連絡](#印刷した教材なら対象になるか)とVSOからのお礼 | 0 | 0 | 1 | 0 |
+| **12月28日9時12分時点の累計** | **135** | **137** | **145** | **6** |
 
-12月23日20時10分までに、別の提案1件にも配信遅延の通知が届いた。配信結果が未確定の4件はすべて上の表に含まれる。
-VSOは再送していない。遅延通知は担当者の返信に含めておらず、機関への照会と試行提案の集計に変更はない。
+#### 遅延した4通はどうなったか
+
+12月23日20時10分までに、上の表に含まれるメール4通について配信遅延の通知が届いた。
+各メールについて25日に再び遅延通知が届き、26日に最終的な不達通知が届いた。
+VSOは各通知を元のメールと照合し、送信1回につき1通と数えた。
+
+| メールの配信状況 | 12月23日20時10分（日本時間） | 12月28日5時36分（日本時間） |
+| --- | ---: | ---: |
+| 不達が確定した通数 | 2 | 6 |
+| 遅延通知後に結果が未確定の通数 | 4 | 0 |
+
+**不達6通**には、先に不達が確定した2通を含む。別の宛先に再送した場合、初回の不達だけでは再送先への到達は分からない。
+不達通知がない場合も、それだけで相手が受領したとは言えない。
+
+VSOは遅延した4通を再送していない。12月28日5時36分時点の累計は**提案135件、137スレッド、送信144通**で、
+担当者から返信があった提案は**6件**のまま。配信通知は担当者の返信に含めていない。
+機関への照会と試行提案の集計にも変更はない。
 
 #### 印刷した教材なら対象になるか
 
@@ -1950,6 +2080,10 @@ VSOは再送していない。遅延通知は担当者の返信に含めてお�
 先の見送りはリンクの掲載に関する判断である。今回の質問は元のスレッドへの追加連絡1通として数えた。
 12月24日13時時点で初回の提案135通に追加連絡7通と別の宛先への再送1通を加え、送信数は計143通となった。
 
+**12月28日**、担当者から、別の部署にも確認が必要で対応は年明けになるとの連絡があった。
+VSOはお礼を伝え、回答を待っている。同じ提案の経過連絡で、印刷教材の掲載可否はまだ決まっていない。
+VSOの追加連絡はこれで9通目となり、送信は**計145通**。担当者から返信があった提案は**6件**のままである。
+
 #### 1,000行届いても100件不足するのはなぜか
 
 [研究用検証ツールの提案](#送信52通に対してスレッドが49件なのはなぜか)について、担当者はガイドとリポジトリを確認し、
@@ -1958,7 +2092,7 @@ VSOは再送していない。遅延通知は担当者の返信に含めてお�
 改めて情報を受け付けるとのことだった。
 
 VSOは元のスレッドでお礼を伝えた。担当者から返信があった提案はこれで**6件目**となる。
-提案135通に追加連絡8通と再送1通を合わせて計144通となった。フォーム経由で確認した別の掲載1件に変更はない。
+12月25日時点で、提案135通に追加連絡8通と再送1通を合わせて計144通となった。フォーム経由で確認した別の掲載1件に変更はない。
 
 外部での実行や採用の報告はない。再検討を依頼する場合にVSOが示せる資料としては、正式採用の記録か、
 実行した版、入力、観測結果を明記した第三者の再現報告が考えられる。
@@ -2460,3 +2594,5 @@ VSO自身の記録に基づき、規制当局、イノベーション支援窓�
 [example]: ../experiments/ltep/ca01/first-party-results.md#authority-lookups
 [tests]: ../experiments/ltep/ca01/authority-lookup.test.mjs
 [criteria]: 2026-10-24-counting-criteria.md#4-submission-to-a-regulatory-authority
+[viewer-guide]: https://github.com/veritaschain/vcp-explorer-gui/blob/0db4cac4192b4d847ba083f6d4f2afa298927bd8/README.md
+[viewer-setup]: https://github.com/veritaschain/vcp-explorer-gui/blob/0db4cac4192b4d847ba083f6d4f2afa298927bd8/docs/EVIDENCE_DEMO_INTEGRATION.md

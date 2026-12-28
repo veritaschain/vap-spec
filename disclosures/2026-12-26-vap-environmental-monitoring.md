@@ -111,15 +111,6 @@ The staff reply covered the submission process only. Both registered
 questions await a technical response. VSO has no evidence of formal
 acceptance or endorsement.
 
-| Latest outcome at 02:00 JST | Bodies |
-| --- | ---: |
-| Registered through a form, including one after staff guidance | 2 |
-| Automated email receipt or routing notice only | 15 |
-| Holiday closure notice | 5 |
-| General response information only | 2 |
-| No notice or reply, delivery unconfirmed | 50 |
-| **Total** | **74** |
-
 ### A question forwarded for review
 
 **27 December 2026, 12:50 JST** · A staff member at one of the 50 offices
@@ -127,20 +118,27 @@ with no previous notice confirmed receipt of a question about a corrected
 sampling location and forwarded it to the relevant department. VSO sent a
 thank-you at 12:58 JST. The technical question remains open.
 
-This changes one of the 74 existing entries. It brings the number of staff
-contacts in this group to two offices, one for form guidance and one for
-routing. The two thank-you emails bring outgoing email to 76. Neither
-exchange establishes a technical assessment or acceptance of VAP.
+VSO proposed a way to check whether the correction reached the public summary.
+Use the sample identifier to find the location on the corrected map, then
+compare it with the location in a saved copy of the summary. The office
+confirmed the referral and offered no view on this check.
 
-| Outcome after the routing reply | Bodies |
-| --- | ---: |
-| Registered through an official form | 2 |
-| Staff confirmed forwarding to the relevant department | 1 |
-| Automated email receipt or routing notice only | 15 |
-| Holiday closure notice | 5 |
-| General response information only | 2 |
-| No notice or reply, delivery unconfirmed | 49 |
-| **Total** | **74** |
+| Latest outcome per body on 27 December | 02:00 JST | 13:00 JST |
+| --- | ---: | ---: |
+| Registered through a form, including one after staff guidance | 2 | 2 |
+| Staff confirmed internal forwarding | 0 | 1 |
+| Automated email receipt or routing notice only | 15 | 15 |
+| Holiday closure notice | 5 | 5 |
+| General response information only | 2 | 2 |
+| No notice or reply, delivery unconfirmed | 50 | 49 |
+| **Total** | **74** | **74** |
+
+The two staff replies came from different offices. One of those offices
+also sent automatic notices. Counting it once, **25 of the 74 offices**
+sent at least one notice or reply. The two form submissions concerned
+existing enquiries. VSO sent 76 emails in all, including two thank-you
+messages. Neither staff reply established a technical assessment or
+formal acceptance of VAP.
 
 ## 日本語
 
@@ -246,34 +244,30 @@ VSOが送信したメールは当初の照会74通とお礼1通です。お礼�
 担当者の返信は提出方法の案内に限られます。フォームに登録した2件はいずれも技術回答待ちで、
 正式受理や推奨は確認していません。
 
-| 2時時点の状況 | 機関数 |
-| --- | ---: |
-| フォームで照会登録を確認（うち1機関は担当者の案内後に登録） | 2 |
-| メール受信・振り分けの自動通知のみ | 15 |
-| 休業案内 | 5 |
-| 回答時期などの一般案内のみ | 2 |
-| 通知・返信なし、到達未確認 | 50 |
-| **合計** | **74** |
-
 ### 担当部署への転送
 
 **2026年12月27日12時50分（日本時間）**、それまで通知がなかった50機関のうち
 1機関の担当者から、採水地点の訂正に関する質問を受け取り、関係部署へ転送したとの
 連絡がありました。VSOは12時58分にお礼を返信しました。技術的な回答は届いていません。
 
-既存74機関のうち1機関の記録を更新しました。このグループで担当者から連絡があったのは、
-フォームの案内と今回の転送確認の計2機関です。お礼のメール2通を加え、送信は計76通です。
-いずれも、VAPの技術評価や正式受理を示すものではありません。
+VSOは、訂正内容が公表済みの要約に反映されたかを確認する方法を提案しました。
+試料の識別子から訂正後の地図上の採水地点を特定し、保存しておいた要約に記載された
+地点と照合します。担当者が確認したのは転送までで、この方法への見解は届いていません。
 
-| 転送の連絡を反映した状況 | 機関数 |
-| --- | ---: |
-| 公式フォームでの照会登録 | 2 |
-| 担当者から関係部署への転送を確認 | 1 |
-| メール受信・振り分けの自動通知のみ | 15 |
-| 休業案内 | 5 |
-| 回答時期などの一般案内のみ | 2 |
-| 通知・返信なし、到達未確認 | 49 |
-| **合計** | **74** |
+| 12月27日の各機関の状況 | 2時の機関数 | 13時の機関数 |
+| --- | ---: | ---: |
+| フォームで照会登録を確認（うち1機関は担当者の案内後に登録） | 2 | 2 |
+| 担当者から内部転送の連絡 | 0 | 1 |
+| メール受信・振り分けの自動通知のみ | 15 | 15 |
+| 休業案内 | 5 | 5 |
+| 回答時期などの一般案内のみ | 2 | 2 |
+| 通知・返信なし、到達未確認 | 50 | 49 |
+| **合計** | **74** | **74** |
+
+担当者から返信があった2機関のうち、1機関は自動通知も送っています。
+この重複を除くと、通知または返信があったのは**74機関のうち25機関**です。
+フォームで提出した2件はいずれも既存の照会です。VSOはお礼のメール2通を含めて
+計76通を送信しました。どちらの返信もVAPの技術評価や正式受理を示すものではありません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

@@ -65,6 +65,38 @@ round. Delivery, formal acceptance and technical assessment remain unconfirmed.
 The count excludes unsent enquiries. The exercise is VSO's own example.
 No public office is represented as its author or endorser.
 
+## What does each waste record establish?
+
+By **09:17 JST on 28 December 2026**, staff at **4 of 41 offices** had
+replied. The other **37** had sent no reply or notice. VSO replied to
+all four in the original threads, bringing the email count to **45**
+(41 enquiries and 4 follow-ups).
+
+| Claim in an AI summary | What staff explained | How VSO would check the claim |
+| --- | --- | --- |
+| The operator can store waste at this site during transfer. | A register field indicates whether the operator has such a facility. It gives no location. | Record the publication page and the register’s as-of date. Leave the site unconfirmed until a source identifies it and shows the scope of permission. |
+| The facility can accept waste from others for disposal. | In one system, the permit number distinguishes a facility permit from a disposal business permit. | Identify the permit type under that system before drawing a conclusion about the service. |
+| The planned facility completed disposal. | The contract sets out the work. A manifest records the status of transport and disposal. | Match the load, facility and relevant completion entry. A transport entry alone leaves disposal unconfirmed. |
+| The site prevented as much waste as the equipment can process in a year. | Separate sources describe treatment capacity and the amount of waste generated. | Check the reporting period, baseline and calculation before stating how much waste the site prevented. |
+
+For the first question, VSO checked the date and links on the publication
+page. The file links can change with each update. VSO did not inspect
+individual register entries or verify a permit or disposal event.
+The replies explain how to read records. None reports an evaluation of VAP.
+
+## Where does the permit show storage?
+
+A fifth office in the **27 December** group explained that its search
+results omit a detail that appears on each operator’s page. VSO replied
+that a reviewer should open the relevant permit record before deciding
+whether it covers storage during transfer. Silence in the list leaves
+that question open. VSO did not check an individual operator.
+
+At **10:02 JST on 28 December**, staff at **5 of 41 offices** had replied,
+up from 4. The other **36** had sent no reply or notice. VSO sent **46 emails** in this group (41 enquiries and 5 replies). The guidance covers
+how to find a field. It gives no assessment of VAP. The next group of
+50 offices has its own count.
+
 ### 28 December 2026 · 50 further enquiries
 
 VSO checked 50 additional messages in the sending account, one per office.
@@ -150,6 +182,33 @@ P2では、再生利用の時刻と記録が参照可能になった時刻の両
 不達通知はいずれも確認されていません。到達、正式受理、技術評価は未確認です。
 未送信分は件数に含めていません。この検証例はVSOが作成したもので、
 照会先の見解や推奨を示すものではありません。
+
+### 廃棄物の記録からどこまで分かるか
+
+**2026年12月28日9時17分（日本時間）時点**で、**41窓口のうち4窓口**から担当者の回答がありました。
+残る**37窓口**からは返信も通知も確認していません。VSOは4件とも元のスレッドで返信し、
+送信は初回照会41通と追加連絡4通の**計45通**になりました。
+
+| AIによる要約 | 担当者の説明 | VSOの確認方法 |
+| --- | --- | --- |
+| この場所で積替え保管ができる。 | 名簿の該当欄で事業者の施設の有無が分かる。所在地までは分からない。 | 掲載ページと名簿の基準日を記録する。場所と許可範囲を裏付ける資料が得られるまで、その場所での可否は未確認とする。 |
+| この施設は第三者から処分を受託できる。 | ある制度では施設の許可と処分業の許可を許可番号で区別できる。 | 受託の可否を判断する前に、その制度で番号が示す許可の種類を確認する。 |
+| 予定先の施設で処分が完了した。 | 委託契約書は委託内容を定める。マニフェストで運搬・処分の終了状況を確認する。 | 同じ廃棄物について施設と該当する終了記録を照合する。運搬終了だけなら処分終了は未確認とする。 |
+| 事業所は設備の年間処理能力と同量の廃棄物の排出を抑えた。 | 施設の処理能力と実際の排出量は別の資料で示される。 | 抑制量を示すには、対象期間、比較の基準、算定方法を確かめる。 |
+
+1件目でVSOが確認したのは、掲載ページに示された基準日と名簿へのリンクです。
+ファイルのリンクは更新時に変わることがあります。名簿の個別の記載、許可の内容、処分の実績は検証していません。
+4件の回答はいずれも資料の読み方に関するもので、VAPの評価は報告されていません。
+
+### 積替え保管の許可をどこで確かめるか
+
+**12月27日**の照会先で5番目に回答した窓口によると、検索結果の一覧に出ない情報を
+事業者ごとのページで確認できます。VSOは、一覧に表示がない段階では積替え保管の可否を
+未確認とし、個別の許可の内容を確かめると返信しました。特定の事業者の確認は行っていません。
+
+**12月28日10時02分（日本時間）時点**で、**41窓口**のうち担当者から回答のあった窓口は4から**5**に増えました。
+残る**36窓口**からは返信も通知も確認していません。VSOの送信は初回照会41通と返信5通の**計46通**です。
+今回の回答は項目の確認方法に関するもので、VAPの評価は示されていません。次の50窓口は別に集計しています。
 
 ### 2026年12月28日の追加照会
 

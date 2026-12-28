@@ -82,6 +82,56 @@ notice after a single resubmission. That office appears once in the holiday
 row. At the cutoff, no substantive technical reply, adoption or endorsement
 had been confirmed.
 
+## Whose number is it?
+
+One office explained that its individual credentials and business
+registrations use sequential numbers. In that system, the digits alone
+identify neither the record type nor whether the holder is a person or
+a business.
+
+VSO replied with a check for the fictional example. Check the document
+type and the named holder together. If the only record is a director’s
+personal credential, leave the company’s registration number unconfirmed.
+A reviewer needs a registration record for the company before filling
+that field.
+
+By **09:12 JST on 28 December 2026**, one of the 53 offices with delivery
+unconfirmed had replied. Across **76 offices**, **1** sent a staff reply,
+**23** sent automatic notices only and **52** still had delivery
+unconfirmed. VSO’s reply brought the total to **78 emails** (77 plus 1).
+The explanation concerned the numbering system. It gives no assessment
+of VAP or of a particular business.
+
+## When did registration begin?
+
+A second office asked how to use the worksheet. VSO explained that the
+office could answer without completing the sheet or carrying out a
+technical assessment. The question concerns a copy of a register. Which field, if
+any, gives the first registration date? The copy’s issue date
+alone cannot establish the first registration date. VSO asked whether the record
+shows the earlier event.
+
+At **10:02 JST on 28 December**, **2 of 76 offices** had sent staff
+replies. One explained a numbering system and one requested clarification.
+Another **23** had sent automatic notices only. Delivery remained
+unconfirmed for **51**. VSO had sent **79 emails** (77 initial and
+replacement messages plus 2 replies). Neither office reported a VAP
+assessment.
+
+## What if the issue date is unpublished?
+
+The same office explained that it does not publish the issue date of a
+register copy. VSO clarified that the date in the example was
+hypothetical and closed the enquiry. A reviewer would need a source that
+explicitly records the first registration. The example leaves that date
+unconfirmed.
+
+At **11:07 JST on 28 December**, staff at **2 of 76 offices** had sent
+**3 replies**. Another **23** offices had sent automatic notices only.
+Delivery remained unconfirmed for **51**. VSO sent **80 emails** (77
+initial and replacement messages plus 3 replies). Neither office reported
+an assessment of VAP.
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -137,6 +187,41 @@ VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][draft]に
 送信は**再送を含めて77通**です。初回の宛先で受信を拒否された1件は、所管省が公表する総合窓口へ
 再送し、休業案内を受け取りました。この照会は休業案内の行に1件だけ計上しました。
 集計時点で、担当者による技術回答、採用、支持表明は確認していません。
+
+### 誰の番号か
+
+1窓口の担当者によると、その制度では個人の免状番号も事業者の登録番号も通し番号です。
+数字だけでは記録の種類も、名義が個人か事業者かも区別できません。
+
+VSOは、架空の例で原資料の種類と名義を照合する方法を返信しました。
+代表者個人の免状しか確認できない場合、会社の登録番号は未確認とします。
+この欄に転記するには、その会社の登録を示す資料が必要です。
+
+**2026年12月28日9時12分（日本時間）時点**で、到達未確認だった53窓口のうち1窓口から回答がありました。
+**76窓口**の内訳は担当者回答**1**、自動通知のみ**23**、到達未確認**52**です。
+VSOが1通返信し、送信は77通から**78通**になりました。回答は番号の扱いに関するもので、
+VAPや個別の事業者についての評価は示されていません。
+
+### 初回登録日はいつか
+
+2番目の窓口から、ワークシートの見方について説明を求められました。
+VSOは、記入や技術評価は不要と伝え、初回登録日が謄本のどの欄で分かるのかに質問を絞りました。
+謄本交付日から分かるのは、その写しを交付した日です。VSOは初回登録日を読み取れるかどうかを尋ねました。
+
+**12月28日10時02分（日本時間）時点**で、**76窓口のうち2窓口**から担当者の返信がありました。
+内訳は番号の仕組みの説明1件と、質問の趣旨の確認1件です。自動通知のみが**23窓口**、
+到達未確認が**51窓口**です。VSOの送信は再送を含む77通と返信2通の**計79通**です。
+どちらの窓口からもVAPの評価は報告されていません。
+
+### 交付日が公表されていない場合
+
+同じ窓口から、登録簿の謄本の交付日は公表していないとの説明がありました。
+VSOは例示した日付が架空のものであると補足し、照会を終えました。
+初回登録日を確かめるには、最初の登録を明記した資料が必要です。この例では未確認とします。
+
+**12月28日11時07分（日本時間）時点**で、**76窓口のうち2窓口**の担当者から
+**計3通**の返信がありました。自動通知のみが**23窓口**、到達未確認が**51窓口**です。
+VSOの送信は再送を含む77通と返信3通の**計80通**です。VAPの評価は報告されていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md
