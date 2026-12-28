@@ -779,6 +779,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Do both records identify the same licence?](./disclosures/2026-12-27-vap-building-records.md#do-both-records-identify-the-same-licence)
   Compare the full number, licence type and name before carrying a classification across records.
   ([日本語](./disclosures/2026-12-27-vap-building-records.md#似た商号の二つの記録は同じ免許を指すか)).
+  [Which date changed?](./disclosures/2026-12-27-vap-building-records.md#which-date-changed)
+  Two searches a week apart show the same first issue and expiry dates. What if one field is missing?
+  ([日本語](./disclosures/2026-12-27-vap-building-records.md#照会日だけが変わると何が変わるか)).
 
 - [Did the office publish a second application?](./disclosures/2026-12-27-vap-ip-records.md)
   Two titles appear under the same publication number. Trace the correction
