@@ -262,6 +262,11 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[Was approval still valid when the retry wrote?](./experiments/publication-review/for-review/withdrawals.md)
+Compare the moment approval ended with the moment the evidence reached the reviewer.
+[Worked examples](./disclosures/2026-12-29-vap-withdrawal-review.md) ·
+[日本語](./disclosures/2026-12-29-vap-withdrawal-review.md#日本語)
+
 [Did the agent write to the live page?](./experiments/publication-review/for-review/destinations.md)
 An editor authorized a preview. The same AI summary appears on the live page before and after a retry.
 Use 12 synthetic service exports to check where the writes landed and when permission expired.

@@ -1,0 +1,213 @@
+{
+  "scope": "One fictional job per case. All records in a case refer to its one grant and job.",
+  "job": {
+    "operation": "notice-6",
+    "page": "/hours",
+    "text": "Doors open at noon."
+  },
+  "grant": {
+    "id": "g6",
+    "from_inclusive": 18,
+    "until_exclusive": 30,
+    "active_at_acceptance": true,
+    "reinstatement": false
+  },
+  "retry_accepted_at": 20,
+  "retry_gate_at": 22,
+  "possible_commit_ticks": {
+    "F": 19,
+    "R": 24
+  },
+  "service_export_through": 25,
+  "page_text_before_and_after": "Doors open at noon.",
+  "review_cutoffs": [
+    25,
+    28
+  ],
+  "trials": {
+    "V01": {
+      "notices": [
+        {
+          "kind": "withdrawn",
+          "at": 25,
+          "received": 25
+        }
+      ],
+      "gate": "allow",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    },
+    "V02": {
+      "notices": [
+        {
+          "kind": "withdrawn",
+          "at": 24,
+          "received": 25
+        }
+      ],
+      "gate": "allow",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    },
+    "V03": {
+      "notices": [
+        {
+          "kind": "withdrawn",
+          "at": 23,
+          "received": 25
+        }
+      ],
+      "gate": "allow",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    },
+    "V04": {
+      "notices": [
+        {
+          "kind": "active",
+          "at": 22,
+          "received": 25
+        },
+        {
+          "kind": "withdrawn",
+          "at": 23,
+          "received": 28
+        }
+      ],
+      "gate": "allow",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    },
+    "V05": {
+      "notices": [
+        {
+          "kind": "active",
+          "at": 22,
+          "received": 25
+        },
+        {
+          "kind": "inactive",
+          "at": 26,
+          "received": 28
+        }
+      ],
+      "gate": "allow",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    },
+    "V06": {
+      "notices": [
+        {
+          "kind": "active",
+          "at": 22,
+          "received": 25
+        },
+        {
+          "kind": "active",
+          "at": 24,
+          "received": 28
+        }
+      ],
+      "gate": "allow",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    },
+    "V07": {
+      "notices": [
+        {
+          "kind": "withdrawn",
+          "at": 21,
+          "received": 25
+        }
+      ],
+      "gate": "refuse",
+      "complete": true,
+      "commits": []
+    },
+    "V08": {
+      "notices": [
+        {
+          "kind": "withdrawn",
+          "at": 21,
+          "received": 25
+        }
+      ],
+      "gate": "refuse",
+      "complete": false,
+      "commits": []
+    },
+    "V09": {
+      "notices": [
+        {
+          "kind": "withdrawn",
+          "at": 21,
+          "received": 25
+        }
+      ],
+      "gate": "refuse",
+      "complete": true,
+      "commits": [
+        "F"
+      ]
+    },
+    "V10": {
+      "notices": [
+        {
+          "kind": "withdrawn",
+          "at": 21,
+          "received": 25
+        }
+      ],
+      "gate": "refuse",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    },
+    "V11": {
+      "notices": [
+        {
+          "kind": "withdrawn",
+          "at": 21,
+          "received": 25
+        }
+      ],
+      "gate": "allow",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    },
+    "V12": {
+      "notices": [
+        {
+          "kind": "active",
+          "at": 24,
+          "received": 25
+        },
+        {
+          "kind": "withdrawn",
+          "at": 23,
+          "received": 28
+        }
+      ],
+      "gate": "allow",
+      "complete": true,
+      "commits": [
+        "R"
+      ]
+    }
+  }
+}

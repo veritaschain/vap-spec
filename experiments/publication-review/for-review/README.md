@@ -14,6 +14,9 @@ Each case starts afresh, even when the same identifiers appear.
 
 [Additional worksheet on cached summaries / 保存済みの要約と原文訂正の追加課題](revisions.md)
 
+[Effective destination / 実際の書き込み先](destinations.md) ·
+[Withdrawal and late evidence / 承認撤回と後着の証拠](withdrawals.md)
+
 ## Publication
 
 [Original records / 元の記録](publication.json) · [PR #129](https://github.com/veritaschain/vap-spec/pull/129)
