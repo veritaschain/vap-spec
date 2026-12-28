@@ -108,6 +108,26 @@ For **16**, the only evidence was confirmation of submission. VSO submitted
 **19 forms** and sent **3 replies** by email. VSO checked no individual
 facility or shipment. No office reported an assessment of VAP.
 
+## Which shipment does the report cover?
+
+Two more offices responded to the original forms.
+
+- One pointed to a manual showing how the electronic system works.
+  Registration lets an operator use the system. VSO explained how an
+  AI summary could overstate that fact. To say the operator reported
+  completion, a reviewer needs a report linked to the shipment. Without
+  that link, whether the operator filed the report remains unknown.
+- The other office has no worked example separating return of a manifest
+  copy from the waste producer's own check on treatment. A reviewer can
+  record what each source shows even if the copy is missing. The reply
+  came through a one-way channel. VSO made no further submission.
+
+At **12:02 JST on 28 December**, **5 of 19 offices** had sent staff
+responses. For **14**, VSO had confirmation of submission only. The earlier
+receipt and the answer through the one-way channel concern the same form.
+VSO submitted **19 forms** and sent **4 replies** by email. VSO checked
+no individual shipment. Neither office reported an assessment of VAP.
+
 ## 日本語
 
 ### 管理票の返送を確認できなければ、未処理といえるか
@@ -186,6 +206,23 @@ VSOはそれぞれにお礼を伝え、架空の事例での確認方法を説�
 **12月28日11時07分（日本時間）時点**で、**19窓口のうち3窓口**から担当者の返信があり、
 **16窓口**では送信完了の確認にとどまっています。VSOはフォーム**19件**を送信し、
 メールで**3通**返信しました。個別の施設や運搬の実績は確認していません。VAPの評価は報告されていません。
+
+### この搬入に対応する処分終了報告はあるか
+
+フォームで照会した先のうち、さらに2窓口から回答がありました。
+
+- 一方の窓口から、電子マニフェストの運用の流れを示すマニュアルの案内がありました。
+  利用登録で分かるのは、その業者がシステムを使えることです。VSOは、AIがそこから
+  個別の処分終了報告まで済んだと推測する例を説明しました。対象の搬入に対応する報告を
+  確認できなければ、報告の有無は未確認とします。
+- もう一方の窓口には、管理票の返送状況と排出事業者が別途確認した処理状況を
+  書き分けた記入例はないとのことです。返送を確認できない場合も、各資料から分かることを
+  別々に記録できます。回答は送信専用の窓口から届き、VSOは追加の照会をしていません。
+
+**12月28日12時02分（日本時間）時点**で、**19窓口のうち5窓口**から担当者の回答があり、
+**14窓口**では送信完了の確認にとどまっています。先の受信通知と送信専用窓口からの回答は
+同じフォームへの連絡です。VSOの送信はフォーム**19件**とメールでの返信**4通**です。
+個別の搬入は確認していません。今回の2窓口からVAPの評価は報告されていません。
 
 [照会時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
 

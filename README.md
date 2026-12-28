@@ -376,6 +376,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the last lookup succeed?](./disclosures/2026-12-27-vap-lender-registers.md#when-did-the-last-lookup-succeed)
   An earlier match leaves current registration open if a new search fails.
   ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#最後に検索できたのはいつか)).
+  [Does the list include branches?](./disclosures/2026-12-27-vap-lender-registers.md#does-the-list-include-branches)
+  Check which locations the list covers before drawing a conclusion about a branch.
+  ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#公開一覧に営業所も載るか)).
 
 - [Does a missing return copy mean the waste went untreated?](./disclosures/2026-12-27-vap-manifest-return.md)
   Check a late record against the right shipment, then count the manifests
@@ -389,6 +392,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which facility and which stage?](./disclosures/2026-12-27-vap-manifest-return.md#which-facility-and-which-stage)
   Check each facility separately and trace the residue through final disposal.
   ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#どの施設のどの工程を確認できるか)).
+  [Which shipment does the report cover?](./disclosures/2026-12-27-vap-manifest-return.md#which-shipment-does-the-report-cover)
+  A reviewer needs a report tied to the shipment, even if the operator can use the system.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#この搬入に対応する処分終了報告はあるか)).
 
 - [Did the facility recycle all 10 tonnes?](./disclosures/2026-12-27-vap-waste-tracking.md)
   Review a corrected receipt and two recycling records. The quantities add
@@ -503,6 +509,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   covers 97 offices in 44 countries, including 22 offices in Japan.
   [The 27 December update](./disclosures/2026-12-26-vap-legal-metrology.md#delivery-update) records one delay among the 89 offices
   where delivery remained unconfirmed ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#配信状況の追記)).
+  [Which scale was at the inspection site?](./disclosures/2026-12-26-vap-legal-metrology.md#which-scale-was-at-the-inspection-site)
+  A mobile scale can appear at several sites. Its serial number and location answer different questions.
+  ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#検査当日にその場所にあったはかりはどれか)).
 
 - [Which packs did the notice cover?](./disclosures/2026-12-26-vap-food-safety.md)
   Two pack sizes share one lot number. A corrected notice lists only one size.

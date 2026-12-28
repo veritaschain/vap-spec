@@ -115,6 +115,21 @@ emails only and **16** with a completion screen only. The 4 automatic
 emails came from 3 offices. VSO sent **2 replies** by email. VSO checked
 no individual lender. Neither reply from staff reported a VAP assessment.
 
+## Does the list include branches?
+
+A third office explained that its online list gives the principal place
+of business. The register available for public inspection also covers
+branches. VSO replied that if an advertised branch is missing from the
+online list, the next step is to check the register. Until then the
+branch's status remains unconfirmed.
+
+At **12:02 JST on 28 December**, **2 of 21 offices** had explained where to
+look and **1** had given a timeframe for a response. Another **3** had sent
+automated emails only. For **15**, the only evidence was the completion
+screen. VSO submitted **21 forms** and sent **3 replies** by email. VSO
+still awaits the answer from the office that gave a timeframe. VSO checked
+no individual branch. The latest reply gave no assessment of VAP.
+
 ## 日本語
 
 ### 登録番号が一致したら、その業者から届いたといえるか
@@ -205,6 +220,19 @@ VSOの例では、最後に登録を確認できた日時と、今回の検索�
 回答時期の連絡が**1件**、自動メールのみが**3件**、送信完了画面のみが**16件**です。
 自動メール4通は3窓口から届きました。VSOはメールで**2通**返信しました。
 個別業者の登録は確認していません。VAPの評価は報告されていません。
+
+### 公開一覧に営業所も載るか
+
+3番目の窓口から、ウェブの一覧には主たる事業所の所在地が掲載され、
+一般の閲覧に供されている登録簿には営業所の所在地も載っているとの説明がありました。
+VSOは、広告にある営業所が一覧に見当たらない場合、登録簿を確認できるまで
+その営業所の登録状況について判断を保留すると伝えました。
+
+**12月28日12時02分（日本時間）時点**で、**21窓口のうち2窓口**から参照先の案内があり、
+**1窓口**からは回答時期の連絡がありました。自動メールのみが**3窓口**、送信完了画面のみが
+**15窓口**です。VSOの送信はフォーム**21件**とメールでの返信**3通**です。
+回答時期の連絡があった窓口からは引き続き回答を待っています。個別の営業所は確認していません。
+今回の回答にVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/experiments/decision-and-outcome-worksheet.md
