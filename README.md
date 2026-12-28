@@ -367,6 +367,23 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
+  Check a contractor register and a set of completion reports. One report
+  arrives in July for work done in June. What can the reviewer now confirm?
+  ([日本語](./disclosures/2026-12-28-vap-water-records.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-water-records.md#enquiry-results)
+  cover 37 emails to public offices in 12 countries.
+
+- [Was all the refrigerant reclaimed?](./disclosures/2026-12-28-vap-product-recovery.md)
+  Follow 12 kg from a chiller to a processing facility. Check how much
+  was reclaimed, how much was destroyed and what remains unknown.
+  ([日本語](./disclosures/2026-12-28-vap-product-recovery.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-product-recovery.md#enquiry-results)
+  cover 36 emails to public offices in 17 countries and territories.
+  [How many offices acknowledged receipt?](./disclosures/2026-12-28-vap-product-recovery.md#how-many-offices-acknowledged-receipt)
+  One more automatic notice brought the total to five offices.
+  ([日本語](./disclosures/2026-12-28-vap-product-recovery.md#受信を自動通知した窓口数)).
+
 - [Did the registered lender send this message?](./disclosures/2026-12-27-vap-lender-registers.md)
   Compare two registers with the same number, then check what a later
   contact update can tell you about the original sender.
@@ -398,6 +415,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which shipment does the report cover?](./disclosures/2026-12-27-vap-manifest-return.md#which-shipment-does-the-report-cover)
   A reviewer needs a report tied to the shipment, even if the operator can use the system.
   ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#この搬入に対応する処分終了報告はあるか)).
+  [What does a blank site entry establish?](./disclosures/2026-12-27-vap-manifest-return.md#what-does-a-blank-site-entry-establish)
+  A carrier can appear in a permit register even when its transfer sites do not.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#積替え保管場所が検索結果に出ないとき)).
 
 - [Did the facility recycle all 10 tonnes?](./disclosures/2026-12-27-vap-waste-tracking.md)
   Review a corrected receipt and two recycling records. The quantities add
@@ -432,6 +452,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which office covers the property?](./disclosures/2026-12-27-vap-travel-registers.md#which-office-covers-the-property)
   A property can fall outside the area covered by the list a reviewer searched.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#どの窓口の一覧を確認するか)).
+  [Which terms applied to the booking?](./disclosures/2026-12-27-vap-travel-registers.md#which-terms-applied-to-the-booking)
+  Check the version shown at booking separately from the operator's registration.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#予約に適用された約款はどの版か)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.

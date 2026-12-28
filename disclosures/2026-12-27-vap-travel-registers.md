@@ -101,6 +101,24 @@ reply nor a failure notice. VSO sent **115 emails** (112 enquiries and
 3 replies). VSO checked no individual property. No office reported an
 assessment of VAP.
 
+## Which terms applied to the booking?
+
+A fourth office pointed to separate procedures for registering a travel
+operator and for approving or amending travel terms. VSO thanked the
+office and explained how it would check a booking assistant's claim.
+
+An entry in the register can support a statement about the operator.
+For a specific booking, a reviewer would look for a confirmation or
+agreement that identifies which version applied. To say the office
+reviewed that version, the reviewer would also need a record linking
+the review to the same text. VSO examined no individual booking. The office provided
+public references and gave no assessment or endorsement of VAP.
+
+At **15:09 JST on 28 December**, **4 of 112 offices** had provided staff
+guidance. **34** had sent automatic notices only and **1** had sent a
+timing notice of unclear origin. For **73**, VSO had seen neither a reply
+nor a delivery failure. VSO sent **116 emails** (112 enquiries and 4 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -192,6 +210,21 @@ VSOの例では、まず住宅の所在地から届出先を特定し、その�
 自動通知のみが**34窓口**、自動送信かどうか不明の回答時期の案内が**1窓口**、
 返信も不達通知もないのが**74窓口**です。VSOの送信は照会112通と返信3通の**計115通**です。
 個別の住宅は確認していません。VAPの評価は報告されていません。
+
+### 予約に適用された約款はどの版か
+
+4番目の窓口から、旅行業の登録手続と旅行約款の認可・変更認可の手続について、
+それぞれの掲載先の案内がありました。VSOはお礼を伝え、予約を支援するAIの説明を
+どう検証するかを回答しました。
+
+事業者の登録は登録簿で確認できます。特定の予約にどの版の約款が適用されたかを確かめるには、
+約款の版が記載された予約確認書や契約書を探します。行政がその版を確認したと述べるには、
+その文面を確認したことが分かる記録も必要です。VSOは個別の予約を調べていません。
+今回の案内は公開資料の参照先に関するもので、VAPへの評価や推奨は含まれていません。
+
+**12月28日15時09分（日本時間）時点**で、**112窓口のうち4窓口**から担当者の案内がありました。
+自動通知のみが**34窓口**、自動送信かどうか不明の回答時期の案内が**1窓口**、
+返信も不達通知もないのが**73窓口**です。VSOの送信は照会112通と返信4通の**計116通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
