@@ -140,6 +140,37 @@ existing enquiries. VSO sent 76 emails in all, including two thank-you
 messages. Neither staff reply established a technical assessment or
 formal acceptance of VAP.
 
+### Which installations does the total cover?
+
+In a fictional example, an operator reports combined annual emissions for
+two installations. An AI summary assigns the entire figure to one of them.
+VSO asked how to check the scope of the figure. Compare the installation
+identifiers and reporting period in the source with those in the summary.
+If the source gives only a combined total, the amount for either installation
+remains unknown.
+
+**28 December 2026, 20:10 JST** · One of the 49 offices with no previous
+notice sent general instructions for using a contact form. The message
+came from another mailbox on the same domain. It contained no question
+text, reference number or reply header linking it to the original enquiry.
+VSO sent one thank-you. The automated response to that email said earlier
+enquiries would be processed.
+
+| Evidence by office | Offices |
+| --- | ---: |
+| VSO matched a notice or reply to the original enquiry | 25 |
+| General instructions only, with no link to a specific enquiry | 1 |
+| No notice or reply observed | 48 |
+| **Total** | **74** |
+
+The **26 offices** that sent messages include the **25** with a match.
+VSO received **29 automatic messages**, including the reply to the
+thank-you. The two earlier staff replies remain the only ones matched
+to specific enquiries. VSO sent **77 emails** (74 initial enquiries and
+3 thank-yous) and made **2 form submissions**. No further form submission
+was recorded. The next step is to check for a response identifying the
+original question. The guidance leaves the emissions question open.
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
@@ -268,6 +299,31 @@ VSOは、訂正内容が公表済みの要約に反映されたかを確認す�
 この重複を除くと、通知または返信があったのは**74機関のうち25機関**です。
 フォームで提出した2件はいずれも既存の照会です。VSOはお礼のメール2通を含めて
 計76通を送信しました。どちらの返信もVAPの技術評価や正式受理を示すものではありません。
+
+### 排出量の合計はどの施設を含むか
+
+架空の例では、事業者が2施設の年間排出量を合算して報告し、AIがその全量を
+一方の施設の排出量として要約しました。VSOは、数値の対象範囲を確認する方法を尋ねました。
+元資料と要約で、対象施設の識別子と報告期間を照合します。元資料が合計値しか示していなければ、
+各施設の排出量は分かりません。
+
+**2026年12月28日20時10分（日本時間）時点**で、それまで通知のなかった49機関のうち
+1機関からフォーム利用の一般案内が届きました。送信元は元の照会先と同じドメインの別アドレスで、
+質問文、案件番号、元のメールを参照する返信ヘッダーがなく、個別の照会とは照合できませんでした。
+VSOはお礼を1通送りました。その自動返信には、以前の照会は引き続き処理するとの説明がありました。
+
+| 機関ごとの確認状況 | 機関数 |
+| --- | ---: |
+| 通知または返信を元の照会と照合できた | 25 |
+| 一般案内のみで、個別の照会との対応は未確認 | 1 |
+| 通知も返信も確認できなかった | 48 |
+| **合計** | **74** |
+
+連絡があった**26機関**のうち、元の照会と照合できたのは**25機関**です。
+自動通知は今回のお礼への自動返信を含めて**29通**です。個別の照会に対応する担当者の返信は
+前回までの2通です。VSOの送信は**メール77通**（当初の照会74通とお礼3通）、
+**フォーム提出2回**です。今回の追加提出は確認していません。
+今後は元の質問を特定できる回答が届くかを確認します。排出量の対象範囲については回答待ちです。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

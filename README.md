@@ -618,8 +618,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   VSO thanked the office for confirming receipt. The citation question remains open.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#翻訳文の引用に関する照会の続報)).
   [What proves the registration date?](./disclosures/2026-12-27-vap-ip-records.md#what-proves-the-registration-date)
-  Check a Finnish utility model’s registration date and the Gazette notice separately from the fee entry.
+  Check the registration date and the publication date separately from the fee entry.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#実用新案の登録日は何で確かめるか)).
+  [Follow-up on the registration date](./disclosures/2026-12-27-vap-ip-records.md#follow-up-on-the-registration-date)
+  covers the response and updated totals for 109 offices.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#登録日の照会への返信と集計)).
   [Did the correction add an application?](./disclosures/2026-12-27-vap-ip-records.md#did-the-correction-add-an-application)
   Check the application number and the field that changed across the two bulletin issues.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#訂正で出願がもう1件増えたか)).
@@ -693,6 +696,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [A subsequent reply](./disclosures/2026-12-26-vap-environmental-monitoring.md#a-question-forwarded-for-review)
   confirmed that a second office forwarded a question about a sampling location
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#担当部署への転送)).
+  [Which installations does the total cover?](./disclosures/2026-12-26-vap-environmental-monitoring.md#which-installations-does-the-total-cover)
+  Check the reporting boundary before assigning a combined figure to one site.
+  ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#排出量の合計はどの施設を含むか)).
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
   Compare the two records with the text that appeared on the profile

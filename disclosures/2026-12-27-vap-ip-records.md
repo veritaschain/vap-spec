@@ -260,10 +260,8 @@ from **7 offices**.
 
 ## What proves the registration date?
 
-**28 December 2026, 20:05 JST** · In response to an earlier enquiry, the Finnish Patent
-and Registration Office (PRH) directed VSO to its [Patent Information Service][prh-search]
-for the registration date of a Finnish utility model and to the [Utility Model Gazette][prh-gazette]
-for the announcement of registration.
+An adviser pointed VSO to the registration date in the public utility
+model record and to the gazette for the announcement of registration.
 
 Suppose an AI summary says “Registered on 4 June.” The extract it used shows a fee on
 4 June. How should a reviewer check the sentence?
@@ -279,7 +277,32 @@ Retain the original extract to show why the AI selected 4 June. A match between 
 date and registration date would still require evidence for each event.
 
 The dates in this example are fictional. The review steps are VSO’s interpretation.
-The reply identified public sources and did not assess or endorse VAP.
+
+## Follow-up on the registration date
+
+VSO thanked the office and explained how it would handle the example.
+If only the fee entry is available, leave the registration date unverified.
+Check the utility model record for that date and record the publication
+date of the notice separately. VSO has not independently verified an
+individual registration.
+
+At **20:10 JST on 28 December**, the totals below include this office’s
+first response in the group and VSO’s thank-you.
+
+| Measure | Count |
+| --- | ---: |
+| Incoming messages, including delivery reports | 40 |
+| Offices covered by those messages | 34 of 109 |
+| Offices with a staff response | 8 |
+| Offices issuing a reference | 8 |
+| Offices with no reply or notice | 75 |
+| VSO emails | 119 |
+| VSO form submissions | 1 |
+| **Total VSO transmissions** | **120** |
+
+An office can issue a reference and send a staff response. The **1**
+unresolved delivery failure is included in the 34. The new reply
+identified sources for the example and supplied no assessment of VAP.
 
 ## 日本語
 
@@ -489,9 +512,7 @@ VSOの送信はメール117通とフォーム1件の**計118回**です。先方
 
 ### 実用新案の登録日は何で確かめるか
 
-**2026年12月28日 20時05分（日本時間）**　先の照会に対し、フィンランド特許登録庁（PRH）から、
-実用新案の登録日は[特許情報サービス][prh-search]で確認でき、
-登録の公告は[実用新案公報][prh-gazette]に掲載されるとの案内を受けました。
+担当者から、実用新案の登録日は公開の個別記録で、登録の公告は公報で確認できるとの案内を受けました。
 
 AIが「6月4日に登録」と要約し、参照した抜粋には6月4日付の料金の記載しかない場合を考えます。
 
@@ -504,10 +525,31 @@ AIが「6月4日に登録」と要約し、参照した抜粋には6月4日付�
 登録日欄が**6月9日**なら、要約を「6月9日に登録」と訂正します。AIが4日を選んだ理由を追えるよう、当初の抜粋も保存します。
 料金の記録と登録が同日だったとしても、それぞれの出来事に対応する根拠を残します。
 
-日付は架空です。確認手順はVSOが整理しました。今回の回答は公開資料の案内であり、VAPへの評価や推奨を示すものではありません。
+日付は架空です。確認手順はVSOが整理しました。
+
+### 登録日の照会への返信と集計
+
+VSOはお礼を伝え、料金の記録しかなければ登録日は未確認とし、実用新案の個別記録で
+登録日を調べ、公報の掲載日を別に記録するという考え方を返信しました。
+今回、VSOは個別の登録内容までは独自に確認していません。
+
+**12月28日20時10分（日本時間）時点**で、今回の回答とVSOのお礼を反映した集計は次のとおりです。
+この照会グループで同窓口から連絡があったのは今回が初めてです。
+
+| 集計項目 | 件数 |
+| --- | ---: |
+| 配信通知を含む受信メール | 40通 |
+| 受信メールに対応する窓口 | 109窓口のうち34窓口 |
+| 担当者から回答があった窓口 | 8窓口 |
+| 管理番号を発行した窓口 | 8窓口 |
+| 返信も通知もない窓口 | 75窓口 |
+| VSOの送信メール | 119通 |
+| VSOのフォーム提出 | 1件 |
+| **VSOの送信合計** | **120回** |
+
+同じ窓口が管理番号を発行し、担当者から回答する場合もあります。未解決の不達**1件**は
+34窓口に含まれます。今回の回答は事例の確認に使う資料の案内で、VAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
 [kind]: https://www.wipo.int/documents/d/standards/docs-en-03-16-01.pdf
-[prh-search]: https://patenttitietopalvelu.prh.fi/en/
-[prh-gazette]: https://prh.fi/en/intellectualpropertyrights/hyodyllisyysmallit/theabcofutilitymodels/utilitymodelgazette.html
