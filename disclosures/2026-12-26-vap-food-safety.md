@@ -166,6 +166,27 @@ Delivery remained unconfirmed for **55**. VSO sent **90 emails**
 (84 initial enquiries, 2 replacements and 4 replies). The office
 explained its sources and gave no assessment of VAP.
 
+## Whose permit is it?
+
+A food safety office explained what happens in the ownership change
+described in the enquiry. The previous owner needs to end the existing
+permit and the new owner needs to apply separately. VSO thanked the
+office and described how it would check the fictional listing.
+
+Suppose a shop stays at the same address. The file contains the former
+owner’s permit and a receipt for the new owner’s application. That receipt
+confirms the filing. To describe the shop as permitted
+under the new operator, look for a permit issued to that operator that
+covers the date in the listing. Until then, leave the claim unverified.
+
+**Published exchanges at 06:06 JST on 29 December 2026.** Of the **84**
+bodies contacted, this record now documents **3** that provided guidance
+and **2** that forwarded enquiries. **24** appear with automatic notices
+only. The office above had already sent a closure notice. Its automatic
+reply to VSO’s thanks adds no further office or staff answer. The
+published exchanges account for **91 emails** from VSO (84 initial
+enquiries, 2 replacements and 5 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -310,6 +331,22 @@ VSOの送信は初回84通、代替窓口宛て2通、返信3通の**計89通**�
 転送が**2機関**、自動通知のみが**25機関**、到達未確認が**55機関**です。
 VSOは当初の照会84通、代替宛先への送信2通、返信4通の**計90通**を送りました。
 今回の回答は情報源の説明で、VAPへの評価は含まれていません。
+
+### 営業者が替わった後の許可は誰のものか
+
+食品安全担当の窓口は、照会した所有者変更の例では旧所有者が既存の許可を終了させ、
+新所有者が別途申請する必要があると説明しました。VSOはお礼を伝え、架空の店舗情報の
+確かめ方を説明しました。
+
+店舗の住所は変わらず、手元に旧所有者の許可証と新所有者の申請の受領証があるとします。
+受領証から分かるのは、新所有者が申請したことです。新しい営業者が許可を受けていたと
+記載するには、その営業者に交付され、掲載情報が指す日に有効な許可を探します。
+確認できるまでは、許可を受けたという記述を未確認とします。
+
+**2026年12月29日6時06分（日本時間）時点の公開分**では、照会先**84機関**のうち、
+案内が**3機関**、転送が**2機関**、自動通知のみが**24機関**です。今回の窓口からは
+先に休業通知が届いていました。お礼に対する自動返信で機関数や担当者回答数は増えません。
+公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信5通の**計91通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

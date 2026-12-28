@@ -110,6 +110,26 @@ staff replies. **21** had sent automatic notices only and **1** had sent
 a timing notice of uncertain origin. **68** had sent no reply or failure
 notice. VSO sent **95 emails** (92 enquiries and 3 replies).
 
+## What does the listing show?
+
+The licensing team passed the question to another team, which pointed
+to a search for licensed programmes and separate guidance on exemptions.
+VSO thanked the team and explained how it would check the AI summary.
+
+In the fictional directory, a programme appears under an exempt category.
+A reviewer can report that listing. To say the programme held an active
+licence, match a licence record to the same programme and date. If that
+record is missing, the claim remains unverified. The listing alone also
+cannot establish that the programme had no licence.
+
+At **06:06 JST on 29 December 2026**, **3 of 92 offices** had sent
+**4 staff replies**. The referral and the answer count as one enquiry.
+The office had sent a closure notice earlier. Its later automatic notice
+about response times adds no staff reply. **20** offices had sent only
+automatic notices, **1** had sent a timing notice of uncertain origin
+and **68** had sent no reply or failure notice. VSO sent **96 emails**
+(92 enquiries and 4 replies).
+
 ## 日本語
 
 ### 検査担当者が改善を確認したのはどちらか
@@ -203,6 +223,22 @@ VSOは架空の事例への回答を待っています。家庭での保育に�
 **2026年12月29日0時03分**（日本時間）時点で、**92窓口**のうち**2窓口**から担当者の返信が
 **3通**届きました。自動通知のみが**21窓口**、自動送信か不明な回答時期の案内が**1窓口**、
 返信も配信失敗通知もないのが**68窓口**です。VSOの送信は照会92通と返信3通の**計95通**です。
+
+### 免除の一覧から許可の有効性は分かるか
+
+許可担当から照会を引き継いだ窓口が、許可を受けた保育事業の検索ページと
+許可免除についての案内をそれぞれ紹介しました。VSOはお礼を伝え、AI要約の確かめ方を説明しました。
+
+架空の一覧に、ある保育事業が許可免除の区分で載っています。この掲載内容は報告できます。
+その日に有効な許可があったと言うには、同じ事業と日付に対応する許可記録を照合します。
+記録が見つからなければ、許可が有効だったという記述は未確認です。一覧だけで許可が
+なかったとも断定できません。
+
+**2026年12月29日6時06分**（日本時間）時点で、**92窓口中3窓口**から担当者の返信が**計4通**届きました。
+取次ぎと回答は同じ照会に含めます。今回の窓口からは先に休業通知が届いていました。
+お礼に対する回答時期の自動案内は担当者の返信に含めません。自動通知のみが**20窓口**、
+自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**68窓口**です。
+VSOの送信は照会92通と返信4通の**計96通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/experiments/decision-and-outcome-worksheet.md

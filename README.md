@@ -692,6 +692,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which address did the licence cover?](./disclosures/2026-12-27-vap-child-care-oversight.md#which-address-did-the-licence-cover)
   Check the address and the effective date when a centre keeps its name after a move.
   ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#許可はどの所在地に適用されたか)).
+  [What does the listing show?](./disclosures/2026-12-27-vap-child-care-oversight.md#what-does-the-listing-show)
+  A directory lists an exempt programme. An active licence claim needs its own evidence.
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#免除の一覧から許可の有効性は分かるか)).
 
 - [Was the registration active on 12 May?](./disclosures/2026-12-27-vap-nursing-registration.md)
   Two searches show the same nurse as active. A later correction changes
@@ -734,6 +737,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which grades did the new certificate cover?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-grades-did-the-new-certificate-cover)
   Check the grade range in the receiving jurisdiction before carrying it over from another certificate.
   ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#移転先の資格が対象とする学年はどこで確認するか)).
+  [Which grades are covered?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-grades-are-covered)
+  A request to close an enquiry leaves the scope of a teaching endorsement unresolved.
+  ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#追加認定の対象学年はどの欄で確認するか)).
 
 - [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
   A licence, an assignment and a completion record leave the supervisor
@@ -890,6 +896,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which product name appeared in the summary?](./disclosures/2026-12-26-vap-food-safety.md#which-product-name-appeared-in-the-summary)
   Compare the correction with the saved output. Establishing the model input takes another record.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#要約に残った商品名はどの版のものか)).
+  [Whose permit is it?](./disclosures/2026-12-26-vap-food-safety.md#whose-permit-is-it)
+  A shop keeps its address. Check who holds the permit before carrying its status into a new listing.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#営業者が替わった後の許可は誰のものか)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -905,6 +914,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which sign was on display?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-sign-was-on-display)
   A print order identifies the intended version. A display claim also needs a place and date.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#どの掲示物が現場に出ていたか)).
+  [Which domain is listed?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-domain-is-listed)
+  Two notices confirm one enquiry. A shared brand leaves the second domain unverified.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#一覧に載っているのはどのドメインか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page

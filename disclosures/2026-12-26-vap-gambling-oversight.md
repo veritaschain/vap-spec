@@ -115,6 +115,25 @@ or absence notices only. Delivery remained unconfirmed for **46** and
 both attempts failed for **1**. VSO sent **73 emails** (71 enquiries
 and 2 replies) and submitted **1** form. No office reported a VAP test.
 
+## Which domain is listed?
+
+Two automated notices carried the same reference for an existing
+enquiry. VSO counted one receipt, sent no reply and awaits guidance
+on the scope of the listing.
+
+In the fictional example, a revised list names one domain. The AI
+extends the authorisation to another domain that uses the same brand.
+Compare the exact domain in the dated list with the one in the summary.
+The second domain needs its own supporting entry or an explicit statement
+that the authorisation covers both.
+
+At **06:06 JST on 29 December 2026**, staff at **2 of 67** bodies had
+asked for clarification or directed VSO to a form. **13** had sent
+acknowledgements or routing notices only and **6** had sent closure
+or absence notices only. Delivery remained unconfirmed for **45** and
+both attempts failed for **1**. VSO sent **73 emails** (71 enquiries
+and 2 replies) and submitted **1 form**.
+
 ## 日本語
 
 ### 変更を承認したのは本当に2人か
@@ -212,6 +231,20 @@ VSOはお礼のメールを**1通**返信しました。この時点ではフォ
 フォームの案内が届きました。受付・転送通知のみ**12機関**、休業・不在通知のみ**6機関**、
 到達未確認**46機関**、2回とも配信失敗**1機関**です。VSOの送信は照会71通と返信2通の
 **計73通**で、別にフォームで**1件**提出しました。VAPを試験したとの報告はありません。
+
+### 一覧に載っているのはどのドメインか
+
+同じ受付番号の自動通知が2通届きました。VSOは既存の照会1件の受付として数え、
+通知には返信せず、掲載範囲についての回答を待っています。
+
+架空の事例では、改訂された一覧に一つのドメインが載っています。AIは同じブランドを使う
+別のドメインも許可の対象としました。日付が分かる版の一覧と要約でドメインを正確に照合します。
+二つ目については、そのドメインの掲載記録か、両方が許可の対象だと明示した記録を探します。
+
+**2026年12月29日6時06分**（日本時間）時点で、**67機関中2機関**の担当者から質問の具体化の依頼か
+フォームの案内が届きました。受付・転送通知のみ**13機関**、休業・不在通知のみ**6機関**、
+到達未確認**45機関**、2回とも配信失敗**1機関**です。VSOは照会71通と返信2通の**計73通**を送り、
+別にフォームで**1件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md
