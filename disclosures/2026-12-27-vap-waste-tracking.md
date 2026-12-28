@@ -84,6 +84,19 @@ page. The file links can change with each update. VSO did not inspect
 individual register entries or verify a permit or disposal event.
 The replies explain how to read records. None reports an evaluation of VAP.
 
+## Where does the permit show storage?
+
+A fifth office in the **27 December** group explained that its search
+results omit a detail that appears on each operator’s page. VSO replied
+that a reviewer should open the relevant permit record before deciding
+whether it covers storage during transfer. Silence in the list leaves
+that question open. VSO did not check an individual operator.
+
+At **10:02 JST on 28 December**, staff at **5 of 41 offices** had replied,
+up from 4. The other **36** had sent no reply or notice. VSO sent **46 emails** in this group (41 enquiries and 5 replies). The guidance covers
+how to find a field. It gives no assessment of VAP. The next group of
+50 offices has its own count.
+
 ### 28 December 2026 · 50 further enquiries
 
 VSO checked 50 additional messages in the sending account, one per office.
@@ -186,6 +199,16 @@ P2では、再生利用の時刻と記録が参照可能になった時刻の両
 1件目でVSOが確認したのは、掲載ページに示された基準日と名簿へのリンクです。
 ファイルのリンクは更新時に変わることがあります。名簿の個別の記載、許可の内容、処分の実績は検証していません。
 4件の回答はいずれも資料の読み方に関するもので、VAPの評価は報告されていません。
+
+### 積替え保管の許可をどこで確かめるか
+
+**12月27日**の照会先で5番目に回答した窓口によると、検索結果の一覧に出ない情報を
+事業者ごとのページで確認できます。VSOは、一覧に表示がない段階では積替え保管の可否を
+未確認とし、個別の許可の内容を確かめると返信しました。特定の事業者の確認は行っていません。
+
+**12月28日10時02分（日本時間）時点**で、**41窓口**のうち担当者から回答のあった窓口は4から**5**に増えました。
+残る**36窓口**からは返信も通知も確認していません。VSOの送信は初回照会41通と返信5通の**計46通**です。
+今回の回答は項目の確認方法に関するもので、VAPの評価は示されていません。次の50窓口は別に集計しています。
 
 ### 2026年12月28日の追加照会
 

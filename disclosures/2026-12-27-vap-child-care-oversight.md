@@ -55,6 +55,20 @@ The count covers 33 offices in the United States, 22 in Japan, 9 in Canada, 8 in
 
 All 21 replies were automated. A closure notice that also confirmed receipt was counted once. No delivery failure was observed. Delivery to the other 71 offices remains unconfirmed. We observed no staff response, technical assessment, formal acceptance or endorsement.
 
+## How many places are available this month?
+
+One office explained where to find published capacity and said that
+it does not publish monthly availability. Staffing can affect how many
+children a facility can admit. VSO replied that subtracting earlier
+enrolment from capacity cannot establish places available this month.
+A reviewer would need a source covering admissions for the month in
+question. Until then, leave availability unconfirmed.
+
+At **10:02 JST on 28 December**, the **92 offices** comprised **1** with
+staff guidance, **21** with automatic notices only and **70** with no
+response or failure notice. VSO sent **93 emails** (92 enquiries and 1
+reply). The office explained its data. It gave no assessment of VAP.
+
 ## 日本語
 
 ### 検査担当者が改善を確認したのはどちらか
@@ -105,6 +119,16 @@ All 21 replies were automated. A closure notice that also confirmed receipt was 
 | **合計** | **92** |
 
 返信があった21窓口はすべて自動通知でした。受信確認を兼ねた休業案内などは1窓口にまとめました。不達通知は届いていませんが、残る71窓口への到達は確認できていません。担当者の回答、技術評価、正式な受理、推奨はいずれも確認されていません。
+
+### 今月の受入可能数は分かるか
+
+1窓口から定員の参照先と、月ごとの受入可能数は公表していないとの説明がありました。
+実際に受け入れられる人数は職員の配置にも左右されます。VSOは、利用定員から過去の在籍数を
+引いた値を今月の空き人数と扱わず、対象月の受入状況を示す資料が得られるまで未確認とすると返信しました。
+
+**12月28日10時02分（日本時間）時点**で、**92窓口**の内訳は担当者の回答**1**、
+自動通知のみ**21**、返信も不達通知も未確認**70**です。
+VSOの送信は初回照会92通と返信1通の**計93通**です。回答は公表データの説明で、VAPの評価は示されていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/experiments/decision-and-outcome-worksheet.md

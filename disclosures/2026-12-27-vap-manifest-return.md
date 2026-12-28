@@ -74,6 +74,22 @@ No staff response, technical assessment or formal acceptance of VAP had been
 confirmed. The count excludes the [earlier 41 email enquiries](./2026-12-27-vap-waste-tracking.md#enquiry-results)
 and all unsent enquiries. It measures how many offices VSO contacted.
 
+## Which event does the date record?
+
+One office directed VSO to the operator of the electronic manifest
+system for examples. VSO thanked the office and identified three
+dates to check separately. Registration records when an entry was
+made. The reviewer still needs the fields for completion of treatment
+and completion of final disposal. The referral alone establishes
+neither outcome.
+
+At **10:02 JST on 28 December**, **1 of 19 offices** had sent a staff
+reply. The other **18** had submission confirmations only. The referral
+and an earlier automatic confirmation concern the same form. VSO sent
+**1 email** in reply. The total remains **19 forms**. The next check is
+to compare the three fields in a published example. VSO sent no new
+enquiry about this case. The office reported no technical assessment.
+
 ## 日本語
 
 ### 管理票の返送を確認できなければ、未処理といえるか
@@ -125,6 +141,18 @@ Aだけを対象に最終時点の資料で集計すると、3月中に交付し
 
 担当者からの回答、技術評価、VAPの正式受理はいずれも未確認です。
 [前回のメール41件](./2026-12-27-vap-waste-tracking.md#日本語)と未送信分は集計から除外しました。
+
+### 日付はどの出来事を示すか
+
+1窓口から、記載例の問い合わせ先として電子マニフェストの運用主体を案内されました。
+VSOはお礼を伝え、登録日、処分終了日、最終処分終了日を別々に確認する旨を返信しました。
+登録日から分かるのは登録した時点までです。問い合わせ先の案内だけでは、処分と最終処分の
+いずれの終了も確認できません。
+
+**12月28日10時02分（日本時間）時点**で、**19窓口のうち1窓口**から担当者の返信がありました。
+残る**18窓口**は送信完了の確認のみです。先の自動通知と今回の案内は同じフォームに対応します。
+VSOの返信はメール**1通**で、フォーム送信数は**19件**のままです。次の確認点は公表された
+記載例で3つの欄を照合することです。新たな照会はしておらず、技術評価も受けていません。
 
 [照会時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
 

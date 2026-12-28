@@ -380,6 +380,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-manifest-return.md#enquiry-results)
   cover 19 additional municipal offices in Japan.
+  [Which event does the date record?](./disclosures/2026-12-27-vap-manifest-return.md#which-event-does-the-date-record)
+  One office identified the source for examples of how to read the electronic record.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#日付はどの出来事を示すか)).
 
 - [Did the facility recycle all 10 tonnes?](./disclosures/2026-12-27-vap-waste-tracking.md)
   Review a corrected receipt and two recycling records. The quantities add
@@ -391,6 +394,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What does each waste record establish?](./disclosures/2026-12-27-vap-waste-tracking.md#what-does-each-waste-record-establish)
   Four offices explained how to check permits, disposal records and figures for waste generation.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#廃棄物の記録からどこまで分かるか)).
+  [Where does the permit show storage?](./disclosures/2026-12-27-vap-waste-tracking.md#where-does-the-permit-show-storage)
+  A fifth office explained why a search result alone cannot settle a storage question.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#積替え保管の許可をどこで確かめるか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -398,6 +404,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-travel-registers.md#enquiry-results)
   cover 112 additional offices in 29 countries and territories.
+  [What does an accommodation list establish?](./disclosures/2026-12-27-vap-travel-registers.md#what-does-an-accommodation-list-establish)
+  Two offices explained where to look for a filing and how to read a list of new permits.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#宿泊施設一覧の対象をどう読むか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -405,6 +414,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-child-care-oversight.md#enquiry-results)
   cover 92 additional offices in 19 countries and territories.
+  [How many places are available this month?](./disclosures/2026-12-27-vap-child-care-oversight.md#how-many-places-are-available-this-month)
+  A difference between capacity and past enrolment cannot establish current availability.
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#今月の受入可能数は分かるか)).
 
 - [Was the registration active on 12 May?](./disclosures/2026-12-27-vap-nursing-registration.md)
   Two searches show the same nurse as active. A later correction changes
@@ -437,6 +449,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Whose number is it?](./disclosures/2026-12-27-vap-trade-registers.md#whose-number-is-it)
   One office explained why a number alone cannot distinguish a person from a business.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#誰の番号か)).
+  [When did registration begin?](./disclosures/2026-12-27-vap-trade-registers.md#when-did-registration-begin)
+  VSO clarified why the issue date on a copy leaves the original registration date open.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#初回登録日はいつか)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different

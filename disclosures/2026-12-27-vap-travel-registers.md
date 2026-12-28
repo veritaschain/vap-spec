@@ -65,6 +65,27 @@ The count includes 30 offices in the United States, 27 in Japan, 16 in Canada, 1
 
 One acknowledgement reported forwarding the enquiry to an officer. We saw no delivery failures, substantive technical responses, formal acceptance or endorsement. Delivery remains unconfirmed for the 77 offices with no response.
 
+## What does an accommodation list establish?
+
+Two offices explained the scope of their public records. VSO replied to
+both and applied their guidance to separate fictional claims.
+
+- **A planned opening date.** One office pointed to a list of properties
+  with filed notifications. A consultation records a plan. To check a
+  filing, match the property to an entry in the relevant version of the list.
+- **A missing property.** The other office distinguished a fiscal year-end list
+  of licensed facilities from a monthly list of new permits. A property
+  licensed earlier can be absent from the monthly list. Record the period
+  covered, the permit date and the publication date separately. Absence
+  from a list of new permits alone leaves licence status unconfirmed.
+
+By **10:02 JST on 28 December**, 2 of the previous 77 offices without
+a response had replied. The **112 offices** now comprise **2** with
+staff guidance, **34** with automatic notices only, **1** with a timing
+notice of unclear origin and **75** with no response or failure notice.
+VSO sent **114 emails** (112 enquiries and 2 replies). VSO did not
+check an individual property. Neither reply reports an assessment of VAP.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -129,6 +150,22 @@ R3によって変わるのは1泊分の判断です。6月10日には何を見�
 | **合計** | **112** |
 
 自動受信確認のうち1通には、担当者へ転送済みとの記載がありました。不達通知は届いていません。返信のない77窓口への到達、技術的な回答、正式受理、推奨はいずれも確認できていません。
+
+### 宿泊施設一覧の対象をどう読むか
+
+2窓口から公開資料の対象範囲について説明がありました。VSOはそれぞれの架空の例に
+当てはめ、次のように返信しました。
+
+- **開業予定日**　1窓口から届出済みの住宅一覧の案内がありました。
+  事前相談で分かるのは予定までです。届出の完了を確認するには、対象の住宅と該当する版の一覧を照合します。
+- **一覧にない施設**　もう1窓口から、年度末時点の許可施設一覧と月ごとの新規許可一覧の違いについて説明がありました。
+  以前に許可された施設は新規一覧に載らないことがあります。収録期間、許可年月日、公表日を分けて記録し、
+  新規一覧に見当たらないだけなら許可の有無は未確認とします。
+
+**12月28日10時02分（日本時間）時点**で、前回返信のなかった77窓口のうち2窓口から回答がありました。
+**112窓口**の内訳は担当者による案内**2**、自動通知のみ**34**、送信方法が不明な回答時期の案内**1**、
+返信も不達通知も未確認**75**です。VSOの送信は初回照会112通と返信2通の**計114通**です。
+VSOは個別の施設を確認していません。いずれの回答にもVAPの評価はありません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

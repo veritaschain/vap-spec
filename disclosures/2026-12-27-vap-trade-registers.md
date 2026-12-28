@@ -102,6 +102,22 @@ unconfirmed. VSO’s reply brought the total to **78 emails** (77 plus 1).
 The explanation concerned the numbering system. It gives no assessment
 of VAP or of a particular business.
 
+## When did registration begin?
+
+A second office asked how to use the worksheet. VSO explained that the
+office could answer without completing the sheet or carrying out a
+technical assessment. The question concerns a copy of a register. Which field, if
+any, gives the first registration date? The copy’s issue date
+alone cannot establish the first registration date. VSO is waiting for guidance
+on whether the record shows the earlier event.
+
+At **10:02 JST on 28 December**, **2 of 76 offices** had sent staff
+replies. One explained a numbering system and one requested clarification.
+Another **23** had sent automatic notices only. Delivery remained
+unconfirmed for **51**. VSO had sent **79 emails** (77 initial and
+replacement messages plus 2 replies). Neither office reported a VAP
+assessment.
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -171,6 +187,17 @@ VSOは、架空の例で原資料の種類と名義を照合する方法を返�
 **76窓口**の内訳は担当者回答**1**、自動通知のみ**23**、到達未確認**52**です。
 VSOが1通返信し、送信は77通から**78通**になりました。回答は番号の扱いに関するもので、
 VAPや個別の事業者についての評価は示されていません。
+
+### 初回登録日はいつか
+
+2番目の窓口から、ワークシートの見方について説明を求められました。
+VSOは、記入や技術評価は不要と伝え、初回登録日が謄本のどの欄で分かるのかに質問を絞りました。
+謄本交付日から分かるのは、その写しを交付した日です。初回登録日を読み取れるかどうかは回答待ちです。
+
+**12月28日10時02分（日本時間）時点**で、**76窓口のうち2窓口**から担当者の返信がありました。
+内訳は番号の仕組みの説明1件と、質問の趣旨の確認1件です。自動通知のみが**23窓口**、
+到達未確認が**51窓口**です。VSOの送信は再送を含む77通と返信2通の**計79通**です。
+どちらの窓口からもVAPの評価は報告されていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md
