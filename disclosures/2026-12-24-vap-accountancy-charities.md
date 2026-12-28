@@ -1,6 +1,7 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 28 December 2026, 18:44 JST (09:44 UTC)** · [28 December update](#what-did-the-signature-request-confirm)
+**Updated 28 December 2026, 19:23 JST (10:23 UTC)** · [28 December update](#what-did-the-signature-request-confirm) ·
+[Signature options](#which-signatures-did-the-registrar-specify)
 
 [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies) · [27 December update](#one-enquiry-two-staff-replies)
 
@@ -182,6 +183,27 @@ to **253 emails** (242 enquiry emails and 11 follow-ups). The 3 web
 submissions remain separate. The sent copy confirms dispatch. Acceptance
 of the signature format and technical feedback are still pending.
 
+### Which signatures did the registrar specify?
+
+At **19:21 JST on 28 December**, the registrar said the enquiry required
+a handwritten or electronic signature. At **19:23 JST**, VSO explained
+that the [earlier PDF](#signed-copy-sent) carried a typed name and
+asked whether the electronic option requires a digital certificate.
+VSO sent no new attachment.
+
+All three replies from the registrar concerned how to submit
+[the same enquiry](#follow-up-to-the-registrar). The registrar has yet to
+confirm whether the typed signature suffices or a certificate is required.
+VSO also awaits feedback on the training example. In that example, an AI
+brief cites the right instruction number but still gives the old limits
+of the work area after a revision.
+
+In group 6, the same **3 enquiries** had drawn **6 staff emails**.
+Across all **7 groups** opened on 24 December, **8 enquiries** had drawn
+**12 staff emails**. With **1** web reply, that makes **13 staff replies**.
+VSO sent **254 emails** (242 enquiry emails and 12 follow-ups).
+The **3** web submissions remain separate.
+
 ## Did the system check approval before posting?
 
 In VSO’s fictional example, a reviewer approves the invoice at 09:55.
@@ -213,7 +235,7 @@ No external test of the example was reported.
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月28日 18時35分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)
+**2026年12月28日 19時23分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
 
 [全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)　[12月27日の追記](#一つの照会に担当者から返信が2通届いた場合)
 
@@ -361,6 +383,22 @@ VSOは照会242通とその後の連絡10通の**計252通**を送りました�
 元のスレッドで再送しました。照会内容と研修例は同じです。
 全7回の送信は照会242通と追加連絡11通の**計253通**で、フォームへの提出3件は別に数えます。
 確認できたのは書簡の送信までです。署名形式の受理と技術的な回答は未確認です。
+
+#### 登録官が示した署名の選択肢
+
+**12月28日19時21分（日本時間）**、登録官から、照会には手書きの署名か電子署名が必要との案内がありました。
+**19時23分**、VSOは[先に送ったPDF](#署名を付けた書簡を再送)に氏名を文字で入力したことを説明し、
+電子署名にデジタル証明書が必要かを尋ねました。この返信に添付ファイルはありません。
+
+登録官からの返信3通はいずれも[同じ照会](#登録官への書簡)の提出方法に関するものです。
+氏名を入力した書簡が受理されたか、証明書が必要かは未確認です。
+研修例では、現場指示の改訂後も、AIが作成した作業概要に正しい指示番号と古い作業範囲が併記されています。
+この例が研修に役立つかについても回答を待っています。
+
+第6回の同じ**照会3件**に対し、担当者からのメールは**6通**になりました。
+12月24日に開始した**全7回**では、**照会8件**に対して担当者から**メール12通**が届き、
+ウェブ経由の回答**1件**を合わせて**計13件**です。
+VSOの送信は照会242通と追加連絡12通の**計254通**です。フォームでの提出**3件**は別に数えています。
 
 ### 記帳の前に承認を確認したか
 
