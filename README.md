@@ -268,6 +268,11 @@ a payment after a timeout and a corrected AI summary back to the records that su
 [日本語](./disclosures/2026-12-26-vap-decisions-and-outcomes.md#日本語) ·
 [Blank review sheet / 検証用の記入シート](./experiments/decision-and-outcome-worksheet.md)
 
+[What made the reviewer change the question?](./disclosures/2026-12-29-vap-discussion-lessons.md)
+A meter agrees with the bill. Two AI drafts have identical text. Decide which charges you can
+verify and which draft can be sent, then compare eight more lessons from December's exchanges.
+[日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#日本語)
+
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
 acceptance and source coverage. Work through the three cases and compare
