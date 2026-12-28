@@ -575,6 +575,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What if the issue date is unpublished?](./disclosures/2026-12-27-vap-trade-registers.md#what-if-the-issue-date-is-unpublished)
   VSO clarified that the date was hypothetical. The first registration date remains unknown.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#交付日が公表されていない場合)).
+  [Which category applied when the tender closed?](./disclosures/2026-12-27-vap-trade-registers.md#which-category-applied-when-the-tender-closed)
+  VSO asked how to verify the category for the same trade on the earlier date.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#入札締切日にどの区分が適用されていたか)).
+  [What does a renewal receipt establish?](./disclosures/2026-12-27-vap-trade-registers.md#what-does-a-renewal-receipt-establish)
+  A reviewer can check the payment and the licence expiry date separately.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#更新料の領収書から何が分かるか)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different
@@ -582,6 +588,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-building-records.md#日本語))
   [Building and construction enquiries](./disclosures/2026-12-27-vap-building-records.md#enquiry-results)
   cover 53 offices in 30 countries and territories.
+  [Could work begin or could the building be used?](./disclosures/2026-12-27-vap-building-records.md#could-work-begin-or-could-the-building-be-used)
+  The example separates permission to start work from permission to use the building.
+  ([日本語](./disclosures/2026-12-27-vap-building-records.md#工事の開始と建物の使用開始をどう見分けるか)).
 
 - [Did the office publish a second application?](./disclosures/2026-12-27-vap-ip-records.md)
   Two titles appear under the same publication number. Trace the correction

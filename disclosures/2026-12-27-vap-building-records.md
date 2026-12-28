@@ -64,6 +64,26 @@ offices. All three replacements are among the 32 with unconfirmed delivery.
 The total was **54 emails and two forms**. At the cutoff there was no substantive
 technical response or evidence of adoption or endorsement.
 
+## Could work begin or could the building be used?
+
+An office that had already acknowledged the enquiry explained what
+each decision covers. The first allows the authorised work to begin.
+The final clearance concerns permission to start using the building.
+
+VSO thanked the adviser and explained how it would review the fictional
+file. A decision allowing work to start supports a claim about that stage.
+If the file contains no evidence of permission to use the building,
+leave that question open. VSO also proposed recording the scope and
+conditions of any interim decision separately.
+
+By **22:02 JST on 28 December 2026**, **1 of 53 offices** had sent a staff
+reply. VSO counted this office once, moving it from automatic acknowledgement
+to staff response. For **20** others the latest evidence was administrative
+only (2 form receipts and 18 automatic notices). Delivery remained
+unconfirmed for **32**. With the thank-you, VSO sent **55 emails** and
+submitted **2 forms**, a total of **57 transmissions**. The guidance
+gave no assessment of VAP or of an actual building.
+
 ## 日本語
 
 ### 5月12日に両方の業種で許可が有効だったか
@@ -119,6 +139,21 @@ AIの説明を検証する際に参照できる公開記録について技術照
 初回はメール51通と公式フォーム2件です。メールの不達3件はそれぞれ別の公表窓口へ1回ずつ再送し、
 3件とも到達未確認の32件に含めています。再送を含めた送信は**メール54通、フォーム2件**です。
 集計時点で、担当者による技術回答、採用、支持表明は確認していません。
+
+### 工事の開始と建物の使用開始をどう見分けるか
+
+すでに自動受信確認が届いていた窓口から、各決定の対象について担当者の説明がありました。
+初めの決定は許可された工事を始められることを示し、最終の決定は建物の使用開始に関わります。
+
+VSOはお礼を伝え、架空の事例での確認方法を返信しました。着工に関する決定は
+その段階の根拠として扱います。建物の使用開始を認める資料がなければ、使用の可否は
+未確認とします。中間の決定があれば、その対象範囲と条件を別に記録するのがVSOの提案です。
+
+**2026年12月28日22時02分（日本時間）時点**で、**53窓口のうち1窓口**から担当者の回答がありました。
+この窓口は自動受信確認から担当者回答に移し、1窓口と数えました。
+事務連絡のみは**20窓口**（フォーム受付2窓口、自動通知18窓口）、到達未確認は**32窓口**です。
+VSOの送信はお礼を含めて**メール55通、フォーム2件**の**計57回**です。
+今回の案内にVAPの評価や実在する建物についての判断は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/spec/v1.2/VAP_Framework_Specification.md

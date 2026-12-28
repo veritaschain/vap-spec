@@ -132,6 +132,32 @@ Delivery remained unconfirmed for **51**. VSO sent **80 emails** (77
 initial and replacement messages plus 3 replies). Neither office reported
 an assessment of VAP.
 
+## Which category applied when the tender closed?
+
+An office asked VSO for a more specific example. In a fictional tender,
+bids close in May. A June lookup shows a contractor in a particular
+category for one trade. An AI summary assigns that category to the contractor in May.
+
+VSO asked which public record, if any, shows the category for the same
+contractor and trade at the deadline. An entry with an effective period
+covering that date would support the claim. If only the current category
+is visible, the earlier one remains unconfirmed. VSO is waiting to hear
+whether the register provides that history.
+
+## What does a renewal receipt establish?
+
+Another office pointed VSO to its public licence search. VSO thanked
+the adviser and explained how it would check the summary. Keep the
+receipt as evidence of payment. Match the licence to its holder and
+check the expiry date in the record. If the new date is missing, leave
+it unconfirmed. VSO did not look up an individual licence.
+
+By **22:02 JST on 28 December 2026**, staff at **4 of 76 offices** had
+sent **5 replies**, including requests for clarification. **23 offices**
+had sent automatic notices only. Delivery remained unconfirmed for **49**.
+VSO sent **82 emails** (77 initial and replacement messages plus 5 replies).
+Neither of the two new responses included an assessment of VAP.
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -222,6 +248,29 @@ VSOは例示した日付が架空のものであると補足し、照会を終�
 **12月28日11時07分（日本時間）時点**で、**76窓口のうち2窓口**の担当者から
 **計3通**の返信がありました。自動通知のみが**23窓口**、到達未確認が**51窓口**です。
 VSOの送信は再送を含む77通と返信3通の**計80通**です。VAPの評価は報告されていません。
+
+### 入札締切日にどの区分が適用されていたか
+
+ある窓口から、質問を具体化してほしいとの連絡がありました。
+架空の入札の締切は5月です。6月に登録簿を調べると、ある業者の工種別の区分が
+表示されています。AIは5月の締切時点でも同じ区分だったと要約しました。
+
+VSOは、同じ業者・同じ工種について締切日に適用された区分を確かめられる公開記録が
+あるかを尋ねました。有効期間が締切日を含む記録があれば根拠になります。
+現在の区分しか表示されなければ、過去の区分は未確認とします。
+登録簿で履歴を確認できるかどうかは回答を待っています。
+
+### 更新料の領収書から何が分かるか
+
+別の窓口からは免許の公開検索を案内されました。VSOはお礼を伝え、AIの要約を
+照合する方法を説明しました。領収書は支払いの証拠として残します。
+名義人と免許を照合し、免許の記録で有効期限を調べます。
+新たな期限が見当たらなければ未確認とします。VSOは実在する個人の免許を検索していません。
+
+**2026年12月28日22時02分（日本時間）時点**で、**76窓口のうち4窓口**の担当者から
+質問の趣旨の確認を含めて**計5通**の返信がありました。自動通知のみが**23窓口**、
+到達未確認が**49窓口**です。VSOの送信は再送を含む77通と返信5通の**計82通**です。
+今回の2通のいずれにもVAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md
