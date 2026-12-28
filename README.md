@@ -580,6 +580,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which document contains the passage?](./disclosures/2026-12-27-vap-ip-records.md#which-document-contains-the-passage)
   Compare the wording in the cited publication with the translation that the search returned.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#引用した一節はどの文献にあるか)).
+  [Follow-up on the translated passage](./disclosures/2026-12-27-vap-ip-records.md#follow-up-on-the-translated-passage)
+  VSO thanked the office for confirming receipt. The citation question remains open.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#翻訳文の引用に関する照会の続報)).
   [Did the correction add an application?](./disclosures/2026-12-27-vap-ip-records.md#did-the-correction-add-an-application)
   Check the application number and the field that changed across the two bulletin issues.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#訂正で出願がもう1件増えたか)).
