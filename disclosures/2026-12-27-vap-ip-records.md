@@ -304,6 +304,19 @@ An office can issue a reference and send a staff response. The **1**
 unresolved delivery failure is included in the 34. The new reply
 identified sources for the example and supplied no assessment of VAP.
 
+## One more notification on an existing enquiry
+
+At **20:21 JST on 28 December**, VSO matched an automated notice to its
+[earlier thank-you](#follow-up-on-the-translated-passage) using the
+reply header and the existing reference. The notice confirmed that the
+system had relayed the reply. Whether anyone had read it remained unknown.
+
+This adds one incoming message, bringing the total to **41 messages
+concerning 34 of 109 offices**, including delivery reports. The counts
+remain **8 offices** with staff responses and **8** issuing references.
+VSO sent no further reply, so its total remains **120 transmissions**.
+VSO still awaits guidance on how to cite the translated passage.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -549,6 +562,17 @@ VSOはお礼を伝え、料金の記録しかなければ登録日は未確認�
 
 同じ窓口が管理番号を発行し、担当者から回答する場合もあります。未解決の不達**1件**は
 34窓口に含まれます。今回の回答は事例の確認に使う資料の案内で、VAPの評価は含まれていません。
+
+### 同じ照会への追加通知
+
+**12月28日20時21分（日本時間）時点**で、返信ヘッダーと既存の管理番号から、
+[翻訳文の引用についてのお礼](#翻訳文の引用に関する照会の続報)に対する自動通知を1通確認しました。
+システムがお礼の返信を取り次いだことが分かりました。担当者が読んだかどうかは未確認です。
+
+配信通知を含む受信は1通増え、**109窓口のうち34窓口に関する41通**です。
+担当者から回答があった窓口と管理番号を発行した窓口は、それぞれ**8窓口**のままです。
+VSOはこの通知に返信しておらず、送信合計は**120回**です。
+翻訳文の引用方法については、引き続き回答を待っています。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

@@ -623,6 +623,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Follow-up on the registration date](./disclosures/2026-12-27-vap-ip-records.md#follow-up-on-the-registration-date)
   covers the response and updated totals for 109 offices.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#登録日の照会への返信と集計)).
+  [One more notification on an existing enquiry](./disclosures/2026-12-27-vap-ip-records.md#one-more-notification-on-an-existing-enquiry)
+  explains why the message count rose while the number of responding offices stayed the same.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#同じ照会への追加通知)).
   [Did the correction add an application?](./disclosures/2026-12-27-vap-ip-records.md#did-the-correction-add-an-application)
   Check the application number and the field that changed across the two bulletin issues.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#訂正で出願がもう1件増えたか)).
