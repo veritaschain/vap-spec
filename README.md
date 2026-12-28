@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Was all the refrigerant reclaimed?](./disclosures/2026-12-28-vap-product-recovery.md)
+  Follow 12 kg from a chiller to a processing facility. Check how much
+  was reclaimed, how much was destroyed and what remains unknown.
+  ([日本語](./disclosures/2026-12-28-vap-product-recovery.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-product-recovery.md#enquiry-results)
+  cover 36 emails to public offices in 17 countries and territories.
+
 - [Did the registered lender send this message?](./disclosures/2026-12-27-vap-lender-registers.md)
   Compare two registers with the same number, then check what a later
   contact update can tell you about the original sender.
