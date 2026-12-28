@@ -1,0 +1,109 @@
+# The register changed on 12 June. Did the licence renew that day?
+
+**29 December 2026** · [日本語](#日本語) · [Enquiry results](#enquiry-results) · [Earlier replies](#lessons-from-earlier-replies)
+
+An AI assistant writes **“The operator renewed its registration on 12 June.”**
+Its citation opens the right page and names the right operator. The date appears only in the page footer.
+What would justify keeping that sentence?
+
+## Try the review
+
+The following records are fictional. Read each row before revealing the next one.
+
+| Evidence available to the reviewer | What the reviewer can say |
+| --- | --- |
+| A register page marked “updated 12 June” links to a list dated 31 May. Row 17 identifies operator K and registration R7. | K appears in the 31 May list under R7. Record 12 June as the page update. The renewal date is unknown. |
+| A downloaded copy of the same list arrives on 14 June. | Record where and when the copy was obtained. It adds no independent evidence of renewal. |
+| A notice issued on 18 June identifies K, R7 and the issuing authority. It explicitly renews R7 with effect from 1 July. | The notice records renewal effective 1 July. Cite the effective-date field, keeping 18 June as the issue date. |
+| A later correction changes the effective date to 3 July for R7 alone. | Amend the affected statement, retain both versions and flag summaries that still cite 1 July. Leave unrelated registrations alone. |
+
+**Control.** Replace R7 in the notice with R8 and leave every other detail intact. The reviewer must return to “renewal date unknown” for R7. A system that still reports 1 July matched the operator but missed the registration.
+
+In the [decision and outcome worksheet][worksheet], record the exact sentence, issuing body, subject, identifier, dated source version and field used. Record the date the evidence became available separately. A reviewer working on 14 June could not have seen the notice issued on 18 June. The [publication review][review] asks a related question about who changed a page. Establishing that a page changed still leaves the underlying administrative event to verify.
+
+## Enquiry results
+
+At **01:51:05 JST on 29 December 2026**, VSO had confirmed 31 submissions through official enquiry forms across 15 Japanese prefectures and two US states. We asked for public examples that would let a reader check an AI summary. Several departments can belong to one government. Each row counts distinct contact offices.
+
+| Topic | Confirmed forms | Automated receipts | Staff replies |
+| --- | ---: | ---: | ---: |
+| Outdoor advertising business registers | 13 | 4 | 0 |
+| Pharmacy and medical device records | 4 | 3 | 0 |
+| Agricultural business notifications and ledgers | 7 | 2 | 0 |
+| US professional registers and ethics records | 7 | 1 | 1 |
+| **Total** | **31** | **10** | **1** |
+
+Nine receipts reproduced the enquiry. One generic receipt matched the sending time and domain only. The staff reply concerned an office already counted among the receipts. **30 offices had yet to send a substantive reply.** Two other forms had no completion message. One further form rejected the telephone format. All three are excluded.
+
+The responding office distinguished a current [public licence search][lookup] from a separately requested [good-standing document][letter]. A reviewer can cite an observed status and lookup date. A claim that someone obtained the document needs evidence of issuance. No document was ordered. None of these interactions establishes technical review, acceptance or endorsement of VAP.
+
+## Lessons from earlier replies
+
+Five earlier enquiries produced the following checks. These are VSO’s interpretations for testing AI summaries. The links lead to public sources. Private correspondence is omitted.
+
+| Claim to examine | Evidence to seek |
+| --- | --- |
+| “Every unit at the site may manage this waste.” | Match the site registration, unit sequence, activity and waste. Read the applicable permit alongside the [registration data][units]. [Form 00002, Part E][nor] addresses non-permitted units requiring registration. A registration entry alone cannot establish what the permit authorizes. |
+| “The licence started when the intern certificate was issued.” | Keep [intern certification][intern] and [professional licence verification][licence] separate. Use the original issue date for the credential actually named. |
+| “The teacher holds this endorsement.” | The [endorsement materials][endorsements] describe eligible licence areas. To establish an award to a particular teacher, find the individual’s record and applicable dates. |
+| “The teacher has no certificate.” | Another office reported that no public lookup was available at the time. Record that access limitation. Leave the person’s status undetermined. |
+| “The receiving date sets the reporting year.” | The reply tied the report to shipments in the selected year. The [portal guide][guide] does not resolve which field controls every year-end discrepancy. Retain shipment and receipt dates and flag any unresolved conflict. |
+
+These examples apply the [VAP draft][spec] for discussion. They introduce no new conformance requirement.
+
+## 日本語
+
+### 名簿の更新日から登録更新日を判断できるか
+
+AIが「事業者Kは6月12日に登録を更新した」と書きました。参照先の事業者名は合っています。ところが、6月12日と書かれているのはページの最下部だけです。次の架空の資料を順に加え、どの時点で何を確認できるか検証します。
+
+| 追加された資料 | 根拠を示して書けること |
+| --- | --- |
+| 6月12日更新のページに5月31日現在の名簿があり、17行目にKと登録番号R7が載っている | Kは5月31日現在の名簿にR7として掲載。6月12日はページ更新日。登録更新日は未確認。 |
+| 6月14日に同じ名簿をダウンロードした | 取得元と取得日を記録する。同じ名簿の写しからは新たな更新事実を確認できない。 |
+| 6月18日付の通知に発行元、K、R7、更新の効力発生日である7月1日が明記された | 「R7の更新は7月1日から有効」と記載できる。6月18日は通知の発行日として残す。 |
+| 後日、R7だけを対象に効力発生日が7月3日に訂正された | 旧版と訂正版を保存し、7月1日と書いた要約を洗い出して訂正する。他の登録は変更しない。 |
+
+**照合テスト**では、通知の登録番号だけをR8に変えてみます。R7については「更新日未確認」に戻るのが期待結果です。同じ事業者という理由だけで、別の登録の更新日を転記していないか確認できます。
+
+[検証用ワークシート][worksheet]には、要約の対象文、発行元、対象者、登録番号、資料の版、根拠の欄、資料を入手できた日を残します。6月14日時点での判断には、6月18日発行の通知は使えません。[公開ページの変更を検証する事例][review]と組み合わせると、ページを更新した操作と、登録の効力が変わった出来事を別々に検証できます。
+
+### 今回の照会結果
+
+2026年12月29日 **01:51:05（日本時間）** までに、日本の15道県と米国2州の計31窓口で公式フォームの送信完了を確認しました。AIの要約を検証するために参照できる公開資料について照会しました。同じ自治体でも所管が異なる課は個別に集計しています。
+
+| 分野 | 送信完了 | 自動通知 | 担当者回答 |
+| --- | ---: | ---: | ---: |
+| 屋外広告業の登録 | 13 | 4 | 0 |
+| 薬局・医療機器関連の許認可 | 4 | 3 | 0 |
+| 農業関連の届出・帳簿 | 7 | 2 | 0 |
+| 米国の専門資格・倫理審査 | 7 | 1 | 1 |
+| **合計** | **31** | **10** | **1** |
+
+自動通知のうち9通は照会本文が一致し、1通は送信時刻とドメインによる暫定照合です。担当者回答の1件は自動通知のあった窓口と重なり、30窓口が回答待ちです。完了表示を確認できなかった2件と電話番号の形式で送信できなかった1件は集計から除外しました。
+
+担当者からは、[公開検索][lookup]で確認できる現在の免許情報と、別途申請する[正式な証明書][letter]の違いについて案内がありました。検索で確認した状態には確認日を添えます。証明書が発行されたと書くには、発行を示す資料が必要です。今回は証明書の申請をしていません。VAPの技術審査、正式受理、推奨を示す回答はありません。
+
+### 以前の照会への回答から得た五つの確認点
+
+過去分の回答をもとに、VSOが検証の観点を整理しました。参照先は公開資料に限っています。
+
+- **設備ごとの取扱範囲**　施設の登録番号、設備番号、活動と廃棄物の対応を確認します。許可証と[登録情報][units]を照合します。[様式00002のパートE][nor]は許可対象外で登録が必要な設備を扱います。施設全体の情報から全設備の許可範囲を推定することはできません。
+- **資格ごとの交付日**　[技術者のインターン認証][intern]と[専門技術者免許][licence]を分け、要約で取り上げる資格の当初交付日を確認します。
+- **教員免許の追加資格**　[資格ごとの資料][endorsements]で対象の免許領域を確認できます。個人への付与を示すには、本人の記録と日付が必要です。
+- **検索手段の有無**　別の窓口からは、回答時点で一般向けの教員資格検索を提供していないとの案内がありました。確認手段の制約を記録し、資格の有無は未確認とします。
+- **年をまたぐ出荷**　対象年に行った出荷をその年の報告に含めるとの回答でした。[操作手引][guide]だけでは、年末の出荷日と年明けの受領日の食い違いをどの欄で解決するかまでは分かりません。両方の日付を残し、判断が必要な事例を明記します。
+
+以上は[VAP仕様案][spec]の検討例です。適合要件の追加はありません。
+
+[worksheet]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/experiments/decision-and-outcome-worksheet.md
+[review]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/disclosures/2026-12-29-vap-publication-review.md
+[spec]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/spec/v1.2/VAP_Framework_Specification.md
+[lookup]: https://www.wvbvm.gov/Home/Public/License-Verification/Licensee-Search
+[letter]: https://www.wvbvm.gov/Home/Practitioners/Veterinarian-Telehealth-Practitioner/WV-Verification-Request-Form
+[units]: https://www.tceq.texas.gov/permitting/registration/ihw/ihw-notice-of-registration-nor-data
+[nor]: https://www.tceq.texas.gov/downloads/permitting/waste-registration/forms/ihw/00002.pdf#page=6
+[intern]: https://fbpe.org/licensure/licensure-process/engineer-interns/
+[licence]: https://fbpe.org/legal/statutes-and-rules/
+[endorsements]: https://www.schools.utah.gov/licensing/endorsements
+[guide]: https://www.oregon.gov/deq/Permits/Documents/HWGeneratorReport-YDOUserGuide.pdf

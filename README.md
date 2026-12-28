@@ -378,6 +378,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [The register changed on 12 June. Did the licence renew that day?](./disclosures/2026-12-29-vap-registry-dates.md)
+  Follow one registration through a list, a renewal notice and a correction.
+  ([日本語](./disclosures/2026-12-29-vap-registry-dates.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-registry-dates.md#enquiry-results) cover 31 offices and one staff response.
+  [Five earlier replies](./disclosures/2026-12-29-vap-registry-dates.md#lessons-from-earlier-replies) show how to check scope and dates.
+
 - [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
   Two records name the same broker. Test what a later team roster can establish about an earlier date.
   ([日本語](./disclosures/2026-12-29-vap-register-relationships.md#日本語))
