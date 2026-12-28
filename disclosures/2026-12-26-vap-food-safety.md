@@ -97,6 +97,20 @@ remained unconfirmed for **58**. VSO sent **87 emails** (84 initial
 enquiries, 2 replacement messages and 1 reply). The referral added no new
 body and gave no technical assessment of VAP.
 
+## Which version did the translator use?
+
+In a fictional example, a translated warning carries the date of a
+correction but still uses the old product name. Compare the corrected
+notice, the copy used for translation and the published translation.
+Without the middle copy, a reviewer cannot tell whether the old name
+was already in the source or appeared during translation.
+
+A second body confirmed an internal referral. The technical question
+remains open. At **18:02 JST on 28 December**, **2 of 84 bodies** had
+confirmed referrals, **25** had sent automatic notices only and delivery
+remained unconfirmed for **57**. VSO had sent **87 emails** (84 initial
+enquiries, 2 replacements and 1 reply). Neither referral assessed VAP.
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -184,6 +198,17 @@ VSOはお礼を伝え、回答を待っています。論点は、要約にロ�
 自動通知のみが**25機関**、到達未確認が**58機関**です。VSOの送信は当初の照会84通、
 別窓口への再送2通、返信1通の**計87通**です。転送先は新たな照会先として数えていません。
 VAPの技術評価は報告されていません。
+
+### 翻訳の元になったのはどの版か
+
+架空の例では、翻訳版の注意喚起に訂正日が記載されていますが、商品名は旧表記のままです。
+訂正後の原文、実際に翻訳に使った原文、公開された翻訳版を突き合わせます。
+翻訳に使った原文がなければ、旧表記がその時点ですでにあったのか、翻訳の過程で生じたのかは判断できません。
+
+2機関目から担当部署への引き継ぎの連絡があり、技術的な回答を待っています。
+**12月28日18時02分（日本時間）時点**で、**84機関のうち2機関**が取次ぎを連絡し、**25機関**が自動通知のみ、
+**57機関**が到達未確認です。VSOは初回84通、代替窓口宛て2通、返信1通の**計87通**を送りました。
+いずれの取次ぎにもVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

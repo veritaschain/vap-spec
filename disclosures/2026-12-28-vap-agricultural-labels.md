@@ -1,0 +1,151 @@
+# Which apple lots does the certificate cover?
+
+**28 December 2026 · [日本語](#日本語) · [Enquiry results](#enquiry-results)**
+
+A distributor receives **320 cartons** of apples from one supplier.
+An AI summary says all 320 were packed under the supplier’s quality
+certificate. The latest directory entry lists both packing sites.
+How many cartons can the reviewer link to a certificate that covered the
+site on the day of packing?
+
+This fictional scheme covers specific products, activities and sites.
+For this exercise a lot must have a matching packing record, and the site
+must be in scope on the packing date. These are assumptions for the
+example. Local schemes may use different criteria.
+
+## Match the lot to the right version
+
+On 30 September the reviewer can see a certificate covering apple packing
+at **North** from 1 July through 31 December. A directory updated on
+30 September lists **North and South**, with no start date for South.
+
+| Lot | Cartons | Packing record | What the reviewer can establish on 30 September |
+| --- | ---: | --- | --- |
+| A | 120 | North, 10 September | The certificate covers North on that date. |
+| B | 80 | South, 12 September | The directory gives no evidence of when South entered the scheme. |
+| C | 90 | South, 20 September | The same date question remains open. |
+| D | 30 | 22 September, site missing | The supplier’s name alone cannot identify the packing site. |
+
+**First finding.** The available evidence supports **120 of 320 cartons**.
+The other 200 are unresolved. There is no basis for calling all 200 ineligible.
+
+On 3 October the reviewer obtains a signed amendment. It adds South
+effective **15 September** and explicitly excludes earlier packing dates.
+
+**Revised finding.** Lot C adds 90 cartons. The records now support
+**210 cartons**. Lot B’s **80 cartons** fall outside the dates covered by
+this certificate. Lot D’s **30 cartons** still lack a site. These three
+groups account for all 320 cartons.
+
+Keep both findings in the [review worksheet][worksheet]. Record the lot,
+packing site, product, activity, packing date, certificate version, effective
+date and the date the reviewer obtained the evidence. To resolve lot D,
+look for a packing record linking that lot to a site. The date of the
+amendment alone cannot fill this gap.
+
+This exercise illustrates the [VAP draft][spec]. It makes no determination
+about an actual product or its eligibility to carry a mark.
+
+## Enquiry results
+
+On 28 December 2026, the VeritasChain Standards Organization (VSO) sent
+**33 individual technical enquiries** to public offices in **17 countries**.
+We asked for existing public guidance, registers or examples of how to
+interpret agricultural certification, quality and origin records.
+
+| Main question | Emails |
+| --- | ---: |
+| Which products, activities, locations or dates does the entry cover? | 20 |
+| How does a record connect to an individual lot, shipment or change? | 7 |
+| What unit, period or population does a published figure describe? | 6 |
+| **Total** | **33** |
+
+| Destination | Emails per country |
+| --- | ---: |
+| Japan, United States | 8 each |
+| United Kingdom | 3 |
+| Argentina, Australia, Brazil, Canada, Finland, Germany, Ireland, Kenya, Malaysia, New Zealand, Peru, Spain, Sri Lanka, Switzerland | 1 each |
+
+We verified the recipient and body of each sent message. At **17:20:29 JST**
+on 28 December, four offices had sent automatic replies. A separate
+delivery notice for one enquiry quoted the original message identifier
+and reported a full mailbox at a different address. The notice failed
+sender authentication. We could not establish delivery to the original
+office and did not resend. For the other 28 enquiries we saw neither a
+reply nor a failure notice. No staff answer, technical assessment, formal
+acceptance or endorsement of VAP had been confirmed.
+
+The country count describes this round. It includes offices in countries we
+contacted earlier on other subjects. We recorded a separate staff reply in
+the [earlier water enquiries][water].
+
+## 日本語
+
+### どのりんごが認証の対象か
+
+同じ仕入先からりんごを**320箱**受け取りました。AIは「320箱すべてが品質認証の
+対象施設で箱詰めされた」と要約しました。最新版の事業者名簿には北と南の2施設が
+載っています。箱詰めした日に認証の対象だったと確認できるのは何箱でしょうか。
+
+これは架空の制度を使った検証例です。ここでは、品目・作業・施設ごとに対象が決まり、
+各ロットの箱詰め記録と、その日に有効な認証の範囲を照合できた場合にだけ数えます。
+実際の制度では確認条件が異なる場合があります。
+
+### ロットごとに、その日に有効な資料と照合する
+
+9月30日時点で確認できる認証書は、7月1日から12月31日まで、北施設でのりんごの
+箱詰めを対象としています。9月30日更新の名簿には南施設も載っていますが、
+南施設がいつから対象になったかは書かれていません。
+
+| ロット | 数量 | 箱詰め記録 | 9月30日時点の判断 |
+| --- | ---: | --- | --- |
+| A | 120箱 | 北、9月10日 | 箱詰め日に北施設が対象だったと確認できる |
+| B | 80箱 | 南、9月12日 | 南施設の対象期間が不明 |
+| C | 90箱 | 南、9月20日 | 南施設の対象期間が不明 |
+| D | 30箱 | 9月22日、施設の記載なし | 仕入先の名前だけでは施設を特定できない |
+
+**初回の判断**で確認できたのは**320箱中120箱**です。残る200箱は未確認で、
+すべて対象外とする根拠はありません。
+
+10月3日、署名のある変更書を入手しました。南施設は**9月15日**から対象に加わり、
+それ以前の箱詰めには適用されないと明記されています。
+
+**再確認**で、ロットCの90箱を加えた**210箱**が対象と確認できました。
+ロットBの**80箱**はこの認証の対象期間外です。ロットDの**30箱**は施設が
+特定できず、引き続き未確認です。合計は320箱になります。
+
+[検証用ワークシート][worksheet]には初回と再確認の判断を残します。ロット、
+施設、品目、作業、箱詰め日、認証書の版、適用開始日、資料を入手した日を
+それぞれ記録します。ロットDの確認に必要なのは、ロットと施設を結び付ける
+箱詰め記録です。変更書の日付だけでは補えません。
+
+この例は[VAP草案][spec]を使った検証の手順を示すものです。実在の商品や
+認証マークの使用可否について判断していません。
+
+### 照会の状況
+
+2026年12月28日、VSOは17か国の公的機関へ、農産物・食品の認証や品質・
+原産地表示に関する技術照会を**33通**送りました。既存の公開資料や名簿、
+記載例を参照する際の確認方法を尋ねました。
+
+- 品目・作業・場所・期間など、認証や表示の対象範囲について20通
+- 個別のロットや出荷、変更の記録を照合する方法について7通
+- 公表値の単位、期間、集計対象について6通
+
+日本と米国に各8通、英国に3通を送りました。アルゼンチン、オーストラリア、
+ブラジル、カナダ、フィンランド、ドイツ、アイルランド、ケニア、マレーシア、
+ニュージーランド、ペルー、スペイン、スリランカ、スイスには各1通です。
+
+33通すべてで送信済みの宛先と本文を照合しました。12月28日**17時20分29秒（日本時間）**時点で、
+4窓口から自動返信がありました。別の1通については、元のメールと識別情報が一致する
+通知があり、照会先とは異なるメールボックスの容量不足が報告されました。通知の
+送信元認証は通っておらず、元の窓口への到達は未確認です。再送はしていません。
+残る28通は返信も不達通知もありません。担当者の回答、技術評価、正式受理、
+VAPへの支持・承認は確認されていません。
+
+17か国には、以前から別分野で照会している国も含みます。
+[前回の水道分野への回答][water]は別に記録しました。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/spec/v1.2/VAP_Framework_Specification.md
+[worksheet]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/experiments/decision-and-outcome-worksheet.md
+[water]: ./2026-12-28-vap-water-records.md#which-date-does-the-register-show

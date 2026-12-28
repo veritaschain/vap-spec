@@ -135,6 +135,23 @@ timing notice of unclear origin. For **72**, VSO had seen neither a reply
 nor a failure notice. VSO sent **117 emails** (112 enquiries and 5 replies).
 The latest response identified sources and gave no assessment of VAP.
 
+## Did a change of name mean a new licence?
+
+A sixth office explained that its list of licensed properties reflects
+name changes. It keeps no register distinguishing those changes from new
+licences. VSO thanked the office and described the limit this places on
+the fictional example.
+
+Compare two dated lists. If the name changes at the same address, report
+the change in the listing. To say that a new licence was issued, look for
+an issuance record tied to that property. Without one, leave that claim
+open. The office gave no assessment of VAP.
+
+At **18:02 JST on 28 December**, **6 of 112 offices** had provided staff
+guidance, **34** had sent automatic notices only and **1** had sent a
+timing notice of unclear origin. For **71**, VSO had seen neither a reply
+nor a failure notice. VSO sent **118 emails** (112 enquiries and 6 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -255,6 +272,19 @@ VSOは個別の施設を調べていません。
 自動通知のみが**34窓口**、自動送信かどうか不明の回答時期の案内が**1窓口**、
 返信も不達通知もないのが**72窓口**です。VSOの送信は照会112通と返信5通の**計117通**です。
 今回の案内は参照先に関するもので、VAPの評価は含まれていません。
+
+### 名称の変更で新たな許可が出たといえるか
+
+6番目の窓口によると、許可施設の一覧には名称変更が反映されますが、名称変更と新規許可を
+区別できる台帳は作成していません。VSOはお礼を伝え、架空の例で一覧から読み取れる範囲を説明しました。
+
+異なる時点の一覧で同じ所在地の施設名が変わっていれば、掲載名の変更を記録します。
+新たに許可が出たと述べるには、その施設に対する許可の交付記録が必要です。
+その記録がなければ新規許可は未確認とします。窓口からVAPに関する評価はありませんでした。
+
+**12月28日18時02分（日本時間）時点**で、**112窓口のうち6窓口**から担当者による案内がありました。
+自動通知のみは**34窓口**、自動送信かどうか不明な回答時期の案内は**1窓口**です。
+**71窓口**からは返信も不達通知も確認していません。VSOは照会112通と返信6通の**計118通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

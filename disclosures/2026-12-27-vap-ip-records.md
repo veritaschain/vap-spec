@@ -153,6 +153,27 @@ or notice. **1** delivery failure remained unresolved. VSO had made
 **113 transmissions** (112 emails and 1 form). The **2** staff responses
 were a source referral and a request for details. Neither assessed VAP.
 
+## Which event does a renewal date describe?
+
+A trade mark office described how a renewal application, publication of
+the decision and an entry on the certificate follow one another. VSO
+thanked the office and explained how it would check the fictional summary.
+If the file contains only the application, record its date and leave the
+publication date unverified. To fill that gap, find the notice for the
+same registration and cite the issue in which it appeared.
+
+Another office forwarded a question about two designs in one application.
+VSO thanked the sender. Which record identifies the design covered by the
+renewal remains open. The automatic receipt for that reply and a reference
+assigned to an earlier web enquiry both concern offices already counted.
+
+At **18:02 JST on 28 December**, VSO had received **35 messages concerning
+29 of 109 offices**, including delivery reports. **4** offices had sent
+staff responses and **7** had issued references. VSO tracks the two counts separately.
+**80** offices had sent no reply or notice. **1** delivery failure remained
+unresolved. VSO made **115 transmissions** (114 emails and 1 form).
+Neither new staff response assessed VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -279,6 +300,22 @@ VSOは両方とも架空の例だと説明し、出願履歴の確認方法を�
 返信も通知もないのは**81窓口**で、未解決の不達は**1件**です。VSOの送信はメール112通と
 フォーム1件の**計113回**です。担当者からの**2件**は参照先の案内と詳細の確認依頼で、
 いずれもVAPの評価は含みません。
+
+### 更新のどの段階を示す日付か
+
+商標の更新申請、決定の公告、登録証への注記がどの順に進むかについて、担当者から説明がありました。
+VSOはお礼を伝え、架空のAI要約で申請日と公告日を分けて扱うと回答しました。
+申請の記録しかない場合、申請日を記載し、公告日は未確認とします。公告日を確かめるには、
+同じ登録に関する公告を探し、掲載号を記録します。
+
+別の窓口は、1件の出願に含まれる2つの意匠に関する照会を担当部署へ引き継ぎました。
+VSOはお礼を伝え、更新の対象となった意匠を特定できる記録について回答を待っています。
+この返信に対する自動受信確認と、先に送信したフォームへの管理番号の付与は、いずれも集計済みの窓口に関するものです。
+
+**12月28日18時02分（日本時間）時点**で、**109窓口のうち29窓口**について、配信通知を含めて**35通**を受信しました。
+担当者から連絡があったのは**4窓口**、管理番号を発行したのは**7窓口**です。この2つの件数は別々に集計します。
+返信も通知もないのは**80窓口**、未解決の配信失敗は**1件**です。VSOの送信は**115回**（メール114通、フォーム1件）です。
+今回の担当者からの連絡2件にVAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

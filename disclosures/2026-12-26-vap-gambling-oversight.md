@@ -74,6 +74,19 @@ details and individual correspondence remain private.
 
 The [environmental monitoring enquiries][environment] are counted separately.
 
+## Was the warning displayed?
+
+An event log shows when a system prepared a warning. To check an AI
+claim that a player saw it on screen, first look for a display event
+for the same message and session. Even that event would leave open
+whether the player read the warning.
+
+At **18:02 JST on 28 December**, one of the **67** bodies had directed
+VSO to its contact form. VSO sent **1** reply thanking the office for
+the instructions. VSO submitted no form. This update covers that exchange
+alone. The office explained how to submit a question and gave no technical
+answer or assessment of VAP.
+
 ## 日本語
 
 ### 変更を承認したのは本当に2人か
@@ -140,6 +153,17 @@ VeritasChain Standards Organization（VSO）は、**38の国・地域でカジ�
 担当者の回答、技術評価、VAPの正式受理や採択は確認していません。宛先と個別の通信内容は非公開です。
 
 [同日の環境監督・観測分][environment-ja]は別に集計しています。
+
+### 警告は画面に表示されたか
+
+警告を作成した時刻がログに残っていても、画面に表示されたかは分かりません。
+AIの要約に「利用者が警告を見た」とあれば、まず同じメッセージとセッションに対応する表示記録を探します。
+表示を確認できても、本人が読んだかどうかは未確認です。
+
+**12月28日18時02分（日本時間）時点**で、**67機関**のうち1機関から専用フォームの案内があり、
+VSOはお礼のメールを**1通**返信しました。フォームの送信は行っていません。
+この追記の集計対象は当該のやり取りに限ります。案内は受付方法に関するもので、
+技術的な回答やVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md

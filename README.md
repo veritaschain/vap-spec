@@ -367,12 +367,22 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which apple lots does the certificate cover?](./disclosures/2026-12-28-vap-agricultural-labels.md)
+  Match the product and packing site to the certificate in force on the
+  packing date. Check what a later amendment changes for each lot.
+  ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-agricultural-labels.md#enquiry-results)
+  cover 33 emails to public offices in 17 countries.
+
 - [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
   Check a contractor register and a set of completion reports. One report
   arrives in July for work done in June. What can the reviewer now confirm?
   ([日本語](./disclosures/2026-12-28-vap-water-records.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-water-records.md#enquiry-results)
   cover 37 emails to public offices in 12 countries.
+  [How can a reviewer check a new expiry date?](./disclosures/2026-12-28-vap-water-records.md#how-can-a-reviewer-check-a-new-expiry-date)
+  Use the designation number to find the expiry date in a dated copy of the list.
+  ([日本語](./disclosures/2026-12-28-vap-water-records.md#更新後の有効期限をどう確認するか)).
 
 - [Was all the refrigerant reclaimed?](./disclosures/2026-12-28-vap-product-recovery.md)
   Follow 12 kg from a chiller to a processing facility. Check how much
@@ -467,6 +477,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which list supports a licence claim?](./disclosures/2026-12-27-vap-travel-registers.md#which-list-supports-a-licence-claim)
   Match the property and date to the list that records the relevant procedure.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#届出と許可のどちらを確認したか)).
+  [Did a change of name mean a new licence?](./disclosures/2026-12-27-vap-travel-registers.md#did-a-change-of-name-mean-a-new-licence)
+  A list can show the new name while leaving the reason for the change open.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#名称の変更で新たな許可が出たといえるか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -545,6 +558,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does a similar image show an amendment?](./disclosures/2026-12-27-vap-ip-records.md#does-a-similar-image-show-an-amendment)
   A search can find a similar logo. The application history must supply the link.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#画像が似ていれば補正といえるか)).
+  [Which event does a renewal date describe?](./disclosures/2026-12-27-vap-ip-records.md#which-event-does-a-renewal-date-describe)
+  Trace the filing and the published notice separately. Check which design the renewal covers.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#更新のどの段階を示す日付か)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -554,6 +570,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   covers 74 offices in 45 countries and territories. One office explained
   [which record shows a vehicle passed](./disclosures/2026-12-27-vap-road-and-rail.md#did-this-vehicle-pass)
   ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#この車両は検査に合格したか)).
+  [Which vehicle did the examiner check?](./disclosures/2026-12-27-vap-road-and-rail.md#which-vehicle-did-the-examiner-check)
+  Match the test result to the individual vehicle before reporting that it passed.
+  ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#検査記録はどの車両のものか)).
 
 - [One load or two?](./disclosures/2026-12-26-vap-legal-metrology.md)
   A weighbridge prints two tickets for 8,000 kg. Which record would
@@ -579,12 +598,18 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the referral confirm?](./disclosures/2026-12-26-vap-food-safety.md#what-did-the-referral-confirm)
   The question about pack descriptions in two languages is still open.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#転送の連絡で確認できたこと)).
+  [Which version did the translator use?](./disclosures/2026-12-26-vap-food-safety.md#which-version-did-the-translator-use)
+  Check the corrected wording against the source that the translator actually used.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#翻訳の元になったのはどの版か)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#日本語)).
   [The 26 December gambling oversight report](./disclosures/2026-12-26-vap-gambling-oversight.md#enquiry-results)
   covers 67 regulatory bodies in 38 countries and territories, including four enquiries sent to alternate contacts.
+  [Was the warning displayed?](./disclosures/2026-12-26-vap-gambling-oversight.md#was-the-warning-displayed)
+  Look for a display record tied to the warning that the system prepared.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#警告は画面に表示されたか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
@@ -613,6 +638,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   counts 54 oversight and policy bodies in 53 countries and territories, including two contacted at a second address.
   [One of the 51 emails with unconfirmed delivery](./disclosures/2026-12-25-vap-public-procurement.md#delivery-update) drew a delay notice.
   The outcome remains open ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#配信状況の追記)).
+  [Why did the old deadline appear?](./disclosures/2026-12-25-vap-public-procurement.md#why-did-the-old-deadline-appear)
+  Compare the saved form the AI used with the official version in force when it answered.
+  ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#旧締切日が回答に残ったのはなぜか)).
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
