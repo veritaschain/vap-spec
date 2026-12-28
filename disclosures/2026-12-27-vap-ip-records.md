@@ -258,6 +258,29 @@ and 1 form). The incoming count remained **39 messages concerning
 33 of 109 offices**, including delivery reports. Staff responses still came
 from **7 offices**.
 
+## What proves the registration date?
+
+**28 December 2026, 20:05 JST** · In response to an earlier enquiry, the Finnish Patent
+and Registration Office (PRH) directed VSO to its [Patent Information Service][prh-search]
+for the registration date of a Finnish utility model and to the [Utility Model Gazette][prh-gazette]
+for the announcement of registration.
+
+Suppose an AI summary says “Registered on 4 June.” The extract it used shows a fee on
+4 June. How should a reviewer check the sentence?
+
+| Record | What to keep in the review |
+| --- | --- |
+| Fee entry | The exact fee description and date. Leave the registration date open. |
+| Utility model record | Match the application or registration number. Save the field labelled “Registration date”, its value and the time of the lookup. |
+| Gazette | Match the same record to a notice announcing registration. Keep the notice and its date separately. |
+
+If the register gives **9 June**, correct the sentence to “Registered on 9 June.”
+Retain the original extract to show why the AI selected 4 June. A match between the fee
+date and registration date would still require evidence for each event.
+
+The dates in this example are fictional. The review steps are VSO’s interpretation.
+The reply identified public sources and did not assess or endorse VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -464,6 +487,27 @@ VSOの送信はメール117通とフォーム1件の**計118回**です。先方
 配信通知を含む受信は**109窓口のうち33窓口に関する39通**で変わりません。
 担当者から連絡があった窓口も引き続き**7窓口**です。
 
+### 実用新案の登録日は何で確かめるか
+
+**2026年12月28日 20時05分（日本時間）**　先の照会に対し、フィンランド特許登録庁（PRH）から、
+実用新案の登録日は[特許情報サービス][prh-search]で確認でき、
+登録の公告は[実用新案公報][prh-gazette]に掲載されるとの案内を受けました。
+
+AIが「6月4日に登録」と要約し、参照した抜粋には6月4日付の料金の記載しかない場合を考えます。
+
+| 確認する資料 | 残す記録 |
+| --- | --- |
+| 料金の記録 | 項目名と日付をそのまま保存する。登録日は未確認とする。 |
+| 実用新案の個別記録 | 出願番号または登録番号を照合し、登録日欄（Registration date）の値と照会日時を残す。 |
+| 公報 | 同じ案件の登録を知らせる公告を探し、公告の内容と日付を別に残す。 |
+
+登録日欄が**6月9日**なら、要約を「6月9日に登録」と訂正します。AIが4日を選んだ理由を追えるよう、当初の抜粋も保存します。
+料金の記録と登録が同日だったとしても、それぞれの出来事に対応する根拠を残します。
+
+日付は架空です。確認手順はVSOが整理しました。今回の回答は公開資料の案内であり、VAPへの評価や推奨を示すものではありません。
+
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
 [kind]: https://www.wipo.int/documents/d/standards/docs-en-03-16-01.pdf
+[prh-search]: https://patenttitietopalvelu.prh.fi/en/
+[prh-gazette]: https://prh.fi/en/intellectualpropertyrights/hyodyllisyysmallit/theabcofutilitymodels/utilitymodelgazette.html

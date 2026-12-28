@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which brokerage did the agent represent on 7 May?](./disclosures/2026-12-28-vap-property-credentials.md)
+  A listing names one firm. A later register search names another.
+  Check what the register says about the listing date before changing the listing.
+  ([日本語](./disclosures/2026-12-28-vap-property-credentials.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-property-credentials.md#enquiry-results)
+  cover 12 real estate licensing offices in 12 US states.
+
 - [Whose number is on the plan?](./disclosures/2026-12-28-vap-project-credentials.md)
   A firm number appears beside a surveyor’s name. Trace the credential
   to its holder, then check who reviewed the drawing and when.
@@ -610,6 +617,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Follow-up on the translated passage](./disclosures/2026-12-27-vap-ip-records.md#follow-up-on-the-translated-passage)
   VSO thanked the office for confirming receipt. The citation question remains open.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#翻訳文の引用に関する照会の続報)).
+  [What proves the registration date?](./disclosures/2026-12-27-vap-ip-records.md#what-proves-the-registration-date)
+  Check a Finnish utility model’s registration date and the Gazette notice separately from the fee entry.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#実用新案の登録日は何で確かめるか)).
   [Did the correction add an application?](./disclosures/2026-12-27-vap-ip-records.md#did-the-correction-add-an-application)
   Check the application number and the field that changed across the two bulletin issues.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#訂正で出願がもう1件増えたか)).
