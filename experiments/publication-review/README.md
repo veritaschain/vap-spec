@@ -16,6 +16,10 @@ Can the same sentence be reused after a correction? Did a hold identify the chan
 Compare 12 destination and retry cases with the same visible text.
 [Review questions and results / 論点と検証結果](../../disclosures/2026-12-29-vap-publication-review.md)
 
+[Was approval withdrawn before the write? / 書き込みの前に承認が撤回されたか](for-review/withdrawals.md)
+Review the same retry at two cutoffs. Compare a refusal with the service history.
+[Results and offline replay / 結果と再現手順](../../disclosures/2026-12-29-vap-withdrawal-review.md)
+
 An editor changes a sample plan from **3 exports per week** to **5**. The approval covers 3.
 The gate says **hold**. The publisher says it held the edit. What did the observer see at hour 41?
 
