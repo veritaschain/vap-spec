@@ -97,6 +97,19 @@ report described above remains unverified. For the remaining **27**,
 VSO had seen neither a reply nor a failure notice. VSO sent **34 emails**
 (33 enquiries and 1 reply). The reference gave no assessment of VAP.
 
+### Check the certificate entry
+
+At **19:25 JST**, the same office sent two examples and pointed VSO to
+the [EASY-CERT directory][easy-cert]. This was a second staff message
+from the same office. The number of responding offices is unchanged.
+
+In the examples, *In Umstellung* (in conversion) appears against
+specified land or harvests. Read across the row and record the subject,
+standard, status and validity date together. Check any footnote attached
+to the status. A parcel entry alone leaves the label on a particular
+shipment unresolved. For that claim, look for a link from the lot to
+the covered harvest and check the wording applicable on the relevant date.
+
 ## 日本語
 
 ### どのりんごが認証の対象か
@@ -178,7 +191,18 @@ VSOはお礼を伝え、架空のAI要約をどう確認するか説明しまし
 残る**27窓口**については返信も不達通知も確認していません。
 VSOは照会33通と返信1通の**計34通**を送りました。資料の案内にVAPの評価は含まれていません。
 
+#### 証明書のどの欄を確認するか
+
+**日本時間19時25分**に、同じ窓口から証明書例2点と[公開検索先のEASY-CERT][easy-cert]の
+案内がありました。同じ窓口からの2通目で、担当者から回答のあった窓口は引き続き1件です。
+
+例にある「In Umstellung」（有機農業への転換中）という記載は、特定の土地や収穫物に
+対応しています。証明書を横に読み、対象、適用基準、状態、有効期限を一組で記録し、
+状態に付いた注記も確認します。区画の記載だけでは、特定の出荷品の表示は判断できません。
+出荷ロットが対象の収穫物に結び付くか、該当日にどの表示が適用されるかを確認します。
+
 [spec]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/experiments/decision-and-outcome-worksheet.md
 [water]: ./2026-12-28-vap-water-records.md#which-date-does-the-register-show
 [conversion]: https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/en#art_20
+[easy-cert]: https://www.easy-cert.com/en/finden.html

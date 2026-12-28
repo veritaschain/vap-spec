@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Was the therapist licensed on the visit date?](./disclosures/2026-12-28-vap-therapy-registers.md)
+  Compare the visit log with a later lookup and the license history.
+  What changes if the effective date turns out to be an upload date?
+  ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-therapy-registers.md#enquiry-results)
+  cover 55 regulatory offices in four jurisdictions.
+
 - [How many specialists does the directory show?](./disclosures/2026-12-28-vap-dental-optical-registers.md)
   Two locations share an identifier. Check whether it belongs to a person or a practice
   before counting practitioners or attributing a specialty.
