@@ -376,7 +376,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   up, but one record belongs to a different load.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-waste-tracking.md#enquiry-results)
-  cover 41 additional public offices in Japan.
+  list 41 offices in Japan contacted on 27 December and 50 more across
+  nine countries and territories on 28 December.
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the

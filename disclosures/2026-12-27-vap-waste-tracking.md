@@ -65,6 +65,39 @@ round. Delivery, formal acceptance and technical assessment remain unconfirmed.
 The count excludes unsent enquiries. The exercise is VSO's own example.
 No public office is represented as its author or endorser.
 
+### 28 December 2026 · 50 further enquiries
+
+VSO checked 50 additional messages in the sending account, one per office.
+These are separate from the 41 sent on 27 December. Some are to different
+offices within the same government.
+
+| Country or territory | Offices contacted on 28 December |
+| --- | ---: |
+| United States | 19 |
+| Japan | 14 |
+| Canada | 7 |
+| Australia | 4 |
+| Ireland | 2 |
+| Jersey | 1 |
+| Mauritius | 1 |
+| New Zealand | 1 |
+| United Kingdom (Northern Ireland) | 1 |
+| **Total** | **50** |
+
+The questions asked for public guidance on three checks.
+
+- **21** asked which activities, vehicles or sites a permit or registration covers.
+- **19** asked how to match a shipment to a receipt, correction or treatment record.
+- **10** asked which reporting period or processing stage a quantity represents.
+
+By **09:24:25 JST**, 11 offices had generated 12 automated messages. Two
+offices issued case numbers. One of those offices sent two notices about
+the same enquiry. One mailbox had moved and its automatic reply said the
+message would go unread. The count includes that send, with no resend.
+
+No staff assessment or formal acceptance of VAP was evident in this round.
+The sending records alone cannot establish delivery or endorsement.
+
 [Draft framework][spec] · [Decision and outcome worksheet][worksheet]
 
 ## 日本語
@@ -117,6 +150,38 @@ P2では、再生利用の時刻と記録が参照可能になった時刻の両
 不達通知はいずれも確認されていません。到達、正式受理、技術評価は未確認です。
 未送信分は件数に含めていません。この検証例はVSOが作成したもので、
 照会先の見解や推奨を示すものではありません。
+
+### 2026年12月28日の追加照会
+
+前日の41通とは別に、9か国・地域の50窓口へ1通ずつ送り、送信済みの
+宛先と本文を照合しました。以前に別部署へ照会した行政機関を含みます。
+
+| 国・地域 | 12月28日に送信した窓口数 |
+| --- | ---: |
+| 米国 | 19 |
+| 日本 | 14 |
+| カナダ | 7 |
+| オーストラリア | 4 |
+| アイルランド | 2 |
+| ジャージー | 1 |
+| モーリシャス | 1 |
+| ニュージーランド | 1 |
+| 英国（北アイルランド） | 1 |
+| **合計** | **50** |
+
+照会では、次の判断に使える公開資料や記載欄を尋ねました。
+
+- **21件**　許可・登録がどの業務、車両、施設を対象にしているか。
+- **19件**　搬出と受入れ、訂正、処理の各記録が同じ搬出分を指しているか。
+- **10件**　公表された数量がどの期間、どの処理段階の集計か。
+
+日本時間**09:24:25時点**で11窓口から自動通知12通を確認しました。
+受付番号を発行した2窓口のうち、1窓口からは同じ照会について2通届きました。
+別の1窓口からは移転により旧窓口ではメールを読まないとの案内が届きました。
+この1通も送信数に含み、再送はしていません。
+
+今回の分について、担当者によるVAPの技術評価や正式受理は確認されていません。
+送信記録だけでは到達や推奨の有無を判断できません。
 
 [送信時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
 
