@@ -463,6 +463,19 @@ Since 13:37 JST on 17 December, VSO has sent 12 follow-ups for the 14 December r
 The [06:37 update][morning] already counted a thank-you sent after the
 [06:36 count][previous-count] on 17 December.
 
+## Which enquiry does a receipt cover?
+
+At **13:00 JST on 28 December**, VSO had one automatic notice that could
+relate to either of two VAP enquiries. Both went to the same institution.
+The notice carried a new reference but no link to the original message
+and no description of the question. The date alone cannot tell a reviewer
+which enquiry the institution received.
+
+VSO left the notice unassigned and sent no reply. The count remains
+**152 enquiries** with administrative notices in this series. A later
+message that links the reference to a particular question would let VSO
+revisit the match. The notice provides no technical assessment.
+
 ## What did the editor request?
 
 On 22 December, VSO sent editors examples of how to check [whether a model started after a refusal](#does-the-approval-decision-control-which-model-starts)
@@ -1741,6 +1754,16 @@ VSOは表現について説明とお礼を1通ずつ送った。その後、別�
 [12月16日21時58分時点の記録][earlier]は、表の1行目に当たる117件のみを扱っている。
 17日13時37分以降の追加連絡は、14日分が12通、15日分が3通、16日分が21通、17日分が36通。
 17日の[6時36分の集計][previous-count]後に送ったお礼1通は[6時37分の集計][morning]で既に16日分に含めている。
+
+### 受信通知はどの照会に対応するか
+
+**12月28日13時00分（日本時間）時点**で、同一機関に送ったVAPの照会2件のどちらに
+対応するか分からない自動通知が1通あった。通知には新しい管理番号があったが、
+元のメールとの対応や質問の内容は示されていなかった。受信日時だけではどちらの照会が届いたかを特定できない。
+
+VSOはこの通知をどちらの照会にも計上せず、返信も送らなかった。この集計で事務連絡を受けた照会は
+**152件**のまま。後続の連絡で管理番号と質問の対応が分かれば再照合する。
+この通知に技術評価は含まれていない。
 
 ### 編集部からの依頼で何が分かったか
 

@@ -491,6 +491,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The [05:15 JST update](./disclosures/2026-12-27-vap-ip-records.md#delivery-update) lists 84 offices with no reply or notice
   and one unresolved delivery failure. The source of the failure report remains unverified
   ([受信確認](./disclosures/2026-12-27-vap-ip-records.md#受信確認の追記) · [配信状況](./disclosures/2026-12-27-vap-ip-records.md#配信状況の追記)).
+  [How many designs do the views represent?](./disclosures/2026-12-27-vap-ip-records.md#how-many-designs-do-the-views-represent)
+  A receipt confirms delivery. Counting designs requires a link from each view to its design.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#複数の図から意匠の数は分かるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -605,6 +608,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [Report on VAP enquiries opened on 14–17 December 2026](./disclosures/2026-12-16-vap-enquiries.md)
   records 1,153 emails sent and 114 staff replies from 99 of 1,026 institutions as of 18:04 JST on 24 December.
   VSO counts [administrative notices for 152 enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures) separately from staff replies.
+  [Which enquiry does a receipt cover?](./disclosures/2026-12-16-vap-enquiries.md#which-enquiry-does-a-receipt-cover)
+  One automatic notice could relate to two enquiries. VSO left it unassigned.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受信通知はどの照会に対応するか)).
   [Which build processed the next batch?](./disclosures/2026-12-16-vap-enquiries.md#which-build-processed-the-next-batch)
   Compare a model start, a queue assignment and the record of the build that produced a result
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次のバッチを処理したのはどの版か)).
