@@ -1,0 +1,181 @@
+# Whose number is on the plan?
+
+**28 December 2026** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+An AI summary of a site plan says **“The surveyor holds registration
+F12 and approved revision C on 12 May.”** The number and the surveyor’s
+name appear on the same sheet. Which parts of the sentence can a
+reviewer substantiate?
+
+## Read the title block first
+
+This example uses fictional people, identifiers and records. The project
+team has the following documents.
+
+| Record | Evidence |
+| --- | --- |
+| Plan P6, revision C, issued 12 May | The title block names firm F12 and lists surveyor S4 as the project contact. The approval box is blank. |
+| Firm register | F12 belongs to the surveying firm. |
+| Individual register, checked 2 June | S4 holds surveyor registration L9. The entry shows active status on 2 June and gives no history. |
+| Project review log | S4 approved revision B on 10 May. There is no entry for C in the supplied log. |
+
+**Correct the attribution.** F12 identifies the firm. The individual
+record links S4 to L9. The June lookup leaves the status of L9 on
+12 May open. The project log supports approval of B. It leaves the
+approval of C unverified.
+
+The project editor could publish the following correction.
+
+> Plan P6, revision C, lists S4 as the contact for firm F12. The log
+> records S4’s approval of revision B on 10 May. We could not verify
+> who approved revision C.
+
+## What would change the finding?
+
+Consider two new records independently.
+
+| Additional evidence | What it settles | What remains open |
+| --- | --- | --- |
+| The register’s history shows L9 was active throughout May. | S4’s recorded status on 12 May. | Who approved revision C. |
+| A review record identifies S4, plan P6, revision C, the action “approved” and the date 12 May. | Who approved that revision and when. | The status of L9 that day. |
+
+Keep the original wording, the source for each finding and the correction
+in the [review worksheet][worksheet]. The [earlier drawing case][previous]
+asks which revision reached the contractor. This exercise also checks who
+holds each credential. Both use [VAP v1.2.0 Draft 3][spec].
+
+## Enquiry results
+
+On 28 December, the VeritasChain Standards Organization (VSO) sent
+**75 individual emails to 75 regulatory offices in 11 jurisdictions**.
+Each message described a fictional project and requested a public source
+or guidance on the relevant register.
+
+| Main question | Engineering and surveying | Architecture and landscape architecture | Geoscience and forestry | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Is the holder a person or a firm? | 9 | 8 | 8 | 25 |
+| Which credential or discipline does the entry cover? | 10 | 7 | 9 | 26 |
+| Which dates does the evidence cover? | 9 | 6 | 9 | 24 |
+| **Offices** | **28** | **21** | **26** | **75** |
+
+The count includes 55 offices in the United States, seven in Canada,
+two each in Australia, Malaysia, Nigeria and South Africa, and one
+each in Bermuda, Ghana, Jamaica, Singapore and Sri Lanka. Each office
+is counted under the subject of its enquiry, including boards that
+regulate several professions. Some jurisdictions appeared in earlier rounds.
+
+### Delivery and replies
+
+VSO checked the recipient and body of every sent email. By **19:51:08 JST
+on 28 December**, automated messages matched enquiries to **12 offices**.
+
+| Outcome by office | Offices |
+| --- | ---: |
+| Acknowledgement, including one numbered ticket and one office reached by form | 4 |
+| Guidance on procedures or response times | 5 |
+| Holiday closure or limited availability | 3 |
+| Portal invitation only, receipt unverified | 1 |
+| No reply or failure notice observed | 62 |
+| **Total** | **75** |
+
+One mailbox directed enquiries to a contact form. Two confirmations in
+different categories arrived eight seconds apart for the same subject
+and question. VSO could trace one to this submission. The origin of the
+other submission was unclear. Both confirmations count as **one office**
+in the first row. The routing notice adds no further office.
+
+The separate portal invitation lacked the question or a reference to
+the outgoing message. It came from the same domain shortly after the
+enquiry. VSO excluded it from the 12 matched offices.
+
+No delivery failure, staff answer, technical assessment or formal acceptance
+was observed by the cutoff. An acknowledgement records receipt only.
+VSO has omitted correspondence, ticket numbers and contact details.
+
+## 日本語
+
+### 図面にある番号は誰のものか
+
+AIが配置図を「測量士は登録番号F12を持ち、5月12日に改訂Cを承認した」と要約しました。
+同じ図面に番号と測量士の名前が載っています。どこまで裏付けられるでしょうか。
+
+#### まず図面の表題欄を読む
+
+以下は架空の人物、番号、記録を使った例です。
+
+| 記録 | 記載内容 |
+| --- | --- |
+| 図面P6の改訂C、5月12日発行 | 表題欄に事業者F12と、連絡担当の測量士S4が記載されている。承認欄は空欄。 |
+| 事業者名簿 | F12は測量会社の登録番号。 |
+| 6月2日に検索した個人名簿 | 測量士S4の登録番号はL9。6月2日時点で有効。過去の履歴は表示されない。 |
+| プロジェクトの確認記録 | 5月10日にS4が改訂Bを承認した。手元の記録に改訂Cの承認は載っていない。 |
+
+**番号の帰属を訂正します。** F12は会社の番号で、S4個人の番号はL9です。
+6月の検索結果からは、5月12日にL9が有効だったかまでは分かりません。
+承認を確認できたのは改訂Bです。改訂Cについては未確認のまま残します。
+
+プロジェクトの記録には、例えば次のように書けます。
+
+> 図面P6の改訂Cには、事業者F12の連絡担当としてS4が記載されている。
+> 5月10日にS4が承認した記録があるのは改訂Bで、改訂Cの承認者は確認できなかった。
+
+#### 追加資料で何が分かるか
+
+次の2種類の記録がそれぞれ単独で見つかった場合を考えます。
+
+| 追加の記録 | 新たに確認できること | 引き続き未確認のこと |
+| --- | --- | --- |
+| 名簿の履歴で、L9は5月中ずっと有効だった。 | 5月12日時点のS4の登録状況。 | 改訂Cの承認者。 |
+| 承認記録にS4、図面P6、改訂C、操作「承認」、日付5月12日が明記されている。 | その版の承認者と承認日。 | 5月12日時点のL9の有効性。 |
+
+[検証用ワークシート][worksheet]にはAIの原文、判断ごとの根拠、訂正文を残します。
+[前回の図面の例][previous-ja]で取り上げたのは施工者に届いた版の確認でした。
+今回は資格が誰に属するかも調べます。どちらも[VAP v1.2.0 Draft 3][spec]を使った検証例です。
+
+### 照会結果
+
+12月28日、VeritasChain Standards Organization（VSO）は、**11の国・地域の75窓口**に
+個別にメールを送りました。架空のプロジェクトの例を挙げ、各名簿を読み取るための
+公開資料や手引きを尋ねました。
+
+| 主な照会内容 | 技術者・測量 | 建築・造園 | 地球科学・森林 | 計 |
+| --- | ---: | ---: | ---: | ---: |
+| 登録は個人のものか、事業者のものか | 9 | 8 | 8 | 25 |
+| どの資格・専門分野の登録か | 10 | 7 | 9 | 26 |
+| いつの時点・期間を確認できるか | 9 | 6 | 9 | 24 |
+| **窓口数** | **28** | **21** | **26** | **75** |
+
+米国55、カナダ7、オーストラリア、マレーシア、ナイジェリア、南アフリカが各2、
+バミューダ、ガーナ、ジャマイカ、シンガポール、スリランカが各1窓口です。
+複数の職種を所管する機関は、今回照会した分野で1回だけ集計しました。
+以前に別の窓口へ照会した国・地域も含みます。
+
+#### 受信と返信の状況
+
+送信済みメール75通の宛先と本文を照合しました。**12月28日19時51分08秒（日本時間）**時点で、
+**12窓口**からの自動通知を照会と照合できました。
+
+| 窓口ごとの状況 | 窓口数 |
+| --- | ---: |
+| 受信確認（受付番号の発行1件、フォームでの受付1件を含む） | 4 |
+| 手続や回答時間の案内 | 5 |
+| 休業や対応時間の制限に関する案内 | 3 |
+| ポータルへの招待のみ。照会の受信は未確認 | 1 |
+| 返信も不達通知も未確認 | 62 |
+| **計** | **75** |
+
+1窓口から、メールに代えて公式フォームを使うよう案内がありました。
+同じ件名と質問について、異なる区分の確認メールが8秒差で2通届きました。
+うち1通を今回のフォーム送信と照合しました。もう1通がどの操作で送信されたかは不明です。
+どちらも表の受信確認に含まれる**同じ1窓口**で、移行案内も別の窓口には数えていません。
+
+別の窓口では、照会直後に同じドメインからポータルへの招待が届きましたが、
+質問や元のメールへの参照がなく、照合済みの12窓口からは除外しました。
+
+この時点で不達通知、担当者からの回答、技術評価、正式受理は確認していません。
+受信確認は照会が届いたことだけを示します。通信の原文、受付番号、個別の連絡先は非公開です。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
+[worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md
+[previous]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/disclosures/2026-12-24-vap-professional-review.md
+[previous-ja]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/disclosures/2026-12-24-vap-professional-review.md#日本語

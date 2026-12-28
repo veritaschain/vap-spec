@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Whose number is on the plan?](./disclosures/2026-12-28-vap-project-credentials.md)
+  A firm number appears beside a surveyor’s name. Trace the credential
+  to its holder, then check who reviewed the drawing and when.
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-project-credentials.md#enquiry-results)
+  cover 75 regulatory offices in 11 jurisdictions.
+
 - [What does a search with no matches establish?](./disclosures/2026-12-28-vap-register-searches.md)
   Repeat a license search with one filter removed. Compare the result
   with a timed-out request and decide what the directory can publish.
