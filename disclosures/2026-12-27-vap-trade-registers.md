@@ -108,8 +108,8 @@ A second office asked how to use the worksheet. VSO explained that the
 office could answer without completing the sheet or carrying out a
 technical assessment. The question concerns a copy of a register. Which field, if
 any, gives the first registration date? The copy’s issue date
-alone cannot establish the first registration date. VSO is waiting for guidance
-on whether the record shows the earlier event.
+alone cannot establish the first registration date. VSO asked whether the record
+shows the earlier event.
 
 At **10:02 JST on 28 December**, **2 of 76 offices** had sent staff
 replies. One explained a numbering system and one requested clarification.
@@ -117,6 +117,20 @@ Another **23** had sent automatic notices only. Delivery remained
 unconfirmed for **51**. VSO had sent **79 emails** (77 initial and
 replacement messages plus 2 replies). Neither office reported a VAP
 assessment.
+
+## What if the issue date is unpublished?
+
+The same office explained that it does not publish the issue date of a
+register copy. VSO clarified that the date in the example was
+hypothetical and closed the enquiry. A reviewer would need a source that
+explicitly records the first registration. The example leaves that date
+unconfirmed.
+
+At **11:07 JST on 28 December**, staff at **2 of 76 offices** had sent
+**3 replies**. Another **23** offices had sent automatic notices only.
+Delivery remained unconfirmed for **51**. VSO sent **80 emails** (77
+initial and replacement messages plus 3 replies). Neither office reported
+an assessment of VAP.
 
 ## 日本語
 
@@ -192,12 +206,22 @@ VAPや個別の事業者についての評価は示されていません。
 
 2番目の窓口から、ワークシートの見方について説明を求められました。
 VSOは、記入や技術評価は不要と伝え、初回登録日が謄本のどの欄で分かるのかに質問を絞りました。
-謄本交付日から分かるのは、その写しを交付した日です。初回登録日を読み取れるかどうかは回答待ちです。
+謄本交付日から分かるのは、その写しを交付した日です。VSOは初回登録日を読み取れるかどうかを尋ねました。
 
 **12月28日10時02分（日本時間）時点**で、**76窓口のうち2窓口**から担当者の返信がありました。
 内訳は番号の仕組みの説明1件と、質問の趣旨の確認1件です。自動通知のみが**23窓口**、
 到達未確認が**51窓口**です。VSOの送信は再送を含む77通と返信2通の**計79通**です。
 どちらの窓口からもVAPの評価は報告されていません。
+
+### 交付日が公表されていない場合
+
+同じ窓口から、登録簿の謄本の交付日は公表していないとの説明がありました。
+VSOは例示した日付が架空のものであると補足し、照会を終えました。
+初回登録日を確かめるには、最初の登録を明記した資料が必要です。この例では未確認とします。
+
+**12月28日11時07分（日本時間）時点**で、**76窓口のうち2窓口**の担当者から
+**計3通**の返信がありました。自動通知のみが**23窓口**、到達未確認が**51窓口**です。
+VSOの送信は再送を含む77通と返信3通の**計80通**です。VAPの評価は報告されていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md

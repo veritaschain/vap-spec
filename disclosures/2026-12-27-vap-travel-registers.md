@@ -86,6 +86,21 @@ notice of unclear origin and **75** with no response or failure notice.
 VSO sent **114 emails** (112 enquiries and 2 replies). VSO did not
 check an individual property. Neither reply reports an assessment of VAP.
 
+## Which office covers the property?
+
+A third office pointed to guidance on where to file and which areas its
+list covers. In the example, VSO would first identify the office serving
+the property's location, then check that office's list for the relevant
+area and date. A missing entry in one regional list alone cannot show that
+the operator failed to file.
+
+At **11:07 JST on 28 December**, **3 of 112 offices** had provided staff
+guidance, **34** had sent automatic notices only and **1** had sent a
+timing notice of unclear origin. For **74**, VSO had received neither a
+reply nor a failure notice. VSO sent **115 emails** (112 enquiries and
+3 replies). VSO checked no individual property. No office reported an
+assessment of VAP.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -166,6 +181,17 @@ R3によって変わるのは1泊分の判断です。6月10日には何を見�
 **112窓口**の内訳は担当者による案内**2**、自動通知のみ**34**、送信方法が不明な回答時期の案内**1**、
 返信も不達通知も未確認**75**です。VSOの送信は初回照会112通と返信2通の**計114通**です。
 VSOは個別の施設を確認していません。いずれの回答にもVAPの評価はありません。
+
+### どの窓口の一覧を確認するか
+
+3番目の窓口から、届出先と一覧の収録地域を確認する方法について案内がありました。
+VSOの例では、まず住宅の所在地から届出先を特定し、その窓口の一覧が対象とする地域と基準日を照合します。
+一つの地域の一覧に載っていないだけでは、未届出とは判断できません。
+
+**12月28日11時07分（日本時間）時点**で、**112窓口のうち3窓口**から担当者の案内がありました。
+自動通知のみが**34窓口**、自動送信かどうか不明の回答時期の案内が**1窓口**、
+返信も不達通知もないのが**74窓口**です。VSOの送信は照会112通と返信3通の**計115通**です。
+個別の住宅は確認していません。VAPの評価は報告されていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

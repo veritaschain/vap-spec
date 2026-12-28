@@ -98,6 +98,23 @@ No staff answer, technical review, acceptance or endorsement of VAP had
 been confirmed. Feedback forms may receive no individual response.
 The totals exclude unsent enquiries and the [previous municipal submissions](./2026-12-27-vap-manifest-return.md#enquiry-results).
 
+## When did the last lookup succeed?
+
+One office pointed to a published register and a search service covering
+several types of provider. VSO would record when the last successful search
+found a match and whether the current search completed. If the new search
+fails, the earlier match alone leaves current registration unconfirmed.
+
+A second office expects to respond in January 2027 or later. VSO thanked
+the office and is waiting to hear how to distinguish a list of documents
+available for inspection from evidence of a lender's status on a given date.
+
+At **11:07 JST on 28 December**, the **21 forms** comprised **1** with
+source guidance, **1** with a staff update on timing, **3** with automated
+emails only and **16** with a completion screen only. The 4 automatic
+emails came from 3 offices. VSO sent **2 replies** by email. VSO checked
+no individual lender. Neither reply from staff reported a VAP assessment.
+
 ## 日本語
 
 ### 登録番号が一致したら、その業者から届いたといえるか
@@ -174,6 +191,20 @@ The totals exclude unsent enquiries and the [previous municipal submissions](./2
 担当者からの回答、技術評価、VAPの正式受理や推奨はいずれも未確認です。
 意見・要望の窓口では個別回答がない場合があります。
 未送信分と[前回の市への照会](./2026-12-27-vap-manifest-return.md#日本語)は集計から除きました。
+
+### 最後に検索できたのはいつか
+
+1窓口から登録一覧と、複数の業種を対象にした検索サービスの案内がありました。
+VSOの例では、最後に登録を確認できた日時と、今回の検索が完了したかを別々に記録します。
+今回の検索が失敗した場合、過去の一致だけでは現在の登録状況を確認できません。
+
+別の窓口から、回答は2027年1月以降になるとの連絡がありました。VSOはお礼を伝え、
+縦覧できる書類の一覧と、特定日時点での個別業者の登録を示す資料の区別について回答を待っています。
+
+**12月28日11時07分（日本時間）時点**で、フォーム**21件**のうち、担当者からの参照先案内が**1件**、
+回答時期の連絡が**1件**、自動メールのみが**3件**、送信完了画面のみが**16件**です。
+自動メール4通は3窓口から届きました。VSOはメールで**2通**返信しました。
+個別業者の登録は確認していません。VAPの評価は報告されていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/experiments/decision-and-outcome-worksheet.md

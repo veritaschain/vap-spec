@@ -69,6 +69,20 @@ staff guidance, **21** with automatic notices only and **70** with no
 response or failure notice. VSO sent **93 emails** (92 enquiries and 1
 reply). The office explained its data. It gave no assessment of VAP.
 
+## Which age group has places?
+
+The same office explained that staffing needs vary by age group. A
+facility with spare capacity overall may have no place in the requested
+class. VSO acknowledged that a reviewer needs evidence for both the month
+and the age group before giving a number. Without it, leave availability
+for that class unknown.
+
+At **11:07 JST on 28 December**, **1 of 92 offices** had sent **2 staff
+replies**. Another **21** had sent automatic notices only. For **70**,
+VSO had received neither a reply nor a failure notice. VSO sent **94
+emails** (92 enquiries and 2 replies). The office gave no assessment of
+VAP.
+
 ## 日本語
 
 ### 検査担当者が改善を確認したのはどちらか
@@ -129,6 +143,17 @@ reply). The office explained its data. It gave no assessment of VAP.
 **12月28日10時02分（日本時間）時点**で、**92窓口**の内訳は担当者の回答**1**、
 自動通知のみ**21**、返信も不達通知も未確認**70**です。
 VSOの送信は初回照会92通と返信1通の**計93通**です。回答は公表データの説明で、VAPの評価は示されていません。
+
+### どの年齢の子どもを受け入れられるか
+
+同じ窓口から、年齢によって必要な保育士の配置が異なるとの補足がありました。
+施設全体の定員に余裕があっても、希望する年齢のクラスで受け入れられるとは限りません。
+VSOは、人数を示す前に対象月と年齢区分の両方を確認する必要があると伝えました。
+裏付けがなければ、そのクラスの受入可能数は未確認とします。
+
+**12月28日11時07分（日本時間）時点**で、**92窓口のうち1窓口**の担当者から
+**計2通**の返信がありました。自動通知のみが**21窓口**、返信も不達通知もないのが**70窓口**です。
+VSOの送信は照会92通と返信2通の**計94通**です。VAPの評価は報告されていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/experiments/decision-and-outcome-worksheet.md

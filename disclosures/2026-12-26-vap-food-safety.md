@@ -83,6 +83,20 @@ formal acceptance had been confirmed.
 
 The [gambling oversight enquiries][prior] earlier that day are counted separately.
 
+## What did the referral confirm?
+
+A staff member confirmed receipt and forwarded the enquiry to the
+relevant team. VSO thanked the sender and is awaiting a response. The
+open question is how to preserve the pack description in each language
+and revision when a summary keeps the lot number but drops the pack
+configuration.
+
+At **11:07 JST on 28 December**, **1 of 84 bodies** had confirmed routing
+through a staff member, **25** had sent automatic notices only and delivery
+remained unconfirmed for **58**. VSO sent **87 emails** (84 initial
+enquiries, 2 replacement messages and 1 reply). The referral added no new
+body and gave no technical assessment of VAP.
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -159,6 +173,17 @@ AI要約と原記録を照合する方法を提案し、技術的な所見や公
 担当者からの回答や正式受理は引き続き確認していません。
 
 [同日の賭博・宝くじ等の監督機関への照会][prior-ja]は別に集計しています。
+
+### 転送の連絡で確認できたこと
+
+担当者から、照会を受け付けて担当部署へ転送したとの連絡がありました。
+VSOはお礼を伝え、回答を待っています。論点は、要約にロット番号だけが残り包装形態が抜けた場合に、
+各言語の各版で対象となる包装の記述をどう残すかです。
+
+**12月28日11時07分（日本時間）時点**で、**84機関のうち1機関**から担当者による転送の連絡があり、
+自動通知のみが**25機関**、到達未確認が**58機関**です。VSOの送信は当初の照会84通、
+別窓口への再送2通、返信1通の**計87通**です。転送先は新たな照会先として数えていません。
+VAPの技術評価は報告されていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

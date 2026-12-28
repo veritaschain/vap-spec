@@ -90,6 +90,24 @@ and an earlier automatic confirmation concern the same form. VSO sent
 to compare the three fields in a published example. VSO sent no new
 enquiry about this case. The office reported no technical assessment.
 
+## Which facility and which stage?
+
+Two more offices replied to the original forms. VSO thanked both and
+explained how it would use the guidance in the exercise.
+
+- One office pointed to a list of disposal operators. Check the treatment
+  methods and waste types for each facility. If the list gives only an
+  operator's details, leave each site's scope unconfirmed.
+- Another office said it publishes no worked example. Delivery to an
+  intermediate facility establishes where transport ended. Treatment and
+  final disposal of the residue each need their own record. The absence
+  of a published example says nothing about whether either event occurred.
+
+At **11:07 JST on 28 December**, **3 of 19 offices** had sent staff replies.
+For **16**, the only evidence was confirmation of submission. VSO submitted
+**19 forms** and sent **3 replies** by email. VSO checked no individual
+facility or shipment. No office reported an assessment of VAP.
+
 ## 日本語
 
 ### 管理票の返送を確認できなければ、未処理といえるか
@@ -153,6 +171,21 @@ VSOはお礼を伝え、登録日、処分終了日、最終処分終了日を�
 残る**18窓口**は送信完了の確認のみです。先の自動通知と今回の案内は同じフォームに対応します。
 VSOの返信はメール**1通**で、フォーム送信数は**19件**のままです。次の確認点は公表された
 記載例で3つの欄を照合することです。新たな照会はしておらず、技術評価も受けていません。
+
+### どの施設のどの工程を確認できるか
+
+フォームで照会した先のうち、さらに2窓口から回答がありました。
+VSOはそれぞれにお礼を伝え、架空の事例での確認方法を説明しました。
+
+- 一方の窓口から、処分業者一覧の案内がありました。処分方法と取扱品目は施設ごとに照合します。
+  事業者単位の情報しか分からなければ、施設ごとの取扱範囲は未確認とします。
+- もう一方の窓口では、管理票の記入例を公表していないとのことです。
+  中間処理施設までの運搬が完了しても、処理と残さの最終処分にはそれぞれの記録が必要です。
+  記入例の有無から実際に処理や処分が行われたかは判断できません。
+
+**12月28日11時07分（日本時間）時点**で、**19窓口のうち3窓口**から担当者の返信があり、
+**16窓口**では送信完了の確認にとどまっています。VSOはフォーム**19件**を送信し、
+メールで**3通**返信しました。個別の施設や運搬の実績は確認していません。VAPの評価は報告されていません。
 
 [照会時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
 
