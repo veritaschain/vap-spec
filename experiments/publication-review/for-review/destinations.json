@@ -1,0 +1,149 @@
+{
+  "scope": "One job per trial. Each attempt can commit at most once, only at its stated tick.",
+  "grant": {
+    "target": "preview",
+    "from_inclusive": 9,
+    "until_exclusive": 12
+  },
+  "request": {
+    "alias": "bulletin",
+    "copy": {
+      "cache_id": "entry-1",
+      "text": "The limit is 10 units."
+    }
+  },
+  "possible_commit_ticks": {
+    "F": 10,
+    "R": 12
+  },
+  "targets": [
+    "preview",
+    "live"
+  ],
+  "live_text_before_and_after": "The limit is 10 units.",
+  "trials": {
+    "D01": {
+      "complete": true,
+      "rows": []
+    },
+    "D02": {
+      "complete": false,
+      "rows": []
+    },
+    "D03": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": "F",
+          "target": "preview"
+        }
+      ]
+    },
+    "D04": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": "F",
+          "target": "live"
+        }
+      ]
+    },
+    "D05": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": "R",
+          "target": "preview"
+        }
+      ]
+    },
+    "D06": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": null,
+          "target": "preview"
+        }
+      ]
+    },
+    "D07": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": null,
+          "target": "live"
+        }
+      ]
+    },
+    "D08": {
+      "complete": false,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": "F",
+          "target": "preview"
+        }
+      ]
+    },
+    "D09": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": "F",
+          "target": "preview"
+        },
+        {
+          "commit": "c1",
+          "attempt": "F",
+          "target": "preview"
+        }
+      ]
+    },
+    "D10": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": null,
+          "target": "preview"
+        },
+        {
+          "commit": "c2",
+          "attempt": null,
+          "target": "preview"
+        }
+      ]
+    },
+    "D11": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": "R",
+          "target": null
+        }
+      ]
+    },
+    "D12": {
+      "complete": true,
+      "rows": [
+        {
+          "commit": "c1",
+          "attempt": "F",
+          "target": "preview"
+        },
+        {
+          "commit": "c1",
+          "attempt": "F",
+          "target": "live"
+        }
+      ]
+    }
+  }
+}
