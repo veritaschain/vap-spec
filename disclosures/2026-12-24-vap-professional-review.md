@@ -5,6 +5,7 @@
 > [Seven groups as of 25 December](./2026-12-24-vap-accountancy-charities.md#seven-groups-of-enquiries) · The later count includes
 > all six groups below. Three group 6 enquiries drew replies, including a request for a formal letter.
 > [25 December follow-up](./2026-12-24-vap-accountancy-charities.md#why-did-six-enquiries-draw-seven-email-replies) · One of those enquiries drew a second reply.
+> [28 December update](./2026-12-24-vap-accountancy-charities.md#what-did-the-signature-request-confirm) · Group 6 drew five staff emails.
 
 VeritasChain Standards Organization (VSO) sent [VAP][draft] technical enquiries to
 **50 professional regulators in 15 countries and territories**. They included
@@ -97,6 +98,7 @@ response adds no further reply to the count.
 > [12月25日時点の全7回の集計](./2026-12-24-vap-accountancy-charities.md#全7回の送信状況)　以下の6回分を含みます。
 > 第6回で担当者から返信があった照会は、正式書簡の依頼を含めて3件です。
 > [12月25日の追記](./2026-12-24-vap-accountancy-charities.md#照会6件に対して担当者の返信が7通あるのはなぜか)　うち1件に2通目の返信が届きました。
+> [12月28日の追記](./2026-12-24-vap-accountancy-charities.md#署名の依頼から何が確認できたか)　第6回の照会3件に担当者からメールが計5通届きました。
 
 VeritasChain Standards Organization（VSO）は、**15の国・地域の50機関**に
 [VAP草案][draft]について照会しました。内訳は建築士関係21機関、技術者や複数の専門職を

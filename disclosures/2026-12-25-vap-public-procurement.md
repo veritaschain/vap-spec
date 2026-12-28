@@ -84,6 +84,25 @@ Delivery remains unconfirmed for **51 emails**. The delayed message
 and the 50 without a reply or notice make up that total. The two resends
 relate to the earlier failures.
 
+## Why did the old deadline appear?
+
+One of the two alternative contacts provided guidance on checking a
+revised deadline. VSO thanked the sender and explained how it would use
+the guidance in the fictional example. The office gave no assessment of VAP.
+
+For the current deadline, check the latest official notice for the lot
+and the publication date of the amendment. To explain an earlier answer,
+compare the form the AI used with the version available at that time.
+If the amendment appeared later, the date in the old form may have been
+correct when the AI answered.
+
+At **18:02 JST on 28 December**, VSO had sent **57 emails to 54 bodies**
+(54 initial emails, 2 replacements and 1 reply). The 56 enquiry emails
+account for 1 staff answer, 2 automated receipts, 1 form referral,
+2 failures, 1 unresolved delay and 49 with no reply or notice. Delivery
+remains unconfirmed for **50** of those emails, including the delayed one.
+The alternative address reached the same body.
+
 ## 日本語
 
 ### 締切が一週間延びたのはどのロットか
@@ -155,6 +174,19 @@ VeritasChain Standards Organization（VSO）は、**53の国・地域の公共�
 
 **到達未確認の51通**の内訳は、遅延1通と通知も返信もない50通です。
 再送2通は先の不達2件に対応しています。
+
+### 旧締切日が回答に残ったのはなぜか
+
+代替窓口2件のうち1件から、変更後の締切日を確認する方法について案内がありました。
+VSOはお礼を伝え、架空の事例における照合方法を説明しました。先方の案内にVAPの評価は含まれていません。
+
+現在の締切日は、対象ロットの最新の公式公告と変更の公表日で確認します。
+一方、過去のAI回答の理由を調べる際は、AIが参照した様式と回答当時に公開されていた版を照合します。
+変更が後日公表されたなら、回答時点では旧様式の日付が正しかった可能性があります。
+
+**12月28日18時02分（日本時間）時点**で、VSOは**54機関に57通**（初回54通、代替窓口宛て2通、返信1通）を送りました。
+照会56通の内訳は担当者回答1通、自動受信確認2通、フォーム案内1通、不達2通、未解決の遅延1通、返信・通知なし49通です。
+遅延分を含めて**50通**の到達が未確認です。代替窓口への照会は同じ機関への連絡として数えています。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/spec/v1.2/VAP_Framework_Specification.md
 [revisions]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/experiments/publication-review/for-review/revisions.md

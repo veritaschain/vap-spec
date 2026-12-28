@@ -79,6 +79,17 @@ of authorities contacted previously. This round is separate from the
 A returning country counts once within this round. The figures do not
 measure an increase in geographic coverage.
 
+## How many offices acknowledged receipt?
+
+A fifth office sent an automatic acknowledgement. The original enquiry
+already used the address specified in the notice. VSO kept the enquiry
+open without sending a second copy.
+
+At **15:09 JST on 28 December**, **5 of 36 offices** had sent automatic
+notices only. For **31**, VSO had seen neither a reply nor a delivery
+failure. The number of emails sent remained **36**. No staff member had
+answered the questions or reported an assessment of VAP.
+
 ## 日本語
 
 ### 回収した冷媒はすべて再生されたか
@@ -145,6 +156,15 @@ AIが「6月に冷凍機1台から冷媒を24 kg回収し、全量を再生し�
 過去に照会した行政機関の別部署を含みます。[先行する廃棄物分野のメール121通][waste]、
 [フォーム照会19件][forms]とは分けて集計しました。17か国・地域は今回の送信先を
 国・地域ごとに数えた値です。以前から照会先に含まれていた国・地域もあります。
+
+### 受信を自動通知した窓口数
+
+新たに1窓口から自動受信通知が届きました。元の照会は通知に記載された宛先に
+送っていたため、VSOは再送せず、引き続き回答を待っています。
+
+**12月28日15時09分（日本時間）時点**で、**36窓口のうち5窓口**から自動通知のみが届き、
+**31窓口**からは返信も不達通知も届いていません。VSOの送信数は**36通**のままです。
+担当者からの回答やVAPに対する評価は確認していません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/0147f453629c92a3f1cc4196f15bc03d60d1e606/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/0147f453629c92a3f1cc4196f15bc03d60d1e606/experiments/decision-and-outcome-worksheet.md

@@ -90,6 +90,23 @@ The reply clarifies how to read inspection records. It provides no assessment,
 formal acceptance or endorsement of VAP. VSO prepared these examples with AI
 assistance to illustrate the [Verifiable AI Provenance Framework (VAP) v1.2.0 Draft 3][draft].
 
+## Which vehicle did the examiner check?
+
+A model approval identifies a type or variant. To establish that one
+vehicle passed a later examination, a reviewer would need the examination
+record for that vehicle, including its date and result.
+
+A second office confirmed that it had forwarded this question. VSO
+thanked the sender and awaits an answer. The referral provided no
+technical guidance or assessment of VAP.
+
+At **18:05 JST on 28 December**, the **74 offices** included **1** that
+answered the technical question, **1** that confirmed a referral, **20**
+that sent only automatic or closure notices, **51** with no confirmation
+of delivery and **1** with an unresolved failure. The 78 earlier actions
+and 1 reply from VSO bring the total to **79 transmissions** (76 emails
+and 3 forms).
+
 ## 日本語
 
 ### 新しい発車時刻を誰が確認できたか
@@ -169,6 +186,18 @@ AIが「このバンは検査に合格した」と要約したとします。手
 回答の対象は検査記録の読み方です。VAPに対する評価、正式受理、支持表明は確認していません。
 VSOがAIの補助を受けて、[Verifiable AI Provenance Framework（VAP）v1.2.0 草案第3版][draft]の
 検証方法を説明するために例を作成しました。
+
+### 検査記録はどの車両のものか
+
+型式認可で確認できるのは車両の型式や仕様です。個々の車両がその後の検査に合格したと述べるには、
+その車両と結び付いた検査日と結果を示す記録が必要です。
+
+2つ目の窓口から、この照会を担当部署に引き継いだとの連絡がありました。
+VSOはお礼を伝え、回答を待っています。取次ぎの連絡には技術的な案内やVAPの評価は含まれていません。
+
+**12月28日18時05分（日本時間）時点**の**74窓口**の内訳は、技術回答**1窓口**、
+取次ぎの連絡**1窓口**、自動通知または休業案内のみ**20窓口**、到達未確認**51窓口**、未解決の不達**1窓口**です。
+従来の78件とVSOの返信1通を合わせ、メール76通とフォーム3件の**計79件**を送信しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/spec/v1.2/VAP_Framework_Specification.md

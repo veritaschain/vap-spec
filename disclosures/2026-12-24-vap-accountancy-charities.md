@@ -1,6 +1,8 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 27 December 2026, 09:57 JST (00:57 UTC)** · [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies) · [27 December update](#one-enquiry-two-staff-replies)
+**Updated 28 December 2026, 18:35 JST (09:35 UTC)** · [28 December update](#what-did-the-signature-request-confirm)
+
+[日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies) · [27 December update](#one-enquiry-two-staff-replies)
 
 An AI assistant drafts a charity’s annual report. It says
 **“We delivered four kits to the school for $500.”** The treasurer checks the total
@@ -136,6 +138,42 @@ VSO’s clarification was the eighth follow-up. VSO sent **250 emails**
 in all, comprising 242 enquiry emails and eight follow-ups. The three
 web submissions are counted separately.
 
+## Did the hours change?
+
+An AI report flags fewer discrepancies after a change to a standby
+entry. The total hours stay the same. In this fictional example, a
+reviewer can compare the start and end times for the affected interval,
+the category assigned to it and the rule used in each report.
+
+An office in group 3 forwarded VSO's question to a specialist team.
+VSO sent thanks and awaits a reply about the example. The referral
+confirms routing only. It gives no technical assessment of VAP.
+
+At **16:08 JST on 28 December**, **2 of 30** enquiries in group 3 had
+drawn staff replies, **14** had automatic acknowledgements only and
+**14** had no notice or reply. VSO sent **32 emails** in this group.
+
+Across the **7 groups** opened on 24 December, **8 enquiries** had drawn
+**10 staff emails**. With **1** separate web reply, the total was **11**
+staff replies. VSO sent **251 emails** (242 enquiries and 9 follow-ups).
+The **3** web submissions remain separate.
+
+## What did the signature request confirm?
+
+The office that requested a written enquiry about revised site
+instructions asked VSO to provide a signed copy. This confirms that
+the earlier submission reached the office. VSO asked which signature
+format the office accepts. That question is open. VSO has sent no
+signed copy and has received no technical assessment of the exercise
+or VAP.
+
+At **18:35 JST on 28 December**, the same **3 enquiries** in group 6
+had drawn **5 staff emails**. Across all **7 groups** opened on
+24 December, **8 enquiries** had drawn **11 staff emails**. With **1**
+separate web reply, the total was **12 staff replies**. VSO sent
+**252 emails** (242 enquiry emails and 10 follow-ups). The **3** web
+submissions remain separate.
+
 ## Did the system check approval before posting?
 
 In VSO’s fictional example, a reviewer approves the invoice at 09:55.
@@ -167,7 +205,9 @@ No external test of the example was reported.
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月27日 9時57分（日本時間）更新**　[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)　[12月27日の追記](#一つの照会に担当者から返信が2通届いた場合)
+**2026年12月28日 18時35分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)
+
+[全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)　[12月27日の追記](#一つの照会に担当者から返信が2通届いた場合)
 
 公益団体の年次報告書に、AIが**「500ドルで教材4セットを学校に届けました」**と書きました。
 会計担当者が帳簿と突き合わせると、金額は一致しています。このまま公表できるでしょうか。
@@ -279,6 +319,33 @@ VSOは**照会メール242通**と**追加連絡6通**の**計248通**を送り�
 
 今回の説明はVSOからの8通目の追加連絡です。照会メール242通と追加連絡8通で
 送信は**計250通**となりました。公式フォームへの提出3件は別に数えています。
+
+### 勤務時間と区分のどちらが変わったか
+
+待機時間の記録を変更した後、勤務時間の合計は同じでも、AIが指摘した不一致が減りました。
+この架空の例では、変更した時間帯の開始・終了時刻、勤務区分、各報告で使った判定規則を
+変更前後で照合します。
+
+第3回の照会先から、担当部署に質問を転送したと連絡がありました。VSOはお礼を伝え、
+事例についての回答を待っています。確認できたのは転送までで、VAPの技術評価は含まれていません。
+
+**12月28日16時08分（日本時間）時点**で、第3回の**30件のうち2件**に担当者から返信があり、
+自動受付のみが**14件**、通知も返信もないものが**14件**です。VSOの送信は第3回で**計32通**です。
+
+12月24日に開始した**全7回**では、**8件**の照会に担当者から**10通**のメールが届きました。
+別にウェブ経由の回答が**1件**あり、担当者からの返信は**計11件**です。
+VSOの送信は照会242通とその後の連絡9通の**計251通**です。フォームでの提出**3件**は別に数えています。
+
+### 署名の依頼から何が確認できたか
+
+現場指示の改訂に関する照会で、先に書面を求めた窓口から、署名を入れて再提出するよう連絡がありました。
+この連絡で前回の書面の到着を確認できました。VSOは受け付け可能な署名形式を尋ね、回答を待っています。
+署名済みの書面は未送付で、演習やVAPに関する技術評価も受けていません。
+
+**12月28日18時35分（日本時間）時点**で、第6回の同じ**照会3件**に担当者から**5通**のメールが届きました。
+12月24日に開始した**全7回**では、**照会8件**に対して**担当者のメール11通**となり、
+ウェブ経由の回答**1件**を合わせて**計12件**です。
+VSOは照会242通とその後の連絡10通の**計252通**を送りました。フォームへの提出**3件**は別に数えています。
 
 ### 記帳の前に承認を確認したか
 
