@@ -189,6 +189,16 @@ not been independently reviewed.
 |----------|-------|
 | §11.1 (Non-Normative) | The passage lists SCRAPI (`draft-ietf-scitt-scrapi`) among the components that "remain Internet-Drafts and MUST NOT be cited as published standards". SCRAPI has since been published as [RFC 10103](https://www.rfc-editor.org/info/rfc10103), a Proposed Standard dated December 2026, from `draft-ietf-scitt-scrapi-11` ([RFC Editor announcement](https://mailarchive.ietf.org/arch/msg/scitt/fAOXGNrUgOvaA-V-LQO_Vy8Mo14/), 23 December 2026). For SCRAPI the statement is out of date, and RFC 10103 can be cited as a published RFC. The other two documents named there are still Internet-Drafts: the CCF receipt profile ([`draft-ietf-scitt-receipts-ccf-profile-08`](https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/), in IETF Last Call until 7 January 2027) and CoRIM ([`draft-ietf-rats-corim-12`](https://datatracker.ietf.org/doc/draft-ietf-rats-corim/)). The opt-in requirements in §11.3 refer to RFC 9943 and RFC 9942 only and are unaffected. |
 
+Recorded 28 December 2026 (JST) from the emails held by VSO (`main` at
+`c4b67d5a32715eb246c9e9692c8e0c517cc08c90`; first-party, AI-assisted).
+Informative; no requirement, field, conformance level, registry entry or
+mapping is changed, and the specification text is unchanged. The entry has
+not been independently reviewed.
+
+| Location | Issue |
+|----------|-------|
+| §11.4 (ITU-T SG17 row); Appendix D, F-1 | The text says that liaison statement VSO-LS-SG17-001 was "returned by the TSB" against three criteria, one of them "a demonstrated interoperability requirement". The emails of 17 August 2026 record something else: SG17 had reviewed the information and planned no follow-up, and the document was not registered in the ITU-T database. The reply says "interoperability requirement", without "demonstrated", and lists the three points as alternatives. The statement that none of them is met remains accurate. See the [correspondence record](../../disclosures/2026-12-28-itu-t-correspondence.md). |
+
 ---
 
 ## Legal scope (§1.6, normative)
