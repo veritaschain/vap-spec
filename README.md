@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
+  Check a contractor register and a set of completion reports. One report
+  arrives in July for work done in June. What can the reviewer now confirm?
+  ([日本語](./disclosures/2026-12-28-vap-water-records.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-water-records.md#enquiry-results)
+  cover 37 emails to public offices in 12 countries.
+
 - [Was all the refrigerant reclaimed?](./disclosures/2026-12-28-vap-product-recovery.md)
   Follow 12 kg from a chiller to a processing facility. Check how much
   was reclaimed, how much was destroyed and what remains unknown.
