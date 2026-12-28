@@ -132,6 +132,54 @@ The sending records alone cannot establish delivery or endorsement.
 
 [Draft framework][spec] · [Decision and outcome worksheet][worksheet]
 
+## Which records could the reviewer see?
+
+A member of staff at one of the 50 offices contacted on the morning of
+28 December explained that third parties cannot inspect the individual
+records in the tracking system in question. VSO acknowledged the access
+limit and confirmed that the example uses fictional data. The exchange
+concerned access to records. It did not assess VAP.
+
+**Try the 16:15 check again.** Suppose that R2 is available to both reviewers,
+but only one can inspect the recycling record for load A.
+
+| Evidence available at 16:15 | What the reviewer can report about load A |
+| --- | --- |
+| Corrected receipt and matching recycling record | The facility received 9.6 t. The record accounts for 7.2 t recycled. The outcome for 2.4 t remains unknown. |
+| Corrected receipt alone | The facility received 9.6 t. The reviewer cannot determine the recycled quantity or calculate the remainder. |
+
+Keep the access limit with the finding. An inaccessible record does not
+establish that recycling failed or that the operator omitted a report.
+The two views are VSO's exercise. No operator data was requested.
+
+## 30 afternoon enquiries on 28 December 2026
+
+VSO verified **30 more individual emails** in the sending account across
+**14 countries and territories**. The three email rounds total **121**
+(41 on 27 December, then 50 and 30 on 28 December). This count excludes
+follow-ups and [separate form enquiries](./2026-12-27-vap-manifest-return.md).
+It counts messages to offices, including departments of the same authority.
+It cannot establish the number of distinct regulators or new jurisdictions.
+
+| Destination | Emails |
+| --- | ---: |
+| Japan and the United States | 8 each |
+| Australia and Canada | 2 each |
+| Denmark, Finland, Hong Kong, Ireland, New Zealand, Poland, South Africa, Spain, Switzerland, and Trinidad and Tobago | 1 each |
+
+The questions asked how to match an event to the right shipment (**15**),
+how to check the activity and dates a permit covers (**10**) and what a
+reported quantity measures (**5**).
+
+By **14:07:47 JST**, five offices had sent one automated message each.
+Two acknowledged receipt, two reported an absence and one advised that
+mail would be forwarded to a new address. VSO did not resend that message.
+Arrival at the new mailbox is unconfirmed. No staff reply or delivery
+failure was observed for these 30 emails by that time. Sending and automatic
+notices do not establish formal acceptance, technical review or endorsement.
+
+[Draft at dispatch][round3spec] · [Review worksheet][round3sheet]
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -244,5 +292,49 @@ P2では、再生利用の時刻と記録が参照可能になった時刻の両
 
 [送信時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
 
+### 確認者が閲覧できた記録はどれか
+
+12月28日午前に照会した50窓口のうち、1窓口の担当者から、その追跡システムの
+個別記録は第三者に公開していないとの説明がありました。VSOは閲覧範囲を確認し、
+架空の例を使っていることを伝えました。回答は記録へのアクセスに関するもので、
+VAPの技術評価は含まれていません。
+
+**16時15分の記録をもう一度確認します。** どちらの確認者も訂正後の受入記録R2を読めますが、
+搬出分Aの再生利用記録を読めるのは一方だけとします。
+
+| 16時15分に閲覧できる資料 | 搬出分Aについて記載できること |
+| --- | --- |
+| 訂正後の受入記録と、同じ搬出分の再生利用記録 | 受入量は9.6トン。再生利用を記録で確認できるのは7.2トン。残る2.4トンの行方は不明。 |
+| 訂正後の受入記録のみ | 受入量は9.6トン。再生利用量は不明で、差し引いた残量も計算できない。 |
+
+判定には資料の閲覧範囲を記録します。閲覧できないという理由で、再生利用がなかった、
+あるいは報告が漏れたとは判断できません。これはVSOが作成した例で、実際の事業者の
+情報は求めていません。
+
+### 2026年12月28日午後の追加照会
+
+**14か国・地域の30窓口**に1通ずつ送り、送信済みの宛先と本文を照合しました。
+12月27日の41通、28日午前の50通、午後の30通を合わせ、初回の照会メールは**計121通**です。
+返信と[別途フォームから送った照会](./2026-12-27-vap-manifest-return.md#日本語)は除いています。
+同じ行政機関の別部署を含むため、機関の実数や新たに照会した国・地域の数とは集計単位が異なります。
+
+| 宛先の国・地域 | 送信数 |
+| --- | ---: |
+| 日本、米国 | 各8通 |
+| オーストラリア、カナダ | 各2通 |
+| デンマーク、フィンランド、香港、アイルランド、ニュージーランド、ポーランド、南アフリカ、スペイン、スイス、トリニダード・トバゴ | 各1通 |
+
+照会の内訳は、同じ搬出分の記録を照合する方法が**15通**、許可対象の業務や期間の確認が**10通**、
+公表値の集計範囲や測定方法の確認が**5通**です。
+
+**14時07分47秒（日本時間）時点**で、5窓口から自動通知が各1通届きました。
+受信通知2通、不在通知2通、新窓口への転送案内1通です。転送先への到達は未確認で、
+再送はしていません。午後の30通について、同時点で担当者からの回答や不達通知は
+確認していません。送信と自動通知だけでは正式受理、技術評価、推奨の有無は分かりません。
+
+[午後の送信時の仕様案][round3spec] · [検証用ワークシート][round3sheet]
+
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md
+[round3spec]: https://github.com/veritaschain/vap-spec/blob/61a661cd00e2b3629e38f8d09a5964cdbff829d7/spec/v1.2/VAP_Framework_Specification.md
+[round3sheet]: https://github.com/veritaschain/vap-spec/blob/61a661cd00e2b3629e38f8d09a5964cdbff829d7/experiments/decision-and-outcome-worksheet.md
