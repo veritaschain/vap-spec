@@ -388,7 +388,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Enquiry results](./disclosures/2026-12-27-vap-waste-tracking.md#enquiry-results)
   cover 41 additional public offices in Japan.
   [What does each waste record establish?](./disclosures/2026-12-27-vap-waste-tracking.md#what-does-each-waste-record-establish)
-  Three offices explained which records identify a facility, the scope of a permit and the status of disposal.
+  Four offices explained how to check permits, disposal records and figures for waste generation.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#廃棄物の記録からどこまで分かるか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
