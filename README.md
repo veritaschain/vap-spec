@@ -629,6 +629,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the word have its own registration?](./disclosures/2026-12-27-vap-ip-records.md#does-the-word-have-its-own-registration)
   shows how to check a word found in a combined mark and updates the totals for 109 offices.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#文字だけの商標も登録されているか)).
+  [Which class list did the model receive?](./disclosures/2026-12-27-vap-ip-records.md#which-class-list-did-the-model-receive)
+  explains how to compare the published classes with the input to a particular run.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#モデルに渡されたのはどの区分一覧か)).
   [Did the correction add an application?](./disclosures/2026-12-27-vap-ip-records.md#did-the-correction-add-an-application)
   Check the application number and the field that changed across the two bulletin issues.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#訂正で出願がもう1件増えたか)).

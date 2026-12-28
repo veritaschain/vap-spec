@@ -347,6 +347,32 @@ VSO sent one reply covering both messages, bringing its total to
 to consult public records. It provided no assessment of VAP. VSO did
 not check a specific registration.
 
+## Which class list did the model receive?
+
+A later bulletin lists fewer classes than the original trade mark
+application. An AI summary of the bulletin repeats the longer list.
+Does this tell us which document the model received?
+
+A staff member pointed to the bulletin, the register and successive
+editions of the Nice Classification. VSO thanked the adviser and proposed
+keeping the application number, bulletin issue and date with the exact
+list in each source. Record the edition of the classification separately.
+A revision to the classification alone cannot explain what changed in
+this particular application.
+
+In this fictional example, the longer list is a clue. To identify the
+input, look for a record linking the run to the exact source text
+supplied to the model. If that record is missing, a reviewer can still
+flag the difference from the bulletin and leave the input version open.
+
+At **21:17 JST on 28 December**, this office’s first reply brought the
+total to **44 messages concerning 36 of 109 offices**, including delivery
+reports. Staff replied from **10 offices**, **8** issued references and
+**73** sent no reply or notice. The **1** unresolved delivery failure
+is included in the 36. With this thank-you, VSO sent **122 transmissions**
+(121 emails and 1 form). The office gave guidance on sources. It did
+not evaluate VAP. VSO did not inspect an actual model run.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -628,6 +654,28 @@ VSOはお礼を伝え、この事例での確認方法を返信しました。�
 VSOは回答と補足に対してお礼を1通送り、送信はメール120通とフォーム1件の**計121回**になりました。
 先方の案内は公開記録の調べ方に関するもので、VAPの評価は含まれていません。
 VSOは実在する商標の登録状況までは確認していません。
+
+### モデルに渡されたのはどの区分一覧か
+
+商標の出願時よりも、後の公報に載った区分の数が少なくなっています。
+AIは公報の要約に、出願時の長い一覧を載せました。これだけでモデルに渡された資料が分かるでしょうか。
+
+担当者から、公報、登録簿、ニース分類の改訂について案内がありました。
+VSOはお礼を伝え、出願番号、公報の号数と発行日、各資料に記載された区分の一覧を
+照合できる形で残す方法を返信しました。分類の版も別に記録します。
+分類が改訂されたという事実だけでは、個別の出願で区分が変わった理由は分かりません。
+
+この架空の事例で、出願時の一覧との一致は手掛かりです。入力を特定するには、
+その実行とモデルに渡した原文を結び付ける記録を探します。記録がなければ、
+公報と要約の違いを指摘し、入力資料の版は未確認とします。
+
+**12月28日21時17分（日本時間）時点**で、この窓口から初めて回答があり、
+配信通知を含む受信は**109窓口のうち36窓口に関する44通**になりました。
+担当者から回答があったのは**10窓口**、管理番号を発行したのは**8窓口**、
+返信も通知もないのは**73窓口**です。未解決の不達**1件**は36窓口に含まれます。
+VSOの送信はお礼を含めてメール121通とフォーム1件の**計122回**です。
+先方の案内は資料に関するもので、VAPの評価は含まれていません。
+VSOは実際のモデルの実行記録までは確認していません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
