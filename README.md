@@ -570,6 +570,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What links two applications?](./disclosures/2026-12-27-vap-ip-records.md#what-links-two-applications)
   A parent entry can link the records even when an export omits the relationship.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#同じ名称の二つの出願を何で結び付けるか)).
+  [Which document contains the passage?](./disclosures/2026-12-27-vap-ip-records.md#which-document-contains-the-passage)
+  Compare the wording in the cited publication with the translation that the search returned.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#引用した一節はどの文献にあるか)).
+  [Did the correction add an application?](./disclosures/2026-12-27-vap-ip-records.md#did-the-correction-add-an-application)
+  Check the application number and the field that changed across the two bulletin issues.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#訂正で出願がもう1件増えたか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -613,6 +619,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which warehouse did the inspector visit?](./disclosures/2026-12-26-vap-food-safety.md#which-warehouse-did-the-inspector-visit)
   A shared trading name cannot extend a site inspection to a second warehouse.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#検査を受けたのはどの倉庫か)).
+  [How will the summary identify the site?](./disclosures/2026-12-26-vap-food-safety.md#how-will-the-summary-identify-the-site)
+  A warehouse code connects a claim about an inspection to the record for that site.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#要約で検査対象の事業所をどう示すか)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
