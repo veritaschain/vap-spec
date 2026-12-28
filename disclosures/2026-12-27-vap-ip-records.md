@@ -245,6 +245,19 @@ separately. **76** offices had sent no reply or notice. The **1** unresolved
 delivery failure remains among the 33. VSO made **118 transmissions**
 (117 emails and 1 form). The guidance gave no assessment of VAP.
 
+## Follow-up on the translated passage
+
+At **19:13 JST on 28 December**, VSO thanked the office for confirming
+receipt of the [enquiry about a translated passage](#which-document-contains-the-passage)
+and offered to clarify the example. VSO still awaits guidance on how to
+identify the source of the wording. The automatic receipt and VSO's reply
+provide no evidence of a technical review or endorsement of VAP.
+
+This reply brought VSO's total to **119 transmissions** (118 emails
+and 1 form). The incoming count remained **39 messages concerning
+33 of 109 offices**, including delivery reports. Staff responses still came
+from **7 offices**.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -439,6 +452,17 @@ VSOはお礼を伝え、架空の事例での確認方法を説明しました�
 管理番号を発行した**8窓口**と、担当者から連絡があった**7窓口**は別々に集計しています。
 返信も通知もないのは**76窓口**で、未解決の不達**1件**は33窓口に含まれます。
 VSOの送信はメール117通とフォーム1件の**計118回**です。先方の案内にVAPの評価は含まれていません。
+
+### 翻訳文の引用に関する照会の続報
+
+**12月28日19時13分（日本時間）**、VSOは[翻訳文の引用に関する照会](#引用した一節はどの文献にあるか)の
+受付に対してお礼を伝え、必要に応じて事例を補足できる旨を返信しました。
+引用箇所の出典を特定する方法については、引き続き回答を待っています。
+自動受付通知とVSOの返信からは、VAPの技術評価や支持は確認できません。
+
+この返信を含め、VSOの送信はメール118通とフォーム1件の**計119回**です。
+配信通知を含む受信は**109窓口のうち33窓口に関する39通**で変わりません。
+担当者から連絡があった窓口も引き続き**7窓口**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
