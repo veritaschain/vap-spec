@@ -66,11 +66,14 @@ interpret agricultural certification, quality and origin records.
 | United Kingdom | 3 |
 | Argentina, Australia, Brazil, Canada, Finland, Germany, Ireland, Kenya, Malaysia, New Zealand, Peru, Spain, Sri Lanka, Switzerland | 1 each |
 
-We verified the recipient and body of each sent message. At **17:19:09 JST**
-on 28 December, four offices had sent automatic replies. For the other
-29, we had no reply or delivery confirmation. We saw no delivery failure
-notice for any of the 33 emails. No staff answer, technical assessment,
-formal acceptance or endorsement of VAP had been confirmed.
+We verified the recipient and body of each sent message. At **17:20:29 JST**
+on 28 December, four offices had sent automatic replies. A separate
+delivery notice for one enquiry quoted the original message identifier
+and reported a full mailbox at a different address. The notice failed
+sender authentication. We could not establish delivery to the original
+office and did not resend. For the other 28 enquiries we saw neither a
+reply nor a failure notice. No staff answer, technical assessment, formal
+acceptance or endorsement of VAP had been confirmed.
 
 The country count describes this round. It includes offices in countries we
 contacted earlier on other subjects. We recorded a separate staff reply in
@@ -133,10 +136,12 @@ the [earlier water enquiries][water].
 ブラジル、カナダ、フィンランド、ドイツ、アイルランド、ケニア、マレーシア、
 ニュージーランド、ペルー、スペイン、スリランカ、スイスには各1通です。
 
-33通すべてで送信済みの宛先と本文を照合しました。12月28日**17時19分09秒（日本時間）**時点で、
-4窓口から自動返信があり、残る29通は返信も到達確認もありません。
-33通のいずれにも不達通知は届いていません。担当者の回答、VAPの技術評価、
-正式受理、支持・承認は確認されていません。
+33通すべてで送信済みの宛先と本文を照合しました。12月28日**17時20分29秒（日本時間）**時点で、
+4窓口から自動返信がありました。別の1通については、元のメールと識別情報が一致する
+通知があり、照会先とは異なるメールボックスの容量不足が報告されました。通知の
+送信元認証は通っておらず、元の窓口への到達は未確認です。再送はしていません。
+残る28通は返信も不達通知もありません。担当者の回答、技術評価、正式受理、
+VAPへの支持・承認は確認されていません。
 
 17か国には、以前から別分野で照会している国も含みます。
 [前回の水道分野への回答][water]は別に記録しました。
