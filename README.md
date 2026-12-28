@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which address belonged to the branch on 8 June?](./disclosures/2026-12-28-vap-branch-records.md)
+  An AI summary pairs the head office address with the date a branch filed a notice.
+  Hide the move date and check which claims the documents still support.
+  ([日本語](./disclosures/2026-12-28-vap-branch-records.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-branch-records.md#enquiry-results)
+  cover six Japanese prefectures and four US states.
+
 - [Which brokerage did the agent represent on 7 May?](./disclosures/2026-12-28-vap-property-credentials.md)
   A listing names one firm. A later register search names another.
   Check what the register says about the listing date before changing the listing.
