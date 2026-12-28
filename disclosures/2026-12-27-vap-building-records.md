@@ -98,6 +98,23 @@ staff reply, **20** had provided administrative notices only and **32**
 deliveries remained unconfirmed. VSO sent no reply to the notice.
 The totals remain **55 emails** and **2 forms**, or **57 transmissions**.
 
+## Do both records identify the same licence?
+
+A second office explained how to distinguish two contractor records.
+VSO thanked the office and described the check. Keep the classification
+and status with the full licence number, licence type and exact name
+on the licence. Similar trading names alone cannot establish that the
+classification applies to both records.
+
+Record the source and retrieval time. If a decision depends on current
+status, check the official register again. The office explained how to
+read the records and expressed no endorsement of VAP.
+
+At **01:14 JST on 29 December 2026**, **2 of 53 offices** had sent staff
+replies, **20** had sent administrative notices only and **31** deliveries
+were unconfirmed. VSO sent **56 emails** and submitted **2 forms**,
+for **58 transmissions**.
+
 ## 日本語
 
 ### 5月12日に両方の業種で許可が有効だったか
@@ -179,6 +196,20 @@ VSOの送信はお礼を含めて**メール55通、フォーム2件**の**計57
 **2026年12月29日0時11分**（日本時間）時点で、**53窓口**のうち担当者の返信が**1窓口**、
 事務連絡のみが**20窓口**、到達未確認が**32窓口**です。VSOは今回の通知には返信していません。
 メール**55通**とフォーム**2件**の**計57件**で、送信数は変わりません。
+
+### 似た商号の二つの記録は同じ免許を指すか
+
+別の窓口から施工業者の二つの記録を見分ける方法について回答がありました。
+VSOはお礼を伝え、免許番号の全桁、免許の種類、免許上の正確な名義と、
+業種区分や有効状況を一緒に残すと説明しました。商号が似ているだけでは、
+一方の業種区分をもう一方にも適用できるか分かりません。
+
+出典と取得日時を記録し、現在の状態が判断を左右する場合は公式の登録簿で再確認します。
+回答は記録の読み方に関するもので、VAPへの推奨は示されていません。
+
+**2026年12月29日1時14分**（日本時間）時点で、**53窓口中2窓口**から担当者の返信があり、
+事務連絡のみが**20窓口**、到達未確認が**31窓口**です。
+VSOはメール**56通**とフォーム**2件**の**計58件**を送信しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/spec/v1.2/VAP_Framework_Specification.md

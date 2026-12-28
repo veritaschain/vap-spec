@@ -270,6 +270,25 @@ With **1** separate web reply, the total was **16**. VSO sent **257 emails**
 (242 enquiry emails and 15 follow-ups) and submitted **3** forms.
 The earlier routing notice adds no staff reply.
 
+## Which revision did the approval cover?
+
+An office explained that the firm decides how to document its checks
+and declined to review the exercise. VSO thanked the office and kept
+the approval rule explicit as a training assumption.
+
+In the fictional example, the approval identifies revision 3 and the
+ledger identifies revision 4. The price is unchanged. Under the stated
+rule, a reviewer needs evidence covering revision 4 before reporting
+that the ledger version was approved. The office gave no opinion on
+that rule.
+
+At **01:14 JST on 29 December 2026**, **5** enquiries in group **7**
+had drawn **6** staff emails. Across the **7** groups opened on
+**24 December**, **12** enquiries had drawn **16** distinct staff
+replies by email. With **1** web reply, the total was **17**.
+VSO sent **258 emails** (242 enquiry emails and 16 follow-ups)
+and submitted **3** forms.
+
 ## 日本語
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
@@ -493,6 +512,21 @@ VSOが尋ねた二つの論点を一つの架空の例にまとめます。確�
 重複を除くメールでの返信が**15件**、ウェブ経由が**1件**で、担当者の返信は**計16件**です。
 VSOは照会242通と追加連絡15通の**計257通**を送り、別にフォームで**3件**提出しました。
 先の転送予定通知は担当者の返信に加えていません。
+
+### 承認は発注書のどの版に及ぶか
+
+窓口から、確認の範囲をどう記録するかは各事務所が判断するとの説明があり、
+演習の評価は見送られました。VSOはお礼を伝え、承認の対象を記載された版に限るという
+ルールを、演習上の仮定として扱うと説明しました。
+
+架空の例では、承認記録は発注書の第3版、台帳は第4版を指し、価格は同じです。
+この仮定の下で台帳の版を承認済みとするには、第4版に及ぶ証拠が必要です。
+窓口はこのルールについて見解を示していません。
+
+**2026年12月29日1時14分**（日本時間）時点で、**第7回**の照会**5件**に担当者から
+メール**6通**が届きました。**12月24日**に開始した**全7回**では、照会**12件**に対し
+重複を除くメールでの返信が**16件**、ウェブ経由が**1件**で、担当者の返信は**計17件**です。
+VSOは照会242通と追加連絡16通の**計258通**を送り、別にフォームで**3件**提出しました。
 
 [draft]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/experiments/invoice-review/worksheet.md

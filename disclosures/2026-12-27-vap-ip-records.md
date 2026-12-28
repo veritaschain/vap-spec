@@ -388,6 +388,23 @@ sent no reply or notice. The **1** unresolved failure is included in
 the 36. VSO sent **123 transmissions** (122 emails and 1 form).
 The reply gave no finding on a specific mark or on VAP.
 
+## When did the list of goods change?
+
+An office pointed VSO to the history of the mark for changes made
+after registration. VSO thanked the office and described the check.
+In the fictional example, an AI summary repeats the entire class
+heading. Find the restriction in the history and compare the goods
+listed at the relevant date with the wording in the summary.
+If the history does not establish the list for that date, leave
+the scope open. VSO did not check an individual mark.
+
+At **01:14 JST on 29 December 2026**, VSO had received **46 messages
+concerning 37 of 109 offices**, including delivery reports. Staff
+had replied from **12 offices**, **8** had issued references and
+**72** had sent no reply or notice. The **1** unresolved delivery
+failure is included in the 37. VSO sent **124 transmissions**
+(123 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -704,6 +721,19 @@ VSOは実際のモデルの実行記録までは確認していません。
 なかったのは**73窓口**です。未解消の配信失敗**1件**は36窓口に含めています。
 VSOはメール122通とフォーム1件の**計123件**を送信しました。
 回答に個別の商標の確認結果やVAPの評価は含まれていません。
+
+### 登録後に指定商品の範囲が変わったのはいつか
+
+窓口から、商標登録後の変更はその商標の履歴で確認できると案内がありました。
+VSOはお礼を伝え、架空の要約を確認する方法を説明しました。AIは区分の見出し全体を
+転記しています。指定商品の範囲を狭めた記録を履歴から探し、対象日時点の商品リストと
+要約の文言を照合します。その日のリストを特定できなければ、範囲は未確認とします。
+VSOは実在する個別の商標を調べていません。
+
+**2026年12月29日1時14分**（日本時間）時点で、配信報告を含む受信は**109窓口中37窓口に関する46通**です。
+担当者から返信があったのは**12窓口**、受付番号を発行したのは**8窓口**、返信も通知も
+なかったのは**72窓口**です。未解消の配信失敗**1件**は37窓口に含めています。
+VSOはメール123通とフォーム1件の**計124件**を送信しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

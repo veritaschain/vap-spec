@@ -158,6 +158,22 @@ had sent automatic notices only. Delivery remained unconfirmed for **49**.
 VSO sent **82 emails** (77 initial and replacement messages plus 5 replies).
 Neither of the two new responses included an assessment of VAP.
 
+## Which trade does the expiry date cover?
+
+A contractor advertises several services. An AI summary gives all
+of them the expiry date from one licence. An office pointed VSO to
+its public licence search. VSO thanked the office and explained how
+it would check the electrical work in the example.
+
+Find the entry for the contractor and check the trade attached to
+that licence. If the entry gives only another trade, the expiry date
+for electrical work remains unknown. VSO checked no individual licence.
+
+At **01:14 JST on 29 December 2026**, staff at **5 of 76 offices** had
+sent **6 replies**. **23 offices** had sent automatic notices only
+and **48** deliveries remained unconfirmed. VSO sent **83 emails**
+(77 initial and replacement messages plus 6 replies).
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -271,6 +287,19 @@ VSOは、同じ業者・同じ工種について締切日に適用された区�
 質問の趣旨の確認を含めて**計5通**の返信がありました。自動通知のみが**23窓口**、
 到達未確認が**49窓口**です。VSOの送信は再送を含む77通と返信5通の**計82通**です。
 今回の2通のいずれにもVAPの評価は含まれていません。
+
+### 有効期限はどの業種の免許に対応するか
+
+架空の施工業者が複数の業務を広告し、AIは一つの免許の有効期限を全業務に当てはめました。
+窓口から公開の免許検索を案内され、VSOはお礼を伝えて、電気工事についての確認方法を説明しました。
+
+施工業者の記録を探し、その免許に対応する業種を確認します。
+別の業種しか記載されていなければ、電気工事に対する有効期限は未確認です。
+VSOは個別の免許を検索していません。
+
+**2026年12月29日1時14分**（日本時間）時点で、**76窓口中5窓口**の担当者から
+**計6通**の返信がありました。自動通知のみが**23窓口**、到達未確認が**48窓口**です。
+VSOは再送を含む77通と返信6通の**計83通**を送りました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md

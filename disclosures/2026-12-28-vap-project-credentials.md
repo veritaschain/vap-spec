@@ -126,6 +126,21 @@ staff reply. **12** had sent matched automatic notices only,
 had sent no reply or failure notice. VSO sent **76 emails** (75 enquiries
 and 1 reply). The **2** form submissions still concern one office.
 
+## Which title belongs to each person on the plan?
+
+A site plan names a surveyor and an engineer. An AI summary calls both
+engineers. A staff member forwarded VSO’s question to a manager.
+VSO thanked the sender and is waiting to learn which public field
+distinguishes the two registrations. The referral confirms that the
+office passed on the question. It leaves both titles unchecked.
+
+At **01:14 JST on 29 December 2026**, staff at **2 of 75 offices** had
+replied. One provided guidance and one forwarded the question.
+**12** offices had sent matched automatic notices only, **1** had sent
+an invitation that left receipt unconfirmed and **60** had sent no
+reply or failure notice. VSO sent **77 emails** (75 enquiries and
+2 replies). The **2** form submissions concern one office.
+
 ## 日本語
 
 ### 図面にある番号は誰のものか
@@ -235,6 +250,18 @@ VSOの提案は、図面の改訂日、名簿の検索日、登録情報が対�
 照会と照合できた自動通知のみが**12窓口**、受信を裏付けられない招待が**1窓口**、
 返信も配信失敗通知もないのが**61窓口**です。VSOの送信は照会75通と返信1通の**計76通**で、
 別に提出したフォーム**2件**は引き続き同じ窓口への照会です。
+
+### 図面の二人の職種はどの欄で見分けるか
+
+架空の図面には測量士と技術者が一人ずつ載っています。AIは二人とも技術者と要約しました。
+窓口の担当者が照会を責任者に取り次ぎました。VSOはお礼を伝え、二つの登録資格を
+公開情報のどの欄で見分けられるか、回答を待っています。転送の連絡で確認できたのは
+照会の引き継ぎまでで、二人の資格は未確認です。
+
+**2026年12月29日1時14分**（日本時間）時点で、**75窓口中2窓口**から担当者の返信があり、
+一方は資料の案内、もう一方は転送の連絡でした。照会と照合できた自動通知のみが**12窓口**、
+受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**60窓口**です。
+VSOは照会75通と返信2通の**計77通**を送り、別に同じ窓口へフォームで**2件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md

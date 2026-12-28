@@ -145,6 +145,20 @@ sent **3** staff replies. **35** offices had sent automatic notices only,
 VSO sent **89 emails** (86 enquiry emails and 3 replies). No individual
 credential was checked.
 
+## Which dates cover the endorsement?
+
+The same adviser confirmed that the certificate lists the endorsements,
+effective date and expiry date. VSO thanked the adviser and separated
+two questions. Did the certificate cover the endorsement on the date
+in the summary? Was it notarised for submission to a district?
+The date of notarisation alone cannot answer the first question.
+
+At **01:14 JST on 29 December 2026**, **2 of 83 offices** had sent
+**4 staff replies**. The latest clarification adds a message from an
+office already counted. **35** offices had sent automatic notices only,
+**45** deliveries were unconfirmed and **1** failure remained open.
+VSO sent **90 emails** (86 enquiry emails and 4 replies).
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -257,6 +271,17 @@ VSOの送信は照会86通と返信2通の**計88通**です。回答は公開�
 担当者の返信が**計3通**届きました。自動通知のみが**35窓口**、到達未確認が**45窓口**、
 配信失敗の未解消が**1窓口**です。VSOの送信は照会86通と返信3通の**計89通**です。
 個人の資格は確認していません。
+
+### 認定の有効期間はどの日付で確かめるか
+
+同じ担当者から、証明書に認定内容と発効日、有効期限が載ると補足がありました。
+VSOはお礼を伝え、要約が指す日に認定が有効だったか、学区への提出に必要な公証を
+受けたかを分けて扱うと説明しました。公証日だけでは認定の有効期間は分かりません。
+
+**2026年12月29日1時14分**（日本時間）時点で、**83窓口中2窓口**から担当者の返信が
+**計4通**届きました。今回は既に数えた窓口からの追加回答です。自動通知のみが**35窓口**、
+到達未確認が**45窓口**、配信失敗の未解消が**1窓口**です。
+VSOは照会86通と返信4通の**計90通**を送りました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md

@@ -216,6 +216,24 @@ failure had appeared for this round.
 
 [Draft at dispatch][round3spec] · [Review worksheet][round3sheet]
 
+## When did the permit change take effect?
+
+In the example, an AI summary treats the publication date of a proposal
+as the date the permit changed. An office pointed VSO to facility
+records and explained how to request public records. VSO thanked
+the office. No records request followed.
+
+For this example, match the facility, permit and activity to the
+decision on the proposed change. If that record gives no effective
+date, leave the date unverified. The links alone establish no
+outcome for an individual permit.
+
+At **01:14 JST on 29 December 2026**, **1 of 30 offices** in the
+afternoon round had sent a staff reply. **6** had sent automatic
+notices only and **23** had sent no reply or notice. VSO sent
+**31 emails** in this round (30 enquiries and 1 reply).
+The three rounds still account for **121** initial enquiries.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -399,6 +417,21 @@ VSOが午前の照会について送ったメールは、この窓口への返�
 この時点でも確認していません。
 
 [午後の送信時の仕様案][round3spec] · [検証用ワークシート][round3sheet]
+
+### 許可の変更はいつ発効したか
+
+架空の要約では、変更案が公告に載った日を許可の変更が発効した日としています。
+窓口から施設情報の参照先と公文書の請求方法の案内がありました。
+VSOはお礼を伝え、公文書の請求は行っていません。
+
+変更案に対する決定が同じ施設、許可、活動を対象としているか照合します。
+その記録に発効日が示されていなければ、日付は未確認とします。
+参照先の案内だけでは個別の許可に関する結果は分かりません。
+
+**2026年12月29日1時14分**（日本時間）時点で、午後の回の**30窓口中1窓口**から
+担当者の返信があり、自動通知のみが**6窓口**、返信も通知もないのが**23窓口**です。
+VSOはこの回で照会30通と返信1通の**計31通**を送りました。
+3回の当初照会は引き続き**計121通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md
