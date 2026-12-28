@@ -703,8 +703,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   A second message about one submission changes the reply count while the enquiry count stays the same.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#署名の依頼から何が確認できたか)).
   [Signed copy sent](./disclosures/2026-12-24-vap-accountancy-charities.md#signed-copy-sent)
-  The office has yet to confirm whether the signature format is acceptable.
+  VSO resubmitted the same enquiry with a typed signature.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#署名を付けた書簡を再送)).
+  [Which signatures did the registrar specify?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-signatures-did-the-registrar-specify)
+  The registrar specified handwritten or electronic signatures. VSO asked whether a digital certificate is required.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#登録官が示した署名の選択肢)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·
