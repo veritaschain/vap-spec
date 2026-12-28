@@ -61,6 +61,18 @@ example needed no individual verification. The form copy, the staff reply and ou
 thank-you concern the same enquiry. The totals remain **31** confirmed
 forms, **10** automated receipts and **1** staff reply.
 
+## Did the commission find a violation?
+
+A second office replied at **02:12 JST on 29 December 2026**. The original 31 submissions
+now have **two staff responses** and ten automated receipts. The earlier figures above
+describe what we knew when we published them.
+
+Consider a fictional case with two allegations. The [commission’s procedure](https://ethics.wv.gov/complaints/complaint-information-and-frequently-asked-questions)
+distinguishes the charges from the final decision. VSO’s check is to match the case number
+and each allegation to the finding and disposition for that item. If only the first allegation
+was sustained, an AI summary saying “the commission found both violations” fails the check.
+If the file contains only the charges, record both outcomes as unknown.
+
 ## 日本語
 
 ### 名簿の更新日から登録更新日を判断できるか
@@ -114,6 +126,17 @@ AIが「事業者Kは6月12日に登録を更新した」と書きました。�
 [VSOから1通返信](2026-12-29-vap-us-state-replies.md#ウェストバージニア州)し、
 個人の証明書は不要と伝えました。フォームの控え、担当者回答、お礼は一つの照会に対応します。
 送信確認済みのフォーム**31件**、自動通知**10通**、担当者回答**1件**の集計は変わりません。
+
+### 委員会は違反を認定したか
+
+**2026年12月29日2時12分**（日本時間）に別の窓口から回答がありました。
+送信した31件のうち、担当者から回答のあった窓口は**2件**になりました。自動通知は10通です。
+上の集計は各時点の記録として残しています。
+
+[委員会の手続き](https://ethics.wv.gov/complaints/complaint-information-and-frequently-asked-questions)では、違反の申立てと最終判断を区別します。
+VSOの検証例では、同じ事件番号で二つの違反が申し立てられたとします。
+各項目を最終決定書の認定内容と処分に照らし、一つだけ認定された場合に
+「委員会が両方の違反を認定した」とする要約は修正します。手元に申立ての文書しかなければ、両方とも結果は未確認です。
 
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/experiments/decision-and-outcome-worksheet.md
 [review]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/disclosures/2026-12-29-vap-publication-review.md

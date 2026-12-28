@@ -181,6 +181,17 @@ sent a timing notice of unclear origin. **69** had sent no reply or
 failure notice. Including the latest thank-you, VSO sent **120 emails**
 (112 enquiries and 8 replies).
 
+## Will the host be there on the night booked?
+
+At **02:12 JST on 29 December 2026**, a licensing office directed VSO to two public sources.
+The [city guide](https://www.santamonica.gov/process-explainers/how-to-apply-for-a-home-share-business-license) describes the application and links to the rules.
+The [registry](https://data.santamonica.gov/dataset/home-sharing-registry) lists home-sharing businesses with active licences.
+
+Try changing just the date of a fictional booking. The same dated registry entry can still
+support the licence lookup. It cannot establish who will be present on either night.
+Keep the applicable hosting condition, the listing’s promise and any evidence of actual
+presence in separate fields. VSO proposed this check. The enquiry involved no real booking.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -338,6 +349,16 @@ VSOの送信は照会112通と返信7通の**計119通**です。
 自動通知のみが**34窓口**、自動送信か不明な回答時期の案内が**1窓口**でした。
 **69窓口**からは返信も配信失敗通知も届いていません。
 今回のお礼を含めたVSOの送信は照会112通と返信8通の**計120通**です。
+
+### 宿泊当日にホストは在宅するか
+
+**2026年12月29日2時12分**（日本時間）、営業許可担当から二つの公開資料の案内が届きました。
+[市の手引き](https://www.santamonica.gov/process-explainers/how-to-apply-for-a-home-share-business-license)で申請手続きと規則へのリンクを、
+[登録簿](https://data.santamonica.gov/dataset/home-sharing-registry)で有効な営業許可のある民泊事業者を確認できます。
+
+VSOの検証例では、架空の予約の宿泊日だけを変えます。同じ日に参照した登録簿から、
+どちらの宿泊日に誰が在宅するかは判定できません。ホストの在宅に関する規則、広告の記載、
+当日の在宅を示す資料を分けて記録します。実際の予約についての照会はしていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
