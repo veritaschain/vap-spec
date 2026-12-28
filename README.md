@@ -367,6 +367,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [How many specialists does the directory show?](./disclosures/2026-12-28-vap-dental-optical-registers.md)
+  Two locations share an identifier. Check whether it belongs to a person or a practice
+  before counting practitioners or attributing a specialty.
+  ([日本語](./disclosures/2026-12-28-vap-dental-optical-registers.md#日本語))
+  [Enquiry results](./disclosures/2026-12-28-vap-dental-optical-registers.md#enquiry-results)
+  cover 48 dental and optical regulatory offices in 10 jurisdictions.
+
 - [Which apple lots does the certificate cover?](./disclosures/2026-12-28-vap-agricultural-labels.md)
   Match the product and packing site to the certificate in force on the
   packing date. Check what a later amendment changes for each lot.
