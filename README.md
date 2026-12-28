@@ -262,6 +262,11 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[The retry returned the first receipt. Did the service write twice?](./experiments/publication-review/for-review/replies.md)
+Compare the reply with the service history and the grant version used by the writing statement.
+[Worked examples](./disclosures/2026-12-29-vap-retry-replies.md) ·
+[日本語](./disclosures/2026-12-29-vap-retry-replies.md#日本語)
+
 [Was approval still valid when the retry wrote?](./experiments/publication-review/for-review/withdrawals.md)
 Compare the moment approval ended with the moment the evidence reached the reviewer.
 [Worked examples](./disclosures/2026-12-29-vap-withdrawal-review.md) ·

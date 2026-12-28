@@ -17,6 +17,8 @@ Each case starts afresh, even when the same identifiers appear.
 [Effective destination / 実際の書き込み先](destinations.md) ·
 [Withdrawal and late evidence / 承認撤回と後着の証拠](withdrawals.md)
 
+[Retry replies and the check at write time / 再試行への応答と書き込み時の期限確認](replies.md)
+
 ## Publication
 
 [Original records / 元の記録](publication.json) · [PR #129](https://github.com/veritaschain/vap-spec/pull/129)
