@@ -79,6 +79,24 @@ The country count describes this round. It includes offices in countries we
 contacted earlier on other subjects. We recorded a separate staff reply in
 the [earlier water enquiries][water].
 
+## What does a conversion date establish?
+
+An office pointed VSO to public guidance on labelling during conversion
+to organic farming. VSO thanked the office and explained how it would
+check the fictional summary.
+
+A farm record gives the date conversion began. An AI summary uses that
+date to say that every product could carry the organic label. For each
+product, look for a record that identifies it and covers the date in
+question. If the only date available is the farm's start date, report
+that date and leave the product's labelling status unverified.
+
+At **18:35 JST on 28 December**, **1 of 33 offices** had provided a
+reference and **4** had sent automatic replies. The **1** delivery
+report described above remains unverified. For the remaining **27**,
+VSO had seen neither a reply nor a failure notice. VSO sent **34 emails**
+(33 enquiries and 1 reply). The reference gave no assessment of VAP.
+
 ## 日本語
 
 ### どのりんごが認証の対象か
@@ -145,6 +163,20 @@ VAPへの支持・承認は確認されていません。
 
 17か国には、以前から別分野で照会している国も含みます。
 [前回の水道分野への回答][water]は別に記録しました。
+
+### 転換開始日から何が分かるか
+
+有機農業への転換期間中の表示について、担当者から公開資料の案内がありました。
+VSOはお礼を伝え、架空のAI要約をどう確認するか説明しました。
+
+農場の記録にあるのは、転換を始めた日です。AIはその日から全商品に有機表示ができたと要約しました。
+各商品について、対象日に認められていた表示を確認できる記録を探します。
+農場の転換開始日しか分からない場合は、その日付を記録し、各商品の表示の可否は未確認とします。
+
+**12月28日18時35分（日本時間）時点**で、**33窓口のうち1窓口**から担当者による資料の案内があり、
+**4窓口**から自動返信がありました。前述の配信通知**1件**は引き続き真偽を確認できていません。
+残る**27窓口**については返信も不達通知も確認していません。
+VSOは照会33通と返信1通の**計34通**を送りました。資料の案内にVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/experiments/decision-and-outcome-worksheet.md

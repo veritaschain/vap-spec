@@ -373,6 +373,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-agricultural-labels.md#enquiry-results)
   cover 33 emails to public offices in 17 countries.
+  [What does a conversion date establish?](./disclosures/2026-12-28-vap-agricultural-labels.md#what-does-a-conversion-date-establish)
+  Check which product the record covers and when the stated labelling status applied.
+  ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#転換開始日から何が分かるか)).
 
 - [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
   Check a contractor register and a set of completion reports. One report
@@ -561,6 +564,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which event does a renewal date describe?](./disclosures/2026-12-27-vap-ip-records.md#which-event-does-a-renewal-date-describe)
   Trace the filing and the published notice separately. Check which design the renewal covers.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#更新のどの段階を示す日付か)).
+  [Which version of the figure did the AI cite?](./disclosures/2026-12-27-vap-ip-records.md#which-version-of-the-figure-did-the-ai-cite)
+  Keep the publication number and kind code with the page, figure and copy used.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#aiが引用した図はどの版のものか)).
+  [What links two applications?](./disclosures/2026-12-27-vap-ip-records.md#what-links-two-applications)
+  A parent entry can link the records even when an export omits the relationship.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#同じ名称の二つの出願を何で結び付けるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -662,6 +671,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which copy carried the correction?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-copy-carried-the-correction)
   Check the approved scope and the copy the recipient actually received
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#抜粋版にも訂正が反映されたか)).
+  [What did the signature request confirm?](./disclosures/2026-12-24-vap-accountancy-charities.md#what-did-the-signature-request-confirm)
+  A second message about one submission changes the reply count while the enquiry count stays the same.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#署名の依頼から何が確認できたか)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·

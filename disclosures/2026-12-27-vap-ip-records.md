@@ -174,6 +174,38 @@ staff responses and **7** had issued references. VSO tracks the two counts separ
 unresolved. VSO made **115 transmissions** (114 emails and 1 form).
 Neither new staff response assessed VAP.
 
+## Which version of the figure did the AI cite?
+
+Two publications both contain a Figure 4. A component label changes
+between them. In this fictional example, the AI cites the earlier
+publication but shows the later drawing.
+
+An office pointed VSO to WIPO Standard ST.16 for document kind codes.
+VSO thanked the office and described a way to reproduce the citation.
+Keep the publication number and kind code together with the page and
+figure number in the copy the AI used. Compare the label in that copy
+with the one the AI displayed. A figure number alone fits both drawings.
+
+## What links two applications?
+
+A second office supplied an example involving a patent application and
+a utility model application. VSO located the parent application number
+in the document family section of the register extract. The office
+reported that the corresponding XML export omitted that reference. VSO did
+not independently compare the XML.
+
+VSO thanked the office and explained that it would keep each application
+number separate from the published document identifier and cite the
+register entry for the relationship. A matching title can help find
+records. A reader with only the export cannot tell whether the
+applications are related.
+
+At **18:35 JST on 28 December**, VSO had received **37 messages concerning
+31 of 109 offices**, including delivery reports. **6** offices had sent
+staff responses. **78** had sent no reply or notice and **1** delivery
+failure remained unresolved. VSO made **117 transmissions** (116 emails
+and 1 form). Neither of the two new responses assessed VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -316,6 +348,29 @@ VSOはお礼を伝え、更新の対象となった意匠を特定できる記�
 担当者から連絡があったのは**4窓口**、管理番号を発行したのは**7窓口**です。この2つの件数は別々に集計します。
 返信も通知もないのは**80窓口**、未解決の配信失敗は**1件**です。VSOの送信は**115回**（メール114通、フォーム1件）です。
 今回の担当者からの連絡2件にVAPの評価は含まれていません。
+
+### AIが引用した図はどの版のものか
+
+架空の例では、2つの公報にどちらも図4があり、部品の表示が異なります。
+AIは先の公報を引用しながら、後の公報の図を表示しました。
+
+担当者から文献種別コードに関するWIPO標準ST.16の案内があり、VSOはお礼とともに引用の再現方法を伝えました。
+AIが参照した公報の写しに、公開番号、文献種別コード、ページ、図番号を対応付けて保存します。
+図番号だけではどちらの図か分からないため、その写しの部品の表示とAIが示した表示を比較します。
+
+### 同じ名称の二つの出願を何で結び付けるか
+
+別の窓口から、特許出願と実用新案登録出願の例が届きました。
+VSOは、登録情報の出力資料で文献の関連を示す欄に親出願の番号があることを確認しました。
+同じデータのXML出力には親出願の番号がないとの説明は先方によるもので、VSOはXMLを独自に照合していません。
+
+VSOはお礼を伝え、2件の出願番号と公開文献の識別子をそれぞれ記録し、両出願の関係については
+登録情報を引用すると回答しました。名称の一致は検索の手掛かりになります。
+親出願の番号を含まない出力だけを見た場合、両者の関係は未確認です。
+
+**12月28日18時35分（日本時間）時点**で、**109窓口のうち31窓口**について配信通知を含む**37通**を受信しました。
+担当者からの連絡は**6窓口**、返信も通知もないのは**78窓口**、未解決の不達は**1件**です。
+VSOの送信はメール116通とフォーム1件の**計117回**です。今回の2窓口からの回答にVAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
