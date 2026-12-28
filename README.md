@@ -278,6 +278,9 @@ a payment after a timeout and a corrected AI summary back to the records that su
 A meter agrees with the bill. Two AI drafts have identical text. Decide which charges you can
 verify and which draft can be sent, then compare eight more lessons from December's exchanges.
 [日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#日本語)
+[What if the gateway supplies every label?](./disclosures/2026-12-29-vap-discussion-lessons.md#what-if-the-gateway-supplies-every-label)
+Keep the amounts fixed and change the source of the request identifiers.
+([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#すべての識別子をゲートウェイが渡したら)).
 
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
@@ -393,8 +396,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [The register changed on 12 June. Did the licence renew that day?](./disclosures/2026-12-29-vap-registry-dates.md)
   Follow one registration through a list, a renewal notice and a correction.
   ([日本語](./disclosures/2026-12-29-vap-registry-dates.md#日本語))
-  [Enquiry results](./disclosures/2026-12-29-vap-registry-dates.md#enquiry-results) cover 31 offices and one staff response.
+  [Enquiry results](./disclosures/2026-12-29-vap-registry-dates.md#enquiry-results) cover 31 offices. Staff at two have replied.
   [Five earlier replies](./disclosures/2026-12-29-vap-registry-dates.md#lessons-from-earlier-replies) show how to check scope and dates.
+  [Did the commission find a violation?](./disclosures/2026-12-29-vap-registry-dates.md#did-the-commission-find-a-violation)
+  Match each allegation to its own finding and disposition.
+  ([日本語](./disclosures/2026-12-29-vap-registry-dates.md#委員会は違反を認定したか)).
 
 - [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
   Two records name the same broker. Test what a later team roster can establish about an earlier date.
@@ -461,6 +467,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When was the licence checked?](./disclosures/2026-12-28-vap-register-searches.md#when-was-the-licence-checked)
   A new page date can hide an old lookup. Keep the search date with the result.
   ([日本語](./disclosures/2026-12-28-vap-register-searches.md#免許を確認したのはいつか)).
+  [Was the licence active on the service date?](./disclosures/2026-12-28-vap-register-searches.md#was-the-licence-active-on-the-service-date)
+  Two different histories can produce the same current status.
+  ([日本語](./disclosures/2026-12-28-vap-register-searches.md#サービス提供日に免許は有効だったか)).
 
 - [Was the therapist licensed on the visit date?](./disclosures/2026-12-28-vap-therapy-registers.md)
   Compare the visit log with a later lookup and the license history.
@@ -585,6 +594,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What does the transporter registration cover?](./disclosures/2026-12-27-vap-waste-tracking.md#what-does-the-transporter-registration-cover)
   The registration gives dates for transport. A claim about treatment needs evidence for the site.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#運搬業の登録から処理施設の権限まで分かるか)).
+  [One shipment, three dates](./disclosures/2026-12-27-vap-waste-tracking.md#one-shipment-three-dates)
+  Match the shipment and receipt to one load, then check the quantity independently.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#一つの出荷に三つの日付)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -613,6 +625,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the registration cover the whole home?](./disclosures/2026-12-27-vap-travel-registers.md#does-the-registration-cover-the-whole-home)
   Check both the space covered by the entry and whether the host will be present.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#住宅全体での宿泊まで登録の対象か)).
+  [Will the host be there on the night booked?](./disclosures/2026-12-27-vap-travel-registers.md#will-the-host-be-there-on-the-night-booked)
+  Compare the listing with the hosting condition before drawing conclusions about the stay.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#宿泊当日にホストは在宅するか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.

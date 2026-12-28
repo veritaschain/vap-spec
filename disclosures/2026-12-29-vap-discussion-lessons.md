@@ -54,6 +54,20 @@ and the person responsible for investigating a discrepancy in separate fields.
 
 </details>
 
+#### What if the gateway supplies every label?
+
+In a follow-up, VSO asked how to score D when only the person running the test knows
+that the labels were swapped. The reviewer sees agreement but cannot verify the split.
+
+Now keep the numbers in A and B and let the meter copy the gateway’s labels without
+checking them. **Both allocations are now unverified.** In A the rows still agree.
+In B the rows still disagree, but the reviewer can no longer say which grant, if either,
+was overcharged. The total remains 11 in both cases.
+
+The proposed check records three facts for each reading. Who measured the quantity?
+Who supplied the request identifier? How did the meter check that identifier against
+the request it served? Record responsibility for investigating a discrepancy separately.
+
 ### 2. Which draft entered the queue?
 
 A reviewer asked how to establish which model ran. VSO proposed a second test where the reviewer
@@ -233,6 +247,18 @@ Dでゲートウェイが識別子を入れ替えて依頼を転送したとし�
 利用量を測った主体、識別子の出所、差額の調査担当者は別々の欄に記録します。
 
 </details>
+
+##### すべての識別子をゲートウェイが渡したら
+
+VSOは、Dで識別子の入れ替えを知っているのがテスト実施者だけなら、検証者はどう判定するかを尋ねました。
+検証者には明細が一致して見えますが、配賦の正しさは未確認です。
+
+AとBの数値を変えずに、計測側がゲートウェイの識別子を照合せずに転記したとします。
+**どちらも配賦は未確認**になります。Aでは明細が一致し、Bでは差が残ります。
+ただしBで、過大請求があったか、あったとすればどちらの利用枠かは判断できません。合計はどちらも11単位です。
+
+この検証案では、計測値ごとに、利用量を測った主体、依頼の識別子を渡した主体、
+計測側がその識別子を実際に処理した依頼と照合した方法を記録します。差額の調査担当者は別に記録します。
 
 #### 2. 送信キューに入った下書きはどちらか
 

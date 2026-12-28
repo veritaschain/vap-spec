@@ -115,6 +115,22 @@ had sent a notice whose origin VSO could not verify. **43** had sent no
 reply or failure notice. VSO sent **69 emails** (66 enquiries and 3 replies).
 The office identified a source. VSO did not check a person’s licence.
 
+## Was the licence active on the service date?
+
+A fourth office pointed VSO to the public search and asked what the enquiry meant.
+VSO gave a fictional service date and asked whether the search shows dates or a history
+that covers it. VSO is awaiting clarification about the fields available.
+The question requires no personal lookup.
+
+Try two histories. In one, the licence was active in March. In the other, it first
+took effect in April. Both can show an active licence today. A current status alone
+cannot decide between them. Look for a record covering the day of service.
+
+By **02:30 JST on 29 December 2026**, staff at **4 of 66 offices** had replied.
+**19** had sent authenticated automatic notices only, **1** had sent a notice of
+unverified origin and **42** had sent no reply or failure notice. VSO sent
+**70 emails** (66 enquiries and 4 replies), including the clarification.
+
 ## 日本語
 
 ### 名簿検索で該当なし。どこまで言えるか
@@ -209,6 +225,20 @@ AIの原文、名簿名と版、照会時刻、検索項目と絞り込み条件
 ありました。送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
 返信も配信失敗通知もないのが**43窓口**です。VSOの送信は照会66通と返信3通の**計69通**です。
 先方は参照先を案内しました。VSOは個人の免許を照会していません。
+
+### サービス提供日に免許は有効だったか
+
+4窓口目の担当者から公開検索の案内と、照会の意図を確認したいとの連絡がありました。
+VSOは架空のサービス提供日を示し、その日を含む期間や履歴が検索結果に表示されるかを尋ねました。
+検索でどこまで確認できるかは回答待ちです。個人の免許を調べる必要はありません。
+
+3月に免許が有効だった場合と、4月に初めて有効になった場合を比べます。
+今検索するとどちらも有効と表示され得ます。現在の状態だけでは区別できないため、
+サービス提供日を含む期間の記録を探します。
+
+**2026年12月29日2時30分**（日本時間）時点で、**66窓口中4窓口**から担当者の回答がありました。
+送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
+返信も配信失敗通知もないのが**42窓口**です。VSOの送信は今回の補足を含め、照会66通と返信4通の**計70通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md

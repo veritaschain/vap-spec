@@ -192,6 +192,18 @@ support the licence lookup. It cannot establish who will be present on either ni
 Keep the applicable hosting condition, the listing’s promise and any evidence of actual
 presence in separate fields. VSO proposed this check. The enquiry involved no real booking.
 
+Staff clarified that the host must live on site throughout the stay under the
+rules described in the guide. VSO thanked the office for both explanations.
+A listing that promises a stay without the host conflicts with that condition.
+The reviewer can flag the conflict before anyone books. Who was actually
+present during a particular stay remains unknown.
+
+By **02:30 JST on 29 December 2026**, staff at **9 of 112 offices** had replied.
+Both messages about host presence came from one office. **34** offices had sent
+automatic notices only, **1** had sent a timing notice that may have been automatic and
+**68** had sent no reply or failure notice. VSO sent **122 emails**
+(112 enquiries and 10 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -359,6 +371,15 @@ VSOの送信は照会112通と返信7通の**計119通**です。
 VSOの検証例では、架空の予約の宿泊日だけを変えます。同じ日に参照した登録簿から、
 どちらの宿泊日に誰が在宅するかは判定できません。ホストの在宅に関する規則、広告の記載、
 当日の在宅を示す資料を分けて記録します。実際の予約についての照会はしていません。
+
+担当者から、手引きが示す条件では宿泊期間を通じてホストがその住居に居住する必要があるとの補足がありました。
+VSOは資料の案内と補足の両方にお礼を伝えました。「ホスト不在で宿泊できる」とする広告はこの条件と矛盾します。
+予約前に指摘できるのはこの矛盾です。実際に誰が滞在したかは未確認です。
+
+**2026年12月29日2時30分**（日本時間）時点で、**112窓口中9窓口**から担当者の回答がありました。
+ホストの在宅に関する2通は同じ窓口からの回答です。自動通知のみが**34窓口**、
+自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**68窓口**です。
+VSOは照会112通と返信10通の**計122通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

@@ -73,6 +73,12 @@ and each allegation to the finding and disposition for that item. If only the fi
 was sustained, an AI summary saying “the commission found both violations” fails the check.
 If the file contains only the charges, record both outcomes as unknown.
 
+VSO thanked the office and explained how it would record the outcome for each
+allegation. If the final decision omits an item, the reviewer would look for
+another record and leave that outcome open in the meantime. By **02:30 JST on 29 December 2026**,
+VSO had sent **2 replies** to the **2 offices** that answered. The totals remain
+**31 form submissions** and **10 automated receipts**.
+
 ## 日本語
 
 ### 名簿の更新日から登録更新日を判断できるか
@@ -137,6 +143,11 @@ AIが「事業者Kは6月12日に登録を更新した」と書きました。�
 VSOの検証例では、同じ事件番号で二つの違反が申し立てられたとします。
 各項目を最終決定書の認定内容と処分に照らし、一つだけ認定された場合に
 「委員会が両方の違反を認定した」とする要約は修正します。手元に申立ての文書しかなければ、両方とも結果は未確認です。
+
+VSOはお礼を伝え、申立ての項目ごとに結果を記録する方法を説明しました。
+最終決定書に記載がない項目は、別の根拠が見つかるまで結果を未確認とします。
+**2026年12月29日2時30分**（日本時間）までに、担当者から回答のあった**2窓口**にVSOが**計2通**返信しました。
+フォームの送信は**31件**、自動通知は**10通**のままです。
 
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/experiments/decision-and-outcome-worksheet.md
 [review]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/disclosures/2026-12-29-vap-publication-review.md
