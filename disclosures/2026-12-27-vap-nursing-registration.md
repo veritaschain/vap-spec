@@ -113,6 +113,22 @@ The new delay notice brings the total from 27 to **28 notifications** across
 all routes. VSO sent **84 emails to 82 offices**. No staff reply has arrived.
 VSO is waiting for the result of the automatic retry.
 
+## Which licence carries the active status?
+
+A fictional search returns two types of nursing licence for one person.
+An AI summary takes the active status from one row and the licence
+type from the other. An office identified the fields to retain.
+VSO thanked the adviser and explained how to keep the licence number,
+type, expiry date and status together. If the status appears only
+on the first row, the second licence still needs its own evidence.
+
+At **01:14 JST on 29 December 2026**, **1 of 82 offices** had sent a
+staff reply, **22** had sent automatic messages only and **59**
+deliveries remained unconfirmed, including the delay reported earlier.
+The **28 notifications** across all routes remain separate from the
+staff reply. VSO sent **85 emails** (84 enquiry emails and 1 reply).
+The guidance concerned the fictional example. VSO checked no individual licence.
+
 ## 日本語
 
 ### 5月12日も登録は有効だったか
@@ -208,6 +224,20 @@ H1に代わる履歴H2を公表します。表の適用期間は両端の日を�
 全送信経路を合わせた通知は、今回の遅延通知で27通から**28通**になりました。
 VSOからの送信は**82窓口に計84通**で、担当者からの回答はまだありません。
 自動再試行の結果を待っています。
+
+### 有効と表示されたのはどの免許か
+
+架空の検索結果では、一人の看護職に異なる種類の免許が二つあります。
+AIの要約は一方の行から有効との表示を取り、もう一方の行の免許種別と結び付けました。
+窓口から残すべき項目の案内があり、VSOはお礼を伝え、免許番号、種別、有効期限、状態を
+同じ行の組として扱うと説明しました。有効とあるのが一行目だけなら、二行目の免許には
+別に裏付けが必要です。
+
+**2026年12月29日1時14分**（日本時間）時点で、**82窓口中1窓口**から担当者の返信があり、
+自動通知のみが**22窓口**、先に報告した配信遅延を含む到達未確認が**59窓口**です。
+全送信経路の通知**28通**と担当者の回答は分けて数えました。
+VSOの送信は照会84通と返信1通の**計85通**です。回答は架空の例についての案内で、
+VSOは個人の資格を確認していません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md

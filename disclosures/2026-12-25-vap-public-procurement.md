@@ -103,6 +103,20 @@ account for 1 staff answer, 2 automated receipts, 1 form referral,
 remains unconfirmed for **50** of those emails, including the delayed one.
 The alternative address reached the same body.
 
+## Did the office register the enquiry?
+
+A records office confirmed that it could not register the enquiry as
+submitted. VSO thanked the office for explaining the requirements.
+VSO has yet to submit a formal request. The office did not address
+the example. To check a change in delivery dates, identify the lot named
+in the amendment. Look for separate evidence before extending it to other lots.
+
+At **23:16 JST on 28 December 2026**, the **56** enquiry emails accounted for **1**
+answer on the example, **1** registration issue, **2** automated receipts,
+**1** form referral, **2** failures, **1** unresolved delay and **48**
+without a notice. Delivery remained unconfirmed for **49**, including
+the delay. VSO sent **58 emails** to **54 bodies**, including **2** replies.
+
 ## 日本語
 
 ### 締切が一週間延びたのはどのロットか
@@ -187,6 +201,17 @@ VSOはお礼を伝え、架空の事例における照合方法を説明しま�
 **12月28日18時02分（日本時間）時点**で、VSOは**54機関に57通**（初回54通、代替窓口宛て2通、返信1通）を送りました。
 照会56通の内訳は担当者回答1通、自動受信確認2通、フォーム案内1通、不達2通、未解決の遅延1通、返信・通知なし49通です。
 遅延分を含めて**50通**の到達が未確認です。代替窓口への照会は同じ機関への連絡として数えています。
+
+### 照会は正式に登録されたか
+
+文書受付の窓口から、届いた内容では照会を登録できないとの連絡がありました。
+VSOは手続きの説明にお礼を伝えました。正式な依頼は未提出で、事例への回答はありません。
+納期の変更を確認する際は、訂正文が指定するロットを確かめます。同じ入札のほかのロットに
+変更が及ぶかどうかは別に確認します。
+
+**2026年12月28日23時16分**（日本時間）時点で、照会**56通**の内訳は事例への回答**1通**、登録不可の案内**1通**、
+自動受付**2通**、フォーム案内**1通**、配信失敗**2通**、遅延未解消**1通**、通知なし**48通**です。
+遅延分を含めた**49通**が到達未確認です。VSOは**54機関**に返信**2通**を含む**計58通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/spec/v1.2/VAP_Framework_Specification.md
 [revisions]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/experiments/publication-review/for-review/revisions.md

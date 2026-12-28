@@ -131,6 +131,22 @@ VSO sent **35 emails** in this round (33 enquiries and 2 replies).
 Both staff messages came from **one office**. Its guidance concerned
 how to read a certificate. It gave no assessment of VAP.
 
+## Does membership establish certification?
+
+An office identified the field that distinguishes types of organisation
+in a public producer register. VSO thanked the adviser and explained
+how it would use the field in the fictional summary.
+
+Check whether the entry records membership in a group, participatory
+certification or certification by a third party. If the entry shows
+only membership, report the affiliation and leave third-party
+certification unverified. VSO checked no individual producer.
+
+At **01:14 JST on 29 December 2026**, **2 of 33 offices** had sent
+**3 staff replies**. **4** had sent automatic notices only, **1**
+delivery report remained unverified and **26** offices had sent no
+reply or notice. VSO sent **36 emails** (33 enquiries and 3 replies).
+
 ## 日本語
 
 ### どのりんごが認証の対象か
@@ -237,6 +253,19 @@ VSOは照会33通と返信1通の**計34通**を送りました。資料の案�
 
 VSOがこの回に送ったメールは、照会33通と返信2通の**計35通**です。
 担当者からの返信は**1窓口から2通**で、証明書の読み方に関する案内にVAPの評価は含まれていません。
+
+### 生産者の登録から認証の有無まで分かるか
+
+窓口から、生産者の公開登録簿で団体の種類を見分ける欄の案内がありました。
+VSOはお礼を伝え、架空の要約の確認にその欄をどう使うか説明しました。
+
+記載内容が団体への所属、参加型の認証、第三者機関による認証のどれに当たるか確認します。
+所属だけが分かる場合はその関係を記し、第三者認証は未確認とします。
+VSOは個別の生産者を調べていません。
+
+**2026年12月29日1時14分**（日本時間）時点で、**33窓口中2窓口**の担当者から
+**計3通**の返信がありました。自動通知のみが**4窓口**、真正性が未確認の配信報告が**1件**、
+返信も通知もないのが**26窓口**です。VSOは照会33通と返信3通の**計36通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/experiments/decision-and-outcome-worksheet.md

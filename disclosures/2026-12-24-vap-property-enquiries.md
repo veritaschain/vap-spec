@@ -95,6 +95,28 @@ confirmed receipt and explained the office’s remit. VSO closed the exchange wi
 This brings the [14–17 December series][earlier] to **114 staff replies from 99 of 1,026 institutions**.
 Of 936 enquiries still open, 909 await a first staff reply and 27 a further reply.
 
+## Which sales did the appraiser choose?
+
+A search tool ranks comparable sales. In this fictional example, the
+appraiser checks the condition of one property and replaces that sale.
+The rounded value stays the same. Keep both lists, record the reason for
+the substitution and link the final report to the list the appraiser used.
+
+A staff member forwarded this question and corrected the destination.
+VSO counted one referral, sent thanks once and awaits the specialist’s answer.
+
+A different office pointed to professional standards and declined to
+interpret them. VSO thanked the office and explained a second example.
+A payment moves out of recurring income while total receipts stay the
+same. Compare the classification in both statements and identify the
+version used for the calculation. The office gave no opinion on the example.
+
+At **23:16 JST on 28 December 2026**, the **40** enquiries in this group included
+**1** referral, **1** reply identifying a source, **14** acknowledgements
+only, **2** closure notices only and **22** without a notice. The second
+office had already acknowledged receipt. VSO sent **42 emails**, including
+**2** replies. Both exchanges are included in the seven-group totals.
+
 ## 日本語
 
 ### 物件の面積は掲載先ごとにどう表示されたか
@@ -172,6 +194,24 @@ VSOは5回に分けて**照会メール146通**を送り、そのうち3件は**
 12月16日に始めた照会1件に、別の件名で担当者から受領と所管の案内が届きました。追加連絡はせずにこの照会を終えました。
 これで[12月14〜17日に開始した照会][earlier]は、**1,026機関のうち99機関から担当者の返信が計114通**となりました。
 回答待ち936件の内訳は、初回返信待ち909件、続報待ち27件です。
+
+### 鑑定人が選んだ取引事例はどれか
+
+架空の例では、検索ツールが順位を付けた取引事例のうち、鑑定人が物件の状態を確かめて
+1件を入れ替えます。丸めた評価額は変わりません。候補の一覧と採用した一覧を残し、
+入れ替えの理由を記録して、最終報告書を鑑定人が使った一覧に結び付けます。
+
+担当者がこの質問を転送し、宛先を訂正しました。VSOは転送1件として数え、
+お礼を一度送りました。専門部署からの回答を待っています。
+
+別の窓口は実務基準を案内し、基準の解釈は扱わないと説明しました。VSOはお礼を伝え、
+総収入が同じでも一時金を経常収入から外すと内訳が変わる例を説明しました。
+新旧の明細でその入金の区分を比べ、計算に使った版を特定します。先方は事例の判断を示していません。
+
+**2026年12月28日23時16分**（日本時間）時点で、**40件**の内訳は転送**1件**、参照先の案内**1件**、
+受付のみ**14件**、休業通知のみ**2件**、通知なし**22件**です。参照先を案内した窓口からは
+先に受付通知が届いていました。VSOの送信は返信**2通**を含む**計42通**です。
+この2件は全7回の集計にも含まれます。
 
 [draft]: https://github.com/veritaschain/vap-spec/blob/529c865c36324f954cf5abb9c4651354af9d7a94/spec/v1.2/VAP_Framework_Specification.md
 [first]: ./2026-12-24-vap-enquiries.md#enquiries-sent-on-24-december

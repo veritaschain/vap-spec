@@ -216,6 +216,40 @@ failure had appeared for this round.
 
 [Draft at dispatch][round3spec] · [Review worksheet][round3sheet]
 
+## When did the permit change take effect?
+
+In the example, an AI summary treats the publication date of a proposal
+as the date the permit changed. An office pointed VSO to facility
+records and explained how to request public records. VSO thanked
+the office. No records request followed.
+
+For this example, match the facility, permit and activity to the
+decision on the proposed change. If that record gives no effective
+date, leave the date unverified. The links alone establish no
+outcome for an individual permit.
+
+At **01:14 JST on 29 December 2026**, **1 of 30 offices** in the
+afternoon round had sent a staff reply. **6** had sent automatic
+notices only and **23** had sent no reply or notice. VSO sent
+**31 emails** in this round (30 enquiries and 1 reply).
+The three rounds still account for **121** initial enquiries.
+
+## What does the transporter registration cover?
+
+A second office in the morning round directed VSO to a public
+transporter profile for the effective and expiry dates. VSO thanked
+the office and explained how it would use those dates in the example.
+They establish the registration period for transport. To say that
+the business may also treat waste at its depot, look for a record
+covering treatment at that site. That question remains open.
+
+By **01:20 JST on 29 December 2026**, staff at **2 of 50 offices** had
+replied. Both had already sent automatic notices. The **12 automatic
+messages** still came from **11 offices**, leaving **9** with automatic
+notices only and **39** with neither. Including the latest thank-you,
+VSO sent **52 emails** (50 enquiries and 2 replies) in the morning
+round. The afternoon totals are unchanged.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -399,6 +433,33 @@ VSOが午前の照会について送ったメールは、この窓口への返�
 この時点でも確認していません。
 
 [午後の送信時の仕様案][round3spec] · [検証用ワークシート][round3sheet]
+
+### 許可の変更はいつ発効したか
+
+架空の要約では、変更案が公告に載った日を許可の変更が発効した日としています。
+窓口から施設情報の参照先と公文書の請求方法の案内がありました。
+VSOはお礼を伝え、公文書の請求は行っていません。
+
+変更案に対する決定が同じ施設、許可、活動を対象としているか照合します。
+その記録に発効日が示されていなければ、日付は未確認とします。
+参照先の案内だけでは個別の許可に関する結果は分かりません。
+
+**2026年12月29日1時14分**（日本時間）時点で、午後の回の**30窓口中1窓口**から
+担当者の返信があり、自動通知のみが**6窓口**、返信も通知もないのが**23窓口**です。
+VSOはこの回で照会30通と返信1通の**計31通**を送りました。
+3回の当初照会は引き続き**計121通**です。
+
+### 運搬業の登録から処理施設の権限まで分かるか
+
+午前の照会先のうち、別の窓口から、運搬業の登録の発効日と有効期限を公開の登録情報で
+確認できると案内がありました。VSOはお礼を伝え、架空の例での日付の使い方を説明しました。
+この日付で分かるのは運搬業の登録期間です。事業者が自社の拠点で廃棄物の処理もできると
+記すには、その場所での処理を対象とする記録が必要です。処理の権限は未確認です。
+
+**2026年12月29日1時20分**（日本時間）までに、午前の**50窓口中2窓口**から担当者の回答があり、
+いずれも既に自動通知を送った窓口でした。自動通知は引き続き**11窓口から12通**で、
+自動通知のみが**9窓口**、どちらもないのが**39窓口**です。
+今回のお礼を含めた午前の回の送信は照会50通と返信2通の**計52通**です。午後の集計は変わりません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md

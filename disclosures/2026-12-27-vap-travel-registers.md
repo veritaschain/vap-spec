@@ -152,6 +152,35 @@ guidance, **34** had sent automatic notices only and **1** had sent a
 timing notice of unclear origin. For **71**, VSO had seen neither a reply
 nor a failure notice. VSO sent **118 emails** (112 enquiries and 6 replies).
 
+## Whose permit covers the stay?
+
+An office explained that a sale ends the previous permit in the case
+described and pointed to a public search. VSO thanked the office and
+outlined the check. Preserve the listing to show what it advertised.
+Before repeating the AI’s claim about the buyer, look for a permit
+covering that owner, the property and the dates of the stay. Without
+that record, the buyer’s permit remains unverified.
+
+At **23:16 JST on 28 December 2026**, staff at **7 of 112** offices had given
+guidance, **34** had sent automatic notices only and **1** had sent a timing notice
+of unclear origin. For **70**, VSO had seen neither a reply nor a failure
+notice. VSO sent **119 emails** (112 enquiries and 7 replies).
+
+## Does the registration cover the whole home?
+
+An office pointed VSO to its registration guide. VSO thanked the
+office and explained how it would check a fictional listing.
+The host registered part of a home. An AI summary offers the whole
+home for a stay without the host. Check the space covered by the
+registration and the conditions on the host’s presence separately.
+The partial registration alone leaves the advertised stay unverified.
+
+By **01:20 JST on 29 December 2026**, **8 of 112 offices** had provided
+staff guidance, **34** had sent automatic notices only and **1** had
+sent a timing notice of unclear origin. **69** had sent no reply or
+failure notice. Including the latest thank-you, VSO sent **120 emails**
+(112 enquiries and 8 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -285,6 +314,30 @@ VSOは個別の施設を調べていません。
 **12月28日18時02分（日本時間）時点**で、**112窓口のうち6窓口**から担当者による案内がありました。
 自動通知のみは**34窓口**、自動送信かどうか不明な回答時期の案内は**1窓口**です。
 **71窓口**からは返信も不達通知も確認していません。VSOは照会112通と返信6通の**計118通**を送りました。
+
+### 宿泊日に有効な許可は誰のものか
+
+窓口から、照会した例では売却に伴って旧所有者の許可が失効するとの説明と、公開検索の
+案内がありました。VSOはお礼を伝え、確認手順を説明しました。以前の広告は旅行者に
+何を表示していたかの記録として残します。買い手の許可に関するAIの記述を確かめるには、
+新所有者、対象物件、宿泊日が一致する許可記録を探します。記録がなければ未確認とします。
+
+**2026年12月28日23時16分**（日本時間）時点で、**112窓口**のうち担当者からの案内が**7窓口**、
+自動通知のみが**34窓口**、自動送信か不明な回答時期の案内が**1窓口**です。
+**70窓口**からは返信も配信失敗通知も届いていません。
+VSOの送信は照会112通と返信7通の**計119通**です。
+
+### 住宅全体での宿泊まで登録の対象か
+
+窓口から登録手続きの案内があり、VSOはお礼を伝え、架空の物件情報を確認する方法を
+説明しました。住宅の一部を登録したのに、AIの要約はホストが不在でも住宅全体に
+泊まれるとしています。登録の対象となる空間とホストの在宅に関する条件を分けて確認します。
+一部の登録だけでは、広告どおりに宿泊できるかは未確認です。
+
+**2026年12月29日1時20分**（日本時間）までに、**112窓口中8窓口**から担当者の案内があり、
+自動通知のみが**34窓口**、自動送信か不明な回答時期の案内が**1窓口**でした。
+**69窓口**からは返信も配信失敗通知も届いていません。
+今回のお礼を含めたVSOの送信は照会112通と返信8通の**計120通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

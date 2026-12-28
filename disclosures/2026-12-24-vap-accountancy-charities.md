@@ -1,6 +1,6 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 28 December 2026, 19:23 JST (10:23 UTC)** · [28 December update](#what-did-the-signature-request-confirm) ·
+**Updated 29 December 2026, 00:03 JST (15:03 UTC on 28 December)** · [28 December update](#what-did-the-signature-request-confirm) ·
 [Signature options](#which-signatures-did-the-registrar-specify)
 
 [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies) · [27 December update](#one-enquiry-two-staff-replies)
@@ -231,11 +231,69 @@ from the correction in the report. This is VSO’s illustration of the
 [two review questions](2026-12-24-vap-professional-review.md#the-sentence-stayed-the-same).
 No external test of the example was reported.
 
+## Which posting result applies to the invoice?
+
+A routing notice followed an earlier acknowledgement in group 7.
+VSO awaits guidance. In the fictional batch, one entry says the invoice
+posted and another records a rejection. Check whether the entries refer
+to the same attempt and look for the resulting ledger entry. Choosing
+the later timestamp alone leaves the conflict unresolved.
+
+Group 5 received a referral and a pointer to professional standards.
+The corrected copy of the referral counts once. The two routine routing
+notices in groups 5 and 7 concerned existing enquiries and add no staff
+answers. Group 7 still has **3** enquiries with **4** staff emails.
+
+As of **23:16 JST on 28 December 2026**, staff had replied by email
+on **10 enquiries** across the **7 groups** opened on **24 December**.
+VSO counted **14 distinct staff replies by email**.
+The **1** separate web reply brings the total to **15**. VSO sent
+**256 emails** (242 enquiries and 14 follow-ups). The **3** web submissions
+remain separate. None of these updates reports an assessment of VAP.
+
+## Did both results describe the same attempt?
+
+A staff member replied to the invoice question after the routing notice.
+The contact knew of no public training material on this issue and
+suggested a professional advice service. VSO thanked the contact and
+explained why it would keep both results.
+
+A rejected first attempt and a successful retry could both be accurate.
+Match each result to an attempt and check the corresponding ledger
+entry before reporting success. Without that link, the two results
+remain unresolved. This is VSO’s example. The reply gave no assessment.
+
+By **00:03 JST on 29 December 2026**, **4** enquiries in group **7** had
+drawn **5** staff emails. Across all **7** groups opened on **24 December**,
+**11** enquiries had drawn **15** distinct staff replies by email.
+With **1** separate web reply, the total was **16**. VSO sent **257 emails**
+(242 enquiry emails and 15 follow-ups) and submitted **3** forms.
+The earlier routing notice adds no staff reply.
+
+## Which revision did the approval cover?
+
+An office explained that the firm decides how to document its checks
+and declined to review the exercise. VSO thanked the office and kept
+the approval rule explicit as a training assumption.
+
+In the fictional example, the approval identifies revision 3 and the
+ledger identifies revision 4. The price is unchanged. Under the stated
+rule, a reviewer needs evidence covering revision 4 before reporting
+that the ledger version was approved. The office gave no opinion on
+that rule.
+
+At **01:14 JST on 29 December 2026**, **5** enquiries in group **7**
+had drawn **6** staff emails. Across the **7** groups opened on
+**24 December**, **12** enquiries had drawn **16** distinct staff
+replies by email. With **1** web reply, the total was **17**.
+VSO sent **258 emails** (242 enquiry emails and 16 follow-ups)
+and submitted **3** forms.
+
 ## 日本語
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月28日 19時23分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
+**2026年12月29日 0時03分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
 
 [全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)　[12月27日の追記](#一つの照会に担当者から返信が2通届いた場合)
 
@@ -422,6 +480,53 @@ VSOが尋ねた二つの論点を一つの架空の例にまとめます。確�
 依頼者が古い抜粋版しか持っていない場合、その事実と報告書の訂正を分けて記録します。
 これはVSOが[確認の対象と配布された版](2026-12-24-vap-professional-review.md#要約の文面が変わらない場合)を説明するために作った例です。
 先方からこの例を試験したとの報告はありません。
+
+### どの処理結果がその請求書に適用されたか
+
+第7回の照会で、受付済みの案件に転送予定の通知が届きました。VSOは回答を待っています。
+架空の例では、同じ一括処理の中に、ある請求書の記帳済みと却下の記録が並んでいます。
+同じ処理を指すかを確かめ、実際の仕訳を探します。時刻が遅い方を採用するだけでは
+矛盾は解消しません。
+
+第5回では、担当者から転送の連絡と実務基準の案内がありました。転送先を訂正した再送分は
+重ねて数えません。第5回と第7回で届いた定型の転送予定通知2通は、既存の照会に関する
+事務連絡です。第7回の担当者からの返信は引き続き**照会3件に4通**です。
+
+**12月24日**に開始した**全7回**では、**2026年12月28日23時16分**（日本時間）までに**照会10件**に対し、
+訂正による重複を除いて担当者からメールで**14件**の返信がありました。
+ウェブ経由の返信**1件**を含めて**計15件**です。VSOの送信は照会242通と追加連絡14通の
+**計256通**です。フォーム提出**3件**は別に数えます。今回の連絡にVAPの評価は含まれていません。
+
+### 二つの結果は同じ記帳処理を指すか
+
+転送予定の通知の後、請求書の照会に担当者から回答が届きました。
+担当者はこの問題を扱う公開研修資料には心当たりがないとし、専門家向けの相談窓口を
+紹介しました。VSOはお礼を伝え、両方の結果を残す理由を説明しました。
+
+初回の記帳が却下され、再処理に成功したなら、両方の記録が正しい可能性があります。
+結果をそれぞれの処理に結び付け、対応する仕訳を確認してから成功と報告します。
+どの処理の結果か分からなければ矛盾は未解消です。これはVSOの例で、先方による評価はありません。
+
+**2026年12月29日0時03分**（日本時間）時点で、**第7回**の照会**4件**に担当者から
+メール**5通**が届きました。**12月24日**に開始した**全7回**では、照会**11件**に対し
+重複を除くメールでの返信が**15件**、ウェブ経由が**1件**で、担当者の返信は**計16件**です。
+VSOは照会242通と追加連絡15通の**計257通**を送り、別にフォームで**3件**提出しました。
+先の転送予定通知は担当者の返信に加えていません。
+
+### 承認は発注書のどの版に及ぶか
+
+窓口から、確認の範囲をどう記録するかは各事務所が判断するとの説明があり、
+演習の評価は見送られました。VSOはお礼を伝え、承認の対象を記載された版に限るという
+ルールを、演習上の仮定として扱うと説明しました。
+
+架空の例では、承認記録は発注書の第3版、台帳は第4版を指し、価格は同じです。
+この仮定の下で台帳の版を承認済みとするには、第4版に及ぶ証拠が必要です。
+窓口はこのルールについて見解を示していません。
+
+**2026年12月29日1時14分**（日本時間）時点で、**第7回**の照会**5件**に担当者から
+メール**6通**が届きました。**12月24日**に開始した**全7回**では、照会**12件**に対し
+重複を除くメールでの返信が**16件**、ウェブ経由が**1件**で、担当者の返信は**計17件**です。
+VSOは照会242通と追加連絡16通の**計258通**を送り、別にフォームで**3件**提出しました。
 
 [draft]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/experiments/invoice-review/worksheet.md

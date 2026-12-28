@@ -111,6 +111,36 @@ The two form submissions and their automatic confirmations concern
 **one enquiry at one office**. The office has acknowledged receipt.
 The question about the revision date remains open.
 
+## Was the registration active in November?
+
+An office recommended its latest roster for checking current status.
+VSO thanked the office and explained how it would handle a report
+signed in November. A saved March lookup shows what the reader saw in
+March. Check whether either entry gives dates that cover the signature.
+If neither does, leave the November status unverified, even if both
+entries show an active registration.
+
+At **00:03 JST on 29 December 2026**, **1 of 75** offices had sent a
+staff reply. **12** had sent matched automatic notices only,
+**1** had sent an invitation that did not establish receipt and **61**
+had sent no reply or failure notice. VSO sent **76 emails** (75 enquiries
+and 1 reply). The **2** form submissions still concern one office.
+
+## Which title belongs to each person on the plan?
+
+A site plan names a surveyor and an engineer. An AI summary calls both
+engineers. A staff member forwarded VSO’s question to a manager.
+VSO thanked the sender and is waiting to learn which public field
+distinguishes the two registrations. The referral confirms that the
+office passed on the question. It leaves both titles unchecked.
+
+At **01:14 JST on 29 December 2026**, staff at **2 of 75 offices** had
+replied. One provided guidance and one forwarded the question.
+**12** offices had sent matched automatic notices only, **1** had sent
+an invitation that left receipt unconfirmed and **60** had sent no
+reply or failure notice. VSO sent **77 emails** (75 enquiries and
+2 replies). The **2** form submissions concern one office.
+
 ## 日本語
 
 ### 図面にある番号は誰のものか
@@ -208,6 +238,30 @@ VSOの提案は、図面の改訂日、名簿の検索日、登録情報が対�
 
 フォーム送信2回と自動受付メール2通は、**同じ1窓口への照会1件**に対応します。
 照会の到着は確認できました。改訂日時点の有効性を確かめる方法については回答待ちです。
+
+### 11月の署名日に登録は有効だったか
+
+窓口から、現在の登録状況は最新の名簿で確認するよう案内がありました。VSOはお礼を伝え、
+11月に署名した報告書の例を説明しました。3月に保存した検索結果から分かるのは当時の表示です。
+保存した結果と最新の名簿のどちらかに署名日を含む有効期間が載っているかを調べます。
+両方で登録が有効と表示されても、期間が分からなければ11月の状態は未確認です。
+
+**2026年12月29日0時03分**（日本時間）時点で、**75窓口**のうち担当者の返信が**1窓口**、
+照会と照合できた自動通知のみが**12窓口**、受信を裏付けられない招待が**1窓口**、
+返信も配信失敗通知もないのが**61窓口**です。VSOの送信は照会75通と返信1通の**計76通**で、
+別に提出したフォーム**2件**は引き続き同じ窓口への照会です。
+
+### 図面の二人の職種はどの欄で見分けるか
+
+架空の図面には測量士と技術者が一人ずつ載っています。AIは二人とも技術者と要約しました。
+窓口の担当者が照会を責任者に取り次ぎました。VSOはお礼を伝え、二つの登録資格を
+公開情報のどの欄で見分けられるか、回答を待っています。転送の連絡で確認できたのは
+照会の引き継ぎまでで、二人の資格は未確認です。
+
+**2026年12月29日1時14分**（日本時間）時点で、**75窓口中2窓口**から担当者の返信があり、
+一方は資料の案内、もう一方は転送の連絡でした。照会と照合できた自動通知のみが**12窓口**、
+受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**60窓口**です。
+VSOは照会75通と返信2通の**計77通**を送り、別に同じ窓口へフォームで**2件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md

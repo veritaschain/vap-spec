@@ -57,6 +57,23 @@ The example above is VSO’s own exercise. None of the confirmations establishes
 review, formal acceptance or endorsement of VAP. These counts exclude the
 [earlier US enquiries][prior] and any unsent messages.
 
+## Who supervised the trainee?
+
+An office explained how the trainee’s record identifies a supervisor.
+The entry pairs a name with a supervisory role. VSO thanked the office
+and described how it would cite that entry in the fictional example.
+
+Keep the credentials of the two people separate. Two people can appear
+on the same appraisal report without one supervising the other. Cite
+the entry that connects the trainee to the supervisor. Whether the supervisor
+reviewed this particular report is a further question.
+
+By **00:03 JST on 29 December 2026**, **1 of the 10** offices had sent a
+staff reply. **2** others had sent automated emails only. For **7**,
+VSO had a form confirmation only. VSO submitted **10 forms** and sent
+**1** thank-you email. The reply explained the record and gave no
+assessment of VAP.
+
 ## 日本語
 
 ### 6月8日時点の東支店の所在地はどこか
@@ -108,6 +125,20 @@ AIの要約を読み直す際に、どの公開資料や項目で裏付けを取
 
 上の事例はVSOが作成したものです。受付表示や自動通知は、技術審査、正式受理、推奨を意味しません。
 [先の米国分][prior-ja]と未送信分は今回の集計に含めていません。
+
+### 研修中の鑑定人を誰が監督したか
+
+窓口から、研修中の鑑定人の記録では、名称に監督者の役割を示す表記が付くと説明がありました。
+VSOはお礼を伝え、架空の事例でその欄をどう根拠にするかを説明しました。
+
+2人の資格は別々に記録します。同じ鑑定報告書に2人の名前があるだけでは、誰が誰を
+監督したかは分かりません。監督関係の根拠には、研修中の鑑定人の記録で両者を結び付ける欄を示します。
+監督者がその報告書を実際に確認したかは、さらに別の問いです。
+
+**2026年12月29日0時03分**（日本時間）時点で、**10窓口**のうち担当者の返信が**1窓口**、
+自動メールのみが**2窓口**、フォームの送信確認のみが**7窓口**です。VSOはフォームで
+**10件**提出し、お礼のメールを**1通**送りました。回答は記録の読み方に関するもので、
+VAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f050c74db93553653f801131cd538ea01f4f9355/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/f050c74db93553653f801131cd538ea01f4f9355/experiments/decision-and-outcome-worksheet.md

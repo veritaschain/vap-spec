@@ -149,6 +149,23 @@ notices. Delivery remained unconfirmed for **56**. VSO sent **89 emails**
 (84 initial enquiries, 2 replacements and 3 replies). These exchanges
 provided no assessment of VAP.
 
+## Which product name appeared in the summary?
+
+An office pointed to the published notice and its public change notes.
+Editors can trace the revision history internally. VSO thanked the
+office and clarified that the question concerned a fictional source check.
+
+Compare the product name in the saved AI output with the published
+correction and their respective dates. If the older name persists,
+report the discrepancy. To establish which version reached the model,
+look for a record of the input to that run.
+
+At **23:16 JST on 28 December 2026**, **2 of 84** bodies had provided guidance,
+**2** had forwarded enquiries and **25** had sent automatic notices only.
+Delivery remained unconfirmed for **55**. VSO sent **90 emails**
+(84 initial enquiries, 2 replacements and 4 replies). The office
+explained its sources and gave no assessment of VAP.
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -279,6 +296,20 @@ VSOは、注意喚起の翻訳に関する2件目の取次ぎにも返信しま�
 **12月28日19時04分（日本時間）時点**で、**84機関のうち1機関**から設例への助言があり、
 **2機関**が取次ぎを連絡し、**25機関**は自動通知のみでした。**56機関**は到達未確認です。
 VSOの送信は初回84通、代替窓口宛て2通、返信3通の**計89通**です。VAPへの評価は含まれていません。
+
+### 要約に残った商品名はどの版のものか
+
+窓口から、公表文と一般に読める変更欄の案内がありました。編集担当者は内部で改訂履歴を
+たどれます。VSOはお礼を伝え、架空の例で出典の確かめ方を尋ねたと補足しました。
+
+保存したAI出力と公表された訂正について、商品名とそれぞれの日時を比べます。
+旧名が残っていれば、その相違を記録します。どの版がモデルに渡ったかを確かめるには、
+その実行時の入力記録を探します。
+
+**2026年12月28日23時16分**（日本時間）時点で、**84機関**のうち参照先や確認方法の案内が**2機関**、
+転送が**2機関**、自動通知のみが**25機関**、到達未確認が**55機関**です。
+VSOは当初の照会84通、代替宛先への送信2通、返信4通の**計90通**を送りました。
+今回の回答は情報源の説明で、VAPへの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

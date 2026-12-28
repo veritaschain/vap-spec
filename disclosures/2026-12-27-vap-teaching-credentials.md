@@ -116,6 +116,64 @@ from the previous group of 46 with delivery unconfirmed. VSO’s follow-up
 brought the total to **87 emails** (86 plus 1). The office provided
 source guidance. VAP review and adoption remain unconfirmed.
 
+## Was the endorsement granted?
+
+An office that had sent an automatic notice pointed VSO to public
+certification guidance. VSO thanked the office and explained how a
+reviewer could check the fictional summary. Record the renewal and
+the application for an additional endorsement separately. To say the
+teacher gained the endorsement, look for an entry identifying it and
+its effective date. The shared filing date leaves that claim open.
+
+At **00:03 JST on 29 December 2026**, **2 of 83** offices had sent staff
+replies, **35** had sent automatic notices only, **45** deliveries were
+unconfirmed and **1** failure remained unresolved. VSO sent **88 emails**
+(86 enquiry emails and 2 replies). The guidance concerned public sources.
+
+## Where is the effective date?
+
+The same office explained that renewal carries forward the endorsements
+already valid on the certificate. Adding one takes a separate application.
+The office identified the teaching certificate as the place to check
+the effective date. VSO thanked the adviser and described the final
+check for the fictional summary. Find the added endorsement on the
+certificate and compare its effective date with the date in the summary.
+
+By **00:11 JST on 29 December 2026**, the same **2 of 83** offices had
+sent **3** staff replies. **35** offices had sent automatic notices only,
+**45** deliveries remained unconfirmed and **1** failure was unresolved.
+VSO sent **89 emails** (86 enquiry emails and 3 replies). No individual
+credential was checked.
+
+## Which dates cover the endorsement?
+
+The same adviser confirmed that the certificate lists the endorsements,
+effective date and expiry date. VSO thanked the adviser and separated
+two questions. Did the certificate cover the endorsement on the date
+in the summary? Was it notarised for submission to a district?
+The date of notarisation alone cannot answer the first question.
+
+At **01:14 JST on 29 December 2026**, **2 of 83 offices** had sent
+**4 staff replies**. The latest clarification adds a message from an
+office already counted. **35** offices had sent automatic notices only,
+**45** deliveries were unconfirmed and **1** failure remained open.
+VSO sent **90 emails** (86 enquiry emails and 4 replies).
+
+## Which grades did the new certificate cover?
+
+An office identified a public lookup for endorsements and grade
+ranges. VSO thanked the office and described how to check a transfer.
+In the example, an AI summary copies the grades from an earlier
+certificate. Keep those grades with the issuing jurisdiction until
+the new entry confirms the range it covers. A reviewer can record
+the earlier range while leaving the new one unverified.
+
+By **01:20 JST on 29 December 2026**, **3 of 83 offices** had sent
+**5 staff replies**. **35** offices had sent automatic notices only,
+**44** deliveries remained unconfirmed and **1** failure was unresolved.
+Including the latest thank-you, VSO sent **91 emails** (86 enquiry
+emails and 5 replies). VSO checked no individual teacher’s record.
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -205,6 +263,52 @@ VeritasChain Standards Organization（VSO）は、**17の国・地域にある�
 自動通知のみ**36**、到達未確認**45**、不達のまま**1**です。前回の到達未確認46窓口のうち
 1窓口から回答があり、VSOが追加で1通返信したため、送信は86通から**87通**になりました。
 回答は参照先の案内です。VAPの審査や採用は確認していません。
+
+### 追加の認定は付与されたか
+
+先に自動通知が届いた窓口から、教員資格の公開ガイダンスを案内されました。
+VSOはお礼を伝え、架空の要約を確認する手順を説明しました。
+資格の更新と追加認定の申請を別々に記録します。追加認定を得たと書くには、
+認定内容と発効日が分かる記載を探します。手続きの日が同じでも、付与の有無は分かりません。
+
+**2026年12月29日0時03分**（日本時間）時点で、**83窓口**のうち担当者の返信が**2窓口**、
+自動通知のみが**35窓口**、到達未確認が**45窓口**、配信失敗の未解消が**1窓口**です。
+VSOの送信は照会86通と返信2通の**計88通**です。回答は公開資料の案内でした。
+
+### 追加認定の発効日はどこに載るか
+
+同じ窓口から、更新時には既に有効な認定が引き継がれ、追加認定には別の申請が必要だと
+補足がありました。発効日を確認できるのは教員の資格証明書です。VSOはお礼を伝え、
+架空の要約を確認する最後の手順を説明しました。証明書で追加された認定を探し、
+その発効日を要約の日付と照合します。
+
+**2026年12月29日0時11分**（日本時間）時点で、**83窓口**のうち同じ**2窓口**から
+担当者の返信が**計3通**届きました。自動通知のみが**35窓口**、到達未確認が**45窓口**、
+配信失敗の未解消が**1窓口**です。VSOの送信は照会86通と返信3通の**計89通**です。
+個人の資格は確認していません。
+
+### 認定の有効期間はどの日付で確かめるか
+
+同じ担当者から、証明書に認定内容と発効日、有効期限が載ると補足がありました。
+VSOはお礼を伝え、要約が指す日に認定が有効だったか、学区への提出に必要な公証を
+受けたかを分けて扱うと説明しました。公証日だけでは認定の有効期間は分かりません。
+
+**2026年12月29日1時14分**（日本時間）時点で、**83窓口中2窓口**から担当者の返信が
+**計4通**届きました。今回は既に数えた窓口からの追加回答です。自動通知のみが**35窓口**、
+到達未確認が**45窓口**、配信失敗の未解消が**1窓口**です。
+VSOは照会86通と返信4通の**計90通**を送りました。
+
+### 移転先の資格が対象とする学年はどこで確認するか
+
+別の窓口から、認定内容と対象学年を確認できる公開検索の案内がありました。
+VSOはお礼を伝え、移転時の確認方法を説明しました。架空の例ではAIが以前の資格証明書から
+対象学年を転記しています。その範囲は元の資格を発行した地域の記録に残し、
+移転先の登録情報で対象学年が確認できるまで、新たな資格の範囲は未確認とします。
+
+**2026年12月29日1時20分**（日本時間）までに、**83窓口中3窓口**から担当者の返信が
+**計5通**届きました。自動通知のみが**35窓口**、到達未確認が**44窓口**、
+配信失敗の未解消が**1窓口**です。今回のお礼を含めたVSOの送信は照会86通と返信5通の
+**計91通**です。VSOは個別の教員の登録を調べていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md

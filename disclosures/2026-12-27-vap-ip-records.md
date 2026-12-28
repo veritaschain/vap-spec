@@ -260,10 +260,8 @@ from **7 offices**.
 
 ## What proves the registration date?
 
-**28 December 2026, 20:05 JST** · In response to an earlier enquiry, the Finnish Patent
-and Registration Office (PRH) directed VSO to its [Patent Information Service][prh-search]
-for the registration date of a Finnish utility model and to the [Utility Model Gazette][prh-gazette]
-for the announcement of registration.
+An adviser pointed VSO to the registration date in the public utility
+model record and to the gazette for the announcement of registration.
 
 Suppose an AI summary says “Registered on 4 June.” The extract it used shows a fee on
 4 June. How should a reviewer check the sentence?
@@ -279,7 +277,133 @@ Retain the original extract to show why the AI selected 4 June. A match between 
 date and registration date would still require evidence for each event.
 
 The dates in this example are fictional. The review steps are VSO’s interpretation.
-The reply identified public sources and did not assess or endorse VAP.
+
+## Follow-up on the registration date
+
+VSO thanked the office and explained how it would handle the example.
+If only the fee entry is available, leave the registration date unverified.
+Check the utility model record for that date and record the publication
+date of the notice separately. VSO has not independently verified an
+individual registration.
+
+At **20:10 JST on 28 December**, the totals below include this office’s
+first response in the group and VSO’s thank-you.
+
+| Measure | Count |
+| --- | ---: |
+| Incoming messages, including delivery reports | 40 |
+| Offices covered by those messages | 34 of 109 |
+| Offices with a staff response | 8 |
+| Offices issuing a reference | 8 |
+| Offices with no reply or notice | 75 |
+| VSO emails | 119 |
+| VSO form submissions | 1 |
+| **Total VSO transmissions** | **120** |
+
+An office can issue a reference and send a staff response. The **1**
+unresolved delivery failure is included in the 34. The new reply
+identified sources for the example and supplied no assessment of VAP.
+
+## One more notification on an existing enquiry
+
+At **20:21 JST on 28 December**, VSO matched an automated notice to its
+[earlier thank-you](#follow-up-on-the-translated-passage) using the
+reply header and the existing reference. The notice confirmed that the
+system had relayed the reply. Whether anyone had read it remained unknown.
+
+This adds one incoming message, bringing the total to **41 messages
+concerning 34 of 109 offices**, including delivery reports. The counts
+remain **8 offices** with staff responses and **8** issuing references.
+VSO sent no further reply, so its total remains **120 transmissions**.
+VSO still awaits guidance on how to cite the translated passage.
+
+## Does the word have its own registration?
+
+In a fictional example, a search for a word returns a mark that combines
+the word with a logo. An AI summary says someone registered the word
+separately. What would support that claim?
+
+An adviser recommended identifying the relevant class of goods or services
+under the Nice Classification and running a phonetic search. The public
+record shows the type of mark, its image, its application or registration
+number and its status. The gazette shows what the office published about
+the application.
+
+VSO thanked the adviser and explained how it would check the example.
+If the only match is the combined mark, the separate registration remains
+**unconfirmed**. To support the AI’s claim, look for a record of the word
+alone and check that its status shows registration. A single search result
+also leaves open whether another record exists.
+
+By **21:07 JST on 28 December**, the reply and a follow-up from the same
+office brought the total to **43 incoming messages concerning 35 of 109
+offices**, including delivery reports. These two messages count as one
+new office with a staff response. Staff have now replied from **9 offices**,
+**8** have issued references and **74** have sent no reply or notice.
+The **1** unresolved delivery failure is included in the 35.
+
+VSO sent one reply covering both messages, bringing its total to
+**121 transmissions** (120 emails and 1 form). The office explained how
+to consult public records. It provided no assessment of VAP. VSO did
+not check a specific registration.
+
+## Which class list did the model receive?
+
+A later bulletin lists fewer classes than the original trade mark
+application. An AI summary of the bulletin repeats the longer list.
+Does this tell us which document the model received?
+
+A staff member pointed to the bulletin, the register and successive
+editions of the Nice Classification. VSO thanked the adviser and proposed
+keeping the application number, bulletin issue and date with the exact
+list in each source. Record the edition of the classification separately.
+A revision to the classification alone cannot explain what changed in
+this particular application.
+
+In this fictional example, the longer list is a clue. To identify the
+input, look for a record linking the run to the exact source text
+supplied to the model. If that record is missing, a reviewer can still
+flag the difference from the bulletin and leave the input version open.
+
+At **21:17 JST on 28 December**, this office’s first reply brought the
+total to **44 messages concerning 36 of 109 offices**, including delivery
+reports. Staff replied from **10 offices**, **8** issued references and
+**73** sent no reply or notice. The **1** unresolved delivery failure
+is included in the 36. With this thank-you, VSO sent **122 transmissions**
+(121 emails and 1 form). The office gave guidance on sources. It did
+not evaluate VAP. VSO did not inspect an actual model run.
+
+## Which script does the mark use?
+
+An office that had acknowledged receipt directed VSO to public records
+of published applications and registrations. VSO thanked the office and
+explained the check. Use the Latin transcription to find the entry, then
+inspect the image in that record. Record whether the image belongs to a
+published application or a registration. The same search can return both.
+
+At **23:16 JST on 28 December 2026**, the reply brought the total to **45 messages
+concerning 36 of 109 offices**, including delivery reports. Staff had
+replied from **11 offices**, **8** had issued references and **73** had
+sent no reply or notice. The **1** unresolved failure is included in
+the 36. VSO sent **123 transmissions** (122 emails and 1 form).
+The reply gave no finding on a specific mark or on VAP.
+
+## When did the list of goods change?
+
+An office pointed VSO to the history of the mark for changes made
+after registration. VSO thanked the office and described the check.
+In the fictional example, an AI summary repeats the entire class
+heading. Find the restriction in the history and compare the goods
+listed at the relevant date with the wording in the summary.
+If the history does not establish the list for that date, leave
+the scope open. VSO did not check an individual mark.
+
+At **01:14 JST on 29 December 2026**, VSO had received **46 messages
+concerning 37 of 109 offices**, including delivery reports. Staff
+had replied from **12 offices**, **8** had issued references and
+**72** had sent no reply or notice. The **1** unresolved delivery
+failure is included in the 37. VSO sent **124 transmissions**
+(123 emails and 1 form).
 
 ## 日本語
 
@@ -489,9 +613,7 @@ VSOの送信はメール117通とフォーム1件の**計118回**です。先方
 
 ### 実用新案の登録日は何で確かめるか
 
-**2026年12月28日 20時05分（日本時間）**　先の照会に対し、フィンランド特許登録庁（PRH）から、
-実用新案の登録日は[特許情報サービス][prh-search]で確認でき、
-登録の公告は[実用新案公報][prh-gazette]に掲載されるとの案内を受けました。
+担当者から、実用新案の登録日は公開の個別記録で、登録の公告は公報で確認できるとの案内を受けました。
 
 AIが「6月4日に登録」と要約し、参照した抜粋には6月4日付の料金の記載しかない場合を考えます。
 
@@ -504,10 +626,115 @@ AIが「6月4日に登録」と要約し、参照した抜粋には6月4日付�
 登録日欄が**6月9日**なら、要約を「6月9日に登録」と訂正します。AIが4日を選んだ理由を追えるよう、当初の抜粋も保存します。
 料金の記録と登録が同日だったとしても、それぞれの出来事に対応する根拠を残します。
 
-日付は架空です。確認手順はVSOが整理しました。今回の回答は公開資料の案内であり、VAPへの評価や推奨を示すものではありません。
+日付は架空です。確認手順はVSOが整理しました。
+
+### 登録日の照会への返信と集計
+
+VSOはお礼を伝え、料金の記録しかなければ登録日は未確認とし、実用新案の個別記録で
+登録日を調べ、公報の掲載日を別に記録するという考え方を返信しました。
+今回、VSOは個別の登録内容までは独自に確認していません。
+
+**12月28日20時10分（日本時間）時点**で、今回の回答とVSOのお礼を反映した集計は次のとおりです。
+この照会グループで同窓口から連絡があったのは今回が初めてです。
+
+| 集計項目 | 件数 |
+| --- | ---: |
+| 配信通知を含む受信メール | 40通 |
+| 受信メールに対応する窓口 | 109窓口のうち34窓口 |
+| 担当者から回答があった窓口 | 8窓口 |
+| 管理番号を発行した窓口 | 8窓口 |
+| 返信も通知もない窓口 | 75窓口 |
+| VSOの送信メール | 119通 |
+| VSOのフォーム提出 | 1件 |
+| **VSOの送信合計** | **120回** |
+
+同じ窓口が管理番号を発行し、担当者から回答する場合もあります。未解決の不達**1件**は
+34窓口に含まれます。今回の回答は事例の確認に使う資料の案内で、VAPの評価は含まれていません。
+
+### 同じ照会への追加通知
+
+**12月28日20時21分（日本時間）時点**で、返信ヘッダーと既存の管理番号から、
+[翻訳文の引用についてのお礼](#翻訳文の引用に関する照会の続報)に対する自動通知を1通確認しました。
+システムがお礼の返信を取り次いだことが分かりました。担当者が読んだかどうかは未確認です。
+
+配信通知を含む受信は1通増え、**109窓口のうち34窓口に関する41通**です。
+担当者から回答があった窓口と管理番号を発行した窓口は、それぞれ**8窓口**のままです。
+VSOはこの通知に返信しておらず、送信合計は**120回**です。
+翻訳文の引用方法については、引き続き回答を待っています。
+
+### 文字だけの商標も登録されているか
+
+ある語で検索すると、その語とロゴを組み合わせた結合商標が1件見つかりました。
+AIは、その語だけの商標も別に登録されていると要約しました。この架空の事例で、
+何を確認すれば要約を裏付けられるでしょうか。
+
+担当者から、まずニース分類で商品・役務の区分を特定し、称呼で検索するとの案内を受けました。
+公開の個別記録では商標の種類、画像、出願番号または登録番号、手続の状況を確認できます。
+公報では出願の公示内容を確認できます。
+
+VSOはお礼を伝え、この事例での確認方法を返信しました。結合商標だけが見つかった場合、
+文字だけの商標の登録は**未確認**とします。AIの要約を裏付けるには、文字だけの商標の
+個別記録を探し、登録されたことを示す記載を確認します。検索結果が1件でも、
+別の記録が存在しないとまでは判断できません。
+
+**12月28日21時07分（日本時間）時点**で、同じ窓口からの回答と補足を加え、
+配信通知を含む受信は**109窓口のうち35窓口に関する43通**です。
+この2通で担当者から回答があった窓口は1つ増え、**9窓口**になりました。
+管理番号を発行したのは**8窓口**、返信も通知もないのは**74窓口**です。
+未解決の不達**1件**は35窓口に含まれます。
+
+VSOは回答と補足に対してお礼を1通送り、送信はメール120通とフォーム1件の**計121回**になりました。
+先方の案内は公開記録の調べ方に関するもので、VAPの評価は含まれていません。
+VSOは実在する商標の登録状況までは確認していません。
+
+### モデルに渡されたのはどの区分一覧か
+
+商標の出願時よりも、後の公報に載った区分の数が少なくなっています。
+AIは公報の要約に、出願時の長い一覧を載せました。これだけでモデルに渡された資料が分かるでしょうか。
+
+担当者から、公報、登録簿、ニース分類の改訂について案内がありました。
+VSOはお礼を伝え、出願番号、公報の号数と発行日、各資料に記載された区分の一覧を
+照合できる形で残す方法を返信しました。分類の版も別に記録します。
+分類が改訂されたという事実だけでは、個別の出願で区分が変わった理由は分かりません。
+
+この架空の事例で、出願時の一覧との一致は手掛かりです。入力を特定するには、
+その実行とモデルに渡した原文を結び付ける記録を探します。記録がなければ、
+公報と要約の違いを指摘し、入力資料の版は未確認とします。
+
+**12月28日21時17分（日本時間）時点**で、この窓口から初めて回答があり、
+配信通知を含む受信は**109窓口のうち36窓口に関する44通**になりました。
+担当者から回答があったのは**10窓口**、管理番号を発行したのは**8窓口**、
+返信も通知もないのは**73窓口**です。未解決の不達**1件**は36窓口に含まれます。
+VSOの送信はお礼を含めてメール121通とフォーム1件の**計122回**です。
+先方の案内は資料に関するもので、VAPの評価は含まれていません。
+VSOは実際のモデルの実行記録までは確認していません。
+
+### 商標の文字体系は何で確認できるか
+
+受付通知が届いていた窓口から、公開された出願と登録商標を検索できるデータベースの
+案内がありました。VSOはお礼を伝え、照合手順を説明しました。ラテン文字への転写を
+手掛かりに該当の記録を探し、画像で文字体系を確かめます。両方が検索結果に出るため、
+画像が出願公開と登録のどちらの記録に属するかも残します。
+
+**2026年12月28日23時16分**（日本時間）時点で、配信報告を含む受信は**109窓口中36窓口に関する45通**です。
+担当者から返信があったのは**11窓口**、受付番号を発行したのは**8窓口**、返信も通知も
+なかったのは**73窓口**です。未解消の配信失敗**1件**は36窓口に含めています。
+VSOはメール122通とフォーム1件の**計123件**を送信しました。
+回答に個別の商標の確認結果やVAPの評価は含まれていません。
+
+### 登録後に指定商品の範囲が変わったのはいつか
+
+窓口から、商標登録後の変更はその商標の履歴で確認できると案内がありました。
+VSOはお礼を伝え、架空の要約を確認する方法を説明しました。AIは区分の見出し全体を
+転記しています。指定商品の範囲を狭めた記録を履歴から探し、対象日時点の商品リストと
+要約の文言を照合します。その日のリストを特定できなければ、範囲は未確認とします。
+VSOは実在する個別の商標を調べていません。
+
+**2026年12月29日1時14分**（日本時間）時点で、配信報告を含む受信は**109窓口中37窓口に関する46通**です。
+担当者から返信があったのは**12窓口**、受付番号を発行したのは**8窓口**、返信も通知も
+なかったのは**72窓口**です。未解消の配信失敗**1件**は37窓口に含めています。
+VSOはメール123通とフォーム1件の**計124件**を送信しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
 [kind]: https://www.wipo.int/documents/d/standards/docs-en-03-16-01.pdf
-[prh-search]: https://patenttitietopalvelu.prh.fi/en/
-[prh-gazette]: https://prh.fi/en/intellectualpropertyrights/hyodyllisyysmallit/theabcofutilitymodels/utilitymodelgazette.html
