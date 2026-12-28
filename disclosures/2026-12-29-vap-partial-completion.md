@@ -67,7 +67,7 @@ These three points concern earlier US enquiries. None contributes to the Japanes
 
 - **Two dates on one manifest.** Oregon staff clarified that both shipment and receipt dates can appear on the same manifest. Match the parties, waste code and quantity before treating a December shipment and January receipt as stages of the same movement. Keep the [annual filing date][oregon] separate.
 - **A requirement and an observation.** Santa Monica staff clarified the host-presence condition. A listing offering an unhosted stay conflicts with that condition in the [home-sharing example][stay]. A listing and a licence lookup cannot establish who actually attended.
-- **A lookup today and a claim about March.** A licensing office pointed to its public search. VSO clarified the question by asking which field, if any, covers a past date. Until that period can be checked, retain the lookup date and leave the historical claim open.
+- **A lookup today and a claim about March.** At **02:34 JST**, after the cutoff above, the licensing office confirmed that the public search shows original licensure and expiration dates. Test the limits with a fictional licence issued in January and expiring in December. If it lapsed in March and was reinstated in April, the same endpoints could still appear. A reviewer needs evidence covering March before claiming uninterrupted status. No individual licence was checked.
 
 These examples accompany [VAP v1.2 Draft 3][spec]. They add no conformance requirements.
 
@@ -137,7 +137,7 @@ Bは両方に載っています。Dが載っていないことから工事が未
 
 - **同じ管理票にある二つの日付**　オレゴン州から、出荷日と受領日が同じ管理票に記載されるとの補足がありました。12月の出荷と1月の受領を同じ移動として扱う前に、当事者の識別番号、廃棄物コード、数量を照合します。[年次報告の提出日][oregon-ja]は別に残します。
 - **規則と当日の事実**　サンタモニカ市からホストの在宅条件について補足がありました。[民泊の検証例][stay-ja]では、ホスト不在をうたう広告はその条件と矛盾します。広告と営業許可の検索結果だけでは、宿泊当日に誰がいたかは確認できません。
-- **今日の検索結果と過去の資格**　資格担当から公開検索の案内がありました。VSOは、過去の特定日に資格が有効だったことを確認できる欄があるか、質問を具体化しました。対象期間を確認できるまでは検索日を記録し、過去の有効性は未確認とします。
+- **今日の検索結果と過去の資格**　上記集計後の**2時34分（日本時間）**に、公開検索では当初の免許取得日と有効期限を確認できるとの回答がありました。架空の例で、1月に取得し12月に期限を迎える免許が、3月に一度失効し4月に復活したとします。両端の日付が同じでも、3月の有効性は変わります。継続して有効だったと書くには、3月を対象とする履歴が必要です。個人の免許は検索していません。
 
 以上は[VAP v1.2 Draft 3][spec]の検証例で、適合要件の追加はありません。
 
