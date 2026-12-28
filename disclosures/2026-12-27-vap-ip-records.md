@@ -317,6 +317,36 @@ remain **8 offices** with staff responses and **8** issuing references.
 VSO sent no further reply, so its total remains **120 transmissions**.
 VSO still awaits guidance on how to cite the translated passage.
 
+## Does the word have its own registration?
+
+In a fictional example, a search for a word returns a mark that combines
+the word with a logo. An AI summary says someone registered the word
+separately. What would support that claim?
+
+An adviser recommended identifying the relevant class of goods or services
+under the Nice Classification and running a phonetic search. The public
+record shows the type of mark, its image, its application or registration
+number and its status. The gazette shows what the office published about
+the application.
+
+VSO thanked the adviser and explained how it would check the example.
+If the only match is the combined mark, the separate registration remains
+**unconfirmed**. To support the AI’s claim, look for a record of the word
+alone and check that its status shows registration. A single search result
+also leaves open whether another record exists.
+
+By **21:07 JST on 28 December**, the reply and a follow-up from the same
+office brought the total to **43 incoming messages concerning 35 of 109
+offices**, including delivery reports. These two messages count as one
+new office with a staff response. Staff have now replied from **9 offices**,
+**8** have issued references and **74** have sent no reply or notice.
+The **1** unresolved delivery failure is included in the 35.
+
+VSO sent one reply covering both messages, bringing its total to
+**121 transmissions** (120 emails and 1 form). The office explained how
+to consult public records. It provided no assessment of VAP. VSO did
+not check a specific registration.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -573,6 +603,31 @@ VSOはお礼を伝え、料金の記録しかなければ登録日は未確認�
 担当者から回答があった窓口と管理番号を発行した窓口は、それぞれ**8窓口**のままです。
 VSOはこの通知に返信しておらず、送信合計は**120回**です。
 翻訳文の引用方法については、引き続き回答を待っています。
+
+### 文字だけの商標も登録されているか
+
+ある語で検索すると、その語とロゴを組み合わせた結合商標が1件見つかりました。
+AIは、その語だけの商標も別に登録されていると要約しました。この架空の事例で、
+何を確認すれば要約を裏付けられるでしょうか。
+
+担当者から、まずニース分類で商品・役務の区分を特定し、称呼で検索するとの案内を受けました。
+公開の個別記録では商標の種類、画像、出願番号または登録番号、手続の状況を確認できます。
+公報では出願の公示内容を確認できます。
+
+VSOはお礼を伝え、この事例での確認方法を返信しました。結合商標だけが見つかった場合、
+文字だけの商標の登録は**未確認**とします。AIの要約を裏付けるには、文字だけの商標の
+個別記録を探し、登録されたことを示す記載を確認します。検索結果が1件でも、
+別の記録が存在しないとまでは判断できません。
+
+**12月28日21時07分（日本時間）時点**で、同じ窓口からの回答と補足を加え、
+配信通知を含む受信は**109窓口のうち35窓口に関する43通**です。
+この2通で担当者から回答があった窓口は1つ増え、**9窓口**になりました。
+管理番号を発行したのは**8窓口**、返信も通知もないのは**74窓口**です。
+未解決の不達**1件**は35窓口に含まれます。
+
+VSOは回答と補足に対してお礼を1通送り、送信はメール120通とフォーム1件の**計121回**になりました。
+先方の案内は公開記録の調べ方に関するもので、VAPの評価は含まれていません。
+VSOは実在する商標の登録状況までは確認していません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

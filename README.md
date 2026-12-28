@@ -626,6 +626,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [One more notification on an existing enquiry](./disclosures/2026-12-27-vap-ip-records.md#one-more-notification-on-an-existing-enquiry)
   explains why the message count rose while the number of responding offices stayed the same.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#同じ照会への追加通知)).
+  [Does the word have its own registration?](./disclosures/2026-12-27-vap-ip-records.md#does-the-word-have-its-own-registration)
+  shows how to check a word found in a combined mark and updates the totals for 109 offices.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#文字だけの商標も登録されているか)).
   [Did the correction add an application?](./disclosures/2026-12-27-vap-ip-records.md#did-the-correction-add-an-application)
   Check the application number and the field that changed across the two bulletin issues.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#訂正で出願がもう1件増えたか)).
