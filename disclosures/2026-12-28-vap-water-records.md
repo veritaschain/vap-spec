@@ -71,6 +71,20 @@ The 12 countries are destinations in this round. Some offices belong to
 authorities we contacted previously on other subjects. These totals exclude
 the [earlier 36 product recovery enquiries][previous].
 
+## Which date does the register show?
+
+A municipal water office answered our question about contractor renewals
+on 28 December. Its public list pairs a designation number with an expiry
+date. The office does not publish the date it received a renewal application.
+
+A reviewer can cite the expiry date and the version of the list consulted.
+If an AI summary also gives an application date, ask for a dated receipt or
+leave the date unverified. A listing alone cannot establish that the
+contractor completed any particular connection.
+
+This was a staff reply to one of the 37 enquiries above. It explained the
+available records and offered no assessment of VAP.
+
 ## 日本語
 
 ### 6月中に給水接続工事は12件すべて完了したか
@@ -125,6 +139,19 @@ VAPへの支持・承認はいずれも確認されていません。
 12か国は今回の送信先を国ごとに数えたものです。以前に別の分野で照会した
 行政機関の別部署も含みます。[製品回収に関する先行照会36通][previous]とは
 分けて集計しました。
+
+### 公開名簿で確認できる日付
+
+12月28日、自治体の水道担当部署から指定更新について回答がありました。
+指定工事事業者の公開名簿では、指定番号と指定の有効期限を照合できます。
+この自治体は更新申請の受付日を公表していません。
+
+名簿で確認した有効期限には、参照した名簿の版を添えます。AIの要約に受付日も
+記載されていれば、受付日を示す控えなどを別途確認し、根拠がなければ未確認と
+します。名簿への掲載だけでは、個別の工事が完了したかも分かりません。
+
+上記37通のうち1通に対する担当者の回答です。公開資料の読み方に関する案内で、
+VAPの技術評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/71a9fe065409695e56dff8171c6fe455295c77cb/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/71a9fe065409695e56dff8171c6fe455295c77cb/experiments/decision-and-outcome-worksheet.md
