@@ -386,7 +386,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   up, but one record belongs to a different load.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-waste-tracking.md#enquiry-results)
-  cover 41 additional public offices in Japan.
+  list 41 offices in Japan contacted on 27 December and 50 more across
+  nine countries and territories on 28 December.
   [What does each waste record establish?](./disclosures/2026-12-27-vap-waste-tracking.md#what-does-each-waste-record-establish)
   Four offices explained how to check permits, disposal records and figures for waste generation.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#廃棄物の記録からどこまで分かるか)).
