@@ -367,6 +367,41 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Did the registered lender send this message?](./disclosures/2026-12-27-vap-lender-registers.md)
+  Compare two registers with the same number, then check what a later
+  contact update can tell you about the original sender.
+  ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-lender-registers.md#enquiry-results)
+  cover 21 additional offices in Japan, New Zealand and the Isle of Man.
+
+- [Does a missing return copy mean the waste went untreated?](./disclosures/2026-12-27-vap-manifest-return.md)
+  Check a late record against the right shipment, then count the manifests
+  issued, treatments recorded and return copies available in March.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-manifest-return.md#enquiry-results)
+  cover 19 additional municipal offices in Japan.
+
+- [Did the facility recycle all 10 tonnes?](./disclosures/2026-12-27-vap-waste-tracking.md)
+  Review a corrected receipt and two recycling records. The quantities add
+  up, but one record belongs to a different load.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-waste-tracking.md#enquiry-results)
+  cover 41 additional public offices in Japan.
+
+- [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
+  Two nights, two units and one renewal receipt. Check each night against the
+  register, then decide what the evidence says about the traveller’s deposit.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-travel-registers.md#enquiry-results)
+  cover 112 additional offices in 29 countries and territories.
+
+- [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
+  A corrected record points to the maintenance log instead of the gate latch.
+  Compare the two versions before counting how many fixes were verified.
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#日本語))
+  [Enquiry results](./disclosures/2026-12-27-vap-child-care-oversight.md#enquiry-results)
+  cover 92 additional offices in 19 countries and territories.
+
 - [Was the registration active on 12 May?](./disclosures/2026-12-27-vap-nursing-registration.md)
   Two searches show the same nurse as active. A later correction changes
   the answer for one day while leaving a gap in the registration history.

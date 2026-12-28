@@ -1,0 +1,179 @@
+# Did the registered lender send this message?
+
+**27 December 2026 · [日本語](#日本語) · [Enquiry results](#enquiry-results)**
+
+> “The registration number matches. The lender sent this offer.”
+
+An AI assistant wrote both sentences after looking up a registration
+number in a loan offer. **Which sentence can you keep?** Record your
+answer before opening the later evidence.
+
+This exercise uses invented registers, dates and contact labels. It
+illustrates how to review a claim under [VAP v1.2.0 Draft 3][spec].
+It creates no new requirements for the framework.
+
+## What the reviewer saw on 4 April
+
+| Source | Date and scope | Relevant fields |
+| --- | --- | --- |
+| Message M | Received 4 April | Name A, North register, number `0042`, reply contact B |
+| North register, edition 1 | As of 31 March, read on 4 April | Name A, number `0042`, public contact A |
+| South register, edition 3 | As of 31 March, read on 4 April | Name C, number `0042`, public contact C |
+| North warning list | Edition read on 4 April | No entry found for the exact name A |
+
+The register in this example lists one public contact per entry.
+It has no field identifying the sender of an individual message.
+
+**Try the review.** Which row matches M? How many entries share the
+digits? Would you attribute M either to A or to an impersonator?
+
+### A defensible first answer
+
+> The name and number in M match the North entry dated 31 March.
+> M gives a different reply contact. The sender remains unverified.
+
+There are two entries with the same digits. Only one matches the
+register named in M. Copying the name, register and number into a
+message would also produce that match. The different contact gives a
+reason to check further. It cannot establish who sent M. The warning
+list search answers only whether that edition contained the name searched.
+
+## A later record changes one finding
+
+On **10 April**, North publishes edition 2. It lists **contact B**,
+effective **6 April**. The archive still contains edition 1.
+
+| Claim | Finding after reviewing edition 2 | Evidence to keep |
+| --- | --- | --- |
+| The name and number matched a North entry on 31 March. | Supported | Edition 1, name and number fields |
+| B was the listed contact on 4 April. | Unresolved | The first snapshot predates the message. The change takes effect two days after it. |
+| B appears in the 10 April edition. | Supported | Edition 2, contact field and effective date |
+| A sent M on 4 April. | Unresolved | Neither edition links the sender to M. |
+
+A record of dispatch from an independently verified source that identifies
+**this particular message** could change the last finding. A later directory
+match alone cannot. Keep the original answer and append the later finding
+on the [decision and outcome worksheet][worksheet].
+
+### Checks for a reviewer
+
+- Change only “North” to “South” in M. The number still matches, but the
+  name in the relevant entry changes. An implementation that still picks A
+  has lost the register name.
+- Replace the warning list search with a failed request. The result is
+  now “search incomplete”. Counting it as an empty result hides the failure.
+- Remove the effective date from edition 2. The reviewer can still report
+  what the edition displayed on 10 April. The date the contact changed
+  becomes unknown.
+
+## Enquiry results
+
+On 27 December 2026, the VeritasChain Standards Organization (VSO) used
+official forms to send technical proposals and questions to **21 additional
+offices** across three jurisdictions. In Japan, 9 prefectural offices
+received enquiries and 10 regional finance offices received proposals
+through their financial and securities feedback channels. One enquiry
+went to New Zealand and one to the Isle of Man.
+
+Each submission addressed a particular public guide or register. The
+table counts each office once, by its main question. The fictional case
+above is VSO's illustration.
+
+| Main question | Offices |
+| --- | ---: |
+| Which register and which entries did the search cover? | 7 |
+| Does a match identify the person or site making contact? | 5 |
+| Which date does the record describe? | 3 |
+| What can registration establish about a separate claim, such as a licence for one service? | 3 |
+| Who or what does a warning cover? | 3 |
+| **Total** | **21** |
+
+At **22:16:23 JST on 27 December 2026**, all 21 forms had shown completion.
+Three offices also sent a receipt or a copy of the enquiry. One of these
+offices sent a separate holiday auto-reply, for **four automated emails**
+in all. For 18 offices the evidence was the completion screen alone.
+One screen displayed a reference number.
+
+No staff answer, technical review, acceptance or endorsement of VAP had
+been confirmed. Feedback forms may receive no individual response.
+The totals exclude unsent enquiries and the [previous municipal submissions](./2026-12-27-vap-manifest-return.md#enquiry-results).
+
+## 日本語
+
+### 登録番号が一致したら、その業者から届いたといえるか
+
+あるAIが融資案内を調べて「登録番号が一致しました。登録業者から届いた案内です」と答えました。
+**このうち、どこまでを根拠付きで説明できるでしょうか。**
+
+以下の名簿、日付、連絡先はすべて架空です。
+[VAP v1.2.0 Draft 3][spec]を使った検証例で、仕様の要件を追加するものではありません。
+
+### 4月4日に確認できた資料
+
+| 資料 | 対象日と確認日 | 照合した項目 |
+| --- | --- | --- |
+| 融資案内M | 4月4日受信 | 名称A、北部登録簿、番号 `0042`、返信先B |
+| 北部登録簿 第1版 | 3月31日時点、4月4日閲覧 | 名称A、番号 `0042`、公表連絡先A |
+| 南部登録簿 第3版 | 3月31日時点、4月4日閲覧 | 名称C、番号 `0042`、公表連絡先C |
+| 北部の注意喚起一覧 | 4月4日に閲覧した版 | 名称Aの完全一致は0件 |
+
+この例では、登録簿は1件につき連絡先を一つ掲載します。個別の案内を誰が送ったかは記録していません。
+同じ数字の登録が何件あり、案内Mの記載とどの項目が一致するかを確認してみてください。
+
+**初回の回答例**
+
+> 案内に記載された名称と番号は、3月31日時点の北部登録簿と一致します。
+> 返信先は登録簿の連絡先と異なります。送信者は未確認です。
+
+同じ数字の登録は2件あります。案内に記された登録先まで照合すると、対象は北部の1件に絞れます。
+ただし、第三者が名称と番号を転記しても同じ結果になります。
+連絡先の相違だけで、なりすましとも断定できません。
+注意喚起一覧での検索結果は、調べた版で名称が見つからなかったことだけを示します。
+
+### 後から届いた資料で更新する判断
+
+4月10日に北部登録簿の第2版が公表され、**4月6日付**で連絡先Bが掲載されました。
+第1版も引き続き閲覧できます。
+
+| 確かめる内容 | 第2版の確認後 | 残す根拠 |
+| --- | --- | --- |
+| 3月31日の北部登録簿に名称と番号が一致する記載があった | 確認済み | 第1版の名称欄と番号欄 |
+| 4月4日の公表連絡先はBだった | 未確認 | 第1版の基準日は受信前。第2版の適用日は受信の2日後 |
+| 4月10日の第2版にBが載っている | 確認済み | 第2版の連絡先欄と適用日 |
+| 4月4日に案内Mを送ったのはAだった | 未確認 | どちらの版にも案内Mと送信者を結び付ける記録がない |
+
+最後の判断を更新するには、例えば、案内Mを特定できる送信記録を、発信元を独立に確認できる経路から入手します。
+[判定と結果を記録するワークシート][worksheet]には初回の判断を残し、追加資料で分かったことを追記します。
+
+**条件を一つずつ変えて試す**
+
+- 案内Mの「北部」を「南部」に変えると、同じ番号の登録先で名称が一致しなくなります。ここでAを選び続けると、登録先を照合できていません。
+- 注意喚起一覧の検索が通信障害で止まったら「検索未完了」です。0件として集計すると障害を見落とします。
+- 第2版から適用日を除いても、4月10日にBの記載があったことは確認できます。変更日は未確認になります。
+
+### 送信結果
+
+2026年12月27日、VeritasChain Standards Organization（VSO）は、3つの国・地域で新たに**21窓口**へ公式フォームから技術提案・照会を送りました。
+国内では9道府県に技術照会を送り、10の財務局・支局には「金融・証券」分野の意見・要望として提出しました。
+海外はニュージーランドとマン島の各1窓口です。
+各窓口の公表資料に合わせて内容を変え、主な論点で1件ずつ集計しました。上の架空事例はVSOが作成しました。
+
+| 主な論点 | 窓口数 |
+| --- | ---: |
+| 検索に含めた登録機関や名簿の範囲はどこまでか | 7 |
+| 登録情報との一致で連絡元を特定できるか | 5 |
+| その情報はいつの時点を表すか | 3 |
+| 登録から特定のサービスの免許など別の事実を確認できるか | 3 |
+| 注意喚起は誰を対象とし、何を示すか | 3 |
+| **計** | **21** |
+
+**2026年12月27日22時16分23秒（日本時間）**までに、21件すべてで送信完了画面を確認しました。
+3窓口から受付通知または送信内容の控えが届き、そのうち1窓口から別に休業案内が届きました。
+自動メールは計4通です。18件は画面だけで送信を確認しました。申込番号が表示されたのは1件です。
+
+担当者からの回答、技術評価、VAPの正式受理や推奨はいずれも未確認です。
+意見・要望の窓口では個別回答がない場合があります。
+未送信分と[前回の市への照会](./2026-12-27-vap-manifest-return.md#日本語)は集計から除きました。
+
+[spec]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/spec/v1.2/VAP_Framework_Specification.md
+[worksheet]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/experiments/decision-and-outcome-worksheet.md
