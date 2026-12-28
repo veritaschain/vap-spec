@@ -378,6 +378,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which plots do the completion reports cover?](./disclosures/2026-12-29-vap-partial-completion.md)
+  Compare two filings with a four-plot map. Test an overlap, a late filing and a revised boundary.
+  ([日本語](./disclosures/2026-12-29-vap-partial-completion.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-partial-completion.md#enquiry-results) cover 36 offices in 11 Japanese prefectures.
+
 - [Does a missing attachment mean the plan was never filed?](./disclosures/2026-12-29-vap-referenced-records.md)
   Test a reference to an earlier drawing against two premises, a revision and a later copy.
   ([日本語](./disclosures/2026-12-29-vap-referenced-records.md#日本語))
