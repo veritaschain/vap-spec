@@ -83,6 +83,19 @@ VSO had received neither a reply nor a failure notice. VSO sent **94
 emails** (92 enquiries and 2 replies). The office gave no assessment of
 VAP.
 
+## Is the record for a home or a centre?
+
+An office acknowledged the enquiry and indicated when to expect a
+reply. VSO could not establish whether the notice was automatic.
+VSO awaits guidance on the fictional case. If a record identifies a certified
+family child care home, retain the category shown. To describe a licensed
+centre, look for an entry covering that category on the date in question.
+
+At **23:16 JST on 28 December 2026**, **1 of 92** offices had provided **2** staff
+replies, **21** had sent automatic notices only and **1** had sent the
+timing notice. For **69**, VSO had seen neither a reply nor a failure
+notice. VSO sent **94 emails** (92 enquiries and 2 replies).
+
 ## 日本語
 
 ### 検査担当者が改善を確認したのはどちらか
@@ -154,6 +167,16 @@ VSOは、人数を示す前に対象月と年齢区分の両方を確認する�
 **12月28日11時07分（日本時間）時点**で、**92窓口のうち1窓口**の担当者から
 **計2通**の返信がありました。自動通知のみが**21窓口**、返信も不達通知もないのが**70窓口**です。
 VSOの送信は照会92通と返信2通の**計94通**です。VAPの評価は報告されていません。
+
+### 記録から確認できる保育の区分は何か
+
+窓口から受付と回答時期の目安が届きました。自動送信かどうかは確認できません。
+VSOは架空の事例への回答を待っています。家庭での保育に関する認定記録から確認できるのは
+その区分です。要約が認可保育施設と記す場合は、対象日にその区分に該当したと分かる記録が必要です。
+
+**2026年12月28日23時16分**（日本時間）時点で、**92窓口**のうち**1窓口**から担当者の返信**2通**が届きました。
+自動通知のみが**21窓口**、今回の時期の案内のみが**1窓口**、返信も配信失敗通知もないのが
+**69窓口**です。VSOの送信は照会92通と返信2通の**計94通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/experiments/decision-and-outcome-worksheet.md

@@ -373,6 +373,21 @@ is included in the 36. With this thank-you, VSO sent **122 transmissions**
 (121 emails and 1 form). The office gave guidance on sources. It did
 not evaluate VAP. VSO did not inspect an actual model run.
 
+## Which script does the mark use?
+
+An office that had acknowledged receipt directed VSO to public records
+of published applications and registrations. VSO thanked the office and
+explained the check. Use the Latin transcription to find the entry, then
+inspect the image in that record. Record whether the image belongs to a
+published application or a registration. The same search can return both.
+
+At **23:16 JST on 28 December 2026**, the reply brought the total to **45 messages
+concerning 36 of 109 offices**, including delivery reports. Staff had
+replied from **11 offices**, **8** had issued references and **73** had
+sent no reply or notice. The **1** unresolved failure is included in
+the 36. VSO sent **123 transmissions** (122 emails and 1 form).
+The reply gave no finding on a specific mark or on VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -676,6 +691,19 @@ VSOはお礼を伝え、出願番号、公報の号数と発行日、各資料�
 VSOの送信はお礼を含めてメール121通とフォーム1件の**計122回**です。
 先方の案内は資料に関するもので、VAPの評価は含まれていません。
 VSOは実際のモデルの実行記録までは確認していません。
+
+### 商標の文字体系は何で確認できるか
+
+受付通知が届いていた窓口から、公開された出願と登録商標を検索できるデータベースの
+案内がありました。VSOはお礼を伝え、照合手順を説明しました。ラテン文字への転写を
+手掛かりに該当の記録を探し、画像で文字体系を確かめます。両方が検索結果に出るため、
+画像が出願公開と登録のどちらの記録に属するかも残します。
+
+**2026年12月28日23時16分**（日本時間）時点で、配信報告を含む受信は**109窓口中36窓口に関する45通**です。
+担当者から返信があったのは**11窓口**、受付番号を発行したのは**8窓口**、返信も通知も
+なかったのは**73窓口**です。未解消の配信失敗**1件**は36窓口に含めています。
+VSOはメール122通とフォーム1件の**計123件**を送信しました。
+回答に個別の商標の確認結果やVAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

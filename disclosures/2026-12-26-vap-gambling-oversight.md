@@ -96,6 +96,25 @@ refer to **one form submission** to an existing contact. VSO described
 a fictional warning and asked for public guidance. The office confirmed
 receipt. The question about evidence of display remains open.
 
+## Which sign was on display?
+
+An office that had acknowledged receipt sent an automated progress
+notice for the same enquiry. VSO sent no reply. The question remains
+open. The print order names the revision to be printed. To check the
+AI’s claim about each entrance, look for a dated record of the version
+on display at that entrance.
+
+In a separate exchange, VSO clarified how a reviewer could distinguish
+approval of a set of rules from permission covering a particular site.
+VSO awaits guidance on what record would establish the latter.
+
+At **23:16 JST on 28 December 2026**, staff at **2 of 67** bodies had asked for
+clarification or directed VSO to a form. Another **12** had sent
+acknowledgements or routing notices only and **6** had sent closure
+or absence notices only. Delivery remained unconfirmed for **46** and
+both attempts failed for **1**. VSO sent **73 emails** (71 enquiries
+and 2 replies) and submitted **1** form. No office reported a VAP test.
+
 ## 日本語
 
 ### 変更を承認したのは本当に2人か
@@ -179,6 +198,20 @@ VSOはお礼のメールを**1通**返信しました。この時点ではフォ
 **12月28日18時42分（日本時間）**、VSOは案内されたフォームから、架空の警告表示の例について
 公開資料の案内を求めました。完了画面と受付メールは、既存の照会先への**同じ1件の送信**を示します。
 当局から受信確認が届きました。表示の証拠に関する質問への回答はまだありません。
+
+### どの掲示物が現場に出ていたか
+
+受付済みの照会に自動で進捗通知が届きました。VSOは返信せず、回答を待っています。
+印刷の発注書から分かるのは発注した版です。各入口に改訂版を掲示したというAIの記述を
+確かめるには、入口ごとに掲示した版と日付が分かる記録を探します。
+
+別の照会では、規則の承認と特定の場所での許可をどう区別するか、VSOが例を補足しました。
+後者の根拠となる記録について回答を待っています。
+
+**2026年12月28日23時16分**（日本時間）時点で**67機関**のうち、**2機関**の担当者から質問の具体化の依頼か
+フォームの案内が届きました。受付・転送通知のみ**12機関**、休業・不在通知のみ**6機関**、
+到達未確認**46機関**、2回とも配信失敗**1機関**です。VSOの送信は照会71通と返信2通の
+**計73通**で、別にフォームで**1件**提出しました。VAPを試験したとの報告はありません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md

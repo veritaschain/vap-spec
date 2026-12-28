@@ -48,6 +48,20 @@ Delivery to the 11 email recipients remains unconfirmed. VSO has no evidence of 
 acceptance, technical assessment or endorsement. The figures exclude unsent enquiries
 and the [earlier property enquiries][previous].
 
+## Who hosted the open house?
+
+An office directed VSO to a public directory and a license lookup.
+VSO thanked the office and explained how it would use them. In the
+fictional listing, the host runs the open house. Look up the person
+and read the license type before describing the host as a broker.
+If the entry says sales associate, the broker title remains unverified.
+The office gave no finding about an individual.
+
+At **23:16 JST on 28 December 2026**, **1 of 12** offices had replied. VSO had
+**1** form submission confirmation and **10** email enquiries with
+delivery unconfirmed. VSO sent **12 emails** (11 enquiries and 1 reply)
+and submitted **1** form.
+
 ## 日本語
 
 ### 5月7日の掲載時点で、担当者はどの仲介会社に所属していたか
@@ -88,6 +102,17 @@ AIの要約にある記述を確認する際に参照できる公開資料を尋
 **日本時間20時10分12秒時点**で、送信済みメール11通の原本と公式フォーム1件の送信完了表示を確認しました。
 今回の12窓口から担当者の回答、メールでの受信確認、不達通知はいずれも届いておらず、メール11通の到達は未確認です。
 正式受理、技術審査、推奨を示す連絡はありません。未送信分と[前回の不動産分野の照会][previous-ja]は今回の集計から除外しました。
+
+### 内覧会を担当した人の免許区分は何か
+
+窓口から公開名簿と免許検索の案内がありました。VSOはお礼を伝え、使い方を説明しました。
+架空の物件広告には内覧会の担当者が登場します。担当者をブローカーと記す前に、本人の
+免許区分を調べます。名簿の記載が営業担当者（sales associate）なら、
+ブローカーの資格は未確認です。先方から個人の資格に関する判断は示されていません。
+
+**2026年12月28日23時16分**（日本時間）時点で、**12窓口**のうち担当者から返信があったのは**1窓口**です。
+フォームの送信確認が**1件**、メールの到達未確認が**10件**です。
+VSOは照会11通と返信1通の**計12通**を送り、別にフォームで**1件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/0166372292dc86d4384f63fe2482a549dd0c8f17/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/0166372292dc86d4384f63fe2482a549dd0c8f17/experiments/decision-and-outcome-worksheet.md

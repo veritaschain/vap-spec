@@ -373,6 +373,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-28-vap-property-credentials.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-property-credentials.md#enquiry-results)
   cover 12 real estate licensing offices in 12 US states.
+  [Who hosted the open house?](./disclosures/2026-12-28-vap-property-credentials.md#who-hosted-the-open-house)
+  Check the license type before describing the host as the broker.
+  ([日本語](./disclosures/2026-12-28-vap-property-credentials.md#内覧会を担当した人の免許区分は何か)).
 
 - [Whose number is on the plan?](./disclosures/2026-12-28-vap-project-credentials.md)
   A firm number appears beside a surveyor’s name. Trace the credential
@@ -390,6 +393,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-28-vap-register-searches.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-register-searches.md#enquiry-results)
   cover 66 regulatory offices in eight jurisdictions.
+  [Whose credential does the entry describe?](./disclosures/2026-12-28-vap-register-searches.md#whose-credential-does-the-entry-describe)
+  Check the title as displayed and whether the holder is a facility or a practitioner.
+  ([日本語](./disclosures/2026-12-28-vap-register-searches.md#名簿は誰のどの資格を示しているか)).
 
 - [Was the therapist licensed on the visit date?](./disclosures/2026-12-28-vap-therapy-registers.md)
   Compare the visit log with a later lookup and the license history.
@@ -524,6 +530,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did a change of name mean a new licence?](./disclosures/2026-12-27-vap-travel-registers.md#did-a-change-of-name-mean-a-new-licence)
   A list can show the new name while leaving the reason for the change open.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#名称の変更で新たな許可が出たといえるか)).
+  [Whose permit covers the stay?](./disclosures/2026-12-27-vap-travel-registers.md#whose-permit-covers-the-stay)
+  An old listing can still display a permit after a property changes hands.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#宿泊日に有効な許可は誰のものか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -537,6 +546,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which age group has places?](./disclosures/2026-12-27-vap-child-care-oversight.md#which-age-group-has-places)
   The next check is whether the source covers the requested month and age group.
   ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#どの年齢の子どもを受け入れられるか)).
+  [Is the record for a home or a centre?](./disclosures/2026-12-27-vap-child-care-oversight.md#is-the-record-for-a-home-or-a-centre)
+  Receipt leaves the distinction between a certified home and a licensed centre open.
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#記録から確認できる保育の区分は何か)).
 
 - [Was the registration active on 12 May?](./disclosures/2026-12-27-vap-nursing-registration.md)
   Two searches show the same nurse as active. A later correction changes
@@ -641,6 +653,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which class list did the model receive?](./disclosures/2026-12-27-vap-ip-records.md#which-class-list-did-the-model-receive)
   explains how to compare the published classes with the input to a particular run.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#モデルに渡されたのはどの区分一覧か)).
+  [Which script does the mark use?](./disclosures/2026-12-27-vap-ip-records.md#which-script-does-the-mark-use)
+  A transcription helps locate the entry. The image shows the script used in the mark.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#商標の文字体系は何で確認できるか)).
   [Did the correction add an application?](./disclosures/2026-12-27-vap-ip-records.md#did-the-correction-add-an-application)
   Check the application number and the field that changed across the two bulletin issues.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#訂正で出願がもう1件増えたか)).
@@ -690,6 +705,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How will the summary identify the site?](./disclosures/2026-12-26-vap-food-safety.md#how-will-the-summary-identify-the-site)
   A warehouse code connects a claim about an inspection to the record for that site.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#要約で検査対象の事業所をどう示すか)).
+  [Which product name appeared in the summary?](./disclosures/2026-12-26-vap-food-safety.md#which-product-name-appeared-in-the-summary)
+  Compare the correction with the saved output. Establishing the model input takes another record.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#要約に残った商品名はどの版のものか)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -702,6 +720,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [One question, two records of receipt](./disclosures/2026-12-26-vap-gambling-oversight.md#one-question-two-records-of-receipt)
   The completion page and email refer to the same form.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#質問は1件受付の記録は2つ)).
+  [Which sign was on display?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-sign-was-on-display)
+  A print order identifies the intended version. A display claim also needs a place and date.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#どの掲示物が現場に出ていたか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
@@ -739,6 +760,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Why did the old deadline appear?](./disclosures/2026-12-25-vap-public-procurement.md#why-did-the-old-deadline-appear)
   Compare the saved form the AI used with the official version in force when it answered.
   ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#旧締切日が回答に残ったのはなぜか)).
+  [Did the office register the enquiry?](./disclosures/2026-12-25-vap-public-procurement.md#did-the-office-register-the-enquiry)
+  An office explained the filing requirements. The question about the affected lot remains open.
+  ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#照会は正式に登録されたか)).
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
@@ -769,6 +793,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which signatures did the registrar specify?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-signatures-did-the-registrar-specify)
   The registrar specified handwritten or electronic signatures. VSO asked whether a digital certificate is required.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#登録官が示した署名の選択肢)).
+  [Which posting result applies to the invoice?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-posting-result-applies-to-the-invoice)
+  The latest timestamp alone cannot settle a conflict between two posting records.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#どの処理結果がその請求書に適用されたか)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·
@@ -782,6 +809,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The [18:17 JST update](./disclosures/2026-12-24-vap-property-enquiries.md#enquiries-sent-on-24-december) includes
   40 new enquiries to real estate, valuation and housing authorities. By 18:17 JST, VSO had sent
   **146 enquiry emails** and used **three web forms**. One staff reply concerned the scope of an office’s work.
+  [Which sales did the appraiser choose?](./disclosures/2026-12-24-vap-property-enquiries.md#which-sales-did-the-appraiser-choose)
+  The rounded value can stay the same when the appraiser replaces a sale.
+  ([日本語](./disclosures/2026-12-24-vap-property-enquiries.md#鑑定人が選んだ取引事例はどれか)).
 - [Which version of an AI summary did the reviewer see?](./disclosures/2026-12-24-vap-enquiries.md)
   Compare a change to a resolution with a change to the summary sent to members
   ([日本語](./disclosures/2026-12-24-vap-enquiries.md#日本語)).

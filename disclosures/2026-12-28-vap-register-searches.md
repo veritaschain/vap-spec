@@ -82,6 +82,24 @@ notice. VSO had seen no delivery failure, staff answer, technical
 assessment or formal acceptance in this round. Automated notices do
 not indicate endorsement. Contact details and correspondence remain private.
 
+## Whose credential does the entry describe?
+
+Two offices pointed VSO to public sources. VSO thanked each office and
+explained how a reviewer could check two fictional directory entries.
+
+- **Title.** Keep the credential as displayed beside the AI wording.
+  A change from nutritionist certification to dietitian licensure changes
+  the qualification the directory claims.
+- **Holder.** Find the holder named on the license. An entry for a
+  facility leaves the individual practitioner’s license unverified.
+
+At **23:17 JST on 28 December 2026**, staff at **2 of 66** offices had replied.
+One had already sent a closure notice. The other had sent no notice.
+That leaves **19** with authenticated automatic notices only, **1**
+with an unauthenticated notice and **44** with no observed reply or
+failure notice. VSO sent **68 emails** (66 enquiries and 2 replies).
+Neither reply reported an individual assessment or a test of VAP.
+
 ## 日本語
 
 ### 名簿検索で該当なし。どこまで言えるか
@@ -149,6 +167,22 @@ AIの原文、名簿名と版、照会時刻、検索項目と絞り込み条件
 この窓口の受信は未確認としました。残る**45窓口**では返信も不達通知も確認していません。
 今回の照会で不達通知、担当者からの回答、技術評価、正式受理は確認されていません。
 自動返信はVAPへの支持を示すものではありません。連絡先と個別の通信内容は非公開です。
+
+### 名簿は誰のどの資格を示しているか
+
+2窓口から公開情報の案内が届きました。VSOはそれぞれにお礼を伝え、
+架空の名簿の記載を確かめる方法を説明しました。
+
+- **資格名**　名簿の表記をそのままAIの文と並べます。nutritionistの認定を
+  dietitianの免許と言い換えると、名簿が示す資格の種類まで変わります。
+- **名義**　免許の名義を確認します。施設名義の記録だけでは、個々の施術者が
+  免許を持っているかは未確認です。
+
+**2026年12月28日23時17分**（日本時間）時点で、**66窓口**のうち**2窓口**から担当者の返信がありました。
+一方は休業通知が届いていた窓口、もう一方はそれまで通知のなかった窓口です。
+送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
+返信も配信失敗通知もないのが**44窓口**です。VSOは照会66通と返信2通の**計68通**を送りました。
+いずれの窓口からも個人の資格についての判断やVAPの試験結果は示されていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md
