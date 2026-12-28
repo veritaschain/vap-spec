@@ -378,6 +378,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Seven US state offices replied. What could VSO verify?](./disclosures/2026-12-29-vap-us-state-replies.md)
+  Compare the guidance with VSO’s follow-ups on credentials, waste records and a charity’s expenses.
+  These seven exchanges trace back to existing enquiries.
+  ([日本語](./disclosures/2026-12-29-vap-us-state-replies.md#日本語) ·
+  [Counting method](./disclosures/2026-12-29-vap-us-state-replies.md#how-we-counted-the-exchanges))
+
 - [The register changed on 12 June. Did the licence renew that day?](./disclosures/2026-12-29-vap-registry-dates.md)
   Follow one registration through a list, a renewal notice and a correction.
   ([日本語](./disclosures/2026-12-29-vap-registry-dates.md#日本語))

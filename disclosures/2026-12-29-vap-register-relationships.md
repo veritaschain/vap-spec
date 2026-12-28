@@ -68,6 +68,14 @@ The eight emails refer to submissions already counted. The nine earlier replies 
 One additional form returned to a home page without confirmation and is excluded.
 None of these counts establishes formal acceptance, technical assessment or endorsement of VAP.
 
+## The first staff reply
+
+By **01:54 JST on 29 December 2026**, **1 of the 22 offices** had sent
+a staff reply. It concerned [the issue date of a professional license](2026-12-29-vap-us-state-replies.md#florida).
+VSO replied by email to clarify the fictional example. The original form
+remains one of the **22** submissions. The other **21** offices had yet to
+send a staff reply. The earlier **8** automatic emails remain separate.
+
 ## 日本語
 
 ### 同じ仲介業者の名前があれば、チームへの所属まで分かるか
@@ -129,6 +137,13 @@ AIが「リンは6月8日にシーダーチームに所属していた」と要�
 自動通知は元の照会に紐付け、以前の照会への回答9件は別に集計しました。
 送信後にトップページへ遷移し、完了を確認できなかった1件も除外しました。
 これらの記録はVAPの正式受理、技術審査、推奨を示すものではありません。
+
+### 最初の担当者回答
+
+**2026年12月29日1時54分**（日本時間）までに、**22窓口中1窓口**から
+[専門技術者免許の交付日](2026-12-29-vap-us-state-replies.md#フロリダ州)について回答がありました。
+VSOはメールで架空の例の趣旨を補足しました。元のフォームは提出済みの**22件**の一つです。
+残る**21窓口**は担当者の回答待ちです。先の自動通知**8通**は別に集計しています。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/8d8ca23dda2040434deaa99070e1e420337e0e88/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/8d8ca23dda2040434deaa99070e1e420337e0e88/experiments/decision-and-outcome-worksheet.md
