@@ -204,6 +204,21 @@ automatic notices only, **1** had sent a timing notice that may have been automa
 **68** had sent no reply or failure notice. VSO sent **122 emails**
 (112 enquiries and 10 replies).
 
+## Which unit does the entry cover?
+
+Another office explained that it cannot release information identifying the exact unit.
+VSO thanked the office and confirmed that the example needs no details of a real home.
+
+Suppose a building has two flats. Change only the flat in the advertisement and repeat
+the comparison with a public entry that identifies the building. Both ads still match
+the street address. Record the building match and leave the unit unverified.
+The absence of a unit number gives no reason to declare either flat unregistered.
+
+By **03:05 JST on 29 December 2026**, staff at **10 of 112 offices** had replied.
+**34** offices had sent automatic notices only, **1** had sent a timing notice of
+uncertain origin and **67** had sent no reply or failure notice. VSO sent
+**123 emails** (112 enquiries and 11 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -380,6 +395,19 @@ VSOは資料の案内と補足の両方にお礼を伝えました。「ホス�
 ホストの在宅に関する2通は同じ窓口からの回答です。自動通知のみが**34窓口**、
 自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**68窓口**です。
 VSOは照会112通と返信10通の**計122通**を送りました。
+
+### 登録がどの部屋を指すか
+
+別の窓口から、部屋を特定できる情報は公開できないとの説明がありました。
+VSOはお礼を伝え、実在する住居の詳細は必要ないと回答しました。
+
+架空の建物に部屋が二つあるとします。広告に載せる部屋だけを変え、建物まで分かる公開情報と
+もう一度照合します。どちらの広告でも所在地は一致します。建物の一致を記録し、部屋の一致は
+未確認とします。部屋番号が非公開であることから、どちらかが未登録とは判断できません。
+
+**2026年12月29日3時05分**（日本時間）までに、**112窓口中10窓口**から担当者の回答がありました。
+自動通知のみが**34窓口**、自動送信か不明な回答時期の案内が**1窓口**、
+返信も配信失敗通知もないのが**67窓口**です。VSOは照会112通と返信11通の**計123通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

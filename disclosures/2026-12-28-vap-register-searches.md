@@ -119,7 +119,7 @@ The office identified a source. VSO did not check a person’s licence.
 
 A fourth office pointed VSO to the public search and asked what the enquiry meant.
 VSO gave a fictional service date and asked whether the search shows dates or a history
-that covers it. VSO is awaiting clarification about the fields available.
+that covers it. At 02:30 JST, VSO was waiting for the list of fields.
 The question requires no personal lookup.
 
 Try two histories. In one, the licence was active in March. In the other, it first
@@ -130,6 +130,22 @@ By **02:30 JST on 29 December 2026**, staff at **4 of 66 offices** had replied.
 **19** had sent authenticated automatic notices only, **1** had sent a notice of
 unverified origin and **42** had sent no reply or failure notice. VSO sent
 **70 emails** (66 enquiries and 4 replies), including the clarification.
+
+## What did the two dates resolve?
+
+The same office confirmed that the search shows the original licensure date and
+the expiry date. VSO thanked the office and explained how it would use those fields.
+This answered the question about the search. No individual licence was checked.
+
+For the March example above, first issue in April rules out coverage by that licence
+in March. First issue in January and expiry in December put the service date within
+the range. A gap could still include that day. Check the status history before
+reporting that the licence was active then.
+
+By **03:05 JST on 29 December 2026**, the number of offices with staff replies remained
+**4 of 66**. **19** had sent authenticated automatic notices only, **1** had sent a
+notice of unverified origin and **42** had sent no reply or failure notice.
+VSO sent **71 emails** (66 enquiries and 5 replies).
 
 ## 日本語
 
@@ -230,7 +246,7 @@ AIの原文、名簿名と版、照会時刻、検索項目と絞り込み条件
 
 4窓口目の担当者から公開検索の案内と、照会の意図を確認したいとの連絡がありました。
 VSOは架空のサービス提供日を示し、その日を含む期間や履歴が検索結果に表示されるかを尋ねました。
-検索でどこまで確認できるかは回答待ちです。個人の免許を調べる必要はありません。
+日本時間2時30分の時点では、検索項目についての回答を待っていました。個人の免許を調べる必要はありません。
 
 3月に免許が有効だった場合と、4月に初めて有効になった場合を比べます。
 今検索するとどちらも有効と表示され得ます。現在の状態だけでは区別できないため、
@@ -239,6 +255,20 @@ VSOは架空のサービス提供日を示し、その日を含む期間や履�
 **2026年12月29日2時30分**（日本時間）時点で、**66窓口中4窓口**から担当者の回答がありました。
 送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
 返信も配信失敗通知もないのが**42窓口**です。VSOの送信は今回の補足を含め、照会66通と返信4通の**計70通**です。
+
+### 二つの日付で何が分かったか
+
+同じ窓口から、公開検索で初回の免許取得日と有効期限が分かると回答がありました。
+VSOはお礼と二つの日付の使い方を伝えました。検索項目についての質問は解決しました。
+個人の免許は調べていません。
+
+上の3月の例では、初回の免許取得が4月なら、その免許は3月のサービス提供日を対象にできません。
+初回の取得が1月で期限が12月なら、提供日はその範囲に入ります。ただし途中で無効だった期間に
+提供日が含まれる可能性があるため、当日有効だったと記載するには状態の履歴を確認します。
+
+**2026年12月29日3時05分**（日本時間）時点で、担当者から回答のあった窓口は**66窓口中4窓口**のままです。
+送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
+返信も配信失敗通知もないのが**42窓口**です。VSOは照会66通と返信5通の**計71通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md

@@ -167,6 +167,26 @@ be identified. A link to the current policy left the revision applied at the tim
 Keep the policy identifier and revision with the decision. When later evidence changes the
 assessment, retain the earlier finding and date the new one.
 
+#### Was the reply late or the information old?
+
+VSO proposed recording how long a lookup took and how old the returned assertion
+was at the decision time. A follow-up added a fourth case to test what the service
+does with an unresolved finding. These are proposed checks with fictional limits.
+
+Allow 3 seconds for a reply and accept an assertion up to **60 seconds old**, inclusive.
+Assume a common clock, no later conflicting evidence and that all other checks pass.
+
+| Case | Observation | Evidence finding | Action in this example |
+| --- | --- | --- | --- |
+| A | Reply in 1 second, age 61 seconds | Stale | Leave the decision open. |
+| B | No reply within 3 seconds | Lookup attempted, age unknown | Leave the decision open. |
+| C | Reply in 1 second, age 60 seconds | Meets the age limit | Proceed. |
+| D | Repeat A or B with a temporary hold available | Keep the original finding from A or B | Place the item on hold. |
+
+A log that records only “on hold” loses the reason. For A, the reviewer needs a newer
+assertion. For B, the reviewer first needs a response. If the service never started
+the lookup, neither observation applies.
+
 ### 9. Should a reviewer remove repeated rows?
 
 A delivery discussion and a report review gave two different reasons to keep the original rows.
@@ -346,6 +366,25 @@ VSOは[個人への帰属](2026-12-21-vap-evidence-checks.md#日本語)も問い
 [決済判断の検討](2026-12-19-vap-policy-history.md#日本語)で、規則へのリンクが更新された後に何が分かるかを尋ねました。
 元のアテステーション結果は特定できても、最新版を指すリンクだけでは、決済時に適用した版は不明です。
 判断の記録に規則の識別子と版を残します。後から判明した事実で評価が変わったときは、当時の判断を残し、再評価の日付を添えます。
+
+##### 返答の遅れと情報の古さをどう区別するか
+
+VSOは、照会にかかった時間と、判断時点で回答中の情報が発行から何秒たっていたかを
+別々に記録するよう提案しました。議論の中で、判定を確定できないときの対応を調べる
+4番目の例が加わりました。以下は架空の制限値を使う検証案です。
+
+返答を3秒待ち、情報は発行から**60秒以内**なら期限内とします。各時刻は同じ時計を基準とし、
+判断と矛盾する新たな証拠はなく、他の確認にはすべて合格したと仮定します。
+
+| 例 | 観測したこと | 根拠の判定 | この例での対応 |
+| --- | --- | --- | --- |
+| A | 1秒で返答、発行から61秒 | 期限超過 | 判断を確定しない。 |
+| B | 3秒以内に返答なし | 照会済み、情報の新しさは不明 | 判断を確定しない。 |
+| C | 1秒で返答、発行から60秒 | 期限内 | 処理を進める。 |
+| D | 一時保留が可能な条件でAかBを繰り返す | AかBの判定をそのまま残す | 処理を一時保留する。 |
+
+「保留」とだけ記録すると理由が失われます。Aではより新しい情報が必要で、Bではまず返答が必要です。
+照会自体を始めていなければ、どちらにも該当しません。
 
 #### 9. 重複する行は消してよいか
 

@@ -79,6 +79,22 @@ another record and leave that outcome open in the meantime. By **02:30 JST on 29
 VSO had sent **2 replies** to the **2 offices** that answered. The totals remain
 **31 form submissions** and **10 automated receipts**.
 
+## Which year does the roster cover?
+
+A third office explained that its public roster lists active licences for a particular
+licence year. Staff prepare signed verifications separately on request. VSO thanked
+the office and confirmed that it needed no individual verification.
+
+In a fictional review, move the date in the claim back one licence year. The same
+roster still shows the entry for the year printed on it. The earlier year remains
+unverified. Record the year and the source. Leave the field for a signed verification
+empty unless the reviewer actually has that document.
+
+By **03:05 JST on 29 December 2026**, staff at **3 of 31 offices** had replied to the forms.
+One of those offices also sent an automated receipt. Of the **28** offices without
+a staff reply, **9** sent only a receipt and **19** sent neither. That gives **10**
+automated receipts in all. VSO sent **3 replies** by email.
+
 ## 日本語
 
 ### 名簿の更新日から登録更新日を判断できるか
@@ -148,6 +164,20 @@ VSOはお礼を伝え、申立ての項目ごとに結果を記録する方法�
 最終決定書に記載がない項目は、別の根拠が見つかるまで結果を未確認とします。
 **2026年12月29日2時30分**（日本時間）までに、担当者から回答のあった**2窓口**にVSOが**計2通**返信しました。
 フォームの送信は**31件**、自動通知は**10通**のままです。
+
+### 名簿の対象はどの免許年度か
+
+3窓口目の担当者から、公開名簿は特定の免許年度に有効な免許を掲載し、署名入りの証明書は
+依頼を受けて別途作成するとの説明がありました。VSOはお礼を伝え、個別の証明は不要と回答しました。
+
+架空の例で、確認したい日を一つ前の免許年度に移します。手元の名簿で確認できるのは、
+そこに明記された年度の掲載内容です。前年度の状態は未確認のまま、対象年度と出典を記録します。
+署名入りの証明書の欄は、実際にその文書を入手するまで空欄にします。
+
+**2026年12月29日3時05分**（日本時間）までに、フォームを送信した**31窓口中3窓口**から
+担当者の回答があり、うち1窓口からは自動受付通知も届きました。担当者の回答がない**28窓口**のうち、
+自動通知のみが**9窓口**、どちらもないのが**19窓口**です。自動通知は計**10通**で、
+VSOは担当者にメールで**計3通**返信しました。
 
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/experiments/decision-and-outcome-worksheet.md
 [review]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/disclosures/2026-12-29-vap-publication-review.md
