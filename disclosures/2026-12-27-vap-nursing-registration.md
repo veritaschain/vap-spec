@@ -159,6 +159,28 @@ Two gave guidance about records and **1** reported forwarding the question.
 The **28 notifications** across all routes remain separate. VSO sent **87 emails**
 (84 enquiry emails and 3 replies).
 
+## When did the registration period begin?
+
+An office confirmed that the timestamp establishes licence status at
+the time of the check. It offered no assessment of VSO’s review process.
+VSO thanked the office and explained that it would look for separate
+evidence of the start date.
+
+In VSO’s fictional example, checks on **15 May** and **16 May** each
+produce a report showing the same registration as active. If an AI
+summary uses the report date as the start date, the second check
+moves the claimed start by a day. Retain both dated results and look
+for a record specifying when that period took effect. Until then,
+leave the start date unverified.
+
+By **07:57 JST on 29 December 2026**, staff at **4 of 82 offices** had
+replied. Three explained how to read records and one forwarded a question.
+**21** offices had sent automatic notices only and **57** deliveries
+remained unconfirmed. The same office acknowledged both the enquiry
+and VSO’s reply automatically. The second acknowledgement brings the
+count across all routes to **29 notifications**. VSO sent **88 emails**
+(84 enquiry emails and 4 replies).
+
 ## 日本語
 
 ### 5月12日も登録は有効だったか
@@ -294,6 +316,23 @@ VSOは個人の免許を調べていません。
 2窓口は記録の読み方を案内し、**1窓口**は転送を知らせました。自動通知のみが**22窓口**、
 到達未確認が**57窓口**です。全送信経路の通知**28通**は別に数えています。
 VSOは照会84通と返信3通の**計87通**を送りました。
+
+### 登録期間はいつ始まったか
+
+窓口から、タイムスタンプで確認できるのは照会時点の免許の状態だと説明がありました。
+VSOの確認手順についての評価はありません。VSOはお礼を伝え、登録期間の開始日には
+別の根拠を探すと回答しました。
+
+VSOの架空の例では、**5月15日**と**5月16日**に照会し、両日の報告書に
+同じ登録が有効と表示されます。AI要約が出力日を開始日として使うと、もう一度照会するだけで
+開始日が1日ずれます。両日の確認結果はそれぞれ残し、該当する登録期間の開始日を明記した
+記録を探します。その記録が得られるまで、開始日は未確認です。
+
+**2026年12月29日7時57分**（日本時間）までに、**82窓口中4窓口**から担当者の返信があり、
+3窓口が記録の読み方を案内し、1窓口が照会を転送しました。自動通知のみが**21窓口**、
+到達未確認が**57窓口**です。今回の窓口からは最初の照会とVSOの返信の両方に自動受信確認が
+届きました。2通目を加え、全送信経路の通知は**29通**です。
+VSOは照会84通と返信4通の**計88通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md

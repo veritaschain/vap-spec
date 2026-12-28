@@ -481,6 +481,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which title belongs to each person on the plan?](./disclosures/2026-12-28-vap-project-credentials.md#which-title-belongs-to-each-person-on-the-plan)
   The office forwarded the question. VSO is waiting to learn which field distinguishes the titles.
   ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#図面の二人の職種はどの欄で見分けるか)).
+  [Which holder and dates does the record cover?](./disclosures/2026-12-28-vap-project-credentials.md#which-holder-and-dates-does-the-record-cover)
+  Check the firm and each person separately, then look for gaps in the licence history.
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#記録は誰の免許をどの期間まで裏付けるか)).
 
 - [What does a search with no matches establish?](./disclosures/2026-12-28-vap-register-searches.md)
   Repeat a license search with one filter removed. Compare the result
@@ -714,6 +717,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did forwarding establish?](./disclosures/2026-12-27-vap-nursing-registration.md#what-did-forwarding-establish)
   A staff member forwarded the question. The dates still need evidence.
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#照会の転送で何が分かったか)).
+  [When did the registration period begin?](./disclosures/2026-12-27-vap-nursing-registration.md#when-did-the-registration-period-begin)
+  Check the same registration twice. Does the claimed start date move with the timestamp?
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#登録期間はいつ始まったか)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.

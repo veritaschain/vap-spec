@@ -141,6 +141,28 @@ an invitation that left receipt unconfirmed and **60** had sent no
 reply or failure notice. VSO sent **77 emails** (75 enquiries and
 2 replies). The **2** form submissions concern one office.
 
+## Which holder and dates does the record cover?
+
+Two offices explained how to search by profession and name. One also
+pointed to a separate business register. VSO thanked each office and
+described how it would check the holder and dates in two fictional plans.
+
+| Claim in an AI summary | What the reviewer finds | What to check next |
+| --- | --- | --- |
+| Every team member holds an architect’s licence. | The number on the plan belongs to the firm. A separate entry identifies one architect. | Match each remaining person to an individual entry before making a claim about the whole team. |
+| The landscape architect held an active licence from first issue through the revision. | The record shows first issue in March and active status at a June lookup. The team revised the plan in May. | Check the history from March through the revision. A record covering only the revision day could settle that day and still leave April open. |
+
+These are VSO’s examples. The offices explained how to find records.
+VSO checked no individual licence.
+
+By **07:57 JST on 29 December 2026**, staff at **4 of 75 offices** had
+replied. Three gave guidance and one forwarded a question. Both new
+replies followed automatic notices, leaving **10** offices with matched
+automatic notices only, **1** with an invitation that left receipt
+unconfirmed and **60** with no reply or failure notice. VSO sent
+**79 emails** (75 enquiries and 4 replies). The **2** form submissions
+still concern one office.
+
 ## 日本語
 
 ### 図面にある番号は誰のものか
@@ -262,6 +284,26 @@ VSOの提案は、図面の改訂日、名簿の検索日、登録情報が対�
 一方は資料の案内、もう一方は転送の連絡でした。照会と照合できた自動通知のみが**12窓口**、
 受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**60窓口**です。
 VSOは照会75通と返信2通の**計77通**を送り、別に同じ窓口へフォームで**2件**提出しました。
+
+### 記録は誰の免許をどの期間まで裏付けるか
+
+2窓口から、職種と氏名で免許を検索する方法の案内がありました。うち1窓口は
+法人を別に検索する方法も案内しました。VSOはそれぞれにお礼を伝え、架空の図面を
+例に、免許の名義と対象期間をどう確認するかを説明しました。
+
+| AI要約の主張 | 確認できた記録 | 次に調べること |
+| --- | --- | --- |
+| チーム全員が建築士免許を持つ。 | 図面の番号は法人名義。個人の登録を確認できるのは建築士1人。 | 全員について記載する前に、残る各人を個人の登録記録と照合する。 |
+| 造園建築士の免許は初回交付から図面の改訂まで継続して有効だった。 | 初回交付は3月、図面の改訂は5月。6月の検索時点では有効だった。 | 3月から改訂日までの履歴を調べる。改訂日だけを裏付ける記録があっても、4月の状態は未確認のまま。 |
+
+表の事例はVSOが作成しました。窓口の案内は検索方法に関するもので、
+VSOは実在する個人の免許を照合していません。
+
+**2026年12月29日7時57分**（日本時間）までに、**75窓口中4窓口**から担当者の返信があり、
+3窓口が資料や検索方法を案内し、1窓口が照会を転送しました。今回の2窓口はいずれも
+先に自動通知を送っていたため、照会と照合できた自動通知のみが**10窓口**、
+受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**60窓口**です。
+VSOは照会75通と返信4通の**計79通**を送り、別に同じ窓口へフォームで**2件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md
