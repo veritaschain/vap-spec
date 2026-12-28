@@ -518,6 +518,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which course did the registrant complete?](./disclosures/2026-12-28-vap-dental-optical-registers.md#which-course-did-the-registrant-complete)
   Public training requirements and an individual course record answer different questions.
   ([日本語](./disclosures/2026-12-28-vap-dental-optical-registers.md#登録記録から特定の講座の修了は分かるか)).
+  [Whose specialty license?](./disclosures/2026-12-28-vap-dental-optical-registers.md#whose-specialty-license)
+  Change the license holder and check which profile can still show the specialty.
+  ([日本語](./disclosures/2026-12-28-vap-dental-optical-registers.md#専門免許は誰のものか)).
 
 - [Which apple lots does the certificate cover?](./disclosures/2026-12-28-vap-agricultural-labels.md)
   Match the product and packing site to the certificate in force on the

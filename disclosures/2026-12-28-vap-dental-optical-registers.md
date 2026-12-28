@@ -90,6 +90,35 @@ had sent closure or absence notices. Delivery remained unconfirmed for
 **40**. VSO sent **49 emails** (48 enquiries and 1 reply). VSO did
 not request anyone’s course history.
 
+## Whose specialty license?
+
+VSO asked how to check a dental specialty that an AI directory inferred
+from a clinic’s description. An office pointed to its public search and
+published rules. Staff explained that the search lists dentist licenses
+and specialty licenses separately. VSO thanked the office and described
+how it would match the specialty entry to the dentist.
+
+Return to the fictional register above, where **P17** identifies a person.
+The clinic advertises a service at East. The directory adds the corresponding
+specialty to P17’s profile. What can a reviewer confirm on 9 June?
+
+| Evidence available | Finding for P17 |
+| --- | --- |
+| Dentist entry for P17 and the clinic’s service page | P17 is listed as a dentist. The specialty remains unverified. |
+| Add P17’s license for that specialty, valid on 9 June | The specialty is verified for P17 on that date. |
+| Change only the specialty license holder to P42 | The specialty is verified for P42. It remains unverified for P17. |
+
+Keep the license type, holder and effective dates together. Even the
+second case leaves availability at East on 9 June open. VSO did not
+check any individual license or appointment schedule.
+
+**Published follow-ups as of 04:49 JST on 29 December 2026.** This note
+now documents staff replies from **2 of 48 offices**. One had already
+acknowledged receipt automatically, so **6 of the 7** offices that sent
+automatic notices appear here with only those notices. VSO sent **50 emails**
+across the exchanges documented here (48 enquiries and 2 replies).
+Neither staff response assessed VAP.
+
 ## 日本語
 
 ### 名簿から専門資格者の人数は分かるか
@@ -164,6 +193,30 @@ AIを使った案内サービスが、登録簿の2行を根拠に「この診�
 **2026年12月29日0時03分**（日本時間）時点で、**48窓口**のうち担当者の返信が**1窓口**、
 自動受付が**4窓口**、休業・不在通知が**3窓口**、到達未確認が**40窓口**です。
 VSOの送信は照会48通と返信1通の**計49通**です。個人の受講履歴は求めていません。
+
+### 専門免許は誰のものか
+
+VSOは、AIが診療所のサービス案内から推定した歯科医師の専門資格をどう確認できるか尋ねました。
+窓口からは公開検索と関連法令の案内があり、検索結果には歯科医師免許と専門免許が別々に
+表示されるとの説明を受けました。VSOはお礼を伝え、専門免許の名義人と歯科医師本人を
+照合する方法を説明しました。
+
+上の架空の登録簿で、**P17** が個人を指す場合に戻ります。診療所が東院でのサービスを案内し、
+AIがその分野の専門資格をP17のプロフィールに追記しました。6月9日時点で何を確認できるでしょうか。
+
+| 手元の根拠 | P17について確認できること |
+| --- | --- |
+| P17の歯科医師免許の記録と診療所のサービス案内 | P17が歯科医師であることは確認できる。専門資格は未確認。 |
+| その分野の専門免許の記録を追加。6月9日に有効で、名義人はP17 | P17がその日に専門資格を持っていたことを確認できる。 |
+| 専門免許の名義人だけをP42に変更 | 専門資格を確認できるのはP42。P17の専門資格は未確認。 |
+
+免許の種類、名義人、有効期間を一緒に記録します。二つ目の例でも、6月9日に東院で対応できたかは
+分かりません。VSOは個人の免許や実際の診療予定を調べていません。
+
+**2026年12月29日4時49分（日本時間）時点の公開分**では、**48窓口中2窓口**から担当者の回答が
+ありました。うち1窓口からは先に自動受付が届いていました。自動通知があった**7窓口のうち6窓口**は
+本記録では自動通知のみです。VSOの送信は公開分で照会48通と返信2通の**計50通**です。
+いずれの担当者の回答もVAPを評価したものではありません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/283cd4712db75382d6c3579852cdb442f7dfdaff/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/283cd4712db75382d6c3579852cdb442f7dfdaff/experiments/decision-and-outcome-worksheet.md
