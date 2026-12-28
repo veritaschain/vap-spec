@@ -421,6 +421,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which records does the count include?](./disclosures/2026-12-27-vap-manifest-return.md#which-records-does-the-count-include)
   Check the scope of a count before using it as a total across reporting channels.
   ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#紙の交付枚数に電子分も含まれるか)).
+  [Did recycling meet the target?](./disclosures/2026-12-27-vap-manifest-return.md#did-recycling-meet-the-target)
+  A result from last year cannot establish progress against this year's target.
+  ([日本語](./disclosures/2026-12-27-vap-manifest-return.md#再生利用の目標と実績は同じ年度か)).
 
 - [Did the facility recycle all 10 tonnes?](./disclosures/2026-12-27-vap-waste-tracking.md)
   Review a corrected receipt and two recycling records. The quantities add

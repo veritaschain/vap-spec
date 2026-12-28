@@ -170,6 +170,26 @@ only. VSO submitted **19 forms** and sent **6 email replies**. One
 earlier response came through a one-way channel. The latest office
 reported no assessment of VAP.
 
+## Did recycling meet the target?
+
+A plan sets a recycling target of 80 tonnes for this year. A report
+shows 64 tonnes recycled last year. An AI summary says the operator
+reached 80% of its target. In this fictional example, the arithmetic
+is correct, but the figures cover different years.
+
+An eighth office had no worked example for matching the two fields.
+VSO thanked the office and explained that it would label each figure
+with its reporting year. To calculate progress, a reviewer needs a
+result for the target year with the same scope and unit. Until then,
+the percentage remains unverified.
+
+At **17:07 JST on 28 December**, **8 of 19 offices** had sent staff
+responses. The latest reply and an earlier receipt concern one form.
+For **11 offices**, VSO had confirmation of submission only. VSO
+submitted **19 forms** and sent **7 email replies**. One earlier
+response came through a one-way channel. The latest response gave
+no assessment of VAP.
+
 ## 日本語
 
 ### 管理票の返送を確認できなければ、未処理といえるか
@@ -298,6 +318,21 @@ VSOはお礼を伝え、紙の管理票の交付枚数だけから電子分を�
 **12月28日16時08分（日本時間）時点**で、**19窓口のうち7窓口**から担当者の回答がありました。
 先の自動受付と今回の回答は同じフォームに対応します。**12窓口**では送信完了の確認のみです。
 VSOの送信はフォーム**19件**とメールでの返信**6通**です。先に届いた回答のうち1件は
+送信専用の窓口からのものでした。今回の回答にVAPの評価は含まれていません。
+
+### 再生利用の目標と実績は同じ年度か
+
+架空の例で、計画書にある今年度の再生利用目標は80トン、報告書にある前年度の実績は
+64トンです。AIは「目標の80%を達成」と要約しました。割り算は正しくても、比較した
+数値の対象年度が異なります。
+
+8窓口目の担当者から、両方の欄を照合する記入例はないとの回答がありました。
+VSOはお礼を伝え、各数値に対象年度を明記する旨を返信しました。達成率の計算には、
+目標と同じ年度、集計範囲、単位の実績値が必要です。それを確認できるまで達成率は未確認です。
+
+**12月28日17時07分（日本時間）時点**で、**19窓口のうち8窓口**から担当者の回答がありました。
+先の受付通知と今回の回答は同じフォームに対応します。**11窓口**では送信完了の確認のみです。
+VSOの送信はフォーム**19件**とメールでの返信**7通**です。先に届いた回答のうち1件は
 送信専用の窓口からのものでした。今回の回答にVAPの評価は含まれていません。
 
 [照会時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
