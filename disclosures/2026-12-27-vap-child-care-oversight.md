@@ -96,6 +96,20 @@ replies, **21** had sent automatic notices only and **1** had sent the
 timing notice. For **69**, VSO had seen neither a reply nor a failure
 notice. VSO sent **94 emails** (92 enquiries and 2 replies).
 
+## Which address did the licence cover?
+
+A second office directed VSO to a directory of open centres. VSO thanked
+the office and explained how it would check a proposed move. First
+compare the address in the directory with the one in the AI summary.
+Then look for a licensing record that names the new site and covers the
+date in the summary. A centre can keep its name after moving. Its name
+alone cannot show when the new site came under the licence.
+
+At **00:03 JST on 29 December 2026**, **2 of 92** offices had sent **3**
+staff replies. **21** had sent automatic notices only and **1** had sent
+a timing notice of uncertain origin. **68** had sent no reply or failure
+notice. VSO sent **95 emails** (92 enquiries and 3 replies).
+
 ## 日本語
 
 ### 検査担当者が改善を確認したのはどちらか
@@ -177,6 +191,18 @@ VSOは架空の事例への回答を待っています。家庭での保育に�
 **2026年12月28日23時16分**（日本時間）時点で、**92窓口**のうち**1窓口**から担当者の返信**2通**が届きました。
 自動通知のみが**21窓口**、今回の時期の案内のみが**1窓口**、返信も配信失敗通知もないのが
 **69窓口**です。VSOの送信は照会92通と返信2通の**計94通**です。
+
+### 許可はどの所在地に適用されたか
+
+新たに別の窓口から、現在開設されている施設の一覧を案内されました。VSOはお礼を伝え、
+移転予定の例での確認方法を説明しました。まず一覧の所在地とAI要約の住所を比べます。
+次に、移転先を明記し、要約が指す日を対象とする許可記録を探します。
+移転しても施設名が変わらない場合があるため、名称だけでは新しい所在地に
+いつから許可が適用されたか分かりません。
+
+**2026年12月29日0時03分**（日本時間）時点で、**92窓口**のうち**2窓口**から担当者の返信が
+**3通**届きました。自動通知のみが**21窓口**、自動送信か不明な回答時期の案内が**1窓口**、
+返信も配信失敗通知もないのが**68窓口**です。VSOの送信は照会92通と返信3通の**計95通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/experiments/decision-and-outcome-worksheet.md

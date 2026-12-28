@@ -100,6 +100,21 @@ with an unauthenticated notice and **44** with no observed reply or
 failure notice. VSO sent **68 emails** (66 enquiries and 2 replies).
 Neither reply reported an individual assessment or a test of VAP.
 
+## When was the licence checked?
+
+A third office identified a public licence search. VSO thanked the
+office and described a fresh lookup for the fictional example. Record
+when the search ran and which dates the entry covers. A publisher
+can give last year’s result a new page date without checking the
+licence again. Keep that publication date separate from both the
+lookup time and the period of validity.
+
+At **00:03 JST on 29 December 2026**, **3 of 66** offices had sent staff
+replies. **19** had sent authenticated automatic notices only and **1**
+had sent a notice whose origin VSO could not verify. **43** had sent no
+reply or failure notice. VSO sent **69 emails** (66 enquiries and 3 replies).
+The office identified a source. VSO did not check a person’s licence.
+
 ## 日本語
 
 ### 名簿検索で該当なし。どこまで言えるか
@@ -183,6 +198,17 @@ AIの原文、名簿名と版、照会時刻、検索項目と絞り込み条件
 送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
 返信も配信失敗通知もないのが**44窓口**です。VSOは照会66通と返信2通の**計68通**を送りました。
 いずれの窓口からも個人の資格についての判断やVAPの試験結果は示されていません。
+
+### 免許を確認したのはいつか
+
+3窓口目から免許の公開検索を案内されました。VSOはお礼を伝え、架空の例では
+改めて検索し、検索した日時と記載の対象期間を残すと説明しました。昨年の結果を再掲載しても、
+免許を再確認したとは限りません。掲載日、検索日時、有効期間を別々に記録します。
+
+**2026年12月29日0時03分**（日本時間）時点で、**66窓口**のうち**3窓口**から担当者の返信が
+ありました。送信元を確認できた自動通知のみが**19窓口**、送信元未確認の通知が**1窓口**、
+返信も配信失敗通知もないのが**43窓口**です。VSOの送信は照会66通と返信3通の**計69通**です。
+先方は参照先を案内しました。VSOは個人の免許を照会していません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md

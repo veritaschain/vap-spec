@@ -75,6 +75,21 @@ staff answer, assessment or endorsement had been reported at that cutoff.
 The geographic count describes this round only. It includes jurisdictions
 contacted earlier on other subjects. Office correspondence remains private.
 
+## Which course did the registrant complete?
+
+An office pointed to guidance on required training and renewal. It
+explained that it does not provide individual course histories.
+VSO thanked the office and outlined the check for the fictional profile.
+Read the public entry for registration status. To confirm completion of
+a named course, look for a separate record identifying the course and
+the participant. If it is missing, leave completion unknown.
+
+At **00:03 JST on 29 December 2026**, **1 of 48** offices had sent a
+staff reply, **4** had acknowledged receipt automatically and **3**
+had sent closure or absence notices. Delivery remained unconfirmed for
+**40**. VSO sent **49 emails** (48 enquiries and 1 reply). VSO did
+not request anyone’s course history.
+
 ## 日本語
 
 ### 名簿から専門資格者の人数は分かるか
@@ -138,6 +153,17 @@ AIを使った案内サービスが、登録簿の2行を根拠に「この診�
 
 国・地域数は今回の照会分です。以前に別の分野で照会した国・地域も含みます。
 個別の通信内容は非公開です。
+
+### 登録記録から特定の講座の修了は分かるか
+
+窓口から、必須研修と更新要件の案内があり、個別の受講履歴は提供していないとの説明を
+受けました。VSOはお礼を伝え、架空のプロフィールを確認する手順を説明しました。
+公開欄では登録状況を確認します。特定の講座を修了したことを確かめるには、
+講座と受講者を特定できる修了記録が別に必要です。記録がなければ修了の有無は未確認です。
+
+**2026年12月29日0時03分**（日本時間）時点で、**48窓口**のうち担当者の返信が**1窓口**、
+自動受付が**4窓口**、休業・不在通知が**3窓口**、到達未確認が**40窓口**です。
+VSOの送信は照会48通と返信1通の**計49通**です。個人の受講履歴は求めていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/283cd4712db75382d6c3579852cdb442f7dfdaff/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/283cd4712db75382d6c3579852cdb442f7dfdaff/experiments/decision-and-outcome-worksheet.md

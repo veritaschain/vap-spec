@@ -1,6 +1,6 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 28 December 2026, 23:16 JST (14:16 UTC)** · [28 December update](#what-did-the-signature-request-confirm) ·
+**Updated 29 December 2026, 00:03 JST (15:03 UTC on 28 December)** · [28 December update](#what-did-the-signature-request-confirm) ·
 [Signature options](#which-signatures-did-the-registrar-specify)
 
 [日本語](#日本語) · [Seven groups of enquiries](#seven-groups-of-enquiries) · [25 December update](#why-did-six-enquiries-draw-seven-email-replies) · [27 December update](#one-enquiry-two-staff-replies)
@@ -251,11 +251,30 @@ The **1** separate web reply brings the total to **15**. VSO sent
 **256 emails** (242 enquiries and 14 follow-ups). The **3** web submissions
 remain separate. None of these updates reports an assessment of VAP.
 
+## Did both results describe the same attempt?
+
+A staff member replied to the invoice question after the routing notice.
+The contact knew of no public training material on this issue and
+suggested a professional advice service. VSO thanked the contact and
+explained why it would keep both results.
+
+A rejected first attempt and a successful retry could both be accurate.
+Match each result to an attempt and check the corresponding ledger
+entry before reporting success. Without that link, the two results
+remain unresolved. This is VSO’s example. The reply gave no assessment.
+
+By **00:03 JST on 29 December 2026**, **4** enquiries in group **7** had
+drawn **5** staff emails. Across all **7** groups opened on **24 December**,
+**11** enquiries had drawn **15** distinct staff replies by email.
+With **1** separate web reply, the total was **16**. VSO sent **257 emails**
+(242 enquiry emails and 15 follow-ups) and submitted **3** forms.
+The earlier routing notice adds no staff reply.
+
 ## 日本語
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月28日 23時16分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
+**2026年12月29日 0時03分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
 
 [全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)　[12月27日の追記](#一つの照会に担当者から返信が2通届いた場合)
 
@@ -458,6 +477,22 @@ VSOが尋ねた二つの論点を一つの架空の例にまとめます。確�
 訂正による重複を除いて担当者からメールで**14件**の返信がありました。
 ウェブ経由の返信**1件**を含めて**計15件**です。VSOの送信は照会242通と追加連絡14通の
 **計256通**です。フォーム提出**3件**は別に数えます。今回の連絡にVAPの評価は含まれていません。
+
+### 二つの結果は同じ記帳処理を指すか
+
+転送予定の通知の後、請求書の照会に担当者から回答が届きました。
+担当者はこの問題を扱う公開研修資料には心当たりがないとし、専門家向けの相談窓口を
+紹介しました。VSOはお礼を伝え、両方の結果を残す理由を説明しました。
+
+初回の記帳が却下され、再処理に成功したなら、両方の記録が正しい可能性があります。
+結果をそれぞれの処理に結び付け、対応する仕訳を確認してから成功と報告します。
+どの処理の結果か分からなければ矛盾は未解消です。これはVSOの例で、先方による評価はありません。
+
+**2026年12月29日0時03分**（日本時間）時点で、**第7回**の照会**4件**に担当者から
+メール**5通**が届きました。**12月24日**に開始した**全7回**では、照会**11件**に対し
+重複を除くメールでの返信が**15件**、ウェブ経由が**1件**で、担当者の返信は**計16件**です。
+VSOは照会242通と追加連絡15通の**計257通**を送り、別にフォームで**3件**提出しました。
+先の転送予定通知は担当者の返信に加えていません。
 
 [draft]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/experiments/invoice-review/worksheet.md

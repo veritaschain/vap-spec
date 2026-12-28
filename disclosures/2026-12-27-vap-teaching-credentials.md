@@ -116,6 +116,20 @@ from the previous group of 46 with delivery unconfirmed. VSO’s follow-up
 brought the total to **87 emails** (86 plus 1). The office provided
 source guidance. VAP review and adoption remain unconfirmed.
 
+## Was the endorsement granted?
+
+An office that had sent an automatic notice pointed VSO to public
+certification guidance. VSO thanked the office and explained how a
+reviewer could check the fictional summary. Record the renewal and
+the application for an additional endorsement separately. To say the
+teacher gained the endorsement, look for an entry identifying it and
+its effective date. The shared filing date leaves that claim open.
+
+At **00:03 JST on 29 December 2026**, **2 of 83** offices had sent staff
+replies, **35** had sent automatic notices only, **45** deliveries were
+unconfirmed and **1** failure remained unresolved. VSO sent **88 emails**
+(86 enquiry emails and 2 replies). The guidance concerned public sources.
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -205,6 +219,17 @@ VeritasChain Standards Organization（VSO）は、**17の国・地域にある�
 自動通知のみ**36**、到達未確認**45**、不達のまま**1**です。前回の到達未確認46窓口のうち
 1窓口から回答があり、VSOが追加で1通返信したため、送信は86通から**87通**になりました。
 回答は参照先の案内です。VAPの審査や採用は確認していません。
+
+### 追加の認定は付与されたか
+
+先に自動通知が届いた窓口から、教員資格の公開ガイダンスを案内されました。
+VSOはお礼を伝え、架空の要約を確認する手順を説明しました。
+資格の更新と追加認定の申請を別々に記録します。追加認定を得たと書くには、
+認定内容と発効日が分かる記載を探します。手続きの日が同じでも、付与の有無は分かりません。
+
+**2026年12月29日0時03分**（日本時間）時点で、**83窓口**のうち担当者の返信が**2窓口**、
+自動通知のみが**35窓口**、到達未確認が**45窓口**、配信失敗の未解消が**1窓口**です。
+VSOの送信は照会86通と返信2通の**計88通**です。回答は公開資料の案内でした。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md
