@@ -152,6 +152,19 @@ Keep the access limit with the finding. An inaccessible record does not
 establish that recycling failed or that the operator omitted a report.
 The two views are VSO's exercise. No operator data was requested.
 
+## How many offices sent a staff response?
+
+At **14:05 JST on 28 December**, the office that explained the access
+limit was the only one in the morning round to send a staff response.
+VSO matched that response to an enquiry that had already generated an
+automatic notice. The **12 automatic messages** came from **11 offices**.
+
+Counting each of the **50 offices** once gives **1** with a staff
+response, **10** with automatic notices only and **39** with neither.
+VSO sent **51 emails** in this round, including its reply to that office.
+The reply adds no new enquiry. VSO checked no individual shipment, and
+the office gave no assessment of VAP.
+
 ## 30 afternoon enquiries on 28 December 2026
 
 VSO verified **30 more individual emails** in the sending account across
@@ -317,6 +330,17 @@ VAPの技術評価は含まれていません。
 判定には資料の閲覧範囲を記録します。閲覧できないという理由で、再生利用がなかった、
 あるいは報告が漏れたとは判断できません。これはVSOが作成した例で、実際の事業者の
 情報は求めていません。
+
+### 午前に照会した窓口の回答状況
+
+**12月28日14時05分（日本時間）時点**で、午前の照会に担当者から回答があったのは、
+閲覧範囲を説明した1窓口です。VSOが元の照会と照合したところ、
+自動通知**12通**を送った**11窓口**の中にこの窓口も含まれていました。
+
+**50窓口**を重複なく数えると、担当者から回答があったのが**1窓口**、
+自動通知のみが**10窓口**、どちらもないのが**39窓口**です。
+VSOが午前の照会について送ったメールは、この窓口への返信を含めて**51通**です。
+返信で照会件数は増えていません。VSOは個別の搬入記録を確認しておらず、先方からVAPの評価も示されていません。
 
 ### 2026年12月28日午後の追加照会
 

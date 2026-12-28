@@ -115,6 +115,26 @@ so automatically. **83 offices** had sent no reply or notice. The
 **109 offices and 111 transmissions** (110 emails and 1 form).
 VSO received **0 technical answers**. No office reported assessing VAP.
 
+## Which date did the AI use?
+
+One office pointed VSO to the specifications for published records.
+It left the choice of fields to VSO. In the fictional example, an AI
+summary treats the publication date as the date a patent was registered.
+VSO thanked the office and explained how it would trace the statement.
+
+First, identify the publication by its document number, kind code and
+publication date. Keep the version the AI used so a later correction
+can be compared with it. To report registration or its date, look for
+a record of that event for the same application. Without that record,
+leave both questions open.
+
+At **14:05 JST on 28 December**, VSO had received **30 messages concerning
+27 offices**, including delivery reports. Of **109 offices**, **82** had
+sent no reply or notice. The **1 unresolved delivery failure** remains
+separate. VSO's reply brought the total to **112 transmissions**
+(111 emails and 1 form). This was the first staff response in this group.
+It identified a source and gave no assessment of the proposed method or VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -210,6 +230,22 @@ VSOはこの照会を**未解決の不達1件**として管理しています。
 返信も通知もない**83窓口**と、**未解決の不達1件**は分けて集計しています。
 照会先は**109窓口**、送信はメール110通とフォーム1件の**計111回**で変わりません。
 技術回答は**0件**で、VAPの評価も報告されていません。
+
+### AIが参照したのは何の日付か
+
+1窓口から、公報の仕様の掲載先について案内がありました。どの項目を使うかはVSOの判断に委ねられました。
+架空の事例では、AIが公開特許公報の公開日を特許の登録日として要約しています。
+VSOはお礼を伝え、要約の根拠をどうたどるか説明しました。
+
+まず、文献番号、文献の種類を示すコード、公開日で参照した公報を特定します。
+後日訂正があった場合に比較できるよう、AIが参照した版を残します。
+登録の有無と登録日については、同じ出願の登録を示す記録を別に確認します。
+その記録がなければ、どちらも未確認とします。
+
+**12月28日14時05分（日本時間）時点**で、配信通知を含む受信は**27窓口分で計30通**です。
+**109窓口**のうち、返信も通知もないのは**82窓口**です。**未解決の不達1件**は別に集計しています。
+VSOの返信を含め、送信はメール111通とフォーム1件の**計112回**です。
+この集計で初めて届いた担当者の回答は参照先の案内で、提案した方法やVAPへの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

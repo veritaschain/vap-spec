@@ -130,6 +130,24 @@ screen. VSO submitted **21 forms** and sent **3 replies** by email. VSO
 still awaits the answer from the office that gave a timeframe. VSO checked
 no individual branch. The latest reply gave no assessment of VAP.
 
+## What if a search omits a field?
+
+A fourth office identified the form used for the register and pointed
+to the relevant instructions. VSO thanked the office and explained how
+it would compare the search results with the form.
+
+A reviewer can record that the search did not display a particular field.
+The form shows which information it asks for. To say that the field was
+blank for a particular lender, the reviewer would need to inspect the
+corresponding entry. VSO examined no individual entry.
+
+At **14:05 JST on 28 December**, **3 of 21 offices** had identified
+sources and **1** had indicated when to expect an answer. Another **3**
+had sent automated emails only. For **14**, the only evidence was the
+completion screen. VSO submitted **21 forms** and sent **4 replies**
+by email. VSO still awaits an answer from the office that gave a
+timeframe. The latest reply gave no assessment of VAP.
+
 ## 日本語
 
 ### 登録番号が一致したら、その業者から届いたといえるか
@@ -233,6 +251,20 @@ VSOは、広告にある営業所が一覧に見当たらない場合、登録�
 **15窓口**です。VSOの送信はフォーム**21件**とメールでの返信**3通**です。
 回答時期の連絡があった窓口からは引き続き回答を待っています。個別の営業所は確認していません。
 今回の回答にVAPの評価は含まれていません。
+
+### 検索結果に項目がない場合
+
+4番目の窓口から、登録簿に使われる様式とその根拠となる規定の案内がありました。
+VSOはお礼を伝え、検索結果と様式の項目を照合する方法を説明しました。
+
+検索画面で確認できるのは、ある項目がその結果に表示されなかったことです。
+様式からは記入項目が分かります。特定の業者についてその欄が空欄だったと判断するには、
+登録簿の該当箇所を確認する必要があります。VSOは個別の登録内容を調べていません。
+
+**12月28日14時05分（日本時間）時点**で、**21窓口のうち3窓口**から参照先の案内があり、
+**1窓口**からは回答時期の連絡がありました。自動メールのみが**3窓口**、送信完了画面のみが
+**14窓口**です。VSOの送信はフォーム**21件**とメールでの返信**4通**です。
+回答時期の連絡があった窓口からは、引き続き回答を待っています。今回の回答にVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/experiments/decision-and-outcome-worksheet.md

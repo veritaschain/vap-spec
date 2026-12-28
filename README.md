@@ -379,6 +379,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the list include branches?](./disclosures/2026-12-27-vap-lender-registers.md#does-the-list-include-branches)
   Check which locations the list covers before drawing a conclusion about a branch.
   ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#公開一覧に営業所も載るか)).
+  [What if a search omits a field?](./disclosures/2026-12-27-vap-lender-registers.md#what-if-a-search-omits-a-field)
+  Check the form for the field and the individual record for its value.
+  ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#検索結果に項目がない場合)).
 
 - [Does a missing return copy mean the waste went untreated?](./disclosures/2026-12-27-vap-manifest-return.md)
   Check a late record against the right shipment, then count the manifests
@@ -407,6 +410,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which records could the reviewer see?](./disclosures/2026-12-27-vap-waste-tracking.md#which-records-could-the-reviewer-see)
   Repeat the 16:15 check with only the corrected receipt.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#確認者が閲覧できた記録はどれか)).
+  [How many offices sent a staff response?](./disclosures/2026-12-27-vap-waste-tracking.md#how-many-offices-sent-a-staff-response)
+  One of the 11 offices that sent automatic notices also replied through a member of staff.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#午前に照会した窓口の回答状況)).
   [What does each waste record establish?](./disclosures/2026-12-27-vap-waste-tracking.md#what-does-each-waste-record-establish)
   Four offices explained how to check permits, disposal records and figures for waste generation.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#廃棄物の記録からどこまで分かるか)).
@@ -498,6 +504,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How many designs do the views represent?](./disclosures/2026-12-27-vap-ip-records.md#how-many-designs-do-the-views-represent)
   A receipt confirms delivery. Counting designs requires a link from each view to its design.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#複数の図から意匠の数は分かるか)).
+  [Which date did the AI use?](./disclosures/2026-12-27-vap-ip-records.md#which-date-did-the-ai-use)
+  Keep the version the AI used and check registration separately.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#aiが参照したのは何の日付か)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
