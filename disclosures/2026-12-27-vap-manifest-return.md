@@ -128,6 +128,24 @@ receipt and the answer through the one-way channel concern the same form.
 VSO submitted **19 forms** and sent **4 replies** by email. VSO checked
 no individual shipment. Neither office reported an assessment of VAP.
 
+## What does a blank site entry establish?
+
+A sixth office pointed us to a searchable permit register. It explained
+that the register displays transfer and storage locations for only some
+operators.
+
+Suppose a search finds a carrier and a permit for transport. The result
+shows no transfer or storage location. A reviewer can record the transport
+entry, the search date and the limits of the register. The location and
+the scope of any permission to store waste there remain unverified.
+The missing entry also leaves open whether this shipment stopped at the
+site. That question needs a record of the shipment itself.
+
+By **15:10 JST on 28 December**, **6 of 19 offices** had sent staff
+responses. For **13**, only submission was confirmed. The original totals
+remain **19 forms** and **4 email replies** from VSO. This answer concerned
+the coverage of the register. It contained no assessment of VAP.
+
 ## 日本語
 
 ### 管理票の返送を確認できなければ、未処理といえるか
@@ -223,6 +241,22 @@ VSOはそれぞれにお礼を伝え、架空の事例での確認方法を説�
 **14窓口**では送信完了の確認にとどまっています。先の受信通知と送信専用窓口からの回答は
 同じフォームへの連絡です。VSOの送信はフォーム**19件**とメールでの返信**4通**です。
 個別の搬入は確認していません。今回の2窓口からVAPの評価は報告されていません。
+
+### 積替え保管場所が検索結果に出ないとき
+
+6窓口目の担当者から、許可情報を検索できる公開サイトの案内がありました。
+このサイトで積替え保管場所を確認できるのは、一部の事業者に限られるとのことです。
+
+例えば、事業者名と運搬の許可は検索できても、積替え保管場所が表示されない場合、
+確認できた運搬の許可、検索日、公開情報の範囲を記録します。保管場所やその場所で
+認められた業務の範囲は未確認とします。検索結果だけで「積替え保管の許可がない」
+とは判断できません。今回の荷物がその場所を経由したかどうかについては、
+当該運搬に対応する記録を別途確認します。
+
+**12月28日15時10分（日本時間）時点**で、**19窓口のうち6窓口**から担当者の回答があり、
+**13窓口**では送信完了の確認にとどまっています。VSOが送ったフォームは**19件**、
+メールでの返信は**4通**のままです。今回の回答は公開情報の範囲に関するもので、
+VAPの評価は含まれていません。
 
 [照会時の仕様案][spec] · [判定と結果を記録するワークシート][worksheet]
 
