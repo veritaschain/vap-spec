@@ -796,7 +796,9 @@ notice added no staff reply.
 | [Question about printed materials](#could-printed-materials-qualify) | 0 | 0 | 1 | 0 |
 | Subtotal at 13:00 on 24 December | 135 | 137 | 143 | 5 |
 | [Research tool listing decision](#can-1000-rows-still-leave-100-records-missing) and VSO’s reply | 0 | 0 | 1 | 1 |
-| **Total at 03:05 on 25 December** | **135** | **137** | **144** | **6** |
+| Subtotal at 03:05 on 25 December | 135 | 137 | 144 | 6 |
+| [Update on printed materials](#could-printed-materials-qualify) and VSO’s reply | 0 | 0 | 1 | 0 |
+| **Total at 09:12 on 28 December** | **135** | **137** | **145** | **6** |
 
 ### What happened to the four delayed emails?
 
@@ -810,13 +812,14 @@ each notice to the original email and counted each send once.
 | Failed delivery | 2 | 6 |
 | Delay with no final result | 4 | 0 |
 
-Of the 144 emails, **six failed**, including the two earlier failures.
+Of the first 144 emails, **six failed**, including the two earlier failures.
 Where VSO used a second address, the first failure leaves delivery
 to that second address unconfirmed.
 The absence of a failure notice alone cannot establish receipt.
 
-VSO did not resend the four delayed emails. The totals remain **144 emails**
-in **137 threads** for **135 proposals**, with staff replies on **six proposals**.
+VSO did not resend the four delayed emails. At 05:36 JST on 28 December,
+VSO had sent **144 emails** in **137 threads** for **135 proposals**, with
+staff replies on **six proposals**.
 Delivery notices add no staff replies. Institutional and pilot counts are unchanged.
 
 ### Could printed materials qualify?
@@ -835,6 +838,13 @@ applies to the link. The follow-up adds one email to the same thread.
 As of 13:00 JST on 24 December, seven follow-ups and one resend had
 brought the total for 135 proposals to 143 emails.
 
+On **28 December**, the reviewer said that another team needed to check
+eligibility and that the enquiry would continue in the new year. VSO
+thanked the reviewer and is waiting for an answer. The update concerns the same proposal.
+The reviewer has yet to decide whether to list the printed materials.
+VSO’s ninth follow-up brought the total to **145 emails**. The number
+of proposals with a staff reply remains **six**.
+
 ### Can 1,000 rows still leave 100 records missing?
 
 A reviewer read the guide and repository for the [research verifier](#why-do-52-emails-appear-in-49-threads)
@@ -844,8 +854,8 @@ time evidence. The reviewer invited an update if the extension is formally
 adopted or a third party independently reproduces the results.
 
 VSO thanked the reviewer in the original thread. This was the sixth
-proposal to receive a staff reply. Across 135 proposals, eight follow-ups
-and one resend brought the total to 144 emails. The separate listing
+proposal to receive a staff reply. By 25 December, eight follow-ups
+and one resend had brought the total to 144 emails. The separate listing
 obtained through a form is unchanged.
 
 No external run or adoption was reported. For a future update, VSO could
@@ -2013,7 +2023,9 @@ VSOは案内にお礼を伝え、提出ページを確認した。提案を続�
 | [印刷教材についての質問](#印刷した教材なら対象になるか) | 0 | 0 | 1 | 0 |
 | 12月24日13時時点の小計 | 135 | 137 | 143 | 5 |
 | [研究用ツールの掲載判断](#1000行届いても100件不足するのはなぜか)とVSOからのお礼 | 0 | 0 | 1 | 1 |
-| **12月25日3時05分時点の累計** | **135** | **137** | **144** | **6** |
+| 12月25日3時05分時点の小計 | 135 | 137 | 144 | 6 |
+| [印刷教材に関する経過連絡](#印刷した教材なら対象になるか)とVSOからのお礼 | 0 | 0 | 1 | 0 |
+| **12月28日9時12分時点の累計** | **135** | **137** | **145** | **6** |
 
 #### 遅延した4通はどうなったか
 
@@ -2029,7 +2041,7 @@ VSOは各通知を元のメールと照合し、送信1回につき1通と数え
 **不達6通**には、先に不達が確定した2通を含む。別の宛先に再送した場合、初回の不達だけでは再送先への到達は分からない。
 不達通知がない場合も、それだけで相手が受領したとは言えない。
 
-VSOは遅延した4通を再送していない。累計は**提案135件、137スレッド、送信144通**で、
+VSOは遅延した4通を再送していない。12月28日5時36分時点の累計は**提案135件、137スレッド、送信144通**で、
 担当者から返信があった提案は**6件**のまま。配信通知は担当者の返信に含めていない。
 機関への照会と試行提案の集計にも変更はない。
 
@@ -2045,6 +2057,10 @@ VSOは遅延した4通を再送していない。累計は**提案135件、137�
 先の見送りはリンクの掲載に関する判断である。今回の質問は元のスレッドへの追加連絡1通として数えた。
 12月24日13時時点で初回の提案135通に追加連絡7通と別の宛先への再送1通を加え、送信数は計143通となった。
 
+**12月28日**、担当者から、別の部署にも確認が必要で対応は年明けになるとの連絡があった。
+VSOはお礼を伝え、回答を待っている。同じ提案の経過連絡で、印刷教材の掲載可否はまだ決まっていない。
+VSOの追加連絡はこれで9通目となり、送信は**計145通**。担当者から返信があった提案は**6件**のままである。
+
 #### 1,000行届いても100件不足するのはなぜか
 
 [研究用検証ツールの提案](#送信52通に対してスレッドが49件なのはなぜか)について、担当者はガイドとリポジトリを確認し、
@@ -2053,7 +2069,7 @@ VSOは遅延した4通を再送していない。累計は**提案135件、137�
 改めて情報を受け付けるとのことだった。
 
 VSOは元のスレッドでお礼を伝えた。担当者から返信があった提案はこれで**6件目**となる。
-提案135通に追加連絡8通と再送1通を合わせて計144通となった。フォーム経由で確認した別の掲載1件に変更はない。
+12月25日時点で、提案135通に追加連絡8通と再送1通を合わせて計144通となった。フォーム経由で確認した別の掲載1件に変更はない。
 
 外部での実行や採用の報告はない。再検討を依頼する場合にVSOが示せる資料としては、正式採用の記録か、
 実行した版、入力、観測結果を明記した第三者の再現報告が考えられる。

@@ -82,6 +82,26 @@ notice after a single resubmission. That office appears once in the holiday
 row. At the cutoff, no substantive technical reply, adoption or endorsement
 had been confirmed.
 
+## Whose number is it?
+
+One office explained that its individual credentials and business
+registrations use sequential numbers. In that system, the digits alone
+identify neither the record type nor whether the holder is a person or
+a business.
+
+VSO replied with a check for the fictional example. Check the document
+type and the named holder together. If the only record is a director’s
+personal credential, leave the company’s registration number unconfirmed.
+A reviewer needs a registration record for the company before filling
+that field.
+
+By **09:12 JST on 28 December 2026**, one of the 53 offices with delivery
+unconfirmed had replied. Across **76 offices**, **1** sent a staff reply,
+**23** sent automatic notices only and **52** still had delivery
+unconfirmed. VSO’s reply brought the total to **78 emails** (77 plus 1).
+The explanation concerned the numbering system. It gives no assessment
+of VAP or of a particular business.
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -137,6 +157,20 @@ VeritasChain Standards Organization（VSO）は、[VAP v1.2.0 Draft 3][draft]に
 送信は**再送を含めて77通**です。初回の宛先で受信を拒否された1件は、所管省が公表する総合窓口へ
 再送し、休業案内を受け取りました。この照会は休業案内の行に1件だけ計上しました。
 集計時点で、担当者による技術回答、採用、支持表明は確認していません。
+
+### 誰の番号か
+
+1窓口の担当者によると、その制度では個人の免状番号も事業者の登録番号も通し番号です。
+数字だけでは記録の種類も、名義が個人か事業者かも区別できません。
+
+VSOは、架空の例で原資料の種類と名義を照合する方法を返信しました。
+代表者個人の免状しか確認できない場合、会社の登録番号は未確認とします。
+この欄に転記するには、その会社の登録を示す資料が必要です。
+
+**2026年12月28日9時12分（日本時間）時点**で、到達未確認だった53窓口のうち1窓口から回答がありました。
+**76窓口**の内訳は担当者回答**1**、自動通知のみ**23**、到達未確認**52**です。
+VSOが1通返信し、送信は77通から**78通**になりました。回答は番号の扱いに関するもので、
+VAPや個別の事業者についての評価は示されていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md

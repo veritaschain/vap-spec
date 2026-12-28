@@ -97,6 +97,25 @@ a ticket and two remain unconfirmed. A separate closed mailbox accounts
 for the unresolved failure. None of the automated notices establishes
 technical review, acceptance or endorsement.
 
+## Which certificate supports the claim?
+
+One office directed VSO to a public directory. VSO checked how the page
+groups each certificate’s subjects and dates and reported the finding
+to the office. VSO did not assess any individual’s qualifications.
+
+In a separate fictional example, a teacher presents an earlier credential
+and requests recognition elsewhere. The request shows that someone sought
+a review. The earlier credential establishes its own subject and dates.
+Leave both fields unconfirmed for the new jurisdiction until a local
+record supports them.
+
+At **09:12 JST on 28 December 2026**, the **83 offices** comprised **1**
+with a staff reply, **36** with automatic notices only, **45** with
+delivery unconfirmed and **1** unresolved failure. The staff reply came
+from the previous group of 46 with delivery unconfirmed. VSO’s follow-up
+brought the total to **87 emails** (86 plus 1). The office provided
+source guidance. VAP review and adoption remain unconfirmed.
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -172,6 +191,20 @@ VeritasChain Standards Organization（VSO）は、**17の国・地域にある�
 送信は**再送3通を含めて86通**です。不達2件と旧窓口の監視終了1件は別の公式窓口へ再送し、
 各機関の最新の送信先だけを集計しました。再送分のうち1件は受付番号が発行され、2件は到達未確認です。
 ほかに閉鎖済みの宛先が1件あり、不達のままです。技術評価、正式受理、採用や支持表明は確認していません。
+
+### どの資格が教科と期間を裏付けるか
+
+1窓口の担当者から公開名簿の案内がありました。VSOは資格ごとに教科と有効期間が
+まとまって表示されることを確認し、先方に伝えました。個人の資格審査は行っていません。
+
+別の架空の例で、教員が以前の資格を別の地域で認めてもらうために審査を依頼したとします。
+依頼記録から分かるのは審査を求めたことまでです。以前の資格に記載された教科と期間は
+その資格に限って使えます。審査を依頼した地域での教科と有効期間は、現地の記録が裏付けるまで両方とも未確認とします。
+
+**2026年12月28日9時12分（日本時間）時点**で、**83窓口**の内訳は担当者回答**1**、
+自動通知のみ**36**、到達未確認**45**、不達のまま**1**です。前回の到達未確認46窓口のうち
+1窓口から回答があり、VSOが追加で1通返信したため、送信は86通から**87通**になりました。
+回答は参照先の案内です。VAPの審査や採用は確認していません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md

@@ -387,6 +387,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#日本語))
   [Enquiry results](./disclosures/2026-12-27-vap-waste-tracking.md#enquiry-results)
   cover 41 additional public offices in Japan.
+  [What does each waste record establish?](./disclosures/2026-12-27-vap-waste-tracking.md#what-does-each-waste-record-establish)
+  Three offices explained which records identify a facility, the scope of a permit and the status of disposal.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#廃棄物の記録からどこまで分かるか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -419,6 +422,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Enquiry results](./disclosures/2026-12-27-vap-teaching-credentials.md#enquiry-results)
   cover 83 additional teacher registration and licensing offices in
   17 countries and territories.
+  [Which certificate supports the claim?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-certificate-supports-the-claim)
+  VSO checked how a directory groups subjects and dates under each certificate.
+  ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#どの資格が教科と期間を裏付けるか)).
 
 - [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
   A licence, an assignment and a completion record leave the supervisor
@@ -427,6 +433,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#日本語))
   [The follow-up enquiries](./disclosures/2026-12-27-vap-trade-registers.md#enquiry-results)
   cover 76 additional offices in 16 countries and territories.
+  [Whose number is it?](./disclosures/2026-12-27-vap-trade-registers.md#whose-number-is-it)
+  One office explained why a number alone cannot distinguish a person from a business.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#誰の番号か)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different
@@ -618,8 +627,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)).
   VSO asked a new contact about installation outcomes on 24 December. See [what a later retry can establish](./disclosures/2026-12-18-vap-enquiry-updates.md#what-can-a-later-retry-establish).
   This separate enquiry awaits a reply ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#再試行の記録から何が分かるか)).
-- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–25 December
-  covered 135 proposals in 137 threads. VSO sent 144 emails, including eight follow-ups and one resend to another address
+- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–28 December
+  covered 135 proposals in 137 threads. VSO sent 145 emails, including nine follow-ups and one resend to another address
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
   Six proposals received a staff reply. One reviewer deferred a production listing for a research tool.
   [Can 1,000 rows still leave 100 records missing?](./disclosures/2026-12-16-vap-enquiries.md#can-1000-rows-still-leave-100-records-missing)
@@ -627,8 +636,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#1000行届いても100件不足するのはなぜか)).
   After a reviewer declined a digital teaching resource, VSO asked
   [whether printed materials could qualify](./disclosures/2026-12-16-vap-enquiries.md#could-printed-materials-qualify).
-  That question remains open ([日本語](./disclosures/2026-12-16-vap-enquiries.md#印刷した教材なら対象になるか)).
-  [Six of the 144 emails failed](./disclosures/2026-12-16-vap-enquiries.md#what-happened-to-the-four-delayed-emails),
+  The reviewer is checking eligibility with another team ([日本語](./disclosures/2026-12-16-vap-enquiries.md#印刷した教材なら対象になるか)).
+  [Six of the first 144 emails failed](./disclosures/2026-12-16-vap-enquiries.md#what-happened-to-the-four-delayed-emails),
   including all four that had delay notices
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#遅延した4通はどうなったか)).
   VSO confirmed one public listing from a separate form submission.
