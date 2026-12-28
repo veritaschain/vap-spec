@@ -84,6 +84,20 @@ unconfirmed for **32**. With the thank-you, VSO sent **55 emails** and
 submitted **2 forms**, a total of **57 transmissions**. The guidance
 gave no assessment of VAP or of an actual building.
 
+## When was the licence first issued?
+
+A routine notice said an existing enquiry would go to a specialist.
+VSO matched it to the earlier acknowledgement and awaits an answer.
+In the fictional example, a contractor’s licence was checked for a
+permit. The date on the verification tells the reader when the check
+was recorded. To establish first issuance, look for a separate issue
+date or an entry recording the original grant.
+
+At **00:11 JST on 29 December 2026**, **1 of 53** offices had sent a
+staff reply, **20** had provided administrative notices only and **32**
+deliveries remained unconfirmed. VSO sent no reply to the notice.
+The totals remain **55 emails** and **2 forms**, or **57 transmissions**.
+
 ## 日本語
 
 ### 5月12日に両方の業種で許可が有効だったか
@@ -154,6 +168,17 @@ VSOはお礼を伝え、架空の事例での確認方法を返信しました�
 事務連絡のみは**20窓口**（フォーム受付2窓口、自動通知18窓口）、到達未確認は**32窓口**です。
 VSOの送信はお礼を含めて**メール55通、フォーム2件**の**計57回**です。
 今回の案内にVAPの評価や実在する建物についての判断は含まれていません。
+
+### 免許の初回交付日はいつか
+
+受付済みの照会を専門部署へ回すとの定型通知が届きました。VSOは先の受付通知と
+同じ案件であることを確認し、回答を待っています。架空の例では、許可申請のために
+施工業者の免許を照会しました。確認書の日付はその照会を記録した日を示します。
+免許の初回交付日を確かめるには、初回の交付日欄や交付時の記録を探します。
+
+**2026年12月29日0時11分**（日本時間）時点で、**53窓口**のうち担当者の返信が**1窓口**、
+事務連絡のみが**20窓口**、到達未確認が**32窓口**です。VSOは今回の通知には返信していません。
+メール**55通**とフォーム**2件**の**計57件**で、送信数は変わりません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/spec/v1.2/VAP_Framework_Specification.md

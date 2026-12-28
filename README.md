@@ -595,6 +595,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Was the endorsement granted?](./disclosures/2026-12-27-vap-teaching-credentials.md#was-the-endorsement-granted)
   A renewal and an application on the same day record two different events.
   ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#追加の認定は付与されたか)).
+  [Where is the effective date?](./disclosures/2026-12-27-vap-teaching-credentials.md#where-is-the-effective-date)
+  The certificate gives the reviewer a way to check the date of the additional endorsement.
+  ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#追加認定の発効日はどこに載るか)).
 
 - [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
   A licence, an assignment and a completion record leave the supervisor
@@ -628,6 +631,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Could work begin or could the building be used?](./disclosures/2026-12-27-vap-building-records.md#could-work-begin-or-could-the-building-be-used)
   The example separates permission to start work from permission to use the building.
   ([日本語](./disclosures/2026-12-27-vap-building-records.md#工事の開始と建物の使用開始をどう見分けるか)).
+  [When was the licence first issued?](./disclosures/2026-12-27-vap-building-records.md#when-was-the-licence-first-issued)
+  A verification prepared for a permit can carry a later date than the original licence.
+  ([日本語](./disclosures/2026-12-27-vap-building-records.md#免許の初回交付日はいつか)).
 
 - [Did the office publish a second application?](./disclosures/2026-12-27-vap-ip-records.md)
   Two titles appear under the same publication number. Trace the correction

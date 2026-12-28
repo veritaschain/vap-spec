@@ -130,6 +130,21 @@ replies, **35** had sent automatic notices only, **45** deliveries were
 unconfirmed and **1** failure remained unresolved. VSO sent **88 emails**
 (86 enquiry emails and 2 replies). The guidance concerned public sources.
 
+## Where is the effective date?
+
+The same office explained that renewal carries forward the endorsements
+already valid on the certificate. Adding one takes a separate application.
+The office identified the teaching certificate as the place to check
+the effective date. VSO thanked the adviser and described the final
+check for the fictional summary. Find the added endorsement on the
+certificate and compare its effective date with the date in the summary.
+
+By **00:11 JST on 29 December 2026**, the same **2 of 83** offices had
+sent **3** staff replies. **35** offices had sent automatic notices only,
+**45** deliveries remained unconfirmed and **1** failure was unresolved.
+VSO sent **89 emails** (86 enquiry emails and 3 replies). No individual
+credential was checked.
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -230,6 +245,18 @@ VSOはお礼を伝え、架空の要約を確認する手順を説明しまし�
 **2026年12月29日0時03分**（日本時間）時点で、**83窓口**のうち担当者の返信が**2窓口**、
 自動通知のみが**35窓口**、到達未確認が**45窓口**、配信失敗の未解消が**1窓口**です。
 VSOの送信は照会86通と返信2通の**計88通**です。回答は公開資料の案内でした。
+
+### 追加認定の発効日はどこに載るか
+
+同じ窓口から、更新時には既に有効な認定が引き継がれ、追加認定には別の申請が必要だと
+補足がありました。発効日を確認できるのは教員の資格証明書です。VSOはお礼を伝え、
+架空の要約を確認する最後の手順を説明しました。証明書で追加された認定を探し、
+その発効日を要約の日付と照合します。
+
+**2026年12月29日0時11分**（日本時間）時点で、**83窓口**のうち同じ**2窓口**から
+担当者の返信が**計3通**届きました。自動通知のみが**35窓口**、到達未確認が**45窓口**、
+配信失敗の未解消が**1窓口**です。VSOの送信は照会86通と返信3通の**計89通**です。
+個人の資格は確認していません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md
