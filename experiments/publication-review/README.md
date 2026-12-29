@@ -16,6 +16,10 @@ Can the same sentence be reused after a correction? Did a hold identify the chan
 Compare 12 destination and retry cases with the same visible text.
 [Review questions and results / 論点と検証結果](../../disclosures/2026-12-29-vap-publication-review.md)
 
+[Which write did the service report on retry? / 再試行への応答はどの書き込みを指すか](for-review/replies.md)
+Compare the receipt, write count, expiry and evidence of the check across 14 cases.
+[Results and SQLite runs / 結果と再現手順](../../disclosures/2026-12-29-vap-retry-replies.md)
+
 [Was approval withdrawn before the write? / 書き込みの前に承認が撤回されたか](for-review/withdrawals.md)
 Review the same retry at two cutoffs. Compare a refusal with the service history.
 [Results and offline replay / 結果と再現手順](../../disclosures/2026-12-29-vap-withdrawal-review.md)
