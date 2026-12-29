@@ -397,6 +397,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Who sponsored the loan originator when the quote went out?](./disclosures/2026-12-29-vap-mortgage-sponsorship.md)
+  Compare a sponsorship request with a later approval and test what the reviewer knew at dispatch.
+  ([日本語](./disclosures/2026-12-29-vap-mortgage-sponsorship.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-mortgage-sponsorship.md#enquiry-results) cover 33 mortgage licensing and registration desks in the US and Canada.
+
 - [The appraiser is missing from the search. What can we conclude?](./disclosures/2026-12-29-vap-credential-searches.md)
   Test an empty search result against a dated appraisal. Check what changes when an AI summary drops “Associate” from an inspector’s title.
   ([日本語](./disclosures/2026-12-29-vap-credential-searches.md#日本語))
