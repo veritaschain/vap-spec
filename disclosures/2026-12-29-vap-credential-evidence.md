@@ -43,6 +43,23 @@ One desk sent two. Of the **54** enquiries, **1** failed delivery and
 **39** had no reply or notice. No staff reply was recorded. VSO sent
 no follow-up and awaits guidance. The example is VSO’s own.
 
+## What if the file contains no paper licence?
+
+A licensing office directed VSO to a public resource centre. VSO thanked
+the office and explained how it would review the following example.
+
+A lender’s file contains no paper licence for the person who arranged a
+loan in June. An AI summary describes that person as unlicensed. The file
+supports only the observation that the paper copy is missing. Check the
+individual’s entry for the relevant jurisdiction and licence type. A
+current entry viewed in August leaves the June status open unless it
+also covers the date of the loan.
+
+**Mortgage enquiries at 00:06 JST on 30 December 2026.** Staff at
+**2 of 33 desks** had replied. **5** desks sent automated messages only
+and **26** sent neither. VSO sent **35 emails** (33 enquiries and two
+thank-yous). The office identified a source. It did not verify a licence.
+
 ## 日本語
 
 ### 署名した人と貸し手は誰か
@@ -80,3 +97,16 @@ VSOの送信は照会33通とお礼1通の**計34通**です。担当者の回�
 朝の照会に対する自動返信は**14窓口から15通**になりました。うち1窓口が2通を送っています。
 照会**54通**のうち、配信失敗が**1通**、返信も通知もないものが**39通**です。
 担当者からの回答はまだありません。VSOは自動受付には返信せず、案内を待っています。例はVSOが作成しました。
+
+### 紙の免許証がファイルにないときは何が分かるか
+
+免許担当窓口から公開資料の案内がありました。VSOはお礼を伝え、次の例の確認方法を説明しました。
+
+6月の融資を取り次いだ人の紙の免許証が、貸し手のファイルにありません。
+AIはその人が無免許だったと要約しました。ファイルから確認できるのは、紙の写しがないことまでです。
+本人の登録について、管轄と免許区分が一致する記録を探します。8月に照会した現在の登録情報に
+融資日を含む期間の記載がなければ、6月の状態は未確認です。
+
+**住宅ローンに関する照会（日本時間2026年12月30日0時06分）**　**33窓口中2窓口**から担当者の回答があり、
+自動返信のみが**5窓口**、どちらもないのが**26窓口**です。VSOの送信は照会33通とお礼2通の**計35通**です。
+窓口からの回答は資料の案内で、個人の免許を確認したものではありません。

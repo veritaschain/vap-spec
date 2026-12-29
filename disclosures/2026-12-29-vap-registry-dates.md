@@ -95,6 +95,24 @@ One of those offices also sent an automated receipt. Of the **28** offices witho
 a staff reply, **9** sent only a receipt and **19** sent neither. That gives **10**
 automated receipts in all. VSO sent **3 replies** by email.
 
+## Does the title establish a certification level?
+
+A board explained that its public information request process covers
+practitioners in a particular role. The enquiry concerned an assistant
+working with those practitioners. VSO thanked the board and explained
+how it would edit the example.
+
+Suppose an entry identifies an assistant by title only. An AI profile
+adds a senior certification level. Keep the title and remove the level
+until a record for that assistant confirms it. The limits of one request
+process leave the assistant’s qualifications open.
+
+By **00:06 JST on 30 December 2026**, staff at **4 of 31 offices** had
+replied. Of the other **27**, **9** sent receipts only and **18** sent
+neither. One of the four staff replies followed a receipt, keeping the
+total at **10 automated receipts**. VSO submitted **31 forms** and sent
+**4 replies** by email.
+
 ## 日本語
 
 ### 名簿の更新日から登録更新日を判断できるか
@@ -178,6 +196,20 @@ VSOはお礼を伝え、申立ての項目ごとに結果を記録する方法�
 担当者の回答があり、うち1窓口からは自動受付通知も届きました。担当者の回答がない**28窓口**のうち、
 自動通知のみが**9窓口**、どちらもないのが**19窓口**です。自動通知は計**10通**で、
 VSOは担当者にメールで**計3通**返信しました。
+
+### 職名だけで認定等級が分かるか
+
+ある委員会から、公開情報の請求手続で対象となるのは特定の職種の専門職だと説明がありました。
+照会の対象はその補助者です。VSOはお礼を伝え、例文の修正方法を説明しました。
+
+架空の記録には補助者という職名しかありません。AIがその人に上級の認定等級を付け加えました。
+職名は残し、等級は本人の記録で確認できるまで削ります。一つの請求手続の対象外であることから、
+補助者の資格の有無は判断できません。
+
+**2026年12月30日0時06分**（日本時間）時点で、**31窓口中4窓口**から担当者の回答がありました。
+残る**27窓口**のうち、受付通知のみが**9窓口**、どちらも届いていないのが**18窓口**です。
+担当者が回答した4窓口のうち1窓口が先に受付通知を送っており、自動受付は**計10通**のままです。
+VSOはフォーム**31件**を送信し、メールで**4通**返信しました。
 
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/experiments/decision-and-outcome-worksheet.md
 [review]: https://github.com/veritaschain/vap-spec/blob/376723d84ca29f63fcbcaa233db92ac069a66a26/disclosures/2026-12-29-vap-publication-review.md

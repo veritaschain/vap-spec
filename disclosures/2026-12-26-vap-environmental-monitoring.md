@@ -171,6 +171,29 @@ to specific enquiries. VSO sent **77 emails** (74 initial enquiries and
 was recorded. The next step is to check for a response identifying the
 original question. The guidance leaves the emissions question open.
 
+### How many samples were collected?
+
+A monitoring office agreed that matching a correction to the collection
+event helps prevent double counting. It also suggested checking the
+laboratory’s procedure for corrections and the value to report. VSO
+thanked the office and separated the two checks in this fictional example.
+
+| Evidence | What the reviewer can say |
+| --- | --- |
+| Two published rows have different laboratory references. | There are two rows. The sample count is open. |
+| The revision history links both rows to one collection and records a reference correction. | Count one sample. Preserve both versions. |
+| The reviewer has the procedure but no release record. | The authorization steps are known. The authorized value remains unconfirmed. |
+
+For the value, look for the release record that identifies the result
+and its revision. VSO did not inspect a laboratory or assess compliance.
+
+At **00:06 JST on 30 December 2026**, **27 of 74 offices** had sent
+messages. VSO linked messages from **26** to specific enquiries, including
+**3** with staff replies. **1** office sent only general instructions
+and **47** sent nothing. The **29 automatic messages** are unchanged.
+VSO sent **78 emails** (74 enquiries and 4 thank-yous) and submitted
+**2 forms**.
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
@@ -324,6 +347,26 @@ VSOはお礼を1通送りました。その自動返信には、以前の照会�
 前回までの2通です。VSOの送信は**メール77通**（当初の照会74通とお礼3通）、
 **フォーム提出2回**です。今回の追加提出は確認していません。
 今後は元の質問を特定できる回答が届くかを確認します。排出量の対象範囲については回答待ちです。
+
+### 採水は何回行われたか
+
+観測を担当する窓口から、訂正を採水の記録と照合すると二重計上の防止に役立つこと、
+報告値の確認には検査機関の訂正手順も調べることについて助言がありました。
+VSOはお礼を伝え、架空の例で試料数と報告値の確認を分けました。
+
+| 根拠 | 確認できること |
+| --- | --- |
+| 公表された2行の検査番号が異なる。 | 行は二つ。試料数は未確認。 |
+| 変更履歴から、同じ採水記録に結び付く2行で検査番号を訂正したと分かる。 | 試料は一つと数え、両方の版を残す。 |
+| 訂正の承認手順は分かるが、報告を承認した記録がない。 | 手順は確認できる。承認済みの報告値は未確認。 |
+
+値を確かめるには、結果とその版を特定できる報告承認の記録を探します。
+VSOは検査機関の調査や規格への適合性評価を行っていません。
+
+**2026年12月30日0時06分**（日本時間）時点で、**74窓口中27窓口**から連絡がありました。
+特定の照会と照合できたのは**26窓口**で、このうち**3窓口**から担当者の返信がありました。
+一般案内のみが**1窓口**、連絡なしが**47窓口**です。自動通知は**29通**のままです。
+VSOの送信はメール**78通**（照会74通とお礼4通）とフォーム**2件**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

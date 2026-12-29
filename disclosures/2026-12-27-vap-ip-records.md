@@ -539,6 +539,26 @@ had replied, **9** had issued references and **69** had sent no reply
 or notice. The **1** unresolved delivery failure is included in the 40.
 VSO made **129 transmissions** (128 emails and 1 form).
 
+## Why did the word search find a logo?
+
+An office explained how text in an image can make the image searchable.
+It pointed VSO to the fields for the type of mark and its representation.
+VSO thanked the office and described how an editor could check both fields.
+
+Suppose a search returns two records for the same word. One identifies
+a word mark and displays plain text. The other identifies a combined
+mark and displays the word inside a logo. If the AI cites only the
+second record, the editor can describe the logo. A claim about a separate
+word registration needs its own supporting record. The example concerns
+database entries and leaves the extent of legal protection open.
+
+At **00:06 JST on 30 December 2026**, VSO had received **54 messages
+concerning 40 of 109 offices**, including delivery reports. This office
+had already acknowledged receipt. Staff at **15 offices** had replied,
+**9** had issued receipt references and **69** had sent no reply or
+notice. The **1** unresolved delivery failure is included in the 40.
+VSO made **130 transmissions** (129 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -975,6 +995,21 @@ VSOの送信はメール127通とフォーム1件の**計128件**です。
 集計済みの窓口からの返信で、受信が1通増えました。担当者から返信があったのは**14窓口**、
 受付番号を発行したのは**9窓口**、返信も通知もなかったのは**69窓口**です。
 未解消の配信失敗**1件**は40窓口に含めています。VSOの送信はメール128通とフォーム1件の**計129件**です。
+
+### 文字検索でロゴが見つかるのはなぜか
+
+ある窓口から、画像内の文字も検索の対象になる仕組みと、商標の種類と表示を確認する欄について
+説明がありました。VSOはお礼を伝え、編集者が両方の欄を照合する方法を説明しました。
+
+同じ語で検索して2件の登録が見つかったとします。一方の種別は文字商標で、文字だけが表示されます。
+もう一方は文字と図形を組み合わせた商標で、ロゴの中にその語があります。AIが後者だけを引用した場合、
+編集者はそのロゴについて記述できます。文字単独の登録にも言及するには、その根拠となる別の記録が必要です。
+この例で確認するのはデータベースの記載で、法的な保護範囲は判断していません。
+
+**2026年12月30日0時06分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する54通**です。
+今回の窓口からは先に受付通知が届いていました。担当者から回答があったのは**15窓口**、
+受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
+未解消の配信失敗**1件**は40窓口に含めています。VSOの送信はメール129通とフォーム1件の**計130件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
