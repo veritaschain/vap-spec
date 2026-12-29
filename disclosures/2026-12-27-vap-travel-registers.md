@@ -283,6 +283,25 @@ only, **1** had sent a timing notice of uncertain origin and **65** had
 sent no reply or failure notice. VSO sent **128 emails** (112 enquiries
 and 16 replies). The additional receipt adds no office or staff reply.
 
+## Whose licence number appears in the advert?
+
+An office explained that hosts must display a licence number in online
+adverts. Its directory was unavailable at the time. VSO thanked the
+office and described how a reviewer could use the number.
+
+Suppose a holiday home changes hands. The new owner advertises the same
+number the previous operator used. A renewal notice names the previous
+operator. Keep the advert and its date. To check the new owner’s licence
+for the stay, look for an official record linking the number to
+that owner, property and term. If the directory is unavailable, leave
+the question open. A failed lookup tells us nothing about the renewal decision.
+
+By **02:05 JST on 30 December 2026**, staff at **16 of 112 offices** had
+replied. The latest office had already sent an automatic receipt. This
+leaves **30** offices with automatic notices only, **1** with a timing
+notice of uncertain origin and **65** with no reply or failure notice.
+VSO sent **129 emails** (112 enquiries and 17 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -526,6 +545,21 @@ A市の検索で該当がなくても、B地区の許可の有無は分かりま
 **112窓口中15窓口**から担当者の返信がありました。今回の3窓口のうち1窓口は先に受付通知を送っています。
 自動通知のみが**31窓口**、回答時期の案内が自動送信か不明なのが**1窓口**、返信も不達通知もないのが**65窓口**です。
 VSOの送信は照会112通と返信16通の**計128通**です。追加の自動受付で窓口数や担当者の返信数は増えません。
+
+### 広告の許可番号は誰のものか
+
+ある窓口から、オンライン広告には許可番号の表示が必要で、回答時点では公開台帳を
+利用できないとの説明がありました。VSOはお礼を伝え、番号を手掛かりにした確認方法を示しました。
+
+架空の貸別荘で、所有者が替わった後も広告には以前と同じ番号が載っています。
+更新案内の宛名は前の運営者です。広告とその確認日を保存し、新所有者の許可が宿泊日を
+含むかどうかは、番号、新所有者、物件、有効期間が結び付く公的記録で確かめます。
+台帳を利用できない間は未確認とします。台帳の停止から更新の可否は判断できません。
+
+**2026年12月30日2時05分**（日本時間）時点で、**112窓口中16窓口**から担当者の返信がありました。
+今回の窓口は先に自動受付を送っています。自動通知のみが**30窓口**、回答時期の案内が
+自動送信か不明なのが**1窓口**、返信も不達通知もないのが**65窓口**です。
+VSOの送信は照会112通と返信17通の**計129通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

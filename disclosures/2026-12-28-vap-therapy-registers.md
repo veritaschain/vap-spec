@@ -89,6 +89,25 @@ By **04:39 JST on 29 December 2026**, staff at **1 of 55 offices** had replied.
 unconfirmed. VSO sent **56 emails** (55 enquiries and 1 reply). VSO checked
 no individual license or clinic roster.
 
+## When did the renewed license take effect?
+
+A licensing office identified its own lookup as the primary source
+for therapist and assistant licenses. VSO thanked the office and
+explained how a reviewer could record the dates. VSO checked no
+individual license.
+
+In a fictional example, a clinic announces a renewal on **3 June**.
+The register shows an active license when a reviewer checks on
+**8 June**. Neither date tells the reviewer when the new term began.
+If the issuer later supplies a record giving **1 June** as the start
+of that term, use 1 June for the effective date. Keep 3 June as the
+announcement date and 8 June as the lookup date.
+
+By **02:05 JST on 30 December 2026**, staff at **2 of 55 offices** had
+replied. **9** offices sent automatic notices only and delivery to
+**44** remained unconfirmed. VSO sent **57 emails** (55 enquiries and
+2 replies).
+
 ## 日本語
 
 ### 受診日にどの資格を持っていたか
@@ -163,6 +182,19 @@ VSOはお礼を伝え、二つの診療所の掲載例は架空の設定だと�
 **2026年12月29日4時39分**（日本時間）までに、**55窓口中1窓口**から担当者の回答がありました。
 自動通知のみが**9窓口**、到達未確認が**45窓口**です。VSOは照会55通と返信1通の**計56通**を
 送りました。個人の免許や実際の診療所の勤務記録は調べていません。
+
+### 更新後の免許はいつから有効か
+
+ある窓口から、理学療法士とその助手の免許を確認する一次情報源として、発行元の公式検索を
+案内されました。VSOはお礼とともに日付の記録方法を伝えました。個人の免許は調べていません。
+
+架空の例で、診療所が免許の更新を発表したのは**6月3日**です。**6月8日**に台帳を検索すると、
+免許は有効と表示されました。この二つの日付だけでは、更新後の有効期間がいつ始まったかは
+分かりません。後日、発行元の記録に開始日が**6月1日**と明記されていれば、6月1日を有効期間の
+開始日とします。6月3日は発表日、6月8日は検索日として残します。
+
+**2026年12月30日2時05分**（日本時間）までに、**55窓口中2窓口**から担当者の回答がありました。
+自動通知のみが**9窓口**、到達未確認が**44窓口**です。VSOの送信は照会55通と返信2通の**計57通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/3dfe54cf6f6c1f1834b79b7c0ea59d2df3e2cd46/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/3dfe54cf6f6c1f1834b79b7c0ea59d2df3e2cd46/experiments/decision-and-outcome-worksheet.md

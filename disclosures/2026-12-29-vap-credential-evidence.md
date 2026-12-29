@@ -97,6 +97,25 @@ messages, **1** failed delivery and **38** drew no reply or notice. The
 **15 automated messages** came from 14 desks. VSO sent **55 emails**
 (54 enquiries and one reply).
 
+## Which business did the register name?
+
+An office explained how to find agents and their businesses in lists
+for different licensing periods. VSO thanked the office and described
+how an editor could check an archived advert.
+
+Suppose an agent appears under Firm A in the edition covering the
+advert and under Firm B in the next edition. Cite the first edition
+for the business it lists. The two editions leave the precise date
+of the move open. If an AI summary also names a supervising broker,
+look for a record that explicitly links that person to the agent.
+A company logo alone cannot identify the supervisor.
+
+**Property and inspection enquiries at 02:05 JST on 30 December 2026.**
+Of **54 enquiries**, **2** drew staff replies, **14** drew only automated
+messages, **1** failed delivery and **37** drew no reply or notice.
+The 14 desks sent **15 automated messages**. VSO sent **56 emails**
+(54 enquiries and two replies).
+
 ## 日本語
 
 ### 署名した人と貸し手は誰か
@@ -174,3 +193,17 @@ VSOはお礼を伝え、AIが書き換えた広告を公開前に確認する方
 **不動産・検査資格に関する照会（日本時間2026年12月30日1時08分）**　照会**54件**のうち、
 担当者の回答が**1件**、自動通知のみが**14件**、配信失敗が**1件**、返信も通知もないものが
 **38件**です。自動通知は14窓口から**15通**です。VSOの送信は照会54通と返信1通の**計55通**です。
+
+### その版の名簿で確認できる所属先はどこか
+
+ある窓口から、免許期間ごとの名簿で担当者と所属事業者を確認する方法を教わりました。
+VSOはお礼を伝え、保存した広告と名簿を照合する例を示しました。
+
+架空の例で、広告掲載日を対象とする版には担当者の所属先がA社、次の版にはB社と載っています。
+広告当時の名簿に載っていた会社を示すには、最初の版を出典とします。2つの版だけでは
+移籍日までは特定できません。AI要約が監督者の氏名まで挙げている場合は、その人と担当者の
+関係を明記した記録を探します。会社のロゴだけでは監督者を特定できません。
+
+**不動産・検査資格に関する照会（日本時間2026年12月30日2時05分）**　照会**54件**のうち、
+担当者の回答が**2件**、自動通知のみが**14件**、配信失敗が**1件**、返信も通知もないものが
+**37件**です。自動通知は14窓口から**15通**です。VSOの送信は照会54通と返信2通の**計56通**です。

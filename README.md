@@ -460,6 +460,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the draft replace the brokerage with a team name?](./disclosures/2026-12-29-vap-credential-evidence.md#did-the-draft-replace-the-brokerage-with-a-team-name)
   Compare the brokerage on the individual entry with the name in the advert.
   ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#仲介会社名がチーム名に置き換わっていないか)).
+  [Which business did the register name?](./disclosures/2026-12-29-vap-credential-evidence.md#which-business-did-the-register-name)
+  Use the edition covering the advert and check whether it names a supervisor.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#その版の名簿で確認できる所属先はどこか)).
 
 - [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
   Two records name the same broker. Test what a later team roster can establish about an earlier date.
@@ -554,6 +557,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Do two listings mean two PTs?](./disclosures/2026-12-28-vap-therapy-registers.md#do-two-listings-mean-two-pts)
   Count each practitioner once and check each workplace separately.
   ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#掲載先が2か所なら理学療法士は何人か)).
+  [When did the renewed license take effect?](./disclosures/2026-12-28-vap-therapy-registers.md#when-did-the-renewed-license-take-effect)
+  Separate the clinic announcement, the lookup and the effective date.
+  ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#更新後の免許はいつから有効か)).
 
 - [How many specialists does the directory show?](./disclosures/2026-12-28-vap-dental-optical-registers.md)
   Two locations share an identifier. Check whether it belongs to a person or a practice
@@ -741,6 +747,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which register should the traveller check?](./disclosures/2026-12-27-vap-travel-registers.md#which-register-should-the-traveller-check)
   Check the licensing jurisdiction, the holder’s trading name and the dates a licence covers.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#旅行者はどの台帳を確認すればよいか)).
+  [Whose licence number appears in the advert?](./disclosures/2026-12-27-vap-travel-registers.md#whose-licence-number-appears-in-the-advert)
+  Check the operator and term when a property changes hands.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#広告の許可番号は誰のものか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
