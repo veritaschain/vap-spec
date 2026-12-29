@@ -163,6 +163,32 @@ unconfirmed and **60** with no reply or failure notice. VSO sent
 **79 emails** (75 enquiries and 4 replies). The **2** form submissions
 still concern one office.
 
+## Which part of the claim is still open?
+
+Two offices explained that their live registers show first registration,
+latest renewal and next expiry. Both offered to help check
+past status when the dates alone leave a gap. VSO thanked
+both offices and clarified the two fictional questions.
+
+**Date of the plan.** A designer first registered in 2020 and renewed in
+2026. An AI summary says the designer held an active registration when
+the team issued a plan in 2023. A lapse followed by reinstatement could
+produce the same dates. VSO would leave the 2023 status unverified until
+a history or a dated confirmation covers the day of issue.
+
+**Title on the report.** The report gives its author a specialist
+title. The register entry shows a general qualification. VSO checked the
+public guide to the registration categories separately. Even a complete
+history of the general qualification would leave the specialty unverified.
+Look for a category that identifies the specialty. VSO checked no individual record.
+
+By **09:01 JST on 29 December 2026**, staff at **6 of 75 offices** had
+replied. Five provided guidance and one forwarded an enquiry. **10**
+offices had sent only matched automatic notices, **1** had sent an
+invitation that left receipt unconfirmed and **58** had sent no reply
+or failure notice. VSO sent **81 emails** (75 enquiries and 6 replies).
+The **2** form submissions still concern one office.
+
 ## 日本語
 
 ### 図面にある番号は誰のものか
@@ -304,6 +330,27 @@ VSOは実在する個人の免許を照合していません。
 先に自動通知を送っていたため、照会と照合できた自動通知のみが**10窓口**、
 受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**60窓口**です。
 VSOは照会75通と返信4通の**計79通**を送り、別に同じ窓口へフォームで**2件**提出しました。
+
+### 主張のどこが未確認か
+
+2窓口から、公開名簿には初回登録日、直近の更新日、次回の有効期限が表示されると
+説明がありました。これらの日付で過去の特定日の状態が分からない場合は、窓口に確認できます。
+VSOは両窓口にお礼を伝え、架空の事例で何を確かめたいかを補足しました。
+
+**図面の発行日**　設計者の初回登録は2020年、直近の更新は2026年です。
+AI要約は、図面を発行した2023年にも登録が有効だったとしています。途中で失効して
+再び有効になった場合でも、表示される日付は同じになり得ます。VSOは、発行当日を
+含む履歴か、その日の状態を示す確認記録が得られるまで、2023年時点の状態を未確認とします。
+
+**報告書の肩書**　報告書には専門資格の名称があり、名簿の記載は一般資格です。
+VSOは窓口の回答とは別に、公開されている登録区分の説明を確認しました。区分が異なるため、
+一般資格の履歴がすべてそろっても、専門資格は未確認のままです。次に探すのは、その専門資格を
+明示した記録です。実在する個人の登録は照会していません。
+
+**2026年12月29日9時01分**（日本時間）までに、**75窓口中6窓口**から担当者の返信があり、
+5窓口が案内を送り、1窓口が照会を転送しました。照会と照合できた自動通知のみが**10窓口**、
+受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**58窓口**です。
+VSOは照会75通と返信6通の**計81通**を送り、別に同じ窓口へフォームで**2件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md

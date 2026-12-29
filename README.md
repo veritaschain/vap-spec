@@ -484,6 +484,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which holder and dates does the record cover?](./disclosures/2026-12-28-vap-project-credentials.md#which-holder-and-dates-does-the-record-cover)
   Check the firm and each person separately, then look for gaps in the licence history.
   ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#記録は誰の免許をどの期間まで裏付けるか)).
+  [Which part of the claim is still open?](./disclosures/2026-12-28-vap-project-credentials.md#which-part-of-the-claim-is-still-open)
+  Compare a plan date with the renewal history and a report title with the registration category.
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#主張のどこが未確認か)).
 
 - [What does a search with no matches establish?](./disclosures/2026-12-28-vap-register-searches.md)
   Repeat a license search with one filter removed. Compare the result
