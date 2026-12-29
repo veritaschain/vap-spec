@@ -888,6 +888,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Who did the work and who supervised it?](./disclosures/2026-12-27-vap-trade-registers.md#who-did-the-work-and-who-supervised-it)
   Change one role on the site record and reassess the claim for Unit 4.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#施工者と監督者をどう区別するか)).
+  [Who could clarify the site record?](./disclosures/2026-12-27-vap-trade-registers.md#who-could-clarify-the-site-record)
+  A suggested contact leaves the supervisor field open.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#現場記録の不明点を誰に確認するか)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different

@@ -249,6 +249,22 @@ a replacement enquiry. **22** offices had sent only automatic notices
 and delivery to **47** remained unconfirmed. VSO sent **86 emails**
 (77 initial and replacement messages plus 9 replies).
 
+## Who could clarify the site record?
+
+The same office suggested asking the practitioner involved in the job.
+VSO thanked the adviser and closed the enquiry. The example is fictional,
+so VSO contacted no practitioner.
+
+In the version of S4 above, the reviewer can record whom to ask about
+Unit 4. The supervisor field stays open. If a reply arrives later,
+record when it arrived and whether it identifies who supervised the
+wiring in Unit 4 on 9 May. Keep the earlier finding with its sources.
+
+By **08:06 JST on 30 December 2026**, staff at **7 of 76 offices** had
+sent **10 replies**. **22** offices had sent only automatic notices
+and delivery to **47** remained unconfirmed. VSO sent **87 emails**
+(77 initial and replacement messages plus 10 replies).
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -435,6 +451,19 @@ P17を監督者とする予定です。施工者はP28と記します。住戸�
 **2026年12月30日6時07分**（日本時間）までに、**76窓口中7窓口**の担当者から**計9通**の返信がありました。
 今回の窓口からは宛先を変えて再送した際に休業通知が届いていました。自動通知のみは**22窓口**、
 到達未確認は**47窓口**です。VSOの送信は再送を含む77通と返信9通の**計86通**です。
+
+### 現場記録の不明点を誰に確認するか
+
+同じ窓口から、個別工事の不明点は担当した実務者に確認するよう案内がありました。
+VSOはお礼を伝え、照会を終えました。架空の事例のため、実務者には連絡していません。
+
+直前の例のS4では、4号室の作業について誰に尋ねるかを記録できます。監督者は未確認のままです。
+後日回答が届いた場合は、受領日と、5月9日に4号室の配線を監督した人をその回答から特定できるかを
+記録します。それまでの判断も根拠資料とともに残します。
+
+**2026年12月30日8時06分**（日本時間）までに、**76窓口中7窓口**の担当者から**計10通**の返信がありました。
+自動通知のみは**22窓口**、到達未確認は**47窓口**です。
+VSOの送信は再送を含む77通と返信10通の**計87通**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md
