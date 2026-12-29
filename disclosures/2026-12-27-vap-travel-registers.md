@@ -302,6 +302,24 @@ leaves **30** offices with automatic notices only, **1** with a timing
 notice of uncertain origin and **65** with no reply or failure notice.
 VSO sent **129 emails** (112 enquiries and 17 replies).
 
+## Does the registration settle a refund claim?
+
+An office asked VSO to clarify the question. VSO asked where a traveller
+could check what happens if a registered seller cancels a trip. The
+request for consumer guidance remains open.
+
+In VSO’s example, the seller displays a registration number. Keep the
+seller’s entry with the booking. Look for terms covering cancellation
+by the seller. If the terms cover only cancellation by the traveller,
+the refund question remains open. To report that money actually came
+back, check the payment record too.
+
+By **03:08 JST on 30 December 2026**, staff at **17 of 112 offices** had
+replied, including this clarification request. **30** had sent automatic
+notices only, **1** had sent a timing notice of uncertain origin and
+**64** had sent no reply or failure notice. VSO sent **130 emails**
+(112 enquiries and 18 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -562,5 +580,18 @@ VSOの送信は照会112通と返信16通の**計128通**です。追加の自�
 VSOの送信は照会112通と返信17通の**計129通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
+### 販売者の登録で返金の可否が分かるか
+
+窓口から質問の具体化を求められ、VSOは、登録済みの販売者が旅行を中止した場合の扱いを
+どの公開資料で確認できるか尋ねました。消費者向け案内については回答待ちです。
+
+VSOの架空例では、販売者が登録番号を表示しています。販売者の登録記録を予約内容とともに保存し、
+販売者が中止する場合の規定を探します。旅行者が取り消す場合の規定しかなければ、返金の可否は
+未確認のままです。実際に代金が戻ったと伝えるには、入金記録も確かめます。
+
+**2026年12月30日3時08分**（日本時間）までに、今回の確認依頼を含め、**112窓口中17窓口**から
+担当者の返信がありました。自動通知のみが**30窓口**、回答時期の案内が自動送信か不明なのが
+**1窓口**、返信も不達通知もないのが**64窓口**です。VSOの送信は照会112通と返信18通の**計130通**です。
+
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
 [revision]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/publication-review/for-review/r1-r9.md

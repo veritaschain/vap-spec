@@ -762,6 +762,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Whose licence number appears in the advert?](./disclosures/2026-12-27-vap-travel-registers.md#whose-licence-number-appears-in-the-advert)
   Check the operator and term when a property changes hands.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#広告の許可番号は誰のものか)).
+  [Does the registration settle a refund claim?](./disclosures/2026-12-27-vap-travel-registers.md#does-the-registration-settle-a-refund-claim)
+  Check what happens if the seller cancels the trip.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#販売者の登録で返金の可否が分かるか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -1157,6 +1160,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which revision did the approval cover?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-revision-did-the-approval-cover)
   The price stayed the same when the order changed. Check the version named in the approval.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#承認は発注書のどの版に及ぶか)).
+  [Did the cost of each service stay the same?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-cost-of-each-service-stay-the-same)
+  Compare the estimate with the invoice even when both total 500.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#合計が同じでもサービス別の費用は変わったか)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·

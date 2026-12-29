@@ -323,6 +323,25 @@ neither. VSO sent **32 emails** in this group. Across all seven groups,
 **13 enquiries** had drawn **17 staff emails** and **1 separate web reply**.
 VSO sent **259 emails** and submitted **3 forms**.
 
+## Did the cost of each service stay the same?
+
+A charity office pointed VSO to public guidance on campaign reports.
+VSO thanked the office and explained how a reader could check each
+charge. The office did not assess the exercise.
+
+In a fictional campaign, the approved estimate assigns 300 to printing
+and 200 to delivery. The invoice lists 240 and 260 respectively. Both
+total 500. A summary that copies the estimate overstates the printing
+charge by 60 and understates delivery by 60. Keep both documents and
+label the amounts as estimated or invoiced. Check payment separately.
+
+By **03:07 JST on 30 December 2026**, **7 enquiries** in group 7 had
+drawn **8 staff emails**. The automatic acknowledgements before and
+after this exchange add no staff replies. Across all seven groups,
+**14 enquiries** had drawn **18 staff emails** and **1 separate web
+reply**, for **19 staff replies**. VSO sent **260 emails** (242 enquiry
+emails and 18 follow-ups) and submitted **3 forms**.
+
 ## 日本語
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
@@ -587,6 +606,20 @@ VSOは通知には返信せず、例についての回答を待っています�
 自動通知のみが**15件**、どちらもないものが**13件**です。第3回の送信は**32通**です。
 全7回では、照会**13件**に対して担当者からメール**17通**とウェブでの回答**1件**が届きました。
 VSOの送信はメール**259通**とフォーム**3件**です。
+
+### 合計が同じでもサービス別の費用は変わったか
+
+慈善団体を担当する窓口から寄付募集の報告に関する公開案内を紹介されました。
+VSOはお礼を伝え、費目ごとに照合する方法を示しました。窓口は演習を評価していません。
+
+架空の寄付募集で、承認済みの見積書は印刷費300、配送費200、請求書は印刷費240、配送費260です。
+合計はどちらも500です。見積額をそのまま請求額として要約すると、印刷費が60多く、
+配送費が60少なくなります。両方の書類を残し、見積額か請求額かを明示します。支払いは別に確認します。
+
+**2026年12月30日3時07分**（日本時間）時点で、第7回の照会**7件**に担当者からメール**8通**が届きました。
+前後の自動受付は担当者の回答に含めません。全7回では照会**14件**に対し、担当者のメール**18通**と
+ウェブでの回答**1件**の**計19件**です。VSOは照会242通と追加連絡18通の**計260通**を送り、
+別にフォームで**3件**提出しました。
 
 [draft]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/experiments/invoice-review/worksheet.md
