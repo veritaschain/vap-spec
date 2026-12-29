@@ -288,6 +288,35 @@ morning round had sent **5 messages**. **9** offices had sent automatic notices
 only and **38** had sent neither. VSO sent **55 emails** (50 enquiries and
 5 replies). The three rounds still cover **121 initial enquiries**.
 
+## Do two entries mean two deliveries?
+
+The office that explained the access limits said it had no public
+guidance for matching entries across a system change. It asked how VSO
+intended to use the records. VSO explained that the exercise uses only
+fictional entries to test whether a reviewer can spot double counting
+in an AI summary. It requires no access to a live system.
+
+Suppose an old export and a new report each show a 4 t delivery on
+the same day to the same facility. Each row represents one complete
+delivery in this example.
+
+| Evidence linking the rows | What the reviewer can report |
+| --- | --- |
+| A migration log maps both rows to the same original delivery. | One delivery, 4 t. |
+| Two signed receipts identify different deliveries, one for each row. | Two deliveries, 8 t in total. |
+| Only the date, facility and weight match. | Two entries. The delivery count and total weight remain unverified. |
+
+Keep both source rows. Before adding the weights, look for the link
+to the original delivery or a separate receipt for each load.
+
+By **10:06 JST on 29 December 2026**, staff at **3 of 50 offices** in
+the morning round had sent **6 messages**. The follow-up came from
+an office already counted. **9** offices sent automatic notices only,
+**1** enquiry failed delivery and **37** had no reply or delivery notice.
+The **12 automatic messages from 11 offices** exclude the delivery
+failure. VSO sent **56 emails** (50 enquiries and 6 replies). The three
+rounds still cover **121 initial enquiries**.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -533,6 +562,30 @@ VSOはそれぞれに1通ずつ返信しました。
 **2026年12月29日2時30分**（日本時間）までに、午前の**50窓口中3窓口**から担当者の回答が**計5通**届きました。
 自動通知のみが**9窓口**、どちらもないのが**38窓口**です。VSOの送信は照会50通と返信5通の**計55通**です。
 3回の当初照会は引き続き**計121件**です。
+
+### 記録が2行あれば搬入も2回か
+
+閲覧範囲を説明した窓口から、システム移行前後の記録を照合するための公開手引きは
+ないとの回答があり、記録の利用目的について質問を受けました。VSOは、AI要約の二重計上に
+確認者が気づけるかを調べるために架空の記録だけを使い、実際のシステムには接続しないと説明しました。
+
+旧システムの出力と新システムの報告書に、同じ日、同じ施設への4トンの搬入が1行ずつ
+載っています。この例では、各行の数量は1回の搬入の全量です。
+
+| 2行の関係を示す根拠 | 確認者が報告できること |
+| --- | --- |
+| 移行記録で、両方の行が元の同じ搬入に対応している。 | 搬入は1回、4トン。 |
+| 署名付きの受領記録が各行に1通ずつあり、別々の搬入だと分かる。 | 搬入は2回、計8トン。 |
+| 日付、施設、重量が一致することしか分からない。 | 記録は2行。搬入回数と合計重量は未確認。 |
+
+元の2行はどちらも残します。重量を合算する前に、同じ搬入に対応することを示す記録か、
+搬入ごとの受領記録を探します。
+
+**2026年12月29日10時06分**（日本時間）までに、午前の**50窓口中3窓口**から担当者の回答が
+**計6通**届きました。今回の補足は集計済みの窓口からです。自動通知のみが**9窓口**、
+配信失敗が**1窓口**、返信も配信に関する通知もないのが**37窓口**です。
+**11窓口からの自動通知12通**に配信失敗は含みません。VSOは照会50通と返信6通の
+**計56通**を送りました。3回の当初照会は引き続き**計121件**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md

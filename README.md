@@ -642,6 +642,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [One shipment, three dates](./disclosures/2026-12-27-vap-waste-tracking.md#one-shipment-three-dates)
   Match the shipment and receipt to one load, then check the quantity independently.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#一つの出荷に三つの日付)).
+  [Do two entries mean two deliveries?](./disclosures/2026-12-27-vap-waste-tracking.md#do-two-entries-mean-two-deliveries)
+  A pair of matching entries could represent 4 or 8 tonnes. Check the migration log or receipts.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#記録が2行あれば搬入も2回か)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
