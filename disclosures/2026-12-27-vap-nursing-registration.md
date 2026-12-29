@@ -181,6 +181,20 @@ and VSO’s reply automatically. The second acknowledgement brings the
 count across all routes to **29 notifications**. VSO sent **88 emails**
 (84 enquiry emails and 4 replies).
 
+## Who issued the licence?
+
+VSO’s fictional example uses a record that names A as the issuer
+and refers to practice in B. A summary says B issued the licence.
+Check the issuer field and correct that sentence to name A. Keep any
+claim about practice in B separate and check its scope and dates.
+VSO thanked the office. No individual licence was checked.
+
+By **03:01 JST on 30 December 2026**, staff at **5 of 82 offices** had
+replied. **21** offices had sent automatic notices only and delivery
+to **56** remained unconfirmed. The total across all routes remained
+**29 notifications**. VSO sent **89 emails** (84 enquiry emails and
+5 replies).
+
 ## 日本語
 
 ### 5月12日も登録は有効だったか
@@ -333,6 +347,17 @@ VSOの架空の例では、**5月15日**と**5月16日**に照会し、両日の
 到達未確認が**57窓口**です。今回の窓口からは最初の照会とVSOの返信の両方に自動受信確認が
 届きました。2通目を加え、全送信経路の通知は**29通**です。
 VSOは照会84通と返信4通の**計88通**を送りました。
+
+### 免許を交付したのはどこか
+
+VSOの架空例では、記録に交付元としてAが載り、Bでの業務にも言及があります。
+AI要約はBが免許を交付したとしています。交付元の欄を確かめ、交付元をAに訂正します。
+Bで業務を行えるかどうかは別に扱い、その範囲と期間を確認します。VSOは窓口にお礼を伝えました。
+実在する個人の免許は調べていません。
+
+**2026年12月30日3時01分**（日本時間）までに、**82窓口中5窓口**から担当者の返信がありました。
+自動通知のみは**21窓口**、到達未確認は**56窓口**です。全送信経路の通知は引き続き**29通**です。
+VSOの送信は照会84通と返信5通の**計89通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md

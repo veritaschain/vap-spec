@@ -108,6 +108,23 @@ replied. **9** offices sent automatic notices only and delivery to
 **44** remained unconfirmed. VSO sent **57 emails** (55 enquiries and
 2 replies).
 
+## How many clinicians do the two clinics list?
+
+A speech and hearing office explained that one person may work at
+several locations and that the license number identifies the individual.
+VSO thanked the office and described the counting rule.
+
+In a fictional directory, East and West both list S14. The same register
+links both entries to the same speech-language pathologist. Count **one
+person and two listings**. If East removes its page, the listing count
+falls to one. That change alone says nothing about when employment at
+East ended or whether it ended at all.
+
+By **03:01 JST on 30 December 2026**, staff at **3 of 55 offices** had
+replied. **9** offices sent automatic notices only and delivery to
+**43** remained unconfirmed. VSO sent **58 emails** (55 enquiries and
+3 replies).
+
 ## 日本語
 
 ### 受診日にどの資格を持っていたか
@@ -195,6 +212,18 @@ VSOはお礼を伝え、二つの診療所の掲載例は架空の設定だと�
 
 **2026年12月30日2時05分**（日本時間）までに、**55窓口中2窓口**から担当者の回答がありました。
 自動通知のみが**9窓口**、到達未確認が**44窓口**です。VSOの送信は照会55通と返信2通の**計57通**です。
+
+### 勤務先が複数なら何人と数えるか
+
+言語・聴覚分野の窓口から、一人が複数の場所で働くことがあり、免許番号は個人を識別すると
+説明がありました。VSOはお礼とともに人数の数え方を伝えました。
+
+架空の名簿で東西の診療所がともにS14を掲載し、同じ登録簿で同一の言語聴覚士と確認できます。
+この場合は**1人、掲載2件**と数えます。東の診療所がページを削除すると掲載は1件になります。
+その変化だけでは、東での勤務が終わったかどうかも、いつ終わったかも分かりません。
+
+**2026年12月30日3時01分**（日本時間）までに、**55窓口中3窓口**から担当者の回答がありました。
+自動通知のみが**9窓口**、到達未確認が**43窓口**です。VSOの送信は照会55通と返信3通の**計58通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/3dfe54cf6f6c1f1834b79b7c0ea59d2df3e2cd46/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/3dfe54cf6f6c1f1834b79b7c0ea59d2df3e2cd46/experiments/decision-and-outcome-worksheet.md

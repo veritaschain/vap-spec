@@ -116,6 +116,24 @@ messages, **1** failed delivery and **37** drew no reply or notice.
 The 14 desks sent **15 automated messages**. VSO sent **56 emails**
 (54 enquiries and two replies).
 
+## Which licence did the record show?
+
+**Role.** One office explained how to check both broker and lender
+licences for the same firm. VSO thanked the office. In a fictional
+advert, the register lists both. Keep both entries. To identify who
+funded a particular loan, check the documents for that transaction.
+
+**Issue date.** A second office asked which source VSO had used.
+VSO supplied the public guidance on temporary authority and explained
+that the applicant was fictional. VSO asked which public field, if
+any, establishes issuance. Until that question is settled, keep the
+temporary status and leave the issue date open.
+
+**Mortgage enquiries at 03:01 JST on 30 December 2026.** Staff at
+**6 of 33 desks** had replied, including the clarification request.
+**5** had sent automated messages only and **22** had sent neither.
+VSO sent **39 emails** (33 enquiries and 6 replies).
+
 ## 日本語
 
 ### 署名した人と貸し手は誰か
@@ -207,3 +225,17 @@ VSOはお礼を伝え、保存した広告と名簿を照合する例を示し�
 **不動産・検査資格に関する照会（日本時間2026年12月30日2時05分）**　照会**54件**のうち、
 担当者の回答が**2件**、自動通知のみが**14件**、配信失敗が**1件**、返信も通知もないものが
 **37件**です。自動通知は14窓口から**15通**です。VSOの送信は照会54通と返信2通の**計56通**です。
+
+### 記録に載った免許の種類と交付日をどう確かめるか
+
+**役割**　ある窓口から、同じ会社について仲介と貸付の両方の免許を調べる方法を教わり、
+VSOはお礼を伝えました。架空の広告例では会社の登録に両方の免許が載っています。
+両方の記載を残し、個別の融資で誰が資金を出したかは当該取引の書類で確認します。
+
+**交付日**　別の窓口から出典を尋ねられ、VSOは一時的な業務権限の公開案内を示し、
+申請者は架空と説明しました。正式な交付を確認できる公開欄があるかを尋ね、回答を待っています。
+確認できるまでは一時的な権限という記載を残し、交付日は未確認とします。
+
+**住宅ローンの照会（日本時間2026年12月30日3時01分）**　出典の確認依頼を含め、
+**33窓口中6窓口**から担当者の回答がありました。自動通知のみは**5窓口**、どちらもないのは
+**22窓口**です。VSOの送信は照会33通と返信6通の**計39通**です。

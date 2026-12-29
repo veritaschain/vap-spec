@@ -267,6 +267,26 @@ one confirmed that it had logged the enquiry. Delivery remained
 unconfirmed for **54**. The new notice adds no technical finding. VSO sent **93 emails** in the published
 exchanges (84 enquiries, 2 replacements and 7 replies).
 
+## Does the notice cover both production lines?
+
+A food safety office forwarded the question and asked what wording
+would help. VSO asked for a public example or a description of how
+a reader could identify the affected lots or lines. The answer is
+pending. VSO asked for no internal records or assessment of VAP.
+
+In VSO’s example, two lines produce the same item on the same day.
+The revised notice names line B. If a batch record links lot 7 to B,
+the reviewer can include lot 7. If lot 8 has only a date, leave its
+status open until a record ties it to a line. The date alone cannot
+extend the notice to the whole day’s production.
+
+At **03:01 JST on 30 December 2026**, **5 of 84 bodies** had supplied
+guidance or public references and **3** had confirmed referrals.
+The latest referral came from a body that had sent a holiday notice.
+**22** sent notices only (21 automatic and one logging the enquiry).
+Delivery remained unconfirmed for **54**. VSO sent **94 emails** in
+the published exchanges (84 enquiries, 2 replacements and 8 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -491,6 +511,21 @@ AIが作成した会社紹介では両施設に適用されています。両施
 公開資料の案内があり、**2機関**から転送の連絡がありました。通知のみは**23機関**（自動通知22機関、
 照会の受付登録の通知1機関）、到達未確認は**54機関**です。今回の通知に技術的な回答はありません。
 公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信7通の**計93通**です。
+
+### 通知の対象は両方の製造ラインか
+
+食品安全の窓口が質問を取り次ぎ、どのような文言を知りたいか尋ねました。
+VSOは、対象ロットや製造ラインの読み取り方が分かる公開例か説明を求め、回答を待っています。
+内部資料の提供やVAPの評価は求めていません。
+
+VSOの例では、同じ日に2本のラインが同じ製品を作り、改訂通知にはラインBとあります。
+製造記録でロット7がBに結び付けば、ロット7を対象に含められます。ロット8に日付しかなければ、
+ラインが分かるまで未確認とします。日付の一致だけで当日の全製品に対象を広げることはできません。
+
+**2026年12月30日3時01分**（日本時間）時点の公開分では、**84機関中5機関**から説明または
+公開資料の案内があり、**3機関**から取次ぎの連絡がありました。今回の機関は先に休業通知を
+送っています。通知のみは**22機関**（自動通知21機関、受付登録の通知1機関）、到達未確認は
+**54機関**です。VSOの送信は当初の照会84通、代替宛先への送信2通、返信8通の**計94通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

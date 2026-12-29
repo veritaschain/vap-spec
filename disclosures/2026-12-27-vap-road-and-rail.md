@@ -107,6 +107,26 @@ of delivery and **1** with an unresolved failure. The 78 earlier actions
 and 1 reply from VSO bring the total to **79 transmissions** (76 emails
 and 3 forms).
 
+## Which entry was active when the summary appeared?
+
+An office pointed VSO to public specifications for the sequence,
+origin and status of log events. VSO thanked the office and described
+how a reviewer could reconstruct the history. The office did not
+assess the example or VAP.
+
+In a fictional log, entry A is active at 09:00. Someone proposes B
+at 09:10. At 09:15 the summary presents B as the active entry. The
+history shows B still pending at 09:15 and active only from 09:30.
+Keep the request, the decision and the resulting entry together.
+Correct the 09:15 summary to A and retain the later change to B.
+
+At **03:01 JST on 30 December 2026**, the **74 offices** included **2**
+that provided technical guidance, **1** that confirmed a referral,
+**20** that sent automatic or closure notices only, **50** with no
+confirmation of delivery and **1** with an unresolved failure.
+Including the latest reply, VSO sent **80 transmissions** (77 emails
+and 3 forms).
+
 ## 日本語
 
 ### 新しい発車時刻を誰が確認できたか
@@ -198,6 +218,19 @@ VSOはお礼を伝え、回答を待っています。取次ぎの連絡には�
 **12月28日18時05分（日本時間）時点**の**74窓口**の内訳は、技術回答**1窓口**、
 取次ぎの連絡**1窓口**、自動通知または休業案内のみ**20窓口**、到達未確認**51窓口**、未解決の不達**1窓口**です。
 従来の78件とVSOの返信1通を合わせ、メール76通とフォーム3件の**計79件**を送信しました。
+
+### 要約の時点で有効だった記録はどれか
+
+ある窓口から、運行記録の各イベントの順序、発生元、状態を示す公開仕様の案内がありました。
+VSOはお礼とともに履歴のたどり方を伝えました。窓口は事例やVAPを評価していません。
+
+架空の運行記録では9時にAが有効で、9時10分にBへの変更が提案されます。9時15分の要約には
+Bが有効と書かれていますが、履歴上はその時点で申請中で、Bが有効になったのは9時30分です。
+変更の提案、決定、反映後の記録をひも付けます。9時15分の要約をAに訂正し、後のBへの変更も残します。
+
+**2026年12月30日3時01分**（日本時間）時点の**74窓口**の内訳は、技術案内**2窓口**、
+取次ぎの連絡**1窓口**、自動通知または休業案内のみ**20窓口**、到達未確認**50窓口**、
+未解決の不達**1窓口**です。今回の返信を含め、VSOはメール77通とフォーム3件の**計80件**を送信しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/spec/v1.2/VAP_Framework_Specification.md

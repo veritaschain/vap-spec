@@ -189,6 +189,24 @@ invitation that left receipt unconfirmed and **58** had sent no reply
 or failure notice. VSO sent **81 emails** (75 enquiries and 6 replies).
 The **2** form submissions still concern one office.
 
+## What if one person holds both credentials?
+
+The office that forwarded the site plan question has now identified
+the field listing each person’s licence types. VSO thanked the office.
+The referral and the answer count as one office.
+
+Suppose the register lists both surveying and engineering for the
+person identified as the surveyor on the plan. Preserve both credentials.
+To describe what that person did on this revision, read the assignment
+or signature on the plan. Holding both credentials does not establish
+that the person performed both tasks.
+
+By **03:01 JST on 30 December 2026**, the same **6 of 75 offices** had
+replied. All six had now supplied guidance. **10** sent only matched
+automatic notices, **1** sent an invitation that left receipt unconfirmed
+and **58** sent no reply or failure notice. VSO sent **82 emails**
+(75 enquiries and 7 replies). The **2** forms still concern one office.
+
 ## 日本語
 
 ### 図面にある番号は誰のものか
@@ -351,6 +369,20 @@ VSOは窓口の回答とは別に、公開されている登録区分の説明�
 5窓口が案内を送り、1窓口が照会を転送しました。照会と照合できた自動通知のみが**10窓口**、
 受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**58窓口**です。
 VSOは照会75通と返信6通の**計81通**を送り、別に同じ窓口へフォームで**2件**提出しました。
+
+### 一人で両方の資格を持つ場合はどう読むか
+
+図面の質問を転送した窓口から、個人の免許の種類を確認できる欄の案内があり、VSOはお礼を伝えました。
+取次ぎと今回の回答は同じ窓口のものです。
+
+図面で測量を担当した人が、登録簿には測量士と技術者の両資格で載っているとします。
+資格の記録には両方を残します。その版で実際に担った仕事を記述するには図面の担当欄や署名を確認します。
+両資格を持つことだけでは、両方の作業を担ったとは判断できません。
+
+**2026年12月30日3時01分**（日本時間）時点で、担当者からの返信は引き続き**75窓口中6窓口**で、
+6窓口すべてから案内がありました。照会と照合できた自動通知のみが**10窓口**、受信を確認できない
+招待のみが**1窓口**、返信も配信失敗通知もないのが**58窓口**です。VSOは照会75通と返信7通の
+**計82通**を送り、別に同じ窓口へフォームで**2件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md
