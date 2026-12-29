@@ -399,6 +399,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Two elevators share an address. Which one was inspected?](./disclosures/2026-12-30-vap-elevator-records.md)
+  Trace one inspection through two report versions and a later correction filing.
+  ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-elevator-records.md#enquiry-results) cover 45 elevator and building oversight desks in five jurisdictions.
+
 - [Who sponsored the loan originator when the quote went out?](./disclosures/2026-12-29-vap-mortgage-sponsorship.md)
   Compare a sponsorship request with a later approval and test what the reviewer knew at dispatch.
   ([日本語](./disclosures/2026-12-29-vap-mortgage-sponsorship.md#日本語))
