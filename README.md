@@ -419,6 +419,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Test a reference to an earlier drawing against two premises, a revision and a later copy.
   ([日本語](./disclosures/2026-12-29-vap-referenced-records.md#日本語))
   [Enquiry results](./disclosures/2026-12-29-vap-referenced-records.md#enquiry-results) cover 29 new offices.
+  [Did the search cover this profession?](./disclosures/2026-12-29-vap-referenced-records.md#did-the-search-cover-this-profession)
+  Check which professions the register lists before interpreting an empty result.
+  ([日本語](./disclosures/2026-12-29-vap-referenced-records.md#検索対象にその職種が含まれていたか)).
   [A separate clarification](./disclosures/2026-12-29-vap-referenced-records.md#a-separate-clarification-on-an-earlier-enquiry) identifies the record behind a shipment date.
 
 - [Seven US state offices replied. What could VSO verify?](./disclosures/2026-12-29-vap-us-state-replies.md)
@@ -985,6 +988,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which wording reached readers?](./disclosures/2026-12-26-vap-food-safety.md#which-wording-reached-readers)
   Compare a dated copy of the distributed leaflet with the source correction.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#読者に届いたのはどの文面か)).
+  [Which site did the change cover?](./disclosures/2026-12-26-vap-food-safety.md#which-site-did-the-change-cover)
+  Compare a site entry with a summary that extends the change to every site.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#更新はどの施設に適用されたか)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision

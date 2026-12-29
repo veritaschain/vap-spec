@@ -247,6 +247,26 @@ enquiry moved into the public reference count. The update includes no technical
 assessment of VAP. VSO sent **93 emails** in the published exchanges
 (84 initial enquiries, 2 replacements and 7 replies).
 
+## Which site did the change cover?
+
+An office confirmed that it had logged the enquiry about a packing site.
+VSO sent no reply to the notice. The question about the scope of the
+update remains open.
+
+In the fictional example, a company operates sites A and B. The register
+shows a change for A. An AI profile applies the change to both sites.
+Save the site identifier and the revision used to produce the profile
+alongside the sentence that mentions both. To include B, the editor
+needs an entry for B or a provision that explicitly covers both sites.
+A shared operator alone cannot establish that scope.
+
+At **23:03 JST on 29 December 2026**, **5 of 84 bodies** had provided
+guidance or public references and **2** had confirmed referrals.
+**23** had sent notices only. Of those, 22 sent automatic notices and
+one confirmed that it had logged the enquiry. Delivery remained
+unconfirmed for **54**. The new notice adds no technical finding. VSO sent **93 emails** in the published
+exchanges (84 enquiries, 2 replacements and 7 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -455,6 +475,21 @@ VSOの架空の例で、編集者は10時にウェブ上のお知らせを訂正
 **2026年12月29日19時02分**（日本時間）時点の公開分では、**84機関**のうち、説明または
 公開資料の案内が**5機関**、転送の連絡が**2機関**、自動通知のみが**22機関**です。
 先に自動受付があった1機関を公開資料の案内に移しました。今回の集計にVAPの技術評価は含めていません。
+公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信7通の**計93通**です。
+
+### 更新はどの施設に適用されたか
+
+包装施設について照会した窓口から、照会を受け付けたとの通知が届きました。
+VSOは通知には返信していません。更新の対象範囲については回答を待っています。
+
+架空の例で、ある会社が施設AとBを運営しています。名簿の更新はAに関するものですが、
+AIが作成した会社紹介では両施設に適用されています。両施設に言及した文とともに、
+生成に使った名簿の版と施設の識別子を保存します。Bも含めるには、Bの記載か、
+両施設が対象と明記した規定が必要です。運営会社が同じというだけでは範囲を確定できません。
+
+**2026年12月29日23時03分**（日本時間）時点の公開分では、**84機関中5機関**から説明または
+公開資料の案内があり、**2機関**から転送の連絡がありました。通知のみは**23機関**（自動通知22機関、
+照会の受付登録の通知1機関）、到達未確認は**54機関**です。今回の通知に技術的な回答はありません。
 公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信7通の**計93通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
