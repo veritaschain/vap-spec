@@ -538,7 +538,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   packing date. Check what a later amendment changes for each lot.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-agricultural-labels.md#enquiry-results)
-  cover 35 emails to public offices in 17 countries (33 enquiries and 2 replies).
+  cover 37 emails to public offices in 17 countries (33 enquiries and 4 replies).
   [What does a conversion date establish?](./disclosures/2026-12-28-vap-agricultural-labels.md#what-does-a-conversion-date-establish)
   Check which product the record covers and when the stated labelling status applied.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#転換開始日から何が分かるか)).
@@ -548,6 +548,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does membership establish certification?](./disclosures/2026-12-28-vap-agricultural-labels.md#does-membership-establish-certification)
   Read the type of organisation on the producer’s row before describing the certification route.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#生産者の登録から認証の有無まで分かるか)).
+  [How many operators are there?](./disclosures/2026-12-28-vap-agricultural-labels.md#how-many-operators-are-there)
+  Count operators who do both activities once. The number of sites remains unknown.
+  ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#事業者の重複をどう除くか)).
 
 - [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
   Check a contractor register and a set of completion reports. One report
@@ -880,6 +883,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which event explains the new spelling?](./disclosures/2026-12-27-vap-ip-records.md#which-event-explains-the-new-spelling)
   A form describes a procedure. Check the dated record for the actual application.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#表記が変わった理由をどこで確かめるか)).
+  [Which design did the renewal cover?](./disclosures/2026-12-27-vap-ip-records.md#which-design-did-the-renewal-cover)
+  A dated entry for one design leaves the other design’s renewal unconfirmed.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#どの意匠の登録が更新されたか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -962,6 +968,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Where did the approved change take effect?](./disclosures/2026-12-26-vap-gambling-oversight.md#where-did-the-approved-change-take-effect)
   Approval covers two areas. The implementation log covers one.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#承認した変更をどこで実施したか)).
+  [Were both language versions on display?](./disclosures/2026-12-26-vap-gambling-oversight.md#were-both-language-versions-on-display)
+  Compare each notice on display with the approved text for that language.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#両言語の改訂版が掲示されていたか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page

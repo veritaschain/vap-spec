@@ -481,6 +481,25 @@ replies above add one office. Staff at **14 offices** had replied,
 The **1** unresolved delivery failure is included in the 39. VSO sent
 **127 transmissions** (126 emails and 1 form). Neither office assessed VAP.
 
+## Which design did the renewal cover?
+
+The office that forwarded the earlier enquiry about two designs sent
+a guide to the renewal process. VSO thanked the sender and explained
+how it would check the fictional example. The guide describes the
+procedure. The office did not assess VAP or confirm a particular renewal.
+
+Suppose one application lists designs A and B. A dated record shows
+that the registration for A was renewed. An AI catalogue lists both
+as renewed. Record A as renewed and leave B unconfirmed until an entry
+identifies B or explicitly covers both. VSO examined no actual registration.
+
+By **18:05 JST on 29 December 2026**, VSO had received **51 messages
+concerning 39 of 109 offices**, including delivery reports. This reply
+adds one message for an office already counted. Staff at **14 offices**
+had replied, **8** had issued references and **70** had sent no reply
+or notice. The **1** unresolved delivery failure is included in the 39.
+VSO made **128 transmissions** (127 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -871,6 +890,22 @@ VSOはメール124通とフォーム1件の**計125件**を送信しました。
 受付番号を発行したのは**8窓口**、返信も通知もなかったのは**70窓口**です。
 未解消の配信失敗**1件**は39窓口に含めています。VSOの送信はメール126通とフォーム1件の**計127件**です。
 どちらの回答にもVAPの評価は含まれていません。
+
+### どの意匠の登録が更新されたか
+
+二つの意匠についての照会を先に取り次いだ窓口から、登録更新の手引きが届きました。
+VSOはお礼を伝え、架空の事例での確認方法を説明しました。手引きは手続の案内です。
+窓口からVAPの評価や個別の更新の確認は受けていません。
+
+一つの出願に意匠AとBが含まれ、日付入りの記録で更新を確認できるのはAだけとします。
+AIのカタログは両方を更新済みとしています。Aは更新済みと記録し、Bを特定できる記録か、
+両方を対象と明記した記録が見つかるまで、Bの更新は未確認とします。
+VSOは実在の登録を調べていません。
+
+**2026年12月29日18時05分**（日本時間）時点で、配信報告を含む受信は**109窓口中39窓口に関する51通**です。
+集計済みの窓口からの返信で、受信が1通増えました。担当者から返信があったのは**14窓口**、
+受付番号を発行したのは**8窓口**、返信も通知もなかったのは**70窓口**です。
+未解消の配信失敗**1件**は39窓口に含めています。VSOの送信はメール127通とフォーム1件の**計128件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
