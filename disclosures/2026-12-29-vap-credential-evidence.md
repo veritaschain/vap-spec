@@ -60,6 +60,43 @@ also covers the date of the loan.
 and **26** sent neither. VSO sent **35 emails** (33 enquiries and two
 thank-yous). The office identified a source. It did not verify a licence.
 
+## Whose licence does the number identify?
+
+Two desks referred VSO to a support service. VSO thanked each desk.
+Neither reply identified a field or confirmed a licensing result. The
+following checks are VSO’s proposals for the two fictional examples.
+
+- **Branch or person?** A branch licence number appears beside an
+  originator’s name. Keep the number with the branch. Leave the person’s
+  identifier blank until an individual record supplies it.
+- **Today or the quote date?** The company holds a current licence.
+  To describe the originator’s status when an earlier quote went out,
+  find an entry covering that person, credential and date. A company
+  record alone leaves the question open.
+
+**Mortgage enquiries at 01:08 JST on 30 December 2026.** Staff at
+**4 of 33 desks** had replied, including these two referrals. **5** had
+sent automated messages only and **24** had sent neither. VSO sent
+**37 emails** (33 enquiries and four replies).
+
+## Did the draft replace the brokerage with a team name?
+
+An office explained where to find brokerage information in the detail
+view for an individual licensee. VSO thanked the office and described
+a check an editor could make before publishing an AI rewrite.
+
+Suppose the source advert names Brokerage A and Team B. The draft gives
+B as the brokerage. Open the individual entry, record the lookup date
+and compare the brokerage field with the draft. If the entry shows A,
+restore A as the brokerage. Leave any claim about team membership open
+unless the editor has evidence for it.
+
+**Property and inspection enquiries at 01:08 JST on 30 December 2026.**
+Of **54 enquiries**, **1** drew a staff reply, **14** drew only automated
+messages, **1** failed delivery and **38** drew no reply or notice. The
+**15 automated messages** came from 14 desks. VSO sent **55 emails**
+(54 enquiries and one reply).
+
 ## 日本語
 
 ### 署名した人と貸し手は誰か
@@ -110,3 +147,30 @@ AIはその人が無免許だったと要約しました。ファイルから確
 **住宅ローンに関する照会（日本時間2026年12月30日0時06分）**　**33窓口中2窓口**から担当者の回答があり、
 自動返信のみが**5窓口**、どちらもないのが**26窓口**です。VSOの送信は照会33通とお礼2通の**計35通**です。
 窓口からの回答は資料の案内で、個人の免許を確認したものではありません。
+
+### その免許番号は誰のものか
+
+2窓口から問い合わせ先の案内があり、VSOはそれぞれにお礼を伝えました。どちらの回答にも
+具体的な確認欄の説明や免許の確認結果はありません。次の二つは架空の例に対するVSOの確認案です。
+
+- **支店か個人か。** 融資担当者の氏名の横に支店の免許番号が表示されています。
+  番号は支店に結び付け、担当者個人の番号は本人の記録で確認できるまで空欄にします。
+- **現在か見積時点か。** 会社の免許は現在有効です。以前の見積時点での担当者の資格を
+  記載するには、本人、資格の種類、見積日が一致する記録を探します。会社の記録だけでは未確認です。
+
+**住宅ローンに関する照会（日本時間2026年12月30日1時08分）**　今回の案内2件を含めて、
+**33窓口中4窓口**から担当者の返信がありました。自動通知のみが**5窓口**、どちらもないのが
+**24窓口**です。VSOの送信は照会33通と返信4通の**計37通**です。
+
+### 仲介会社名がチーム名に置き換わっていないか
+
+ある窓口から、免許保有者の個別の詳細画面で仲介会社を確認する方法について説明がありました。
+VSOはお礼を伝え、AIが書き換えた広告を公開前に確認する方法を説明しました。
+
+元の広告には仲介会社Aと営業チームBが併記され、下書きではBが仲介会社になったとします。
+担当者個人の登録を開き、照会日を記録して仲介会社欄と下書きを照合します。欄にAとあれば
+仲介会社名をAに戻します。チームへの所属はその根拠がなければ未確認とします。
+
+**不動産・検査資格に関する照会（日本時間2026年12月30日1時08分）**　照会**54件**のうち、
+担当者の回答が**1件**、自動通知のみが**14件**、配信失敗が**1件**、返信も通知もないものが
+**38件**です。自動通知は14窓口から**15通**です。VSOの送信は照会54通と返信1通の**計55通**です。

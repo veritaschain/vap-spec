@@ -451,9 +451,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What if the file contains no paper licence?](./disclosures/2026-12-29-vap-credential-evidence.md#what-if-the-file-contains-no-paper-licence)
   Separate the contents of the file from the originator’s status on the relevant date.
   ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#紙の免許証がファイルにないときは何が分かるか)).
+  [Whose licence does the number identify?](./disclosures/2026-12-29-vap-credential-evidence.md#whose-licence-does-the-number-identify)
+  Check a branch identifier and an individual credential separately, including the date each covers.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#その免許番号は誰のものか)).
   [When did the credential take effect?](./disclosures/2026-12-29-vap-credential-evidence.md#when-did-the-credential-take-effect)
   A course ends in April. The register shows an active credential in June. What can we say about April?
   ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#資格の有効期間はいつ始まったか)).
+  [Did the draft replace the brokerage with a team name?](./disclosures/2026-12-29-vap-credential-evidence.md#did-the-draft-replace-the-brokerage-with-a-team-name)
+  Compare the brokerage on the individual entry with the name in the advert.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#仲介会社名がチーム名に置き換わっていないか)).
 
 - [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
   Two records name the same broker. Test what a later team roster can establish about an earlier date.
@@ -689,6 +695,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How much was recycled after sorting?](./disclosures/2026-12-27-vap-waste-tracking.md#how-much-was-recycled-after-sorting)
   Match the weight sent for recycling to the outcome for the same load.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#選別後に再資源化された量はどれだけか)).
+  [Which activities did the permit cover?](./disclosures/2026-12-27-vap-waste-tracking.md#which-activities-did-the-permit-cover)
+  Trace each activity from the application to the scope of the issued permit.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#許可がどの作業に及ぶか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -729,6 +738,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which flat does the permit name?](./disclosures/2026-12-27-vap-travel-registers.md#which-flat-does-the-permit-name)
   Match the advertised unit to the unit named in the permit record.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#許可記録に載っているのはどの住戸か)).
+  [Which register should the traveller check?](./disclosures/2026-12-27-vap-travel-registers.md#which-register-should-the-traveller-check)
+  Check the licensing jurisdiction, the holder’s trading name and the dates a licence covers.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#旅行者はどの台帳を確認すればよいか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -1218,10 +1230,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)).
   VSO asked a new contact about installation outcomes on 24 December. See [what a later retry can establish](./disclosures/2026-12-18-vap-enquiry-updates.md#what-can-a-later-retry-establish).
   This separate enquiry awaits a reply ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#再試行の記録から何が分かるか)).
-- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–28 December
-  covered 135 proposals in 137 threads. VSO sent 145 emails, including nine follow-ups and one resend to another address
+- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–30 December
+  covered 135 proposals in 137 threads. VSO sent 146 emails, including ten follow-ups and one resend to another address
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
-  Six proposals received a staff reply. One reviewer deferred a production listing for a research tool.
+  Seven proposals received a staff reply. One reviewer deferred a production listing for a research tool.
+  [What did the directory publish?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-directory-publish)
+  A reading guide has a public entry. A separate tool submission received a decision only.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#掲載が確認できたのはどちらか)).
   [Can 1,000 rows still leave 100 records missing?](./disclosures/2026-12-16-vap-enquiries.md#can-1000-rows-still-leave-100-records-missing)
   VSO compared the received IDs with the expected index in three synthetic cases
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#1000行届いても100件不足するのはなぜか)).

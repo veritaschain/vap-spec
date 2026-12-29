@@ -344,6 +344,26 @@ and **22** sent neither a reply nor a notice. VSO sent **33 emails**
 (30 enquiries and 3 replies). The three rounds still cover **121 initial
 enquiries**. The guidance gave no assessment of VAP.
 
+## Which activities did the permit cover?
+
+An office directed VSO to registers for waste permits and environmental
+clearances. Each contains applications as well as issued documents. VSO
+thanked the office and explained how it would check the following example.
+
+A fictional operator applies to collect, store and recycle a material.
+The issued permit lists collection and storage. An AI summary lists all
+three activities as authorised. The editor can support the first two
+from the permit. To include recycling, look for an issued document
+covering that activity, site, material and period. If a separate
+clearance applies, check its terms. Without that evidence, recycling
+remains unconfirmed. VSO examined no actual permit.
+
+By **01:08 JST on 30 December 2026**, staff at **4 of 30 offices** in the
+28 December afternoon round had replied. **5** had sent automatic notices
+only and **21** had sent neither. VSO sent **34 emails** (30 enquiries and
+4 replies). A closing message about an earlier reply adds no office or
+technical finding. The three rounds still cover **121 initial enquiries**.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -636,6 +656,21 @@ VSOはそれぞれに1通ずつ返信しました。
 自動通知のみは**5窓口**、返信も通知もないのは**22窓口**です。
 VSOは照会30通と返信3通の**計33通**を送りました。3回の当初照会は引き続き**計121件**です。
 今回の案内にVAPの評価は含まれていません。
+
+### 許可がどの作業に及ぶか
+
+ある窓口から、廃棄物処理の許可と環境面の承認について、それぞれの台帳の案内がありました。
+どちらにも申請と交付済みの文書が含まれます。VSOはお礼を伝え、次の例の確認方法を説明しました。
+
+架空の事業者がある資材の収集、保管、再資源化を申請しました。許可証に記載されたのは
+収集と保管ですが、AIは三つとも許可済みと要約しました。許可証から確認できるのは最初の二つです。
+再資源化も含めるには、作業、施設、資材、期間が一致する交付済みの文書を探します。
+別の環境承認が適用される場合はその条件を確認します。根拠がなければ再資源化の許可は未確認です。
+VSOは実在の許可証を調べていません。
+
+**2026年12月30日1時08分**（日本時間）時点で、12月28日午後の照会は**30窓口中4窓口**から担当者の回答があり、
+自動通知のみが**5窓口**、どちらもないのが**21窓口**です。VSOの送信は照会30通と返信4通の**計34通**です。
+以前の回答に続く挨拶では窓口数も技術的な回答数も増えていません。全3回の当初照会は**計121件**のままです。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md

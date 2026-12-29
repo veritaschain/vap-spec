@@ -5,6 +5,7 @@
 Updates through 28 December cover [email delivery](#what-happened-to-the-four-delayed-emails),
 the [SDK listing proposal](#why-did-the-sdk-proposal-close) and the
 [trading event viewer](#why-was-the-viewer-listing-declined).
+The 30 December update covers [two directory decisions](#what-did-the-directory-publish).
 The institutional figures below retain their original date.
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
@@ -914,6 +915,27 @@ index and report duplicates separately. The [two modes](../experiments/declared-
 keep the batch check separate from the experimental scope result.
 This first-party run does not establish independent reproduction or full VAP conformance.
 
+### What did the directory publish?
+
+An editor reported that a teaching guide was online. VSO checked the
+public entry, matched the title and found the link to the full text.
+VSO thanked the editor in the original thread. The proposal was one of
+the ten new submissions between 10:00 and 11:00 JST on 23 December.
+The listing confirms that readers can find the guide. It says nothing
+about how many readers tried the exercises.
+
+A separate notice reported that a VCP tool submission would not be
+listed at this time. It contained no technical findings. VSO did not
+resubmit. The notice adds no email proposal or confirmed staff reply.
+
+| Editorial email activity (JST) | Proposals | Threads | Emails sent | Proposals with a staff reply |
+| --- | ---: | ---: | ---: | ---: |
+| Through 09:12 on 28 December | 135 | 137 | 145 | 6 |
+| Guide listing and VSO’s reply | 0 | 0 | 1 | 1 |
+| **Total at 01:08 on 30 December 2026** | **135** | **137** | **146** | **7** |
+
+Neither outcome changes the institutional or pilot counts.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -1415,6 +1437,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 12月28日までに、掲載提案の[メールの配信結果](#遅延した4通はどうなったか)、
 [SDKの掲載手続き](#sdkの掲載提案が終了した理由)、[取引記録の閲覧ツールの掲載判断](#閲覧ツールの掲載が見送られた理由)を追記した。
+12月30日に[掲載に関する判断2件](#掲載が確認できたのはどちらか)を追記した。
 以下の機関数は当初の集計時点のままとした。
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
@@ -2150,6 +2173,23 @@ VSOはPython 3.14.3と指定版の依存パッケージを使って[検証ツー
 確認者は重複を除いたIDを索引と照合し、重複も別に記録する。
 [二つのモード](../experiments/declared-scope-verifier/RUN-ja.md#二つのモード)では、バッチ全件の提出と実験上の提出範囲の充足を区別する。
 今回のVSOによる実行だけでは、第三者による独立再現やVAP全体への適合は確認できない。
+
+#### 掲載が確認できたのはどちらか
+
+編集担当者から教材の掲載連絡があり、VSOは公開ページの書名と全文へのリンクを確認し、
+元のスレッドでお礼を伝えた。12月23日の日本時間10時から11時までに送信した新規提案10件のうちの1件である。
+読者が教材を見つけられることは確認できた。演習を試した人数は分からない。
+
+別の通知では、VCPのツールの掲載は今回見送られた。技術上の所見は記載されていない。
+VSOは再申請していない。メールでの新規提案や担当者の回答には加えていない。
+
+| 編集・教材提案のメール（日本時間） | 提案数 | スレッド数 | 送信数 | 担当者から返信のあった提案数 |
+| --- | ---: | ---: | ---: | ---: |
+| 12月28日9時12分まで | 135 | 137 | 145 | 6 |
+| 教材の掲載連絡とVSOからのお礼 | 0 | 0 | 1 | 1 |
+| **2026年12月30日1時08分時点の累計** | **135** | **137** | **146** | **7** |
+
+いずれの結果も機関への照会や試行提案の集計には含めていない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

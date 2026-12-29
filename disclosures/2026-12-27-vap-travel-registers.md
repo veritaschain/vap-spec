@@ -255,6 +255,34 @@ with a timing notice of uncertain origin and **67** with no reply or
 failure notice. VSO sent **125 emails** (112 enquiries and 13 replies).
 Reopening the request adds no enquiry or staff reply.
 
+## Which register should the traveller check?
+
+**A rental address.** A licensing office suggested looking up the full
+street address to identify the licensing jurisdiction. VSO thanked the
+office. In the example, the postal address names City A, but the property
+falls in District B. An empty search in A tells the traveller nothing
+about a licence in B. The address lookup identifies where to search.
+The traveller still needs a record covering the unit and the stay.
+
+**An agency name.** Another office asked VSO to clarify its question.
+In VSO’s example a booking page names Agency A without giving a permit
+number. A permit lists Company B. VSO asked whether the public entry
+lists other names the holder uses, and where to find them. An automatic
+receipt followed. The link between the names remains open.
+
+**A renewal receipt.** A third office pointed to general instructions
+for tour operators and said it had no separate guide on what a receipt
+establishes. VSO thanked the office. A receipt shows that the renewal
+papers arrived. To confirm coverage for a future tour, check the holder
+and the validity dates on the issued licence.
+
+By **01:11 JST on 30 December 2026**, staff at **15 of 112 offices** had
+replied, including the request for clarification. One of the three offices
+above had already sent a receipt. **31** offices had sent automatic notices
+only, **1** had sent a timing notice of uncertain origin and **65** had
+sent no reply or failure notice. VSO sent **128 emails** (112 enquiries
+and 16 replies). The additional receipt adds no office or staff reply.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -476,6 +504,28 @@ VSOは照会112通と返信12通の**計124通**を送りました。
 案内が自動かどうか不明なのは**1窓口**、返信も配信失敗通知もないのは**67窓口**です。
 VSOは照会112通と返信13通の**計125通**を送りました。処理再開の通知で照会数も担当者の返信数も
 増えていません。
+
+### 旅行者はどの台帳を確認すればよいか
+
+**宿泊施設の住所**　許可窓口から、番地まで含む住所で管轄を確認できるとの案内があり、
+VSOはお礼を伝えました。例では郵便上の住所にA市と書かれていますが、施設はB地区の管轄です。
+A市の検索で該当がなくても、B地区の許可の有無は分かりません。住所から分かるのは照会先です。
+宿泊する住戸と期間を対象にした許可記録は別に確かめます。
+
+**旅行会社の名称**　別の窓口から質問の具体化を求められました。VSOが示した例では、
+予約ページには旅行会社Aという名称だけが表示され、許可番号がありません。
+一方、許可名義は法人Bです。VSOは、名義人が使う別の名称が公開記録に載るか、
+載るならどの欄かを尋ねました。その後、自動受付がありました。両者の対応については回答待ちです。
+
+**更新申請の受領**　3番目の窓口から、旅行業者向けの一般的な手続案内を紹介され、
+受領通知の意味に特化した手引きはないとの説明がありました。VSOはお礼を伝えました。
+受領通知から分かるのは更新書類の到着です。将来のツアー実施日が対象かどうかは、
+交付された許可証の名義人と有効期間で確かめます。
+
+**2026年12月30日1時11分**（日本時間）時点で、質問の具体化を求めた窓口を含め、
+**112窓口中15窓口**から担当者の返信がありました。今回の3窓口のうち1窓口は先に受付通知を送っています。
+自動通知のみが**31窓口**、回答時期の案内が自動送信か不明なのが**1窓口**、返信も不達通知もないのが**65窓口**です。
+VSOの送信は照会112通と返信16通の**計128通**です。追加の自動受付で窓口数や担当者の返信数は増えません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
