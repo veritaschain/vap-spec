@@ -129,10 +129,30 @@ that the applicant was fictional. VSO asked which public field, if
 any, establishes issuance. Until that question is settled, keep the
 temporary status and leave the issue date open.
 
+**Later that morning.** [The office explained how to read both dates.](#which-date-belongs-to-temporary-authority)
+
 **Mortgage enquiries at 03:01 JST on 30 December 2026.** Staff at
 **6 of 33 desks** had replied, including the clarification request.
 **5** had sent automated messages only and **22** had sent neither.
 VSO sent **39 emails** (33 enquiries and 6 replies).
+
+## Which date belongs to temporary authority?
+
+The office that asked about the source explained where the public
+record shows the issue date for an approved licence. It also explained
+how to read the date attached to temporary authority. VSO thanked the
+office. No individual record was checked.
+
+Suppose a saved entry shows temporary authority from 4 April. A later
+entry lists 22 April as the licence issue date. A summary says the
+licence was issued on 4 April. Correct the date to **22 April** and keep
+**4 April** with the temporary status. Record permission to conduct
+business separately. That field alone cannot date the licence.
+
+**Mortgage enquiries at 04:01 JST on 30 December 2026.** Staff at
+**6 of 33 desks** had replied. The latest answer came from a desk
+already counted. **5** sent automated messages only and **22** sent
+neither. VSO sent **40 emails** (33 enquiries and 7 replies).
 
 ## 日本語
 
@@ -236,6 +256,23 @@ VSOはお礼を伝えました。架空の広告例では会社の登録に両�
 申請者は架空と説明しました。正式な交付を確認できる公開欄があるかを尋ね、回答を待っています。
 確認できるまでは一時的な権限という記載を残し、交付日は未確認とします。
 
+**同日追記**　[窓口から二つの日付の読み方について案内がありました。](#一時的な業務権限の日付と免許交付日をどう区別するか)
+
 **住宅ローンの照会（日本時間2026年12月30日3時01分）**　出典の確認依頼を含め、
 **33窓口中6窓口**から担当者の回答がありました。自動通知のみは**5窓口**、どちらもないのは
 **22窓口**です。VSOの送信は照会33通と返信6通の**計39通**です。
+
+### 一時的な業務権限の日付と免許交付日をどう区別するか
+
+出典を尋ねた窓口から、承認された免許の交付日を公開記録のどこで確認するか、
+また一時的な業務権限に付いた日付をどう読むかについて案内がありました。
+VSOはお礼を伝えました。個人の登録は調べていません。
+
+架空の例で、保存した記録には4月4日から一時的な業務権限があり、後の記録には免許交付日が
+4月22日とあります。AI要約が交付日を4月4日としていれば、**4月22日**に訂正し、
+**4月4日**は一時的な権限の開始日として残します。業務の可否は別に記録します。
+その欄だけでは免許の交付日は分かりません。
+
+**住宅ローンの照会（日本時間2026年12月30日4時01分）**　今回の回答は集計済みの窓口から届いたため、
+担当者からの回答は引き続き**33窓口中6窓口**です。自動通知のみは**5窓口**、どちらもないのは
+**22窓口**です。VSOの送信は照会33通と返信7通の**計40通**です。

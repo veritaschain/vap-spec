@@ -144,6 +144,8 @@ covering that date would support the claim. If only the current category
 is visible, the earlier one remains unconfirmed. VSO is waiting to hear
 whether the register provides that history.
 
+**30 December.** [The office explained the limits of the public search.](#can-a-public-search-settle-the-earlier-category)
+
 ## What does a renewal receipt establish?
 
 Another office pointed VSO to its public licence search. VSO thanked
@@ -207,6 +209,25 @@ notices only. That group fell to **23**. Delivery remained unconfirmed for
 **47**. VSO sent **84 emails** (77 initial and replacement messages plus
 7 replies). A further automatic notice from the same office adds no staff
 reply. The office gave guidance on the registers and did not assess VAP.
+
+## Can a public search settle the earlier category?
+
+The office that asked about the tender example explained that the
+public cannot look up the earlier category in this case. The responsible
+department would need to ask the register directly. VSO thanked the
+office. No one was asked to check a real contractor.
+
+For the fictional tender, record the category and trade shown in June.
+Leave the category for that trade at the May deadline unverified.
+A reviewer could change that finding if a dated confirmation covered
+the same contractor, trade and deadline. The absence of public history
+cannot establish that the contractor lacked the category in May.
+
+By **04:01 JST on 30 December 2026**, staff at **6 of 76 offices** had
+sent **8 replies**. The clarification request and the answer came from
+the same office. **23** offices had sent automatic notices only and
+delivery to **47** remained unconfirmed. VSO sent **85 emails**
+(77 initial and replacement messages plus 8 replies).
 
 ## 日本語
 
@@ -310,6 +331,8 @@ VSOは、同じ業者・同じ工種について締切日に適用された区�
 現在の区分しか表示されなければ、過去の区分は未確認とします。
 登録簿で履歴を確認できるかどうかは回答を待っています。
 
+**12月30日追記**　[窓口から公開検索の範囲について説明がありました。](#公開情報で締切日の区分を確かめられるか)
+
 ### 更新料の領収書から何が分かるか
 
 別の窓口からは免許の公開検索を案内されました。VSOはお礼を伝え、AIの要約を
@@ -363,6 +386,20 @@ R2で分かるのはP17の資格です。C9には工事を完了した事業者�
 到達未確認は**47窓口**のままです。VSOの送信は再送を含む77通と返信7通の**計84通**です。
 同じ窓口からその後に届いた自動通知は担当者回答に加えていません。今回の案内は
 台帳の使い分けに関するもので、VAPの評価は含まれていません。
+
+### 公開情報で締切日の区分を確かめられるか
+
+入札の例を具体化するよう求めた窓口から、この場合、過去の区分は公開情報では調べられず、
+担当部局から登録窓口への直接照会が必要だと説明がありました。VSOはお礼を伝えました。
+実在の業者について確認を依頼していません。
+
+架空の入札例では、6月に表示された工種と区分を記録し、5月の締切時点でその工種に適用された
+区分は未確認とします。同じ業者、工種、締切日を対象とする日付入りの確認資料が得られれば、
+判断を更新できます。公開履歴がないことから、5月にはその区分を取得していなかったとは言えません。
+
+**2026年12月30日4時01分**（日本時間）までに、**76窓口中6窓口**の担当者から**計8通**の返信がありました。
+質問の具体化を求めた窓口と今回回答した窓口は同じです。自動通知のみが**23窓口**、到達未確認が
+**47窓口**です。VSOの送信は再送を含む77通と返信8通の**計85通**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md

@@ -466,6 +466,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which licence did the record show?](./disclosures/2026-12-29-vap-credential-evidence.md#which-licence-did-the-record-show)
   Check each role and look for an issue date before describing a licence as newly issued.
   ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#記録に載った免許の種類と交付日をどう確かめるか)).
+  [Which date belongs to temporary authority?](./disclosures/2026-12-29-vap-credential-evidence.md#which-date-belongs-to-temporary-authority)
+  Pair each date with the event it describes before reporting when a licence was issued.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#一時的な業務権限の日付と免許交付日をどう区別するか)).
 
 - [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
   Two records name the same broker. Test what a later team roster can establish about an earlier date.
@@ -870,6 +873,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which register covers the contractor?](./disclosures/2026-12-27-vap-trade-registers.md#which-register-covers-the-contractor)
   Check the business’s own register entry for the date of the work.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#事業者の登録はどの台帳で確かめるか)).
+  [Can a public search settle the earlier category?](./disclosures/2026-12-27-vap-trade-registers.md#can-a-public-search-settle-the-earlier-category)
+  Keep the June observation and leave the category at the May deadline open.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#公開情報で締切日の区分を確かめられるか)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different
