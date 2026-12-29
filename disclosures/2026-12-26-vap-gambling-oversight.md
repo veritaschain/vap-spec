@@ -217,6 +217,25 @@ for **44** and both attempts failed for **1**. VSO sent **75 emails**
 (71 earlier enquiry emails, 3 replies and 1 repeat) and submitted
 **1 form**. The new acknowledgement contains no technical assessment.
 
+## What does a response notice establish?
+
+A notice indicated that a response was available for the earlier
+domain enquiry. VSO matched it to the same enquiry as the two
+acknowledgements. The notice contained no answer text. VSO has
+not reviewed the underlying response or sent a reply.
+
+For the fictional listing, the status of the enquiry has changed.
+The evidence for the second domain has not. Before revising the
+summary, check whether the response identifies that domain and
+the period it covers.
+
+At **06:07 JST on 30 December 2026**, among **67 bodies**, **2** had
+pointed to records or a form, **13** had confirmed receipt or routing
+only and **1** had notified VSO that a response was available. **1**
+sent general information and **5** sent closure or absence notices
+only. Delivery remained unconfirmed for **44** and both attempts
+failed for **1**. VSO sent **75 emails** and submitted **1 form**.
+
 ## 日本語
 
 ### 変更を承認したのは本当に2人か
@@ -396,6 +415,19 @@ AIが生成した短い説明文を保存します。説明文が18時のまま�
 **1機関**、休業・不在通知のみが**5機関**、到達未確認が**44機関**、2回とも不達が**1機関**です。
 VSOの送信は当初の照会と宛先変更分71通、返信3通、再送1通の**計75通**で、
 別にフォームで**1件**提出しました。今回の受付連絡に技術評価は含まれていません。
+
+### 回答の通知だけで何が分かるか
+
+先のドメインに関する照会に、回答を閲覧できるとの通知が届きました。VSOは先の受付通知2通と
+同じ照会に対応することを確認しました。通知には回答本文がなく、VSOは本文の確認も返信も行っていません。
+
+架空の例で、照会の進捗は変わりましたが、二つ目のドメインを裏付ける資料は増えていません。
+要約を更新する前に、回答がそのドメインと対象期間を特定しているかを確認します。
+
+**2026年12月30日6時07分**（日本時間）時点で、**67機関**のうち、記録またはフォームの案内が**2機関**、
+受付・転送の連絡のみが**13機関**、回答の閲覧案内が**1機関**です。一般案内が**1機関**、
+休業・不在通知のみが**5機関**、到達未確認が**44機関**、2回とも不達が**1機関**です。
+VSOの送信はメール**75通**とフォーム**1件**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md

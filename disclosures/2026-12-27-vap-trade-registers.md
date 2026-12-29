@@ -229,6 +229,26 @@ the same office. **23** offices had sent automatic notices only and
 delivery to **47** remained unconfirmed. VSO sent **85 emails**
 (77 initial and replacement messages plus 8 replies).
 
+## Who did the work and who supervised it?
+
+An office distinguished the scope of a licence from a record of the
+work on a specific project. VSO thanked the adviser. The office noted
+that retaining dated sources may help document what a reviewer relied
+on. It did not assess the suitability of VAP or endorse it.
+
+Change one detail in the opening example. In S4, P28 **carried out**
+the wiring in Unit 4. The record now says nothing about who supervised
+that work. R2 still identifies P17’s licence and W8 still names P17
+as the planned supervisor. Report P28 as the person who did the work.
+Leave supervision open until a record names the supervisor for that
+unit, task and date.
+
+By **06:07 JST on 30 December 2026**, staff at **7 of 76 offices** had
+sent **9 replies**. The latest office had sent a holiday notice after
+a replacement enquiry. **22** offices had sent only automatic notices
+and delivery to **47** remained unconfirmed. VSO sent **86 emails**
+(77 initial and replacement messages plus 9 replies).
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -400,6 +420,21 @@ R2で分かるのはP17の資格です。C9には工事を完了した事業者�
 **2026年12月30日4時01分**（日本時間）までに、**76窓口中6窓口**の担当者から**計8通**の返信がありました。
 質問の具体化を求めた窓口と今回回答した窓口は同じです。自動通知のみが**23窓口**、到達未確認が
 **47窓口**です。VSOの送信は再送を含む77通と返信8通の**計85通**です。
+
+### 施工者と監督者をどう区別するか
+
+ある窓口から、免許の対象範囲と個別工事での作業を示す記録の違いについて説明があり、
+VSOはお礼を伝えました。日付の分かる資料を残すことは、確認時に何を根拠にしたかの記録に
+役立ち得るとの指摘がありました。VAPの適否の評価や推奨はありません。
+
+冒頭の例で、現場記録S4の役割だけを変えます。P28は4号室の配線を**施工した**とあり、
+誰がその作業を監督したかの記載はありません。R2で分かるのはP17の免許、W8で分かるのは
+P17を監督者とする予定です。施工者はP28と記します。住戸、作業、日付を特定し、
+監督者の名前を明記した資料が得られるまで、誰が監督したかは未確認です。
+
+**2026年12月30日6時07分**（日本時間）までに、**76窓口中7窓口**の担当者から**計9通**の返信がありました。
+今回の窓口からは宛先を変えて再送した際に休業通知が届いていました。自動通知のみは**22窓口**、
+到達未確認は**47窓口**です。VSOの送信は再送を含む77通と返信9通の**計86通**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md

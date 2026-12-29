@@ -194,6 +194,25 @@ and **47** sent nothing. The **29 automatic messages** are unchanged.
 VSO sent **78 emails** (74 enquiries and 4 thank-yous) and submitted
 **2 forms**.
 
+### Which annual total should the summary use?
+
+An office supplied a contact for permit questions and a public
+information page. VSO thanked the office. The reply did not address
+how to calculate the annual total.
+
+In VSO’s fictional example, a facility first reports 120 tonnes for
+one year. A revised filing shows 95 tonnes for the same facility and
+year. Check the revision instructions. If 95 replaces 120 in full,
+report **95 tonnes** and keep the earlier filing in the history. Adding
+the two would give 215 tonnes. If the second filing does not specify
+what it changes, leave the total open until that relationship is clear.
+
+At **06:07 JST on 30 December 2026**, **28 of 74 offices** had sent
+messages. VSO matched **27** to enquiries, including **4** with staff
+replies. **1** office sent only general instructions and **46** sent
+nothing. The **29 automatic messages** are unchanged. VSO sent
+**79 emails** (74 enquiries and 5 thank-yous) and submitted **2 forms**.
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
@@ -367,6 +386,21 @@ VSOは検査機関の調査や規格への適合性評価を行っていませ�
 特定の照会と照合できたのは**26窓口**で、このうち**3窓口**から担当者の返信がありました。
 一般案内のみが**1窓口**、連絡なしが**47窓口**です。自動通知は**29通**のままです。
 VSOの送信はメール**78通**（照会74通とお礼4通）とフォーム**2件**です。
+
+### 年間排出量の改訂でどの値を使うか
+
+ある窓口から、許可に関する相談先と公開案内ページを教わり、VSOはお礼を伝えました。
+年間排出量の集計方法についての回答はありませんでした。
+
+VSOの架空例では、ある施設が年間120トンと届け出た後、同じ施設・同じ年度について
+改訂版に95トンと記載しました。まず改訂の説明を確認します。95トンが120トンの全量を
+置き換える場合、要約には**95トン**と記し、初版は履歴に残します。足すと215トンになります。
+改訂版から変更の対象が読み取れなければ、関係が分かるまで合計は未確認とします。
+
+**2026年12月30日6時07分**（日本時間）時点で、**74窓口中28窓口**から連絡がありました。
+特定の照会と照合できたのは**27窓口**で、このうち**4窓口**から担当者の返信がありました。
+一般案内のみが**1窓口**、連絡なしが**46窓口**です。自動通知は**29通**のままです。
+VSOの送信はメール**79通**（照会74通とお礼5通）とフォーム**2件**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

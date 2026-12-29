@@ -469,6 +469,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which date belongs to temporary authority?](./disclosures/2026-12-29-vap-credential-evidence.md#which-date-belongs-to-temporary-authority)
   Pair each date with the event it describes before reporting when a licence was issued.
   ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#一時的な業務権限の日付と免許交付日をどう区別するか)).
+  [Which branch does the entry identify?](./disclosures/2026-12-29-vap-credential-evidence.md#which-branch-does-the-entry-identify)
+  Check the location before attributing a company record to a particular branch.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#会社の登録から支店まで特定できるか)).
 
 - [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
   Two records name the same broker. Test what a later team roster can establish about an earlier date.
@@ -509,6 +512,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the agent belong to the team?](./disclosures/2026-12-28-vap-property-credentials.md#does-the-agent-belong-to-the-team)
   An agent and a team can share a sponsoring broker without a record linking them to each other.
   ([日本語](./disclosures/2026-12-28-vap-property-credentials.md#担当者がそのチームに所属すると分かるか)).
+  [How far back does the history reach?](./disclosures/2026-12-28-vap-property-credentials.md#how-far-back-does-the-history-reach)
+  Test the listing date against the period each entry actually covers.
+  ([日本語](./disclosures/2026-12-28-vap-property-credentials.md#履歴は掲載日までさかのぼれるか)).
 
 - [Whose number is on the plan?](./disclosures/2026-12-28-vap-project-credentials.md)
   A firm number appears beside a surveyor’s name. Trace the credential
@@ -876,6 +882,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Can a public search settle the earlier category?](./disclosures/2026-12-27-vap-trade-registers.md#can-a-public-search-settle-the-earlier-category)
   Keep the June observation and leave the category at the May deadline open.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#公開情報で締切日の区分を確かめられるか)).
+  [Who did the work and who supervised it?](./disclosures/2026-12-27-vap-trade-registers.md#who-did-the-work-and-who-supervised-it)
+  Change one role on the site record and reassess the claim for Unit 4.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#施工者と監督者をどう区別するか)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different
@@ -1081,6 +1090,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the caption change too?](./disclosures/2026-12-26-vap-gambling-oversight.md#did-the-caption-change-too)
   Compare the published caption with the correction in the full notice.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#短い説明文にも訂正が反映されたか)).
+  [What does a response notice establish?](./disclosures/2026-12-26-vap-gambling-oversight.md#what-does-a-response-notice-establish)
+  Track availability separately from review of the response.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#回答の通知だけで何が分かるか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
@@ -1099,6 +1111,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How many samples were collected?](./disclosures/2026-12-26-vap-environmental-monitoring.md#how-many-samples-were-collected)
   Trace a correction to one collection, then check which result the laboratory released.
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#採水は何回行われたか)).
+  [Which annual total should the summary use?](./disclosures/2026-12-26-vap-environmental-monitoring.md#which-annual-total-should-the-summary-use)
+  Check whether a revision replaces a total or adds a separate amount.
+  ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#年間排出量の改訂でどの値を使うか)).
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
   Compare the two records with the text that appeared on the profile

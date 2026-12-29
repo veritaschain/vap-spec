@@ -154,6 +154,22 @@ business separately. That field alone cannot date the licence.
 already counted. **5** sent automated messages only and **22** sent
 neither. VSO sent **40 emails** (33 enquiries and 7 replies).
 
+## Which branch does the entry identify?
+
+A mortgage licensing office directed VSO to a public search for
+branches. VSO thanked the office and explained how an editor could
+check the branch separately. VSO looked up no individual firm.
+
+Suppose a company has two offices on the same street. An advert names
+the office in Suite 4. A branch entry links Suite 7 to the company.
+Keep that link with Suite 7. To include Suite 4 in the summary, find
+an entry linking that location to the company for the relevant period.
+The company name and street alone leave the branch unconfirmed.
+
+**Mortgage enquiries at 06:07 JST on 30 December 2026.** Staff at
+**7 of 33 desks** had replied. **5** sent automated messages only and
+**21** sent neither. VSO sent **41 emails** (33 enquiries and 8 replies).
+
 ## 日本語
 
 ### 署名した人と貸し手は誰か
@@ -276,3 +292,16 @@ VSOはお礼を伝えました。個人の登録は調べていません。
 **住宅ローンの照会（日本時間2026年12月30日4時01分）**　今回の回答は集計済みの窓口から届いたため、
 担当者からの回答は引き続き**33窓口中6窓口**です。自動通知のみは**5窓口**、どちらもないのは
 **22窓口**です。VSOの送信は照会33通と返信7通の**計40通**です。
+
+### 会社の登録から支店まで特定できるか
+
+住宅ローンの免許を扱う窓口から、支店を調べられる公開検索の案内がありました。
+VSOはお礼とともに、会社と支店を分けて確認する方法を伝えました。実在の会社は検索していません。
+
+架空の例で、同じ会社の営業所が同じ通りに2か所あります。広告は4号室を案内していますが、
+支店の登録は7号室と会社を結び付けています。その記録は7号室の根拠として残します。
+4号室の支店を要約に載せるには、対象期間中にその所在地と会社を結び付ける記録を探します。
+会社名と通りの一致だけでは、どちらの支店かは未確認です。
+
+**住宅ローンの照会（日本時間2026年12月30日6時07分）**　**33窓口中7窓口**から担当者の回答がありました。
+自動通知のみは**5窓口**、どちらもないのは**21窓口**です。VSOの送信は照会33通と返信8通の**計41通**です。

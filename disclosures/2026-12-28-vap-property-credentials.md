@@ -79,6 +79,24 @@ enquiries with delivery unconfirmed. VSO sent **13 emails**
 (11 enquiries and 2 replies) and submitted **1** form. The earlier
 property enquiries remain outside this count.
 
+## How far back does the history reach?
+
+The office contacted by web form replied about historical affiliations.
+VSO recorded the response without requesting a certified history or
+checking an individual license. VSO sent no follow-up to the
+notification address.
+
+In the opening example, remove the entry for North from the history.
+The remaining entry gives **10 May** as the start at South. It cannot
+identify the firm A29 represented on **7 May**. Keep the dated
+advertisement as evidence of the name displayed. Look for a history
+entry that covers 7 May before reporting the agent’s affiliation.
+
+At **06:07 JST on 30 December 2026**, staff at **3 of 12 offices** had
+replied, including the office contacted by form. Delivery of **9**
+email enquiries remained unconfirmed. VSO sent **13 emails** (11
+enquiries and 2 replies) and submitted **1 form**.
+
 ## 日本語
 
 ### 5月7日の掲載時点で、担当者はどの仲介会社に所属していたか
@@ -145,6 +163,19 @@ VSOはお礼を伝え、架空の物件広告について、担当者を監督�
 フォーム送信の確認が**1件**、メールの到達未確認が**9件**です。
 VSOは照会11通と返信2通の**計13通**を送り、別にフォームで**1件**提出しました。
 以前の不動産に関する照会はこの集計から除いています。
+
+### 履歴は掲載日までさかのぼれるか
+
+フォームで照会した窓口から過去の所属に関する回答が届きました。VSOは回答を記録し、
+証明付きの履歴の請求や個人の免許の確認は行っていません。送信専用の窓口のため返信していません。
+
+冒頭の例で、履歴から北社の記載を外します。残る記録は南社への所属開始日を**5月10日**と示します。
+これだけでは**5月7日**のA29の所属先は分かりません。保存した広告は、表示された社名の根拠として
+残します。所属先を記す前に、5月7日を含む履歴を探します。
+
+**2026年12月30日6時07分**（日本時間）時点で、フォームで照会した窓口を含めて**12窓口中3窓口**から
+担当者の返信がありました。メールの到達未確認は**9件**です。VSOは照会11通と返信2通の**計13通**を送り、
+別にフォームで**1件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/0166372292dc86d4384f63fe2482a549dd0c8f17/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/0166372292dc86d4384f63fe2482a549dd0c8f17/experiments/decision-and-outcome-worksheet.md
