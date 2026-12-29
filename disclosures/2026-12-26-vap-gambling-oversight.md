@@ -134,6 +134,27 @@ or absence notices only. Delivery remained unconfirmed for **45** and
 both attempts failed for **1**. VSO sent **73 emails** (71 enquiries
 and 2 replies) and submitted **1 form**.
 
+## Where did the approved change take effect?
+
+In a fictional example, an operator approves a revised protection plan
+for two areas. An AI summary says both areas have put the change into
+practice. A dated implementation log identifies the new version in area A.
+The reviewer can confirm implementation in A. For area B, keep the
+approval on record and look for evidence that staff used that version there.
+
+An earlier absence notice said the office would neither read nor forward
+the message. VSO sent the same question again after the stated return date.
+The original notice remains in the history. Delivery of the later email
+is unconfirmed.
+
+At **11:00 JST on 29 December 2026**, counting the latest attempt for each
+of **67 bodies**, staff at **2** had asked for clarification or directed
+VSO to a form. **13** sent acknowledgements or routing notices only,
+**5** sent closure or absence notices only, **46** had unconfirmed
+delivery and **1** had two failed attempts. VSO sent **74 emails**
+(71 earlier enquiry emails, 2 replies and 1 repeat) and submitted
+**1 form**. The repeat adds no new enquiry or staff response.
+
 ## 日本語
 
 ### 変更を承認したのは本当に2人か
@@ -245,6 +266,22 @@ VSOはお礼のメールを**1通**返信しました。この時点ではフォ
 フォームの案内が届きました。受付・転送通知のみ**13機関**、休業・不在通知のみ**6機関**、
 到達未確認**45機関**、2回とも配信失敗**1機関**です。VSOは照会71通と返信2通の**計73通**を送り、
 別にフォームで**1件**提出しました。
+
+### 承認した変更をどこで実施したか
+
+架空の例で、運営者は二つの区域に適用する保護計画の改訂版を承認しました。
+AI要約は両区域で変更を実施済みとしています。日付のある実施記録に改訂版の記載が
+あるのは区域Aです。区域Aの実施は確認できます。区域Bは承認の記録を残し、
+現場でその版を使ったと分かる資料を探します。
+
+先の不在通知には、届いたメールを読まず、転送もしないとありました。VSOは案内された
+復帰日を過ぎてから同じ質問を再送しました。先の通知は履歴に残し、再送分の到達は未確認としました。
+
+**2026年12月29日11時00分**（日本時間）時点で、**67機関**の最終送信分を集計しました。
+**2機関**の担当者から質問の具体化の依頼かフォームの案内がありました。受付・転送通知のみが
+**13機関**、休業・不在通知のみが**5機関**、到達未確認が**46機関**、2回とも不達が**1機関**です。
+VSOの送信は当初の照会と宛先変更分71通、返信2通、今回の再送1通の**計74通**で、
+別にフォームで**1件**提出しました。今回の再送で照会先も担当者の回答も増えていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md

@@ -558,6 +558,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How can a reviewer check a new expiry date?](./disclosures/2026-12-28-vap-water-records.md#how-can-a-reviewer-check-a-new-expiry-date)
   Use the designation number to find the expiry date in a dated copy of the list.
   ([日本語](./disclosures/2026-12-28-vap-water-records.md#更新後の有効期限をどう確認するか)).
+  [Which volume belongs to this season?](./disclosures/2026-12-28-vap-water-records.md#which-volume-belongs-to-this-season)
+  A water share and a seasonal allocation use the same unit. Check the field and the season.
+  ([日本語](./disclosures/2026-12-28-vap-water-records.md#今季の割当量はどの数字か)).
 
 - [Was all the refrigerant reclaimed?](./disclosures/2026-12-28-vap-product-recovery.md)
   Follow 12 kg from a chiller to a processing facility. Check how much
@@ -932,6 +935,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which domain is listed?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-domain-is-listed)
   Two notices confirm one enquiry. A shared brand leaves the second domain unverified.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#一覧に載っているのはどのドメインか)).
+  [Where did the approved change take effect?](./disclosures/2026-12-26-vap-gambling-oversight.md#where-did-the-approved-change-take-effect)
+  Approval covers two areas. The implementation log covers one.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#承認した変更をどこで実施したか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page

@@ -98,6 +98,30 @@ and 1 reply). The staff response above counts once. Of the 37 offices,
 delivery. For the other **28**, VSO saw neither a reply nor a failure
 notice. The guidance concerned the register and gave no assessment of VAP.
 
+## Which volume belongs to this season?
+
+An office passed the question to colleagues and asked when the underlying
+report was generated. VSO explained that the example was fictional.
+There was no live search to reproduce. VSO asked which field or public
+guide distinguishes the volume of a water share from the seasonal allocation.
+That question remains open.
+
+In VSO’s example, a register shows a water share of **100 ML**. An AI
+summary says the holder received an allocation of **100 ML** this season.
+Check the field name and season before copying the figure.
+
+| Evidence available for the same share | Finding on the claimed allocation |
+| --- | --- |
+| Only the water share entry | Unverified. The entry establishes the share volume. |
+| A **60 ML** allocation for the previous season | Still unverified for this season. |
+| A **60 ML** allocation for this season | The summary overstates the allocation by **40 ML**. |
+
+By **11:00 JST on 29 December 2026**, staff at **2 of 37 offices** had
+replied. One provided guidance and one referred the question internally.
+**7** offices sent only automatic notices, **1** rejected delivery and
+**27** sent no reply or failure notice. VSO sent **39 emails** (37 enquiries
+and 2 replies). The referral gave no assessment of VAP.
+
 ## 日本語
 
 ### 6月中に給水接続工事は12件すべて完了したか
@@ -175,6 +199,26 @@ VSOはお礼を伝え、指定番号と有効期限を名簿上で照合し、�
 上記の担当者からの回答は1回だけ数えています。37機関のうち担当者からの案内が**1機関**、
 自動通知が**7機関**、受信拒否が**1機関**でした。残る**28機関**については返信も不達通知も
 確認していません。案内は名簿に関するもので、VAPの評価は含まれていません。
+
+### 今季の割当量はどの数字か
+
+窓口の担当者は質問を内部で取り次ぎ、元の報告書をいつ作成したかを尋ねました。
+VSOは架空の例で、再現できる実際の検索はないと説明しました。水利権の保有量と
+季節ごとの割当量を区別できる項目名か公開資料を尋ね、回答を待っています。
+
+VSOの例では、名簿にある水利権の保有量は**100 ML**です。AI要約は今季の割当量も
+**100 ML**としています。数字を転記する前に、項目名と対象の季節を確かめます。
+
+| 同じ水利権について確認できた記録 | 今季の割当量についての判定 |
+| --- | --- |
+| 水利権の保有量の記載だけ | 保有量は確認できるが、割当量は未確認。 |
+| 前季の割当量が**60 ML** | 今季の割当量は引き続き未確認。 |
+| 今季の割当量が**60 ML** | 要約は割当量を**40 ML**多く記載している。 |
+
+**2026年12月29日11時00分**（日本時間）までに、**37機関中2機関**の担当者から返信がありました。
+1機関は資料を案内し、1機関は内部で取り次ぎました。自動通知のみが**7機関**、受信拒否が
+**1機関**、返信も不達通知もないのが**27機関**です。VSOは照会37通と返信2通の**計39通**を
+送りました。取り次ぎの連絡にVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/71a9fe065409695e56dff8171c6fe455295c77cb/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/71a9fe065409695e56dff8171c6fe455295c77cb/experiments/decision-and-outcome-worksheet.md
