@@ -228,6 +228,25 @@ At **16:09 JST on 29 December 2026**, the published figures still cover
 referrals. VSO sent **93 emails** in the published exchanges (84 initial
 enquiries, 2 replacements and 7 replies).
 
+## Which wording reached readers?
+
+In VSO’s fictional example, an editor corrects a web notice at 10:00.
+An AI tool generates a leaflet at 10:15 from a copy saved at 09:30.
+The page and the leaflet have the same title. The generation time
+alone cannot tell the reviewer which wording readers received.
+
+Compare the corrected passage with a dated copy of the leaflet that
+went out. Keep the source revision used to generate it. If only a
+draft survives, report what the draft said and leave the wording of
+the distributed copy unconfirmed.
+
+At **19:02 JST on 29 December 2026**, among **84 bodies**, **5** had
+provided guidance or public references, **2** had confirmed referrals
+and **22** had sent automatic notices only. One previously acknowledged
+enquiry moved into the public reference count. The update includes no technical
+assessment of VAP. VSO sent **93 emails** in the published exchanges
+(84 initial enquiries, 2 replacements and 7 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -422,6 +441,21 @@ VSOは当初の照会84通、代替宛先への送信2通、返信4通の**計90
 確認方法や公開資料の案内が**4機関**、転送が**2機関**、自動通知のみが**23機関**です。
 今回の連絡は転送2件のうちの1件です。公開分のVSOの送信は、当初の照会84通、
 代替宛先への送信2通、返信7通の**計93通**です。
+
+### 読者に届いたのはどの文面か
+
+VSOの架空の例で、編集者は10時にウェブ上のお知らせを訂正しました。AIは9時30分に
+保存された版を使い、10時15分に配布用のチラシを生成しました。ページとチラシの
+表題は同じです。生成時刻だけでは、どの文面が読者に届いたか分かりません。
+
+訂正箇所と実際に配布したチラシの日付入りの控えを照合します。生成に使った元資料の
+版も保存します。下書きしか残っていなければ、その文面を報告し、配布版の文面は
+未確認とします。
+
+**2026年12月29日19時02分**（日本時間）時点の公開分では、**84機関**のうち、説明または
+公開資料の案内が**5機関**、転送の連絡が**2機関**、自動通知のみが**22機関**です。
+先に自動受付があった1機関を公開資料の案内に移しました。今回の集計にVAPの技術評価は含めていません。
+公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信7通の**計93通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

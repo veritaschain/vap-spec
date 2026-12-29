@@ -175,6 +175,26 @@ of the latest enquiry remained unconfirmed for **45** and both attempts
 failed for **1**. VSO sent **74 emails** (71 earlier enquiry emails,
 2 replies and 1 repeat) and submitted **1 form**.
 
+## Which decision covers the venue?
+
+The office that requested clarification pointed VSO to public records
+for game rules and venues. This answers the question about where to look.
+VSO sent no further reply. The office gave no assessment of VAP.
+
+In a fictional example, a register lists version 3 of the rules for a
+game. A second list names Hall A as an approved venue. Can an AI summary
+say the operator may offer that game under version 3 at Hall A?
+Check which activities the venue entry covers and when it applies. If
+neither record connects that version to the hall, report the two entries
+separately and leave the combined claim unverified.
+
+At **19:02 JST on 29 December 2026**, staff at **2 of 67 bodies** had
+replied. One pointed to public records and one directed VSO to a form.
+The other counts remain **13** with receipt or routing notices only,
+**1** with a general information notice, **5** with closure or absence
+notices only, **45** with delivery unconfirmed and **1** with two failed
+attempts. VSO sent **74 emails** and submitted **1 form**.
+
 ## 日本語
 
 ### 変更を承認したのは本当に2人か
@@ -320,6 +340,23 @@ VSOの送信は当初の照会と宛先変更分71通、返信2通、今回の�
 最終送信分の到達未確認が**45機関**、2回とも不達が**1機関**です。
 VSOの送信は当初の照会と宛先変更分71通、返信2通、再送1通の**計74通**で、
 別にフォームで**1件**提出しました。
+
+### どの決定が会場を対象としているか
+
+先に質問の具体化を求めた窓口から、ゲーム規則と会場についての公開記録の案内が
+ありました。参照先が分かったため、VSOは追加の返信をしていません。
+この案内にVAPの評価は含まれていません。
+
+架空の例で、あるゲームの規則第3版が一覧に載っています。別の一覧には承認済みの
+会場としてホールAが載っています。AIは、この事業者がホールAで第3版の規則を使って
+このゲームを提供できると書けるでしょうか。会場の記録が対象とする活動と適用期間を
+調べます。どちらの記録からも第3版とホールAの関係が分からなければ、二つの記載を
+別々に示し、両者を結び付けた主張は未確認とします。
+
+**2026年12月29日19時02分**（日本時間）時点で、**67機関中2機関**の担当者から返信があり、
+1機関は公開記録を、もう1機関はフォームを案内しました。受付・転送通知のみが**13機関**、
+一般公開資料の案内通知が**1機関**、休業・不在通知のみが**5機関**、到達未確認が**45機関**、
+2回とも不達が**1機関**です。VSOはメール**計74通**を送り、別にフォームで**1件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md

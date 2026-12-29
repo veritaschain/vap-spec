@@ -500,6 +500,25 @@ had replied, **8** had issued references and **70** had sent no reply
 or notice. The **1** unresolved delivery failure is included in the 39.
 VSO made **128 transmissions** (127 emails and 1 form).
 
+## Which version supports the number?
+
+An office issued an automatic receipt for an enquiry about a corrected
+abstract. The reference tracks the enquiry. VSO sent no reply and
+awaits guidance on how to cite the correction.
+
+Suppose an abstract first gives a length of 16 mm. A correction changes
+it to 18 mm. An AI summary gives 18 mm but links to the first version.
+The application number matches both. To make the citation verifiable,
+identify the original publication and link the dated correction to the
+value it changes. A reader can then see why the number differs.
+
+By **19:02 JST on 29 December 2026**, VSO had received **52 messages
+concerning 40 of 109 offices**, including delivery reports. Staff at
+**14 offices** had replied. **9** offices had issued references and
+**69** had sent no reply or notice. The **1** unresolved delivery
+failure is included in the 40. VSO made **128 transmissions**
+(127 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -906,6 +925,21 @@ VSOは実在の登録を調べていません。
 集計済みの窓口からの返信で、受信が1通増えました。担当者から返信があったのは**14窓口**、
 受付番号を発行したのは**8窓口**、返信も通知もなかったのは**70窓口**です。
 未解消の配信失敗**1件**は39窓口に含めています。VSOの送信はメール127通とフォーム1件の**計128件**です。
+
+### 数値の根拠はどの版か
+
+要約書の訂正に関する照会に対し、自動受付の通知が届きました。受付番号で追跡できるのは
+今回の照会です。VSOは通知には返信せず、訂正の引用方法について回答を待っています。
+
+架空の要約書で、当初16 mmと記載された長さが18 mmに訂正されました。AIは18 mmと
+要約しましたが、リンク先は当初の版です。出願番号は両方の版で一致します。
+元の公表資料を特定し、日付入りの訂正記録と変更対象の数値を結び付けて示せば、
+読者は数値が異なる理由を確認できます。
+
+**2026年12月29日19時02分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する52通**です。
+担当者から返信があったのは**14窓口**、受付番号を発行したのは**9窓口**、返信も通知も
+なかったのは**69窓口**です。未解消の配信失敗**1件**は40窓口に含めています。
+VSOの送信はメール127通とフォーム1件の**計128件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

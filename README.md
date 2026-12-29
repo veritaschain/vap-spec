@@ -691,6 +691,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which bedrooms does the permit cover?](./disclosures/2026-12-27-vap-travel-registers.md#which-bedrooms-does-the-permit-cover)
   Compare the number of rooms first, then check which rooms the permit identifies.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#許可の対象はどの寝室か)).
+  [Which flat does the permit name?](./disclosures/2026-12-27-vap-travel-registers.md#which-flat-does-the-permit-name)
+  Match the advertised unit to the unit named in the permit record.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#許可記録に載っているのはどの住戸か)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -886,6 +889,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which design did the renewal cover?](./disclosures/2026-12-27-vap-ip-records.md#which-design-did-the-renewal-cover)
   A dated entry for one design leaves the other design’s renewal unconfirmed.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#どの意匠の登録が更新されたか)).
+  [Which version supports the number?](./disclosures/2026-12-27-vap-ip-records.md#which-version-supports-the-number)
+  Follow the correction back to the original publication and compare the values.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#数値の根拠はどの版か)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -947,6 +953,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the second acknowledgement resolve the pack question?](./disclosures/2026-12-26-vap-food-safety.md#did-the-second-acknowledgement-resolve-the-pack-question)
   The team is processing the same enquiry. Which packs the alert covers remains open.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#続報で対象の包装は分かったか)).
+  [Which wording reached readers?](./disclosures/2026-12-26-vap-food-safety.md#which-wording-reached-readers)
+  Compare a dated copy of the distributed leaflet with the source correction.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#読者に届いたのはどの文面か)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -971,6 +980,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Were both language versions on display?](./disclosures/2026-12-26-vap-gambling-oversight.md#were-both-language-versions-on-display)
   Compare each notice on display with the approved text for that language.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#両言語の改訂版が掲示されていたか)).
+  [Which decision covers the venue?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-decision-covers-the-venue)
+  Check the rule version and the named venue separately before connecting them.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#どの決定が会場を対象としているか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
