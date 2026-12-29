@@ -37,6 +37,10 @@ Nine receipts reproduced the enquiry. One generic receipt matched the sending ti
 
 The responding office distinguished a current [public licence search][lookup] from a separately requested [good-standing document][letter]. A reviewer can cite an observed status and lookup date. A claim that someone obtained the document needs evidence of issuance. No document was ordered. None of these interactions establishes technical review, acceptance or endorsement of VAP.
 
+### Separate email enquiry
+
+At **10:46 JST on 29 December**, VSO sent one email to a securities licensing office asking for public guidance on how to distinguish state registration from a notice filing by a federal covered investment adviser. We verified the recipient and wording in the sent copy. The earlier total of 31 confirmed forms is unchanged. The sent copy establishes dispatch only. It does not establish delivery, acceptance or review of VAP.
+
 ## Lessons from earlier replies
 
 Five earlier enquiries produced the following checks. These are VSO’s interpretations for testing AI summaries. The links lead to public sources. Private correspondence is omitted.
@@ -127,6 +131,10 @@ AIが「事業者Kは6月12日に登録を更新した」と書きました。�
 自動通知のうち9通は照会本文が一致し、1通は送信時刻とドメインによる暫定照合です。担当者回答の1件は自動通知のあった窓口と重なり、30窓口が回答待ちです。完了表示を確認できなかった2件と電話番号の形式で送信できなかった1件は集計から除外しました。
 
 担当者からは、[公開検索][lookup]で確認できる現在の免許情報と、別途申請する[正式な証明書][letter]の違いについて案内がありました。検索で確認した状態には確認日を添えます。証明書が発行されたと書くには、発行を示す資料が必要です。今回は証明書の申請をしていません。VAPの技術審査、正式受理、推奨を示す回答はありません。
+
+### メールによる追加照会
+
+**12月29日10時46分（日本時間）**、VSOは証券登録の担当窓口にメールを1通送り、投資顧問の州登録と連邦規制の対象となる投資顧問による届出を見分けるための公開資料を尋ねました。送信済み原本で宛先と本文を照合しました。先のフォーム送信完了31件の集計は変更していません。原本で確認できるのは送信の事実までで、到達やVAPの正式受理・審査を示すものではありません。
 
 ### 以前の照会への回答から得た五つの確認点
 
