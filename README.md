@@ -1248,8 +1248,12 @@ Two reviewers verify the same signatures. Only one accepts the witness as eviden
 the checkpoint came from the log. [Compare their findings](./disclosures/2026-12-24-vcp-witness-time.md#one-checkpoint-two-policies)
 ([日本語](./disclosures/2026-12-24-vcp-witness-time.md#日本語)). This technical exchange is separate from the enquiry totals.
 
-**VCP change control (15 December 2026).** VCP-PROC-001 took effect and VCP-CP-2026-002 was adopted on
-13 December 2026. CP-2026-003, -008 and -009 are under public review
+**VCP change control (updated 29 December 2026).** VCP-PROC-001 took effect and VCP-CP-2026-002 was adopted on
+13 December 2026. VCP-CP-2026-003 was accepted on 27 December
+([VCP-DR-2026-003](https://github.com/veritaschain/vcp-spec/blob/main/decisions/VCP-DR-2026-003.md)).
+That decision issued three errata notices for VCP v1.2, VCP-ERR-1.2-001 to -003. They cover the Merkle
+examples, AnchorRecord signature coverage and exact numbers. No VCP specification text, schema or signature
+rule changed, and no repair is adopted. CP-2026-008 and -009 are still under public review
 ([VCP register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md)).
 The [13 December note in the candidate inventory](./proposals/CHANGE-002-CANDIDATES.md)
 compares VCP-CP-2026-009 with candidates P12 and P13 without choosing between them.
