@@ -195,6 +195,22 @@ to **56** remained unconfirmed. The total across all routes remained
 **29 notifications**. VSO sent **89 emails** (84 enquiry emails and
 5 replies).
 
+## What did the search cover?
+
+In VSO’s fictional example, a reviewer searches a register that lists
+only licences issued by B. The search returns no match. An AI summary
+then says the nurse has no licence anywhere. The reviewer can report
+the search date, the register and the empty result. To check the
+licence issued by A, the reviewer needs a source that covers A.
+No search of a real person’s records took place.
+
+An office that had already replied sent a follow-up. VSO thanked
+the office. By **07:06 JST on 30 December 2026**, staff at **5 of 82 offices**
+had replied. **21** offices had sent automatic notices only and delivery
+to **56** remained unconfirmed. The total across all routes remained
+**29 notifications**. VSO sent **90 emails** (84 enquiry emails and
+6 replies).
+
 ## 日本語
 
 ### 5月12日も登録は有効だったか
@@ -358,6 +374,19 @@ Bで業務を行えるかどうかは別に扱い、その範囲と期間を確�
 **2026年12月30日3時01分**（日本時間）までに、**82窓口中5窓口**から担当者の返信がありました。
 自動通知のみは**21窓口**、到達未確認は**56窓口**です。全送信経路の通知は引き続き**29通**です。
 VSOの送信は照会84通と返信5通の**計89通**です。
+
+### 検索の対象はどこまでか
+
+VSOの架空例では、Bが交付した免許だけを掲載する台帳を検索しても、該当する記録が
+見つかりませんでした。AIは、この看護師が免許を一つも保有していないと要約しました。
+確認者が報告できるのは検索日、検索した台帳、該当する記録がなかったことです。
+Aが交付した免許を確かめるには、Aの記録を含む資料が必要です。
+実在する個人の記録は検索していません。
+
+回答済みの窓口から追加の連絡があり、VSOはお礼を伝えました。
+**2026年12月30日7時06分**（日本時間）までに、**82窓口中5窓口**から担当者の返信がありました。
+自動通知のみは**21窓口**、到達未確認は**56窓口**です。全送信経路の通知は引き続き**29通**です。
+VSOの送信は照会84通と返信6通の**計90通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md

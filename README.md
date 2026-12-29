@@ -821,6 +821,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Who issued the licence?](./disclosures/2026-12-27-vap-nursing-registration.md#who-issued-the-licence)
   Keep the issuing authority separate from the place of practice.
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#免許を交付したのはどこか)).
+  [What did the search cover?](./disclosures/2026-12-27-vap-nursing-registration.md#what-did-the-search-cover)
+  A search limited to one issuer leaves another issuer’s records unchecked.
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#検索の対象はどこまでか)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.
