@@ -289,9 +289,15 @@ Keep the amounts fixed and change the source of the request identifiers.
 [Was the reply late or the information old?](./disclosures/2026-12-29-vap-discussion-lessons.md#was-the-reply-late-or-the-information-old)
 A quick reply can contain old information. Test the two limits separately.
 ([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#返答の遅れと情報の古さをどう区別するか)).
+[What could the signer verify at noon?](./disclosures/2026-12-29-vap-discussion-lessons.md#what-could-the-signer-verify-at-noon)
+Compare when approval occurred with when the signer received the evidence.
+([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#正午の署名時に確認できたことは何か)).
 [Did the writer reject a retry?](./disclosures/2026-12-29-vap-discussion-lessons.md#did-the-writer-reject-a-retry)
 One credit appears in all four SQLite runs. Look for a separate record of the retry.
 ([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#再試行は拒否されたのか)).
+[Could the original request still run?](./disclosures/2026-12-29-vap-discussion-lessons.md#could-the-original-request-still-run)
+Two reports show zero units processed. Only one confirms cancellation.
+([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#元の依頼はまだ実行され得るか)).
 
 [What did the two VCP kit runs establish?](./disclosures/2026-12-29-vcp-kit-runs.md#what-did-the-two-vcp-kit-runs-establish)
 One report covers two automated runs of the supplied code. Neither run tested a separate implementation.
@@ -432,6 +438,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which year does the roster cover?](./disclosures/2026-12-29-vap-registry-dates.md#which-year-does-the-roster-cover)
   Keep the licence year with each entry and track signed verification separately.
   ([日本語](./disclosures/2026-12-29-vap-registry-dates.md#名簿の対象はどの免許年度か)).
+
+- [Who signed and who lent the money?](./disclosures/2026-12-29-vap-credential-evidence.md#who-signed-and-who-lent-the-money)
+  Read the roles on a disclosure before checking each licence.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#署名した人と貸し手は誰か)).
+  [When did the credential take effect?](./disclosures/2026-12-29-vap-credential-evidence.md#when-did-the-credential-take-effect)
+  A course ends in April. The register shows an active credential in June. What can we say about April?
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#資格の有効期間はいつ始まったか)).
 
 - [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
   Two records name the same broker. Test what a later team roster can establish about an earlier date.
@@ -905,6 +918,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which version supports the number?](./disclosures/2026-12-27-vap-ip-records.md#which-version-supports-the-number)
   Follow the correction back to the original publication and compare the values.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#数値の根拠はどの版か)).
+  [What did the bulletin publish?](./disclosures/2026-12-27-vap-ip-records.md#what-did-the-bulletin-publish)
+  Check the event beside the date before describing a grant.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#公報で何が公示されたか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message

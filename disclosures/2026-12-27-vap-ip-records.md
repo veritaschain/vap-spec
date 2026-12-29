@@ -519,6 +519,26 @@ concerning 40 of 109 offices**, including delivery reports. Staff at
 failure is included in the 40. VSO made **128 transmissions**
 (127 emails and 1 form).
 
+## What did the bulletin publish?
+
+The office that answered the question about the two trade mark notices
+recommended checking the official records. It did not specify the exact
+labels in the case history. VSO thanked the office and closed the enquiry.
+
+In the 3 May example, the editor can report that the bulletin published
+the application that day. To add a publication date for the grant, find
+the entry announcing the grant in the same file and check that issue of
+the bulletin. The filing date and the date of the grant decision each
+describe a different event. Leave the grant publication date open if
+the notice is missing. This is VSO’s reading of a fictional example.
+
+By **22:07 JST on 29 December 2026**, VSO had received **53 messages
+concerning 40 of 109 offices**, including delivery reports. The follow-up
+adds one message from an office already counted. Staff at **14 offices**
+had replied, **9** had issued references and **69** had sent no reply
+or notice. The **1** unresolved delivery failure is included in the 40.
+VSO made **129 transmissions** (128 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -940,6 +960,21 @@ VSOは実在の登録を調べていません。
 担当者から返信があったのは**14窓口**、受付番号を発行したのは**9窓口**、返信も通知も
 なかったのは**69窓口**です。未解消の配信失敗**1件**は40窓口に含めています。
 VSOの送信はメール127通とフォーム1件の**計128件**です。
+
+### 公報で何が公示されたか
+
+商標の二つの公示について照会した窓口から、公式記録で確認するよう案内がありました。
+経過情報に表示される項目の正確な名称は示されませんでした。VSOはお礼を伝え、照会を終えました。
+
+前述の架空の例で、5月3日の公報から確認できるのは出願の公示です。登録を認めた旨の
+公示日も書くには、同じ案件の経過情報で該当する公示を探し、その号の公報と照合します。
+出願日と登録を認めた決定日は、それぞれ別の出来事を示します。該当する公示が見つからなければ、
+その公示日は未確認とします。これはVSOが例に当てはめた確認方法です。
+
+**2026年12月29日22時07分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する53通**です。
+集計済みの窓口からの返信で、受信が1通増えました。担当者から返信があったのは**14窓口**、
+受付番号を発行したのは**9窓口**、返信も通知もなかったのは**69窓口**です。
+未解消の配信失敗**1件**は40窓口に含めています。VSOの送信はメール128通とフォーム1件の**計129件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
