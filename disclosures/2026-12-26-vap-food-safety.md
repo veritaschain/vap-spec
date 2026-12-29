@@ -215,6 +215,19 @@ automatic acknowledgement after VSO’s thanks adds no office or staff
 reply. VSO sent **92 emails** in the published exchanges (84 initial
 enquiries, 2 replacements and 6 replies).
 
+## Did the second acknowledgement resolve the pack question?
+
+After the referral, the team handling the enquiry confirmed that work
+was under way. VSO thanked the team and is waiting for an answer.
+The question is still whether a reader can tell which pack a bilingual
+alert covers when a summary keeps the lot number but omits the number of items in the pack.
+
+At **16:09 JST on 29 December 2026**, the published figures still cover
+**84 bodies**. **4** provided guidance, **2** confirmed referrals and
+**23** sent automatic notices only. The update concerns one of the two
+referrals. VSO sent **93 emails** in the published exchanges (84 initial
+enquiries, 2 replacements and 7 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -398,6 +411,17 @@ VSOは当初の照会84通、代替宛先への送信2通、返信4通の**計90
 今回の窓口は自動通知のみから公開資料の案内に移しました。お礼に対する再度の自動受付で
 機関数や担当者回答数は増えません。公開分のVSOの送信は当初の照会84通、代替宛先への
 送信2通、返信6通の**計92通**です。
+
+### 続報で対象の包装は分かったか
+
+転送先の担当部署から、照会を処理中との連絡がありました。VSOはお礼を伝え、回答を待っています。
+二言語で出された告知を要約した際、ロット番号だけが残り、何個入りかが抜けた場合に、
+読者は対象の包装を特定できるかという点は未解決です。
+
+**2026年12月29日16時09分**（日本時間）時点の公開分では、照会先は引き続き**84機関**です。
+確認方法や公開資料の案内が**4機関**、転送が**2機関**、自動通知のみが**23機関**です。
+今回の連絡は転送2件のうちの1件です。公開分のVSOの送信は、当初の照会84通、
+代替宛先への送信2通、返信7通の**計93通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

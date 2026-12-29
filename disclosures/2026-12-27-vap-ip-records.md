@@ -431,6 +431,23 @@ concerning 38 of 109 offices**, including delivery reports. Staff at
 failure is included in the 38. VSO sent **125 transmissions**
 (124 emails and 1 form).
 
+## Can a search result link two logos?
+
+The office that asked about the fictional image search pointed VSO
+to a database covering pending applications and registered marks.
+That gives a reviewer a place to look. To describe one logo as a
+revision of another, find a dated amendment linking the versions to
+the same application. Two similar images in the results leave that
+claim unverified. VSO did not check an individual mark.
+
+By **16:09 JST on 29 December 2026**, VSO had received **48 messages
+concerning 38 of 109 offices**, including delivery reports. The second
+reply adds one message to an existing enquiry. Staff at **13 offices**
+had replied, **8** had issued references and **71** had sent no reply
+or notice. The **1** unresolved delivery failure is included in the 38.
+VSO sent no further reply. The total remains **125 transmissions**
+(124 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -781,6 +798,19 @@ VSOはメール123通とフォーム1件の**計124件**を送信しました。
 担当者から返信があったのは**13窓口**、受付番号を発行したのは**8窓口**、返信も通知も
 なかったのは**71窓口**です。未解消の配信失敗**1件**は38窓口に含めています。
 VSOはメール124通とフォーム1件の**計125件**を送信しました。
+
+### 検索結果から二つのロゴの関係は分かるか
+
+架空の画像検索について詳細を尋ねた窓口から、出願中の商標と登録商標を検索できる
+データベースの案内がありました。この案内で検索先が分かりました。一方が他方の修正版だと
+示すには、両方の版を同じ出願に結び付ける日付入りの補正記録を探します。
+検索結果に似た画像が二つ並んだだけでは未確認です。VSOは個別の商標を調べていません。
+
+**2026年12月29日16時09分**（日本時間）時点で、配信報告を含む受信は**109窓口中38窓口に関する48通**です。
+同じ照会への2通目の返信なので、受信だけが1通増えました。担当者から返信があったのは
+**13窓口**、受付番号を発行したのは**8窓口**、返信も通知もなかったのは**71窓口**です。
+未解消の配信失敗**1件**は38窓口に含めています。VSOは追加の返信をしていません。
+送信はメール124通とフォーム1件の**計125件**のままです。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

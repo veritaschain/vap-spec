@@ -561,6 +561,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which volume belongs to this season?](./disclosures/2026-12-28-vap-water-records.md#which-volume-belongs-to-this-season)
   A water share and a seasonal allocation use the same unit. Check the field and the season.
   ([日本語](./disclosures/2026-12-28-vap-water-records.md#今季の割当量はどの数字か)).
+  [Did an address amendment add a registration?](./disclosures/2026-12-28-vap-water-records.md#did-an-address-amendment-add-a-registration)
+  Count distinct registrations and record a delivery failure separately.
+  ([日本語](./disclosures/2026-12-28-vap-water-records.md#住所の変更で登録が増えたか)).
 
 - [Was all the refrigerant reclaimed?](./disclosures/2026-12-28-vap-product-recovery.md)
   Follow 12 kg from a chiller to a processing facility. Check how much
@@ -868,6 +871,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the applicant change?](./disclosures/2026-12-27-vap-ip-records.md#did-the-applicant-change)
   Look for a dated notice that explains why the name changed on the same application.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#出願人が変わったのか)).
+  [Can a search result link two logos?](./disclosures/2026-12-27-vap-ip-records.md#can-a-search-result-link-two-logos)
+  A search can locate both records. Look for an amendment linking them.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#検索結果から二つのロゴの関係は分かるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -923,6 +929,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which run does the code identify?](./disclosures/2026-12-26-vap-food-safety.md#which-run-does-the-code-identify)
   A bulletin drops the last character. Two production runs now share the displayed code.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#末尾が欠けた製造コードでどの製造分を特定できるか)).
+  [Did the second acknowledgement resolve the pack question?](./disclosures/2026-12-26-vap-food-safety.md#did-the-second-acknowledgement-resolve-the-pack-question)
+  The team is processing the same enquiry. Which packs the alert covers remains open.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#続報で対象の包装は分かったか)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -1057,6 +1066,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which enquiry does a receipt cover?](./disclosures/2026-12-16-vap-enquiries.md#which-enquiry-does-a-receipt-cover)
   One automatic notice could relate to two enquiries. VSO left it unassigned.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受信通知はどの照会に対応するか)).
+  [Did approval precede first use?](./disclosures/2026-12-16-vap-enquiries.md#did-approval-precede-first-use)
+  The 29 December update brings the total to 115 staff replies from 100 institutions.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回使用より前に承認されたか)).
   [Which build processed the next batch?](./disclosures/2026-12-16-vap-enquiries.md#which-build-processed-the-next-batch)
   Compare a model start, a queue assignment and the record of the build that produced a result
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次のバッチを処理したのはどの版か)).
@@ -1110,7 +1122,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The test balances change once. Compare that receipt with two different amounts
   ([日本語](./disclosures/2026-12-21-vap-payment-count.md#日本語)).
   After two delay notices, [the resend failed](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
-  Of [936 open enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures), 909 await a first staff reply and 27 a further reply.
+  On 24 December, [936 enquiries were open](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures).
+  Of these, 909 awaited a first staff reply and 27 a further reply.
   VSO asked whether a reviewer was available for one of these open enquiries ([日本語](./disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)).
   Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).

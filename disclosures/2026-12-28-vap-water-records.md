@@ -122,6 +122,24 @@ replied. One provided guidance and one referred the question internally.
 **27** sent no reply or failure notice. VSO sent **39 emails** (37 enquiries
 and 2 replies). The referral gave no assessment of VAP.
 
+## Did an address amendment add a registration?
+
+In a fictional example, an AI summary counts a change of postal address
+as a second registered water use. Check which registration the amendment
+identifies. If it points to the existing certificate, keep one registration
+and record the address change as an event. If the link is missing, leave
+the count open.
+
+VSO asked where to find that link on a public form. The mail service
+reported that delivery attempts had expired. VSO did not resend the
+message. The form question remains unanswered.
+
+At **16:09 JST on 29 December 2026**, staff at **2 of 37 offices** had
+replied and **7** offices had sent automatic notices only. There were
+**2 delivery failures** (one rejection and one expired attempt).
+For **26** offices VSO had received neither a reply nor a failure notice.
+VSO sent **39 emails** (37 enquiries and 2 replies).
+
 ## 日本語
 
 ### 6月中に給水接続工事は12件すべて完了したか
@@ -219,6 +237,20 @@ VSOの例では、名簿にある水利権の保有量は**100 ML**です。AI�
 1機関は資料を案内し、1機関は内部で取り次ぎました。自動通知のみが**7機関**、受信拒否が
 **1機関**、返信も不達通知もないのが**27機関**です。VSOは照会37通と返信2通の**計39通**を
 送りました。取り次ぎの連絡にVAPの評価は含まれていません。
+
+### 住所の変更で登録が増えたか
+
+架空の例で、AIは郵送先の変更を2件目の水利用登録として数えました。
+変更届がどの登録を指すかを確かめます。既存の登録証に結び付く場合は、
+登録は1件と数え、住所変更はその登録の履歴に残します。対応関係が分からなければ、
+件数の判断を保留します。
+
+VSOは公開様式のどの欄でこの対応を確認できるか尋ねましたが、配信の試行が
+期限切れになったとの通知が届きました。再送はしておらず、様式の欄は未確認です。
+
+**2026年12月29日16時09分**（日本時間）時点で、**37機関中2機関**の担当者から返信があり、
+自動通知のみが**7機関**でした。不達は受信拒否1件と配信期限切れ1件の**計2件**です。
+返信も不達通知もないのは**26機関**です。VSOの送信は照会37通と返信2通の**計39通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/71a9fe065409695e56dff8171c6fe455295c77cb/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/71a9fe065409695e56dff8171c6fe455295c77cb/experiments/decision-and-outcome-worksheet.md

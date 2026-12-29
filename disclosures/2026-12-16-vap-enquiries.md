@@ -12,6 +12,28 @@ contacted **1,026 institutions** about the [VAP draft][draft] and related techni
 Staff at **99 institutions** sent **114 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
 
+## Did approval precede first use?
+
+Staff at an institution first contacted on 14 December confirmed that
+they were considering the technical question. VSO thanked them and
+awaits their findings. The reply gave no assessment of VAP.
+
+In a fictional credit assessment pilot, a lender changes its model.
+A reviewer first sees an independent record of approval at 10:05.
+A decision log shows the same model version in use at 10:00.
+The approval could have occurred before or after that use. To establish
+the order, look for evidence that dates the approval itself and ties
+it to the exact version used. Check whether the log covers earlier uses
+before calling 10:00 the first use.
+
+**29 December 2026, 16:09 JST.** Adding this exchange to the 24 December
+figures gives **115 staff replies from 100 of 1,026 institutions** and
+**1,154 emails sent** (1,026 initial messages, 28 resends or address
+changes and 100 follow-ups). The **936** open enquiries now comprise
+**908** awaiting a first staff reply and **28** awaiting a further reply.
+The administrative notice count stays at **152**. The original table
+retains its date.
+
 ## Which build processed the next batch?
 
 A service rejects a model update. A monitor then sees a worker start the
@@ -1398,6 +1420,23 @@ adoption, implementation or conformance. Recipient details and correspondence re
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**99機関の担当者から計114通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
+
+### 初回使用より前に承認されたか
+
+12月14日に照会した1機関の担当者から、技術的な論点を検討中との連絡があった。
+VSOはお礼を伝え、続報を待っている。今回の返信にVAPの評価は含まれていない。
+
+架空の信用審査の試行で、金融機関がモデルを更新した。承認を裏付ける独立した記録を
+検証者が初めて確認したのは10時05分で、審査記録には同じ版を10時00分に使ったとある。
+これだけでは承認が使用の前か後かは分からない。承認そのものの時刻を示し、
+使用した版と結び付く証拠を探す。10時00分を初回使用とするには、
+それ以前の使用も記録の対象だったかを確かめる。
+
+**2026年12月29日16時09分**（日本時間）時点で、12月24日の集計に今回のやり取りを加えると、
+**1,026機関のうち100機関から担当者の返信が計115通**となる。VSOの**送信は1,154通**で、
+初回1,026通、再送・宛先変更28通、追加連絡100通。回答待ちの**936件**のうち、
+初回返信待ちは**908件**、続報待ちは**28件**となった。事務通知は**152件**のままで、
+当初の集計表は当時の数字を残した。
 
 ### 次のバッチを処理したのはどの版か
 
