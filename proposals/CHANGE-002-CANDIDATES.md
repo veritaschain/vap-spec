@@ -733,6 +733,20 @@ Anthropic); not independently reviewed. It records events in the VCP profile
 and a reading of two unadopted texts. It opens no VAP review and changes no
 candidate requirement.
 
+**Later status, 29 December 2026.** The table below shows 13 December only.
+CP-2026-003 has since been accepted without changes, on 27 December
+([VCP-DR-2026-003](https://github.com/veritaschain/vcp-spec/blob/main/decisions/VCP-DR-2026-003.md)).
+The decision issued three errata notices, VCP-ERR-1.2-001 to -003. It adopted no
+correction or repair. CP-2026-008 and CP-2026-009 are still under public review,
+with the closing times shown in the table.
+
+[P12](integrity-text-candidates/README.md) (section 2, section 6 item 5 and its
+Japanese status note) still describes CP-2026-003 as under public review. Read
+that as the state on 13 December. P12 is left unedited because the
+[next-revision working draft](next-revision-working-draft/README.md) pins it by
+SHA-256. Nothing here changes a VAP candidate, opens a VAP review or activates
+the change path of VAP v1.2 §10.3.
+
 **What happened in the VCP profile.** The
 [VCP register at `9f222ca`](https://github.com/veritaschain/vcp-spec/blob/9f222ca1248566d460c389f71a091b1ef38c7f69/decisions/REGISTER.md)
 records the following. Times are UTC.
@@ -839,6 +853,7 @@ decision.
 | 2026-12-17 JST | Add row P14, an informative record of four gaps (G1–G4) in the -04 Internet-Draft on compromise of the hosting or execution environment, drawn from two public 2026 hosting incidents ([vap-spec #140](https://github.com/veritaschain/vap-spec/issues/140), [#141](https://github.com/veritaschain/vap-spec/pull/141)); the heading of section 2 changes from thirteen to fourteen directories. This log entry was written on 21 December 2026 (JST); the change itself was made on 17 December | None; no candidate text, nothing assigned to CHANGE-002; the register's baseline and the other rows unchanged |
 | 2026-12-21 JST | Add a pointer in section 2 to the v1.3 working draft directory, which shows the candidate text of rows P1, P2, P11, P12 and P13 in place in the v1.2.0 Draft 3 text ([vap-spec #162](https://github.com/veritaschain/vap-spec/pull/162)) | None; no row added, nothing assigned to CHANGE-002, no review opened, no candidate text changed; v1.2.0 Draft 3 remains the current specification |
 | 2026-12-21 JST (relabel) | Rename the working-draft directory to `next-revision-working-draft/` and reissue the document as Working Draft 2 with no version number; update the pointer in section 2. Ten label lines differ from the document first merged as "v1.3 Working Draft 1" in [#162](https://github.com/veritaschain/vap-spec/pull/162) | None; no candidate text or baseline text changed, no row added, nothing assigned to CHANGE-002, no review opened |
+| 2026-12-29 JST | Add a later-status note to the 13 December section: VCP-CP-2026-003 was accepted on 27 December and issued three errata notices. P12 is left unedited because the next-revision working draft pins it by SHA-256 | None; a record of a VCP decision; no candidate text changed, no row added, nothing assigned to CHANGE-002, no VAP review opened |
 
 Use the [proposed change-control preparation](../governance/PROPOSED-CHANGE-PROCESS.md)
 to assemble the required governance and review records. Formal identifiers,
