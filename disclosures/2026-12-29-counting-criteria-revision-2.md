@@ -1,6 +1,6 @@
 # Proposed revision 2 of the counting criteria: reruns and independent implementations
 
-**29 December 2026** · **Proposed. Not adopted.** · First-party draft by VeritasChain
+**29 December 2026** · **Proposed for comment. Not adopted.** · First-party draft by VeritasChain
 Standards Organization (VSO), operated by VeritasChain Co., Ltd. Prepared with AI
 assistance. Not independently reviewed. [日本語](#日本語)
 
@@ -60,8 +60,9 @@ adopted.
 >    published with consent.
 > 4. *Log check.* VSO has read the raw output supplied with the report and compared it with the
 >    reported result. VSO publishes the date of the check, the files read with their SHA-256
->    digests, and any difference found. This is a first-party check of consistency. It does not
->    confirm that the run took place as described.
+>    digests, and any difference found, so that someone outside VSO can repeat the check. This is
+>    a first-party check of consistency. It does not confirm that the run took place as
+>    described.
 > 5. *Automated runs.* A run carried out by an automated agent or a CI service can count when an
 >    identified party outside VSO started it and answers for the report. A stable public
 >    identifier is enough; a legal name is not required. The count states that the run was
@@ -134,28 +135,37 @@ This draft does not assess the four contributions on the LTEP-CA01 case
 ([note of 15 December](2026-12-15-ca01-external-reviews.md)) or the later reviews of synthetic
 cases.
 
-## Open questions
+## Choices made in this draft, open to comment
 
-1. **Who checks the logs?** VSO is an interested party. Someone outside VSO could do the check,
-   or repeat it.
-2. **Should 2B require vectors that VSO did not produce?** Agreement on VSO's own vectors can
-   repeat VSO's own reading of the specification.
-3. **Which count supports "Independently reproduced"?** Section 8 of the proposed
+1. **VSO checks the logs first.** VSO is an interested party, so its check carries limited weight.
+   Publishing the digests lets someone else repeat it. The alternative is to count nothing until
+   a person outside VSO has read the logs.
+2. **2B accepts vectors that VSO produced, and says so.** Agreement on VSO's own vectors can
+   repeat VSO's own reading of the specification. VSO knows of no vectors for VAP or VCP produced
+   by others, so requiring them would keep 2B at zero whatever a reporter did.
+3. **"Independently reproduced" should mean 2B only.** Section 8 of the proposed
    [interim change-control procedure](../governance/CHANGE-CONTROL.md) uses that term and refers
-   to the counting criteria. That text is under public review and is not changed here.
-4. **Should adoption follow a comment period?** The October text sets none.
+   to the counting criteria. That text is under public review until at least
+   2027-01-20 00:17 UTC and is not changed here. The point belongs in that review.
+4. **A 14-day comment period comes before any decision.** The October text sets none. This draft
+   was written with one report already in hand, which is a reason to ask others first.
 
-## What adoption would need
+## Comment period and adoption
 
-A dated decision by VSO, published in this directory. It would name the exact text by commit and
-SHA-256 digest. The criteria would apply to statements made on or after that date. Earlier
-statements would not be re-scored.
+The comment period runs for at least 14 full days. A notice in this repository's issues opens it
+and names the exact text by commit and SHA-256 digest. It is not a review under VAP v1.2 §10.3 or
+under the proposed interim procedure.
+
+After it closes, adoption would need a dated decision by VSO, published in this directory. The
+decision would answer the comments and list any change made to the text. If no comment arrives, it
+would say so, and would not present silence as agreement. The criteria would apply to statements
+made on or after the date of that decision. Earlier statements would not be re-scored.
 
 ---
 
 ## 日本語
 
-**2026年12月29日** · **提案。未採択。** · VeritasChain株式会社が運営する
+**2026年12月29日** · **意見募集のための提案。未採択。** · VeritasChain株式会社が運営する
 VeritasChain Standards Organization（VSO）による第一者の草案。AIの支援を受けて作成。
 独立したレビューは受けていない。
 
@@ -203,7 +213,7 @@ VeritasChain Standards Organization（VSO）による第一者の草案。AIの�
 >    助けに当たらない。
 > 3. *自らの記録*：結果を自ら記録し、その記録が公開されているか、同意を得て公開される。
 > 4. *ログ確認*：報告に添えられた出力をVSOが読み、報告された結果と突き合わせている。確認日、読んだ
->    ファイルとSHA-256、見つかった差異を公表する。これは第一者による整合性の確認で、実行が説明どおりに
+>    ファイルとSHA-256、見つかった差異を公表し、VSO外部の者が確認し直せるようにする。これは第一者による整合性の確認で、実行が説明どおりに
 >    行われたことを裏付けるものではない。
 > 5. *自動実行*：自動エージェントやCIによる実行は、VSO外部の特定できる者が開始し、報告に責任を負う場合に
 >    数えられる。継続して使われている公開の識別名でよく、実名は求めない。自動実行であることを件数に併記する。2Bでは、検証器の作成にAIを使ったか、VSOのソース
@@ -237,17 +247,24 @@ VeritasChain Standards Organization（VSO）による第一者の草案。AIの�
 LTEP-CA01への4件の寄与（[12月15日のメモ](2026-12-15-ca01-external-reviews.md)）と、その後の合成事例の
 レビューは、ここでは評価しない。
 
-### 未決の点
+### この案で選んだこと（意見を募集）
 
-1. **ログを誰が確認するか。** VSOは利害関係者である。外部の者が確認する、または確認し直す方法もある。
-2. **2Bで、VSOが作っていないベクターを必須にするか。** VSOのベクターとの一致は、VSO自身の仕様の読み方を
-   繰り返しているだけの可能性がある。
-3. **「Independently reproduced」をどちらの件数で支えるか。** 公開レビュー中の
-   [暫定の変更管理手続の案](../governance/CHANGE-CONTROL.md)の第8項がこの語を使い、集計基準を参照している。
-   その文面はここでは変えない。
-4. **採択の前に意見募集の期間を置くか。** 10月の案に定めはない。
+1. **ログは、まずVSOが確認する。** VSOは利害関係者なので、その確認の重みには限りがある。SHA-256を
+   公表すれば、外部の者が確認し直せる。外部の者がログを読むまで一切数えない、という方法もある。
+2. **2Bでは、VSOが作ったベクターも認め、そう明記する。** VSOのベクターとの一致は、VSO自身の仕様の
+   読み方を繰り返しているだけの可能性がある。ただし、VAPとVCPについて他者が作ったベクターをVSOは
+   把握しておらず、必須にすると、報告者が何をしても2Bは0件のままになる。
+3. **「Independently reproduced」は2Bだけを指すべきである。** [暫定の変更管理手続の案](../governance/CHANGE-CONTROL.md)の
+   第8項がこの語を使い、集計基準を参照している。その文面は少なくとも2027年1月20日 00:17（UTC）まで
+   公開レビュー中で、ここでは変えない。この点はそのレビューで扱う。
+4. **決定の前に、14日間の意見募集を置く。** 10月の案に定めはない。この案は、報告が1件届いた後に書いた。
+   先に外部の意見を聞く理由になる。
 
-### 採択に必要なもの
+### 意見募集と採択
 
-VSOによる日付つきの決定を、このディレクトリで公開する。対象の本文をコミットとSHA-256で特定する。
-採択日以降の記述に適用し、それ以前の記述は数え直さない。
+意見募集は、丸14日以上とする。このリポジトリのIssueに告知を出して始め、対象の本文をコミットとSHA-256で
+特定する。VAP v1.2 §10.3のレビューでも、暫定手続の案にもとづくレビューでもない。
+
+終了後に採択するには、VSOによる日付つきの決定をこのディレクトリで公開する。決定では、寄せられた意見に
+答え、本文の変更点を列挙する。意見がなければそう書き、沈黙を賛成とは扱わない。基準は決定日以降の記述に
+適用し、それ以前の記述は数え直さない。
