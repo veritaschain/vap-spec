@@ -195,6 +195,28 @@ The other counts remain **13** with receipt or routing notices only,
 notices only, **45** with delivery unconfirmed and **1** with two failed
 attempts. VSO sent **74 emails** and submitted **1 form**.
 
+## Did the caption change too?
+
+An office confirmed receipt and said it would respond later. VSO
+thanked the office. The question about the two formats remains open.
+
+In a fictional example, the editor changes a closing time from 18:00
+to 17:00 in the full notice. The monitoring report marks the correction
+complete. A reviewer saves the notice and the shorter, AI-generated
+caption as visitors saw them at the same time. If the caption still
+says 18:00, record the correction in the full notice and the outdated
+time in the caption. If no copy of the caption survives, its wording
+remains unknown. The revision history can then help trace which text
+the caption generator used.
+
+At **20:07 JST on 29 December 2026**, among **67 bodies**, **2** had
+pointed to public records or a form, **14** had confirmed receipt or
+routing only, **1** had sent a general information notice and **5** had
+sent closure or absence notices only. Delivery remained unconfirmed
+for **44** and both attempts failed for **1**. VSO sent **75 emails**
+(71 earlier enquiry emails, 3 replies and 1 repeat) and submitted
+**1 form**. The new acknowledgement contains no technical assessment.
+
 ## 日本語
 
 ### 変更を承認したのは本当に2人か
@@ -357,6 +379,23 @@ VSOの送信は当初の照会と宛先変更分71通、返信2通、再送1通�
 1機関は公開記録を、もう1機関はフォームを案内しました。受付・転送通知のみが**13機関**、
 一般公開資料の案内通知が**1機関**、休業・不在通知のみが**5機関**、到達未確認が**45機関**、
 2回とも不達が**1機関**です。VSOはメール**計74通**を送り、別にフォームで**1件**提出しました。
+
+### 短い説明文にも訂正が反映されたか
+
+窓口から、照会を受け付け、後日回答するとの連絡がありました。VSOはお礼を伝え、
+二つの形式についての回答を待っています。
+
+架空の例で、編集者はお知らせの本文にある終了時刻を18時から17時に訂正し、
+監視レポートは訂正を完了と記録しました。確認者は同じ時点で読者に表示された本文と
+AIが生成した短い説明文を保存します。説明文が18時のままなら、本文の訂正と説明文に
+残った旧時刻を別々に記録します。説明文の控えがなければ、表示内容は未確認です。
+生成時に使った元の文面は改訂履歴からたどります。
+
+**2026年12月29日20時07分**（日本時間）時点で、**67機関**のうち、公開記録または
+フォームの案内が**2機関**、受付・転送の連絡のみが**14機関**、一般公開資料の案内通知が
+**1機関**、休業・不在通知のみが**5機関**、到達未確認が**44機関**、2回とも不達が**1機関**です。
+VSOの送信は当初の照会と宛先変更分71通、返信3通、再送1通の**計75通**で、
+別にフォームで**1件**提出しました。今回の受付連絡に技術評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md

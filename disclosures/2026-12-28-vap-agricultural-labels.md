@@ -168,6 +168,28 @@ automatic notices only, **1** delivery report remained unverified
 and **26** offices had sent no reply or notice. VSO sent **37 emails**
 (33 enquiries and 4 replies). The team gave no assessment of VAP.
 
+## Which product does the registered name cover?
+
+An office pointed VSO to a public register of protected names. VSO
+thanked the team and explained how it would check the example.
+
+A fictional seller lists two cheeses under the same brand. A logo
+appears beside cheese A. An AI summary says both cheeses meet the
+requirements. A reviewer can ask two questions about each cheese.
+
+1. Which name is registered? Match the product description to the
+   registered name and check the specification in force on the date
+   of the claim. The logo beside A tells us nothing about B.
+2. What shows that the cheese on sale meets that specification? Look
+   for a verification record covering that product. A matching name
+   alone leaves compliance unconfirmed.
+
+At **20:07 JST on 29 December 2026**, staff at **4 of 33 offices** had
+sent **5 replies**. **3** offices had sent automatic notices only,
+**1** delivery report remained unverified and **25** offices had sent
+no reply or notice. VSO sent **38 emails** (33 enquiries and 5 replies).
+The office gave no assessment of VAP. VSO checked no actual product.
+
 ## 日本語
 
 ### どのりんごが認証の対象か
@@ -304,6 +326,24 @@ VSOは個別の生産者を調べていません。
 自動通知のみが**3窓口**、真正性が未確認の配信報告が**1件**、返信も通知もないのが
 **26窓口**です。VSOは照会33通と返信4通の**計37通**を送りました。
 今回の回答にVAPの評価は含まれていません。
+
+### 登録された名称はどの商品を対象とするか
+
+窓口から保護対象の名称を載せた公開登録簿の案内がありました。VSOはお礼を伝え、
+架空の例での確認方法を説明しました。
+
+ある販売者が同じブランドでチーズAとBを販売しています。ロゴが付いているのはAだけです。
+AIは両方とも要件を満たすと要約しました。各商品について次の2点を確認します。
+
+1. 登録された名称は何か。商品説明を登録名称と照合し、その主張の時点で有効だった
+   仕様書を確認します。AのロゴからBの扱いは分かりません。
+2. 販売中の商品が仕様を満たすことを示す記録はあるか。その商品を対象とした検証記録を
+   探します。名称の一致だけでは、仕様への適合は未確認です。
+
+**2026年12月29日20時07分**（日本時間）時点で、**33窓口中4窓口**の担当者から
+**計5通**の返信がありました。自動通知のみが**3窓口**、真正性が未確認の配信報告が**1件**、
+返信も通知もないのが**25窓口**です。VSOは照会33通と返信5通の**計38通**を送りました。
+この案内にVAPの評価は含まれていません。VSOは実際の商品を検証していません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/ab47d31c9a89fdc297e100902ccd61601ee97f3e/experiments/decision-and-outcome-worksheet.md

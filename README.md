@@ -293,6 +293,10 @@ A quick reply can contain old information. Test the two limits separately.
 One credit appears in all four SQLite runs. Look for a separate record of the retry.
 ([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#再試行は拒否されたのか)).
 
+[What did the two VCP kit runs establish?](./disclosures/2026-12-29-vcp-kit-runs.md#what-did-the-two-vcp-kit-runs-establish)
+One report covers two automated runs of the supplied code. Neither run tested a separate implementation.
+([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#日本語)).
+
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
 acceptance and source coverage. Work through the three cases and compare
@@ -538,7 +542,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   packing date. Check what a later amendment changes for each lot.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-agricultural-labels.md#enquiry-results)
-  cover 37 emails to public offices in 17 countries (33 enquiries and 4 replies).
+  cover 38 emails to public offices in 17 countries (33 enquiries and 5 replies).
   [What does a conversion date establish?](./disclosures/2026-12-28-vap-agricultural-labels.md#what-does-a-conversion-date-establish)
   Check which product the record covers and when the stated labelling status applied.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#転換開始日から何が分かるか)).
@@ -551,6 +555,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How many operators are there?](./disclosures/2026-12-28-vap-agricultural-labels.md#how-many-operators-are-there)
   Count operators who do both activities once. The number of sites remains unknown.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#事業者の重複をどう除くか)).
+  [Which product does the registered name cover?](./disclosures/2026-12-28-vap-agricultural-labels.md#which-product-does-the-registered-name-cover)
+  Check the name and specification, then look for evidence about the item on sale.
+  ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#登録された名称はどの商品を対象とするか)).
 
 - [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
   Check a contractor register and a set of completion reports. One report
@@ -983,6 +990,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which decision covers the venue?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-decision-covers-the-venue)
   Check the rule version and the named venue separately before connecting them.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#どの決定が会場を対象としているか)).
+  [Did the caption change too?](./disclosures/2026-12-26-vap-gambling-oversight.md#did-the-caption-change-too)
+  Compare the published caption with the correction in the full notice.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#短い説明文にも訂正が反映されたか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
