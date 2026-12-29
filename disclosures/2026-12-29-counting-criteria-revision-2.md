@@ -141,8 +141,9 @@ cases.
    Publishing the digests lets someone else repeat it. The alternative is to count nothing until
    a person outside VSO has read the logs.
 2. **2B accepts vectors that VSO produced, and says so.** Agreement on VSO's own vectors can
-   repeat VSO's own reading of the specification. VSO knows of no vectors for VAP or VCP produced
-   by others, so requiring them would keep 2B at zero whatever a reporter did.
+   repeat VSO's own reading of the specification. When this draft was written, a search of this
+   repository found no vectors for VAP or VCP produced by others. Requiring them now would keep
+   2B at zero.
 3. **"Independently reproduced" should mean 2B only.** Section 8 of the proposed
    [interim change-control procedure](../governance/CHANGE-CONTROL.md) uses that term and refers
    to the counting criteria. That text is under public review until at least
@@ -252,8 +253,8 @@ LTEP-CA01への4件の寄与（[12月15日のメモ](2026-12-15-ca01-external-re
 1. **ログは、まずVSOが確認する。** VSOは利害関係者なので、その確認の重みには限りがある。SHA-256を
    公表すれば、外部の者が確認し直せる。外部の者がログを読むまで一切数えない、という方法もある。
 2. **2Bでは、VSOが作ったベクターも認め、そう明記する。** VSOのベクターとの一致は、VSO自身の仕様の
-   読み方を繰り返しているだけの可能性がある。ただし、VAPとVCPについて他者が作ったベクターをVSOは
-   把握しておらず、必須にすると、報告者が何をしても2Bは0件のままになる。
+   読み方を繰り返しているだけの可能性がある。ただし、この案を書いた時点でこのリポジトリを検索しても、
+   VAPとVCPについて他者が作ったベクターは見つからなかった。今必須にすると、2Bは0件のままになる。
 3. **「Independently reproduced」は2Bだけを指すべきである。** [暫定の変更管理手続の案](../governance/CHANGE-CONTROL.md)の
    第8項がこの語を使い、集計基準を参照している。その文面は少なくとも2027年1月20日 00:17（UTC）まで
    公開レビュー中で、ここでは変えない。この点はそのレビューで扱う。
