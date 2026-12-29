@@ -865,6 +865,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the list of goods change?](./disclosures/2026-12-27-vap-ip-records.md#when-did-the-list-of-goods-change)
   Check the history of the mark for a later restriction on the list of goods.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#登録後に指定商品の範囲が変わったのはいつか)).
+  [Did the applicant change?](./disclosures/2026-12-27-vap-ip-records.md#did-the-applicant-change)
+  Look for a dated notice that explains why the name changed on the same application.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#出願人が変わったのか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message

@@ -405,6 +405,32 @@ had replied from **12 offices**, **8** had issued references and
 failure is included in the 37. VSO sent **124 transmissions**
 (123 emails and 1 form).
 
+## Did the applicant change?
+
+Two dated records for one fictional pending trade mark application
+show the same application number. The applicant’s name differs by
+one letter. An AI summary reports a transfer. The number links both
+records to the same application. The spelling alone cannot explain
+why the name changed.
+
+An office pointed VSO to public search tools and publications. VSO
+thanked the office and asked which dated entry, if any, distinguishes
+a spelling correction from a transfer. The question remains open.
+The office gave no assessment of VAP.
+
+A reviewer can test the summary by changing just the evidence for the
+event. If a dated notice identifies a spelling correction for that
+application, record the corrected spelling. If it records a transfer,
+cite that notice for the change of applicant. If the search shows only
+the revised name, leave the reason for the change unconfirmed.
+
+By **13:58 JST on 29 December 2026**, VSO had received **47 messages
+concerning 38 of 109 offices**, including delivery reports. Staff at
+**13 offices** had replied. **8** offices had issued references and
+**71** had sent no reply or notice. The **1** unresolved delivery
+failure is included in the 38. VSO sent **125 transmissions**
+(124 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -734,6 +760,27 @@ VSOは実在する個別の商標を調べていません。
 担当者から返信があったのは**12窓口**、受付番号を発行したのは**8窓口**、返信も通知も
 なかったのは**72窓口**です。未解消の配信失敗**1件**は37窓口に含めています。
 VSOはメール123通とフォーム1件の**計124件**を送信しました。
+
+### 出願人が変わったのか
+
+架空の審査中の商標出願について、日付の異なる二つの記録があります。
+出願番号は同じで、出願人名のつづりが1文字違います。AIは譲渡があったと要約しました。
+出願番号から分かるのは、両方の記録が同じ出願を指すことです。名前の表記だけでは
+変更の理由までは分かりません。
+
+窓口から公開検索や公報の案内がありました。VSOはお礼を伝え、表記の訂正と譲渡を
+区別できる日付入りの記載があるか、あるとすればどの欄かを尋ねました。
+この点は回答待ちです。今回の案内にVAPの評価は含まれていません。
+
+変更の根拠だけを変えて、要約を確かめます。同じ出願について日付入りの公示に
+表記の訂正と明記されていれば、訂正後の名前を記録します。譲渡と明記されていれば、
+その公示を出願人変更の根拠として示します。検索で新しい表記しか分からなければ、
+変更理由は未確認とします。
+
+**2026年12月29日13時58分**（日本時間）時点で、配信報告を含む受信は**109窓口中38窓口に関する47通**です。
+担当者から返信があったのは**13窓口**、受付番号を発行したのは**8窓口**、返信も通知も
+なかったのは**71窓口**です。未解消の配信失敗**1件**は38窓口に含めています。
+VSOはメール124通とフォーム1件の**計125件**を送信しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
