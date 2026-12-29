@@ -317,6 +317,33 @@ The **12 automatic messages from 11 offices** exclude the delivery
 failure. VSO sent **56 emails** (50 enquiries and 6 replies). The three
 rounds still cover **121 initial enquiries**.
 
+## How much was recycled after sorting?
+
+An office pointed VSO to public reporting instructions. VSO thanked
+the office and explained how it would distinguish the weight sent for
+recycling from the quantity the receiving facility actually recycled.
+
+In this fictional example, a facility sends 12 tonnes for recycling.
+An AI summary says all 12 tonnes were recycled. What can the reviewer
+report as records arrive?
+
+| Available evidence | Finding |
+| --- | --- |
+| Dispatch record naming the destination and purpose | 12 tonnes sent for recycling. The outcome is unknown. |
+| A receipt for the same load | 12 tonnes received. The recycled quantity is still unknown. |
+| A dated result for that load records 9 tonnes recycled and 3 tonnes rejected | 9 tonnes recycled. The fate of the rejected material is unknown. |
+
+Match the load, weight unit and date at each step. If the result
+belongs to a different load, stop at the receipt even when the totals
+agree. A quarterly total alone cannot resolve that gap.
+
+At **20:58 JST on 29 December 2026**, staff at **3 of 30 offices** in
+the 28 December afternoon round had replied. One of those offices had
+previously sent an absence notice. **5** sent automatic notices only
+and **22** sent neither a reply nor a notice. VSO sent **33 emails**
+(30 enquiries and 3 replies). The three rounds still cover **121 initial
+enquiries**. The guidance gave no assessment of VAP.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -586,6 +613,29 @@ VSOはそれぞれに1通ずつ返信しました。
 配信失敗が**1窓口**、返信も配信に関する通知もないのが**37窓口**です。
 **11窓口からの自動通知12通**に配信失敗は含みません。VSOは照会50通と返信6通の
 **計56通**を送りました。3回の当初照会は引き続き**計121件**です。
+
+### 選別後に再資源化された量はどれだけか
+
+窓口から公開の記入要領の案内がありました。VSOはお礼を伝え、再資源化のために
+送り出した量と、受入施設で実際に再資源化された量をどう区別するか説明しました。
+
+架空の例で、ある施設が再資源化のために12トンを搬出しました。AIは12トンすべてを
+再資源化済みと要約しました。記録が届くたびに、どこまで報告できるでしょうか。
+
+| 確認できた記録 | 報告できること |
+| --- | --- |
+| 送り先と目的が分かる搬出記録 | 再資源化のために12トンを搬出。処理結果は未確認。 |
+| 同じ荷の受領記録 | 12トンを受領。再資源化された量は引き続き未確認。 |
+| 同じ荷について再資源化9トン、選別で除外3トンと記した日付入りの処理記録 | 再資源化は9トン。除外した分のその後の処理は未確認。 |
+
+各段階で荷の識別情報、重量の単位、日付を照合します。処理記録が別の荷のものなら、
+合計が一致しても確認できるのは受領までです。四半期の合計だけでは対応関係は分かりません。
+
+**2026年12月29日20時58分**（日本時間）時点で、12月28日午後に照会した**30窓口中3窓口**の
+担当者から回答がありました。うち1窓口からは先に不在通知が届いていました。
+自動通知のみは**5窓口**、返信も通知もないのは**22窓口**です。
+VSOは照会30通と返信3通の**計33通**を送りました。3回の当初照会は引き続き**計121件**です。
+今回の案内にVAPの評価は含まれていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md

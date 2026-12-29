@@ -296,6 +296,9 @@ One credit appears in all four SQLite runs. Look for a separate record of the re
 [What did the two VCP kit runs establish?](./disclosures/2026-12-29-vcp-kit-runs.md#what-did-the-two-vcp-kit-runs-establish)
 One report covers two automated runs of the supplied code. Neither run tested a separate implementation.
 ([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#日本語)).
+[What counts as a run?](./disclosures/2026-12-29-vcp-kit-runs.md#what-counts-as-a-run)
+Keep plans, attempts and reported results distinct, including attempts that stop before the tests.
+([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#実行予定と実行結果をどう区別するか)).
 
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
@@ -661,6 +664,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Do two entries mean two deliveries?](./disclosures/2026-12-27-vap-waste-tracking.md#do-two-entries-mean-two-deliveries)
   A pair of matching entries could represent 4 or 8 tonnes. Check the migration log or receipts.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#記録が2行あれば搬入も2回か)).
+  [How much was recycled after sorting?](./disclosures/2026-12-27-vap-waste-tracking.md#how-much-was-recycled-after-sorting)
+  Match the weight sent for recycling to the outcome for the same load.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#選別後に再資源化された量はどれだけか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
