@@ -874,6 +874,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Can a search result link two logos?](./disclosures/2026-12-27-vap-ip-records.md#can-a-search-result-link-two-logos)
   A search can locate both records. Look for an amendment linking them.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#検索結果から二つのロゴの関係は分かるか)).
+  [Which notice appeared on that date?](./disclosures/2026-12-27-vap-ip-records.md#which-notice-appeared-on-that-date)
+  Match each publication date to the event named in the notice.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#その日に公示されたのは何か)).
+  [Which event explains the new spelling?](./disclosures/2026-12-27-vap-ip-records.md#which-event-explains-the-new-spelling)
+  A form describes a procedure. Check the dated record for the actual application.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#表記が変わった理由をどこで確かめるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -898,6 +904,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which scale was at the inspection site?](./disclosures/2026-12-26-vap-legal-metrology.md#which-scale-was-at-the-inspection-site)
   A mobile scale can appear at several sites. Its serial number and location answer different questions.
   ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#検査当日にその場所にあったはかりはどれか)).
+  [Which packs did the sample cover?](./disclosures/2026-12-26-vap-legal-metrology.md#which-packs-did-the-sample-cover)
+  Keep the pack size and sample count with the batch identifier.
+  ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#検査したのはどの包装か)).
 
 - [Which packs did the notice cover?](./disclosures/2026-12-26-vap-food-safety.md)
   Two pack sizes share one lot number. A corrected notice lists only one size.

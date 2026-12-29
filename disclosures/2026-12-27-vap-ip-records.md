@@ -448,6 +448,39 @@ or notice. The **1** unresolved delivery failure is included in the 38.
 VSO sent no further reply. The total remains **125 transmissions**
 (124 emails and 1 form).
 
+## Which notice appeared on that date?
+
+An office pointed VSO to its public case database. It was unclear
+which bulletin and AI summary VSO meant. VSO clarified that
+the example was fictional and asked how the history labels the two
+publications. The question about those entries remains open.
+
+In the example, a bulletin publishes a trade mark application on 3 May.
+An AI summary says the bulletin announced the grant on 3 May. To check
+each claim, match the application number, the event described and the
+publication date. Even if the current record says the mark is registered,
+the date of the application notice alone cannot establish when a grant
+notice appeared.
+
+## Which event explains the new spelling?
+
+The office that answered the earlier question about a one-letter change
+explained that different forms cover amendments to a name and transfers
+of ownership. It suggested searching published notices by application
+number. VSO thanked the office and closed the enquiry.
+
+A blank form tells the reviewer what someone can request. To find out
+what happened, check the dated entry for that application. If all it
+shows is the revised spelling, the reason for the change remains open.
+VSO did not examine a real application.
+
+By **17:07 JST on 29 December 2026**, VSO had received **50 messages
+concerning 39 of 109 offices**, including delivery reports. The two
+replies above add one office. Staff at **14 offices** had replied,
+**8** had issued references and **70** had sent no reply or notice.
+The **1** unresolved delivery failure is included in the 39. VSO sent
+**127 transmissions** (126 emails and 1 form). Neither office assessed VAP.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -811,6 +844,33 @@ VSOはメール124通とフォーム1件の**計125件**を送信しました。
 **13窓口**、受付番号を発行したのは**8窓口**、返信も通知もなかったのは**71窓口**です。
 未解消の配信失敗**1件**は38窓口に含めています。VSOは追加の返信をしていません。
 送信はメール124通とフォーム1件の**計125件**のままです。
+
+### その日に公示されたのは何か
+
+ある窓口から、どの公報とAIの要約を指すのか分からないとの連絡と、公開データベースの
+案内がありました。VSOは架空の例だと補足し、二つの公示が履歴にどのような
+項目名で載るかを尋ねました。この点は回答待ちです。
+
+例では、5月3日の公報に商標出願が掲載されました。AIは同じ日に登録の決定が
+公示されたと要約しました。それぞれの記載について、出願番号、公示された内容、
+掲載日を照合します。現在の状態が登録済みでも、出願の掲載日だけでは、
+登録の決定がいつ公示されたかは分かりません。
+
+### 表記が変わった理由をどこで確かめるか
+
+先に1文字の違いについて回答した窓口から、名義の表記変更と権利移転では
+使う様式が異なるとの説明がありました。出願番号で公示内容を検索する方法も
+案内されました。VSOはお礼を伝え、この照会を終えました。
+
+空欄の様式から分かるのは、どのような手続を申請できるかです。
+実際に何が起きたかは、その出願の日付入りの記録で確かめます。
+変更後の表記しか分からない場合、変更理由は未確認です。VSOは実在の出願を調べていません。
+
+**2026年12月29日17時07分**（日本時間）時点で、配信報告を含む受信は**109窓口中39窓口に関する50通**です。
+上記2通のうち、新たに連絡があったのは1窓口です。担当者から返信があったのは**14窓口**、
+受付番号を発行したのは**8窓口**、返信も通知もなかったのは**70窓口**です。
+未解消の配信失敗**1件**は39窓口に含めています。VSOの送信はメール126通とフォーム1件の**計127件**です。
+どちらの回答にもVAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
