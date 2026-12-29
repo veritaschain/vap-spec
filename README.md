@@ -392,6 +392,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [The appraiser is missing from the search. What can we conclude?](./disclosures/2026-12-29-vap-credential-searches.md)
+  Test an empty search result against a dated appraisal. Check what changes when an AI summary drops “Associate” from an inspector’s title.
+  ([日本語](./disclosures/2026-12-29-vap-credential-searches.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-credential-searches.md#enquiry-results) cover 54 emails to property and inspection licensing desks.
+
 - [The download link expired. Did the permit expire too?](./disclosures/2026-12-29-vap-permit-dates.md)
   Check which claim loses its evidence when a saved permit goes missing.
   ([日本語](./disclosures/2026-12-29-vap-permit-dates.md#日本語))
