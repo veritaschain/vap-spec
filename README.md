@@ -784,6 +784,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the acknowledgement register?](./disclosures/2026-12-27-vap-trade-registers.md#what-did-the-acknowledgement-register)
   Keep the enquiry date separate from dates on a credential.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#受付通知が記録したのは何か)).
+  [Which register covers the contractor?](./disclosures/2026-12-27-vap-trade-registers.md#which-register-covers-the-contractor)
+  Check the business’s own register entry for the date of the work.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#事業者の登録はどの台帳で確かめるか)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different

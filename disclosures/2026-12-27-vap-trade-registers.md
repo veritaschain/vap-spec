@@ -186,6 +186,28 @@ The new acknowledgement brings the number of offices with automatic notices only
 **24**. Delivery remained unconfirmed for **47**. VSO’s total stayed at **83 emails**
 (77 initial and replacement messages plus 6 replies).
 
+## Which register covers the contractor?
+
+One office explained that it keeps separate public registers for electrical
+workers and contractors. VSO thanked the office and described how it would
+check each claim. VSO did not look up a real person or business.
+
+In the fictional example above, an AI assistant uses P17’s licence number
+to describe B5 as a registered contractor. R2 supports P17’s qualification.
+C9 names B5 as the business that completed the work. Together they still
+leave B5’s registration unconfirmed.
+
+To check the claim for 9 May, match B5 to its own entry in the contractor
+register and check whether the recorded period covers that date. If the
+entry shows only today’s status, leave the finding for 9 May open.
+
+By **13:00 JST on 29 December 2026**, staff at **6 of 76 offices** had sent
+**7 replies**. This office previously counted among those with automatic
+notices only. That group fell to **23**. Delivery remained unconfirmed for
+**47**. VSO sent **84 emails** (77 initial and replacement messages plus
+7 replies). A further automatic notice from the same office adds no staff
+reply. The office gave guidance on the registers and did not assess VAP.
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -322,6 +344,25 @@ VSOは再送を含む77通と返信6通の**計83通**を送りました。
 **2026年12月29日4時05分**（日本時間）までに、**76窓口中5窓口**の担当者から
 **計6通**の返信がありました。今回の受付で自動通知のみが**24窓口**となり、到達未確認は
 **47窓口**です。VSOの送信は再送を含む77通と返信6通の**計83通**のままです。
+
+### 事業者の登録はどの台帳で確かめるか
+
+ある窓口から、電気工事に従事する個人の資格と、工事を請け負う事業者の登録を
+別々の公開台帳で確認できるとの説明がありました。VSOはお礼とともに、それぞれの
+確認方法を返信しました。実在する個人や事業者の検索は行っていません。
+
+冒頭の架空の例で、AIがP17の資格番号を根拠に「B5は登録事業者です」と回答したとします。
+R2で分かるのはP17の資格です。C9には工事を完了した事業者としてB5の名前があります。
+この2点を合わせても、B5の登録は未確認です。
+
+5月9日時点の登録を確かめるには、事業者の台帳でB5の名義を照合し、登録期間が
+同日を含むかを確認します。現在の状態しか分からなければ、5月9日時点の登録は未確認のままです。
+
+**2026年12月29日13時00分**（日本時間）までに、**76窓口中6窓口**の担当者から
+**計7通**の返信がありました。今回の窓口を担当者回答に移し、自動通知のみは**23窓口**に減りました。
+到達未確認は**47窓口**のままです。VSOの送信は再送を含む77通と返信7通の**計84通**です。
+同じ窓口からその後に届いた自動通知は担当者回答に加えていません。今回の案内は
+台帳の使い分けに関するもので、VAPの評価は含まれていません。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md
