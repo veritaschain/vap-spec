@@ -358,6 +358,20 @@ messages). The latest thank-you went out twice because the first attempt
 bounced. The second went to the original licensing desk. These two attempts
 concern one reply from one office.
 
+## What did the search match?
+
+The [Hong Kong register of travel agent licences][register] accepts searches
+by agent name, business name or licence number. In the example above, save
+the search term and the matching entry. A match on the licence number
+identifies the entry to inspect. If the entry does not identify the sales
+desk, keep that connection unresolved.
+
+By **13:22 JST on 30 December 2026**, staff replies covered **20 of 112
+offices**. One office moved from automatic notice only to a staff reply.
+That leaves **28** automatic-only offices, **1** timing notice of uncertain
+origin and **63** offices with no reply or failure notice. Outgoing email
+volume remained **133**. The count measures correspondence only.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -662,5 +676,18 @@ VSOの送信は照会112通と返信19通の**計131通**です。
 今回のお礼は最初の送信が不達になったため、当初の照会先に送り直しました。
 この2通は同じ窓口からの1件の回答に対するものです。
 
+### 検索で一致したのは何か
+
+[香港の旅行代理店免許登録簿][register]では、旅行代理店の名称、営業名、免許番号で検索できます。
+上の例では、入力した検索条件と一致した項目を記録します。免許番号が一致すれば、
+調べるべき登録項目を特定できます。そこに販売窓口が載っていなければ、
+その窓口との関係は未確認のまま残します。
+
+**2026年12月30日13時22分**（日本時間）までに、**112窓口中20窓口**から担当者の返信がありました。
+それまで自動通知のみだった1窓口から担当者の回答が届きました。自動通知のみが**28窓口**、
+回答時期の案内が自動送信か不明なのが**1窓口**、返信も不達通知もないのが**63窓口**です。
+VSOの送信数は**133通**のままです。返信数は技術評価の件数を示すものではありません。
+
+[register]: https://www.tia.org.hk/en/travel-agents.html
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
 [revision]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/publication-review/for-review/r1-r9.md
