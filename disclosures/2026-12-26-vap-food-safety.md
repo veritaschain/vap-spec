@@ -306,6 +306,23 @@ and one logging the enquiry). Delivery remained unconfirmed for **53**.
 VSO sent **94 emails** in the published exchanges (84 enquiries,
 2 replacements and 8 replies).
 
+## What would a public example show?
+
+VSO narrowed the question to a single request for a public example.
+How can a reader tell which pack size a revised notice covers when the
+lot code is the same? The example would let a reviewer compare the size
+on the notice with the wording in a summary. The answer is pending.
+
+A separate office confirmed receipt of the translation enquiry after
+referring it internally. That acknowledgement adds no new office and
+leaves open which source version the translator used.
+
+At **19:00 JST on 30 December 2026**, **5 of 84 bodies** had provided
+guidance or public references, **3** had confirmed referrals and **1**
+had asked for clarification. **22** had sent notices only (21 automatic
+and one logging the enquiry). Delivery remained unconfirmed for **53**.
+VSO sent **95 emails** (84 enquiries, 2 replacements and 9 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -560,6 +577,20 @@ VSOの例では、同じ日に2本のラインが同じ製品を作り、改訂�
 公開資料の案内があり、**3機関**から取次ぎの連絡、**1機関**から質問の具体化の依頼がありました。
 通知のみは**22機関**（自動通知21機関、受付登録の通知1機関）、到達未確認は**53機関**です。
 VSOの送信は当初の照会84通、代替宛先への送信2通、返信8通の**計94通**です。
+
+### 公開例があれば何を照合できるか
+
+VSOは質問を絞り、同じロット番号の製品のうち、改訂通知がどの内容量の包装を対象とするかを
+読み取れる公開例を求めました。例があれば、通知に記載された内容量と要約の文言を照合できます。
+回答はまだ届いていません。
+
+別の窓口からは、すでに内部で取り次いだ翻訳に関する照会の受領連絡がありました。
+この連絡で機関数は増えません。翻訳にどの版の原文を使ったかも引き続き未確認です。
+
+**2026年12月30日19時00分**（日本時間）時点で、**84機関中5機関**から説明または公開資料の案内があり、
+**3機関**から取次ぎの連絡、**1機関**から質問の具体化の依頼がありました。通知のみは**22機関**
+（自動通知21機関、受付登録の通知1機関）、到達未確認は**53機関**です。
+VSOの送信は当初の照会84通、代替宛先への送信2通、返信9通の**計95通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

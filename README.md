@@ -1138,6 +1138,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which field narrows the notice?](./disclosures/2026-12-26-vap-food-safety.md#which-field-narrows-the-notice)
   Hold the lot code fixed and check which pack size the revised notice lists.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#通知の対象を絞るのはどの項目か)).
+  [What would a public example show?](./disclosures/2026-12-26-vap-food-safety.md#what-would-a-public-example-show)
+  Compare the size in the revised notice with the wording in the summary.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#公開例があれば何を照合できるか)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -1265,6 +1268,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What changed when the total stayed the same?](./disclosures/2026-12-24-vap-accountancy-charities.md#what-changed-when-the-total-stayed-the-same)
   Recalculate the total and check the cited quantity and unit price separately.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#合計が同じでも数量と単価は一致するか)).
+  [What did the office confirm about submission?](./disclosures/2026-12-24-vap-accountancy-charities.md#what-did-the-office-confirm-about-submission)
+  Distinguish permission to send a letter from review of the exercise.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#書簡の提出方法について何が確認できたか)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·

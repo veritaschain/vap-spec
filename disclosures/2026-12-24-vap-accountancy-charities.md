@@ -1,6 +1,6 @@
 # Can a $500 invoice show how many kits arrived?
 
-**Updated 30 December 2026, 15:58 JST (06:58 UTC)** ·
+**Updated 30 December 2026, 19:00 JST (10:00 UTC)** ·
 [28 December update](#what-did-the-signature-request-confirm) ·
 [Signature options](#which-signatures-did-the-registrar-specify)
 
@@ -361,11 +361,23 @@ By **15:58 JST on 30 December 2026**, **7 enquiries** in group 7 had drawn
 VSO sent **261 emails** (242 enquiries and 19 follow-ups) and submitted
 **3 forms**.
 
+## What did the office confirm about submission?
+
+The office confirmed that VSO could send the letter by email. VSO sent
+it through that channel. The sent copy documents submission. Whether
+the office has reviewed the invoice exercise remains open.
+
+By **19:00 JST on 30 December 2026**, **7 enquiries** in group 7 had drawn
+**10 staff emails**. Across all seven groups, **14 enquiries** had drawn
+**20 staff emails** and **1 separate web reply**, for **21 staff replies**.
+VSO sent **262 emails** (242 enquiries and 20 follow-ups) and submitted
+**3 forms**. The latest exchange concerns an existing enquiry.
+
 ## 日本語
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
 
-**2026年12月30日 15時58分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
+**2026年12月30日 19時00分（日本時間）更新**　[12月28日の追記](#署名の依頼から何が確認できたか)　[署名の選択肢](#登録官が示した署名の選択肢)
 
 [全7回の送信状況](#全7回の送信状況)　[12月25日の追記](#照会6件に対して担当者の返信が7通あるのはなぜか)　[12月27日の追記](#一つの照会に担当者から返信が2通届いた場合)
 
@@ -654,6 +666,17 @@ VSOは、署名済みのPDFをメールで提出できるか、原本の郵送�
 **2026年12月30日15時58分**（日本時間）時点で、第7回の照会**7件**に担当者からメール**9通**が届きました。
 全7回では、照会**14件**に対する担当者の回答はメール**19通**とウェブ経由の**1件**を合わせて
 **計20件**です。VSOは照会242通と追加連絡19通の**計261通**を送り、別にフォームで**3件**提出しました。
+
+### 書簡の提出方法について何が確認できたか
+
+窓口からメールで書簡を提出できるとの回答があり、VSOはその方法で書簡を送りました。
+送信済みの記録から確認できるのは、書簡を送ったことまでです。
+窓口が請求書の演習を検討したかどうかは未確認です。
+
+**2026年12月30日19時00分**（日本時間）時点で、第7回の照会**7件**に担当者からメール**10通**が届きました。
+全7回では、照会**14件**に対する担当者の回答はメール**20通**とウェブ経由の**1件**を合わせて
+**計21件**です。VSOは照会242通と追加連絡20通の**計262通**を送り、別にフォームで**3件**提出しました。
+今回のやり取りは既存の照会に含めています。
 
 [draft]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/experiments/invoice-review/worksheet.md
