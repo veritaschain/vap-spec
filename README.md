@@ -1030,6 +1030,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the incomplete number establish?](./disclosures/2026-12-27-vap-nursing-registration.md#what-did-the-incomplete-number-establish)
   Preserve the exact query and distinguish an empty result from a claim about the nurse’s entire history.
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#番号の一部を欠く検索で何が分かったか)).
+  [What if the register shows the full term?](./disclosures/2026-12-27-vap-nursing-registration.md#what-if-the-register-shows-the-full-term)
+  Use the recorded term and any intervening action to assess a date between searches.
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#登録簿に有効期間がある場合はどうか)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.

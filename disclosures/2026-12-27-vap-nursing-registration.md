@@ -135,6 +135,10 @@ A second office identified its public search as a primary source for licence sta
 It pointed to the status definitions and the issue, renewal and expiry dates.
 VSO thanked the office and explained how to record those dates with each lookup.
 
+**Scope of the example.** The reviewer kept only the status labels and
+lookup dates. The full record can supply additional evidence, as explained
+in the follow-up on the licence term below.
+
 Suppose the same licence appears active in May and September. Compare a history with
 no change against one with a brief suspension in July. Both searches could give the
 same results. Keep the two dated findings. To answer a question about a shift in July,
@@ -243,6 +247,25 @@ replied. **20** sent only automatic notices and delivery to **55**
 remained unconfirmed. The **29 notifications** across all routes
 remain separate. VSO sent **92 emails** (84 enquiry emails and
 8 replies).
+
+## What if the register shows the full term?
+
+An office already counted clarified what its register shows. It
+records the renewal period and lists actions such as suspensions.
+VSO thanked the office and corrected its earlier explanation.
+A gap between searches alone does not establish a gap in coverage.
+
+In the exercise, suppose the recorded term covers a summer shift.
+Check whether any listed action affects that date. If none does,
+the record supports current status on the shift date even if the
+reviewer ran no search that day. This conclusion depends on what
+the register records. It leaves attendance at the shift open.
+
+By **03:09 JST on 31 December 2026**, staff at **7 of 82 offices**
+had replied. **20** sent automatic notices only and delivery to **55**
+remained unconfirmed. The **29 notifications** across all routes
+remain separate. VSO sent **93 emails** (84 enquiry emails and
+9 replies).
 
 ## 日本語
 
@@ -360,6 +383,9 @@ VSOは個人の資格を確認していません。
 状態の定義と交付日、更新日、有効期限を確認できるとのことです。
 VSOはお礼を伝え、各検索結果にこれらの日付を添えて記録する方法を説明しました。
 
+**この例の前提**　保存したのは状態の表示と検索日だけです。登録簿の全項目を
+確認できる場合は、後述の有効期間の例のように判断材料が増えます。
+
 同じ免許が5月と9月の検索で有効と表示される例を考えます。状態が変わらなかった場合も、
 7月に短期間の停止があった場合も、二度の検索結果は同じになり得ます。各確認日の結果を残し、
 7月のある勤務について尋ねられたら、その勤務時間を含む状態の記録を探します。
@@ -445,6 +471,21 @@ VSOはお礼を伝え、個人の記録は請求していません。
 **2026年12月31日0時08分**（日本時間）までに、**82窓口中7窓口**から担当者の返信がありました。
 自動通知のみは**20窓口**、到達未確認は**55窓口**です。全送信経路の通知**29通**は
 別に数えています。VSOの送信は照会84通と返信8通の**計92通**です。
+
+### 登録簿に有効期間がある場合はどうか
+
+集計済みの窓口から、更新後の有効期間と資格停止などの措置が登録簿に載るという
+補足がありました。VSOはお礼を伝え、先の説明を訂正しました。検索の間隔だけでは
+資格に空白期間があったとはいえません。
+
+演習で、夏の勤務日が記録上の有効期間に含まれるとします。掲載された措置に
+その日を対象とするものがなければ、当日に検索していなくても、その日に資格が
+有効だったことを記録が裏付けます。この判断は登録簿の収録範囲に依存します。
+その日に実際に勤務したかは別に確認します。
+
+**2026年12月31日3時09分**（日本時間）までに、**82窓口中7窓口**から担当者の返信がありました。
+自動通知のみは**20窓口**、到達未確認は**55窓口**です。全送信経路の通知**29通**は
+別に数えています。VSOの送信は照会84通と返信9通の**計93通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md
