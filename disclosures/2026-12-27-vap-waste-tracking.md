@@ -288,6 +288,82 @@ morning round had sent **5 messages**. **9** offices had sent automatic notices
 only and **38** had sent neither. VSO sent **55 emails** (50 enquiries and
 5 replies). The three rounds still cover **121 initial enquiries**.
 
+## Do two entries mean two deliveries?
+
+The office that explained the access limits said it had no public
+guidance for matching entries across a system change. It asked how VSO
+intended to use the records. VSO explained that the exercise uses only
+fictional entries to test whether a reviewer can spot double counting
+in an AI summary. It requires no access to a live system.
+
+Suppose an old export and a new report each show a 4 t delivery on
+the same day to the same facility. Each row represents one complete
+delivery in this example.
+
+| Evidence linking the rows | What the reviewer can report |
+| --- | --- |
+| A migration log maps both rows to the same original delivery. | One delivery, 4 t. |
+| Two signed receipts identify different deliveries, one for each row. | Two deliveries, 8 t in total. |
+| Only the date, facility and weight match. | Two entries. The delivery count and total weight remain unverified. |
+
+Keep both source rows. Before adding the weights, look for the link
+to the original delivery or a separate receipt for each load.
+
+By **10:06 JST on 29 December 2026**, staff at **3 of 50 offices** in
+the morning round had sent **6 messages**. The follow-up came from
+an office already counted. **9** offices sent automatic notices only,
+**1** enquiry failed delivery and **37** had no reply or delivery notice.
+The **12 automatic messages from 11 offices** exclude the delivery
+failure. VSO sent **56 emails** (50 enquiries and 6 replies). The three
+rounds still cover **121 initial enquiries**.
+
+## How much was recycled after sorting?
+
+An office pointed VSO to public reporting instructions. VSO thanked
+the office and explained how it would distinguish the weight sent for
+recycling from the quantity the receiving facility actually recycled.
+
+In this fictional example, a facility sends 12 tonnes for recycling.
+An AI summary says all 12 tonnes were recycled. What can the reviewer
+report as records arrive?
+
+| Available evidence | Finding |
+| --- | --- |
+| Dispatch record naming the destination and purpose | 12 tonnes sent for recycling. The outcome is unknown. |
+| A receipt for the same load | 12 tonnes received. The recycled quantity is still unknown. |
+| A dated result for that load records 9 tonnes recycled and 3 tonnes rejected | 9 tonnes recycled. The fate of the rejected material is unknown. |
+
+Match the load, weight unit and date at each step. If the result
+belongs to a different load, stop at the receipt even when the totals
+agree. A quarterly total alone cannot resolve that gap.
+
+At **20:58 JST on 29 December 2026**, staff at **3 of 30 offices** in
+the 28 December afternoon round had replied. One of those offices had
+previously sent an absence notice. **5** sent automatic notices only
+and **22** sent neither a reply nor a notice. VSO sent **33 emails**
+(30 enquiries and 3 replies). The three rounds still cover **121 initial
+enquiries**. The guidance gave no assessment of VAP.
+
+## Which activities did the permit cover?
+
+An office directed VSO to registers for waste permits and environmental
+clearances. Each contains applications as well as issued documents. VSO
+thanked the office and explained how it would check the following example.
+
+A fictional operator applies to collect, store and recycle a material.
+The issued permit lists collection and storage. An AI summary lists all
+three activities as authorised. The editor can support the first two
+from the permit. To include recycling, look for an issued document
+covering that activity, site, material and period. If a separate
+clearance applies, check its terms. Without that evidence, recycling
+remains unconfirmed. VSO examined no actual permit.
+
+By **01:08 JST on 30 December 2026**, staff at **4 of 30 offices** in the
+28 December afternoon round had replied. **5** had sent automatic notices
+only and **21** had sent neither. VSO sent **34 emails** (30 enquiries and
+4 replies). A closing message about an earlier reply adds no office or
+technical finding. The three rounds still cover **121 initial enquiries**.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -533,6 +609,68 @@ VSOはそれぞれに1通ずつ返信しました。
 **2026年12月29日2時30分**（日本時間）までに、午前の**50窓口中3窓口**から担当者の回答が**計5通**届きました。
 自動通知のみが**9窓口**、どちらもないのが**38窓口**です。VSOの送信は照会50通と返信5通の**計55通**です。
 3回の当初照会は引き続き**計121件**です。
+
+### 記録が2行あれば搬入も2回か
+
+閲覧範囲を説明した窓口から、システム移行前後の記録を照合するための公開手引きは
+ないとの回答があり、記録の利用目的について質問を受けました。VSOは、AI要約の二重計上に
+確認者が気づけるかを調べるために架空の記録だけを使い、実際のシステムには接続しないと説明しました。
+
+旧システムの出力と新システムの報告書に、同じ日、同じ施設への4トンの搬入が1行ずつ
+載っています。この例では、各行の数量は1回の搬入の全量です。
+
+| 2行の関係を示す根拠 | 確認者が報告できること |
+| --- | --- |
+| 移行記録で、両方の行が元の同じ搬入に対応している。 | 搬入は1回、4トン。 |
+| 署名付きの受領記録が各行に1通ずつあり、別々の搬入だと分かる。 | 搬入は2回、計8トン。 |
+| 日付、施設、重量が一致することしか分からない。 | 記録は2行。搬入回数と合計重量は未確認。 |
+
+元の2行はどちらも残します。重量を合算する前に、同じ搬入に対応することを示す記録か、
+搬入ごとの受領記録を探します。
+
+**2026年12月29日10時06分**（日本時間）までに、午前の**50窓口中3窓口**から担当者の回答が
+**計6通**届きました。今回の補足は集計済みの窓口からです。自動通知のみが**9窓口**、
+配信失敗が**1窓口**、返信も配信に関する通知もないのが**37窓口**です。
+**11窓口からの自動通知12通**に配信失敗は含みません。VSOは照会50通と返信6通の
+**計56通**を送りました。3回の当初照会は引き続き**計121件**です。
+
+### 選別後に再資源化された量はどれだけか
+
+窓口から公開の記入要領の案内がありました。VSOはお礼を伝え、再資源化のために
+送り出した量と、受入施設で実際に再資源化された量をどう区別するか説明しました。
+
+架空の例で、ある施設が再資源化のために12トンを搬出しました。AIは12トンすべてを
+再資源化済みと要約しました。記録が届くたびに、どこまで報告できるでしょうか。
+
+| 確認できた記録 | 報告できること |
+| --- | --- |
+| 送り先と目的が分かる搬出記録 | 再資源化のために12トンを搬出。処理結果は未確認。 |
+| 同じ荷の受領記録 | 12トンを受領。再資源化された量は引き続き未確認。 |
+| 同じ荷について再資源化9トン、選別で除外3トンと記した日付入りの処理記録 | 再資源化は9トン。除外した分のその後の処理は未確認。 |
+
+各段階で荷の識別情報、重量の単位、日付を照合します。処理記録が別の荷のものなら、
+合計が一致しても確認できるのは受領までです。四半期の合計だけでは対応関係は分かりません。
+
+**2026年12月29日20時58分**（日本時間）時点で、12月28日午後に照会した**30窓口中3窓口**の
+担当者から回答がありました。うち1窓口からは先に不在通知が届いていました。
+自動通知のみは**5窓口**、返信も通知もないのは**22窓口**です。
+VSOは照会30通と返信3通の**計33通**を送りました。3回の当初照会は引き続き**計121件**です。
+今回の案内にVAPの評価は含まれていません。
+
+### 許可がどの作業に及ぶか
+
+ある窓口から、廃棄物処理の許可と環境面の承認について、それぞれの台帳の案内がありました。
+どちらにも申請と交付済みの文書が含まれます。VSOはお礼を伝え、次の例の確認方法を説明しました。
+
+架空の事業者がある資材の収集、保管、再資源化を申請しました。許可証に記載されたのは
+収集と保管ですが、AIは三つとも許可済みと要約しました。許可証から確認できるのは最初の二つです。
+再資源化も含めるには、作業、施設、資材、期間が一致する交付済みの文書を探します。
+別の環境承認が適用される場合はその条件を確認します。根拠がなければ再資源化の許可は未確認です。
+VSOは実在の許可証を調べていません。
+
+**2026年12月30日1時08分**（日本時間）時点で、12月28日午後の照会は**30窓口中4窓口**から担当者の回答があり、
+自動通知のみが**5窓口**、どちらもないのが**21窓口**です。VSOの送信は照会30通と返信4通の**計34通**です。
+以前の回答に続く挨拶では窓口数も技術的な回答数も増えていません。全3回の当初照会は**計121件**のままです。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md

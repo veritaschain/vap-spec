@@ -141,6 +141,90 @@ an invitation that left receipt unconfirmed and **60** had sent no
 reply or failure notice. VSO sent **77 emails** (75 enquiries and
 2 replies). The **2** form submissions concern one office.
 
+## Which holder and dates does the record cover?
+
+Two offices explained how to search by profession and name. One also
+pointed to a separate business register. VSO thanked each office and
+described how it would check the holder and dates in two fictional plans.
+
+| Claim in an AI summary | What the reviewer finds | What to check next |
+| --- | --- | --- |
+| Every team member holds an architect’s licence. | The number on the plan belongs to the firm. A separate entry identifies one architect. | Match each remaining person to an individual entry before making a claim about the whole team. |
+| The landscape architect held an active licence from first issue through the revision. | The record shows first issue in March and active status at a June lookup. The team revised the plan in May. | Check the history from March through the revision. A record covering only the revision day could settle that day and still leave April open. |
+
+These are VSO’s examples. The offices explained how to find records.
+VSO checked no individual licence.
+
+By **07:57 JST on 29 December 2026**, staff at **4 of 75 offices** had
+replied. Three gave guidance and one forwarded a question. Both new
+replies followed automatic notices, leaving **10** offices with matched
+automatic notices only, **1** with an invitation that left receipt
+unconfirmed and **60** with no reply or failure notice. VSO sent
+**79 emails** (75 enquiries and 4 replies). The **2** form submissions
+still concern one office.
+
+## Which part of the claim is still open?
+
+Two offices explained that their live registers show first registration,
+latest renewal and next expiry. Both offered to help check
+past status when the dates alone leave a gap. VSO thanked
+both offices and clarified the two fictional questions.
+
+**Date of the plan.** A designer first registered in 2020 and renewed in
+2026. An AI summary says the designer held an active registration when
+the team issued a plan in 2023. A lapse followed by reinstatement could
+produce the same dates. VSO would leave the 2023 status unverified until
+a history or a dated confirmation covers the day of issue.
+
+**Title on the report.** The report gives its author a specialist
+title. The register entry shows a general qualification. VSO checked the
+public guide to the registration categories separately. Even a complete
+history of the general qualification would leave the specialty unverified.
+Look for a category that identifies the specialty. VSO checked no individual record.
+
+By **09:01 JST on 29 December 2026**, staff at **6 of 75 offices** had
+replied. Five provided guidance and one forwarded an enquiry. **10**
+offices had sent only matched automatic notices, **1** had sent an
+invitation that left receipt unconfirmed and **58** had sent no reply
+or failure notice. VSO sent **81 emails** (75 enquiries and 6 replies).
+The **2** form submissions still concern one office.
+
+## What if one person holds both credentials?
+
+The office that forwarded the site plan question has now identified
+the field listing each person’s licence types. VSO thanked the office.
+The referral and the answer count as one office.
+
+Suppose the register lists both surveying and engineering for the
+person identified as the surveyor on the plan. Preserve both credentials.
+To describe what that person did on this revision, read the assignment
+or signature on the plan. Holding both credentials does not establish
+that the person performed both tasks.
+
+By **03:01 JST on 30 December 2026**, the same **6 of 75 offices** had
+replied. All six had now supplied guidance. **10** sent only matched
+automatic notices, **1** sent an invitation that left receipt unconfirmed
+and **58** sent no reply or failure notice. VSO sent **82 emails**
+(75 enquiries and 7 replies). The **2** forms still concern one office.
+
+## When was the register last checked?
+
+An office explained that a saved result shows the status at the time of
+the lookup. It directed readers to its public register for a current check.
+VSO thanked the office and clarified that the question concerned a
+fictional report. No individual licence was checked.
+
+Suppose a report dated 2 June 2026 reproduces a lookup from 2 June 2025.
+The reviewer can date the lookup to 2025. To report current status,
+check the register again and record the time and result separately.
+Even if the two results agree, they leave the intervening year open.
+
+By **08:45 JST on 30 December 2026**, staff at **7 of 75 offices** had
+provided guidance. **10** offices sent only matched automatic notices,
+**1** sent an invitation that left receipt unconfirmed and **57** sent
+no reply or failure notice. VSO sent **83 emails** (75 enquiries and
+8 replies). The **2** forms still concern one office.
+
 ## 日本語
 
 ### 図面にある番号は誰のものか
@@ -262,6 +346,76 @@ VSOの提案は、図面の改訂日、名簿の検索日、登録情報が対�
 一方は資料の案内、もう一方は転送の連絡でした。照会と照合できた自動通知のみが**12窓口**、
 受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**60窓口**です。
 VSOは照会75通と返信2通の**計77通**を送り、別に同じ窓口へフォームで**2件**提出しました。
+
+### 記録は誰の免許をどの期間まで裏付けるか
+
+2窓口から、職種と氏名で免許を検索する方法の案内がありました。うち1窓口は
+法人を別に検索する方法も案内しました。VSOはそれぞれにお礼を伝え、架空の図面を
+例に、免許の名義と対象期間をどう確認するかを説明しました。
+
+| AI要約の主張 | 確認できた記録 | 次に調べること |
+| --- | --- | --- |
+| チーム全員が建築士免許を持つ。 | 図面の番号は法人名義。個人の登録を確認できるのは建築士1人。 | 全員について記載する前に、残る各人を個人の登録記録と照合する。 |
+| 造園建築士の免許は初回交付から図面の改訂まで継続して有効だった。 | 初回交付は3月、図面の改訂は5月。6月の検索時点では有効だった。 | 3月から改訂日までの履歴を調べる。改訂日だけを裏付ける記録があっても、4月の状態は未確認のまま。 |
+
+表の事例はVSOが作成しました。窓口の案内は検索方法に関するもので、
+VSOは実在する個人の免許を照合していません。
+
+**2026年12月29日7時57分**（日本時間）までに、**75窓口中4窓口**から担当者の返信があり、
+3窓口が資料や検索方法を案内し、1窓口が照会を転送しました。今回の2窓口はいずれも
+先に自動通知を送っていたため、照会と照合できた自動通知のみが**10窓口**、
+受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**60窓口**です。
+VSOは照会75通と返信4通の**計79通**を送り、別に同じ窓口へフォームで**2件**提出しました。
+
+### 主張のどこが未確認か
+
+2窓口から、公開名簿には初回登録日、直近の更新日、次回の有効期限が表示されると
+説明がありました。これらの日付で過去の特定日の状態が分からない場合は、窓口に確認できます。
+VSOは両窓口にお礼を伝え、架空の事例で何を確かめたいかを補足しました。
+
+**図面の発行日**　設計者の初回登録は2020年、直近の更新は2026年です。
+AI要約は、図面を発行した2023年にも登録が有効だったとしています。途中で失効して
+再び有効になった場合でも、表示される日付は同じになり得ます。VSOは、発行当日を
+含む履歴か、その日の状態を示す確認記録が得られるまで、2023年時点の状態を未確認とします。
+
+**報告書の肩書**　報告書には専門資格の名称があり、名簿の記載は一般資格です。
+VSOは窓口の回答とは別に、公開されている登録区分の説明を確認しました。区分が異なるため、
+一般資格の履歴がすべてそろっても、専門資格は未確認のままです。次に探すのは、その専門資格を
+明示した記録です。実在する個人の登録は照会していません。
+
+**2026年12月29日9時01分**（日本時間）までに、**75窓口中6窓口**から担当者の返信があり、
+5窓口が案内を送り、1窓口が照会を転送しました。照会と照合できた自動通知のみが**10窓口**、
+受信を確認できない招待のみが**1窓口**、返信も配信失敗通知もないのが**58窓口**です。
+VSOは照会75通と返信6通の**計81通**を送り、別に同じ窓口へフォームで**2件**提出しました。
+
+### 一人で両方の資格を持つ場合はどう読むか
+
+図面の質問を転送した窓口から、個人の免許の種類を確認できる欄の案内があり、VSOはお礼を伝えました。
+取次ぎと今回の回答は同じ窓口のものです。
+
+図面で測量を担当した人が、登録簿には測量士と技術者の両資格で載っているとします。
+資格の記録には両方を残します。その版で実際に担った仕事を記述するには図面の担当欄や署名を確認します。
+両資格を持つことだけでは、両方の作業を担ったとは判断できません。
+
+**2026年12月30日3時01分**（日本時間）時点で、担当者からの返信は引き続き**75窓口中6窓口**で、
+6窓口すべてから案内がありました。照会と照合できた自動通知のみが**10窓口**、受信を確認できない
+招待のみが**1窓口**、返信も配信失敗通知もないのが**58窓口**です。VSOは照会75通と返信7通の
+**計82通**を送り、別に同じ窓口へフォームで**2件**提出しました。
+
+### 登録簿を最後に確認したのはいつか
+
+ある窓口から、保存した検索結果が示すのは照会時点の登録状況で、現在の状況は
+公式の公開登録簿で確認するよう案内がありました。VSOはお礼を伝え、架空の報告書に
+関する質問だったと補足しました。実在する個人の免許は調べていません。
+
+例えば、2026年6月2日付の報告書に2025年6月2日の検索結果が転載されていれば、
+登録簿の確認日は2025年6月2日です。現在の登録状況を報告するには、再度検索して
+確認日時と結果を別に記録します。2回の結果が同じでも、間の1年間の状況は未確認です。
+
+**2026年12月30日8時45分**（日本時間）までに、**75窓口中7窓口**の担当者から案内がありました。
+照会と照合できた自動通知のみが**10窓口**、受信を確認できない招待のみが**1窓口**、
+返信も配信失敗通知もないのが**57窓口**です。VSOは照会75通と返信8通の**計83通**を送り、
+別に同じ窓口へフォームで**2件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md

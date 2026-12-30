@@ -100,6 +100,25 @@ original email, which the mail service is retrying. The other **87** had
 sent no reply or notice for the latest attempt. VSO sent **100 emails**
 (97 initial enquiries, 2 replacements and 1 reply).
 
+## Which packs did the sample cover?
+
+VSO clarified that the sampling example was its own. In this fictional
+case, two pack sizes share a batch number. The sample contains only the
+smaller size. An AI summary says that both sizes were checked.
+
+Keep the batch number, pack size and number of packs sampled together.
+A reviewer can then identify the gap in the summary. Whether anyone
+checked the larger size remains open until a record covers that size.
+
+At **17:07 JST on 29 December 2026**, staff at **2 of 97 offices** had
+replied. **3** offices had sent automatic acknowledgements, **4** had
+sent absence notices and **1** still required a web form. Delivery
+remained unconfirmed for **87** offices. Two delay notices concerned
+one of them. The other **86** had sent no reply or notice for the
+latest attempt. VSO sent **101 emails** (97 initial enquiries,
+2 replacements and 2 replies). The replacement addresses did not
+increase the number of offices.
+
 ## 日本語
 
 **計量票が2枚。荷物も2回届いたのか。**　2026年12月26日 20時37分（日本時間）　[配信状況の追記](#配信状況の追記)
@@ -186,6 +205,23 @@ VSOはお礼を伝え、はかりを複数の場所で使う例を補足しま�
 到達未確認の**88窓口**のうち、配信遅延の通知2通は同じ初回メール1通に対するもので、
 メールサービスが再試行中です。残る**87窓口**では直近の送信に対する返信も通知もありません。
 VSOの送信は初回照会97通、別の宛先への再送2通、返信1通の**計100通**です。
+
+### 検査したのはどの包装か
+
+VSOは、標本検査の例が自ら作成したものだと補足しました。
+この架空の例では、同じロット番号の製品に内容量の異なる2種類の包装があります。
+検査のために抜き取ったのは小さい方だけですが、AIは両方を検査したと要約しました。
+
+ロット番号、1包装当たりの内容量、抜き取った個数を一緒に残すと、要約がどこまで
+記録の範囲を超えたか分かります。大きい方を検査したかどうかは、それを対象とした
+記録が見つかるまで未確認です。
+
+**2026年12月29日17時07分**（日本時間）時点で、**97窓口のうち2窓口**の担当者から返信がありました。
+自動受信確認が**3窓口**、休業・不在の自動通知が**4窓口**、フォーム手続が未完了なのは**1窓口**です。
+到達未確認の**87窓口**のうち、配信遅延の通知2通は同じ1窓口に関するものです。
+残る**86窓口**では直近の送信に対する返信も通知もありません。
+VSOの送信は初回照会97通、別の宛先への再送2通、返信2通の**計101通**です。
+再送による窓口数の増加はありません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/cb3cb863e1d0be417e63663d1e136de87407b372/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/cb3cb863e1d0be417e63663d1e136de87407b372/experiments/publication-review/for-review/revisions.md

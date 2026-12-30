@@ -235,6 +235,109 @@ The latest office had already sent an automatic notice. This leaves **33** with 
 notices only, **1** with a timing notice of uncertain origin and **67** with no reply or
 failure notice. VSO sent **124 emails** (112 enquiries and 12 replies).
 
+## Which flat does the permit name?
+
+An office explained how to submit a complaint. VSO clarified that it
+was seeking public guidance on how to match a permit to a particular
+unit. An automatic update showed that the office had reopened the
+existing request. VSO is still waiting for guidance.
+
+In a fictional example, two listings show the same operator, building
+and permit number. The dated permit entry names only Flat A. An AI
+summary marks both flats as verified. The entry supports the claim
+for A. To check Flat B, look for a permit entry that covers B on the
+dates offered. B may have its own permit.
+
+By **19:02 JST on 29 December 2026**, staff at **12 of 112 offices**
+had replied. The latest office had already acknowledged receipt
+automatically. This leaves **32** with automatic notices only, **1**
+with a timing notice of uncertain origin and **67** with no reply or
+failure notice. VSO sent **125 emails** (112 enquiries and 13 replies).
+Reopening the request adds no enquiry or staff reply.
+
+## Which register should the traveller check?
+
+**A rental address.** A licensing office suggested looking up the full
+street address to identify the licensing jurisdiction. VSO thanked the
+office. In the example, the postal address names City A, but the property
+falls in District B. An empty search in A tells the traveller nothing
+about a licence in B. The address lookup identifies where to search.
+The traveller still needs a record covering the unit and the stay.
+
+**An agency name.** Another office asked VSO to clarify its question.
+In VSO’s example a booking page names Agency A without giving a permit
+number. A permit lists Company B. VSO asked whether the public entry
+lists other names the holder uses, and where to find them. An automatic
+receipt followed. The link between the names remains open.
+
+**A renewal receipt.** A third office pointed to general instructions
+for tour operators and said it had no separate guide on what a receipt
+establishes. VSO thanked the office. A receipt shows that the renewal
+papers arrived. To confirm coverage for a future tour, check the holder
+and the validity dates on the issued licence.
+
+By **01:11 JST on 30 December 2026**, staff at **15 of 112 offices** had
+replied, including the request for clarification. One of the three offices
+above had already sent a receipt. **31** offices had sent automatic notices
+only, **1** had sent a timing notice of uncertain origin and **65** had
+sent no reply or failure notice. VSO sent **128 emails** (112 enquiries
+and 16 replies). The additional receipt adds no office or staff reply.
+
+## Whose licence number appears in the advert?
+
+An office explained that hosts must display a licence number in online
+adverts. Its directory was unavailable at the time. VSO thanked the
+office and described how a reviewer could use the number.
+
+Suppose a holiday home changes hands. The new owner advertises the same
+number the previous operator used. A renewal notice names the previous
+operator. Keep the advert and its date. To check the new owner’s licence
+for the stay, look for an official record linking the number to
+that owner, property and term. If the directory is unavailable, leave
+the question open. A failed lookup tells us nothing about the renewal decision.
+
+By **02:05 JST on 30 December 2026**, staff at **16 of 112 offices** had
+replied. The latest office had already sent an automatic receipt. This
+leaves **30** offices with automatic notices only, **1** with a timing
+notice of uncertain origin and **65** with no reply or failure notice.
+VSO sent **129 emails** (112 enquiries and 17 replies).
+
+## Does the registration settle a refund claim?
+
+An office asked VSO to clarify the question. VSO asked where a traveller
+could check what happens if a registered seller cancels a trip. The
+request for consumer guidance remains open.
+
+In VSO’s example, the seller displays a registration number. Keep the
+seller’s entry with the booking. Look for terms covering cancellation
+by the seller. If the terms cover only cancellation by the traveller,
+the refund question remains open. To report that money actually came
+back, check the payment record too.
+
+By **03:08 JST on 30 December 2026**, staff at **17 of 112 offices** had
+replied, including this clarification request. **30** had sent automatic
+notices only, **1** had sent a timing notice of uncertain origin and
+**64** had sent no reply or failure notice. VSO sent **130 emails**
+(112 enquiries and 18 replies).
+
+## When did the renewed registration begin?
+
+An office pointed VSO to guidance on completing a renewal and
+finding the dates of the renewed period. The submission time alone
+does not establish the start date. VSO thanked the office and
+explained how a reviewer could check the nights booked.
+
+In this fictional example, a host applies on 3 May and pays on 5 May.
+The register shows a new period from 10 May to 30 June. A guest books
+the nights of 9 and 10 May. The new period covers 10 May. Check the
+previous registration before drawing a conclusion about 9 May.
+
+By **12:01 JST on 30 December 2026**, staff at **18 of 112 offices**
+had replied. The latest office had already issued an automatic receipt.
+**29** offices had sent only automatic notices, **1** had sent a timing
+notice of uncertain origin and **64** had sent no reply or failure notice.
+VSO sent **131 emails** (112 enquiries and 19 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -440,6 +543,89 @@ VSOはお礼を伝え、架空の広告で二つの点を確認する方法を�
 自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**67窓口**です。
 VSOは照会112通と返信12通の**計124通**を送りました。
 
+### 許可記録に載っているのはどの住戸か
+
+窓口から苦情の申立方法の案内がありました。VSOは、許可と個々の住戸を照合するための
+公開資料を探していると補足しました。既存の照会の処理が再開されたことを自動通知で
+確認し、引き続き案内を待っています。
+
+架空の例で、二つの宿泊広告に同じ事業者、建物、許可番号が載っています。
+日付入りの許可記録に載っているのは住戸Aだけです。AIは両方を確認済みとしましたが、
+この記録で確認できるのはAです。住戸Bには別の許可がある可能性があります。
+広告の宿泊日についてBを対象に含む記録を探します。
+
+**2026年12月29日19時02分**（日本時間）時点で、**112窓口中12窓口**の担当者から返信がありました。
+今回の窓口からは先に自動受付が届いていました。自動通知のみは**32窓口**、回答時期の
+案内が自動かどうか不明なのは**1窓口**、返信も配信失敗通知もないのは**67窓口**です。
+VSOは照会112通と返信13通の**計125通**を送りました。処理再開の通知で照会数も担当者の返信数も
+増えていません。
+
+### 旅行者はどの台帳を確認すればよいか
+
+**宿泊施設の住所**　許可窓口から、番地まで含む住所で管轄を確認できるとの案内があり、
+VSOはお礼を伝えました。例では郵便上の住所にA市と書かれていますが、施設はB地区の管轄です。
+A市の検索で該当がなくても、B地区の許可の有無は分かりません。住所から分かるのは照会先です。
+宿泊する住戸と期間を対象にした許可記録は別に確かめます。
+
+**旅行会社の名称**　別の窓口から質問の具体化を求められました。VSOが示した例では、
+予約ページには旅行会社Aという名称だけが表示され、許可番号がありません。
+一方、許可名義は法人Bです。VSOは、名義人が使う別の名称が公開記録に載るか、
+載るならどの欄かを尋ねました。その後、自動受付がありました。両者の対応については回答待ちです。
+
+**更新申請の受領**　3番目の窓口から、旅行業者向けの一般的な手続案内を紹介され、
+受領通知の意味に特化した手引きはないとの説明がありました。VSOはお礼を伝えました。
+受領通知から分かるのは更新書類の到着です。将来のツアー実施日が対象かどうかは、
+交付された許可証の名義人と有効期間で確かめます。
+
+**2026年12月30日1時11分**（日本時間）時点で、質問の具体化を求めた窓口を含め、
+**112窓口中15窓口**から担当者の返信がありました。今回の3窓口のうち1窓口は先に受付通知を送っています。
+自動通知のみが**31窓口**、回答時期の案内が自動送信か不明なのが**1窓口**、返信も不達通知もないのが**65窓口**です。
+VSOの送信は照会112通と返信16通の**計128通**です。追加の自動受付で窓口数や担当者の返信数は増えません。
+
+### 広告の許可番号は誰のものか
+
+ある窓口から、オンライン広告には許可番号の表示が必要で、回答時点では公開台帳を
+利用できないとの説明がありました。VSOはお礼を伝え、番号を手掛かりにした確認方法を示しました。
+
+架空の貸別荘で、所有者が替わった後も広告には以前と同じ番号が載っています。
+更新案内の宛名は前の運営者です。広告とその確認日を保存し、新所有者の許可が宿泊日を
+含むかどうかは、番号、新所有者、物件、有効期間が結び付く公的記録で確かめます。
+台帳を利用できない間は未確認とします。台帳の停止から更新の可否は判断できません。
+
+**2026年12月30日2時05分**（日本時間）時点で、**112窓口中16窓口**から担当者の返信がありました。
+今回の窓口は先に自動受付を送っています。自動通知のみが**30窓口**、回答時期の案内が
+自動送信か不明なのが**1窓口**、返信も不達通知もないのが**65窓口**です。
+VSOの送信は照会112通と返信17通の**計129通**です。
+
 [spec]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/spec/v1.2/VAP_Framework_Specification.md
+### 販売者の登録で返金の可否が分かるか
+
+窓口から質問の具体化を求められ、VSOは、登録済みの販売者が旅行を中止した場合の扱いを
+どの公開資料で確認できるか尋ねました。消費者向け案内については回答待ちです。
+
+VSOの架空例では、販売者が登録番号を表示しています。販売者の登録記録を予約内容とともに保存し、
+販売者が中止する場合の規定を探します。旅行者が取り消す場合の規定しかなければ、返金の可否は
+未確認のままです。実際に代金が戻ったと伝えるには、入金記録も確かめます。
+
+**2026年12月30日3時08分**（日本時間）までに、今回の確認依頼を含め、**112窓口中17窓口**から
+担当者の返信がありました。自動通知のみが**30窓口**、回答時期の案内が自動送信か不明なのが
+**1窓口**、返信も不達通知もないのが**64窓口**です。VSOの送信は照会112通と返信18通の**計130通**です。
+
+### 更新後の登録期間はいつ始まったか
+
+ある窓口から、更新を完了する手順と更新後の登録期間を確認する方法について案内がありました。
+申請日時だけでは登録期間の開始日は分かりません。VSOはお礼を伝え、予約した各泊を
+登録期間と照合する方法を説明しました。
+
+架空の例では、ホストが5月3日に更新を申請し、5月5日に支払いました。
+台帳に表示された更新後の登録期間は5月10日から6月30日までです。
+宿泊者は5月9日と10日の2泊を予約しました。10日の宿泊は更新後の期間に含まれます。
+9日の宿泊については、更新前の登録期間を確認してから判断します。
+
+**2026年12月30日12時01分**（日本時間）までに、**112窓口中18窓口**から担当者の返信がありました。
+今回の窓口からは先に自動受付が届いていました。自動通知のみが**29窓口**、回答時期の案内が
+自動送信か不明なのが**1窓口**、返信も不達通知もないのが**64窓口**です。
+VSOの送信は照会112通と返信19通の**計131通**です。
+
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
 [revision]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/publication-review/for-review/r1-r9.md

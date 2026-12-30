@@ -87,7 +87,8 @@ gave no assessment of VAP or of an actual building.
 ## When was the licence first issued?
 
 A routine notice said an existing enquiry would go to a specialist.
-VSO matched it to the earlier acknowledgement and awaits an answer.
+VSO matched it to the earlier acknowledgement. The
+[staff reply](#which-date-changed) came later.
 In the fictional example, a contractor’s licence was checked for a
 permit. The date on the verification tells the reader when the check
 was recorded. To establish first issuance, look for a separate issue
@@ -114,6 +115,34 @@ At **01:14 JST on 29 December 2026**, **2 of 53 offices** had sent staff
 replies, **20** had sent administrative notices only and **31** deliveries
 were unconfirmed. VSO sent **56 emails** and submitted **2 forms**,
 for **58 transmissions**.
+
+## Which date changed?
+
+The office that routed the enquiry to a specialist later explained how
+to read its public register. It shows when the contractor first received
+the licence and when it expires. The lookup date records when someone
+checked the entry. It cannot tell us when the licence was first issued.
+VSO thanked the staff member and explained how it would handle a copy
+that omitted the first issue date.
+
+Suppose an AI summary says a contractor first received a licence on
+19 May. Here are three fictional copies of the same entry.
+
+| Lookup date | First issued | Expires | What can this copy establish? |
+| --- | --- | --- | --- |
+| 12 May 2026 | 4 April 2022 | 30 June 2027 | The contractor first received the licence on 4 April 2022. |
+| 19 May 2026 | 4 April 2022 | 30 June 2027 | Only the lookup date changed. The summary gives the wrong date. |
+| 19 May 2026 | Omitted | 30 June 2027 | This copy alone leaves the first issue date unknown. |
+
+If only the last copy survives, look for a dated record of the original
+grant. If an earlier copy shows the date, cite that copy.
+The office explained the fields. It did not assess VAP or this example.
+
+At **05:03 JST on 29 December 2026**, **3 of 53 offices** had sent staff
+replies. Counting the notice and the reply from this office together
+leaves **19** offices with administrative notices only and **31** with
+delivery unconfirmed. VSO sent **57 emails** and submitted **2 forms**, for
+**59 transmissions**.
 
 ## 日本語
 
@@ -189,8 +218,9 @@ VSOの送信はお礼を含めて**メール55通、フォーム2件**の**計57
 ### 免許の初回交付日はいつか
 
 受付済みの照会を専門部署へ回すとの定型通知が届きました。VSOは先の受付通知と
-同じ案件であることを確認し、回答を待っています。架空の例では、許可申請のために
-施工業者の免許を照会しました。確認書の日付はその照会を記録した日を示します。
+同じ案件であることを確認しました。[担当者の回答](#照会日だけが変わると何が変わるか)はその後に届きました。
+架空の例では、許可申請のために施工業者の免許を照会しました。
+確認書の日付はその照会を記録した日を示します。
 免許の初回交付日を確かめるには、初回の交付日欄や交付時の記録を探します。
 
 **2026年12月29日0時11分**（日本時間）時点で、**53窓口**のうち担当者の返信が**1窓口**、
@@ -210,6 +240,29 @@ VSOはお礼を伝え、免許番号の全桁、免許の種類、免許上の�
 **2026年12月29日1時14分**（日本時間）時点で、**53窓口中2窓口**から担当者の返信があり、
 事務連絡のみが**20窓口**、到達未確認が**31窓口**です。
 VSOはメール**56通**とフォーム**2件**の**計58件**を送信しました。
+
+### 照会日だけが変わると何が変わるか
+
+専門部署への取次ぎを知らせた窓口から、公開登録簿の読み方について回答が届きました。
+登録簿には施工業者が初めて免許を受けた日と有効期限が表示されます。照会日は
+登録内容を確認した日で、それだけでは初回交付日は分かりません。VSOはお礼を伝え、
+初回交付日が写っていない場合の扱いを説明しました。
+
+AIが「この施工業者が初めて免許を受けたのは5月19日」と要約したとします。
+次の表は、同じ登録内容を記録した架空の写しを比べたものです。
+
+| 照会日 | 初回交付日 | 有効期限 | この写しから分かること |
+| --- | --- | --- | --- |
+| 2026年5月12日 | 2022年4月4日 | 2027年6月30日 | 初回交付日は2022年4月4日。 |
+| 2026年5月19日 | 2022年4月4日 | 2027年6月30日 | 変わったのは照会日だけ。AIが示した初回交付日は誤り。 |
+| 2026年5月19日 | 記載なし | 2027年6月30日 | この写しだけでは初回交付日は不明。 |
+
+最後の写ししか残っていなければ、初回交付日を示す記録を探します。前の写しが残っていれば、
+その日付が分かるものを出典にします。担当者の回答は各欄の説明で、VAPやこの例の評価は含みません。
+
+**2026年12月29日5時03分**（日本時間）時点で、**53窓口中3窓口**から担当者の回答がありました。
+取次ぎの通知と回答を同じ窓口のものとして数え、事務連絡のみは**19窓口**、到達未確認は**31窓口**です。
+VSOはメール**57通**とフォーム**2件**の**計59件**を送信しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/spec/v1.2/VAP_Framework_Specification.md

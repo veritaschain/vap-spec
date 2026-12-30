@@ -48,6 +48,25 @@ and receipt time within one second of submission. These messages add no offices.
 were excluded because their forms were unavailable or their routing was unclear. At the cutoff there were
 **no staff replies to this group** and no evidence of formal acceptance, technical review or endorsement.
 
+## Did the search cover this profession?
+
+A licensing office explained which professions its search covers and
+suggested looking for the board responsible for the occupation in question.
+VSO thanked the office and described how it would handle an empty result.
+
+Suppose a directory lists professions A and B. An editor searches for a
+practitioner in profession C and finds no match. An AI summary says the
+person has no licence. The editor can correct the summary immediately.
+The directory excludes C, so the person’s status remains unknown. Record
+the profession, the register’s scope and the search date. To check the
+licence, first identify a register that covers C.
+
+By **23:03 JST on 29 December 2026**, staff at **1 of the 29 offices**
+had replied. The other **28** had sent no staff reply. The count of
+**11 automated messages** remains unchanged. VSO made **30 transmissions**
+(29 forms and one thank-you email). The office described the search.
+It did not assess VAP or check anyone’s licence.
+
 ## A separate clarification on an earlier enquiry
 
 The [Oregon exchange][oregon] illustrates why a reviewer may need to retrieve a second document.
@@ -99,6 +118,21 @@ AIが変更届を読み、「事業者は変更前の平面図を一度も提出
 自動通知3通は照会本文が一致しました。本文を含まない8通は送信元、窓口、送受信時刻の差が1秒以内であることから暫定的に照合しました。
 自動通知による件数の加算はありません。フォームの不具合や担当の確認ができず送信を見送った8候補も除外しました。
 今回の29件について、集計時点で担当者からの回答はなく、VAPの正式受理・技術審査・推奨は確認されていません。
+
+### 検索対象にその職種が含まれていたか
+
+免許を扱う窓口から、検索できる職種の説明と、該当する職種を所管する委員会を探すよう
+案内がありました。VSOはお礼を伝え、検索結果が空だった場合の扱いを説明しました。
+
+架空の名簿で、対象は職種AとBだけです。編集者が職種Cの人を検索しても該当者はなく、
+AIはその人が無免許だと要約しました。この要約はすぐに訂正できます。
+職種Cは検索対象外なので、免許の有無は未確認です。職種、名簿の対象範囲、検索日を記録し、
+免許を確かめるにはまず職種Cを扱う名簿を特定します。
+
+**2026年12月29日23時03分**（日本時間）時点で、**29窓口中1窓口**から担当者の回答がありました。
+残る**28窓口**からは担当者の回答がありません。自動通知は**11通**のままです。
+VSOの送信はフォーム29件とお礼のメール1通の**計30件**です。
+回答は検索範囲の説明で、VAPの評価や個人の免許の確認は行われていません。
 
 ### 以前の照会への補足
 

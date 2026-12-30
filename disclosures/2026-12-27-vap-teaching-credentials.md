@@ -187,6 +187,25 @@ with automatic notices only, **43** unconfirmed deliveries and **1** unresolved
 failure. VSO sent **93 emails** (86 enquiries and 7 replies). An automatic
 acknowledgement of a thank-you adds no further staff response.
 
+## Which grades are covered?
+
+Two updates on one enquiry recorded a request to close the case and
+an acknowledgement of that request. They confirm that the enquiry
+reached the office. They leave both final closure and the answer to
+the question unconfirmed. VSO sent no further message.
+
+In the fictional example, a certificate lists several grade ranges.
+The AI assigns every grade on the certificate to one endorsement.
+Check the range attached to that endorsement. If the only range
+available belongs to the certificate as a whole, leave the grades
+covered by the endorsement open.
+
+At **06:06 JST on 29 December 2026**, **5 of 83 offices** had sent
+**7 staff replies** to VSO. **1** further office had sent the two case
+updates only. **34** had sent automatic notices only, **42** deliveries
+remained unconfirmed and **1** failure remained unresolved. VSO’s total
+stayed at **93 emails** (86 enquiries and 7 replies).
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -333,6 +352,21 @@ VSOは、それぞれの返信で実際の認定や更新を確かめる方法�
 新たな2窓口のうち、以前に自動通知があったのは1窓口で、もう1窓口は通知がありませんでした。
 これで自動通知のみが**34窓口**、到達未確認が**43窓口**、配信失敗の未解消が**1窓口**です。
 VSOは照会86通と返信7通の**計93通**を送りました。お礼に対する自動返信を担当者の回答には含めていません。
+
+### 追加認定の対象学年はどの欄で確認するか
+
+同じ照会について、案件を終了するよう求める連絡と、それを了承する連絡の2通が届きました。
+窓口への到達は確認できました。終了処理の完了は確認できず、質問への回答もありません。
+VSOは追加のメールを送っていません。
+
+架空の教員資格証には複数の学年範囲が記載されています。AIはそのすべてを一つの追加認定に
+当てはめました。確認するのは、その追加認定に対応する対象学年です。資格証全体の学年範囲しか
+分からなければ、追加認定がどの学年に適用されるかは未確認とします。
+
+**2026年12月29日6時06分**（日本時間）時点で、**83窓口中5窓口**からVSO宛ての担当者の回答が
+**計7通**ありました。別の**1窓口**からは案件の処理に関する連絡2通のみが届きました。
+自動通知のみは**34窓口**、到達未確認は**42窓口**、配信失敗の未解消は**1窓口**です。
+VSOの送信は照会86通と返信7通の**計93通**のままです。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md

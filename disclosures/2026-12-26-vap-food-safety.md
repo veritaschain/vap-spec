@@ -166,6 +166,127 @@ Delivery remained unconfirmed for **55**. VSO sent **90 emails**
 (84 initial enquiries, 2 replacements and 4 replies). The office
 explained its sources and gave no assessment of VAP.
 
+## Whose permit is it?
+
+A food safety office explained what happens in the ownership change
+described in the enquiry. The previous owner needs to end the existing
+permit and the new owner needs to apply separately. VSO thanked the
+office and described how it would check the fictional listing.
+
+Suppose a shop stays at the same address. The file contains the former
+owner’s permit and a receipt for the new owner’s application. That receipt
+confirms the filing. To describe the shop as permitted
+under the new operator, look for a permit issued to that operator that
+covers the date in the listing. Until then, leave the claim unverified.
+
+**Published exchanges at 06:06 JST on 29 December 2026.** Of the **84**
+bodies contacted, this record now documents **3** that provided guidance
+and **2** that forwarded enquiries. **24** appear with automatic notices
+only. The office above had already sent a closure notice. Its automatic
+reply to VSO’s thanks adds no further office or staff answer. The
+published exchanges account for **91 emails** from VSO (84 initial
+enquiries, 2 replacements and 5 replies).
+
+## Which run does the code identify?
+
+An office explained that it does not offer consultations and pointed
+to public information on food labelling and licensing. VSO thanked the
+office and confirmed that the comparison below is VSO’s own exercise.
+The office did not assess the example or VAP.
+
+In this fictional example, the packages carry **R42A** and **R42B**.
+The saved notice names **R42B**. The AI bulletin shows **R42**.
+
+| Evidence | What a reviewer can establish |
+| --- | --- |
+| Bulletin and packages | Both codes start with R42. The bulletin alone cannot distinguish the runs. |
+| Add the dated notice | The notice identifies R42B. The bulletin omits the character that selects that run. |
+
+Keep the complete package codes, the notice revision and the distributed
+bulletin together. To find where the character disappeared, compare the
+input, the generated text and the displayed version. The published
+shortening alone cannot identify which step removed it.
+
+**Published exchanges at 07:01 JST on 29 December 2026.** Of the **84**
+bodies contacted, **4** provided guidance or public references, **2**
+forwarded enquiries and **23** appear with automatic notices only.
+This office moved from automatic notices to public references. A second
+automatic acknowledgement after VSO’s thanks adds no office or staff
+reply. VSO sent **92 emails** in the published exchanges (84 initial
+enquiries, 2 replacements and 6 replies).
+
+## Did the second acknowledgement resolve the pack question?
+
+After the referral, the team handling the enquiry confirmed that work
+was under way. VSO thanked the team and is waiting for an answer.
+The question is still whether a reader can tell which pack a bilingual
+alert covers when a summary keeps the lot number but omits the number of items in the pack.
+
+At **16:09 JST on 29 December 2026**, the published figures still cover
+**84 bodies**. **4** provided guidance, **2** confirmed referrals and
+**23** sent automatic notices only. The update concerns one of the two
+referrals. VSO sent **93 emails** in the published exchanges (84 initial
+enquiries, 2 replacements and 7 replies).
+
+## Which wording reached readers?
+
+In VSO’s fictional example, an editor corrects a web notice at 10:00.
+An AI tool generates a leaflet at 10:15 from a copy saved at 09:30.
+The page and the leaflet have the same title. The generation time
+alone cannot tell the reviewer which wording readers received.
+
+Compare the corrected passage with a dated copy of the leaflet that
+went out. Keep the source revision used to generate it. If only a
+draft survives, report what the draft said and leave the wording of
+the distributed copy unconfirmed.
+
+At **19:02 JST on 29 December 2026**, among **84 bodies**, **5** had
+provided guidance or public references, **2** had confirmed referrals
+and **22** had sent automatic notices only. One previously acknowledged
+enquiry moved into the public reference count. The update includes no technical
+assessment of VAP. VSO sent **93 emails** in the published exchanges
+(84 initial enquiries, 2 replacements and 7 replies).
+
+## Which site did the change cover?
+
+An office confirmed that it had logged the enquiry about a packing site.
+VSO sent no reply to the notice. The question about the scope of the
+update remains open.
+
+In the fictional example, a company operates sites A and B. The register
+shows a change for A. An AI profile applies the change to both sites.
+Save the site identifier and the revision used to produce the profile
+alongside the sentence that mentions both. To include B, the editor
+needs an entry for B or a provision that explicitly covers both sites.
+A shared operator alone cannot establish that scope.
+
+At **23:03 JST on 29 December 2026**, **5 of 84 bodies** had provided
+guidance or public references and **2** had confirmed referrals.
+**23** had sent notices only. Of those, 22 sent automatic notices and
+one confirmed that it had logged the enquiry. Delivery remained
+unconfirmed for **54**. The new notice adds no technical finding. VSO sent **93 emails** in the published
+exchanges (84 enquiries, 2 replacements and 7 replies).
+
+## Does the notice cover both production lines?
+
+A food safety office forwarded the question and asked what wording
+would help. VSO asked for a public example or a description of how
+a reader could identify the affected lots or lines. The answer is
+pending. VSO asked for no internal records or assessment of VAP.
+
+In VSO’s example, two lines produce the same item on the same day.
+The revised notice names line B. If a batch record links lot 7 to B,
+the reviewer can include lot 7. If lot 8 has only a date, leave its
+status open until a record ties it to a line. The date alone cannot
+extend the notice to the whole day’s production.
+
+At **03:01 JST on 30 December 2026**, **5 of 84 bodies** had supplied
+guidance or public references and **3** had confirmed referrals.
+The latest referral came from a body that had sent a holiday notice.
+**22** sent notices only (21 automatic and one logging the enquiry).
+Delivery remained unconfirmed for **54**. VSO sent **94 emails** in
+the published exchanges (84 enquiries, 2 replacements and 8 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -310,6 +431,101 @@ VSOの送信は初回84通、代替窓口宛て2通、返信3通の**計89通**�
 転送が**2機関**、自動通知のみが**25機関**、到達未確認が**55機関**です。
 VSOは当初の照会84通、代替宛先への送信2通、返信4通の**計90通**を送りました。
 今回の回答は情報源の説明で、VAPへの評価は含まれていません。
+
+### 営業者が替わった後の許可は誰のものか
+
+食品安全担当の窓口は、照会した所有者変更の例では旧所有者が既存の許可を終了させ、
+新所有者が別途申請する必要があると説明しました。VSOはお礼を伝え、架空の店舗情報の
+確かめ方を説明しました。
+
+店舗の住所は変わらず、手元に旧所有者の許可証と新所有者の申請の受領証があるとします。
+受領証から分かるのは、新所有者が申請したことです。新しい営業者が許可を受けていたと
+記載するには、その営業者に交付され、掲載情報が指す日に有効な許可を探します。
+確認できるまでは、許可を受けたという記述を未確認とします。
+
+**2026年12月29日6時06分（日本時間）時点の公開分**では、照会先**84機関**のうち、
+案内が**3機関**、転送が**2機関**、自動通知のみが**24機関**です。今回の窓口からは
+先に休業通知が届いていました。お礼に対する自動返信で機関数や担当者回答数は増えません。
+公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信5通の**計91通**です。
+
+### 末尾が欠けた製造コードでどの製造分を特定できるか
+
+窓口から、個別相談には対応していないとの説明と、食品表示や許可に関する公開資料の案内が
+ありました。VSOはお礼を伝え、以下の比較はVSO独自の演習として扱うと回答しました。
+窓口はこの例やVAPを評価していません。
+
+架空の例で、二つの包装にはそれぞれ **R42A** と **R42B** が印字されています。
+保存した告知には **R42B**、AIを使って配信した記事には **R42** とあります。
+
+| 手元の記録 | 確認できること |
+| --- | --- |
+| 配信記事と包装 | どちらのコードもR42で始まる。記事だけでは製造分を区別できない。 |
+| 日付の分かる告知を追加 | 告知が指定しているのはR42B。記事では製造分を区別する末尾の文字が抜けている。 |
+
+包装のコード全文、告知の版、配信時の記事を一緒に残します。どこで文字が抜けたかを調べるには、
+入力、生成した文章、表示した内容を比べます。配信結果だけでは、どの段階で抜けたかは分かりません。
+
+**2026年12月29日7時01分（日本時間）時点の公開分**では、照会先**84機関**のうち、
+確認方法や公開資料の案内が**4機関**、転送が**2機関**、自動通知のみが**23機関**です。
+今回の窓口は自動通知のみから公開資料の案内に移しました。お礼に対する再度の自動受付で
+機関数や担当者回答数は増えません。公開分のVSOの送信は当初の照会84通、代替宛先への
+送信2通、返信6通の**計92通**です。
+
+### 続報で対象の包装は分かったか
+
+転送先の担当部署から、照会を処理中との連絡がありました。VSOはお礼を伝え、回答を待っています。
+二言語で出された告知を要約した際、ロット番号だけが残り、何個入りかが抜けた場合に、
+読者は対象の包装を特定できるかという点は未解決です。
+
+**2026年12月29日16時09分**（日本時間）時点の公開分では、照会先は引き続き**84機関**です。
+確認方法や公開資料の案内が**4機関**、転送が**2機関**、自動通知のみが**23機関**です。
+今回の連絡は転送2件のうちの1件です。公開分のVSOの送信は、当初の照会84通、
+代替宛先への送信2通、返信7通の**計93通**です。
+
+### 読者に届いたのはどの文面か
+
+VSOの架空の例で、編集者は10時にウェブ上のお知らせを訂正しました。AIは9時30分に
+保存された版を使い、10時15分に配布用のチラシを生成しました。ページとチラシの
+表題は同じです。生成時刻だけでは、どの文面が読者に届いたか分かりません。
+
+訂正箇所と実際に配布したチラシの日付入りの控えを照合します。生成に使った元資料の
+版も保存します。下書きしか残っていなければ、その文面を報告し、配布版の文面は
+未確認とします。
+
+**2026年12月29日19時02分**（日本時間）時点の公開分では、**84機関**のうち、説明または
+公開資料の案内が**5機関**、転送の連絡が**2機関**、自動通知のみが**22機関**です。
+先に自動受付があった1機関を公開資料の案内に移しました。今回の集計にVAPの技術評価は含めていません。
+公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信7通の**計93通**です。
+
+### 更新はどの施設に適用されたか
+
+包装施設について照会した窓口から、照会を受け付けたとの通知が届きました。
+VSOは通知には返信していません。更新の対象範囲については回答を待っています。
+
+架空の例で、ある会社が施設AとBを運営しています。名簿の更新はAに関するものですが、
+AIが作成した会社紹介では両施設に適用されています。両施設に言及した文とともに、
+生成に使った名簿の版と施設の識別子を保存します。Bも含めるには、Bの記載か、
+両施設が対象と明記した規定が必要です。運営会社が同じというだけでは範囲を確定できません。
+
+**2026年12月29日23時03分**（日本時間）時点の公開分では、**84機関中5機関**から説明または
+公開資料の案内があり、**2機関**から転送の連絡がありました。通知のみは**23機関**（自動通知22機関、
+照会の受付登録の通知1機関）、到達未確認は**54機関**です。今回の通知に技術的な回答はありません。
+公開分のVSOの送信は当初の照会84通、代替宛先への送信2通、返信7通の**計93通**です。
+
+### 通知の対象は両方の製造ラインか
+
+食品安全の窓口が質問を取り次ぎ、どのような文言を知りたいか尋ねました。
+VSOは、対象ロットや製造ラインの読み取り方が分かる公開例か説明を求め、回答を待っています。
+内部資料の提供やVAPの評価は求めていません。
+
+VSOの例では、同じ日に2本のラインが同じ製品を作り、改訂通知にはラインBとあります。
+製造記録でロット7がBに結び付けば、ロット7を対象に含められます。ロット8に日付しかなければ、
+ラインが分かるまで未確認とします。日付の一致だけで当日の全製品に対象を広げることはできません。
+
+**2026年12月30日3時01分**（日本時間）時点の公開分では、**84機関中5機関**から説明または
+公開資料の案内があり、**3機関**から取次ぎの連絡がありました。今回の機関は先に休業通知を
+送っています。通知のみは**22機関**（自動通知21機関、受付登録の通知1機関）、到達未確認は
+**54機関**です。VSOの送信は当初の照会84通、代替宛先への送信2通、返信8通の**計94通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

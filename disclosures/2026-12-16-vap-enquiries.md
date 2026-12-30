@@ -5,12 +5,35 @@
 Updates through 28 December cover [email delivery](#what-happened-to-the-four-delayed-emails),
 the [SDK listing proposal](#why-did-the-sdk-proposal-close) and the
 [trading event viewer](#why-was-the-viewer-listing-declined).
+The 30 December update covers [two directory decisions](#what-did-the-directory-publish).
 The institutional figures below retain their original date.
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
 contacted **1,026 institutions** about the [VAP draft][draft] and related technical questions.
 Staff at **99 institutions** sent **114 replies**. These include acknowledgements, routing advice
 and comments on the evidence a reviewer could examine. None reported technical validation of VAP.
+
+## Did approval precede first use?
+
+Staff at an institution first contacted on 14 December confirmed that
+they were considering the technical question. VSO thanked them and
+awaits their findings. The reply gave no assessment of VAP.
+
+In a fictional credit assessment pilot, a lender changes its model.
+A reviewer first sees an independent record of approval at 10:05.
+A decision log shows the same model version in use at 10:00.
+The approval could have occurred before or after that use. To establish
+the order, look for evidence that dates the approval itself and ties
+it to the exact version used. Check whether the log covers earlier uses
+before calling 10:00 the first use.
+
+**29 December 2026, 16:09 JST.** Adding this exchange to the 24 December
+figures gives **115 staff replies from 100 of 1,026 institutions** and
+**1,154 emails sent** (1,026 initial messages, 28 resends or address
+changes and 100 follow-ups). The **936** open enquiries now comprise
+**908** awaiting a first staff reply and **28** awaiting a further reply.
+The administrative notice count stays at **152**. The original table
+retains its date.
 
 ## Which build processed the next batch?
 
@@ -892,6 +915,27 @@ index and report duplicates separately. The [two modes](../experiments/declared-
 keep the batch check separate from the experimental scope result.
 This first-party run does not establish independent reproduction or full VAP conformance.
 
+### What did the directory publish?
+
+An editor reported that a teaching guide was online. VSO checked the
+public entry, matched the title and found the link to the full text.
+VSO thanked the editor in the original thread. The proposal was one of
+the ten new submissions between 10:00 and 11:00 JST on 23 December.
+The listing confirms that readers can find the guide. It says nothing
+about how many readers tried the exercises.
+
+A separate notice reported that a VCP tool submission would not be
+listed at this time. It contained no technical findings. VSO did not
+resubmit. The notice adds no email proposal or confirmed staff reply.
+
+| Editorial email activity (JST) | Proposals | Threads | Emails sent | Proposals with a staff reply |
+| --- | ---: | ---: | ---: | ---: |
+| Through 09:12 on 28 December | 135 | 137 | 145 | 6 |
+| Guide listing and VSO’s reply | 0 | 0 | 1 | 1 |
+| **Total at 01:08 on 30 December 2026** | **135** | **137** | **146** | **7** |
+
+Neither outcome changes the institutional or pilot counts.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -1393,11 +1437,29 @@ adoption, implementation or conformance. Recipient details and correspondence re
 
 12月28日までに、掲載提案の[メールの配信結果](#遅延した4通はどうなったか)、
 [SDKの掲載手続き](#sdkの掲載提案が終了した理由)、[取引記録の閲覧ツールの掲載判断](#閲覧ツールの掲載が見送られた理由)を追記した。
+12月30日に[掲載に関する判断2件](#掲載が確認できたのはどちらか)を追記した。
 以下の機関数は当初の集計時点のままとした。
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
 12月14〜17日に[VAPの仕様案][draft]などについて**1,026機関**に照会し、**99機関の担当者から計114通**の返信を受け取った。
 返信には受領の連絡、担当窓口の案内、検証に必要な証拠についての意見が含まれる。VAPの技術的な妥当性を検証したとの報告はない。
+
+### 初回使用より前に承認されたか
+
+12月14日に照会した1機関の担当者から、技術的な論点を検討中との連絡があった。
+VSOはお礼を伝え、続報を待っている。今回の返信にVAPの評価は含まれていない。
+
+架空の信用審査の試行で、金融機関がモデルを更新した。承認を裏付ける独立した記録を
+検証者が初めて確認したのは10時05分で、審査記録には同じ版を10時00分に使ったとある。
+これだけでは承認が使用の前か後かは分からない。承認そのものの時刻を示し、
+使用した版と結び付く証拠を探す。10時00分を初回使用とするには、
+それ以前の使用も記録の対象だったかを確かめる。
+
+**2026年12月29日16時09分**（日本時間）時点で、12月24日の集計に今回のやり取りを加えると、
+**1,026機関のうち100機関から担当者の返信が計115通**となる。VSOの**送信は1,154通**で、
+初回1,026通、再送・宛先変更28通、追加連絡100通。回答待ちの**936件**のうち、
+初回返信待ちは**908件**、続報待ちは**28件**となった。事務通知は**152件**のままで、
+当初の集計表は当時の数字を残した。
 
 ### 次のバッチを処理したのはどの版か
 
@@ -2111,6 +2173,23 @@ VSOはPython 3.14.3と指定版の依存パッケージを使って[検証ツー
 確認者は重複を除いたIDを索引と照合し、重複も別に記録する。
 [二つのモード](../experiments/declared-scope-verifier/RUN-ja.md#二つのモード)では、バッチ全件の提出と実験上の提出範囲の充足を区別する。
 今回のVSOによる実行だけでは、第三者による独立再現やVAP全体への適合は確認できない。
+
+#### 掲載が確認できたのはどちらか
+
+編集担当者から教材の掲載連絡があり、VSOは公開ページの書名と全文へのリンクを確認し、
+元のスレッドでお礼を伝えた。12月23日の日本時間10時から11時までに送信した新規提案10件のうちの1件である。
+読者が教材を見つけられることは確認できた。演習を試した人数は分からない。
+
+別の通知では、VCPのツールの掲載は今回見送られた。技術上の所見は記載されていない。
+VSOは再申請していない。メールでの新規提案や担当者の回答には加えていない。
+
+| 編集・教材提案のメール（日本時間） | 提案数 | スレッド数 | 送信数 | 担当者から返信のあった提案数 |
+| --- | ---: | ---: | ---: | ---: |
+| 12月28日9時12分まで | 135 | 137 | 145 | 6 |
+| 教材の掲載連絡とVSOからのお礼 | 0 | 0 | 1 | 1 |
+| **2026年12月30日1時08分時点の累計** | **135** | **137** | **146** | **7** |
+
+いずれの結果も機関への照会や試行提案の集計には含めていない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

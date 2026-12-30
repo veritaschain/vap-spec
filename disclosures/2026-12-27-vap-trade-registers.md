@@ -144,6 +144,8 @@ covering that date would support the claim. If only the current category
 is visible, the earlier one remains unconfirmed. VSO is waiting to hear
 whether the register provides that history.
 
+**30 December.** [The office explained the limits of the public search.](#can-a-public-search-settle-the-earlier-category)
+
 ## What does a renewal receipt establish?
 
 Another office pointed VSO to its public licence search. VSO thanked
@@ -185,6 +187,83 @@ By **04:05 JST on 29 December 2026**, staff at **5 of 76 offices** had sent **6 
 The new acknowledgement brings the number of offices with automatic notices only to
 **24**. Delivery remained unconfirmed for **47**. VSO’s total stayed at **83 emails**
 (77 initial and replacement messages plus 6 replies).
+
+## Which register covers the contractor?
+
+One office explained that it keeps separate public registers for electrical
+workers and contractors. VSO thanked the office and described how it would
+check each claim. VSO did not look up a real person or business.
+
+In the fictional example above, an AI assistant uses P17’s licence number
+to describe B5 as a registered contractor. R2 supports P17’s qualification.
+C9 names B5 as the business that completed the work. Together they still
+leave B5’s registration unconfirmed.
+
+To check the claim for 9 May, match B5 to its own entry in the contractor
+register and check whether the recorded period covers that date. If the
+entry shows only today’s status, leave the finding for 9 May open.
+
+By **13:00 JST on 29 December 2026**, staff at **6 of 76 offices** had sent
+**7 replies**. This office previously counted among those with automatic
+notices only. That group fell to **23**. Delivery remained unconfirmed for
+**47**. VSO sent **84 emails** (77 initial and replacement messages plus
+7 replies). A further automatic notice from the same office adds no staff
+reply. The office gave guidance on the registers and did not assess VAP.
+
+## Can a public search settle the earlier category?
+
+The office that asked about the tender example explained that the
+public cannot look up the earlier category in this case. The responsible
+department would need to ask the register directly. VSO thanked the
+office. No one was asked to check a real contractor.
+
+For the fictional tender, record the category and trade shown in June.
+Leave the category for that trade at the May deadline unverified.
+A reviewer could change that finding if a dated confirmation covered
+the same contractor, trade and deadline. The absence of public history
+cannot establish that the contractor lacked the category in May.
+
+By **04:01 JST on 30 December 2026**, staff at **6 of 76 offices** had
+sent **8 replies**. The clarification request and the answer came from
+the same office. **23** offices had sent automatic notices only and
+delivery to **47** remained unconfirmed. VSO sent **85 emails**
+(77 initial and replacement messages plus 8 replies).
+
+## Who did the work and who supervised it?
+
+An office distinguished the scope of a licence from a record of the
+work on a specific project. VSO thanked the adviser. The office noted
+that retaining dated sources may help document what a reviewer relied
+on. It did not assess the suitability of VAP or endorse it.
+
+Change one detail in the opening example. In S4, P28 **carried out**
+the wiring in Unit 4. The record now says nothing about who supervised
+that work. R2 still identifies P17’s licence and W8 still names P17
+as the planned supervisor. Report P28 as the person who did the work.
+Leave supervision open until a record names the supervisor for that
+unit, task and date.
+
+By **06:07 JST on 30 December 2026**, staff at **7 of 76 offices** had
+sent **9 replies**. The latest office had sent a holiday notice after
+a replacement enquiry. **22** offices had sent only automatic notices
+and delivery to **47** remained unconfirmed. VSO sent **86 emails**
+(77 initial and replacement messages plus 9 replies).
+
+## Who could clarify the site record?
+
+The same office suggested asking the practitioner involved in the job.
+VSO thanked the adviser and closed the enquiry. The example is fictional,
+so VSO contacted no practitioner.
+
+In the version of S4 above, the reviewer can record whom to ask about
+Unit 4. The supervisor field stays open. If a reply arrives later,
+record when it arrived and whether it identifies who supervised the
+wiring in Unit 4 on 9 May. Keep the earlier finding with its sources.
+
+By **08:06 JST on 30 December 2026**, staff at **7 of 76 offices** had
+sent **10 replies**. **22** offices had sent only automatic notices
+and delivery to **47** remained unconfirmed. VSO sent **87 emails**
+(77 initial and replacement messages plus 10 replies).
 
 ## 日本語
 
@@ -288,6 +367,8 @@ VSOは、同じ業者・同じ工種について締切日に適用された区�
 現在の区分しか表示されなければ、過去の区分は未確認とします。
 登録簿で履歴を確認できるかどうかは回答を待っています。
 
+**12月30日追記**　[窓口から公開検索の範囲について説明がありました。](#公開情報で締切日の区分を確かめられるか)
+
 ### 更新料の領収書から何が分かるか
 
 別の窓口からは免許の公開検索を案内されました。VSOはお礼を伝え、AIの要約を
@@ -322,6 +403,67 @@ VSOは再送を含む77通と返信6通の**計83通**を送りました。
 **2026年12月29日4時05分**（日本時間）までに、**76窓口中5窓口**の担当者から
 **計6通**の返信がありました。今回の受付で自動通知のみが**24窓口**となり、到達未確認は
 **47窓口**です。VSOの送信は再送を含む77通と返信6通の**計83通**のままです。
+
+### 事業者の登録はどの台帳で確かめるか
+
+ある窓口から、電気工事に従事する個人の資格と、工事を請け負う事業者の登録を
+別々の公開台帳で確認できるとの説明がありました。VSOはお礼とともに、それぞれの
+確認方法を返信しました。実在する個人や事業者の検索は行っていません。
+
+冒頭の架空の例で、AIがP17の資格番号を根拠に「B5は登録事業者です」と回答したとします。
+R2で分かるのはP17の資格です。C9には工事を完了した事業者としてB5の名前があります。
+この2点を合わせても、B5の登録は未確認です。
+
+5月9日時点の登録を確かめるには、事業者の台帳でB5の名義を照合し、登録期間が
+同日を含むかを確認します。現在の状態しか分からなければ、5月9日時点の登録は未確認のままです。
+
+**2026年12月29日13時00分**（日本時間）までに、**76窓口中6窓口**の担当者から
+**計7通**の返信がありました。今回の窓口を担当者回答に移し、自動通知のみは**23窓口**に減りました。
+到達未確認は**47窓口**のままです。VSOの送信は再送を含む77通と返信7通の**計84通**です。
+同じ窓口からその後に届いた自動通知は担当者回答に加えていません。今回の案内は
+台帳の使い分けに関するもので、VAPの評価は含まれていません。
+
+### 公開情報で締切日の区分を確かめられるか
+
+入札の例を具体化するよう求めた窓口から、この場合、過去の区分は公開情報では調べられず、
+担当部局から登録窓口への直接照会が必要だと説明がありました。VSOはお礼を伝えました。
+実在の業者について確認を依頼していません。
+
+架空の入札例では、6月に表示された工種と区分を記録し、5月の締切時点でその工種に適用された
+区分は未確認とします。同じ業者、工種、締切日を対象とする日付入りの確認資料が得られれば、
+判断を更新できます。公開履歴がないことから、5月にはその区分を取得していなかったとは言えません。
+
+**2026年12月30日4時01分**（日本時間）までに、**76窓口中6窓口**の担当者から**計8通**の返信がありました。
+質問の具体化を求めた窓口と今回回答した窓口は同じです。自動通知のみが**23窓口**、到達未確認が
+**47窓口**です。VSOの送信は再送を含む77通と返信8通の**計85通**です。
+
+### 施工者と監督者をどう区別するか
+
+ある窓口から、免許の対象範囲と個別工事での作業を示す記録の違いについて説明があり、
+VSOはお礼を伝えました。日付の分かる資料を残すことは、確認時に何を根拠にしたかの記録に
+役立ち得るとの指摘がありました。VAPの適否の評価や推奨はありません。
+
+冒頭の例で、現場記録S4の役割だけを変えます。P28は4号室の配線を**施工した**とあり、
+誰がその作業を監督したかの記載はありません。R2で分かるのはP17の免許、W8で分かるのは
+P17を監督者とする予定です。施工者はP28と記します。住戸、作業、日付を特定し、
+監督者の名前を明記した資料が得られるまで、誰が監督したかは未確認です。
+
+**2026年12月30日6時07分**（日本時間）までに、**76窓口中7窓口**の担当者から**計9通**の返信がありました。
+今回の窓口からは宛先を変えて再送した際に休業通知が届いていました。自動通知のみは**22窓口**、
+到達未確認は**47窓口**です。VSOの送信は再送を含む77通と返信9通の**計86通**です。
+
+### 現場記録の不明点を誰に確認するか
+
+同じ窓口から、個別工事の不明点は担当した実務者に確認するよう案内がありました。
+VSOはお礼を伝え、照会を終えました。架空の事例のため、実務者には連絡していません。
+
+直前の例のS4では、4号室の作業について誰に尋ねるかを記録できます。監督者は未確認のままです。
+後日回答が届いた場合は、受領日と、5月9日に4号室の配線を監督した人をその回答から特定できるかを
+記録します。それまでの判断も根拠資料とともに残します。
+
+**2026年12月30日8時06分**（日本時間）までに、**76窓口中7窓口**の担当者から**計10通**の返信がありました。
+自動通知のみは**22窓口**、到達未確認は**47窓口**です。
+VSOの送信は再送を含む77通と返信10通の**計87通**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/spec/v1.2/VAP_Framework_Specification.md

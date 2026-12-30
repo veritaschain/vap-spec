@@ -405,6 +405,160 @@ had replied from **12 offices**, **8** had issued references and
 failure is included in the 37. VSO sent **124 transmissions**
 (123 emails and 1 form).
 
+## Did the applicant change?
+
+Two dated records for one fictional pending trade mark application
+show the same application number. The applicant’s name differs by
+one letter. An AI summary reports a transfer. The number links both
+records to the same application. The spelling alone cannot explain
+why the name changed.
+
+An office pointed VSO to public search tools and publications. VSO
+thanked the office and asked which dated entry, if any, distinguishes
+a spelling correction from a transfer. The question remains open.
+The office gave no assessment of VAP.
+
+A reviewer can test the summary by changing just the evidence for the
+event. If a dated notice identifies a spelling correction for that
+application, record the corrected spelling. If it records a transfer,
+cite that notice for the change of applicant. If the search shows only
+the revised name, leave the reason for the change unconfirmed.
+
+By **13:58 JST on 29 December 2026**, VSO had received **47 messages
+concerning 38 of 109 offices**, including delivery reports. Staff at
+**13 offices** had replied. **8** offices had issued references and
+**71** had sent no reply or notice. The **1** unresolved delivery
+failure is included in the 38. VSO sent **125 transmissions**
+(124 emails and 1 form).
+
+## Can a search result link two logos?
+
+The office that asked about the fictional image search pointed VSO
+to a database covering pending applications and registered marks.
+That gives a reviewer a place to look. To describe one logo as a
+revision of another, find a dated amendment linking the versions to
+the same application. Two similar images in the results leave that
+claim unverified. VSO did not check an individual mark.
+
+By **16:09 JST on 29 December 2026**, VSO had received **48 messages
+concerning 38 of 109 offices**, including delivery reports. The second
+reply adds one message to an existing enquiry. Staff at **13 offices**
+had replied, **8** had issued references and **71** had sent no reply
+or notice. The **1** unresolved delivery failure is included in the 38.
+VSO sent no further reply. The total remains **125 transmissions**
+(124 emails and 1 form).
+
+## Which notice appeared on that date?
+
+An office pointed VSO to its public case database. It was unclear
+which bulletin and AI summary VSO meant. VSO clarified that
+the example was fictional and asked how the history labels the two
+publications. The question about those entries remains open.
+
+In the example, a bulletin publishes a trade mark application on 3 May.
+An AI summary says the bulletin announced the grant on 3 May. To check
+each claim, match the application number, the event described and the
+publication date. Even if the current record says the mark is registered,
+the date of the application notice alone cannot establish when a grant
+notice appeared.
+
+## Which event explains the new spelling?
+
+The office that answered the earlier question about a one-letter change
+explained that different forms cover amendments to a name and transfers
+of ownership. It suggested searching published notices by application
+number. VSO thanked the office and closed the enquiry.
+
+A blank form tells the reviewer what someone can request. To find out
+what happened, check the dated entry for that application. If all it
+shows is the revised spelling, the reason for the change remains open.
+VSO did not examine a real application.
+
+By **17:07 JST on 29 December 2026**, VSO had received **50 messages
+concerning 39 of 109 offices**, including delivery reports. The two
+replies above add one office. Staff at **14 offices** had replied,
+**8** had issued references and **70** had sent no reply or notice.
+The **1** unresolved delivery failure is included in the 39. VSO sent
+**127 transmissions** (126 emails and 1 form). Neither office assessed VAP.
+
+## Which design did the renewal cover?
+
+The office that forwarded the earlier enquiry about two designs sent
+a guide to the renewal process. VSO thanked the sender and explained
+how it would check the fictional example. The guide describes the
+procedure. The office did not assess VAP or confirm a particular renewal.
+
+Suppose one application lists designs A and B. A dated record shows
+that the registration for A was renewed. An AI catalogue lists both
+as renewed. Record A as renewed and leave B unconfirmed until an entry
+identifies B or explicitly covers both. VSO examined no actual registration.
+
+By **18:05 JST on 29 December 2026**, VSO had received **51 messages
+concerning 39 of 109 offices**, including delivery reports. This reply
+adds one message for an office already counted. Staff at **14 offices**
+had replied, **8** had issued references and **70** had sent no reply
+or notice. The **1** unresolved delivery failure is included in the 39.
+VSO made **128 transmissions** (127 emails and 1 form).
+
+## Which version supports the number?
+
+An office issued an automatic receipt for an enquiry about a corrected
+abstract. The reference tracks the enquiry. VSO sent no reply and
+awaits guidance on how to cite the correction.
+
+Suppose an abstract first gives a length of 16 mm. A correction changes
+it to 18 mm. An AI summary gives 18 mm but links to the first version.
+The application number matches both. To make the citation verifiable,
+identify the original publication and link the dated correction to the
+value it changes. A reader can then see why the number differs.
+
+By **19:02 JST on 29 December 2026**, VSO had received **52 messages
+concerning 40 of 109 offices**, including delivery reports. Staff at
+**14 offices** had replied. **9** offices had issued references and
+**69** had sent no reply or notice. The **1** unresolved delivery
+failure is included in the 40. VSO made **128 transmissions**
+(127 emails and 1 form).
+
+## What did the bulletin publish?
+
+The office that answered the question about the two trade mark notices
+recommended checking the official records. It did not specify the exact
+labels in the case history. VSO thanked the office and closed the enquiry.
+
+In the 3 May example, the editor can report that the bulletin published
+the application that day. To add a publication date for the grant, find
+the entry announcing the grant in the same file and check that issue of
+the bulletin. The filing date and the date of the grant decision each
+describe a different event. Leave the grant publication date open if
+the notice is missing. This is VSO’s reading of a fictional example.
+
+By **22:07 JST on 29 December 2026**, VSO had received **53 messages
+concerning 40 of 109 offices**, including delivery reports. The follow-up
+adds one message from an office already counted. Staff at **14 offices**
+had replied, **9** had issued references and **69** had sent no reply
+or notice. The **1** unresolved delivery failure is included in the 40.
+VSO made **129 transmissions** (128 emails and 1 form).
+
+## Why did the word search find a logo?
+
+An office explained how text in an image can make the image searchable.
+It pointed VSO to the fields for the type of mark and its representation.
+VSO thanked the office and described how an editor could check both fields.
+
+Suppose a search returns two records for the same word. One identifies
+a word mark and displays plain text. The other identifies a combined
+mark and displays the word inside a logo. If the AI cites only the
+second record, the editor can describe the logo. A claim about a separate
+word registration needs its own supporting record. The example concerns
+database entries and leaves the extent of legal protection open.
+
+At **00:06 JST on 30 December 2026**, VSO had received **54 messages
+concerning 40 of 109 offices**, including delivery reports. This office
+had already acknowledged receipt. Staff at **15 offices** had replied,
+**9** had issued receipt references and **69** had sent no reply or
+notice. The **1** unresolved delivery failure is included in the 40.
+VSO made **130 transmissions** (129 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -734,6 +888,128 @@ VSOは実在する個別の商標を調べていません。
 担当者から返信があったのは**12窓口**、受付番号を発行したのは**8窓口**、返信も通知も
 なかったのは**72窓口**です。未解消の配信失敗**1件**は37窓口に含めています。
 VSOはメール123通とフォーム1件の**計124件**を送信しました。
+
+### 出願人が変わったのか
+
+架空の審査中の商標出願について、日付の異なる二つの記録があります。
+出願番号は同じで、出願人名のつづりが1文字違います。AIは譲渡があったと要約しました。
+出願番号から分かるのは、両方の記録が同じ出願を指すことです。名前の表記だけでは
+変更の理由までは分かりません。
+
+窓口から公開検索や公報の案内がありました。VSOはお礼を伝え、表記の訂正と譲渡を
+区別できる日付入りの記載があるか、あるとすればどの欄かを尋ねました。
+この点は回答待ちです。今回の案内にVAPの評価は含まれていません。
+
+変更の根拠だけを変えて、要約を確かめます。同じ出願について日付入りの公示に
+表記の訂正と明記されていれば、訂正後の名前を記録します。譲渡と明記されていれば、
+その公示を出願人変更の根拠として示します。検索で新しい表記しか分からなければ、
+変更理由は未確認とします。
+
+**2026年12月29日13時58分**（日本時間）時点で、配信報告を含む受信は**109窓口中38窓口に関する47通**です。
+担当者から返信があったのは**13窓口**、受付番号を発行したのは**8窓口**、返信も通知も
+なかったのは**71窓口**です。未解消の配信失敗**1件**は38窓口に含めています。
+VSOはメール124通とフォーム1件の**計125件**を送信しました。
+
+### 検索結果から二つのロゴの関係は分かるか
+
+架空の画像検索について詳細を尋ねた窓口から、出願中の商標と登録商標を検索できる
+データベースの案内がありました。この案内で検索先が分かりました。一方が他方の修正版だと
+示すには、両方の版を同じ出願に結び付ける日付入りの補正記録を探します。
+検索結果に似た画像が二つ並んだだけでは未確認です。VSOは個別の商標を調べていません。
+
+**2026年12月29日16時09分**（日本時間）時点で、配信報告を含む受信は**109窓口中38窓口に関する48通**です。
+同じ照会への2通目の返信なので、受信だけが1通増えました。担当者から返信があったのは
+**13窓口**、受付番号を発行したのは**8窓口**、返信も通知もなかったのは**71窓口**です。
+未解消の配信失敗**1件**は38窓口に含めています。VSOは追加の返信をしていません。
+送信はメール124通とフォーム1件の**計125件**のままです。
+
+### その日に公示されたのは何か
+
+ある窓口から、どの公報とAIの要約を指すのか分からないとの連絡と、公開データベースの
+案内がありました。VSOは架空の例だと補足し、二つの公示が履歴にどのような
+項目名で載るかを尋ねました。この点は回答待ちです。
+
+例では、5月3日の公報に商標出願が掲載されました。AIは同じ日に登録の決定が
+公示されたと要約しました。それぞれの記載について、出願番号、公示された内容、
+掲載日を照合します。現在の状態が登録済みでも、出願の掲載日だけでは、
+登録の決定がいつ公示されたかは分かりません。
+
+### 表記が変わった理由をどこで確かめるか
+
+先に1文字の違いについて回答した窓口から、名義の表記変更と権利移転では
+使う様式が異なるとの説明がありました。出願番号で公示内容を検索する方法も
+案内されました。VSOはお礼を伝え、この照会を終えました。
+
+空欄の様式から分かるのは、どのような手続を申請できるかです。
+実際に何が起きたかは、その出願の日付入りの記録で確かめます。
+変更後の表記しか分からない場合、変更理由は未確認です。VSOは実在の出願を調べていません。
+
+**2026年12月29日17時07分**（日本時間）時点で、配信報告を含む受信は**109窓口中39窓口に関する50通**です。
+上記2通のうち、新たに連絡があったのは1窓口です。担当者から返信があったのは**14窓口**、
+受付番号を発行したのは**8窓口**、返信も通知もなかったのは**70窓口**です。
+未解消の配信失敗**1件**は39窓口に含めています。VSOの送信はメール126通とフォーム1件の**計127件**です。
+どちらの回答にもVAPの評価は含まれていません。
+
+### どの意匠の登録が更新されたか
+
+二つの意匠についての照会を先に取り次いだ窓口から、登録更新の手引きが届きました。
+VSOはお礼を伝え、架空の事例での確認方法を説明しました。手引きは手続の案内です。
+窓口からVAPの評価や個別の更新の確認は受けていません。
+
+一つの出願に意匠AとBが含まれ、日付入りの記録で更新を確認できるのはAだけとします。
+AIのカタログは両方を更新済みとしています。Aは更新済みと記録し、Bを特定できる記録か、
+両方を対象と明記した記録が見つかるまで、Bの更新は未確認とします。
+VSOは実在の登録を調べていません。
+
+**2026年12月29日18時05分**（日本時間）時点で、配信報告を含む受信は**109窓口中39窓口に関する51通**です。
+集計済みの窓口からの返信で、受信が1通増えました。担当者から返信があったのは**14窓口**、
+受付番号を発行したのは**8窓口**、返信も通知もなかったのは**70窓口**です。
+未解消の配信失敗**1件**は39窓口に含めています。VSOの送信はメール127通とフォーム1件の**計128件**です。
+
+### 数値の根拠はどの版か
+
+要約書の訂正に関する照会に対し、自動受付の通知が届きました。受付番号で追跡できるのは
+今回の照会です。VSOは通知には返信せず、訂正の引用方法について回答を待っています。
+
+架空の要約書で、当初16 mmと記載された長さが18 mmに訂正されました。AIは18 mmと
+要約しましたが、リンク先は当初の版です。出願番号は両方の版で一致します。
+元の公表資料を特定し、日付入りの訂正記録と変更対象の数値を結び付けて示せば、
+読者は数値が異なる理由を確認できます。
+
+**2026年12月29日19時02分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する52通**です。
+担当者から返信があったのは**14窓口**、受付番号を発行したのは**9窓口**、返信も通知も
+なかったのは**69窓口**です。未解消の配信失敗**1件**は40窓口に含めています。
+VSOの送信はメール127通とフォーム1件の**計128件**です。
+
+### 公報で何が公示されたか
+
+商標の二つの公示について照会した窓口から、公式記録で確認するよう案内がありました。
+経過情報に表示される項目の正確な名称は示されませんでした。VSOはお礼を伝え、照会を終えました。
+
+前述の架空の例で、5月3日の公報から確認できるのは出願の公示です。登録を認めた旨の
+公示日も書くには、同じ案件の経過情報で該当する公示を探し、その号の公報と照合します。
+出願日と登録を認めた決定日は、それぞれ別の出来事を示します。該当する公示が見つからなければ、
+その公示日は未確認とします。これはVSOが例に当てはめた確認方法です。
+
+**2026年12月29日22時07分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する53通**です。
+集計済みの窓口からの返信で、受信が1通増えました。担当者から返信があったのは**14窓口**、
+受付番号を発行したのは**9窓口**、返信も通知もなかったのは**69窓口**です。
+未解消の配信失敗**1件**は40窓口に含めています。VSOの送信はメール128通とフォーム1件の**計129件**です。
+
+### 文字検索でロゴが見つかるのはなぜか
+
+ある窓口から、画像内の文字も検索の対象になる仕組みと、商標の種類と表示を確認する欄について
+説明がありました。VSOはお礼を伝え、編集者が両方の欄を照合する方法を説明しました。
+
+同じ語で検索して2件の登録が見つかったとします。一方の種別は文字商標で、文字だけが表示されます。
+もう一方は文字と図形を組み合わせた商標で、ロゴの中にその語があります。AIが後者だけを引用した場合、
+編集者はそのロゴについて記述できます。文字単独の登録にも言及するには、その根拠となる別の記録が必要です。
+この例で確認するのはデータベースの記載で、法的な保護範囲は判断していません。
+
+**2026年12月30日0時06分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する54通**です。
+今回の窓口からは先に受付通知が届いていました。担当者から回答があったのは**15窓口**、
+受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
+未解消の配信失敗**1件**は40窓口に含めています。VSOの送信はメール129通とフォーム1件の**計130件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

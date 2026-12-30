@@ -115,6 +115,127 @@ or absence notices only. Delivery remained unconfirmed for **46** and
 both attempts failed for **1**. VSO sent **73 emails** (71 enquiries
 and 2 replies) and submitted **1** form. No office reported a VAP test.
 
+## Which domain is listed?
+
+Two automated notices carried the same reference for an existing
+enquiry. VSO counted one receipt, sent no reply and awaits guidance
+on the scope of the listing.
+
+In the fictional example, a revised list names one domain. The AI
+extends the authorisation to another domain that uses the same brand.
+Compare the exact domain in the dated list with the one in the summary.
+The second domain needs its own supporting entry or an explicit statement
+that the authorisation covers both.
+
+At **06:06 JST on 29 December 2026**, staff at **2 of 67** bodies had
+asked for clarification or directed VSO to a form. **13** had sent
+acknowledgements or routing notices only and **6** had sent closure
+or absence notices only. Delivery remained unconfirmed for **45** and
+both attempts failed for **1**. VSO sent **73 emails** (71 enquiries
+and 2 replies) and submitted **1 form**.
+
+## Where did the approved change take effect?
+
+In a fictional example, an operator approves a revised protection plan
+for two areas. An AI summary says both areas have put the change into
+practice. A dated implementation log identifies the new version in area A.
+The reviewer can confirm implementation in A. For area B, keep the
+approval on record and look for evidence that staff used that version there.
+
+An earlier absence notice said the office would neither read nor forward
+the message. VSO sent the same question again after the stated return date.
+The original notice remains in the history. Delivery of the later email
+is unconfirmed.
+
+At **11:00 JST on 29 December 2026**, counting the latest attempt for each
+of **67 bodies**, staff at **2** had asked for clarification or directed
+VSO to a form. **13** sent acknowledgements or routing notices only,
+**5** sent closure or absence notices only, **46** had unconfirmed
+delivery and **1** had two failed attempts. VSO sent **74 emails**
+(71 earlier enquiry emails, 2 replies and 1 repeat) and submitted
+**1 form**. The repeat adds no new enquiry or staff response.
+
+## Were both language versions on display?
+
+In a fictional example, an AI summary says a venue displayed a correction
+in both languages. A dated photograph shows the corrected notice in one
+language at the entrance. It matches the approved text for that language.
+To confirm the second part of the claim, look for a record showing what
+visitors could read in the other language at the same place and time.
+
+A send-only notice confirmed receipt and pointed to general public
+information. It gave no evidence about the display. VSO sent no reply
+and counted the notice separately because staff authorship was unclear.
+
+At **18:05 JST on 29 December 2026**, staff at **2** of **67 bodies** had
+asked for clarification or directed VSO to a form. **13** sent only
+acknowledgements or routing notices, **1** also pointed to general
+information and **5** sent only closure or absence notices. Delivery
+of the latest enquiry remained unconfirmed for **45** and both attempts
+failed for **1**. VSO sent **74 emails** (71 earlier enquiry emails,
+2 replies and 1 repeat) and submitted **1 form**.
+
+## Which decision covers the venue?
+
+The office that requested clarification pointed VSO to public records
+for game rules and venues. This answers the question about where to look.
+VSO sent no further reply. The office gave no assessment of VAP.
+
+In a fictional example, a register lists version 3 of the rules for a
+game. A second list names Hall A as an approved venue. Can an AI summary
+say the operator may offer that game under version 3 at Hall A?
+Check which activities the venue entry covers and when it applies. If
+neither record connects that version to the hall, report the two entries
+separately and leave the combined claim unverified.
+
+At **19:02 JST on 29 December 2026**, staff at **2 of 67 bodies** had
+replied. One pointed to public records and one directed VSO to a form.
+The other counts remain **13** with receipt or routing notices only,
+**1** with a general information notice, **5** with closure or absence
+notices only, **45** with delivery unconfirmed and **1** with two failed
+attempts. VSO sent **74 emails** and submitted **1 form**.
+
+## Did the caption change too?
+
+An office confirmed receipt and said it would respond later. VSO
+thanked the office. The question about the two formats remains open.
+
+In a fictional example, the editor changes a closing time from 18:00
+to 17:00 in the full notice. The monitoring report marks the correction
+complete. A reviewer saves the notice and the shorter, AI-generated
+caption as visitors saw them at the same time. If the caption still
+says 18:00, record the correction in the full notice and the outdated
+time in the caption. If no copy of the caption survives, its wording
+remains unknown. The revision history can then help trace which text
+the caption generator used.
+
+At **20:07 JST on 29 December 2026**, among **67 bodies**, **2** had
+pointed to public records or a form, **14** had confirmed receipt or
+routing only, **1** had sent a general information notice and **5** had
+sent closure or absence notices only. Delivery remained unconfirmed
+for **44** and both attempts failed for **1**. VSO sent **75 emails**
+(71 earlier enquiry emails, 3 replies and 1 repeat) and submitted
+**1 form**. The new acknowledgement contains no technical assessment.
+
+## What does a response notice establish?
+
+A notice indicated that a response was available for the earlier
+domain enquiry. VSO matched it to the same enquiry as the two
+acknowledgements. The notice contained no answer text. VSO has
+not reviewed the underlying response or sent a reply.
+
+For the fictional listing, the status of the enquiry has changed.
+The evidence for the second domain has not. Before revising the
+summary, check whether the response identifies that domain and
+the period it covers.
+
+At **06:07 JST on 30 December 2026**, among **67 bodies**, **2** had
+pointed to records or a form, **13** had confirmed receipt or routing
+only and **1** had notified VSO that a response was available. **1**
+sent general information and **5** sent closure or absence notices
+only. Delivery remained unconfirmed for **44** and both attempts
+failed for **1**. VSO sent **75 emails** and submitted **1 form**.
+
 ## 日本語
 
 ### 変更を承認したのは本当に2人か
@@ -212,6 +333,101 @@ VSOはお礼のメールを**1通**返信しました。この時点ではフォ
 フォームの案内が届きました。受付・転送通知のみ**12機関**、休業・不在通知のみ**6機関**、
 到達未確認**46機関**、2回とも配信失敗**1機関**です。VSOの送信は照会71通と返信2通の
 **計73通**で、別にフォームで**1件**提出しました。VAPを試験したとの報告はありません。
+
+### 一覧に載っているのはどのドメインか
+
+同じ受付番号の自動通知が2通届きました。VSOは既存の照会1件の受付として数え、
+通知には返信せず、掲載範囲についての回答を待っています。
+
+架空の事例では、改訂された一覧に一つのドメインが載っています。AIは同じブランドを使う
+別のドメインも許可の対象としました。日付が分かる版の一覧と要約でドメインを正確に照合します。
+二つ目については、そのドメインの掲載記録か、両方が許可の対象だと明示した記録を探します。
+
+**2026年12月29日6時06分**（日本時間）時点で、**67機関中2機関**の担当者から質問の具体化の依頼か
+フォームの案内が届きました。受付・転送通知のみ**13機関**、休業・不在通知のみ**6機関**、
+到達未確認**45機関**、2回とも配信失敗**1機関**です。VSOは照会71通と返信2通の**計73通**を送り、
+別にフォームで**1件**提出しました。
+
+### 承認した変更をどこで実施したか
+
+架空の例で、運営者は二つの区域に適用する保護計画の改訂版を承認しました。
+AI要約は両区域で変更を実施済みとしています。日付のある実施記録に改訂版の記載が
+あるのは区域Aです。区域Aの実施は確認できます。区域Bは承認の記録を残し、
+現場でその版を使ったと分かる資料を探します。
+
+先の不在通知には、届いたメールを読まず、転送もしないとありました。VSOは案内された
+復帰日を過ぎてから同じ質問を再送しました。先の通知は履歴に残し、再送分の到達は未確認としました。
+
+**2026年12月29日11時00分**（日本時間）時点で、**67機関**の最終送信分を集計しました。
+**2機関**の担当者から質問の具体化の依頼かフォームの案内がありました。受付・転送通知のみが
+**13機関**、休業・不在通知のみが**5機関**、到達未確認が**46機関**、2回とも不達が**1機関**です。
+VSOの送信は当初の照会と宛先変更分71通、返信2通、今回の再送1通の**計74通**で、
+別にフォームで**1件**提出しました。今回の再送で照会先も担当者の回答も増えていません。
+
+### 両言語の改訂版が掲示されていたか
+
+架空の例で、AIは施設が訂正内容を二つの言語で掲示したと要約しました。
+入口を写した日付入りの写真で確認できるのは、一方の言語の掲示です。
+その文面は同じ言語の承認版と一致します。もう一方についても、同じ場所と時点で
+来場者が読めた文面を示す記録を探します。
+
+送信専用の通知で照会の到達を確認でき、一般公開資料の案内もありました。
+掲示の実態を示す資料はありませんでした。担当者が作成した回答かどうかは
+確認できないため、VSOは別に集計し、返信していません。
+
+**2026年12月29日18時05分**（日本時間）時点で、**67機関**のうち**2機関**の担当者から
+質問の具体化の依頼かフォームの案内がありました。受付・転送通知のみが**13機関**、
+受付と一般公開資料の案内が**1機関**、休業・不在通知のみが**5機関**、
+最終送信分の到達未確認が**45機関**、2回とも不達が**1機関**です。
+VSOの送信は当初の照会と宛先変更分71通、返信2通、再送1通の**計74通**で、
+別にフォームで**1件**提出しました。
+
+### どの決定が会場を対象としているか
+
+先に質問の具体化を求めた窓口から、ゲーム規則と会場についての公開記録の案内が
+ありました。参照先が分かったため、VSOは追加の返信をしていません。
+この案内にVAPの評価は含まれていません。
+
+架空の例で、あるゲームの規則第3版が一覧に載っています。別の一覧には承認済みの
+会場としてホールAが載っています。AIは、この事業者がホールAで第3版の規則を使って
+このゲームを提供できると書けるでしょうか。会場の記録が対象とする活動と適用期間を
+調べます。どちらの記録からも第3版とホールAの関係が分からなければ、二つの記載を
+別々に示し、両者を結び付けた主張は未確認とします。
+
+**2026年12月29日19時02分**（日本時間）時点で、**67機関中2機関**の担当者から返信があり、
+1機関は公開記録を、もう1機関はフォームを案内しました。受付・転送通知のみが**13機関**、
+一般公開資料の案内通知が**1機関**、休業・不在通知のみが**5機関**、到達未確認が**45機関**、
+2回とも不達が**1機関**です。VSOはメール**計74通**を送り、別にフォームで**1件**提出しました。
+
+### 短い説明文にも訂正が反映されたか
+
+窓口から、照会を受け付け、後日回答するとの連絡がありました。VSOはお礼を伝え、
+二つの形式についての回答を待っています。
+
+架空の例で、編集者はお知らせの本文にある終了時刻を18時から17時に訂正し、
+監視レポートは訂正を完了と記録しました。確認者は同じ時点で読者に表示された本文と
+AIが生成した短い説明文を保存します。説明文が18時のままなら、本文の訂正と説明文に
+残った旧時刻を別々に記録します。説明文の控えがなければ、表示内容は未確認です。
+生成時に使った元の文面は改訂履歴からたどります。
+
+**2026年12月29日20時07分**（日本時間）時点で、**67機関**のうち、公開記録または
+フォームの案内が**2機関**、受付・転送の連絡のみが**14機関**、一般公開資料の案内通知が
+**1機関**、休業・不在通知のみが**5機関**、到達未確認が**44機関**、2回とも不達が**1機関**です。
+VSOの送信は当初の照会と宛先変更分71通、返信3通、再送1通の**計75通**で、
+別にフォームで**1件**提出しました。今回の受付連絡に技術評価は含まれていません。
+
+### 回答の通知だけで何が分かるか
+
+先のドメインに関する照会に、回答を閲覧できるとの通知が届きました。VSOは先の受付通知2通と
+同じ照会に対応することを確認しました。通知には回答本文がなく、VSOは本文の確認も返信も行っていません。
+
+架空の例で、照会の進捗は変わりましたが、二つ目のドメインを裏付ける資料は増えていません。
+要約を更新する前に、回答がそのドメインと対象期間を特定しているかを確認します。
+
+**2026年12月30日6時07分**（日本時間）時点で、**67機関**のうち、記録またはフォームの案内が**2機関**、
+受付・転送の連絡のみが**13機関**、回答の閲覧案内が**1機関**です。一般案内が**1機関**、
+休業・不在通知のみが**5機関**、到達未確認が**44機関**、2回とも不達が**1機関**です。
+VSOの送信はメール**75通**とフォーム**1件**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/61b37ad66bd21a028369435aee9821ab6adb72ba/experiments/publication-review/for-review/revisions.md

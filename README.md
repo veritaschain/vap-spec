@@ -301,9 +301,22 @@ Keep the amounts fixed and change the source of the request identifiers.
 [Was the reply late or the information old?](./disclosures/2026-12-29-vap-discussion-lessons.md#was-the-reply-late-or-the-information-old)
 A quick reply can contain old information. Test the two limits separately.
 ([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#返答の遅れと情報の古さをどう区別するか)).
+[What could the signer verify at noon?](./disclosures/2026-12-29-vap-discussion-lessons.md#what-could-the-signer-verify-at-noon)
+Compare when approval occurred with when the signer received the evidence.
+([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#正午の署名時に確認できたことは何か)).
 [Did the writer reject a retry?](./disclosures/2026-12-29-vap-discussion-lessons.md#did-the-writer-reject-a-retry)
 One credit appears in all four SQLite runs. Look for a separate record of the retry.
 ([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#再試行は拒否されたのか)).
+[Could the original request still run?](./disclosures/2026-12-29-vap-discussion-lessons.md#could-the-original-request-still-run)
+Two reports show zero units processed. Only one confirms cancellation.
+([日本語](./disclosures/2026-12-29-vap-discussion-lessons.md#元の依頼はまだ実行され得るか)).
+
+[What did the two VCP kit runs establish?](./disclosures/2026-12-29-vcp-kit-runs.md#what-did-the-two-vcp-kit-runs-establish)
+One report covers two automated runs of the supplied code. Neither run tested a separate implementation.
+([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#日本語)).
+[What counts as a run?](./disclosures/2026-12-29-vcp-kit-runs.md#what-counts-as-a-run)
+Keep plans, attempts and reported results distinct, including attempts that stop before the tests.
+([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#実行予定と実行結果をどう区別するか)).
 
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
@@ -413,6 +426,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Trace one inspection through two report versions and a later correction filing.
   ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#日本語))
   [Enquiry results](./disclosures/2026-12-30-vap-elevator-records.md#enquiry-results) cover 45 elevator and building oversight desks in five jurisdictions.
+  [What did the permit cover?](./disclosures/2026-12-30-vap-elevator-records.md#what-did-the-permit-cover)
+  A permit for work on a device leaves permission to operate it unverified.
+  ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#許可の対象は改修か運転か)).
 
 - [Who sponsored the loan originator when the quote went out?](./disclosures/2026-12-29-vap-mortgage-sponsorship.md)
   Compare a sponsorship request with a later approval and test what the reviewer knew at dispatch.
@@ -438,6 +454,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Test a reference to an earlier drawing against two premises, a revision and a later copy.
   ([日本語](./disclosures/2026-12-29-vap-referenced-records.md#日本語))
   [Enquiry results](./disclosures/2026-12-29-vap-referenced-records.md#enquiry-results) cover 29 new offices.
+  [Did the search cover this profession?](./disclosures/2026-12-29-vap-referenced-records.md#did-the-search-cover-this-profession)
+  Check which professions the register lists before interpreting an empty result.
+  ([日本語](./disclosures/2026-12-29-vap-referenced-records.md#検索対象にその職種が含まれていたか)).
   [A separate clarification](./disclosures/2026-12-29-vap-referenced-records.md#a-separate-clarification-on-an-earlier-enquiry) identifies the record behind a shipment date.
 
 - [Seven US state offices replied. What could VSO verify?](./disclosures/2026-12-29-vap-us-state-replies.md)
@@ -449,7 +468,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [The register changed on 12 June. Did the licence renew that day?](./disclosures/2026-12-29-vap-registry-dates.md)
   Follow one registration through a list, a renewal notice and a correction.
   ([日本語](./disclosures/2026-12-29-vap-registry-dates.md#日本語))
-  [Enquiry results](./disclosures/2026-12-29-vap-registry-dates.md#enquiry-results) cover 31 offices. Staff at three have replied.
+  [Enquiry results](./disclosures/2026-12-29-vap-registry-dates.md#enquiry-results) cover 31 offices. Staff at four have replied.
   [Five earlier replies](./disclosures/2026-12-29-vap-registry-dates.md#lessons-from-earlier-replies) show how to check scope and dates.
   [Did the commission find a violation?](./disclosures/2026-12-29-vap-registry-dates.md#did-the-commission-find-a-violation)
   Match each allegation to its own finding and disposition.
@@ -457,6 +476,37 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which year does the roster cover?](./disclosures/2026-12-29-vap-registry-dates.md#which-year-does-the-roster-cover)
   Keep the licence year with each entry and track signed verification separately.
   ([日本語](./disclosures/2026-12-29-vap-registry-dates.md#名簿の対象はどの免許年度か)).
+  [Does the title establish a certification level?](./disclosures/2026-12-29-vap-registry-dates.md#does-the-title-establish-a-certification-level)
+  Check which roles the request process covers before assigning a level to an assistant.
+  ([日本語](./disclosures/2026-12-29-vap-registry-dates.md#職名だけで認定等級が分かるか)).
+
+- [Who signed and who lent the money?](./disclosures/2026-12-29-vap-credential-evidence.md#who-signed-and-who-lent-the-money)
+  Read the roles on a disclosure before checking each licence.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#署名した人と貸し手は誰か)).
+  [What if the file contains no paper licence?](./disclosures/2026-12-29-vap-credential-evidence.md#what-if-the-file-contains-no-paper-licence)
+  Separate the contents of the file from the originator’s status on the relevant date.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#紙の免許証がファイルにないときは何が分かるか)).
+  [Whose licence does the number identify?](./disclosures/2026-12-29-vap-credential-evidence.md#whose-licence-does-the-number-identify)
+  Check a branch identifier and an individual credential separately, including the date each covers.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#その免許番号は誰のものか)).
+  [When did the credential take effect?](./disclosures/2026-12-29-vap-credential-evidence.md#when-did-the-credential-take-effect)
+  A course ends in April. The register shows an active credential in June. What can we say about April?
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#資格の有効期間はいつ始まったか)).
+  [Did the draft replace the brokerage with a team name?](./disclosures/2026-12-29-vap-credential-evidence.md#did-the-draft-replace-the-brokerage-with-a-team-name)
+  Compare the brokerage on the individual entry with the name in the advert.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#仲介会社名がチーム名に置き換わっていないか)).
+  [Which business did the register name?](./disclosures/2026-12-29-vap-credential-evidence.md#which-business-did-the-register-name)
+  Use the edition covering the advert and check whether it names a supervisor.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#その版の名簿で確認できる所属先はどこか)).
+  [Which licence did the record show?](./disclosures/2026-12-29-vap-credential-evidence.md#which-licence-did-the-record-show)
+  Check each role and look for an issue date before describing a licence as newly issued.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#記録に載った免許の種類と交付日をどう確かめるか)).
+  [Which date belongs to temporary authority?](./disclosures/2026-12-29-vap-credential-evidence.md#which-date-belongs-to-temporary-authority)
+  Pair each date with the event it describes before reporting when a licence was issued.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#一時的な業務権限の日付と免許交付日をどう区別するか)).
+  [Which branch does the entry identify?](./disclosures/2026-12-29-vap-credential-evidence.md#which-branch-does-the-entry-identify)
+  Check the location before attributing a company record to a particular branch.
+  ([日本語](./disclosures/2026-12-29-vap-credential-evidence.md#会社の登録から支店まで特定できるか)).
 
 - [Does a shared broker establish team membership?](./disclosures/2026-12-29-vap-register-relationships.md)
   Two records name the same broker. Test what a later team roster can establish about an earlier date.
@@ -497,6 +547,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the agent belong to the team?](./disclosures/2026-12-28-vap-property-credentials.md#does-the-agent-belong-to-the-team)
   An agent and a team can share a sponsoring broker without a record linking them to each other.
   ([日本語](./disclosures/2026-12-28-vap-property-credentials.md#担当者がそのチームに所属すると分かるか)).
+  [How far back does the history reach?](./disclosures/2026-12-28-vap-property-credentials.md#how-far-back-does-the-history-reach)
+  Test the listing date against the period each entry actually covers.
+  ([日本語](./disclosures/2026-12-28-vap-property-credentials.md#履歴は掲載日までさかのぼれるか)).
 
 - [Whose number is on the plan?](./disclosures/2026-12-28-vap-project-credentials.md)
   A firm number appears beside a surveyor’s name. Trace the credential
@@ -513,6 +566,18 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which title belongs to each person on the plan?](./disclosures/2026-12-28-vap-project-credentials.md#which-title-belongs-to-each-person-on-the-plan)
   The office forwarded the question. VSO is waiting to learn which field distinguishes the titles.
   ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#図面の二人の職種はどの欄で見分けるか)).
+  [Which holder and dates does the record cover?](./disclosures/2026-12-28-vap-project-credentials.md#which-holder-and-dates-does-the-record-cover)
+  Check the firm and each person separately, then look for gaps in the licence history.
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#記録は誰の免許をどの期間まで裏付けるか)).
+  [Which part of the claim is still open?](./disclosures/2026-12-28-vap-project-credentials.md#which-part-of-the-claim-is-still-open)
+  Compare a plan date with the renewal history and a report title with the registration category.
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#主張のどこが未確認か)).
+  [What if one person holds both credentials?](./disclosures/2026-12-28-vap-project-credentials.md#what-if-one-person-holds-both-credentials)
+  Return to the site plan and compare each role with the credentials on record.
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#一人で両方の資格を持つ場合はどう読むか)).
+  [When was the register last checked?](./disclosures/2026-12-28-vap-project-credentials.md#when-was-the-register-last-checked)
+  A report can carry a new date while its licence lookup is a year old.
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#登録簿を最後に確認したのはいつか)).
 
 - [What does a search with no matches establish?](./disclosures/2026-12-28-vap-register-searches.md)
   Repeat a license search with one filter removed. Compare the result
@@ -535,6 +600,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the name search miss?](./disclosures/2026-12-28-vap-register-searches.md#what-did-the-name-search-miss)
   Try a nickname, a surname and a license number against the same register.
   ([日本語](./disclosures/2026-12-28-vap-register-searches.md#名前での検索は何を見落としたか)).
+  [Who holds the specialty credential?](./disclosures/2026-12-28-vap-register-searches.md#who-holds-the-specialty-credential)
+  Check the individual qualification behind a service listed by a clinic.
+  ([日本語](./disclosures/2026-12-28-vap-register-searches.md#専門資格を持つのは誰か)).
 
 - [Was the therapist licensed on the visit date?](./disclosures/2026-12-28-vap-therapy-registers.md)
   Compare the visit log with a later lookup and the license history.
@@ -545,6 +613,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Do two listings mean two PTs?](./disclosures/2026-12-28-vap-therapy-registers.md#do-two-listings-mean-two-pts)
   Count each practitioner once and check each workplace separately.
   ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#掲載先が2か所なら理学療法士は何人か)).
+  [When did the renewed license take effect?](./disclosures/2026-12-28-vap-therapy-registers.md#when-did-the-renewed-license-take-effect)
+  Separate the clinic announcement, the lookup and the effective date.
+  ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#更新後の免許はいつから有効か)).
+  [How many clinicians do the two clinics list?](./disclosures/2026-12-28-vap-therapy-registers.md#how-many-clinicians-do-the-two-clinics-list)
+  Keep both listings when one person works at several locations.
+  ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#勤務先が複数なら何人と数えるか)).
 
 - [How many specialists does the directory show?](./disclosures/2026-12-28-vap-dental-optical-registers.md)
   Two locations share an identifier. Check whether it belongs to a person or a practice
@@ -564,7 +638,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   packing date. Check what a later amendment changes for each lot.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#日本語))
   [Enquiry results](./disclosures/2026-12-28-vap-agricultural-labels.md#enquiry-results)
-  cover 35 emails to public offices in 17 countries (33 enquiries and 2 replies).
+  cover 38 emails to public offices in 17 countries (33 enquiries and 5 replies).
   [What does a conversion date establish?](./disclosures/2026-12-28-vap-agricultural-labels.md#what-does-a-conversion-date-establish)
   Check which product the record covers and when the stated labelling status applied.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#転換開始日から何が分かるか)).
@@ -574,6 +648,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does membership establish certification?](./disclosures/2026-12-28-vap-agricultural-labels.md#does-membership-establish-certification)
   Read the type of organisation on the producer’s row before describing the certification route.
   ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#生産者の登録から認証の有無まで分かるか)).
+  [How many operators are there?](./disclosures/2026-12-28-vap-agricultural-labels.md#how-many-operators-are-there)
+  Count operators who do both activities once. The number of sites remains unknown.
+  ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#事業者の重複をどう除くか)).
+  [Which product does the registered name cover?](./disclosures/2026-12-28-vap-agricultural-labels.md#which-product-does-the-registered-name-cover)
+  Check the name and specification, then look for evidence about the item on sale.
+  ([日本語](./disclosures/2026-12-28-vap-agricultural-labels.md#登録された名称はどの商品を対象とするか)).
 
 - [Were all 12 water connections completed in June?](./disclosures/2026-12-28-vap-water-records.md)
   Check a contractor register and a set of completion reports. One report
@@ -584,6 +664,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How can a reviewer check a new expiry date?](./disclosures/2026-12-28-vap-water-records.md#how-can-a-reviewer-check-a-new-expiry-date)
   Use the designation number to find the expiry date in a dated copy of the list.
   ([日本語](./disclosures/2026-12-28-vap-water-records.md#更新後の有効期限をどう確認するか)).
+  [Which volume belongs to this season?](./disclosures/2026-12-28-vap-water-records.md#which-volume-belongs-to-this-season)
+  A water share and a seasonal allocation use the same unit. Check the field and the season.
+  ([日本語](./disclosures/2026-12-28-vap-water-records.md#今季の割当量はどの数字か)).
+  [Did an address amendment add a registration?](./disclosures/2026-12-28-vap-water-records.md#did-an-address-amendment-add-a-registration)
+  Count distinct registrations and record a delivery failure separately.
+  ([日本語](./disclosures/2026-12-28-vap-water-records.md#住所の変更で登録が増えたか)).
 
 - [Was all the refrigerant reclaimed?](./disclosures/2026-12-28-vap-product-recovery.md)
   Follow 12 kg from a chiller to a processing facility. Check how much
@@ -668,6 +754,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [One shipment, three dates](./disclosures/2026-12-27-vap-waste-tracking.md#one-shipment-three-dates)
   Match the shipment and receipt to one load, then check the quantity independently.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#一つの出荷に三つの日付)).
+  [Do two entries mean two deliveries?](./disclosures/2026-12-27-vap-waste-tracking.md#do-two-entries-mean-two-deliveries)
+  A pair of matching entries could represent 4 or 8 tonnes. Check the migration log or receipts.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#記録が2行あれば搬入も2回か)).
+  [How much was recycled after sorting?](./disclosures/2026-12-27-vap-waste-tracking.md#how-much-was-recycled-after-sorting)
+  Match the weight sent for recycling to the outcome for the same load.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#選別後に再資源化された量はどれだけか)).
+  [Which activities did the permit cover?](./disclosures/2026-12-27-vap-waste-tracking.md#which-activities-did-the-permit-cover)
+  Trace each activity from the application to the scope of the issued permit.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#許可がどの作業に及ぶか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -705,6 +800,21 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which bedrooms does the permit cover?](./disclosures/2026-12-27-vap-travel-registers.md#which-bedrooms-does-the-permit-cover)
   Compare the number of rooms first, then check which rooms the permit identifies.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#許可の対象はどの寝室か)).
+  [Which flat does the permit name?](./disclosures/2026-12-27-vap-travel-registers.md#which-flat-does-the-permit-name)
+  Match the advertised unit to the unit named in the permit record.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#許可記録に載っているのはどの住戸か)).
+  [Which register should the traveller check?](./disclosures/2026-12-27-vap-travel-registers.md#which-register-should-the-traveller-check)
+  Check the licensing jurisdiction, the holder’s trading name and the dates a licence covers.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#旅行者はどの台帳を確認すればよいか)).
+  [Whose licence number appears in the advert?](./disclosures/2026-12-27-vap-travel-registers.md#whose-licence-number-appears-in-the-advert)
+  Check the operator and term when a property changes hands.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#広告の許可番号は誰のものか)).
+  [Does the registration settle a refund claim?](./disclosures/2026-12-27-vap-travel-registers.md#does-the-registration-settle-a-refund-claim)
+  Check what happens if the seller cancels the trip.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#販売者の登録で返金の可否が分かるか)).
+  [When did the renewed registration begin?](./disclosures/2026-12-27-vap-travel-registers.md#when-did-the-renewed-registration-begin)
+  Compare each night booked with the renewal period shown for the property.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#更新後の登録期間はいつ始まったか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -724,6 +834,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which address did the licence cover?](./disclosures/2026-12-27-vap-child-care-oversight.md#which-address-did-the-licence-cover)
   Check the address and the effective date when a centre keeps its name after a move.
   ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#許可はどの所在地に適用されたか)).
+  [What does the listing show?](./disclosures/2026-12-27-vap-child-care-oversight.md#what-does-the-listing-show)
+  A directory lists an exempt programme. An active licence claim needs its own evidence.
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#免除の一覧から許可の有効性は分かるか)).
+  [When did the new provider take over?](./disclosures/2026-12-27-vap-child-care-oversight.md#when-did-the-new-provider-take-over)
+  If the licence number stays the same, which record dates the change of provider?
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#新しい事業者への変更はいつ有効になったか)).
 
 - [Was the registration active on 12 May?](./disclosures/2026-12-27-vap-nursing-registration.md)
   Two searches show the same nurse as active. A later correction changes
@@ -743,6 +859,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did forwarding establish?](./disclosures/2026-12-27-vap-nursing-registration.md#what-did-forwarding-establish)
   A staff member forwarded the question. The dates still need evidence.
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#照会の転送で何が分かったか)).
+  [When did the registration period begin?](./disclosures/2026-12-27-vap-nursing-registration.md#when-did-the-registration-period-begin)
+  Check the same registration twice. Does the claimed start date move with the timestamp?
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#登録期間はいつ始まったか)).
+  [Who issued the licence?](./disclosures/2026-12-27-vap-nursing-registration.md#who-issued-the-licence)
+  Keep the issuing authority separate from the place of practice.
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#免許を交付したのはどこか)).
+  [What did the search cover?](./disclosures/2026-12-27-vap-nursing-registration.md#what-did-the-search-cover)
+  A search limited to one issuer leaves another issuer’s records unchecked.
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#検索の対象はどこまでか)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.
@@ -766,6 +891,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which grades did the new certificate cover?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-grades-did-the-new-certificate-cover)
   Check the grade range in the receiving jurisdiction before carrying it over from another certificate.
   ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#移転先の資格が対象とする学年はどこで確認するか)).
+  [Which grades are covered?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-grades-are-covered)
+  A request to close an enquiry leaves the scope of a teaching endorsement unresolved.
+  ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#追加認定の対象学年はどの欄で確認するか)).
 
 - [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
   A licence, an assignment and a completion record leave the supervisor
@@ -795,6 +923,18 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the acknowledgement register?](./disclosures/2026-12-27-vap-trade-registers.md#what-did-the-acknowledgement-register)
   Keep the enquiry date separate from dates on a credential.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#受付通知が記録したのは何か)).
+  [Which register covers the contractor?](./disclosures/2026-12-27-vap-trade-registers.md#which-register-covers-the-contractor)
+  Check the business’s own register entry for the date of the work.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#事業者の登録はどの台帳で確かめるか)).
+  [Can a public search settle the earlier category?](./disclosures/2026-12-27-vap-trade-registers.md#can-a-public-search-settle-the-earlier-category)
+  Keep the June observation and leave the category at the May deadline open.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#公開情報で締切日の区分を確かめられるか)).
+  [Who did the work and who supervised it?](./disclosures/2026-12-27-vap-trade-registers.md#who-did-the-work-and-who-supervised-it)
+  Change one role on the site record and reassess the claim for Unit 4.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#施工者と監督者をどう区別するか)).
+  [Who could clarify the site record?](./disclosures/2026-12-27-vap-trade-registers.md#who-could-clarify-the-site-record)
+  A suggested contact leaves the supervisor field open.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#現場記録の不明点を誰に確認するか)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different
@@ -811,6 +951,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Do both records identify the same licence?](./disclosures/2026-12-27-vap-building-records.md#do-both-records-identify-the-same-licence)
   Compare the full number, licence type and name before carrying a classification across records.
   ([日本語](./disclosures/2026-12-27-vap-building-records.md#似た商号の二つの記録は同じ免許を指すか)).
+  [Which date changed?](./disclosures/2026-12-27-vap-building-records.md#which-date-changed)
+  Two searches a week apart show the same first issue and expiry dates. What if one field is missing?
+  ([日本語](./disclosures/2026-12-27-vap-building-records.md#照会日だけが変わると何が変わるか)).
 
 - [Did the office publish a second application?](./disclosures/2026-12-27-vap-ip-records.md)
   Two titles appear under the same publication number. Trace the correction
@@ -870,6 +1013,30 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the list of goods change?](./disclosures/2026-12-27-vap-ip-records.md#when-did-the-list-of-goods-change)
   Check the history of the mark for a later restriction on the list of goods.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#登録後に指定商品の範囲が変わったのはいつか)).
+  [Did the applicant change?](./disclosures/2026-12-27-vap-ip-records.md#did-the-applicant-change)
+  Look for a dated notice that explains why the name changed on the same application.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#出願人が変わったのか)).
+  [Can a search result link two logos?](./disclosures/2026-12-27-vap-ip-records.md#can-a-search-result-link-two-logos)
+  A search can locate both records. Look for an amendment linking them.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#検索結果から二つのロゴの関係は分かるか)).
+  [Which notice appeared on that date?](./disclosures/2026-12-27-vap-ip-records.md#which-notice-appeared-on-that-date)
+  Match each publication date to the event named in the notice.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#その日に公示されたのは何か)).
+  [Which event explains the new spelling?](./disclosures/2026-12-27-vap-ip-records.md#which-event-explains-the-new-spelling)
+  A form describes a procedure. Check the dated record for the actual application.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#表記が変わった理由をどこで確かめるか)).
+  [Which design did the renewal cover?](./disclosures/2026-12-27-vap-ip-records.md#which-design-did-the-renewal-cover)
+  A dated entry for one design leaves the other design’s renewal unconfirmed.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#どの意匠の登録が更新されたか)).
+  [Which version supports the number?](./disclosures/2026-12-27-vap-ip-records.md#which-version-supports-the-number)
+  Follow the correction back to the original publication and compare the values.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#数値の根拠はどの版か)).
+  [What did the bulletin publish?](./disclosures/2026-12-27-vap-ip-records.md#what-did-the-bulletin-publish)
+  Check the event beside the date before describing a grant.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#公報で何が公示されたか)).
+  [Why did the word search find a logo?](./disclosures/2026-12-27-vap-ip-records.md#why-did-the-word-search-find-a-logo)
+  Compare the recorded type and representation when two marks share a search term.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#文字検索でロゴが見つかるのはなぜか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -882,6 +1049,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which vehicle did the examiner check?](./disclosures/2026-12-27-vap-road-and-rail.md#which-vehicle-did-the-examiner-check)
   Match the test result to the individual vehicle before reporting that it passed.
   ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#検査記録はどの車両のものか)).
+  [Which entry was active when the summary appeared?](./disclosures/2026-12-27-vap-road-and-rail.md#which-entry-was-active-when-the-summary-appeared)
+  Trace a proposed edit through the log without applying the later decision early.
+  ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#要約の時点で有効だった記録はどれか)).
 
 - [One load or two?](./disclosures/2026-12-26-vap-legal-metrology.md)
   A weighbridge prints two tickets for 8,000 kg. Which record would
@@ -894,6 +1064,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which scale was at the inspection site?](./disclosures/2026-12-26-vap-legal-metrology.md#which-scale-was-at-the-inspection-site)
   A mobile scale can appear at several sites. Its serial number and location answer different questions.
   ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#検査当日にその場所にあったはかりはどれか)).
+  [Which packs did the sample cover?](./disclosures/2026-12-26-vap-legal-metrology.md#which-packs-did-the-sample-cover)
+  Keep the pack size and sample count with the batch identifier.
+  ([日本語](./disclosures/2026-12-26-vap-legal-metrology.md#検査したのはどの包装か)).
 
 - [Which packs did the notice cover?](./disclosures/2026-12-26-vap-food-safety.md)
   Two pack sizes share one lot number. A corrected notice lists only one size.
@@ -919,6 +1092,24 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which product name appeared in the summary?](./disclosures/2026-12-26-vap-food-safety.md#which-product-name-appeared-in-the-summary)
   Compare the correction with the saved output. Establishing the model input takes another record.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#要約に残った商品名はどの版のものか)).
+  [Whose permit is it?](./disclosures/2026-12-26-vap-food-safety.md#whose-permit-is-it)
+  A shop keeps its address. Check who holds the permit before carrying its status into a new listing.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#営業者が替わった後の許可は誰のものか)).
+  [Which run does the code identify?](./disclosures/2026-12-26-vap-food-safety.md#which-run-does-the-code-identify)
+  A bulletin drops the last character. Two production runs now share the displayed code.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#末尾が欠けた製造コードでどの製造分を特定できるか)).
+  [Did the second acknowledgement resolve the pack question?](./disclosures/2026-12-26-vap-food-safety.md#did-the-second-acknowledgement-resolve-the-pack-question)
+  The team is processing the same enquiry. Which packs the alert covers remains open.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#続報で対象の包装は分かったか)).
+  [Which wording reached readers?](./disclosures/2026-12-26-vap-food-safety.md#which-wording-reached-readers)
+  Compare a dated copy of the distributed leaflet with the source correction.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#読者に届いたのはどの文面か)).
+  [Which site did the change cover?](./disclosures/2026-12-26-vap-food-safety.md#which-site-did-the-change-cover)
+  Compare a site entry with a summary that extends the change to every site.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#更新はどの施設に適用されたか)).
+  [Does the notice cover both production lines?](./disclosures/2026-12-26-vap-food-safety.md#does-the-notice-cover-both-production-lines)
+  Match the lot and line to the revision before widening a notice to the whole day.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#通知の対象は両方の製造ラインか)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -934,6 +1125,24 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which sign was on display?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-sign-was-on-display)
   A print order identifies the intended version. A display claim also needs a place and date.
   ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#どの掲示物が現場に出ていたか)).
+  [Which domain is listed?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-domain-is-listed)
+  Two notices confirm one enquiry. A shared brand leaves the second domain unverified.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#一覧に載っているのはどのドメインか)).
+  [Where did the approved change take effect?](./disclosures/2026-12-26-vap-gambling-oversight.md#where-did-the-approved-change-take-effect)
+  Approval covers two areas. The implementation log covers one.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#承認した変更をどこで実施したか)).
+  [Were both language versions on display?](./disclosures/2026-12-26-vap-gambling-oversight.md#were-both-language-versions-on-display)
+  Compare each notice on display with the approved text for that language.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#両言語の改訂版が掲示されていたか)).
+  [Which decision covers the venue?](./disclosures/2026-12-26-vap-gambling-oversight.md#which-decision-covers-the-venue)
+  Check the rule version and the named venue separately before connecting them.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#どの決定が会場を対象としているか)).
+  [Did the caption change too?](./disclosures/2026-12-26-vap-gambling-oversight.md#did-the-caption-change-too)
+  Compare the published caption with the correction in the full notice.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#短い説明文にも訂正が反映されたか)).
+  [What does a response notice establish?](./disclosures/2026-12-26-vap-gambling-oversight.md#what-does-a-response-notice-establish)
+  Track availability separately from review of the response.
+  ([日本語](./disclosures/2026-12-26-vap-gambling-oversight.md#回答の通知だけで何が分かるか)).
 - [Can we publish a daily peak after a correction?](./disclosures/2026-12-26-vap-environmental-monitoring.md)
   A station invalidated one reading. What can an editor say about the one that remains?
   Check the source revision, the approved sentence and the public page
@@ -949,6 +1158,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which installations does the total cover?](./disclosures/2026-12-26-vap-environmental-monitoring.md#which-installations-does-the-total-cover)
   Check the reporting boundary before assigning a combined figure to one site.
   ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#排出量の合計はどの施設を含むか)).
+  [How many samples were collected?](./disclosures/2026-12-26-vap-environmental-monitoring.md#how-many-samples-were-collected)
+  Trace a correction to one collection, then check which result the laboratory released.
+  ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#採水は何回行われたか)).
+  [Which annual total should the summary use?](./disclosures/2026-12-26-vap-environmental-monitoring.md#which-annual-total-should-the-summary-use)
+  Check whether a revision replaces a total or adds a separate amount.
+  ([日本語](./disclosures/2026-12-26-vap-environmental-monitoring.md#年間排出量の改訂でどの値を使うか)).
 - [What did the directory check today?](./disclosures/2026-12-25-vap-professional-registers.md)
   A directory checked a clinic this morning. Its AI summary said it had checked a practitioner.
   Compare the two records with the text that appeared on the profile
@@ -989,6 +1204,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the hours change?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-hours-change)
   The total can stay the same when a standby entry changes category.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#勤務時間と区分のどちらが変わったか)).
+  [Which overtime entries could the reviewer see?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-overtime-entries-could-the-reviewer-see)
+  Compare when a late entry became available with the cutoff for each revision.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#確認時点でどの残業記録が見えていたか)).
   [Did the system check approval before posting?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-system-check-approval-before-posting)
   Compare the time of approval with the time the system checked it
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#記帳の前に承認を確認したか)).
@@ -1013,6 +1231,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which revision did the approval cover?](./disclosures/2026-12-24-vap-accountancy-charities.md#which-revision-did-the-approval-cover)
   The price stayed the same when the order changed. Check the version named in the approval.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#承認は発注書のどの版に及ぶか)).
+  [Did the cost of each service stay the same?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-cost-of-each-service-stay-the-same)
+  Compare the estimate with the invoice even when both total 500.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#合計が同じでもサービス別の費用は変わったか)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·
@@ -1047,6 +1268,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which enquiry does a receipt cover?](./disclosures/2026-12-16-vap-enquiries.md#which-enquiry-does-a-receipt-cover)
   One automatic notice could relate to two enquiries. VSO left it unassigned.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受信通知はどの照会に対応するか)).
+  [Did approval precede first use?](./disclosures/2026-12-16-vap-enquiries.md#did-approval-precede-first-use)
+  The 29 December update brings the total to 115 staff replies from 100 institutions.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回使用より前に承認されたか)).
   [Which build processed the next batch?](./disclosures/2026-12-16-vap-enquiries.md#which-build-processed-the-next-batch)
   Compare a model start, a queue assignment and the record of the build that produced a result
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次のバッチを処理したのはどの版か)).
@@ -1100,7 +1324,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The test balances change once. Compare that receipt with two different amounts
   ([日本語](./disclosures/2026-12-21-vap-payment-count.md#日本語)).
   After two delay notices, [the resend failed](./disclosures/2026-12-16-vap-enquiries.md#three-submission-routes).
-  Of [936 open enquiries](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures), 909 await a first staff reply and 27 a further reply.
+  On 24 December, [936 enquiries were open](./disclosures/2026-12-16-vap-enquiries.md#how-to-read-the-figures).
+  Of these, 909 awaited a first staff reply and 27 a further reply.
   VSO asked whether a reviewer was available for one of these open enquiries ([日本語](./disclosures/2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計)).
   Two letters await submission
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#提出方法を確認した3件)).
@@ -1112,10 +1337,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)).
   VSO asked a new contact about installation outcomes on 24 December. See [what a later retry can establish](./disclosures/2026-12-18-vap-enquiry-updates.md#what-can-a-later-retry-establish).
   This separate enquiry awaits a reply ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#再試行の記録から何が分かるか)).
-- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–28 December
-  covered 135 proposals in 137 threads. VSO sent 145 emails, including nine follow-ups and one resend to another address
+- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–30 December
+  covered 135 proposals in 137 threads. VSO sent 146 emails, including ten follow-ups and one resend to another address
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
-  Six proposals received a staff reply. One reviewer deferred a production listing for a research tool.
+  Seven proposals received a staff reply. One reviewer deferred a production listing for a research tool.
+  [What did the directory publish?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-directory-publish)
+  A reading guide has a public entry. A separate tool submission received a decision only.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#掲載が確認できたのはどちらか)).
   [Can 1,000 rows still leave 100 records missing?](./disclosures/2026-12-16-vap-enquiries.md#can-1000-rows-still-leave-100-records-missing)
   VSO compared the received IDs with the expected index in three synthetic cases
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#1000行届いても100件不足するのはなぜか)).

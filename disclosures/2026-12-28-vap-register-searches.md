@@ -174,6 +174,23 @@ it once across the clarification, the follow-up and repeated notices.
 **1** sent a notice of unverified origin and **42** sent no reply or failure
 notice. VSO sent **73 emails** (66 enquiries and 7 replies).
 
+## Who holds the specialty credential?
+
+An office directed VSO to public rules for the profession. VSO
+thanked the office and explained how to separate two claims.
+
+In the fictional register above, D17 identifies a dietetics license.
+The clinic offers a pediatric service. A summary adds a specialty
+certification to the holder’s profile. Keep the service on the clinic
+page. Before adding the specialty to the profile, look for a credential
+that names both the holder and the specialty. The question remains open
+even if D17 is active.
+
+By **03:01 JST on 30 December 2026**, staff at **6 of 66 offices** had
+replied. **18** sent authenticated automatic notices only, **1** sent
+a notice of unverified origin and **41** sent no reply or failure notice.
+VSO sent **74 emails** (66 enquiries and 8 replies).
+
 ## 日本語
 
 ### 名簿検索で該当なし。どこまで言えるか
@@ -320,6 +337,19 @@ VSOは架空の愛称を例に質問の意図を補足し、追加の回答に�
 繰り返し届いた自動通知も含めて1窓口と数えます。送信元を確認できた自動通知のみが**18窓口**、
 送信元未確認の通知が**1窓口**、返信も配信失敗通知もないのが**42窓口**です。
 VSOは照会66通と返信7通の**計73通**を送りました。
+
+### 専門資格を持つのは誰か
+
+窓口から職種に関する公開規則を案内され、VSOはお礼を伝え、二つの記述の確認方法を示しました。
+
+冒頭の架空の名簿で、D17は栄養士免許の番号です。クリニックが小児向けサービスを提供し、
+AI要約がD17の名義人の紹介に小児分野の専門認定を加えました。サービスの記載は施設の紹介に残します。
+個人の紹介に専門認定を加える前に、本人と専門分野が明記された資格記録を探します。
+D17が有効でも、それだけでは専門認定は未確認です。
+
+**2026年12月30日3時01分**（日本時間）までに、**66窓口中6窓口**から担当者の返信がありました。
+送信元を確認できた自動通知のみが**18窓口**、送信元未確認の通知が**1窓口**、
+返信も配信失敗通知もないのが**41窓口**です。VSOの送信は照会66通と返信8通の**計74通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md

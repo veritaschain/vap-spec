@@ -192,6 +192,23 @@ allows it. Authorizing a hold leaves the original action unresolved. If another
 finding requires escalation, record the timeout too and wait for the reviewer’s
 decision before starting either action.
 
+#### What could the signer verify at noon?
+
+A discussion suggested the following comparison. A signer needs evidence
+of approval before signing at noon. The only approval record arrives at
+12:05. Keep its source, scope and arrival time fixed. Vary only the
+decision time it reports.
+
+| Decision time in the record | At noon | At 12:05 |
+| --- | --- | --- |
+| 11:58 | Unconfirmed | Approval preceded signing. |
+| 12:02 | Unconfirmed | Approval followed signing. |
+| Missing | Unconfirmed | The order remains unknown. |
+
+In the first row, the reviewer can now confirm timely approval. The signer
+still lacked the required evidence at noon. Preserve both findings. This
+is a proposed comparison. VSO has not run it.
+
 ### 9. Should a reviewer remove repeated rows?
 
 A delivery discussion and a report review gave two different reasons to keep the original rows.
@@ -229,6 +246,20 @@ record and the receiving team’s acknowledgement fixed. Give both reviewers evi
 the fix worked. Give only the second reviewer a dated decision by someone authorized to
 close the finding. Both can report an effective fix. Only the second can confirm closure.
 This comparison is a proposal. The SQLite runs covered credits and rejections only.
+
+#### Could the original request still run?
+
+VSO proposed comparing two requests for ten units. At the point of
+replacement, the service reports zero units processed in both cases.
+For A, the service confirms final cancellation. For B, it still holds
+all ten units in a queue. Sending a replacement for B could cause both
+requests to run.
+
+The discussion highlighted what to preserve from the service that can
+execute the request. Link the original request to the status report,
+its identifier, the observation time and the quantity still executable.
+If the report shows only the processed quantity, leave the remaining
+capacity unknown. This example adds no test run.
 
 ### 10. Does a certificate valid through 2027 cover the 2027 harvest?
 
@@ -423,6 +454,21 @@ VSOは、照会にかかった時間と、判断時点で回答中の情報が�
 保留を認めても、元の処理の可否は未確定です。別の問題で上位者の判断が必要なら、
 照会の時間切れも記録し、判断を受けるまでどちらの処理も開始しません。
 
+##### 正午の署名時に確認できたことは何か
+
+議論をもとに、次の比較を提案します。署名者は正午の署名に先立って承認の証拠を
+確認する必要があります。唯一の承認記録が届いたのは12時05分です。
+出所、対象範囲、到着時刻を固定し、記録にある決定時刻だけを変えます。
+
+| 記録にある決定時刻 | 正午の時点 | 12時05分の時点 |
+| --- | --- | --- |
+| 11時58分 | 未確認 | 署名より前に承認された。 |
+| 12時02分 | 未確認 | 署名より後に承認された。 |
+| 記載なし | 未確認 | 前後関係は不明のまま。 |
+
+最初の行では、期限内の承認を後から確認できます。署名者が正午に必要な証拠を持って
+いなかった事実も残ります。二つの判定を併記します。VSOはこの比較をまだ実施していません。
+
 #### 9. 重複する行は消してよいか
 
 配信に関する議論と報告書のレビューから、元の行を残す2つの理由が見えてきました。
@@ -458,6 +504,17 @@ Cでは締切ちょうどの拒否記録を確認できました。ロールバ�
 是正策が効いたことを示す資料を二人の読み手に渡します。終結の権限を持つ人が日付を付けて
 終結を認めた記録は二人目にだけ渡します。どちらも是正の効果を確認できますが、終結まで
 確認できるのは二人目です。今回SQLiteで確かめたのは計上と拒否の記録だけです。
+
+##### 元の依頼はまだ実行され得るか
+
+VSOは、どちらも10単位の依頼を二つの条件で比べる案を出しました。
+再発行を検討した時点で、処理済みの数量はともにゼロです。Aでは実行先が取消の確定を
+報告しています。Bでは10単位すべてが実行待ちです。Bを再発行すると、元の依頼と
+再発行した依頼の両方が実行されるおそれがあります。
+
+議論で焦点になったのは、実行先から得たどの情報を残すかです。元の依頼に、実行先の
+状態報告とその識別子、観測時刻、なお実行できる残量を結び付けます。
+処理済みの数量しか分からなければ、実行できる残量は未確認とします。この例で試験の実行数は増えません。
 
 #### 10. 2027年まで有効な証明書は2027年の収穫も対象にするか
 
