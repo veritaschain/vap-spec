@@ -207,6 +207,24 @@ automatic notices, **1** sent an invitation that left receipt unconfirmed
 and **58** sent no reply or failure notice. VSO sent **82 emails**
 (75 enquiries and 7 replies). The **2** forms still concern one office.
 
+## When was the register last checked?
+
+An office explained that a saved result shows the status at the time of
+the lookup. It directed readers to its public register for a current check.
+VSO thanked the office and clarified that the question concerned a
+fictional report. No individual licence was checked.
+
+Suppose a report dated 2 June 2026 reproduces a lookup from 2 June 2025.
+The reviewer can date the lookup to 2025. To report current status,
+check the register again and record the time and result separately.
+Even if the two results agree, they leave the intervening year open.
+
+By **08:45 JST on 30 December 2026**, staff at **7 of 75 offices** had
+provided guidance. **10** offices sent only matched automatic notices,
+**1** sent an invitation that left receipt unconfirmed and **57** sent
+no reply or failure notice. VSO sent **83 emails** (75 enquiries and
+8 replies). The **2** forms still concern one office.
+
 ## 日本語
 
 ### 図面にある番号は誰のものか
@@ -383,6 +401,21 @@ VSOは照会75通と返信6通の**計81通**を送り、別に同じ窓口へ�
 6窓口すべてから案内がありました。照会と照合できた自動通知のみが**10窓口**、受信を確認できない
 招待のみが**1窓口**、返信も配信失敗通知もないのが**58窓口**です。VSOは照会75通と返信7通の
 **計82通**を送り、別に同じ窓口へフォームで**2件**提出しました。
+
+### 登録簿を最後に確認したのはいつか
+
+ある窓口から、保存した検索結果が示すのは照会時点の登録状況で、現在の状況は
+公式の公開登録簿で確認するよう案内がありました。VSOはお礼を伝え、架空の報告書に
+関する質問だったと補足しました。実在する個人の免許は調べていません。
+
+例えば、2026年6月2日付の報告書に2025年6月2日の検索結果が転載されていれば、
+登録簿の確認日は2025年6月2日です。現在の登録状況を報告するには、再度検索して
+確認日時と結果を別に記録します。2回の結果が同じでも、間の1年間の状況は未確認です。
+
+**2026年12月30日8時45分**（日本時間）までに、**75窓口中7窓口**の担当者から案内がありました。
+照会と照合できた自動通知のみが**10窓口**、受信を確認できない招待のみが**1窓口**、
+返信も配信失敗通知もないのが**57窓口**です。VSOは照会75通と返信8通の**計83通**を送り、
+別に同じ窓口へフォームで**2件**提出しました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/59e75bda7ad54711203bcab35c144e44a1a38249/experiments/decision-and-outcome-worksheet.md

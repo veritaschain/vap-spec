@@ -540,6 +540,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What if one person holds both credentials?](./disclosures/2026-12-28-vap-project-credentials.md#what-if-one-person-holds-both-credentials)
   Return to the site plan and compare each role with the credentials on record.
   ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#一人で両方の資格を持つ場合はどう読むか)).
+  [When was the register last checked?](./disclosures/2026-12-28-vap-project-credentials.md#when-was-the-register-last-checked)
+  A report can carry a new date while its licence lookup is a year old.
+  ([日本語](./disclosures/2026-12-28-vap-project-credentials.md#登録簿を最後に確認したのはいつか)).
 
 - [What does a search with no matches establish?](./disclosures/2026-12-28-vap-register-searches.md)
   Repeat a license search with one filter removed. Compare the result
