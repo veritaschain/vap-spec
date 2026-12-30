@@ -287,6 +287,25 @@ The latest referral came from a body that had sent a holiday notice.
 Delivery remained unconfirmed for **54**. VSO sent **94 emails** in
 the published exchanges (84 enquiries, 2 replacements and 8 replies).
 
+## Which field narrows the notice?
+
+A staff member asked VSO to make the question more specific. The request
+confirms that the enquiry reached the office. The technical question
+remains open.
+
+In the fictional example above, ask which field in notice B distinguishes
+the listed pack from the other pack in lot K17. Keep the lot code fixed
+and compare the sizes. Both packs match the code. Only the 200 g pack
+matches the size in B. The public page omits that field,
+so a reader cannot tell which pack the revised notice lists.
+
+By **17:58 JST on 30 December 2026**, **5 of 84 bodies** had provided
+guidance or public references, **3** had confirmed referrals and **1**
+had asked for clarification. **22** had sent notices only (21 automatic
+and one logging the enquiry). Delivery remained unconfirmed for **53**.
+VSO sent **94 emails** in the published exchanges (84 enquiries,
+2 replacements and 8 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -526,6 +545,21 @@ VSOの例では、同じ日に2本のラインが同じ製品を作り、改訂�
 公開資料の案内があり、**3機関**から取次ぎの連絡がありました。今回の機関は先に休業通知を
 送っています。通知のみは**22機関**（自動通知21機関、受付登録の通知1機関）、到達未確認は
 **54機関**です。VSOの送信は当初の照会84通、代替宛先への送信2通、返信8通の**計94通**です。
+
+### 通知の対象を絞るのはどの項目か
+
+担当者から質問を具体化してほしいとの連絡があり、照会が届いたことを確認できました。
+技術上の問いへの回答はまだありません。
+
+冒頭の架空の例なら、通知Bのどの項目を見れば、ロットK17のうち記載のある包装を
+もう一方と区別できるかを問います。ロット番号を固定して内容量を比べると、
+どちらもロット番号は一致しますが、通知Bの内容量と一致するのは200 g入りだけです。
+公開ページでは内容量が省かれているため、読者はどちらが改訂通知に載ったのかを判断できません。
+
+**2026年12月30日17時58分**（日本時間）時点の公開分では、**84機関中5機関**から説明または
+公開資料の案内があり、**3機関**から取次ぎの連絡、**1機関**から質問の具体化の依頼がありました。
+通知のみは**22機関**（自動通知21機関、受付登録の通知1機関）、到達未確認は**53機関**です。
+VSOの送信は当初の照会84通、代替宛先への送信2通、返信8通の**計94通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

@@ -1135,6 +1135,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the notice cover both production lines?](./disclosures/2026-12-26-vap-food-safety.md#does-the-notice-cover-both-production-lines)
   Match the lot and line to the revision before widening a notice to the whole day.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#通知の対象は両方の製造ラインか)).
+  [Which field narrows the notice?](./disclosures/2026-12-26-vap-food-safety.md#which-field-narrows-the-notice)
+  Hold the lot code fixed and check which pack size the revised notice lists.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#通知の対象を絞るのはどの項目か)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
