@@ -61,6 +61,28 @@ replied. One provided a source and one requested clarification.
 **43** remained unconfirmed. VSO sent **64 emails** (61 enquiries,
 1 replacement and 2 replies).
 
+## Which number belongs to the permit?
+
+A retailer enters an existing licence number on an application to
+operate elsewhere. That number identifies the licence cited on the
+form. Check the issued permit for its own identifier and look for
+a record linking the two.
+
+An office explained that the public list needed for that comparison
+was unavailable. VSO thanked the office. The link remains unverified.
+
+A further reply described how to request records. VSO requested none.
+For two printouts with the same licence number and effective date,
+a later print date alone cannot establish an amendment. Check for a
+change in the terms or a record of the amendment.
+
+By **23:16 JST on 30 December 2026**, staff at **4 of 61 desks** had
+replied, including the earlier request for clarification. The question
+about the printed document remains open. **16 desks** sent only
+automatic replies (**18 messages**). Delivery to **41** remained
+unconfirmed. VSO sent **66 emails** (61 enquiries, 1 replacement
+and 4 replies).
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -118,6 +140,24 @@ VSOは酒類の免許・許可を所管する61窓口へ、架空の事例を使
 **2026年12月30日22時05分**（日本時間）までに、**61窓口中2窓口**から担当者の返信がありました。
 一方は参照先の案内、もう一方は質問の具体化の依頼です。自動返信のみは**16窓口**（**18通**）、
 到達未確認は**43窓口**です。VSOの送信は照会61通、代替宛先への送信1通、返信2通の**計64通**です。
+
+### その番号はどの許可を指すか
+
+小売店が別の場所で営業するため、申請書に既存の免許番号を記入したとします。
+その番号が指すのは申請書で参照した免許です。発行された許可証の番号を確認し、
+両方の番号を結び付ける記録を探します。
+
+照合に必要な一覧は公開されていないとの回答があり、VSOはお礼を伝えました。
+番号の対応関係は未確認です。
+
+別の窓口からは記録の請求方法を案内されましたが、VSOは請求していません。
+免許番号と効力発生日が同じ印刷物が複数ある場合、印刷日が新しいだけでは
+免許の内容が変わったか分かりません。条件の違いや変更の記録を確認します。
+
+**2026年12月30日23時16分**（日本時間）までに、**61窓口中4窓口**から担当者の返信がありました。
+先に届いた質問の確認依頼を含み、印刷した書類の種別については回答待ちです。
+自動返信のみは**16窓口**（**18通**）、到達未確認は**41窓口**です。
+VSOの送信は照会61通、代替宛先への送信1通、返信4通の**計66通**です。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists

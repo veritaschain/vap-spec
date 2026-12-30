@@ -77,6 +77,25 @@ sent an automatic notice. **14 desks** sent automatic notices only and
 include the acknowledgement on the replacement route. VSO sent
 **53 emails** (51 enquiries, 1 replacement and 1 reply).
 
+## Which record connects the two terms?
+
+An office explained that its search shows the current or most recent
+commission. A matching name with different numbers leaves the link
+between terms unresolved. The office later described a records request
+procedure. VSO clarified that the example was fictional and requested
+no records.
+
+Another office explained that providers keep records of individual
+acts on the corresponding platforms. VSO thanked the office. A record
+of an in-person electronic act cannot establish registration for remote
+acts. Whether a public entry lists both registrations remains open.
+
+By **23:13 JST on 30 December 2026**, **3 of 51 desks** had sent
+**4 staff replies**. **14** sent automatic notices only and **34**
+had no reply or notice. The **17 automatic messages from 15 desks**
+include a desk that later replied. VSO sent **56 emails** (51 enquiries,
+1 replacement and 4 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -149,6 +168,21 @@ include the acknowledgement on the replacement route. VSO sent
 この窓口は先に自動通知を送っていました。自動通知のみは**14窓口**、返信も通知もないのは
 **36窓口**です。**15窓口からの自動通知17通**には、代替宛先からの受領通知も含まれます。
 VSOの送信は照会51通、代替宛先への送信1通、返信1通の**計53通**です。
+
+### 二つの任期を結び付ける記録はあるか
+
+ある窓口によると、検索で分かるのは現在または直近の任命情報です。氏名が一致しても、
+番号が違う場合は過去の任期と今の任期がつながるか分かりません。続いて記録の請求方法を
+案内されたため、VSOは架空の事例だと説明し、個別記録は請求しませんでした。
+
+別の窓口からは、個々の行為の記録を各方式のサービス提供者が保管すると説明があり、
+VSOはお礼を伝えました。対面で電子的に公証した記録から、遠隔公証の登録まであるとは
+判断できません。公開情報で両方の登録を確認できるかは未確認です。
+
+**2026年12月30日23時13分**（日本時間）までに、**51窓口中3窓口**から
+担当者の返信が**4通**ありました。自動通知のみは**14窓口**、返信も通知もないのは
+**34窓口**です。**15窓口からの自動通知17通**には、後に担当者が返信した窓口も含みます。
+VSOの送信は照会51通、代替宛先への送信1通、返信4通の**計56通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

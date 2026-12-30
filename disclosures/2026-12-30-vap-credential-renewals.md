@@ -47,6 +47,19 @@ VeritasChain Standards Organization (VSO) sent 57 individual technical enquiries
 
 As of 17:26:13 JST on 30 December 2026, no staff answer had been identified. The Australian Capital Territory email was rejected. The two official forms above resolved the question about application categories. We did not resend it to the address for lodging applications. No conclusion about delivery to the other desks, formal acceptance, technical evaluation or endorsement follows from the send count.
 
+## Can a reminder establish the expiry date?
+
+One office explained that it verifies agencies individually and
+currently has no public list. VSO thanked the office and requested
+no individual check. In the exercise, a dated reminder tells the
+reviewer when the notice went out. Leave the expiry date open until
+a source identifies the licence and the period it covers.
+
+By **23:11 JST on 30 December 2026**, staff at **1 of 57 desks** had
+replied. **14** sent automatic notices only, **1** email failed and
+delivery to **41** remained unconfirmed. VSO sent **58 emails**
+(57 enquiries and 1 reply).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -95,6 +108,16 @@ VSOは警備業・民間調査業の資格記録について、架空の例を�
 | **合計** | **57** | **14** | **1** |
 
 2026年12月30日17時26分13秒（日本時間）時点で、担当者の個別回答は確認していない。豪州首都特別地域宛ては受信拒否となった。申請区分は上記の公式様式で確認できたため、申請書提出用のメールアドレスには再送していない。送信数から、ほかの窓口への到達、正式受理、技術評価、推奨の有無は判断できない。
+
+### 更新案内から有効期限を特定できるか
+
+ある窓口によると、事業者ごとの確認には応じているが、現時点で公開一覧はない。
+VSOはお礼を伝え、個別の照会は依頼しなかった。演習では、更新案内の発送日が分かっても、
+対象の事業者免許とその有効期間を示す資料が見つかるまで、有効期限は未確認とする。
+
+**2026年12月30日23時11分**（日本時間）までに、**57窓口中1窓口**から担当者の返信があった。
+自動通知のみは**14窓口**、不達は**1通**、到達未確認は**41窓口**だった。
+VSOの送信は照会57通と返信1通の**計58通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence

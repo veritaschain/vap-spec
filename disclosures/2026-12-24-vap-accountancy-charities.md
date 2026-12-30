@@ -373,6 +373,19 @@ By **19:00 JST on 30 December 2026**, **7 enquiries** in group 7 had drawn
 VSO sent **262 emails** (242 enquiries and 20 follow-ups) and submitted
 **3 forms**. The latest exchange concerns an existing enquiry.
 
+## Has the exercise been reviewed?
+
+Staff confirmed receipt of the letter and said they would respond
+after review. VSO thanked them. A reviewer can now mark the letter
+as received. The question about teaching the invoice exercise
+remains open.
+
+By **23:11 JST on 30 December 2026**, **7 enquiries** in group 7 had
+drawn **11 staff emails**. Across all groups, **14 enquiries** had
+drawn **21 staff emails** and **1 web reply**, for **22 staff replies**.
+VSO sent **263 emails** (242 enquiries and 21 follow-ups) and submitted
+**3 forms**. The new receipt concerns an existing enquiry.
+
 ## 日本語
 
 ### 500ドルの請求書から、学校に届いた教材の数は分かるか
@@ -677,6 +690,16 @@ VSOは、署名済みのPDFをメールで提出できるか、原本の郵送�
 全7回では、照会**14件**に対する担当者の回答はメール**20通**とウェブ経由の**1件**を合わせて
 **計21件**です。VSOは照会242通と追加連絡20通の**計262通**を送り、別にフォームで**3件**提出しました。
 今回のやり取りは既存の照会に含めています。
+
+### 演習の検討は終わったか
+
+担当者から、書簡を受領し、検討後に回答するとの連絡がありました。VSOはお礼を伝えました。
+書簡の受領を確認できたので、請求書の演習が教材として役立つかについては回答を待ちます。
+
+**2026年12月30日23時11分**（日本時間）までに、第7群では照会**7件**に対し担当者から
+メールが**11通**届きました。全体では照会**14件**に対して担当者からメール**21通**、
+ウェブ経由の回答**1件**があり、合わせて**22件**です。VSOは照会242通と追加連絡21通の
+**計263通**を送り、別にフォームで**3件**提出しました。受領連絡は既存の照会に含めています。
 
 [draft]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/9984c845f30d51b8d244d25b5a31b4a757617996/experiments/invoice-review/worksheet.md

@@ -391,6 +391,21 @@ a timing notice of uncertain origin and **63** had sent no reply or
 failure notice. VSO sent **134 emails** (112 enquiries, 21 replies and
 1 resend). Delivery of the earlier resend remains unconfirmed.
 
+## Which names does the holder use?
+
+The office that asked for clarification about an agency name explained
+where to find the other names a business uses. VSO thanked the office.
+Compare the name on the booking page with the names listed for the
+holder. A similar spelling alone leaves the link open. Even an exact
+name match leaves the branch and booking date to check.
+
+By **23:11 JST on 30 December 2026**, staff had replied from **20 of
+112 offices**. The follow-up came from an office already counted.
+An automatic receipt adds no staff reply. **28** offices sent automatic
+notices only, **1** sent a timing notice of uncertain origin and **63**
+had no reply or failure notice. VSO sent **135 emails** (112 enquiries,
+22 replies and 1 resend). Delivery of the resend remains unconfirmed.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -722,6 +737,19 @@ VSOは公開資料を案内してくれた窓口にお礼を伝え、支店の�
 自動通知のみが**28窓口**、回答時期の案内が自動送信か不明なのが**1窓口**、
 返信も不達通知もないのが**63窓口**です。VSOの送信は照会112通、返信21通、再送1通の
 **計134通**です。先に再送したメールの到達は引き続き未確認です。
+
+### 免許名義人が使う別名はどこで確認できるか
+
+代理店名について質問の補足を求めた窓口から、事業者が使う別名の掲載場所について
+回答があり、VSOはお礼を伝えました。予約ページの名称を、免許名義人の登録情報に
+載っている別名と照合します。表記が似ているだけなら対応関係は未確認です。
+名称が完全に一致しても、支店と予約日の確認は別に必要です。
+
+**2026年12月30日23時11分**（日本時間）までに、**112窓口中20窓口**から担当者の返信がありました。
+今回は集計済みの窓口からの続報です。自動受付は担当者の返信に含めません。
+自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
+返信も不達通知もないのは**63窓口**です。VSOの送信は照会112通、返信22通、再送1通の
+**計135通**です。再送分の到達は引き続き未確認です。
 
 [register]: https://www.tia.org.hk/en/travel-agents.html
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

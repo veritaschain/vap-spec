@@ -47,6 +47,25 @@ As of 13:39:06 JST on 30 December 2026, two of the original emails had failed. W
 
 The 15 automatic replies exclude the two delivery failures. No staff answer had been identified. The exercise draws on published guidance. Delivery to all offices, formal acceptance, technical review and endorsement remain unconfirmed.
 
+## Where did the search filters go?
+
+An office explained that each export retains its own search criteria.
+A new search starts without the earlier selections. VSO thanked the
+office and explained how the reviewer would compare the files.
+
+Read the criteria in both files before comparing their rows. A dealer
+may continue operating under conditions. A filter that excludes that
+category can remove a row while the dealer remains licensed. If both
+the filter and the search time changed, the files alone cannot tell
+which change explains the absence.
+
+By **23:11 JST on 30 December 2026**, staff at **1 of 48 desks** had
+replied after an automatic notice. **14** sent automatic notices only.
+For **33** there was no reply on the current route. The automatic
+receipt after VSO’s thanks brings the number of automatic notices to **16**
+from **15 desks**. VSO sent **51 emails** (48 enquiries, 2 replacements
+and 1 reply).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -95,6 +114,20 @@ VeritasChain Standards Organization（VSO）は、AIの要約と公開記録を�
 2026年12月30日13時39分06秒（日本時間）時点で、初回の2通に不達通知が届いた。[サウスカロライナ州][sc]と[ウェストバージニア州][wv]の現行窓口に各1通を再送し、送信数は計50通となった。前者からは受信を知らせる自動返信があり、後者は返信待ち。ペンシルベニア州では別のシステムを案内されたが、追加の問い合わせ票は送信していない。
 
 自動返信15通の集計から不達通知2通は除いた。担当者からの個別回答はまだ確認できていない。演習は各機関の公開資料を基に作成した。全件の到達、正式受理、技術評価、推奨はいずれも未確認である。
+
+### 検索条件はどこに残るか
+
+担当者によると、検索条件は出力ファイルごとに残り、次の検索画面には引き継がれない。
+VSOはお礼を伝え、ファイルの比較方法を説明した。
+
+行を見比べる前に、両ファイルの検索条件を読む。条件付きで営業を続けられる販売店は、
+その区分を除外すると登録上の資格が続いていても一覧から消える。検索時点と抽出条件がともに
+変わっていた場合、どちらが原因かはファイルだけでは決められない。
+
+**2026年12月30日23時11分**（日本時間）までに、**48窓口中1窓口**から自動通知に続き
+担当者の返信が届いた。自動通知のみは**14窓口**、現行の宛先で返信を確認できないのは
+**33窓口**だった。VSOのお礼に対する自動受付を含め、自動通知は**15窓口から計16通**。
+VSOの送信は照会48通、宛先変更2通、返信1通の**計51通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

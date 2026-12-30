@@ -66,6 +66,20 @@ sent automatic notices only, including one where staff access still
 requires account setup. Delivery to **24** remained unconfirmed.
 VSO sent **28 emails** (27 enquiries and 1 reply).
 
+## Which permit does the listing show?
+
+A second office supplied the lookup and said it had no field guide.
+VSO thanked the office. If a directory groups several kinds of outlet
+together, copy the permit description from the individual entry. Where
+the description is missing, the directory heading alone cannot establish
+that the outlet is a pharmacy.
+
+By **23:11 JST on 30 December 2026**, staff at **2 of 27 desks** had
+replied. **2 desks** sent **3 automatic notices** between them. One
+sent an account setup notice and later a ticket receipt. The receipt
+leaves staff access and review unconfirmed. Delivery to **23** remained
+unconfirmed. VSO sent **29 emails** (27 enquiries and 2 replies).
+
 ## 日本語
 
 ### 薬局の登録が「非アクティブ」なら、店舗は閉店したのか
@@ -126,6 +140,17 @@ VSOは表示項目を説明してくれた窓口にお礼を伝えました。**
 までに、**27窓口中1窓口**から担当者の返信がありました。自動通知のみの**2窓口**には、
 担当者が照会を読むためにアカウント登録が必要な1窓口が含まれます。到達未確認は**24窓口**です。
 VSOの送信は照会27通と返信1通の**計28通**です。
+
+### 一覧から許可の種類を特定できるか
+
+別の窓口から検索先の案内があり、項目の解説書は用意していないとの回答を得ました。
+VSOはお礼を伝えました。複数の業態を含む一覧では、個別の登録欄から許可種別を
+転記します。種別が空欄なら、一覧の見出しだけで薬局と判断することはできません。
+
+**2026年12月30日23時11分**（日本時間）までに、**27窓口中2窓口**から担当者の返信がありました。
+自動通知のみは**2窓口、計3通**です。登録案内の後に受付通知を送った窓口があります。
+担当者が照会を閲覧し、内容を検討したかは未確認です。到達未確認は**23窓口**です。
+VSOの送信は照会27通と返信2通の**計29通**です。
 
 [ny]: https://www.op.nysed.gov/services/verifications/online-verification-searches
 [tx]: https://www.pharmacy.texas.gov/DBSEARCH/phy_search.asp

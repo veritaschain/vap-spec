@@ -75,6 +75,19 @@ replied. **14** other desks had sent only automatic notices. For **30**,
 VSO had seen no reply or failure notice. VSO sent **46 emails**
 (45 enquiries and 1 reply).
 
+## Who performed the test?
+
+An office explained that an approved company selected by the customer
+performs the annual test. The company’s forms go to the office for
+review. VSO thanked the office and distinguished three events in the
+example. A test report identifies the tester. A filing receipt can
+document submission. A visit by an inspector still needs a dated
+record for the same elevator.
+
+By **23:11 JST on 30 December 2026**, staff at **2 of 45 desks** had
+replied. **14** sent automatic notices only and **29** had no reply
+or failure notice. VSO sent **47 emails** (45 enquiries and 2 replies).
+
 ## 日本語
 
 ### 同じ住所のエレベーター2基。検査を受けたのはどちらか
@@ -145,6 +158,17 @@ VSO had seen no reply or failure notice. VSO sent **46 emails**
 **2026年12月30日10時06分**（日本時間）までに、**45窓口中1窓口**から担当者の返信があった。
 ほかに自動通知のみが**14窓口**、返信も配信失敗通知もないのが**30窓口**である。
 VSOの送信は照会45通と返信1通の**計46通**である。
+
+### 試験を実施したのは誰か
+
+ある窓口によると、年次試験を実施するのは利用者が選んだ認定事業者で、
+窓口は提出された書類を審査する。VSOはお礼を伝え、演習で扱う三つの出来事を区別した。
+試験報告書で実施者を、受付記録で書類の提出を確かめる。検査官の訪問を確認するには、
+同じ機器について訪問日を示す記録が別途必要になる。
+
+**2026年12月30日23時11分**（日本時間）までに、**45窓口中2窓口**から担当者の返信があった。
+自動通知のみは**14窓口**、返信も不達通知もないのは**29窓口**だった。
+VSOの送信は照会45通と返信2通の**計47通**だった。
 
 [device]: https://www.nyc.gov/site/buildings/safety/elevator-frequently-asked-questions.page
 [portal]: https://www.nyc.gov/site/buildings/industry/dob-now-safety-elevator-faqs.page

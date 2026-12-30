@@ -61,6 +61,25 @@ VSO sent 50 individual technical questions about insurance registers and licensi
 
 The notices included holiday closures, response estimates and routing guidance. At the cutoff on 30 December 2026 we had seen no substantive replies or delivery failure notices for this group. We cannot confirm delivery to every desk, formal acceptance, technical evaluation or endorsement. The examples above use published guidance available before the enquiries.
 
+## Which insurer appointed the producer?
+
+An office identified the public lookup and explained that the insurer
+reports the end of an appointment. VSO thanked the office. For a past
+quote, find a dated record connecting that insurer to that producer
+on the quote date. A current licence alone leaves the relationship on
+that day unverified. The reply did not establish whether all historical
+end dates appear in the public view.
+
+Another office pointed to appointment details in a public record.
+VSO thanked the office. If the summary view shows only licence status,
+check the detailed entry before concluding that the producer has no
+appointments. This check does not require private account access.
+
+By **23:16 JST on 30 December 2026**, staff at **2 of 50 desks** had
+replied. One had already sent a notice. **19** sent only automatic
+or routine notices and **29** had no reply or failure notice. VSO
+sent **52 emails** (50 enquiries and 2 replies).
+
 ## 日本語
 
 ### 「Inactive」は保険募集人の免許切れを意味するか
@@ -122,6 +141,21 @@ The notices included holiday closures, response estimates and routing guidance. 
 | **合計** | **50** | **20** |
 
 2026年12月30日10時27分25秒（日本時間）時点で、年末の休業、回答の目安、連絡先などの案内が届いた。この50通について個別の質問への回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。検証例には照会前から公開されていた資料を使った。
+
+### どの保険会社が募集人を選任したか
+
+ある窓口から公開検索の案内と、選任の終了は保険会社が届け出るとの説明を受け、
+VSOはお礼を伝えた。過去の見積もりでは、見積日にその保険会社と募集人を結び付ける
+日付入りの記録を探す。現在の免許だけでは当日の選任関係は分からない。過去の終了日が
+すべて公開画面に表示されるかは今回の回答では確認できなかった。
+
+別の窓口からは、選任情報を公開記録の詳細画面で確認できるとの案内があり、VSOは
+お礼を伝えた。一覧に免許の状態しか表示されていなくても、選任なしと判断する前に
+詳細画面を確認する。この確認に本人用アカウントへのアクセスは必要ない。
+
+**2026年12月30日23時16分**（日本時間）までに、**50窓口中2窓口**から担当者の返信が届いた。
+うち一方は先に通知を送っていた。自動通知や定型連絡のみは**19窓口**、返信も不達通知も
+ないのは**29窓口**だった。VSOの送信は照会50通と返信2通の**計52通**だった。
 
 [ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
 [il]: https://idoi.illinois.gov/companies/agent-lookup.html

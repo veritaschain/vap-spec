@@ -52,6 +52,23 @@ As of 20:13 JST, Hong Kong Customs had automatically acknowledged one email. The
 
 These counts describe contact points. The earlier lender-register reply is outside the 22. The exercise is illustrative and makes no claim of regulatory approval or endorsement. The [VAP v1.2.0 Draft 3 specification][spec] is unchanged.
 
+## When did control change?
+
+An office pointed to a checklist and the applicable legislation. VSO
+thanked the office. The references describe the process. They leave
+the date of any particular transfer open.
+
+Suppose an application gives a proposed transfer date. The reviewer
+can record the filing and any later approval separately. To date the
+change itself, look for evidence that the transaction closed and
+check when the transfer took effect.
+
+By **23:11 JST on 30 December 2026**, staff at **1 of 22 desks** had
+replied. **2** sent only automatic confirmations and delivery to **19**
+remained unconfirmed. VSO sent **22 emails** (21 enquiries and 1 reply)
+and submitted **1 form**. The form confirmation and receipt concern
+the same enquiry.
+
 ## 日本語
 
 ### 店頭に掲示された証明書は、誰の免許を示すか
@@ -85,6 +102,19 @@ AIが「北店と南店はそれぞれ自社の送金業免許を持つ」と要
 日本時間20:13までに香港海關から自動受付が届き、カナダ銀行では送信完了画面と受付メールを確認しました。後者は同じ照会のため1件と数えます。残る20件は到達未確認です。今回の22件について、不達通知や担当者による内容面の回答は確認されていません。
 
 22件は今回の照会窓口の数です。マン島からの回答は別件です。当局による承認や推奨を示すものではありません。[VAP v1.2.0 Draft 3の仕様][spec]に変更はありません。
+
+### 経営権が移ったのはいつか
+
+窓口から手続きのチェックリストと法令の案内があり、VSOはお礼を伝えました。
+これらの資料から分かるのは手続きの流れです。個別の取引の効力発生日は未確認です。
+
+例えば、申請書に将来の譲渡予定日が記載されているとします。申請日と、その後に
+承認された場合の承認日を別々に記録します。経営権の移転日を確かめるには、
+取引の完了を示す資料を探し、譲渡の効力がいつ発生したかを確認します。
+
+**2026年12月30日23時11分**（日本時間）までに、**22窓口中1窓口**から担当者の返信がありました。
+自動通知のみは**2窓口**、到達未確認は**19窓口**です。VSOは照会21通と返信1通の
+**計22通**を送り、別にフォームで**1件**提出しました。完了画面と受付メールは同じ照会に対応します。
 
 [nc]: https://nccob.nc.gov/financial-institutions/money-transmitters/money-transmitter-frequently-asked-questions
 [app]: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/

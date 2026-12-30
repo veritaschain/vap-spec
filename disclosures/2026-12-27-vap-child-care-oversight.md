@@ -150,6 +150,20 @@ enquiry automatically. **19** offices had sent only automatic notices,
 no reply or failure notice. VSO sent **97 emails** (92 enquiries and
 5 replies).
 
+## What did the helpdesk log?
+
+An office that had already sent a closure notice later sent a standard
+confirmation that it had logged the enquiry. VSO counted the office once and sent no
+reply. In the training example, even a dated receipt for the renewal
+application would leave the start of the renewed term open. Look for
+the effective date on the licence or the renewal decision.
+
+At **23:11 JST on 30 December 2026** the totals were unchanged. Staff at
+**4 of 92 offices** sent **5 replies**. **19** offices sent only automatic
+notices, **1** sent a timing notice of uncertain origin and **68** had
+no reply or failure notice. VSO sent **97 emails** (92 enquiries and
+5 replies).
+
 ## 日本語
 
 ### 検査担当者が改善を確認したのはどちらか
@@ -273,6 +287,17 @@ VSOの送信は照会92通と返信4通の**計96通**です。
 **2026年12月30日10時06分**（日本時間）までに、**92窓口中4窓口**から担当者の返信が**計5通**届きました。
 今回の窓口からは先に自動受信確認が届いていました。自動通知のみが**19窓口**、
 自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**68窓口**です。
+VSOの送信は照会92通と返信5通の**計97通**です。
+
+### 窓口に登録されたのは何か
+
+休業の自動案内を送った窓口から、照会を登録した旨の定型通知が届きました。
+VSOは同じ窓口を重複計上せず、返信していません。演習でも、更新申請の受付日に
+新しい許可期間が始まったとは限りません。許可証や更新決定書で効力発生日を確認します。
+
+**2026年12月30日23時11分**（日本時間）時点で集計に変更はありません。
+**92窓口中4窓口**から担当者の返信が**5通**ありました。自動通知のみは**19窓口**、
+回答時期の案内が自動送信か不明なのは**1窓口**、返信も不達通知もないのは**68窓口**です。
 VSOの送信は照会92通と返信5通の**計97通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/spec/v1.2/VAP_Framework_Specification.md
