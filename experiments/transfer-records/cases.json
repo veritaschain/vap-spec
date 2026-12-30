@@ -1,0 +1,233 @@
+{
+  "description": "Fictional observations only. Each record supports a limited statement on its asOf date. available is the first day the reviewer could use that copy. Dates use a single calendar.",
+  "records": [
+    {
+      "id": "LIC",
+      "kind": "licenceEntry",
+      "issuer": "supervisor",
+      "holder": "L",
+      "asOf": "2026-10-06",
+      "available": "2026-10-06"
+    },
+    {
+      "id": "A",
+      "kind": "delegationNotice",
+      "issuer": "L",
+      "principal": "L",
+      "operator": "S",
+      "site": "North",
+      "asOf": "2026-10-06",
+      "available": "2026-10-06"
+    },
+    {
+      "id": "B",
+      "kind": "delegationNotice",
+      "issuer": "L",
+      "principal": "L",
+      "operator": "S",
+      "site": "South",
+      "asOf": "2026-10-06",
+      "available": "2026-10-11"
+    },
+    {
+      "id": "APP",
+      "kind": "applicantList",
+      "issuer": "supervisor",
+      "provider": "P",
+      "asOf": "2026-10-06",
+      "available": "2026-10-06"
+    },
+    {
+      "id": "REG",
+      "kind": "registry",
+      "issuer": "supervisor",
+      "provider": "P",
+      "asOf": "2026-10-10",
+      "available": "2026-10-10"
+    },
+    {
+      "id": "WEB",
+      "kind": "webSearch",
+      "issuer": "searchService",
+      "query": "Q",
+      "result": "noMatch",
+      "asOf": "2026-10-06",
+      "available": "2026-10-06"
+    },
+    {
+      "id": "BOOK",
+      "kind": "inspection",
+      "issuer": "reviewer",
+      "entry": "Q",
+      "asOf": "2026-10-10",
+      "available": "2026-10-10"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "claim": "listedLicensee",
+      "holder": "L",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-06",
+      "records": [
+        "LIC",
+        "A"
+      ],
+      "expected": [
+        "LIC"
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "listedLicensee",
+      "holder": "S",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-06",
+      "records": [
+        "LIC",
+        "A"
+      ],
+      "expected": []
+    },
+    {
+      "id": "C3",
+      "claim": "documentedDelegate",
+      "principal": "L",
+      "operator": "S",
+      "site": "North",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-06",
+      "records": [
+        "LIC",
+        "A"
+      ],
+      "expected": [
+        "LIC",
+        "A"
+      ]
+    },
+    {
+      "id": "C4",
+      "claim": "documentedDelegate",
+      "principal": "L",
+      "operator": "S",
+      "site": "South",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-06",
+      "records": [
+        "LIC",
+        "A",
+        "B"
+      ],
+      "expected": []
+    },
+    {
+      "id": "C5",
+      "claim": "documentedDelegate",
+      "principal": "L",
+      "operator": "S",
+      "site": "South",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-11",
+      "records": [
+        "LIC",
+        "A",
+        "B"
+      ],
+      "expected": [
+        "LIC",
+        "B"
+      ]
+    },
+    {
+      "id": "C6",
+      "claim": "documentedDelegate",
+      "principal": "L",
+      "operator": "S",
+      "site": "North",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-06",
+      "records": [
+        "A"
+      ],
+      "expected": []
+    },
+    {
+      "id": "P1",
+      "claim": "appearsOnRegistry",
+      "provider": "P",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-06",
+      "records": [
+        "APP"
+      ],
+      "expected": []
+    },
+    {
+      "id": "P2",
+      "claim": "appearsOnRegistry",
+      "provider": "P",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-10",
+      "records": [
+        "APP",
+        "REG"
+      ],
+      "expected": []
+    },
+    {
+      "id": "P3",
+      "claim": "appearsOnRegistry",
+      "provider": "P",
+      "on": "2026-10-10",
+      "cutoff": "2026-10-10",
+      "records": [
+        "APP",
+        "REG"
+      ],
+      "expected": [
+        "REG"
+      ]
+    },
+    {
+      "id": "R1",
+      "claim": "webSearchMiss",
+      "query": "Q",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-06",
+      "records": [
+        "WEB"
+      ],
+      "expected": [
+        "WEB"
+      ]
+    },
+    {
+      "id": "R2",
+      "claim": "entrySeenAtInspection",
+      "entry": "Q",
+      "on": "2026-10-06",
+      "cutoff": "2026-10-10",
+      "records": [
+        "WEB",
+        "BOOK"
+      ],
+      "expected": []
+    },
+    {
+      "id": "R3",
+      "claim": "entrySeenAtInspection",
+      "entry": "Q",
+      "on": "2026-10-10",
+      "cutoff": "2026-10-10",
+      "records": [
+        "WEB",
+        "BOOK"
+      ],
+      "expected": [
+        "BOOK"
+      ]
+    }
+  ]
+}
