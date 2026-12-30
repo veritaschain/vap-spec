@@ -406,6 +406,23 @@ notices only, **1** sent a timing notice of uncertain origin and **63**
 had no reply or failure notice. VSO sent **135 emails** (112 enquiries,
 22 replies and 1 resend). Delivery of the resend remains unconfirmed.
 
+## Who sold this booking?
+
+A traveller sees a company listed as a wholesaler and asks who
+sold the trip. The listing describes one role. Look for the retail
+seller on the booking confirmation or agreement. If the documents
+identify only the wholesaler, the seller remains unresolved.
+
+An office directed VSO to public guidance and described the limits
+of its remit. VSO thanked the office and clarified that the exercise
+uses a fictional booking. The office did not assess a business model.
+
+By **03:03 JST on 31 December 2026**, staff at **21 of 112 offices**
+had replied. **28** sent automatic notices only, **1** sent a timing
+notice of uncertain origin and **62** had no reply or failure notice.
+VSO sent **136 emails** (112 enquiries, 23 replies and 1 resend).
+Delivery of the earlier resend remains unconfirmed.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -750,6 +767,20 @@ VSOは公開資料を案内してくれた窓口にお礼を伝え、支店の�
 自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
 返信も不達通知もないのは**63窓口**です。VSOの送信は照会112通、返信22通、再送1通の
 **計135通**です。再送分の到達は引き続き未確認です。
+
+### この予約の販売者は誰か
+
+旅行者が卸売業者として登録された会社を見つけ、この旅行の販売者を調べるとします。
+登録で確認できるのは卸売の立場です。小売の販売者は予約確認書や契約書で調べます。
+卸売業者しか記載されていなければ、販売者は未確認です。
+
+ある窓口から公開案内と所管範囲の説明がありました。VSOはお礼を伝え、架空の予約を
+使った演習だと補足しました。窓口は事業モデルの評価を行っていません。
+
+**2026年12月31日3時03分**（日本時間）までに、**112窓口中21窓口**から担当者の返信が
+ありました。自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
+返信も不達通知もないのは**62窓口**です。VSOの送信は照会112通、返信23通、再送1通の
+**計136通**です。先に再送したメールの到達は引き続き未確認です。
 
 [register]: https://www.tia.org.hk/en/travel-agents.html
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

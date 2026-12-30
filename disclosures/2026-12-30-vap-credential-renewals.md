@@ -60,6 +60,21 @@ replied. **14** sent automatic notices only, **1** email failed and
 delivery to **41** remained unconfirmed. VSO sent **58 emails**
 (57 enquiries and 1 reply).
 
+## Did a name change create a second registration?
+
+A renewal form lists a previous name and a current name. A summary
+counts two registrations. Keep both names and look for an identifier
+or a dated record linking the entries across renewal. The two names
+alone cannot establish the number of registrations.
+
+An office forwarded the question for review. VSO thanked the office
+and is waiting to hear which identifier, if any, a reviewer can use.
+
+By **03:03 JST on 31 December 2026**, staff at **2 of 57 desks** had
+replied, including the referral. **14** sent automatic notices only,
+**1** email failed and delivery to **40** remained unconfirmed.
+VSO sent **59 emails** (57 enquiries and 2 replies).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -118,6 +133,19 @@ VSOはお礼を伝え、個別の照会は依頼しなかった。演習では�
 **2026年12月30日23時11分**（日本時間）までに、**57窓口中1窓口**から担当者の返信があった。
 自動通知のみは**14窓口**、不達は**1通**、到達未確認は**41窓口**だった。
 VSOの送信は照会57通と返信1通の**計58通**だった。
+
+### 氏名の変更で登録が増えたといえるか
+
+更新書類に変更前と変更後の氏名があり、要約が登録を二件と数えたとする。
+両方の氏名を残し、更新前後の登録を結び付ける識別番号や日付入りの記録を探す。
+氏名が二つあるだけでは登録件数を決められない。
+
+ある窓口が照会を担当者に転送した。VSOはお礼を伝え、照合に利用できる
+識別番号があるかどうかの回答を待っている。
+
+**2026年12月31日3時03分**（日本時間）までに、転送の連絡を含めて**57窓口中2窓口**から
+担当者の返信があった。自動通知のみは**14窓口**、不達は**1通**、到達未確認は
+**40窓口**だった。VSOの送信は照会57通と返信2通の**計59通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence

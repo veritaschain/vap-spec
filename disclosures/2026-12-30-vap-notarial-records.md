@@ -150,6 +150,25 @@ By **02:05 JST on 31 December 2026**, **8 of 51 desks** had sent
 had no reply or notice. VSO sent **61 emails** (51 enquiries,
 1 replacement and 9 replies).
 
+## Was the notary listed six months ago?
+
+A reviewer searches today’s list and finds no entry. An office
+explained that it updates its list daily and keeps no archive of
+earlier lists. It can take enquiries about a particular commission.
+VSO thanked the office and explained that the exercise uses a
+fictional person. No individual lookup was requested.
+
+Keep two questions separate. An earlier copy can show what the
+list displayed. A commission history may establish the person’s
+status on that date. A search today settles neither question.
+
+By **03:03 JST on 31 December 2026**, **9 of 51 desks** had sent
+**11 staff messages**. These include a closing courtesy from an
+office already counted. It added no finding and VSO had already
+sent thanks. **13** sent automatic notices only and **29** had
+no reply or notice. VSO sent **62 emails** (51 enquiries,
+1 replacement and 10 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -280,6 +299,20 @@ VSOはお礼を伝え、冒頭の例に当てはめました。検索だけで�
 **2026年12月31日2時05分**（日本時間）までに、**51窓口中8窓口**から担当者の返信が
 **9通**ありました。自動通知のみは**13窓口**、返信も通知もないのは**30窓口**です。
 VSOの送信は照会51通、代替宛先への送信1通、返信9通の**計61通**です。
+
+### 半年前に公証人名簿に載っていたか
+
+今日の名簿で名前が見つからなかったとします。ある窓口によると、名簿は毎日更新され、
+過去の版は保存していません。個別の任命履歴については照会を受け付けています。
+VSOはお礼を伝え、架空の人物を使う演習なので個別調査は依頼しませんでした。
+
+当時の名簿があれば、その日に何が掲載されていたかを確認できます。任命履歴は
+当日の資格の有無を確かめる手がかりになります。今日の検索だけではどちらも判断できません。
+
+**2026年12月31日3時03分**（日本時間）までに、**51窓口中9窓口**から担当者の連絡が
+**11通**ありました。このうち集計済みの窓口からの結びの挨拶には新しい知見がなく、
+VSOはすでにお礼を伝えていました。自動通知のみは**13窓口**、返信も通知もないのは
+**29窓口**です。VSOの送信は照会51通、代替宛先への送信1通、返信10通の**計62通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

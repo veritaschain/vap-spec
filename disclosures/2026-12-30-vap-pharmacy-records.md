@@ -113,6 +113,23 @@ replied. **2 desks** sent only automatic notices (**3 messages**)
 and delivery to **20** remained unconfirmed. VSO sent **32 emails**
 (27 enquiries and 5 replies).
 
+## Does this number belong to the pharmacy?
+
+A summary assigns a pharmacist’s licence number to the pharmacy
+where the person works. An office explained that it licenses
+people and facilities separately and uses different initial
+letters for their numbers. VSO thanked the office.
+
+Use the prefix as a clue in that register. Check the full number,
+record type and holder together. A match to a pharmacist leaves
+the facility’s registration open.
+
+By **03:03 JST on 31 December 2026**, staff at **6 of 27 desks**
+had replied. The latest desk sent automatic receipts for both the
+enquiry and VSO’s reply. **1 desk** sent automatic notices only
+(**2 messages**) and delivery to **20** remained unconfirmed.
+VSO sent **33 emails** (27 enquiries and 6 replies).
+
 ## 日本語
 
 ### 薬局の登録が「非アクティブ」なら、店舗は閉店したのか
@@ -210,6 +227,20 @@ VSOの送信は照会27通と返信3通の**計30通**です。
 **2026年12月31日2時00分**（日本時間）までに、**27窓口中5窓口**から担当者の返信が
 ありました。自動通知のみは**2窓口**（**3通**）、到達未確認は**20窓口**です。
 VSOの送信は照会27通と返信5通の**計32通**です。
+
+### 番号の名義は薬局か薬剤師か
+
+要約が薬剤師の免許番号を勤務先の薬局の番号として記載したとします。ある窓口は、
+個人と施設を別々に管理し、番号の先頭に異なる英字を使うと説明しました。
+VSOはお礼を伝えました。
+
+この登録簿では先頭の英字を検索の手がかりにします。番号全体と記録の種類、名義を
+照合します。薬剤師本人と一致しても、施設の登録は引き続き未確認です。
+
+**2026年12月31日3時03分**（日本時間）までに、**27窓口中6窓口**から担当者の返信が
+ありました。今回の窓口からは照会時とお礼の後に自動受付も届きました。
+自動通知のみは**1窓口**（**2通**）、到達未確認は**20窓口**です。
+VSOの送信は照会27通と返信6通の**計33通**です。
 
 [ny]: https://www.op.nysed.gov/services/verifications/online-verification-searches
 [tx]: https://www.pharmacy.texas.gov/DBSEARCH/phy_search.asp

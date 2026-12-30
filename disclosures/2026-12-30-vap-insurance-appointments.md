@@ -148,6 +148,27 @@ notice. **16** sent only automatic or routine notices and **24** had
 no reply or failure notice. VSO sent **61 emails** (50 enquiries
 and 11 replies).
 
+## What does an agency affiliation establish?
+
+A summary says that a producer who belongs to an agency has an
+appointment with one of its insurers. An office explained that
+the individual licence has separate sections for affiliations
+and appointments. Check for the named insurer in the appointment
+section. An affiliation alone leaves the appointment open.
+
+Another office explained why its agency view has no lines of
+authority. In that register, identify the designated responsible
+producer for the quote date. Compare the effective date of the
+relevant line on the individual record with the quote date.
+A blank agency field cannot establish that every agent lacked
+that line. VSO thanked both offices.
+
+By **03:07 JST on 31 December 2026**, **12 of 50 desks** had sent
+**14 staff messages**. One of the latest desks had already sent an
+automatic notice. **15** sent only automatic or routine notices and
+**23** had no reply or failure notice. VSO sent **63 emails**
+(50 enquiries and 13 replies).
+
 ## 日本語
 
 ### 「Inactive」は保険募集人の免許切れを意味するか
@@ -274,6 +295,22 @@ VSOの送信は照会50通と返信6通の**計56通**だった。お礼への�
 **12通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知や定型連絡のみは
 **16窓口**、返信も不達通知もないのは**24窓口**だった。
 VSOの送信は照会50通と返信11通の**計61通**だった。
+
+### 代理店への所属から何が分かるか
+
+代理店に所属する募集人を、その代理店が扱う保険会社の一社が選任したと要約が述べている。
+ある窓口によると、個人の免許記録には所属欄と選任欄がある。選任欄に該当の保険会社名が
+あるか調べる。所属だけが分かっている場合、選任の有無は未確認とする。
+
+別の窓口は、代理店の画面に取扱種目が表示されない理由を説明した。この登録簿では
+見積日時点で責任者に指定されていた募集人を特定し、個人の記録にある該当種目の
+効力発生日を見積日と照合する。代理店の欄が空白というだけで、全員がその種目を
+扱えなかったとは判断できない。VSOは両窓口にお礼を伝えた。
+
+**2026年12月31日3時07分**（日本時間）までに、**50窓口中12窓口**から担当者の連絡が
+**14通**届いた。今回のうち一方の窓口からは先に自動通知が届いていた。自動通知や
+定型連絡のみは**15窓口**、返信も不達通知もないのは**23窓口**だった。
+VSOの送信は照会50通と返信13通の**計63通**だった。
 
 [ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
 [il]: https://idoi.illinois.gov/companies/agent-lookup.html
