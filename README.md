@@ -518,6 +518,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Was the notary listed six months ago?](./disclosures/2026-12-30-vap-notarial-records.md#was-the-notary-listed-six-months-ago)
   A daily list answers a question about a past date only if a copy covers that date.
   ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#半年前に公証人名簿に載っていたか)).
+  [Why did an entry disappear?](./disclosures/2026-12-30-vap-notarial-records.md#why-did-an-entry-disappear)
+  Compare dated copies to establish a change. Check the commission history for its cause.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#名簿から消えた理由は分かるか)).
 
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.

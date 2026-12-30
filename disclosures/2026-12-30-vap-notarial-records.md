@@ -169,6 +169,21 @@ sent thanks. **13** sent automatic notices only and **29** had
 no reply or notice. VSO sent **62 emails** (51 enquiries,
 1 replacement and 10 replies).
 
+## Why did an entry disappear?
+
+Suppose a reviewer has both lists. The earlier copy includes an
+entry and the later copy omits it. The office that explained the
+daily update clarified that expiry, resignation and suspension
+are among the possible reasons. VSO thanked the office. If the
+lists give no reason, report the difference and leave the cause
+open until a dated record explains it.
+
+By **03:10 JST on 31 December 2026**, **9 of 51 desks** had sent
+**12 staff messages**, including the earlier courtesy. The latest
+reply came from a desk already counted. **13** sent automatic
+notices only and **29** had no reply or notice. VSO sent **63 emails**
+(51 enquiries, 1 replacement and 11 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -313,6 +328,18 @@ VSOはお礼を伝え、架空の人物を使う演習なので個別調査は�
 **11通**ありました。このうち集計済みの窓口からの結びの挨拶には新しい知見がなく、
 VSOはすでにお礼を伝えていました。自動通知のみは**13窓口**、返信も通知もないのは
 **29窓口**です。VSOの送信は照会51通、代替宛先への送信1通、返信10通の**計62通**です。
+
+### 名簿から消えた理由は分かるか
+
+新旧の名簿が両方あり、旧版だけに記載があるとします。毎日の更新について説明した
+窓口から、任期満了、辞任、資格停止など複数の理由が考えられると補足がありました。
+VSOはお礼を伝えました。名簿に理由がなければ、掲載の変化を記録し、日付入りの記録で
+理由を確認できるまで原因の判断を保留します。
+
+**2026年12月31日3時10分**（日本時間）までに、**51窓口中9窓口**から先の挨拶を含めて
+担当者の連絡が**12通**ありました。今回は集計済みの窓口からの補足です。
+自動通知のみは**13窓口**、返信も通知もないのは**29窓口**です。
+VSOの送信は照会51通、代替宛先への送信1通、返信11通の**計63通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426
