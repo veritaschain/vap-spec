@@ -1,0 +1,126 @@
+{
+  "title": "What can a reviewer establish on 3 June?",
+  "synthetic": true,
+  "scope": "Training example only. Field labels and reference values are fictional. No person or company is represented.",
+  "question": {
+    "credential": "C17",
+    "as_of": "2026-06-03",
+    "claims": [
+      "C17 appears as active in the register at the close of 3 June.",
+      "The authority had approved this renewal of C17 by the close of 3 June."
+    ]
+  },
+  "evidence": {
+    "badge": {
+      "kind": "badge",
+      "credential": "C17",
+      "printed_expiry": "2026-05-31"
+    },
+    "receipt": {
+      "kind": "renewal_receipt",
+      "credential": "C17",
+      "received": "2026-05-27"
+    },
+    "same_day": {
+      "kind": "register_snapshot",
+      "credential": "C17",
+      "observed": "2026-06-03",
+      "status": "active",
+      "renewal_status": "in_review"
+    },
+    "other_reference": {
+      "kind": "register_snapshot",
+      "credential": "C71",
+      "observed": "2026-06-03",
+      "status": "active",
+      "renewal_status": "in_review"
+    },
+    "earlier_day": {
+      "kind": "register_snapshot",
+      "credential": "C17",
+      "observed": "2026-05-30",
+      "status": "active",
+      "renewal_status": "in_review"
+    },
+    "later_decision": {
+      "kind": "renewal_decision",
+      "credential": "C17",
+      "decided": "2026-06-12",
+      "outcome": "approved",
+      "recorded": "2026-06-12"
+    }
+  },
+  "cases": [
+    {
+      "id": "A",
+      "inputs": [
+        "badge"
+      ],
+      "expected": [
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "id": "B",
+      "inputs": [
+        "badge",
+        "receipt"
+      ],
+      "expected": [
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "id": "C",
+      "inputs": [
+        "badge",
+        "receipt",
+        "same_day"
+      ],
+      "expected": [
+        "supported",
+        "contradicted"
+      ]
+    },
+    {
+      "id": "D",
+      "inputs": [
+        "badge",
+        "receipt",
+        "other_reference"
+      ],
+      "expected": [
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "id": "E",
+      "inputs": [
+        "badge",
+        "receipt",
+        "earlier_day"
+      ],
+      "expected": [
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "id": "F",
+      "inputs": [
+        "badge",
+        "receipt",
+        "same_day",
+        "later_decision"
+      ],
+      "expected": [
+        "supported",
+        "contradicted"
+      ]
+    }
+  ],
+  "reading": "Each snapshot captures the status at the close of the stated local date. There is one renewal request for C17. In review means there is no decision yet. Use only the listed inputs. Expected results follow the order of the claims. Unknown means the evidence cannot settle the claim."
+}
