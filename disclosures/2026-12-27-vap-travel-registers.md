@@ -320,6 +320,24 @@ notices only, **1** had sent a timing notice of uncertain origin and
 **64** had sent no reply or failure notice. VSO sent **130 emails**
 (112 enquiries and 18 replies).
 
+## When did the renewed registration begin?
+
+An office pointed VSO to guidance on completing a renewal and
+finding the dates of the renewed period. The submission time alone
+does not establish the start date. VSO thanked the office and
+explained how a reviewer could check the nights booked.
+
+In this fictional example, a host applies on 3 May and pays on 5 May.
+The register shows a new period from 10 May to 30 June. A guest books
+the nights of 9 and 10 May. The new period covers 10 May. Check the
+previous registration before drawing a conclusion about 9 May.
+
+By **12:01 JST on 30 December 2026**, staff at **18 of 112 offices**
+had replied. The latest office had already issued an automatic receipt.
+**29** offices had sent only automatic notices, **1** had sent a timing
+notice of uncertain origin and **64** had sent no reply or failure notice.
+VSO sent **131 emails** (112 enquiries and 19 replies).
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -592,6 +610,22 @@ VSOの架空例では、販売者が登録番号を表示しています。販�
 **2026年12月30日3時08分**（日本時間）までに、今回の確認依頼を含め、**112窓口中17窓口**から
 担当者の返信がありました。自動通知のみが**30窓口**、回答時期の案内が自動送信か不明なのが
 **1窓口**、返信も不達通知もないのが**64窓口**です。VSOの送信は照会112通と返信18通の**計130通**です。
+
+### 更新後の登録期間はいつ始まったか
+
+ある窓口から、更新を完了する手順と更新後の登録期間を確認する方法について案内がありました。
+申請日時だけでは登録期間の開始日は分かりません。VSOはお礼を伝え、予約した各泊を
+登録期間と照合する方法を説明しました。
+
+架空の例では、ホストが5月3日に更新を申請し、5月5日に支払いました。
+台帳に表示された更新後の登録期間は5月10日から6月30日までです。
+宿泊者は5月9日と10日の2泊を予約しました。10日の宿泊は更新後の期間に含まれます。
+9日の宿泊については、更新前の登録期間を確認してから判断します。
+
+**2026年12月30日12時01分**（日本時間）までに、**112窓口中18窓口**から担当者の返信がありました。
+今回の窓口からは先に自動受付が届いていました。自動通知のみが**29窓口**、回答時期の案内が
+自動送信か不明なのが**1窓口**、返信も不達通知もないのが**64窓口**です。
+VSOの送信は照会112通と返信19通の**計131通**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
 [revision]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/publication-review/for-review/r1-r9.md

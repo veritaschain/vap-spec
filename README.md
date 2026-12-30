@@ -802,6 +802,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the registration settle a refund claim?](./disclosures/2026-12-27-vap-travel-registers.md#does-the-registration-settle-a-refund-claim)
   Check what happens if the seller cancels the trip.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#販売者の登録で返金の可否が分かるか)).
+  [When did the renewed registration begin?](./disclosures/2026-12-27-vap-travel-registers.md#when-did-the-renewed-registration-begin)
+  Compare each night booked with the renewal period shown for the property.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#更新後の登録期間はいつ始まったか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
