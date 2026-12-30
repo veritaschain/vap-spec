@@ -417,6 +417,35 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Whose licence is on the wall?](./disclosures/2026-12-30-vap-money-transmission.md)
+  Check which counter a delegate certificate covers and when the reviewer could verify it.
+  ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#日本語) · [Twelve cases](./experiments/transfer-records/cases.json) · [Checker](./experiments/transfer-records/check.mjs))
+  [Enquiry results](./disclosures/2026-12-30-vap-money-transmission.md#enquiry-results) cover 22 money services and payments contacts.
+
+- [The pharmacy record says “inactive.” Did the store close?](./disclosures/2026-12-30-vap-pharmacy-records.md)
+  Test what an AI summary can infer from the status, date and reason for a change.
+  ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#日本語) · [Ten cases](./experiments/pharmacy-records/cases.json) · [Checker](./experiments/pharmacy-records/check.mjs))
+  [Enquiry results](./disclosures/2026-12-30-vap-pharmacy-records.md#enquiry-results) cover 27 US pharmacy licensing desks.
+  [Did the permit cover an earlier period?](./disclosures/2026-12-30-vap-pharmacy-records.md#did-the-permit-cover-an-earlier-period)
+  Test whether the same current display could follow a gap in coverage.
+  ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#過去の期間も許可は有効だったか)).
+
+- [The date on the badge has passed. Is the certificate still active?](./disclosures/2026-12-30-vap-credential-renewals.md)
+  Check an AI summary against a dated register entry, then change one reference or observation date.
+  ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#日本語) · [Synthetic cases](./experiments/credential-renewals/cases.json))
+
+- [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
+  Count a base permit once, retain the add-on and check the date it applied.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-alcohol-licensing.md#enquiry-results) cover 61 alcohol licensing desks in four countries.
+  [Which date and which document?](./disclosures/2026-12-30-vap-alcohol-licensing.md#which-date-and-which-document)
+  Check the meaning of each date and identify the document separately from its status.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#どの日付とどの書類を確認したか)).
+
+- [Did the trade mark change when the office changed its name?](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md)
+  Compare two editions of a Latvian register and keep the publisher’s name separate from the identity of the mark.
+  ([日本語](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md#日本語))
+
 - [Why did the dealer disappear from the search results?](./disclosures/2026-12-30-vap-vehicle-dealers.md)
   Change one search filter on a fixed set of records. Check whether an AI summary can tell a missing row from a change in license status.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#日本語))
@@ -426,6 +455,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
   ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#日本語))
   [Enquiry results](./disclosures/2026-12-30-vap-notarial-records.md#enquiry-results) cover 51 notary, appointment and authentication desks.
+  [In what capacity did the person sign?](./disclosures/2026-12-30-vap-notarial-records.md#in-what-capacity-did-the-person-sign)
+  Check whether the record identifies the role used for a particular act.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#どの資格で署名したか)).
 
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
@@ -779,6 +811,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which activities did the permit cover?](./disclosures/2026-12-27-vap-waste-tracking.md#which-activities-did-the-permit-cover)
   Trace each activity from the application to the scope of the issued permit.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#許可がどの作業に及ぶか)).
+  [Where was the waste measured?](./disclosures/2026-12-27-vap-waste-tracking.md#where-was-the-waste-measured)
+  Check which collections entered treatment before subtracting monthly totals.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#廃棄物の量をどの時点で測ったか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the

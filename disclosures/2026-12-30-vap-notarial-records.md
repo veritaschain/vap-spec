@@ -62,6 +62,21 @@ At 13:18:36 JST on 30 December 2026, the Alberta and Australian desks had each s
 
 **Update at 13:28 JST, 30 December.** A delayed delivery report identified a permanent failure at the Manitoba appointment address. VSO sent the same question to the [Companies Office’s general contact][mb]. An automatic reply gave a response estimate of three business days. This brings the total to 52 emails for the original 51 enquiries. The technical question remains open.
 
+## In what capacity did the person sign?
+
+In a fictional file, a person signs as a commissioner. A separate record
+confirms a professional role. The two records alone do not show whether
+the person acted through that role or held a separate appointment.
+Look for wording that connects the act to the capacity claimed.
+
+One office explained that it publishes no sample wording. VSO thanked
+the office and left the question open. By **22:05 JST on 30 December
+2026**, **1 of 51 desks** had sent a staff reply. That desk had already
+sent an automatic notice. **14 desks** sent automatic notices only and
+**36** had no reply or notice. The **17 automatic messages from 15 desks**
+include the acknowledgement on the replacement route. VSO sent
+**53 emails** (51 enquiries, 1 replacement and 1 reply).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -122,6 +137,18 @@ At 13:18:36 JST on 30 December 2026, the Alberta and Australian desks had each s
 2026年12月30日13時18分36秒（日本時間）時点で、年末休業、処理日数、受付番号などの自動通知が届いた。アルバータ州と豪州の窓口からは各2通あった。この51通について個別の質問への回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。
 
 **12月30日13時28分（日本時間）追記**　遅れて届いた不達通知で、マニトバ州の任命担当宛てのメールが宛先不明と分かった。同じ質問を[同州の企業登記局の総合窓口][mb]へ送り直し、3営業日以内に回答予定との自動返信を受け取った。照会は当初の51件のまま、再送を含む送信数は52通。技術的な回答を待っている。
+
+### どの資格で署名したか
+
+架空の記録に、ある人が宣誓を受ける担当者として署名しています。別の記録から、その人が専門職に
+就いていたことも分かります。この二つだけでは、専門職の立場で職務を行ったのか、別途任命を
+受けていたのかを判定できません。どの資格でその署名をしたかが分かる記載を探します。
+
+担当者から文例は公開していないとの説明があり、VSOはお礼を伝え、判断を保留しました。
+**2026年12月30日22時05分**（日本時間）までに、**51窓口中1窓口**から担当者の返信がありました。
+この窓口は先に自動通知を送っていました。自動通知のみは**14窓口**、返信も通知もないのは
+**36窓口**です。**15窓口からの自動通知17通**には、代替宛先からの受領通知も含まれます。
+VSOの送信は照会51通、代替宛先への送信1通、返信1通の**計53通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

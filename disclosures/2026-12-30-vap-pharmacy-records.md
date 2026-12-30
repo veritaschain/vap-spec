@@ -1,0 +1,138 @@
+# The pharmacy record says “inactive.” Did the store close?
+
+**30 December 2026** · [日本語](#日本語) · [Practice data][cases] · [Enquiry results](#enquiry-results)
+
+A register shows an inactive entry for Hill Pharmacy. An AI summary says the shop closed. Another entry shows an active registration at the same address under the same name. A revised summary says the pharmacy changed hands.
+
+[New York’s guide to verification searches][ny] lists both an ownership transfer and discontinuing business in the state as possible explanations for an inactive pharmacy establishment. The label alone leaves the reason open. Even a matching storefront can point to a different registration.
+
+## Review two claims separately
+
+In this fictional exercise, Hill Pharmacy at 4 Lake Road had registration P17. For **30 June 2026**, ask two questions.
+
+1. Did the register show **P17** as inactive that day?
+2. Does a record for **P17** give an ownership transfer as the reason for that day’s change?
+
+Use only the evidence in each row. All records are dated 30 June unless a different date is given. The imaginary reason records name one cause each. They illustrate what evidence could resolve the second question. The exercise assumes no particular agency publishes these fields.
+
+| Case | Available records | Shown inactive? | Transfer recorded as reason? |
+| --- | --- | --- | --- |
+| A | P17 inactive | Yes | Unknown |
+| B | A plus P18 active, same name and address | Yes | Unknown |
+| C | B plus a transfer record for P17 | Yes | Yes |
+| D | A plus a record giving business closure as the cause for P17 | Yes | No |
+| E | A plus a transfer record for P71 | Yes | Unknown |
+| F | A plus a transfer record for P17 dated 2 July | Yes | Unknown |
+| G | P71 inactive | Unknown | Unknown |
+| H | P17 inactive on 29 June | Unknown | Unknown |
+| I | P17 active | No | Unknown |
+| J | A plus two records for P17 giving different causes, transfer and closure | Yes | Conflict |
+
+**A defensible summary for B** — “On 30 June, registration P17 appeared as inactive. P18 appeared as active at the same address. The records reviewed do not explain why P17 became inactive.”
+
+For J, retain both references and ask which record supersedes the other. Sorting the rows or counting copies cannot resolve the conflict.
+
+Use the [VAP review worksheet][sheet] once per claim. The [ten examples][cases] and [checker][check] use a simple rule for this exercise. Match the registration and date before evaluating each claim. A negative answer needs contrary evidence. An empty match gives `unknown`. Conflicting answers give `conflict`.
+
+From the repository root, run `node experiments/pharmacy-records/check.mjs`. The checker repeats every case with reversed and duplicated rows. It only reads local synthetic data. The [VAP draft][spec] is unchanged.
+
+## What else could a summary confuse?
+
+- [Texas Pharmacy Search][tx] has separate search fields for a pharmacy and an owner. A name in the owner field alone cannot establish a second site.
+- [Oklahoma’s lookup guide][ok] explains that an in-process entry is still awaiting final approval. Keep the date someone first saw the entry separate from the approval date.
+- [Tennessee’s Board of Pharmacy][tn] lists a business change application and a separate pharmacist-in-charge statement. A change of the responsible pharmacist alone leaves the ownership question open.
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) sent 27 individual technical enquiries to pharmacy licensing contacts in 26 US states and the District of Columbia. We asked for public references for fictional examples. Each email went to a different desk. The figures count messages and desks, including specialist offices at agencies previously contacted on other topics.
+
+As of 18:41:01 JST on 30 December 2026, Oregon had acknowledged the email automatically. Tennessee’s automated notice required account setup before staff could see the enquiry. We did not create an account. No staff answer or delivery failure had been identified for this group. Delivery to the remaining 25 desks is unconfirmed. None of these counts establishes formal acceptance or endorsement.
+
+## A related lesson from a separate enquiry
+
+In a reply about online operator records, Colombia’s Coljuegos directed readers to its official channels and published administrative acts. It explained that it does not validate third-party frameworks such as VAP. Its reply conveys no institutional relationship. Our exercise for that setting asks whether an [official listing][co] covers the exact domain named in a summary. A shared brand alone leaves a second domain unverified.
+
+## Did the permit cover an earlier period?
+
+In this example, a public lookup shows the issue date, current status and current expiry
+date. Suppose a pharmacy first received a permit in 2022 and the lookup
+shows it as active in 2026. An AI summary says it was active throughout
+2024. A gap followed by reinstatement could produce the same display.
+Check a dated record for 2024 before making that claim.
+
+VSO thanked the office for identifying the fields. By **22:05 JST on
+30 December 2026**, staff at **1 of 27 desks** had replied. **2 desks**
+sent automatic notices only, including one where staff access still
+requires account setup. Delivery to **24** remained unconfirmed.
+VSO sent **28 emails** (27 enquiries and 1 reply).
+
+## 日本語
+
+### 薬局の登録が「非アクティブ」なら、店舗は閉店したのか
+
+架空のヒル薬局の登録が非アクティブになった。AIは「閉店した」と要約した。店名と所在地が一致する別の有効な登録を見せると、今度は「所有者が変わった」と説明した。どこまで資料で確かめられるだろうか。
+
+[ニューヨーク州の検索案内][ny]では、薬局の登録が非アクティブになる事情として、所有者の変更と州内での事業終了の両方を挙げている。表示だけから理由は特定できない。同じ店名と住所でも、登録番号が異なる場合がある。
+
+### 表示と理由を別々に判定する
+
+架空の薬局の登録番号をP17とする。2026年6月30日に、**P17は非アクティブと表示されていたか**。また、**その日の変更理由として所有者変更が記録されているか**。
+
+各行に示した資料だけを使う。日付の指定がなければ6月30日の記録とする。理由を示す資料は演習用に作ったもので、各資料に一つの理由が記載されていると仮定した。実際に各当局がこうした項目を公開しているかは別途確認が必要になる。
+
+| 例 | 資料 | 非アクティブ表示 | 所有者変更が理由か |
+| --- | --- | --- | --- |
+| A | P17が非アクティブ | はい | 不明 |
+| B | Aに加え、同じ店名と住所のP18が有効 | はい | 不明 |
+| C | Bに加え、P17の所有者変更を示す記録 | はい | はい |
+| D | Aに加え、P17の理由を事業終了とする記録 | はい | いいえ |
+| E | Aに加え、P71の所有者変更の記録 | はい | 不明 |
+| F | Aに加え、7月2日付のP17の所有者変更の記録 | はい | 不明 |
+| G | P71が非アクティブ | 不明 | 不明 |
+| H | 6月29日にP17が非アクティブ | 不明 | 不明 |
+| I | P17が有効 | いいえ | 不明 |
+| J | Aに加え、P17の変更理由を所有者変更とする資料と事業終了とする資料 | はい | 矛盾あり |
+
+**Bの要約例**　「6月30日、P17は非アクティブ、同じ住所のP18は有効と表示されていた。確認した記録からは、P17が非アクティブになった理由は分からない。」
+
+Jでは両方の出典を残し、どちらかが訂正されたかを確かめる。並び順や同じ記録の複製数で理由を決めることはできない。
+
+[確認シート][sheet]は主張ごとに1枚使う。[演習データ][cases]と[検証コード][check]では、登録番号と日付が一致する記録に絞って判定する。「いいえ」には反対の根拠が必要で、該当記録がなければ「不明」とする。リポジトリのルートで `node experiments/pharmacy-records/check.mjs` を実行すると、10例のほかに順序の反転と記録の重複も検証できる。[VAP仕様案][spec]の変更はない。
+
+### 他の公開資料で確認できること
+
+- [テキサス州][tx]は薬局名と所有者名に別々の検索欄を設けている。所有者名の記載だけで店舗数を増やす根拠にはならない。
+- [オクラホマ州][ok]の手続き中の表示は、最終承認がまだ出ていないことを示す。検索で最初に見た日と承認日は分けて記録する。
+- [テネシー州][tn]では事業者の変更申請と管理薬剤師の届出に別の様式がある。管理薬剤師の交代だけでは、所有者の変更は確認できない。
+
+### 照会結果
+
+VeritasChain Standards Organization（VSO）は、米国26州とワシントンD.C.の薬局免許担当27窓口へ、架空の演習に使える公開資料を個別に照会した。別件で接触した機関の専門部署を含む窓口数である。
+
+2026年12月30日18:41:01（日本時間）時点で、オレゴン州から自動受付が届いた。テネシー州からは、担当者が照会を閲覧するにはアカウントの設定が必要との自動案内があり、登録は行っていない。この27件に対する担当者の回答と不達通知は確認されていない。ほか25窓口への到達は未確認で、送信件数から正式受理や支持を判断することはできない。
+
+### 別件の回答から学べること
+
+コロンビアのColjuegosは、事業者の許可状況について公式の公表情報と公示済みの行政文書を参照するよう案内した。同機関はVAPを含む第三者の枠組みを検証・承認せず、回答によって組織間の関係が生じることもないと説明した。VSOの演習では、[公式一覧][co]にあるドメインと要約中のドメインを照合する。同じブランドでも、別のドメインに許可が及ぶかは未確認として扱う。
+
+### 過去の期間も許可は有効だったか
+
+この例の公開検索には発行日、現在の状態、現在の有効期限が表示されます。架空の薬局が2022年に
+初めて許可を受け、2026年の検索結果で「有効」と表示されたとします。AIは2024年を通して
+有効だったと要約しました。途中に空白期間があり、その後に有効な状態に戻っても同じ表示に
+なり得ます。要約を裏付けるには、2024年の状況が分かる日付入りの記録を確認します。
+
+VSOは表示項目を説明してくれた窓口にお礼を伝えました。**2026年12月30日22時05分**（日本時間）
+までに、**27窓口中1窓口**から担当者の返信がありました。自動通知のみの**2窓口**には、
+担当者が照会を読むためにアカウント登録が必要な1窓口が含まれます。到達未確認は**24窓口**です。
+VSOの送信は照会27通と返信1通の**計28通**です。
+
+[ny]: https://www.op.nysed.gov/services/verifications/online-verification-searches
+[tx]: https://www.pharmacy.texas.gov/DBSEARCH/phy_search.asp
+[ok]: https://oklahoma.gov/pharmacy/licensees-applications/license-lookup/pharmacies.html
+[tn]: https://www.tn.gov/health/licensure/pharm.html
+[co]: https://coljuegos.gov.co/publicaciones/306375/juegos-operados-por-internet-autorizados/index.php
+[sheet]: ../experiments/decision-and-outcome-worksheet.md
+[spec]: ../spec/v1.2/VAP_Framework_Specification.md
+[cases]: ../experiments/pharmacy-records/cases.json
+[check]: ../experiments/pharmacy-records/check.mjs

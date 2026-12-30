@@ -1,0 +1,127 @@
+# Do two rows mean two permits?
+
+**30 December 2026** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+A reviewer asks an AI assistant how many permits a venue holds and whether Sunday sales were covered on 8 March. The assistant finds two rows and replies, “Two permits, including Sunday sales in March.” The count and the date need different evidence.
+
+[Indiana’s Alcohol Permit Search][in] explains why a business can appear twice under one permit number. The second listing may describe an add-on such as Sunday sales. We asked where a reviewer can verify the date that an add-on took effect.
+
+## Replay the decision
+
+Use this fictional extract. The column names are simplified for the exercise. Both rows come from the same register, business and premises.
+
+| Observed on | Permit | Entry | Effective from |
+| --- | --- | --- | --- |
+| 2 June | P7 | Base permit | 1 February |
+| 2 June | P7 | Sunday sales add-on | Unknown |
+
+1. **Count the permit.** Record one base permit and one linked add-on. Keep both rows so the reviewer can recover the scope of the permission.
+2. **Check the date.** The extract shows the add-on in June. Its start date is missing. Leave coverage on 8 March unresolved.
+3. **Add a dated decision.** A later document identifies P7 and says this add-on first took effect on 1 May. Correct the March claim. Keep the original extract and link the correction to the decision.
+
+**Control** — Change only the second row’s number to P8. The link to P7 is now unverified. Keep the rows separate and check the underlying records before counting a second base permit.
+
+## Check the source’s terminology
+
+- [Washington’s off-premise list][wa] distinguishes an existing licensee seeking another license from an applicant who holds none. Record which particular license is pending before describing a business as licensed.
+- [West Virginia’s renewal page][wv] separates fee payment from application submission. A receipt can support a payment claim. Check the filing confirmation separately.
+
+In the [decision and outcome worksheet][sheet], record the question, authority, source edition, permit number, entry type, dates and reason for any correction. This exercise illustrates [VAP v1.2.0 Draft 3][spec]. It adds no requirements to the draft.
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) sent one question about a fictional case to each of 61 licensing and regulatory contact points. Some are specialist desks in agencies contacted on other subjects. US contacts span 39 states and the District of Columbia, including four municipal or city and county offices.
+
+| Location | Enquiries | Emails sent | Desks with automatic replies | Automatic messages |
+| --- | ---: | ---: | ---: | ---: |
+| United States | 40 | 41 | 9 | 9 |
+| Canada, five provinces and two territories | 7 | 7 | 1 | 1 |
+| Australia, four states and two territories | 6 | 6 | 4 | 5 |
+| New Zealand, eight councils | 8 | 8 | 2 | 3 |
+| **Total** | **61** | **62** | **16** | **18** |
+
+At 17:12:09 JST on 30 December 2026, one New Jersey mailbox had advised that it was checked infrequently. We sent the question once to the [Division’s published general contact][nj], asking for a sample transfer decision. Queensland and Tasman each generated two messages. One Tasman message had an empty body. We observed no delivery failures or individual staff answers in this group. These figures establish neither delivery to every office nor acceptance, assessment or endorsement.
+
+## Which date and which document?
+
+In a fictional example, a regional schedule gives a renewal deadline of
+30 June. A search result shows an issue date of 2 July. A reviewer can
+report both dates under their own labels. To say when a particular
+renewal took effect, look for a record linking that event to its
+effective date. VSO thanked the office that identified the search.
+
+Another office asked which document VSO meant. VSO clarified that the
+question concerns the page produced when a user prints an active record.
+A status of *Active* alone cannot distinguish a licence from a permit
+or certificate. Which heading identifies the document is still open.
+
+By **22:05 JST on 30 December 2026**, staff at **2 of 61 desks** had
+replied. One provided a source and one requested clarification.
+**16 desks** sent only automatic replies (**18 messages**). Delivery to
+**43** remained unconfirmed. VSO sent **64 emails** (61 enquiries,
+1 replacement and 2 replies).
+
+## 日本語
+
+### 一覧に2行あれば、許可も2件か
+
+ある店の許可件数と、3月8日に日曜販売が許可の対象だったかをAIに尋ねた。AIは検索結果を2行見つけ、「許可は2件あり、3月の日曜販売も対象だった」と答えた。件数と対象期間を別々に確かめる。
+
+[インディアナ州の酒類許可検索][in]では、同じ許可番号で事業者が2回表示されることがある。日曜販売などの追加許可が別の行に載るためだ。追加許可の適用開始日をどの資料で確認できるか、州に照会した。
+
+### 同じ記録で判定をやり直す
+
+同じ登録簿、事業者、店舗を想定した架空の例である。項目名は演習用に簡略化した。
+
+| 確認日 | 許可番号 | 記録の内容 | 適用開始日 |
+| --- | --- | --- | --- |
+| 6月2日 | P7 | 基本許可 | 2月1日 |
+| 6月2日 | P7 | 日曜販売の追加許可 | 不明 |
+
+1. **件数を確かめる。** 基本許可1件に追加許可1件がひも付く。どの活動が認められたかを後から確認できるよう、両方の行を残す。
+2. **日付を確かめる。** 6月には日曜販売の記載がある。開始日が分からないので、3月8日に対象だったかは判断を保留する。
+3. **日付のある決定書を追加する。** 後から見つかった決定書に、P7の日曜販売が初めて認められたのは5月1日とある。3月も対象だったという要約を訂正し、元の一覧と訂正の根拠を残す。
+
+**条件を一つ変える。** 2行目だけをP8に変えると、P7との対応関係は確認できなくなる。2行を分けて保持し、基本許可がもう1件あるかは原資料で確かめる。
+
+### 別の登録簿で同じ考え方を試す
+
+- [ワシントン州の持ち帰り販売用の一覧][wa]では、既存の免許に加えて別の免許を申請している場合と、免許をまだ持たない場合を区別している。どの免許が申請中かを確かめる。
+- [ウェストバージニア州の更新案内][wv]では、手数料の支払いと申請書の提出は別の手続きだ。領収書で支払いを確認した後、提出を示す記録を個別に探す。
+
+[判定と結果の記録シート][sheet]に、問い、発行機関、参照した版、許可番号、記録の種類、日付、訂正理由を残す。[VAP v1.2.0 Draft 3][spec]を用いる演習例であり、仕様の要件に変更はない。
+
+### 照会状況
+
+VSOは酒類の免許・許可を所管する61窓口へ、架空の事例を使った質問を個別に送った。以前に別件で連絡した機関の別部署も含む。米国の対象は35州の州当局、4州の市・市郡の当局、ワシントンD.C.の当局である。
+
+| 地域 | 照会件数 | 送信通数 | 自動返信のあった窓口 | 自動通知数 |
+| --- | ---: | ---: | ---: | ---: |
+| 米国 | 40 | 41 | 9 | 9 |
+| カナダ5州・2準州 | 7 | 7 | 1 | 1 |
+| 豪州4州・2準州 | 6 | 6 | 4 | 5 |
+| ニュージーランド8自治体 | 8 | 8 | 2 | 3 |
+| **合計** | **61** | **62** | **16** | **18** |
+
+2026年12月30日17時12分09秒（日本時間）時点。ニュージャージー州は当初のメール窓口を定期的に確認していないとの案内があり、[州の総合窓口][nj]に移転決議の記載例を1回照会し直した。クイーンズランド州とタスマン地区からは各2通の自動通知があり、タスマン地区の1通は本文が空欄だった。今回の照会で不達通知、担当者の個別回答は確認していない。全件の到達、正式受理、技術評価、推奨は未確認である。
+
+### どの日付とどの書類を確認したか
+
+架空の例で、地域別の更新期限は6月30日、検索結果の発行日は7月2日です。
+どちらも元の項目名を付けて記録できます。個別の更新がいつ効力を持ったかを述べるには、
+その更新と発効日を結び付ける記録が必要です。VSOは検索先を案内した窓口にお礼を伝えました。
+
+別の窓口からは、どの書類を指すのか質問がありました。VSOは、有効な記録を選んで印刷すると
+表示されるページについて尋ねていると補足しました。「有効」という表示だけでは免許証、許可証、
+証明書を区別できません。どの見出しで書類の種類を識別できるかは回答待ちです。
+
+**2026年12月30日22時05分**（日本時間）までに、**61窓口中2窓口**から担当者の返信がありました。
+一方は参照先の案内、もう一方は質問の具体化の依頼です。自動返信のみは**16窓口**（**18通**）、
+到達未確認は**43窓口**です。VSOの送信は照会61通、代替宛先への送信1通、返信2通の**計64通**です。
+
+[in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
+[wa]: https://lcb.wa.gov/records/frequently-requested-lists
+[wv]: https://abca.wv.gov/page/renewal-application-payments
+[nj]: https://www.njoag.gov/about/divisions-and-offices/division-of-alcoholic-beverage-control-home/
+[sheet]: https://github.com/veritaschain/vap-spec/blob/0cb5cfac6f0d877a342efae35804c1bbe8ad4043/experiments/decision-and-outcome-worksheet.md
+[spec]: https://github.com/veritaschain/vap-spec/blob/0cb5cfac6f0d877a342efae35804c1bbe8ad4043/spec/v1.2/VAP_Framework_Specification.md
