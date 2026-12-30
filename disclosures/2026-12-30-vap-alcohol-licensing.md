@@ -98,6 +98,24 @@ By **00:08 JST on 31 December 2026**, **4 of 61 desks** had sent
 1 replacement and 5 replies). The separate question about identifying
 the type of printed document is still open.
 
+## When was the licence issued?
+
+In the exercise, a portal sends an application to a local authority.
+A summary uses the forwarding date as the licence issue date.
+Record when the application moved, then look for the local decision
+and the issued licence. The forwarding notice alone leaves both
+outcomes open.
+
+An office identified public material on the licensing steps and
+local approval. VSO thanked the office. No individual case was
+checked. The separate question about the type of printed document
+remains open.
+
+By **01:08 JST on 31 December 2026**, **5 of 61 desks** had sent
+**6 staff replies**. **16** sent automatic notices only
+(**18 messages**) and delivery to **40** remained unconfirmed.
+VSO sent **68 emails** (61 enquiries, 1 replacement and 6 replies).
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -184,6 +202,20 @@ VSOはお礼を伝え、このやり取りを終えました。個別の照合�
 **5通**ありました。今回の続報は集計済みの窓口からです。自動通知のみは**16窓口**（**18通**）、
 到達未確認は**41窓口**です。VSOの送信は照会61通、代替宛先への送信1通、返信5通の
 **計67通**です。別件の印刷書類の種別に関する照会は回答待ちです。
+
+### 免許が交付されたのはいつか
+
+演習では、申請システムが地元の自治体へ申請書を転送した日を、AIが免許交付日として
+要約します。転送日を記録した上で、自治体の判断と交付された免許を別に確認します。
+転送通知だけではどちらの結果も分かりません。
+
+ある窓口から免許取得の手順と自治体の承認に関する公開資料の案内があり、VSOは
+お礼を伝えました。個別事案の照合は行っていません。別件の印刷書類の種別に関する
+照会は引き続き回答待ちです。
+
+**2026年12月31日1時08分**（日本時間）までに、**61窓口中5窓口**から担当者の返信が**6通**ありました。
+自動通知のみは**16窓口**（**18通**）、到達未確認は**40窓口**です。
+VSOの送信は照会61通、代替宛先への送信1通、返信6通の**計68通**です。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists

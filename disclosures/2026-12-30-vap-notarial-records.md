@@ -96,6 +96,29 @@ had no reply or notice. The **17 automatic messages from 15 desks**
 include a desk that later replied. VSO sent **56 emails** (51 enquiries,
 1 replacement and 4 replies).
 
+## Does a blank date mean a permanent commission?
+
+A copy loses the expiry column. A fixed term and a permanent
+commission now look the same. One office explained that the search
+results state the commission type and that the wording on a completed
+document can also identify a permanent commission. A reviewer can
+check either source and record which one supplied the evidence.
+
+Another office pointed to a public search. In the exercise, a checked
+box on an application shows the applicant requested remote authority.
+Its effective status still needs confirmation.
+
+A further office explained that the date shown
+on its site comes from the issuing authority. VSO thanked all three
+offices. Keep the supplied date separate from the first time a
+reviewer found the entry. Neither tells us when the authority
+transmitted the record.
+
+By **01:08 JST on 31 December 2026**, **6 of 51 desks** had sent
+**7 staff replies**. **14** sent automatic notices only and **31**
+had no reply or notice. VSO sent **59 emails** (51 enquiries,
+1 replacement and 7 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -183,6 +206,24 @@ VSOはお礼を伝えました。対面で電子的に公証した記録から�
 担当者の返信が**4通**ありました。自動通知のみは**14窓口**、返信も通知もないのは
 **34窓口**です。**15窓口からの自動通知17通**には、後に担当者が返信した窓口も含みます。
 VSOの送信は照会51通、代替宛先への送信1通、返信4通の**計56通**です。
+
+### 期限が空欄なら任期は無期限か
+
+有効期限の列が複製時に抜け落ちると、任期のある公証人と無期限の公証人が
+同じように見えます。ある窓口によると、検索結果には任命の種別が表示され、
+公証済みの文書の記載からも任期が無期限と分かる場合があります。
+検証者はどちらの記録で確認したかを残します。
+
+別の窓口は公開検索の場所を案内しました。演習では、申請書のチェック欄が示すのは
+遠隔公証を希望したことです。権限が実際に有効になったかは別途確認が必要です。
+
+さらに別の窓口によると、サイトに表示される日付は発行機関が提供したものです。
+VSOは各窓口にお礼を伝えました。発行機関が提供した日付と、検証者が初めて登録を
+確認した日を分けて記録します。どちらからも、発行機関が記録を送信した日は分かりません。
+
+**2026年12月31日1時08分**（日本時間）までに、**51窓口中6窓口**から担当者の返信が
+**7通**ありました。自動通知のみは**14窓口**、返信も通知もないのは**31窓口**です。
+VSOの送信は照会51通、代替宛先への送信1通、返信7通の**計59通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

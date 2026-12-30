@@ -86,6 +86,24 @@ replied. **13** sent automatic notices only and **31** had no reply
 on the current route. VSO sent **54 emails** (48 enquiries,
 2 replacements and 4 replies).
 
+## Which dates did the permit cover?
+
+In a fictional sale at a temporary site, the dealer asks to use a
+parking lot for a weekend. The request establishes the proposed
+site and dates. A reviewer still needs the issued permit or another
+record of the decision to say which days the approval covered.
+
+An office reached through a replacement address forwarded an answer
+explaining that it could provide no public sample. Another explained
+that a business search excludes individual salesperson licences.
+That search cannot date a transfer between dealers. VSO thanked
+both offices and requested no individual records.
+
+By **01:08 JST on 31 December 2026**, staff at **6 of 48 desks** had
+replied. **13** sent automatic notices only and **29** had no reply
+on the current route. VSO sent **56 emails** (48 enquiries,
+2 replacements and 6 replies). The forwarded answer counts once.
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -163,6 +181,20 @@ VSOの送信は照会48通、宛先変更2通、返信1通の**計51通**だっ�
 **2026年12月31日0時08分**（日本時間）までに、**48窓口中4窓口**から担当者の返信があった。
 自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**31窓口**だった。
 VSOの送信は照会48通、宛先変更2通、返信4通の**計54通**だった。
+
+### 許可された期間はどこで確認するか
+
+架空の事例で、販売店が週末に駐車場で臨時販売をするための申請をした。
+申請書から分かるのは希望した場所と日程だ。どの日に販売が許可されたかを
+確かめるには、発行された許可証か、決定内容を示す別の記録が必要になる。
+
+代替の宛先で受け付けた窓口から、提供できる公開見本はないとの回答が転送された。
+別の窓口によると、事業者検索の対象に販売員個人の免許は含まれない。
+この検索では所属先の変更日を確認できない。VSOは両窓口にお礼を伝え、個別記録は請求しなかった。
+
+**2026年12月31日1時08分**（日本時間）までに、**48窓口中6窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**29窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信6通の**計56通**だった。転送された回答は一度だけ数えた。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

@@ -88,6 +88,20 @@ By **23:11 JST on 30 December 2026**, staff at **2 of 45 desks** had
 replied. **14** sent automatic notices only and **29** had no reply
 or failure notice. VSO sent **47 emails** (45 enquiries and 2 replies).
 
+## Did an inspector visit this elevator?
+
+The office that explained the annual test also described the kinds
+of inspections it conducts. VSO thanked the office. A periodic
+inspection and an inspection after an alteration are both possible.
+A description of the office’s duties cannot tell the reviewer which
+visit took place. Look for the device identifier, inspection type
+and visit date on the same record.
+
+By **01:08 JST on 31 December 2026**, **2 of 45 desks** had sent
+**3 staff replies**. **14** sent automatic notices only and **29**
+had no reply or failure notice. VSO sent **48 emails** (45 enquiries
+and 3 replies). The follow-up adds no new desk.
+
 ## 日本語
 
 ### 同じ住所のエレベーター2基。検査を受けたのはどちらか
@@ -169,6 +183,17 @@ VSOの送信は照会45通と返信1通の**計46通**である。
 **2026年12月30日23時11分**（日本時間）までに、**45窓口中2窓口**から担当者の返信があった。
 自動通知のみは**14窓口**、返信も不達通知もないのは**29窓口**だった。
 VSOの送信は照会45通と返信2通の**計47通**だった。
+
+### このエレベーターに検査官が来たか
+
+年次試験について説明した窓口から、担当する検査の種類について続報があり、
+VSOはお礼を伝えた。例えば、定期検査の場合もあれば改修後の検査の場合もある。
+窓口の担当業務が分かっても、どの検査で実際に訪問したかは判断できない。
+同じ記録に機器の識別番号、検査の種類、訪問日がそろっているかを確認する。
+
+**2026年12月31日1時08分**（日本時間）までに、**45窓口中2窓口**から担当者の返信が
+**3通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**29窓口**だった。
+VSOの送信は照会45通と返信3通の**計48通**だった。続報で窓口数は増えていない。
 
 [device]: https://www.nyc.gov/site/buildings/safety/elevator-frequently-asked-questions.page
 [portal]: https://www.nyc.gov/site/buildings/industry/dob-now-safety-elevator-faqs.page

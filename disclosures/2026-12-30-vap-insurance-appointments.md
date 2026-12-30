@@ -102,6 +102,32 @@ and **28** had no reply or failure notice. VSO sent **56 emails**
 (50 enquiries and 6 replies). Automatic receipts for follow-ups do
 not increase the number of staff replies.
 
+## Whose deadline is it?
+
+In a fictional file, an insurer appoints an agency and a producer
+who works there. The producer has a renewal deadline. The agency
+licence has no expiry date. Keep the two appointments separate by
+matching the holder type and the corresponding licence. A blank date
+in a partial export would still need checking before a reviewer could
+say that no expiry applies.
+
+One office explained the distinction between agency and individual
+appointments. Another clarified the absence of an agency expiry date.
+A third identified a lookup for company appointments. A work history
+alone leaves the current relationship with each insurer open.
+
+A fourth office forwarded the question. Its specialist then explained
+that the effective date shown for a designation change is the date
+that office processed it. VSO thanked the specialist in a single
+reply covering both messages. For that record, read the effective
+date directly and keep the request date separate.
+
+By **01:08 JST on 31 December 2026**, **9 of 50 desks** had sent
+**11 staff messages**, including the referral and the subsequent
+answer. **17** sent automatic or routine notices only and **24** had
+no reply or failure notice. VSO sent **60 emails** (50 enquiries
+and 10 replies).
+
 ## 日本語
 
 ### 「Inactive」は保険募集人の免許切れを意味するか
@@ -194,6 +220,25 @@ VSOはお礼を伝えた。過去の見積もりでは、見積日にその保�
 **2026年12月31日0時12分**（日本時間）までに、**50窓口中5窓口**から担当者の返信が
 **6通**届いた。自動通知や定型連絡のみは**17窓口**、返信も不達通知もないのは**28窓口**だった。
 VSOの送信は照会50通と返信6通の**計56通**だった。お礼への自動受付は担当者の返信に含めていない。
+
+### その期限は誰に適用されるか
+
+架空の事例で、保険会社が代理店とその所属募集人をそれぞれ選任したとする。
+募集人には更新期限があり、代理店の免許には有効期限がない。名義人の種別と
+対応する免許情報で二つの選任を区別する。抜粋したデータの日付が空欄なら、
+期限の適用がないと判断する前に確認が必要になる。
+
+ある窓口は代理店と個人の選任の違いを説明し、別の窓口は代理店免許に有効期限が
+ないことを確認した。さらに別の窓口が保険会社の選任情報の検索先を案内した。
+勤務履歴だけでは、各社との選任関係が今も続いているかは分からない。
+
+別の窓口は質問を担当者に転送した。続いて担当者から、責任者の変更について公開記録に
+表示される効力発生日は、その窓口が変更を処理した日だとの回答があった。VSOは転送と
+回答に対してまとめてお礼を伝えた。この記録では効力発生日の欄を読み、申請日と分けて扱う。
+
+**2026年12月31日1時08分**（日本時間）までに、**50窓口中9窓口**から転送の連絡とその後の
+回答を含めて担当者の返信が**11通**届いた。自動通知や定型連絡のみは**17窓口**、
+返信も不達通知もないのは**24窓口**だった。VSOの送信は照会50通と返信10通の**計60通**だった。
 
 [ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
 [il]: https://idoi.illinois.gov/companies/agent-lookup.html
