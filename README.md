@@ -417,6 +417,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [The pharmacy record says “inactive.” Did the store close?](./disclosures/2026-12-30-vap-pharmacy-records.md)
+  Test what an AI summary can infer from the status, date and reason for a change.
+  ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#日本語) · [Ten cases](./experiments/pharmacy-records/cases.json) · [Checker](./experiments/pharmacy-records/check.mjs))
+  [Enquiry results](./disclosures/2026-12-30-vap-pharmacy-records.md#enquiry-results) cover 27 US pharmacy licensing desks.
+
 - [The date on the badge has passed. Is the certificate still active?](./disclosures/2026-12-30-vap-credential-renewals.md)
   Check an AI summary against a dated register entry, then change one reference or observation date.
   ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#日本語) · [Synthetic cases](./experiments/credential-renewals/cases.json))

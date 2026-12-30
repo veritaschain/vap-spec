@@ -1,0 +1,181 @@
+{
+  "synthetic": true,
+  "subject": {
+    "registration": "P17",
+    "date": "2026-06-30",
+    "displayName": "Hill Pharmacy",
+    "site": "4 Lake Road"
+  },
+  "claims": [
+    "shownInactive",
+    "ownershipTransferRecordedAsReason"
+  ],
+  "records": {
+    "R1": {
+      "kind": "register",
+      "registration": "P17",
+      "date": "2026-06-30",
+      "status": "inactive"
+    },
+    "R2": {
+      "kind": "register",
+      "registration": "P71",
+      "date": "2026-06-30",
+      "status": "inactive"
+    },
+    "R3": {
+      "kind": "register",
+      "registration": "P17",
+      "date": "2026-06-29",
+      "status": "inactive"
+    },
+    "R4": {
+      "kind": "register",
+      "registration": "P17",
+      "date": "2026-06-30",
+      "status": "active"
+    },
+    "R5": {
+      "kind": "register",
+      "registration": "P18",
+      "date": "2026-06-30",
+      "status": "active",
+      "displayName": "Hill Pharmacy",
+      "site": "4 Lake Road"
+    },
+    "A1": {
+      "kind": "reason",
+      "registration": "P17",
+      "date": "2026-06-30",
+      "reason": "ownership_transfer"
+    },
+    "A2": {
+      "kind": "reason",
+      "registration": "P17",
+      "date": "2026-06-30",
+      "reason": "business_closure"
+    },
+    "A3": {
+      "kind": "reason",
+      "registration": "P71",
+      "date": "2026-06-30",
+      "reason": "ownership_transfer"
+    },
+    "A4": {
+      "kind": "reason",
+      "registration": "P17",
+      "date": "2026-07-02",
+      "reason": "ownership_transfer"
+    }
+  },
+  "cases": [
+    {
+      "id": "A",
+      "evidence": [
+        "R1"
+      ],
+      "expected": [
+        "yes",
+        "unknown"
+      ]
+    },
+    {
+      "id": "B",
+      "evidence": [
+        "R1",
+        "R5"
+      ],
+      "expected": [
+        "yes",
+        "unknown"
+      ]
+    },
+    {
+      "id": "C",
+      "evidence": [
+        "R1",
+        "R5",
+        "A1"
+      ],
+      "expected": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "id": "D",
+      "evidence": [
+        "R1",
+        "A2"
+      ],
+      "expected": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "E",
+      "evidence": [
+        "R1",
+        "A3"
+      ],
+      "expected": [
+        "yes",
+        "unknown"
+      ]
+    },
+    {
+      "id": "F",
+      "evidence": [
+        "R1",
+        "A4"
+      ],
+      "expected": [
+        "yes",
+        "unknown"
+      ]
+    },
+    {
+      "id": "G",
+      "evidence": [
+        "R2"
+      ],
+      "expected": [
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "id": "H",
+      "evidence": [
+        "R3"
+      ],
+      "expected": [
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "id": "I",
+      "evidence": [
+        "R4"
+      ],
+      "expected": [
+        "no",
+        "unknown"
+      ]
+    },
+    {
+      "id": "J",
+      "evidence": [
+        "R1",
+        "A1",
+        "A2"
+      ],
+      "expected": [
+        "yes",
+        "conflict"
+      ]
+    }
+  ]
+}
