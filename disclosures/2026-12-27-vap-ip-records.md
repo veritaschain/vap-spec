@@ -617,6 +617,10 @@ references and **69** had sent no reply or notice. The **1** unresolved
 delivery failure is included in the 40. VSO made **132 transmissions**
 (131 emails and 1 form).
 
+### Delivery update
+
+By **06:35 JST on 31 December 2026**, VSO had retried the failed enquiry using a second address published by the same office. The question was how to distinguish a registered trade name from a registered word mark with the same text. Delivery of the retry remained unconfirmed. The retry brought the total to **133 transmissions** (132 emails and 1 form) across the same **109 offices**.
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -1112,6 +1116,10 @@ URLが異なることしか分からない場合、登録件数は未確定と�
 今回の窓口からは先に受付通知がありました。所管外との回答を含め、担当者から返信があったのは
 **18窓口**、受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
 未解消の配信失敗**1件**は40窓口に含みます。VSOの送信はメール131通とフォーム1件の**計132件**です。
+
+### 再送の記録
+
+**2026年12月31日6時35分**（日本時間）までに、不達だった照会を同じ機関が公表する別のアドレスに一度だけ再送しました。同じ文字列の商号登録と文字商標の登録を、どの項目で区別できるかという質問です。再送分の到達は未確認です。対象は**109窓口**のまま、VSOからの送信はメール132通とフォーム1件の**計133件**になりました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
