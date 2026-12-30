@@ -184,6 +184,10 @@ reply came from a desk already counted. **13** sent automatic
 notices only and **29** had no reply or notice. VSO sent **63 emails**
 (51 enquiries, 1 replacement and 11 replies).
 
+**03:11 JST, 31 December 2026.** A closing courtesy brought the
+staff message count to **13**. The office and email totals above
+are unchanged. No further finding or reply followed.
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -340,6 +344,9 @@ VSOはお礼を伝えました。名簿に理由がなければ、掲載の変�
 担当者の連絡が**12通**ありました。今回は集計済みの窓口からの補足です。
 自動通知のみは**13窓口**、返信も通知もないのは**29窓口**です。
 VSOの送信は照会51通、代替宛先への送信1通、返信11通の**計63通**です。
+
+**2026年12月31日3時11分**（日本時間）に結びの挨拶が届き、担当者の連絡は**13通**に
+なりました。窓口数とVSOの送信数は変わりません。新たな知見や追加の返信はありません。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426
