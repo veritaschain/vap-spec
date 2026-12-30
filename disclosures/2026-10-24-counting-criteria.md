@@ -1,5 +1,9 @@
 # Counting criteria for implementation-status disclosures
 
+> **Note, 29 December 2026.** A [proposed revision of section 2](2026-12-29-counting-criteria-revision-2.md)
+> has been drafted. Neither text is adopted. The text below is unchanged.
+> 第2項の[改訂案](2026-12-29-counting-criteria-revision-2.md#日本語)があります。どちらも未採択で、以下の本文は変えていません。
+
 **Proposed for pre-registration — 24 October 2026 (JST).** These criteria fix how
 VSO counts the items in its implementation-status disclosure before any count
 moves from zero. Once adopted, they apply to statements made on or after the

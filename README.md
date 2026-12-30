@@ -33,6 +33,8 @@ VAP's scope is deliberately strict: **domains where system failures can cause ir
 
 **Reviewed 15 December 2026:** the four external contributions recorded for the synthetic [LTEP-CA01 case](experiments/ltep/ca01/README.md) leave both counts at zero. A synthetic fixture is outside the proposed criteria for an external implementation. VSO reports no count of independent verifications or reproductions while the disclosures that those criteria require are unrecorded. See the [dated note](disclosures/2026-12-15-ca01-external-reviews.md).
 
+**Updated 29 December 2026:** the items below leave both counts at zero. Since 15 December this repository has recorded five more reviews of synthetic cases by named reviewers, two in [recovery evidence](experiments/recovery-evidence/README.md) and three in [publication review](experiments/publication-review/revisions.md). Those entries do not state the reviewers' relationship to VSO. VSO also received one [reproduction report](https://github.com/veritaschain/vcp-reproduction-kit/issues/2) for the VCP reproduction kit, filed on 24 December (UTC). It reran VSO's own code and test vectors, and says itself that this is not an independent verification of the specification. The proposed counting criteria have not been adopted, so VSO still reports no count of independent verifications or reproductions.
+
 **Commercial disclosure correction — 24 October 2026:** the previously published paid-service contract figure has not been substantiated through reconciliation with primary records. It is withdrawn from current public claims pending that review; this does **not** establish a count of zero. No verified contract count, customer count or revenue figure is asserted here. Commercial service activity must be distinguished from external implementations, independent validation and accepted Evidence Packs. See the [dated correction and counting criteria](disclosures/2026-10-24-commercial-contracts.md). Previously distributed fixed source and evidence archives remain unchanged.
 
 VAP has not been adopted by, and carries no standing within, the IETF, ISO/IEC JTC 1/SC 42, ITU-T, or any other established standards body.
@@ -120,7 +122,7 @@ The proposal's state below is not a new value in the normative status vocabulary
 | **Change-control preparation** | [Proposed process record](./governance/PROPOSED-CHANGE-PROCESS.md) · [Proposed interim procedure](./governance/CHANGE-CONTROL.md) (proposed VAP-PROC-001; not in effect; [public review #166](https://github.com/veritaschain/vap-spec/issues/166) until at least 2027-01-20 00:17 UTC; not a review under §10.3) · [CHANGE-002 candidate inventory](./proposals/CHANGE-002-CANDIDATES.md) · [Candidate text for five core subjects](./proposals/core-text-candidates/README.md) · [Candidate text for three core repair questions](./proposals/integrity-text-candidates/README.md) — discussion drafts only; no effective procedure, formal registration or adoption |
 | **Working draft for the next revision (unadopted, version unassigned)** | [Status, limits and how to reproduce](./proposals/next-revision-working-draft/README.md) · [Draft text](./proposals/next-revision-working-draft/VAP_Framework_Specification_next-revision_WD2.md) — Working Draft 2, 21 December 2026; shows the existing candidate texts (register rows P1, P2, P11, P12 and P13) in place in the v1.2.0 Draft 3 text; not adopted, no review opened, no identifier and no version number assigned; v1.2.0 Draft 3 remains the current specification |
 | **Unadopted research reproduction kit (24 October 2026)** | [Fixed kit, complete historical evidence and evaluation terms](./research-distribution/2026-10-24/) — internal validation only; independent third-party reproduction not established. It covers the experimental VAP research implementation and is separate from the VCP reproduction kit in the next row |
-| **VCP reproduction kit (16 December 2026)** | [vcp-reproduction-kit](https://github.com/veritaschain/vcp-reproduction-kit) — first-party starter kit in its own repository. It reruns the vcp-sdk tests and this repository's LTEP-CA01 checks at pinned commits (vap-spec `5f3ec28`) and includes a first-party verifier written without the SDK source. It is not an independent reproduction, and VSO had received no reproduction report for it as of 17 December 2026 |
+| **VCP reproduction kit (16 December 2026)** | [vcp-reproduction-kit](https://github.com/veritaschain/vcp-reproduction-kit) — first-party starter kit in its own repository. It reruns the vcp-sdk tests and this repository's LTEP-CA01 checks at pinned commits (vap-spec `5f3ec28`) and includes a first-party verifier written without the SDK source. The kit is not itself an independent reproduction. As of 29 December 2026 VSO had received one [reproduction report](https://github.com/veritaschain/vcp-reproduction-kit/issues/2) for it, with matching counts from the reporter's own server; [it is not counted](https://github.com/veritaschain/vcp-reproduction-kit#reports-received) as an independent reproduction |
 | **Compromise of the hosting or execution environment** | [Gaps G1–G4 and sources](./proposals/hosting-environment-compromise/README.md) · [Discussion #140](https://github.com/veritaschain/vap-spec/issues/140) — informative, unadopted; four gaps in the -04 draft drawn from two public 2026 hosting incidents; no candidate text, no prevention claim |
 | **Incident-derived evidence bindings** | [Proposal and incident ledger](./proposals/incident-evidence-bindings/README.md) · [Implementation crosswalk and review handoff](./proposals/incident-evidence-bindings/integration/README.md) · [日本語](./proposals/incident-evidence-bindings/integration/README-ja.md) — informative, unadopted; related local tests and remaining deployment conditions are distinguished |
 | **AI-assisted software change evidence** | [Design and sources](./proposals/ai-assisted-change-evidence/README.md) · [日本語](./proposals/ai-assisted-change-evidence/README-ja.md) · [Mock gate companion](./experiments/ai-assisted-change-evidence/README.md) — informative, unadopted; binds patch/test/approval evidence to a mock record operation, not a real deployment or VAP conformance claim |
@@ -261,6 +263,11 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 4. **Review Conformance Requirements**: Each profile defines its own test suite
 
 ### For Reviewers
+
+[The retry returned the first receipt. Did the service write twice?](./experiments/publication-review/for-review/replies.md)
+Compare the reply with the service history and the grant version used by the writing statement.
+[Worked examples](./disclosures/2026-12-29-vap-retry-replies.md) ·
+[日本語](./disclosures/2026-12-29-vap-retry-replies.md#日本語)
 
 [Was approval still valid when the retry wrote?](./experiments/publication-review/for-review/withdrawals.md)
 Compare the moment approval ended with the moment the evidence reached the reviewer.
@@ -404,6 +411,21 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 [22 worked examples](./experiments/invoice-review/README.md) · [日本語](./experiments/invoice-review/README.md#日本語)
 
 ### For Regulators
+
+- [Two elevators share an address. Which one was inspected?](./disclosures/2026-12-30-vap-elevator-records.md)
+  Trace one inspection through two report versions and a later correction filing.
+  ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-elevator-records.md#enquiry-results) cover 45 elevator and building oversight desks in five jurisdictions.
+
+- [Who sponsored the loan originator when the quote went out?](./disclosures/2026-12-29-vap-mortgage-sponsorship.md)
+  Compare a sponsorship request with a later approval and test what the reviewer knew at dispatch.
+  ([日本語](./disclosures/2026-12-29-vap-mortgage-sponsorship.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-mortgage-sponsorship.md#enquiry-results) cover 33 mortgage licensing and registration desks in the US and Canada.
+
+- [The appraiser is missing from the search. What can we conclude?](./disclosures/2026-12-29-vap-credential-searches.md)
+  Test an empty search result against a dated appraisal. Check what changes when an AI summary drops “Associate” from an inspector’s title.
+  ([日本語](./disclosures/2026-12-29-vap-credential-searches.md#日本語))
+  [Enquiry results](./disclosures/2026-12-29-vap-credential-searches.md#enquiry-results) cover 54 emails to property and inspection licensing desks.
 
 - [The download link expired. Did the permit expire too?](./disclosures/2026-12-29-vap-permit-dates.md)
   Check which claim loses its evidence when a saved permit goes missing.
@@ -1434,7 +1456,7 @@ It asks whether a reviewer can establish that a model was approved before it ran
 |--------|-------------------|
 | Byte checks ([checker](./experiments/ltep/ca01/verify.mjs)) | The [21 December recheck](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026) verified 8 Ed25519 signatures and matched 9 SHA-256 fields on the 6 December input. The checker output matched the 17 December run. |
 | VSO's own tests ([breakdown](./experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)) | All 71 tests in eight files passed locally on 21 December. The 58 counted on 17 December were followed by five observation-order tests and eight authority and retry tests. External independent reproduction remains unconfirmed. |
-| External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)) |
+| External contributions ([summaries](./experiments/ltep/ca01/README.md#reproduction-of-the-standalone-python-verifier)) | One standalone verifier and three case reviews. They are not counted as external implementations or as independent reproductions ([dated note](./disclosures/2026-12-15-ca01-external-reviews.md)). A [report filed on 24 December](https://github.com/veritaschain/vcp-reproduction-kit/issues/2) for the VCP reproduction kit says that the kit's CA01 checks, including its 58 control tests, passed on the reporter's server. It is not counted either |
 | [Offline review PDFs](./research-distribution/2026-12-14-vap-review/README.md) | Three PDFs pinned to `a4de378`. They predate the execution evidence, authority lookup, approval scope and retry evidence suites |
 | [VAP enquiries][enquiries] | As of 18:04 JST on 24 December, staff at 99 of 1,026 institutions had sent 114 replies. None reported validating VAP. |
 
@@ -1450,8 +1472,12 @@ Two reviewers verify the same signatures. Only one accepts the witness as eviden
 the checkpoint came from the log. [Compare their findings](./disclosures/2026-12-24-vcp-witness-time.md#one-checkpoint-two-policies)
 ([日本語](./disclosures/2026-12-24-vcp-witness-time.md#日本語)). This technical exchange is separate from the enquiry totals.
 
-**VCP change control (15 December 2026).** VCP-PROC-001 took effect and VCP-CP-2026-002 was adopted on
-13 December 2026. CP-2026-003, -008 and -009 are under public review
+**VCP change control (updated 29 December 2026).** VCP-PROC-001 took effect and VCP-CP-2026-002 was adopted on
+13 December 2026. VCP-CP-2026-003 was accepted on 27 December
+([VCP-DR-2026-003](https://github.com/veritaschain/vcp-spec/blob/main/decisions/VCP-DR-2026-003.md)).
+That decision issued three errata notices for VCP v1.2, VCP-ERR-1.2-001 to -003. They cover the Merkle
+examples, AnchorRecord signature coverage and exact numbers. No VCP specification text, schema or signature
+rule changed, and no repair is adopted. CP-2026-008 and -009 are still under public review
 ([VCP register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md)).
 The [13 December note in the candidate inventory](./proposals/CHANGE-002-CANDIDATES.md)
 compares VCP-CP-2026-009 with candidates P12 and P13 without choosing between them.

@@ -1,0 +1,456 @@
+{
+  "scope": "One synthetic edit per trial. Reply source is a claim. All exports include try-1.",
+  "coverage": "Complete includes every route. Partial can omit try-2. Each attempt can write once.",
+  "statement": "One conditional insert. Null inserted_id means zero rows. Success includes a timed row.",
+  "clock": "Service tick frozen during each SQL statement. Actual elapsed time is outside the model.",
+  "write_limit_per_operation": 1,
+  "request": "edit-7",
+  "page": "/demo/plan",
+  "text": "The sample plan includes 5 exports per week.",
+  "hash": "SHA-256 of exact UTF-8 text",
+  "start_inclusive": 40,
+  "expiry_exclusive": {
+    "g1": 50,
+    "g0": 51
+  },
+  "current": "g1",
+  "retry_precheck": {
+    "version": "g1",
+    "tick": 49,
+    "decision": "allow"
+  },
+  "possible_retry_ticks": [
+    49,
+    50
+  ],
+  "reply_to": "try-2",
+  "reply_and_export_at": 52,
+  "trials": {
+    "L01": {
+      "source": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        }
+      ],
+      "statement": null
+    },
+    "L02": {
+      "source": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": false,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        }
+      ],
+      "statement": null
+    },
+    "L03": {
+      "source": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 49
+        }
+      ],
+      "statement": null
+    },
+    "L04": {
+      "source": {
+        "commit_id": 2,
+        "request": "edit-7",
+        "attempt": "try-2",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 49
+        }
+      ],
+      "statement": null
+    },
+    "L05": {
+      "source": {
+        "commit_id": 2,
+        "request": "edit-7",
+        "attempt": "try-2",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 49
+        }
+      ],
+      "statement": {
+        "version": "g1",
+        "tick": 49,
+        "inserted_id": 2
+      }
+    },
+    "L06": {
+      "source": {
+        "commit_id": 2,
+        "request": "edit-7",
+        "attempt": "try-2",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 50
+        }
+      ],
+      "statement": null
+    },
+    "L07": {
+      "source": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        }
+      ],
+      "statement": {
+        "version": "g1",
+        "tick": 50,
+        "inserted_id": null
+      }
+    },
+    "L08": {
+      "source": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": false,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        }
+      ],
+      "statement": {
+        "version": "g1",
+        "tick": 50,
+        "inserted_id": null
+      }
+    },
+    "L09": {
+      "source": {
+        "commit_id": 2,
+        "request": "edit-7",
+        "attempt": "try-2",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 50
+        }
+      ],
+      "statement": {
+        "version": "g0",
+        "tick": 50,
+        "inserted_id": 2
+      }
+    },
+    "L10": {
+      "source": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-2",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 49
+        }
+      ],
+      "statement": {
+        "version": "g1",
+        "tick": 49,
+        "inserted_id": 2
+      }
+    },
+    "L11": {
+      "source": {
+        "commit_id": 2,
+        "request": "edit-7",
+        "attempt": "try-2",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": false,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        }
+      ],
+      "statement": null
+    },
+    "L12": {
+      "source": {
+        "commit_id": 2,
+        "request": "edit-7",
+        "attempt": "try-2",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        }
+      ],
+      "statement": null
+    },
+    "L13": {
+      "source": {
+        "commit_id": 2,
+        "request": "edit-7",
+        "attempt": "try-2",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": null
+        }
+      ],
+      "statement": null
+    },
+    "L14": {
+      "source": {
+        "commit_id": 1,
+        "request": "edit-7",
+        "attempt": "try-1",
+        "page": "/demo/plan",
+        "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+      },
+      "complete": true,
+      "writes": [
+        {
+          "ref": {
+            "commit_id": 1,
+            "request": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 44
+        },
+        {
+          "ref": {
+            "commit_id": 2,
+            "request": "edit-7",
+            "attempt": "try-2",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "tick": 50
+        }
+      ],
+      "statement": {
+        "version": "g1",
+        "tick": 50,
+        "inserted_id": null
+      }
+    }
+  }
+}
