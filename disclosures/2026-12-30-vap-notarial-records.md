@@ -136,6 +136,20 @@ notice. **13** sent only automatic notices and **31** had no reply
 or notice. VSO sent **60 emails** (51 enquiries, 1 replacement
 and 8 replies).
 
+## Does an electronic commission imply a remote act?
+
+An office explained that a person with an electronic commission
+can perform a traditional notarization in the usual way. In its
+register, a search by number identifies the electronic credential.
+VSO thanked the office and applied the distinction to the example
+above. The search leaves the method open for both documents. A
+reviewer needs evidence linking each document to a completed act.
+
+By **02:05 JST on 31 December 2026**, **8 of 51 desks** had sent
+**9 staff replies**. **13** sent automatic notices only and **30**
+had no reply or notice. VSO sent **61 emails** (51 enquiries,
+1 replacement and 9 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -255,6 +269,17 @@ VSOの送信は照会51通、代替宛先への送信1通、返信7通の**計59
 **8通**ありました。今回の窓口からは先に自動通知が届いていました。自動通知のみは
 **13窓口**、返信も通知もないのは**31窓口**です。VSOの送信は照会51通、
 代替宛先への送信1通、返信8通の**計60通**です。
+
+### 登録番号から個別の公証方法が分かるか
+
+ある窓口によると、電子公証の資格を持つ人も通常の対面公証を行えます。
+その登録簿では、登録番号で検索すると電子公証の資格を確認できます。
+VSOはお礼を伝え、冒頭の例に当てはめました。検索だけでは両方の文書とも
+公証方法は未確定です。各文書を完了済みの公証行為と結び付ける証拠が必要です。
+
+**2026年12月31日2時05分**（日本時間）までに、**51窓口中8窓口**から担当者の返信が
+**9通**ありました。自動通知のみは**13窓口**、返信も通知もないのは**30窓口**です。
+VSOの送信は照会51通、代替宛先への送信1通、返信9通の**計61通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

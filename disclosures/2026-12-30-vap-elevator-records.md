@@ -119,6 +119,24 @@ By **02:00 JST on 31 December 2026**, **3 of 45 desks** had sent
 had no reply or failure notice. VSO sent **49 emails** (45 enquiries
 and 4 replies).
 
+## How can a reviewer check the expiry date?
+
+The same office clarified the earlier example. The schedule uses
+the month of initial acceptance. Once the annual report shows a
+pass, a reviewer who knows the next scheduled month and year can
+check whether the proposed expiry falls on the last day of that
+month. A report date alone still leaves expiry open.
+
+VSO thanked the office and confirmed that this answered the
+exercise question. A person checks the summary against the records.
+The exchange did not establish which fields the public can see
+or the exact day an actual inspection passed.
+
+By **02:05 JST on 31 December 2026**, **3 of 45 desks** had sent
+**5 staff replies**. **14** sent automatic notices only and **28**
+had no reply or failure notice. VSO sent **50 emails** (45 enquiries
+and 5 replies).
+
 ## 日本語
 
 ### 同じ住所のエレベーター2基。検査を受けたのはどちらか
@@ -224,6 +242,19 @@ VSOの送信は照会45通と返信3通の**計48通**だった。続報で窓�
 **2026年12月31日2時00分**（日本時間）までに、**45窓口中3窓口**から担当者の返信が
 **4通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**28窓口**だった。
 VSOの送信は照会45通と返信4通の**計49通**だった。
+
+### 有効期限をどのように照合するか
+
+同じ窓口から先の例について補足があった。基準月は最初の受入月で決まる。
+年次検査報告書で合格を確認でき、次の基準月と年が分かれば、要約にある
+有効期限がその月の末日と一致するか照合できる。報告日だけでは期限は分からない。
+
+VSOはお礼を伝え、人が元の記録と要約を照らし合わせる演習の疑問が解消したと
+回答した。どの欄が一般に公開されているかや、実際の検査の合格日は確認していない。
+
+**2026年12月31日2時05分**（日本時間）までに、**45窓口中3窓口**から担当者の返信が
+**5通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**28窓口**だった。
+VSOの送信は照会45通と返信5通の**計50通**だった。
 
 [device]: https://www.nyc.gov/site/buildings/safety/elevator-frequently-asked-questions.page
 [portal]: https://www.nyc.gov/site/buildings/industry/dob-now-safety-elevator-faqs.page

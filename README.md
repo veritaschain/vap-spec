@@ -506,6 +506,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [One person or one term?](./disclosures/2026-12-30-vap-notarial-records.md#one-person-or-one-term)
   A persistent identifier may link two surnames while leaving the term of office open.
   ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#同じ人なら同じ任期といえるか)).
+  [Does an electronic commission imply a remote act?](./disclosures/2026-12-30-vap-notarial-records.md#does-an-electronic-commission-imply-a-remote-act)
+  A public search can establish the credential. Match a completed act to the document before assigning a method.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#登録番号から個別の公証方法が分かるか)).
 
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
@@ -540,6 +543,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When does the certificate take effect?](./disclosures/2026-12-30-vap-elevator-records.md#when-does-the-certificate-take-effect)
   Check the annual inspection result and the next due month before dating the certificate.
   ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#証明書はいつから有効か)).
+  [How can a reviewer check the expiry date?](./disclosures/2026-12-30-vap-elevator-records.md#how-can-a-reviewer-check-the-expiry-date)
+  Use the annual result and the applicable month and year to check a proposed expiry date.
+  ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#有効期限をどのように照合するか)).
 
 - [Who sponsored the loan originator when the quote went out?](./disclosures/2026-12-29-vap-mortgage-sponsorship.md)
   Compare a sponsorship request with a later approval and test what the reviewer knew at dispatch.
