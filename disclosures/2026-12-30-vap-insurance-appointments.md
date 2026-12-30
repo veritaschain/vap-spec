@@ -156,6 +156,9 @@ the individual licence has separate sections for affiliations
 and appointments. Check for the named insurer in the appointment
 section. An affiliation alone leaves the appointment open.
 
+This example assumes a blank agency field. The follow-up below
+covers the exception for limited lines.
+
 Another office explained why its agency view has no lines of
 authority. In that register, identify the designated responsible
 producer for the quote date. Compare the effective date of the
@@ -168,6 +171,24 @@ By **03:07 JST on 31 December 2026**, **12 of 50 desks** had sent
 automatic notice. **15** sent only automatic or routine notices and
 **23** had no reply or failure notice. VSO sent **63 emails**
 (50 enquiries and 13 replies).
+
+## What if the agency lists a limited line?
+
+The office that explained the agency search clarified an exception.
+Some limited lines can appear on the business record. VSO thanked
+the office and corrected its earlier description of an empty field.
+
+Try the same quote with the line visible on the agency record.
+Identify the designated responsible producer on that date. Check
+the same line and effective date on that person’s licence. If the
+individual record is missing, report what the agency entry shows
+and leave the individual check open.
+
+By **04:03 JST on 31 December 2026**, **12 of 50 desks** had sent
+**15 staff messages**. The clarification came from a desk already
+counted. **15** sent automatic or routine notices only and **23**
+had no reply or failure notice. VSO sent **64 emails** (50 enquiries
+and 14 replies).
 
 ## 日本語
 
@@ -302,6 +323,8 @@ VSOの送信は照会50通と返信11通の**計61通**だった。
 ある窓口によると、個人の免許記録には所属欄と選任欄がある。選任欄に該当の保険会社名が
 あるか調べる。所属だけが分かっている場合、選任の有無は未確認とする。
 
+この例では代理店の種目欄が空白とする。限定種目が表示される例外は後述する。
+
 別の窓口は、代理店の画面に取扱種目が表示されない理由を説明した。この登録簿では
 見積日時点で責任者に指定されていた募集人を特定し、個人の記録にある該当種目の
 効力発生日を見積日と照合する。代理店の欄が空白というだけで、全員がその種目を
@@ -311,6 +334,21 @@ VSOの送信は照会50通と返信11通の**計61通**だった。
 **14通**届いた。今回のうち一方の窓口からは先に自動通知が届いていた。自動通知や
 定型連絡のみは**15窓口**、返信も不達通知もないのは**23窓口**だった。
 VSOの送信は照会50通と返信13通の**計63通**だった。
+
+### 代理店にも限定種目が表示されたらどうするか
+
+代理店の検索について説明した窓口から、例外について補足があった。一部の限定種目は
+事業者の記録にも表示されることがある。VSOはお礼を伝え、欄が空白になる場合に
+ついて先の説明を訂正した。
+
+同じ見積もりで、代理店側に種目が表示される場合を試す。見積日時点の指定責任者を特定し、
+個人の免許で同じ種目とその効力発生日を確かめる。個人の記録がなければ、代理店の記載を
+報告し、責任者本人については未確認とする。
+
+**2026年12月31日4時03分**（日本時間）までに、**50窓口中12窓口**から担当者の連絡が
+**15通**届いた。今回は集計済みの窓口からの補足だった。自動通知や定型連絡のみは
+**15窓口**、返信も不達通知もないのは**23窓口**だった。
+VSOの送信は照会50通と返信14通の**計64通**だった。
 
 [ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
 [il]: https://idoi.illinois.gov/companies/agent-lookup.html

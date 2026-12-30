@@ -71,6 +71,25 @@ delivery to **19** remained unconfirmed. VSO sent **23 emails**
 (21 enquiries and 2 replies) and submitted **1 form**. The form
 confirmation and receipt concern the same enquiry.
 
+## When did the provider first appear on the register?
+
+A provider appears on a list of applicants. Later a reviewer
+finds the same provider on the register. Save the name and date
+of each list. A dated entry can show registration on that date.
+The reviewer’s first visit cannot establish when the entry first
+appeared. Look for a publication history or a dated change record.
+
+An office forwarded the question to another team. VSO thanked
+the office. Whether a public source shows the first listing date
+remains open. The referral and earlier form receipt concern the
+same enquiry.
+
+By **04:03 JST on 31 December 2026**, **2 of 22 desks** had sent
+**3 staff replies**, including the referral. **1** sent only an
+automatic confirmation and delivery to **19** remained unconfirmed.
+VSO sent **24 emails** (21 enquiries and 3 replies) and submitted
+**1 form**.
+
 ## 日本語
 
 ### 店頭に掲示された証明書は、誰の免許を示すか
@@ -119,6 +138,19 @@ AIが「北店と南店はそれぞれ自社の送金業免許を持つ」と要
 **2通**ありました。自動通知のみは**2窓口**、到達未確認は**19窓口**です。
 VSOは照会21通と返信2通の**計23通**を送り、別にフォームで**1件**提出しました。
 完了画面と受付メールは同じ照会に対応します。
+
+### 登録簿に初めて掲載されたのはいつか
+
+ある事業者が申請者一覧に載り、その後、確認者が登録簿でも同じ事業者を見つけました。
+各一覧の名称と日付を保存します。日付のある登録記録は、その日の登録状況を裏付けます。
+初めて閲覧した日だけでは初回掲載日は分かりません。公開履歴や日付入りの変更記録を探します。
+
+ある窓口が照会を担当部署へ転送し、VSOはお礼を伝えました。初回掲載日が公開資料で
+分かるかは回答待ちです。今回の取次ぎと先のフォーム受付は同じ照会に対応します。
+
+**2026年12月31日4時03分**（日本時間）までに、**22窓口中2窓口**から取次ぎを含めて
+担当者の返信が**3通**ありました。自動受付のみは**1窓口**、到達未確認は**19窓口**です。
+VSOは照会21通と返信3通の**計24通**を送り、別にフォームで**1件**提出しました。
 
 [nc]: https://nccob.nc.gov/financial-institutions/money-transmitters/money-transmitter-frequently-asked-questions
 [app]: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/

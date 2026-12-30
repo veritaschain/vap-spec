@@ -135,6 +135,26 @@ By **02:00 JST on 31 December 2026**, **5 of 61 desks** had sent
 to **40** remained unconfirmed. VSO sent **69 emails** (61 enquiries,
 1 replacement and 7 replies).
 
+## When did the new licence cover these premises?
+
+A restaurant surrenders a licence. A summary starts the next
+operator’s temporary licence on the same day. Look for the effective
+date on the new licence and read the expiry date separately. The
+surrender record alone leaves the new start date open.
+
+One office helped VSO identify the two date fields. A sample for
+a different activity illustrates where to look. It cannot establish
+the dates for the fictional restaurant. Another office explained
+where to look for a local transfer decision. Match the licence
+number and the new premises to the decision before assigning the
+licence to the new address. VSO thanked both offices.
+
+By **04:03 JST on 31 December 2026**, **7 of 61 desks** had sent
+**9 staff replies**. One replied through a replacement contact.
+**15** sent automatic notices only (**17 messages**) and delivery
+to **39** remained unconfirmed. VSO sent **71 emails** (61 enquiries,
+1 replacement and 9 replies).
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -250,6 +270,23 @@ VSOはお礼を伝え、印刷書類に関する照会を終えました。公�
 **7通**ありました。今回の追加回答は集計済みの窓口からです。自動通知のみは
 **16窓口**（**18通**）、到達未確認は**40窓口**です。VSOの送信は照会61通、
 代替宛先への送信1通、返信7通の**計69通**です。
+
+### 新しい免許がこの店舗を対象にしたのはいつか
+
+飲食店が免許を返納した日に、次の営業者の臨時免許が発効したと要約が述べています。
+新しい免許の発効日と満了日をそれぞれ確認します。返納の記録だけでは次の免許の
+開始日は分かりません。
+
+ある窓口の協力で、二つの日付の記載欄を確認できました。別の活動を対象にした見本は
+欄を探す参考になりますが、架空の飲食店の有効期間を裏付けるものではありません。
+別の窓口からは、所在地の変更に関する地元の決定記録の探し方を教わりました。
+新住所に免許を結び付ける前に、決定記録と免許番号、新たな店舗の所在地を照合します。
+VSOは両窓口にお礼を伝えました。
+
+**2026年12月31日4時03分**（日本時間）までに、**61窓口中7窓口**から担当者の返信が
+**9通**ありました。うち一つは代替窓口を通じた回答です。自動通知のみは
+**15窓口**（**17通**）、到達未確認は**39窓口**です。VSOの送信は照会61通、
+代替宛先への送信1通、返信9通の**計71通**です。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists

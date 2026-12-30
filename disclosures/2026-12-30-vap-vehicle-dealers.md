@@ -121,6 +121,24 @@ replied. **13** sent automatic notices only and **27** had no reply
 on the current route. VSO sent **58 emails** (48 enquiries,
 2 replacements and 8 replies).
 
+## Which location uses the dealer number?
+
+Two outlets use the same trading name. An office explained that
+a search by dealer number can return several locations. Open each
+entry and check the address. If only the main outlet matches,
+leave the link to the other outlet open.
+
+An office already counted clarified the earlier inventory example.
+In its explanation of a resale tax exemption, more than one licence
+class covers used vehicles. The stock list cannot identify the class.
+Check the recorded licence type and assess any claim about the
+exemption separately. VSO thanked both offices.
+
+By **04:03 JST on 31 December 2026**, **9 of 48 desks** had sent
+**10 staff replies**. **13** sent automatic notices only and **26**
+had no reply on the current route. VSO sent **60 emails**
+(48 enquiries, 2 replacements and 10 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -225,6 +243,20 @@ VSOは両窓口にお礼を伝えた。実在の販売店の照合は行って�
 **2026年12月31日2時00分**（日本時間）までに、**48窓口中8窓口**から担当者の返信があった。
 自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**27窓口**だった。
 VSOの送信は照会48通、宛先変更2通、返信8通の**計58通**だった。
+
+### 販売店番号にどの店舗が結び付いているか
+
+二つの店舗が同じ屋号を使っている。ある窓口によると、販売店番号で検索すると
+複数の店舗が表示されることがある。各店舗の記録を開いて住所を照合する。
+本店しか一致しなければ、もう一方の店舗との関係は未確認とする。
+
+集計済みの窓口から、先の在庫の例について補足があった。再販売に関する免税の説明では、
+複数の免許区分が中古車を対象としていた。在庫だけで区分は特定できない。
+記録上の免許区分を確認し、免税の適用については別に判断する。VSOは両窓口にお礼を伝えた。
+
+**2026年12月31日4時03分**（日本時間）までに、**48窓口中9窓口**から担当者の返信が
+**10通**届いた。自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは
+**26窓口**だった。VSOの送信は照会48通、宛先変更2通、返信10通の**計60通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

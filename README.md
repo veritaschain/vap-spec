@@ -424,6 +424,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did control change?](./disclosures/2026-12-30-vap-money-transmission.md#when-did-control-change)
   Trace a proposed transfer from filing to approval and closing.
   ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#経営権が移ったのはいつか)).
+  [When did the provider first appear on the register?](./disclosures/2026-12-30-vap-money-transmission.md#when-did-the-provider-first-appear-on-the-register)
+  Distinguish an applicant listing from registration and the date a reviewer first saw the entry.
+  ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#登録簿に初めて掲載されたのはいつか)).
 
 - [The pharmacy record says “inactive.” Did the store close?](./disclosures/2026-12-30-vap-pharmacy-records.md)
   Test what an AI summary can infer from the status, date and reason for a change.
@@ -474,6 +477,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which document did the office issue?](./disclosures/2026-12-30-vap-alcohol-licensing.md#which-document-did-the-office-issue)
   Read the document type on the issued copy. Several kinds of document can share the same status.
   ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#窓口が発行した書類はどれか)).
+  [When did the new licence cover these premises?](./disclosures/2026-12-30-vap-alcohol-licensing.md#when-did-the-new-licence-cover-these-premises)
+  Check the effective dates on the new licence and match the transfer decision to the premises.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#新しい免許がこの店舗を対象にしたのはいつか)).
 
 - [Did the trade mark change when the office changed its name?](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md)
   Compare two editions of a Latvian register and keep the publisher’s name separate from the identity of the mark.
@@ -495,6 +501,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What can the inventory tell us?](./disclosures/2026-12-30-vap-vehicle-dealers.md#what-can-the-inventory-tell-us)
   Identify the dealer by number and check the licence class in the register.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#在庫から免許区分が分かるか)).
+  [Which location uses the dealer number?](./disclosures/2026-12-30-vap-vehicle-dealers.md#which-location-uses-the-dealer-number)
+  Open each location listed under the dealer number and compare the street address.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#販売店番号にどの店舗が結び付いているか)).
 
 - [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
@@ -541,6 +550,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What does an agency affiliation establish?](./disclosures/2026-12-30-vap-insurance-appointments.md#what-does-an-agency-affiliation-establish)
   Check the carrier appointment and the effective date of the relevant line of authority separately.
   ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#代理店への所属から何が分かるか)).
+  [What if the agency lists a limited line?](./disclosures/2026-12-30-vap-insurance-appointments.md#what-if-the-agency-lists-a-limited-line)
+  Match the line on the business record to the responsible producer’s individual record for the date in question.
+  ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#代理店にも限定種目が表示されたらどうするか)).
 
 - [Two elevators share an address. Which one was inspected?](./disclosures/2026-12-30-vap-elevator-records.md)
   Trace one inspection through two report versions and a later correction filing.
@@ -1062,6 +1074,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which grades are covered?](./disclosures/2026-12-27-vap-teaching-credentials.md#which-grades-are-covered)
   A request to close an enquiry leaves the scope of a teaching endorsement unresolved.
   ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#追加認定の対象学年はどの欄で確認するか)).
+  [Did the school record establish an issue date?](./disclosures/2026-12-27-vap-teaching-credentials.md#did-the-school-record-establish-an-issue-date)
+  Keep the hiring decision, credential issue date and effective period separate.
+  ([日本語](./disclosures/2026-12-27-vap-teaching-credentials.md#学校の採用記録から資格の交付日が分かるか)).
 
 - [Who supervised the wiring in Unit 4?](./disclosures/2026-12-27-vap-trade-registers.md)
   A licence, an assignment and a completion record leave the supervisor
