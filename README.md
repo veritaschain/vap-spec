@@ -815,6 +815,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the renewed registration begin?](./disclosures/2026-12-27-vap-travel-registers.md#when-did-the-renewed-registration-begin)
   Compare each night booked with the renewal period shown for the property.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#更新後の登録期間はいつ始まったか)).
+  [Can a name identify a branch?](./disclosures/2026-12-27-vap-travel-registers.md#can-a-name-identify-a-branch)
+  A booking page and a licence list share a name. Check which address the list covers.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#同じ名称から支店を特定できるか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.

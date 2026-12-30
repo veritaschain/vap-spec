@@ -338,6 +338,30 @@ had replied. The latest office had already issued an automatic receipt.
 notice of uncertain origin and **64** had sent no reply or failure notice.
 VSO sent **131 emails** (112 enquiries and 19 replies).
 
+## Can a name identify a branch?
+
+A licensing office explained that its public list identifies licensed
+travel agencies and their main offices. It omits licence holders and
+branch details. VSO thanked the office and explained what a reviewer
+would still need to check.
+
+In this fictional example, a booking page lists a branch at 8 Market
+Street. The public list shows the same name at 2 Harbour Road, the
+main office. The name gives the reviewer a place to start. Before
+assigning the licence number to the branch, look for a record linking
+the holder, the number and the branch address on the booking date.
+Until then, leave the link unverified.
+
+By **12:59 JST on 30 December 2026**, staff at **19 of 112 offices**
+had replied. **29** offices had sent only automatic notices, **1** had
+sent a timing notice of uncertain origin and **63** had sent no reply
+or failure notice.
+
+VSO sent **133 emails** (112 enquiries, 20 replies and 1 resend).
+The latest thank-you failed on its first attempt. VSO sent it again
+through the original enquiry channel. Delivery of the resend remains
+unconfirmed. Both attempts concern the same enquiry.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -626,6 +650,25 @@ VSOの架空例では、販売者が登録番号を表示しています。販�
 今回の窓口からは先に自動受付が届いていました。自動通知のみが**29窓口**、回答時期の案内が
 自動送信か不明なのが**1窓口**、返信も不達通知もないのが**64窓口**です。
 VSOの送信は照会112通と返信19通の**計131通**です。
+
+### 同じ名称から支店を特定できるか
+
+許可担当の窓口から、公開名簿で許可を受けた旅行会社と本店の所在地を確認できる一方、
+許可の名義人や支店の情報は掲載していないとの説明がありました。VSOはお礼を伝え、
+追加で何を確認するかを説明しました。
+
+架空の例では、予約ページに載っている支店の住所はマーケット通り8番地です。
+公開名簿には、同じ名称でハーバー通り2番地の本店が載っています。
+名称を手掛かりに、予約日時点の許可の名義人、許可番号、支店の所在地を結び付ける記録を探します。
+その記録が見つかるまで、名簿の許可番号と支店の対応は未確認とします。
+
+**2026年12月30日12時59分**（日本時間）までに、**112窓口中19窓口**から担当者の返信がありました。
+自動通知のみが**29窓口**、回答時期の案内が自動送信か不明なのが**1窓口**、
+返信も不達通知もないのが**63窓口**です。
+
+VSOの送信は照会112通、返信20通、再送1通の**計133通**です。
+今回のお礼は最初の送信が不達となり、当初の照会窓口に再送しました。
+再送分の到達は未確認です。2回の送信は同じ照会に含めています。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
 [revision]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/publication-review/for-review/r1-r9.md
