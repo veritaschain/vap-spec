@@ -404,6 +404,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
+  Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
+  ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-insurance-appointments.md#enquiry-results) cover 50 insurance licensing and register desks.
+
 - [Two elevators share an address. Which one was inspected?](./disclosures/2026-12-30-vap-elevator-records.md)
   Trace one inspection through two report versions and a later correction filing.
   ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#日本語))
