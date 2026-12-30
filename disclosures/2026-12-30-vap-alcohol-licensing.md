@@ -155,6 +155,24 @@ By **04:03 JST on 31 December 2026**, **7 of 61 desks** had sent
 to **39** remained unconfirmed. VSO sent **71 emails** (61 enquiries,
 1 replacement and 9 replies).
 
+## What supports the shipping claim?
+
+A fictional directory says a producer holds a separate shipping
+permit. Start with the activity in question. Check the licence
+class and any endorsement for that producer and location. If a
+source supports shipping but supplies no separate permit number,
+leave that number open. A reviewer can record the basis for the
+activity without inventing a second document.
+
+VSO thanked a desk for guidance and explained how the exercise
+would distinguish the records. No individual licence was checked.
+
+By **05:01 JST on 31 December 2026**, **8 of 61 desks** had sent
+**10 staff replies**. The latest desk had already sent an automatic
+notice. **14** sent automatic notices only (**16 messages**) and
+delivery to **39** remained unconfirmed. VSO sent **72 emails**
+(61 enquiries, 1 replacement and 10 replies).
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -287,6 +305,21 @@ VSOは両窓口にお礼を伝えました。
 **9通**ありました。うち一つは代替窓口を通じた回答です。自動通知のみは
 **15窓口**（**17通**）、到達未確認は**39窓口**です。VSOの送信は照会61通、
 代替宛先への送信1通、返信9通の**計71通**です。
+
+### 直送できるという記述の根拠は何か
+
+架空の事業者名簿に、生産者が直送用の許可証を別に持つと書かれています。
+まず対象の活動を特定し、その生産者と所在地について免許区分や付帯権限を確認します。
+直送の根拠が分かっても、別の許可番号を確認できなければ番号は未確認のままにします。
+別の書類があると仮定せず、直送できる根拠を記録できます。
+
+VSOは案内をくれた窓口にお礼を伝え、演習で記録を区別する方法を説明しました。
+個別の免許の照合は行っていません。
+
+**2026年12月31日5時01分**（日本時間）までに、**61窓口中8窓口**から担当者の返信が
+**10通**ありました。今回の窓口からは先に自動通知が届いていました。自動通知のみは
+**14窓口**（**16通**）、到達未確認は**39窓口**です。VSOの送信は照会61通、
+代替宛先への送信1通、返信10通の**計72通**です。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists

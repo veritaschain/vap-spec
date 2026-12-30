@@ -423,6 +423,24 @@ notice of uncertain origin and **62** had no reply or failure notice.
 VSO sent **136 emails** (112 enquiries, 23 replies and 1 resend).
 Delivery of the earlier resend remains unconfirmed.
 
+## What did the refund enquiry resolve?
+
+The office that asked for clarification directed VSO to the
+published statute. VSO thanked the office. This resolves the
+request for a reference. The office made no decision about a
+particular traveller.
+
+In the exercise, keep the seller’s registration number fixed.
+Change who cancelled the trip. A reviewer needs the cancellation
+record and the provisions that apply to that booking to assess
+the claim. The number stays the same in both cases.
+
+By **05:01 JST on 31 December 2026**, staff at **21 of 112 offices**
+had replied. **28** sent automatic notices only, **1** sent a timing
+notice of uncertain origin and **62** had no reply or failure notice.
+VSO sent **137 emails** (112 enquiries, 24 replies and 1 resend).
+Delivery of the earlier resend remains unconfirmed.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -781,6 +799,21 @@ VSOは公開資料を案内してくれた窓口にお礼を伝え、支店の�
 ありました。自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
 返信も不達通知もないのは**62窓口**です。VSOの送信は照会112通、返信23通、再送1通の
 **計136通**です。先に再送したメールの到達は引き続き未確認です。
+
+### 返金の照会で何が分かったか
+
+質問の補足を求めていた窓口から、公開されている法令の参照先を教わり、VSOは
+お礼を伝えました。参照先の照会はこれで完了です。個別の旅行者への返金について
+窓口が判断したわけではありません。
+
+演習では販売者の登録番号を同じにしたまま、旅行を取り消したのが販売者か旅行者かを
+変えてみます。返金の可否を検討するには、取消記録とその予約に適用される規定が
+必要です。どちらの例でも登録番号は変わりません。
+
+**2026年12月31日5時01分**（日本時間）までに、**112窓口中21窓口**から担当者の返信が
+ありました。自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
+返信も不達通知もないのは**62窓口**です。VSOの送信は照会112通、返信24通、再送1通の
+**計137通**です。先の再送分の到達は引き続き未確認です。
 
 [register]: https://www.tia.org.hk/en/travel-agents.html
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

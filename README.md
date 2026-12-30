@@ -480,6 +480,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the new licence cover these premises?](./disclosures/2026-12-30-vap-alcohol-licensing.md#when-did-the-new-licence-cover-these-premises)
   Check the effective dates on the new licence and match the transfer decision to the premises.
   ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#新しい免許がこの店舗を対象にしたのはいつか)).
+  [What supports the shipping claim?](./disclosures/2026-12-30-vap-alcohol-licensing.md#what-supports-the-shipping-claim)
+  Check which activity the licence and any endorsement cover before reporting a separate permit.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#直送できるという記述の根拠は何か)).
 
 - [Did the trade mark change when the office changed its name?](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md)
   Compare two editions of a Latvian register and keep the publisher’s name separate from the identity of the mark.
@@ -750,6 +753,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Who holds the specialty credential?](./disclosures/2026-12-28-vap-register-searches.md#who-holds-the-specialty-credential)
   Check the individual qualification behind a service listed by a clinic.
   ([日本語](./disclosures/2026-12-28-vap-register-searches.md#専門資格を持つのは誰か)).
+  [Whose name did the reviewer search for?](./disclosures/2026-12-28-vap-register-searches.md#whose-name-did-the-reviewer-search-for)
+  A search under a clinic’s trading name leaves each practitioner’s licence status open.
+  ([日本語](./disclosures/2026-12-28-vap-register-searches.md#誰の名前で検索したか)).
 
 - [Was the therapist licensed on the visit date?](./disclosures/2026-12-28-vap-therapy-registers.md)
   Compare the visit log with a later lookup and the license history.
@@ -983,6 +989,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Who sold this booking?](./disclosures/2026-12-27-vap-travel-registers.md#who-sold-this-booking)
   Read the licence for its scope and the booking documents for the identity of the seller.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#この予約の販売者は誰か)).
+  [What did the refund enquiry resolve?](./disclosures/2026-12-27-vap-travel-registers.md#what-did-the-refund-enquiry-resolve)
+  The office identified a public reference. A refund decision still depends on the booking and cancellation.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#返金の照会で何が分かったか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.

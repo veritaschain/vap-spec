@@ -191,6 +191,23 @@ replied. **18** sent authenticated automatic notices only, **1** sent
 a notice of unverified origin and **41** sent no reply or failure notice.
 VSO sent **74 emails** (66 enquiries and 8 replies).
 
+## Whose name did the reviewer search for?
+
+A directory searches for a clinic by its trading name and gets
+no matches. Its summary says everyone working there lacks a
+licence. Save the query, the search field and the result. For
+a claim about a practitioner, look for a record linked to that
+person. The original query leaves each person’s status open.
+
+An office pointed VSO to a public lookup. VSO thanked the office
+and described the limit of the fictional search. The exchange
+did not establish how the live service matches clinic names.
+
+By **05:01 JST on 31 December 2026**, staff at **7 of 66 offices**
+had replied. **18** sent authenticated automatic notices only, **1**
+sent a notice of unverified origin and **40** sent no reply or
+failure notice. VSO sent **75 emails** (66 enquiries and 9 replies).
+
 ## 日本語
 
 ### 名簿検索で該当なし。どこまで言えるか
@@ -350,6 +367,20 @@ D17が有効でも、それだけでは専門認定は未確認です。
 **2026年12月30日3時01分**（日本時間）までに、**66窓口中6窓口**から担当者の返信がありました。
 送信元を確認できた自動通知のみが**18窓口**、送信元未確認の通知が**1窓口**、
 返信も配信失敗通知もないのが**41窓口**です。VSOの送信は照会66通と返信8通の**計74通**です。
+
+### 誰の名前で検索したか
+
+名簿の作成者がクリニックの屋号で検索すると該当がなく、要約には勤務者全員が
+無免許と書かれました。検索語、検索欄、検索結果を保存します。個人の免許について
+記載するには、その人に結び付く記録を探します。元の検索だけでは各人の資格の有無は
+分かりません。
+
+ある窓口から公開検索の案内があり、VSOはお礼を伝えて、架空の検索例から判断できる
+範囲を説明しました。実際の検索サービスが施設名を照合する仕組みは確認していません。
+
+**2026年12月31日5時01分**（日本時間）までに、**66窓口中7窓口**から担当者の返信がありました。
+送信元を確認できた自動通知のみが**18窓口**、送信元未確認の通知が**1窓口**、
+返信も不達通知もないのが**40窓口**です。VSOの送信は照会66通と返信9通の**計75通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md
