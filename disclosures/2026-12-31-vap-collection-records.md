@@ -42,7 +42,7 @@ The [14 cases](../experiments/collection-records/cases.json) use `seen` for the 
 
 On 31 December, VSO sent **22 separate technical enquiries** about collection records to 16 US state offices, three city offices in New York State and three Canadian provincial offices. Some parent agencies had received earlier enquiries on other topics.
 
-By 06:35 JST, four offices had acknowledged receipt automatically. One of them assigned two ticket numbers to a single message. We counted one enquiry for that office. Delivery to the other 18 remained unconfirmed. We had seen no failure notice or staff answer for this group. An [earlier trade name enquiry](./2026-12-27-vap-ip-records.md#delivery-update) sent to a second official address is tracked separately.
+By 06:35 JST, four offices had acknowledged receipt automatically. One of them assigned two ticket numbers to a single message. We counted one enquiry for that office. Delivery to the other 18 remained unconfirmed. We had seen no failure notice or staff answer for this group. An [earlier trade name enquiry](./2026-12-27-vap-ip-records.md#retry-of-the-trade-name-enquiry) sent to a second official address is tracked separately.
 
 ### Lessons from earlier correspondence
 

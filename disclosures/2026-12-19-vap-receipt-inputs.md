@@ -132,6 +132,20 @@ VSO has no confirmation of publication or of delivery
 to the other address. Both delay notices and the moderation notice refer
 to the same comment. VSO is awaiting the decision and has not reposted it.
 
+## How much of the log did the comparison cover?
+
+On **31 December 2026**, VSO suggested a reporting example in
+response to a request for feedback on a receipt specification.
+
+In an earlier VSO test, the reference log had **9 positions**.
+The candidate log covered **5**. All **5** agreed, leaving **4**
+unassessed. A reviewer can reproduce the scope of that finding
+by keeping the position identifiers with the result. Agreement
+on every shared position leaves the rest of the log unchecked.
+
+VSO asked how a future revision would represent partial coverage.
+That question remains open. This exchange adds no new test run.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -260,6 +274,19 @@ VSOは追加の技術コメントを2通送った。作成側と検証側の双�
 一方の宛先から、2通目のコメントを受け付け、掲載審査待ちとする自動通知が届いた。
 掲載の有無と、もう一方の宛先への到達は未確認だ。配信遅延の通知2通と審査待ちの通知1通は
 同じコメントに関するものだ。VSOは再投稿せず、審査結果を待っている。
+
+### ログのどこまでを照合したか
+
+**2026年12月31日**、受領証の仕様について意見を求められたVSOは、
+照合範囲と一致件数を併記する例を提案した。
+
+VSOが以前に行った試験では、基準ログの**9か所**のうち、比較対象のログに
+含まれていたのは**5か所**だった。照合した**5か所**はすべて一致し、残る**4か所**は
+未評価だった。どこを照合したか後から確認できるよう、位置を示す識別子を結果とともに残す。
+共通部分がすべて一致しても、残りの部分は未確認のままだ。
+
+VSOは一部だけを照合した結果を次の改訂でどのように示すか尋ね、回答を待っている。
+今回のやり取りで試験の追加実行はしていない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 

@@ -617,7 +617,7 @@ references and **69** had sent no reply or notice. The **1** unresolved
 delivery failure is included in the 40. VSO made **132 transmissions**
 (131 emails and 1 form).
 
-### Delivery update
+### Retry of the trade name enquiry
 
 By **06:35 JST on 31 December 2026**, VSO had retried the failed enquiry using a second address published by the same office. The question was how to distinguish a registered trade name from a registered word mark with the same text. Delivery of the retry remained unconfirmed. The retry brought the total to **133 transmissions** (132 emails and 1 form) across the same **109 offices**.
 

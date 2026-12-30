@@ -56,6 +56,23 @@ messages, 28 resends or address changes and 101 follow-ups). Of **935**
 open enquiries, **907** await a first reply and **28** a further reply.
 The count of enquiries with administrative notices remains **152**.
 
+## Can a technical provider join the discussion?
+
+An earlier reply described eligibility for a programme that offers
+guidance. VSO asked whether a controller based and registered
+locally could invite its technical provider to a discussion led by
+the controller. The question for that discussion is how to identify
+the model that handled a request without copying personal records
+into the audit trail. VSO awaits clarification on participation and
+has submitted no application.
+
+The follow-up reopened an enquiry from 14 December. By **06:31 JST
+on 31 December 2026**, **101 of 1,026 institutions** had sent **116 staff
+replies**. VSO sent **1,156 emails** (1,026 initial messages, 28 resends
+or address changes and 102 follow-ups). Of **936** open enquiries,
+**907** await a first reply and **29** a further reply. The count of
+enquiries with administrative notices remains **152**.
+
 ## Which build processed the next batch?
 
 A service rejects a model update. A monitor then sees a worker start the
@@ -1498,6 +1515,18 @@ VSOはお礼を伝え、続報を待っている。今回の返信にVAPの評�
 担当者の返信が**計116通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、
 追加連絡101通の**計1,155通**。回答待ち**935件**のうち初回返信待ちは**907件**、
 続報待ちは**28件**。事務通知があった照会は**152件**のままである。
+
+### 技術提供者も協議に参加できるか
+
+以前、相談制度の利用条件について案内があった。VSOは、現地に拠点と登記がある
+データ管理者が相談を主導する場合に、技術提供者も招いてよいかを尋ねた。
+個人の記録を監査証跡に複製せずに、どのモデルがリクエストを処理したかを
+確認する方法が議題だ。参加の可否は回答待ちで、制度への申請は行っていない。
+
+12月14日に始めた照会を再開した。**2026年12月31日6時31分**（日本時間）までに、
+**1,026機関中101機関**から担当者の返信が**計116通**届いた。VSOの送信は初回1,026通、
+再送・宛先変更28通、追加連絡102通の**計1,156通**。回答待ち**936件**のうち、
+初回返信待ちは**907件**、続報待ちは**29件**。事務通知があった照会は**152件**のままである。
 
 ### 次のバッチを処理したのはどの版か
 

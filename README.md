@@ -521,6 +521,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which makes does the dealership represent?](./disclosures/2026-12-30-vap-vehicle-dealers.md#which-makes-does-the-dealership-represent)
   Look for a record linking the dealer number to each make claimed in the summary.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#販売店が扱うメーカーをどこで確かめるか)).
+  [Does active status establish the issue date?](./disclosures/2026-12-30-vap-vehicle-dealers.md#does-active-status-establish-the-issue-date)
+  A premises inspection and a current licence lookup leave the original issue date open.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#現在の有効性から免許の発行日が分かるか)).
 
 - [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
@@ -596,6 +599,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How can a reviewer check the expiry date?](./disclosures/2026-12-30-vap-elevator-records.md#how-can-a-reviewer-check-the-expiry-date)
   Use the annual result and the applicable month and year to check a proposed expiry date.
   ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#有効期限をどのように照合するか)).
+  [Does a completed checklist establish an inspection?](./disclosures/2026-12-30-vap-elevator-records.md#does-a-completed-checklist-establish-an-inspection)
+  Separate a contractor’s preparation from the inspection and its outcome.
+  ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#チェックリストの記入で検査の実施を確認できるか)).
 
 - [Who sponsored the loan originator when the quote went out?](./disclosures/2026-12-29-vap-mortgage-sponsorship.md)
   Compare a sponsorship request with a later approval and test what the reviewer knew at dispatch.
@@ -1258,6 +1264,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What if switching languages changes the URL?](./disclosures/2026-12-27-vap-ip-records.md#what-if-switching-languages-changes-the-url)
   Check whether two language-specific URLs lead to the same trade mark registration.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#言語別のページは別々の登録を示すか)).
+  [Retry of the trade name enquiry](./disclosures/2026-12-27-vap-ip-records.md#retry-of-the-trade-name-enquiry)
+  A second address brought the total to 133 transmissions across the same 109 offices.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#再送の記録)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -1513,6 +1522,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What can a provider directory establish?](./disclosures/2026-12-16-vap-enquiries.md#what-can-a-provider-directory-establish)
   A directory identifies whom to ask about an archive check. The check itself remains open.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#事業者一覧から何が分かるか)).
+  [Can a technical provider join the discussion?](./disclosures/2026-12-16-vap-enquiries.md#can-a-technical-provider-join-the-discussion)
+  The 31 December follow-up brings the total to 1,156 emails. The number of staff replies remains 116.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#技術提供者も協議に参加できるか)).
   [Did approval precede first use?](./disclosures/2026-12-16-vap-enquiries.md#did-approval-precede-first-use)
   The 29 December update brings the total to 115 staff replies from 100 institutions.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回使用より前に承認されたか)).
@@ -1628,6 +1640,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#どのバイト列からハッシュ値を計算するか)).
   [The posting update](./disclosures/2026-12-19-vap-receipt-inputs.md#posting-status) explains what a moderation notice
   establishes for one of the two addresses ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#掲載状況)).
+  [How much of the log did the comparison cover?](./disclosures/2026-12-19-vap-receipt-inputs.md#how-much-of-the-log-did-the-comparison-cover)
+  Report the number of positions compared alongside the number that agreed.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#ログのどこまでを照合したか)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).

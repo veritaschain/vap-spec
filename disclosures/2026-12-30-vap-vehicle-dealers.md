@@ -157,6 +157,24 @@ notice. **12** sent automatic notices only and **26** had no reply
 on the current route. VSO sent **61 emails** (48 enquiries,
 2 replacements and 11 replies).
 
+## Does active status establish the issue date?
+
+An office explained that a search by dealer licence number can
+confirm whether the licence is currently active. VSO thanked the
+office and closed the enquiry without requesting individual records.
+
+In the exercise, a dealer passes a premises inspection on Monday.
+A search on Friday shows an active licence. Preserve the inspection
+date and the time of the lookup. Neither record establishes the day
+the office issued the licence. To add that date to the summary, find
+a dated entry that records issuance for the same licence number.
+
+By **07:08 JST on 31 December 2026**, **11 of 48 desks** had sent
+**12 staff replies**. The latest desk had already sent an automatic
+notice. **11** sent automatic notices only and **26** had no reply
+on the current route. VSO sent **62 emails** (48 enquiries,
+2 replacements and 12 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -290,6 +308,20 @@ VSOの送信は照会48通、宛先変更2通、返信8通の**計58通**だっ�
 **11通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
 **12窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
 VSOの送信は照会48通、宛先変更2通、返信11通の**計61通**だった。
+
+### 現在の有効性から免許の発行日が分かるか
+
+販売業者の免許番号で検索すると、現在その免許が有効か確認できるとの案内があった。
+VSOはお礼を伝え、個別の記録を請求せずに照会を終了した。
+
+演習では、月曜日に販売店が施設検査に合格し、金曜日に免許を検索すると有効と表示された。
+施設検査の日付と免許を検索した日時をそれぞれ残す。どちらの記録からも免許の発行日は
+分からない。要約に発行日を加えるには、同じ免許番号について発行の事実と日付を示す記録を探す。
+
+**2026年12月31日7時08分**（日本時間）までに、**48窓口中11窓口**から担当者の返信が
+**12通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
+**11窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信12通の**計62通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx
