@@ -83,6 +83,21 @@ automatic replies (**18 messages**). Delivery to **41** remained
 unconfirmed. VSO sent **66 emails** (61 enquiries, 1 replacement
 and 4 replies).
 
+## Did the office verify an amendment?
+
+The office that described a records request later explained that
+verification requires an actual licence and a real case. VSO thanked
+the office and closed the correspondence. No individual check took
+place. Whether the later printout in the fictional example reflects
+an amendment remains unresolved.
+
+By **00:08 JST on 31 December 2026**, **4 of 61 desks** had sent
+**5 staff replies**. The follow-up came from a desk already counted.
+**16** sent automatic notices only (**18 messages**) and delivery to
+**41** remained unconfirmed. VSO sent **67 emails** (61 enquiries,
+1 replacement and 5 replies). The separate question about identifying
+the type of printed document is still open.
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -158,6 +173,17 @@ VSOは酒類の免許・許可を所管する61窓口へ、架空の事例を使
 先に届いた質問の確認依頼を含み、印刷した書類の種別については回答待ちです。
 自動返信のみは**16窓口**（**18通**）、到達未確認は**41窓口**です。
 VSOの送信は照会61通、代替宛先への送信1通、返信4通の**計66通**です。
+
+### 窓口は免許の変更を確認したか
+
+記録の請求方法を案内した窓口から、確認には実際の免許と事例が必要との続報がありました。
+VSOはお礼を伝え、このやり取りを終えました。個別の照合は行っていません。
+架空の事例で、後の印刷物に免許の変更が反映されたかは未確認です。
+
+**2026年12月31日0時08分**（日本時間）までに、**61窓口中4窓口**から担当者の返信が
+**5通**ありました。今回の続報は集計済みの窓口からです。自動通知のみは**16窓口**（**18通**）、
+到達未確認は**41窓口**です。VSOの送信は照会61通、代替宛先への送信1通、返信5通の
+**計67通**です。別件の印刷書類の種別に関する照会は回答待ちです。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists

@@ -80,6 +80,26 @@ replied. One had already sent a notice. **19** sent only automatic
 or routine notices and **29** had no reply or failure notice. VSO
 sent **52 emails** (50 enquiries and 2 replies).
 
+## When did the current designation begin?
+
+One office identified the start date for the current responsible
+producer in the agency record. Another explained that a public
+lookup shows current appointments without the history needed for
+an earlier quote. A third identified systems to consult, leaving
+continuity after renewal open. VSO thanked each office.
+
+Consider an agency renewal in March and a designation effective in
+May. That designation began too late to establish who held the role
+in March. An earlier term for the same person is still possible.
+To check a quote, look separately for evidence that the particular
+insurer appointed the producer for the period containing the quote.
+
+By **00:08 JST on 31 December 2026**, staff at **5 of 50 desks** had
+replied. **17** sent only automatic or routine notices and **28** had
+no reply or failure notice. VSO sent **55 emails** (50 enquiries
+and 5 replies). An automatic receipt for a thank-you adds no
+staff reply.
+
 ## 日本語
 
 ### 「Inactive」は保険募集人の免許切れを意味するか
@@ -156,6 +176,22 @@ VSOはお礼を伝えた。過去の見積もりでは、見積日にその保�
 **2026年12月30日23時16分**（日本時間）までに、**50窓口中2窓口**から担当者の返信が届いた。
 うち一方は先に通知を送っていた。自動通知や定型連絡のみは**19窓口**、返信も不達通知も
 ないのは**29窓口**だった。VSOの送信は照会50通と返信2通の**計52通**だった。
+
+### 現在の責任者の指定はいつ始まったか
+
+ある窓口から、代理店の登録情報に現在の責任者の指定開始日が載るとの説明があった。
+別の窓口は、公開検索に表示されるのは現在の選任状況で、過去の見積日にさかのぼるには
+履歴が足りないと説明した。さらに別の窓口から検索先の案内があった。更新後も選任が
+続いたかは未確認である。VSOは各窓口にお礼を伝えた。
+
+例えば、代理店の更新が3月で、現在の責任者の指定が5月に発効したとする。
+この指定から3月時点の責任者を特定することはできない。同じ人が以前にも指定されていた
+可能性は残る。見積もりについては、その日を含む期間に当該保険会社がその募集人を
+選任していたことを示す記録を別に探す。
+
+**2026年12月31日0時08分**（日本時間）までに、**50窓口中5窓口**から担当者の返信があった。
+自動通知や定型連絡のみは**17窓口**、返信も不達通知もないのは**28窓口**だった。
+VSOの送信は照会50通と返信5通の**計55通**だった。お礼への自動受付は担当者の返信に含めていない。
 
 [ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
 [il]: https://idoi.illinois.gov/companies/agent-lookup.html

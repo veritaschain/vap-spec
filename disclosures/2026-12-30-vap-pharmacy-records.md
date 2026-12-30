@@ -80,6 +80,20 @@ sent an account setup notice and later a ticket receipt. The receipt
 leaves staff access and review unconfirmed. Delivery to **23** remained
 unconfirmed. VSO sent **29 emails** (27 enquiries and 2 replies).
 
+## When did the permit cover the new address?
+
+A pharmacy applies to move in April. A later search shows the new
+address. An AI summary dates the start of coverage there to April.
+The application dates the request. The later entry shows the address
+at the time of the search. Neither establishes when coverage began.
+Look for a dated decision that connects the permit to the new site.
+
+An office confirmed that its public view does not show the date in
+question. VSO thanked the office. By **00:08 JST on 31 December 2026**,
+staff at **3 of 27 desks** had replied. **2 desks** sent only automatic
+notices and delivery to **22** remained unconfirmed. VSO sent
+**30 emails** (27 enquiries and 3 replies).
+
 ## 日本語
 
 ### 薬局の登録が「非アクティブ」なら、店舗は閉店したのか
@@ -151,6 +165,18 @@ VSOはお礼を伝えました。複数の業態を含む一覧では、個別�
 自動通知のみは**2窓口、計3通**です。登録案内の後に受付通知を送った窓口があります。
 担当者が照会を閲覧し、内容を検討したかは未確認です。到達未確認は**23窓口**です。
 VSOの送信は照会27通と返信2通の**計29通**です。
+
+### 移転先で許可が有効になったのはいつか
+
+薬局が4月に移転を申請し、後日の検索で新住所が表示されました。AIの要約は移転先で
+許可が有効になったのを4月としています。申請書で分かるのは申請日、検索結果で
+分かるのは検索時点の住所です。いつから許可が有効だったかを確かめるには、
+移転先と許可を結び付け、効力発生日を示す決定書を探します。
+
+ある窓口から、公開画面に該当の日付は表示されないと回答があり、VSOはお礼を伝えました。
+**2026年12月31日0時08分**（日本時間）までに、**27窓口中3窓口**から担当者の返信がありました。
+自動通知のみは**2窓口**、到達未確認は**22窓口**です。
+VSOの送信は照会27通と返信3通の**計30通**です。
 
 [ny]: https://www.op.nysed.gov/services/verifications/online-verification-searches
 [tx]: https://www.pharmacy.texas.gov/DBSEARCH/phy_search.asp

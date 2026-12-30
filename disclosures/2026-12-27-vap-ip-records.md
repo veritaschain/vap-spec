@@ -578,6 +578,24 @@ replied, **9** had issued receipt references and **69** had sent no reply
 or notice. The **1** unresolved delivery failure is included in the 40.
 VSO made **130 transmissions** (129 emails and 1 form).
 
+## Does the language change the registration count?
+
+Staff recommended starting with the registration number. VSO thanked
+the office and proposed saving the language of each view. The reply
+did not specify a field for the language.
+
+In the exercise, open the same register in two languages. If the
+number in both views resolves to the same registration, count the
+registration once. Keep both views with their language and retrieval
+date so a reviewer can reproduce the comparison.
+
+At **00:08 JST on 31 December 2026**, **56 messages** concerned **40 of
+109 offices**, including delivery reports. This office had already
+acknowledged receipt. Staff at **17 offices** had replied, **9** had
+issued receipt references and **69** had sent no reply or notice.
+The **1** unresolved delivery failure is included in the 40. VSO made
+**131 transmissions** (130 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -1043,6 +1061,21 @@ VSOの送信はメール127通とフォーム1件の**計128件**です。
 **2026年12月30日15時58分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する55通**です。
 担当者から回答があったのは**16窓口**、受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
 未解消の配信失敗**1件**は40窓口に含めています。VSOの送信はメール129通とフォーム1件の**計130件**です。
+
+### 表示言語が変わると登録件数も変わるか
+
+担当者から、登録番号を手掛かりに検索するよう案内がありました。VSOはお礼を伝え、
+各画面の表示言語も保存する方法を提案しました。言語をどの項目で記録するかについて、
+窓口から具体的な指定はありませんでした。
+
+演習では、同じ登録簿を二つの言語で開きます。両画面の番号が同じ登録を指していれば、
+登録は一度だけ数えます。後から照合を再現できるように、両方の画面を表示言語と
+取得日とともに残します。
+
+**2026年12月31日0時08分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する56通**です。
+今回の窓口からは先に受付通知がありました。担当者の返信ありが**17窓口**、受付番号の発行が
+**9窓口**、返信も通知もないのが**69窓口**です。未解消の配信失敗**1件**は40窓口に含みます。
+VSOの送信はメール130通とフォーム1件の**計131件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

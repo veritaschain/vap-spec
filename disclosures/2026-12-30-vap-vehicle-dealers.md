@@ -66,6 +66,26 @@ receipt after VSO’s thanks brings the number of automatic notices to **16**
 from **15 desks**. VSO sent **51 emails** (48 enquiries, 2 replacements
 and 1 reply).
 
+## Which dealership made the sale?
+
+Two offices described how to use a dealer licence number. A third
+explained the limits of current salesperson listings and how to ask
+for a start date. VSO thanked all three and requested no individual
+records.
+
+Suppose two dealerships share a street address. Compare the licence
+number and licensed name on the sale document with the register.
+If only the address matches, leave the seller unidentified. If a
+dealer moves, check which location the licence covered on the sale
+date. Even a match on the seller leaves a separate question. Did
+the salesperson work for that dealer then? A current listing and a
+licence expiry date alone cannot establish when that link began.
+
+By **00:08 JST on 31 December 2026**, staff at **4 of 48 desks** had
+replied. **13** sent automatic notices only and **31** had no reply
+on the current route. VSO sent **54 emails** (48 enquiries,
+2 replacements and 4 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -128,6 +148,21 @@ VSOはお礼を伝え、ファイルの比較方法を説明した。
 担当者の返信が届いた。自動通知のみは**14窓口**、現行の宛先で返信を確認できないのは
 **33窓口**だった。VSOのお礼に対する自動受付を含め、自動通知は**15窓口から計16通**。
 VSOの送信は照会48通、宛先変更2通、返信1通の**計51通**だった。
+
+### 売主はどの販売店か
+
+二つの窓口から販売店の免許番号の使い方について、別の窓口からは現在の販売員一覧で
+分かる範囲と所属開始日の照会方法について説明があった。VSOは各窓口にお礼を伝え、
+個別記録は請求しなかった。
+
+例えば、同じ住所に販売店が二つある。売買書類の免許番号と免許上の名称を登録簿と
+照合する。住所しか一致しなければ売主の特定を保留する。移転があれば、売買日に
+免許の対象だった所在地を確認する。売主が分かっても、当日に販売員がその店に
+所属していたかは別に確かめる。現在の一覧と免許の有効期限だけでは所属開始日は分からない。
+
+**2026年12月31日0時08分**（日本時間）までに、**48窓口中4窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**31窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信4通の**計54通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

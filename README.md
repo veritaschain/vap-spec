@@ -435,6 +435,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which permit does the listing show?](./disclosures/2026-12-30-vap-pharmacy-records.md#which-permit-does-the-listing-show)
   Use the permit type shown in the entry and leave an unspecified type open.
   ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#一覧から許可の種類を特定できるか)).
+  [When did the permit cover the new address?](./disclosures/2026-12-30-vap-pharmacy-records.md#when-did-the-permit-cover-the-new-address)
+  Record the application date and look for separate evidence of the effective date at the new location.
+  ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#移転先で許可が有効になったのはいつか)).
 
 - [The date on the badge has passed. Is the certificate still active?](./disclosures/2026-12-30-vap-credential-renewals.md)
   Check an AI summary against a dated register entry, then change one reference or observation date.
@@ -453,6 +456,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which number belongs to the permit?](./disclosures/2026-12-30-vap-alcohol-licensing.md#which-number-belongs-to-the-permit)
   Look for a record linking the underlying licence to the permit actually issued.
   ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#その番号はどの許可を指すか)).
+  [Did the office verify an amendment?](./disclosures/2026-12-30-vap-alcohol-licensing.md#did-the-office-verify-an-amendment)
+  Keep the question about reprints open when verification requires a real case.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#窓口は免許の変更を確認したか)).
 
 - [Did the trade mark change when the office changed its name?](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md)
   Compare two editions of a Latvian register and keep the publisher’s name separate from the identity of the mark.
@@ -465,6 +471,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Where did the search filters go?](./disclosures/2026-12-30-vap-vehicle-dealers.md#where-did-the-search-filters-go)
   Compare the criteria saved in each export before inferring a loss of licence.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#検索条件はどこに残るか)).
+  [Which dealership made the sale?](./disclosures/2026-12-30-vap-vehicle-dealers.md#which-dealership-made-the-sale)
+  Compare the dealer number on the sale document with the licence record, then check the salesperson’s role on the sale date.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#売主はどの販売店か)).
 
 - [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
@@ -484,6 +493,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which insurer appointed the producer?](./disclosures/2026-12-30-vap-insurance-appointments.md#which-insurer-appointed-the-producer)
   Check whether the appointment covered the quote date even if the licence is active today.
   ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#どの保険会社が募集人を選任したか)).
+  [When did the current designation begin?](./disclosures/2026-12-30-vap-insurance-appointments.md#when-did-the-current-designation-begin)
+  Compare the effective date of a role with the earlier event. Check the insurer relationship separately.
+  ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#現在の責任者の指定はいつ始まったか)).
 
 - [Two elevators share an address. Which one was inspected?](./disclosures/2026-12-30-vap-elevator-records.md)
   Trace one inspection through two report versions and a later correction filing.
@@ -961,6 +973,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which period covers the shift?](./disclosures/2026-12-27-vap-nursing-registration.md#which-period-covers-the-shift)
   Compare the date on the roster with the period the certificate covers.
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#勤務日を含む有効期間はどれか)).
+  [What did the incomplete number establish?](./disclosures/2026-12-27-vap-nursing-registration.md#what-did-the-incomplete-number-establish)
+  Preserve the exact query and distinguish an empty result from a claim about the nurse’s entire history.
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#番号の一部を欠く検索で何が分かったか)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.
@@ -1133,6 +1148,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Do two search results show two registrations?](./disclosures/2026-12-27-vap-ip-records.md#do-two-search-results-show-two-registrations)
   Trace both records to the register before counting a second registration.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#検索結果が2件あれば登録も2件あるか)).
+  [Does the language change the registration count?](./disclosures/2026-12-27-vap-ip-records.md#does-the-language-change-the-registration-count)
+  Match the registration number within the same register and preserve each language view.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#表示言語が変わると登録件数も変わるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message

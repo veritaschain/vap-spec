@@ -226,6 +226,24 @@ replied. **20** offices had sent automatic notices only and delivery to
 remain separate from staff replies. VSO sent **91 emails** (84 enquiry
 emails and 7 replies).
 
+## What did the incomplete number establish?
+
+In a fictional example, a reviewer enters a licence number with the
+last digit missing. The search returns no match. Save the query and
+the result together. Check the full number against the source and
+find out which years the register covers. If the question remains
+open, the issuing authority may be able to confirm the history.
+
+An office explained the limits of an unsuccessful search and pointed
+to verification guidance. VSO thanked the office. No individual record
+was requested.
+
+By **00:08 JST on 31 December 2026**, staff at **7 of 82 offices** had
+replied. **20** sent only automatic notices and delivery to **55**
+remained unconfirmed. The **29 notifications** across all routes
+remain separate. VSO sent **92 emails** (84 enquiry emails and
+8 replies).
+
 ## 日本語
 
 ### 5月12日も登録は有効だったか
@@ -413,6 +431,20 @@ VSOの架空の例では、勤務日は5月12日、登録日は4月で、手元�
 **2026年12月30日21時01分**（日本時間）までに、**82窓口中6窓口**から担当者の返信がありました。
 自動通知のみは**20窓口**、到達未確認は**56窓口**です。全送信経路の通知**29通**は担当者の返信と
 別に数えています。VSOの送信は照会84通と返信7通の**計91通**です。
+
+### 番号の一部を欠く検索で何が分かったか
+
+架空の例で、免許番号の末尾を欠いたまま検索し、該当なしと表示されたとします。
+入力した番号と結果を一緒に保存し、原資料で番号全体を確認します。登録簿が過去の
+どの期間を収録しているかも調べます。それでも免許の有無が分からなければ、
+交付機関に履歴を確認する方法があります。
+
+ある窓口から、該当なしという結果から判断できる範囲と確認方法の案内がありました。
+VSOはお礼を伝え、個人の記録は請求していません。
+
+**2026年12月31日0時08分**（日本時間）までに、**82窓口中7窓口**から担当者の返信がありました。
+自動通知のみは**20窓口**、到達未確認は**55窓口**です。全送信経路の通知**29通**は
+別に数えています。VSOの送信は照会84通と返信8通の**計92通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md
