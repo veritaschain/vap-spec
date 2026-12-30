@@ -1,0 +1,132 @@
+# Does “Inactive” mean the agent’s license expired?
+
+**30 December 2026** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+An AI assistant sees **Inactive** in a New York agent search. It writes, “The agent’s license expired before the quote, so the agent had no appointment with North.” The search took place a day after the quote. How much of that sentence can a reviewer defend?
+
+## Read the field in its own register
+
+The [New York Department of Financial Services search help][ny] distinguishes three facts that the sentence collapses.
+
+| Search field or value | What the help page tells the reviewer |
+| --- | --- |
+| Inactive, for an agent | The agent is currently licensed. The register has no company appointment on file. |
+| Expired | The license is no longer current. |
+| Licensed Since | The date may refer to the initial license or to reinstatement. |
+
+A reader who maps “Inactive” to “Expired” loses the distinction between a license and an appointment. Even a correct reading of today’s entry leaves yesterday’s appointment history open.
+
+## Review one quote twice
+
+These are invented records. The IDs are local to the exercise. All times use the same clock. The exercise evaluates claims about records and makes no determination about permission to sell insurance.
+
+**First pass.** Quote Q7 names agent P4 and insurer North at 14:00 on 6 May. A saved search for P4 at 09:00 on 7 May shows “Inactive” and a “Licensed Since” date of 2 March. Only the quote, the search result and the field definitions are available.
+
+> At the 7 May lookup, the register described P4 as licensed with no company appointment on file. We cannot tell from this result whether P4 had an appointment with North at 14:00 on 6 May or whether 2 March was the original issue date.
+
+**Second pass.** A history extract arrives on 8 May. It links P4 to North under appointment A9, effective from 1 April until 16:00 on 6 May. It records the end of the appointment separately from the date the extract was generated.
+
+| Claim | First pass | With the history extract |
+| --- | --- | --- |
+| The register described P4 as licensed at lookup. | Supported | Supported |
+| P4 had an appointment with North at 14:00 on 6 May. | Unresolved | Supported by A9 for P4 and North |
+| The 2 March entry was the first license ever issued. | Unresolved | Still unresolved |
+| The person who prepared Q7 checked the appointment before sending it. | Unresolved | Still unresolved |
+
+Keep the first review. The later extract changes one finding. It supplies no record of a check by the person who prepared the quote.
+
+**Try changing one field.** Replace North with South on A9. The dates still cover 14:00, but the appointment with North is unresolved again. A reviewer needs both the matching parties and the applicable time interval.
+
+## Three checks before reusing the example
+
+- **What does the view omit?** [Illinois][il] explains that its agency search does not display the lines of authority held by individual agents. An empty field on the agency entry cannot settle which lines an individual holds.
+- **Does the source contain history?** [British Columbia’s directory][bc] identifies the agencies a licensee can represent today. It excludes the history of that authority.
+- **Where would the evidence be kept?** [Alaska’s appointment guidance][ak] describes lists kept by the parties and says the division does not require an appointment filing. A search of division records alone cannot rule out the relationship.
+
+For each claim, save the jurisdiction, record type, identifiers, field definition, lookup time and effective dates. Where a source omits a field, record that limit. Use the [VAP worksheet][sheet] to keep the two passes separate. The [commit timing exercise][timing] poses a related question about evidence of a check at a specific moment. Both exercises are illustrative and add no requirements to [VAP v1.2.0 Draft 3][spec].
+
+## Enquiry results
+
+VSO sent 50 individual technical questions about insurance registers and licensing records. We counted distinct desks, including departments of institutions contacted previously on other topics. All examples used fictional facts. No individual record search was requested.
+
+| Location | Messages sent | Automated or routine notices by 10:27:25 JST |
+| --- | ---: | ---: |
+| United States, 40 states and the District of Columbia | 41 | 15 |
+| Canada, five provinces | 5 | 4 |
+| Hong Kong | 1 | 1 |
+| Ireland | 1 | 0 |
+| Bermuda | 1 | 0 |
+| Cayman Islands | 1 | 0 |
+| **Total** | **50** | **20** |
+
+The notices included holiday closures, response estimates and routing guidance. At the cutoff on 30 December 2026 we had seen no substantive replies or delivery failure notices for this group. We cannot confirm delivery to every desk, formal acceptance, technical evaluation or endorsement. The examples above use published guidance available before the enquiries.
+
+## 日本語
+
+### 「Inactive」は保険募集人の免許切れを意味するか
+
+ニューヨーク州の保険募集人の検索結果を見たAIが「見積もりの前に免許が失効していたため、ノース社からの委任はなかった」と要約した。画面の表示は「Inactive」。検索したのは見積もりの翌日だ。この説明をどこまで裏付けられるだろうか。
+
+### 表示の意味をその登録簿で確かめる
+
+[ニューヨーク州金融サービス局の検索ヘルプ][ny]では、次の項目を区別している。ここでは、保険会社が募集人を代理人に指定する関係（appointment）を「委任」と表記する。
+
+| 表示 | 読み取れること |
+| --- | --- |
+| Inactive（保険代理人の場合） | 免許は有効。登録簿に保険会社からの委任の記載がない。 |
+| Expired | 現在は免許が有効ではない。 |
+| Licensed Since | 初めて免許を受けた日と、免許が復活した日のどちらもあり得る。 |
+
+「Inactive」を「免許切れ」と訳すと、免許の状態と委任の記録を混同してしまう。表示を正しく読めても、前日の委任関係はまだ分からない。
+
+### 同じ見積もりを2回検証する
+
+以下は架空の事例で、識別番号は演習用に設定した。時刻はすべて同じ時間帯で示す。検証の対象は資料から読み取れる事実に限り、保険販売の可否は判断しない。
+
+**1回目**　5月6日14時の見積書Q7に募集人P4と保険会社ノース社の記載がある。翌7日9時に保存したP4の検索結果には「Inactive」とあり、「Licensed Since」は3月2日になっている。手元にあるのは見積書、検索結果、項目の定義だけだ。
+
+> 5月7日の検索時点では、P4の免許は有効で、保険会社からの委任の記載はなかった。5月6日14時にノース社から委任を受けていたか、3月2日が初回の免許取得日だったかは、この資料からは分からない。
+
+**2回目**　5月8日、委任履歴の抜粋が届いた。記録A9には、ノース社からP4への委任期間が4月1日から5月6日16時までと記されている。委任の終了日時と履歴の出力日は別々に記録されている。
+
+| 確かめたいこと | 1回目 | 履歴を入手した後 |
+| --- | --- | --- |
+| 検索時点でP4の免許が有効と表示されていたか | 確認できた | 確認できた |
+| 5月6日14時にノース社からP4への委任があったか | 未確認 | A9の当事者と期間が一致した |
+| 3月2日が初回の免許取得日だったか | 未確認 | 未確認 |
+| 見積書を作った人が送付前に委任を確認したか | 未確認 | 未確認 |
+
+初回の判断はそのまま残す。後から届いた履歴で変わったのは1項目だけだ。作成者が送付前に何を確認したかは、履歴からは分からない。
+
+**条件を一つ変えてみる**　A9の会社名をサウス社に置き換える。期間内に14時が含まれていても、ノース社からの委任は再び未確認になる。時刻と当事者の両方を照合する必要がある。
+
+### ほかの登録簿でも使う前に確かめる3点
+
+- **画面に表示される範囲**　[イリノイ州][il]の代理店の検索結果には、個々の保険募集人の取扱保険種目が表示されない。代理店の欄が空でも、個人の取扱種目の有無は判断できない。
+- **過去の履歴の有無**　[カナダ・ブリティッシュコロンビア州の名簿][bc]には、現在どの代理店を代表できるかが載る。過去の履歴は掲載対象外だ。
+- **記録の保管先**　[アラスカ州の案内][ak]では、関係者が委任の一覧を保管し、州当局への委任の届出は必須ではないと説明している。州の記録だけを検索しても委任がなかったとはいえない。
+
+主張ごとに、管轄、記録の種類、識別番号、項目の定義、検索時刻、有効期間を残す。掲載範囲に限りがある場合は、その制約も記す。[VAPの検証シート][sheet]で初回と再確認後の判断を分けて記録できる。[データベースへの確定時刻を検証する演習][timing]も、特定の時点で確認を行った証拠を扱っている。いずれも[VAP v1.2.0 第3草案][spec]に要件を追加するものではない。
+
+### 今回の照会結果
+
+米国40州とワシントンD.C.の41窓口、カナダ5州の5窓口、香港、アイルランド、バミューダ、ケイマン諸島の各1窓口に、架空の事例に基づく質問を1通ずつ送った。過去に別件で連絡した機関の別部署も含む。実在の個人の記録の照会は依頼していない。
+
+| 照会の主題 | 送信数 | 自動返信・定型案内 |
+| --- | ---: | ---: |
+| 保険会社の委任や代理店への所属 | 15 | 9 |
+| 免許・取扱種目・役割の範囲 | 12 | 3 |
+| 有効期間と日付の意味 | 9 | 2 |
+| 申請・更新・発行の区別 | 8 | 4 |
+| 個人や事業者の識別 | 6 | 2 |
+| **合計** | **50** | **20** |
+
+2026年12月30日10時27分25秒（日本時間）時点で、年末の休業、回答の目安、連絡先などの案内が届いた。この50通について個別の質問への回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。検証例には照会前から公開されていた資料を使った。
+
+[ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
+[il]: https://idoi.illinois.gov/companies/agent-lookup.html
+[bc]: https://www.insurancecouncilofbc.com/licensee-directory/
+[ak]: https://www.commerce.alaska.gov/web/ins/Licensees/CompanyAppointments
+[sheet]: https://github.com/veritaschain/vap-spec/blob/0454bb73608454e9feae834391985e7f956049e1/experiments/decision-and-outcome-worksheet.md
+[timing]: https://github.com/veritaschain/vap-spec/blob/0454bb73608454e9feae834391985e7f956049e1/disclosures/2026-12-30-vap-commit-window.md
+[spec]: https://github.com/veritaschain/vap-spec/blob/0454bb73608454e9feae834391985e7f956049e1/spec/v1.2/VAP_Framework_Specification.md
