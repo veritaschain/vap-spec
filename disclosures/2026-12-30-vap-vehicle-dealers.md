@@ -104,6 +104,23 @@ replied. **13** sent automatic notices only and **29** had no reply
 on the current route. VSO sent **56 emails** (48 enquiries,
 2 replacements and 6 replies). The forwarded answer counts once.
 
+## What can the inventory tell us?
+
+Suppose the same dealer advertises under a trade name and a legal
+name. Both pages list only used vehicles. Start by checking whether
+both names lead to the same dealer number. Then check the licence
+type for that number. The stock shown today cannot establish which
+classes of vehicle the licence covers.
+
+One office recommended the dealer number for matching. Another
+identified search options that include licence type. VSO thanked
+both offices. No individual dealership was checked.
+
+By **02:00 JST on 31 December 2026**, staff at **8 of 48 desks** had
+replied. **13** sent automatic notices only and **27** had no reply
+on the current route. VSO sent **58 emails** (48 enquiries,
+2 replacements and 8 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -195,6 +212,19 @@ VSOの送信は照会48通、宛先変更2通、返信4通の**計54通**だっ�
 **2026年12月31日1時08分**（日本時間）までに、**48窓口中6窓口**から担当者の返信があった。
 自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**29窓口**だった。
 VSOの送信は照会48通、宛先変更2通、返信6通の**計56通**だった。転送された回答は一度だけ数えた。
+
+### 在庫から免許区分が分かるか
+
+同じ販売店が屋号と法人名で広告を出し、どちらにも中古車しか掲載していないとする。
+まず両方の名称が同じ販売店番号に結び付くかを確かめ、その番号に対応する免許区分を
+調べる。現在の在庫だけで、免許が対象とする車両の範囲は判断できない。
+
+ある窓口は照合に販売店番号を使うよう勧め、別の窓口は免許区分を含む検索条件を案内した。
+VSOは両窓口にお礼を伝えた。実在の販売店の照合は行っていない。
+
+**2026年12月31日2時00分**（日本時間）までに、**48窓口中8窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**27窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信8通の**計58通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

@@ -438,6 +438,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the permit cover the new address?](./disclosures/2026-12-30-vap-pharmacy-records.md#when-did-the-permit-cover-the-new-address)
   Record the application date and look for separate evidence of the effective date at the new location.
   ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#移転先で許可が有効になったのはいつか)).
+  [Who holds the permit and when was it approved?](./disclosures/2026-12-30-vap-pharmacy-records.md#who-holds-the-permit-and-when-was-it-approved)
+  Check the permit for the holder’s name and look for a dated decision to establish approval.
+  ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#許可名義と承認日はどこで確かめるか)).
 
 - [The date on the badge has passed. Is the certificate still active?](./disclosures/2026-12-30-vap-credential-renewals.md)
   Check an AI summary against a dated register entry, then change one reference or observation date.
@@ -462,6 +465,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When was the licence issued?](./disclosures/2026-12-30-vap-alcohol-licensing.md#when-was-the-licence-issued)
   Distinguish routing to a local authority, its decision and issuance by the licensing office.
   ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#免許が交付されたのはいつか)).
+  [Which document did the office issue?](./disclosures/2026-12-30-vap-alcohol-licensing.md#which-document-did-the-office-issue)
+  Read the document type on the issued copy. Several kinds of document can share the same status.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#窓口が発行した書類はどれか)).
 
 - [Did the trade mark change when the office changed its name?](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md)
   Compare two editions of a Latvian register and keep the publisher’s name separate from the identity of the mark.
@@ -480,6 +486,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which dates did the permit cover?](./disclosures/2026-12-30-vap-vehicle-dealers.md#which-dates-did-the-permit-cover)
   Check the approved site and dates separately from the salesperson’s affiliation on the day of sale.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#許可された期間はどこで確認するか)).
+  [What can the inventory tell us?](./disclosures/2026-12-30-vap-vehicle-dealers.md#what-can-the-inventory-tell-us)
+  Identify the dealer by number and check the licence class in the register.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#在庫から免許区分が分かるか)).
 
 - [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
@@ -494,6 +503,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does a blank date mean a permanent commission?](./disclosures/2026-12-30-vap-notarial-records.md#does-a-blank-date-mean-a-permanent-commission)
   Use an explicit commission type and check remote authorisation separately.
   ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#期限が空欄なら任期は無期限か)).
+  [One person or one term?](./disclosures/2026-12-30-vap-notarial-records.md#one-person-or-one-term)
+  A persistent identifier may link two surnames while leaving the term of office open.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#同じ人なら同じ任期といえるか)).
 
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
@@ -508,6 +520,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Whose deadline is it?](./disclosures/2026-12-30-vap-insurance-appointments.md#whose-deadline-is-it)
   Check the licence holder before copying a renewal date or combining two appointments.
   ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#その期限は誰に適用されるか)).
+  [Which agency did the producer join?](./disclosures/2026-12-30-vap-insurance-appointments.md#which-agency-did-the-producer-join)
+  Match the agency identifier before using a date from the affiliation record.
+  ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#募集人が所属したのはどの代理店か)).
 
 - [Two elevators share an address. Which one was inspected?](./disclosures/2026-12-30-vap-elevator-records.md)
   Trace one inspection through two report versions and a later correction filing.
@@ -522,6 +537,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did an inspector visit this elevator?](./disclosures/2026-12-30-vap-elevator-records.md#did-an-inspector-visit-this-elevator)
   A list of inspection duties can guide the search for a dated visit record.
   ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#このエレベーターに検査官が来たか)).
+  [When does the certificate take effect?](./disclosures/2026-12-30-vap-elevator-records.md#when-does-the-certificate-take-effect)
+  Check the annual inspection result and the next due month before dating the certificate.
+  ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#証明書はいつから有効か)).
 
 - [Who sponsored the loan originator when the quote went out?](./disclosures/2026-12-29-vap-mortgage-sponsorship.md)
   Compare a sponsorship request with a later approval and test what the reviewer knew at dispatch.

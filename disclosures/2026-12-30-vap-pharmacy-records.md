@@ -94,6 +94,25 @@ staff at **3 of 27 desks** had replied. **2 desks** sent only automatic
 notices and delivery to **22** remained unconfirmed. VSO sent
 **30 emails** (27 enquiries and 3 replies).
 
+## Who holds the permit and when was it approved?
+
+A pharmacy trades under one name. A subsidiary owns it and a
+parent company owns the subsidiary. Keep the trade name,
+direct owner and indirect owner separate. To name the permit
+holder, check the permit record itself.
+
+One office helped clarify the ownership example. Another explained
+that its public search lacks the processing status assumed in the
+exercise. VSO thanked both offices and corrected that assumption.
+Keep the issue and renewal details under their own labels. The
+first day a reviewer sees a record cannot establish the date of
+final approval.
+
+By **02:00 JST on 31 December 2026**, staff at **5 of 27 desks** had
+replied. **2 desks** sent only automatic notices (**3 messages**)
+and delivery to **20** remained unconfirmed. VSO sent **32 emails**
+(27 enquiries and 5 replies).
+
 ## 日本語
 
 ### 薬局の登録が「非アクティブ」なら、店舗は閉店したのか
@@ -177,6 +196,20 @@ VSOの送信は照会27通と返信2通の**計29通**です。
 **2026年12月31日0時08分**（日本時間）までに、**27窓口中3窓口**から担当者の返信がありました。
 自動通知のみは**2窓口**、到達未確認は**22窓口**です。
 VSOの送信は照会27通と返信3通の**計30通**です。
+
+### 許可名義と承認日はどこで確かめるか
+
+ある薬局が屋号を使って営業し、その薬局を所有する会社に親会社があるとします。
+屋号、直接所有者、間接所有者は分けて記録します。許可名義は許可記録そのもので確かめます。
+
+ある窓口の説明で、所有関係の例を整理できました。別の窓口によると、演習で想定していた
+処理中という表示は公開検索にありません。VSOは両窓口にお礼を伝え、演習の前提を
+訂正しました。発行と更新の情報はそれぞれの項目名に沿って記録します。確認者が
+初めて記録を見た日だけでは、最終承認日を特定できません。
+
+**2026年12月31日2時00分**（日本時間）までに、**27窓口中5窓口**から担当者の返信が
+ありました。自動通知のみは**2窓口**（**3通**）、到達未確認は**20窓口**です。
+VSOの送信は照会27通と返信5通の**計32通**です。
 
 [ny]: https://www.op.nysed.gov/services/verifications/online-verification-searches
 [tx]: https://www.pharmacy.texas.gov/DBSEARCH/phy_search.asp

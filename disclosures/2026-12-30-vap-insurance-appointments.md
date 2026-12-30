@@ -128,6 +128,26 @@ answer. **17** sent automatic or routine notices only and **24** had
 no reply or failure notice. VSO sent **60 emails** (50 enquiries
 and 10 replies).
 
+## Which agency did the producer join?
+
+Two agencies have similar names. An affiliation entry names one
+of them, but the summary links to the other agency’s licence.
+Compare the business identifier in both records when available.
+If only the names are visible, leave the match open and record
+which identifier is missing.
+
+One office described how the business can identify itself and
+explained that an affiliation update can follow the change. VSO
+thanked the office. The reply did not establish that the same
+identifier appears in both public views. A reviewer still needs
+evidence of when the affiliation took effect.
+
+By **02:00 JST on 31 December 2026**, **10 of 50 desks** had sent
+**12 staff messages**. The latest desk had already sent an automatic
+notice. **16** sent only automatic or routine notices and **24** had
+no reply or failure notice. VSO sent **61 emails** (50 enquiries
+and 11 replies).
+
 ## 日本語
 
 ### 「Inactive」は保険募集人の免許切れを意味するか
@@ -239,6 +259,21 @@ VSOの送信は照会50通と返信6通の**計56通**だった。お礼への�
 **2026年12月31日1時08分**（日本時間）までに、**50窓口中9窓口**から転送の連絡とその後の
 回答を含めて担当者の返信が**11通**届いた。自動通知や定型連絡のみは**17窓口**、
 返信も不達通知もないのは**24窓口**だった。VSOの送信は照会50通と返信10通の**計60通**だった。
+
+### 募集人が所属したのはどの代理店か
+
+名前の似た代理店が二つあり、募集人の所属記録にある代理店とは別の代理店の
+免許を要約が参照している。両方の記録に事業者の識別番号があれば照合する。
+名称しか確認できない場合は同一性の判断を保留し、足りない識別情報を記録する。
+
+ある窓口が、事業者が自身を識別する方法と、所属変更の後に記録が更新される場合が
+あることを説明した。VSOはお礼を伝えた。二つの公開画面に共通の識別番号が載るかは
+確認できていない。所属変更の効力発生日にも別の裏付けが必要になる。
+
+**2026年12月31日2時00分**（日本時間）までに、**50窓口中10窓口**から担当者の返信が
+**12通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知や定型連絡のみは
+**16窓口**、返信も不達通知もないのは**24窓口**だった。
+VSOの送信は照会50通と返信11通の**計61通**だった。
 
 [ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
 [il]: https://idoi.illinois.gov/companies/agent-lookup.html

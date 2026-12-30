@@ -119,6 +119,23 @@ By **01:08 JST on 31 December 2026**, **6 of 51 desks** had sent
 had no reply or notice. VSO sent **59 emails** (51 enquiries,
 1 replacement and 7 replies).
 
+## One person or one term?
+
+A search under a former surname returns the same identifier as a
+search under the current surname. An office explained that its
+identifier stays with the person throughout their life. VSO thanked
+the office and described a separate check for the term.
+
+Keep both search results. Count the person once in that register.
+For a claim about a particular term, compare the start and end dates
+in the appointment records. The identifier could survive a renewal.
+
+By **02:00 JST on 31 December 2026**, **7 of 51 desks** had sent
+**8 staff replies**. The latest office had already sent an automatic
+notice. **13** sent only automatic notices and **31** had no reply
+or notice. VSO sent **60 emails** (51 enquiries, 1 replacement
+and 8 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -224,6 +241,20 @@ VSOは各窓口にお礼を伝えました。発行機関が提供した日付�
 **2026年12月31日1時08分**（日本時間）までに、**51窓口中6窓口**から担当者の返信が
 **7通**ありました。自動通知のみは**14窓口**、返信も通知もないのは**31窓口**です。
 VSOの送信は照会51通、代替宛先への送信1通、返信7通の**計59通**です。
+
+### 同じ人なら同じ任期といえるか
+
+旧姓と現在の姓で検索すると同じ識別番号が表示されます。ある窓口によると、
+その登録簿では同じ人が生涯にわたって同じ番号を使います。VSOはお礼を伝え、
+任期を別に確かめる方法を説明しました。
+
+両方の検索結果を保存し、この登録簿では一人として数えます。同じ任期かを確かめるには、
+任命記録の開始日と終了日を照合します。更新を経ても同じ番号が続く場合があるためです。
+
+**2026年12月31日2時00分**（日本時間）までに、**51窓口中7窓口**から担当者の返信が
+**8通**ありました。今回の窓口からは先に自動通知が届いていました。自動通知のみは
+**13窓口**、返信も通知もないのは**31窓口**です。VSOの送信は照会51通、
+代替宛先への送信1通、返信8通の**計60通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

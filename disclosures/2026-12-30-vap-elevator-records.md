@@ -102,6 +102,23 @@ By **01:08 JST on 31 December 2026**, **2 of 45 desks** had sent
 had no reply or failure notice. VSO sent **48 emails** (45 enquiries
 and 3 replies). The follow-up adds no new desk.
 
+## When does the certificate take effect?
+
+Suppose a report bears the date 12 May. Can a summary say the
+certificate runs for a year from that date? One office explained
+that the month of initial acceptance sets the annual schedule.
+In its example, a passed annual inspection starts the certificate
+period and the next scheduled month marks the end.
+
+Record the report date on its own. VSO asked which document or
+field shows when the annual inspection passed and which month
+comes next in the schedule. That question remains open.
+
+By **02:00 JST on 31 December 2026**, **3 of 45 desks** had sent
+**4 staff replies**. **14** sent automatic notices only and **28**
+had no reply or failure notice. VSO sent **49 emails** (45 enquiries
+and 4 replies).
+
 ## 日本語
 
 ### 同じ住所のエレベーター2基。検査を受けたのはどちらか
@@ -194,6 +211,19 @@ VSOはお礼を伝えた。例えば、定期検査の場合もあれば改修�
 **2026年12月31日1時08分**（日本時間）までに、**45窓口中2窓口**から担当者の返信が
 **3通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**29窓口**だった。
 VSOの送信は照会45通と返信3通の**計48通**だった。続報で窓口数は増えていない。
+
+### 証明書はいつから有効か
+
+報告書の日付が5月12日だとする。この日から一年間、証明書が有効だと要約できるか。
+ある窓口によると、年次検査の基準月は最初の受入月で決まる。その例では、年次検査に
+合格した時点から次の基準月まで証明書が有効となる。
+
+報告書の日付は合格日と分けて記録する。VSOは、年次検査の合格日と次の基準月を
+どの書類や欄で確認できるか質問し、回答を待っている。
+
+**2026年12月31日2時00分**（日本時間）までに、**45窓口中3窓口**から担当者の返信が
+**4通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**28窓口**だった。
+VSOの送信は照会45通と返信4通の**計49通**だった。
 
 [device]: https://www.nyc.gov/site/buildings/safety/elevator-frequently-asked-questions.page
 [portal]: https://www.nyc.gov/site/buildings/industry/dob-now-safety-elevator-faqs.page

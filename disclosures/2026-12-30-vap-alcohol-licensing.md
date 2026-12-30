@@ -116,6 +116,25 @@ By **01:08 JST on 31 December 2026**, **5 of 61 desks** had sent
 (**18 messages**) and delivery to **40** remained unconfirmed.
 VSO sent **68 emails** (61 enquiries, 1 replacement and 6 replies).
 
+## Which document did the office issue?
+
+An office explained that applicants can upload documents in many
+formats. The office identifies the type on each licence, certificate
+or permit it issues. An active status alone leaves the type open.
+If the issued copy is missing, record that gap. The exchange did
+not establish a standard field across all documents.
+
+VSO thanked the office and closed the earlier question about the
+printed document. VSO clarified that the exercise asks a person
+to compare a fictional AI summary with a public guide. It involves
+no access to customer accounts or records.
+
+By **02:00 JST on 31 December 2026**, **5 of 61 desks** had sent
+**7 staff replies**. The follow-up came from a desk already counted.
+**16** sent automatic notices only (**18 messages**) and delivery
+to **40** remained unconfirmed. VSO sent **69 emails** (61 enquiries,
+1 replacement and 7 replies).
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -216,6 +235,21 @@ VSOはお礼を伝え、このやり取りを終えました。個別の照合�
 **2026年12月31日1時08分**（日本時間）までに、**61窓口中5窓口**から担当者の返信が**6通**ありました。
 自動通知のみは**16窓口**（**18通**）、到達未確認は**40窓口**です。
 VSOの送信は照会61通、代替宛先への送信1通、返信6通の**計68通**です。
+
+### 窓口が発行した書類はどれか
+
+ある窓口によると、申請者が提出する書類の形式はさまざまです。窓口が発行する
+免許証、証明書、許可証にはそれぞれ種類が記載されています。有効という表示だけでは
+種類を特定できません。発行書類が手元にない場合は、その点を記録します。
+すべての書類に共通する欄は確認できませんでした。
+
+VSOはお礼を伝え、印刷書類に関する照会を終えました。公開手引きと架空のAI要約を
+人が照合する演習で、利用者のアカウントや記録にはアクセスしないと説明しました。
+
+**2026年12月31日2時00分**（日本時間）までに、**61窓口中5窓口**から担当者の返信が
+**7通**ありました。今回の追加回答は集計済みの窓口からです。自動通知のみは
+**16窓口**（**18通**）、到達未確認は**40窓口**です。VSOの送信は照会61通、
+代替宛先への送信1通、返信7通の**計69通**です。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists
