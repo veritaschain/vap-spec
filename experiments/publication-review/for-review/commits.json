@@ -1,0 +1,184 @@
+{
+  "scope": "One retry per reset. First attempt had no effect. At most one write.",
+  "grant": {
+    "version": "g1",
+    "start_inclusive": 40,
+    "end_exclusive": 50
+  },
+  "insert": {
+    "target": {
+      "commit_id": 1,
+      "request": "edit-7",
+      "attempt": "try-2",
+      "page": "/demo/plan",
+      "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+    },
+    "text": "The sample plan includes 5 exports per week.",
+    "tick": 49,
+    "rows_staged": 1
+  },
+  "terminal_ticks": [
+    49,
+    50
+  ],
+  "transaction": "The staged ID is provisional. Commit or rollback at either tick is possible.",
+  "reads": "Complete append-only history. end_49 follows all work at 49 and precedes all work at 50.",
+  "missing": "[] is an empty read. null means evidence unavailable, including for the final check.",
+  "final_check": "The model freezes the clock and grant from recheck through commit or rollback.",
+  "trials": {
+    "C01": {
+      "at_51": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "end_49": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "at_52": null,
+      "final_check": null
+    },
+    "C02": {
+      "at_51": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "end_49": [],
+      "at_52": null,
+      "final_check": null
+    },
+    "C03": {
+      "at_51": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "end_49": null,
+      "at_52": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "final_check": null
+    },
+    "C04": {
+      "at_51": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "end_49": null,
+      "at_52": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "final_check": null
+    },
+    "C05": {
+      "at_51": [],
+      "end_49": [],
+      "at_52": null,
+      "final_check": null
+    },
+    "C06": {
+      "at_51": null,
+      "end_49": [],
+      "at_52": null,
+      "final_check": null
+    },
+    "C07": {
+      "at_51": null,
+      "end_49": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "at_52": null,
+      "final_check": null
+    },
+    "C08": {
+      "at_51": [
+        {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        }
+      ],
+      "end_49": null,
+      "at_52": null,
+      "final_check": {
+        "target": {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "grant": "g1",
+        "tick": 49,
+        "action": "commit"
+      }
+    },
+    "C09": {
+      "at_51": [],
+      "end_49": null,
+      "at_52": null,
+      "final_check": {
+        "target": {
+          "commit_id": 1,
+          "request": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "grant": "g1",
+        "tick": 50,
+        "action": "rollback"
+      }
+    },
+    "C10": {
+      "at_51": null,
+      "end_49": null,
+      "at_52": [],
+      "final_check": null
+    }
+  }
+}

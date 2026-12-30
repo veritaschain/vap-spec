@@ -264,6 +264,11 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[The insert succeeded. Did the edit commit before expiry?](./experiments/publication-review/for-review/commits.md)
+Compare an early history with a later read and a record of the final grant check.
+[Worked examples](./disclosures/2026-12-30-vap-commit-window.md) ·
+[日本語](./disclosures/2026-12-30-vap-commit-window.md#日本語)
+
 [The retry returned the first receipt. Did the service write twice?](./experiments/publication-review/for-review/replies.md)
 Compare the reply with the service history and the grant version used by the writing statement.
 [Worked examples](./disclosures/2026-12-29-vap-retry-replies.md) ·
