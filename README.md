@@ -706,6 +706,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What if a search omits a field?](./disclosures/2026-12-27-vap-lender-registers.md#what-if-a-search-omits-a-field)
   Check the form for the field and the individual record for its value.
   ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#検索結果に項目がない場合)).
+  [Did the reviewer inspect the register?](./disclosures/2026-12-27-vap-lender-registers.md#did-the-reviewer-inspect-the-register)
+  Distinguish a web search from a dated inspection and check which period the evidence covers.
+  ([日本語](./disclosures/2026-12-27-vap-lender-registers.md#登録簿を実際に閲覧したか)).
 
 - [Does a missing return copy mean the waste went untreated?](./disclosures/2026-12-27-vap-manifest-return.md)
   Check a late record against the right shipment, then count the manifests
