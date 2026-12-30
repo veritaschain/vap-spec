@@ -417,6 +417,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [The date on the badge has passed. Is the certificate still active?](./disclosures/2026-12-30-vap-credential-renewals.md)
+  Check an AI summary against a dated register entry, then change one reference or observation date.
+  ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#日本語) · [Synthetic cases](./experiments/credential-renewals/cases.json))
+
 - [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
   Count a base permit once, retain the add-on and check the date it applied.
   ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#日本語))

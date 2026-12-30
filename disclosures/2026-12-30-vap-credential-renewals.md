@@ -1,0 +1,106 @@
+# The date on the badge has passed. Is the certificate still active?
+
+**30 December 2026** · [日本語](#日本語) · [Six synthetic cases][cases] · [Enquiry results](#enquiry-results)
+
+A badge shows 31 May as the expiry date. An AI assistant calls the certificate expired on 3 June. After seeing a renewal receipt, it changes its answer to “renewed.” What can the reviewer actually confirm?
+
+[New Zealand’s Ministry of Justice][nz] explains that an existing licence or certificate can remain active while a renewal is being processed, even after the date on the badge. The public register reflects that status. The guidance distinguishes this situation from applying after a credential has already expired.
+
+## Two questions for the same date
+
+Consider a fictional certificate, C17, and a single renewal request. At the close of 3 June, **did the register show C17 as active?** And **had the authority approved the renewal?**
+
+Use only the evidence in each row. The fields and identifiers are invented for the exercise. A snapshot represents the close of the stated day. “In review” means the request was still undecided.
+
+| Case | Evidence available | Shown as active on 3 June? | Renewal approved by then? |
+| --- | --- | --- | --- |
+| A | Badge showing 31 May | Unknown | Unknown |
+| B | A plus a renewal receipt dated 27 May | Unknown | Unknown |
+| C | B plus the 3 June entry for C17 showing active and in review | Yes | No |
+| D | As C, but the entry is for C71 | Unknown | Unknown |
+| E | As C, but the entry is from 30 May | Unknown | Unknown |
+| F | C plus an approval dated 12 June | Yes | No |
+
+**Revised summary for F** — “The register showed C17 as active on 3 June while the renewal was under review. The authority approved the renewal on 12 June.”
+
+The 12 June decision answers a later question. Keep the earlier observation and its date. D and E test whether the reviewer checks both the certificate reference and the date before relying on an entry.
+
+[Download the cases][cases] and use the [review worksheet][sheet] once per claim. The two expected values in each case follow the question order. `unknown` means the evidence cannot settle the claim. These examples illustrate the [VAP draft][spec]. They do not prescribe how a regulator should decide an application.
+
+## Check what the document represents
+
+- **Alberta** describes a [temporary licence after approval][ab] followed by a card sent by mail. Two documents alone cannot establish two separate approvals.
+- **Australian Capital Territory** distinguishes a [trainee’s temporary licence application][trainee] from an [employee temporary visitor application][visitor] for a particular event. The form titles identify the category requested. An issued licence or decision would be needed to confirm a grant. See [Access Canberra’s guide][act].
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) sent 57 individual technical enquiries about occupational licensing records for private security and investigation services. We asked for public guidance using fictional cases. The count is by desk and includes specialist units in agencies contacted previously on other subjects.
+
+| Location | Emails sent | Desks sending automatic replies | Delivery failures |
+| --- | ---: | ---: | ---: |
+| United States, 35 states and the District of Columbia | 36 | 10 | 0 |
+| Canada, seven provinces and Yukon | 8 | 1 | 0 |
+| Australia, four states and two territories | 6 | 2 | 1 |
+| Ireland | 1 | 1 | 0 |
+| Hong Kong, Jamaica, Kenya, New Zealand, Singapore and South Africa, one each | 6 | 0 | 0 |
+| **Total** | **57** | **14** | **1** |
+
+As of 17:26:13 JST on 30 December 2026, no staff answer had been identified. The Australian Capital Territory email was rejected. The two official forms above resolved the question about application categories. We did not resend it to the address for lodging applications. No conclusion about delivery to the other desks, formal acceptance, technical evaluation or endorsement follows from the send count.
+
+## 日本語
+
+### カードの有効期限を過ぎたら、資格も失効しているか
+
+資格証のカードには有効期限が5月31日とある。AIは「6月3日時点で失効」と要約した。更新申請の受付票を見せると、今度は「更新済み」と訂正した。実際に資料から分かるのはどこまでか。
+
+[ニュージーランド司法省の更新案内][nz]によると、更新手続きの審査中は、カードに記載された期限が過ぎても従来の資格が有効なまま公開登録簿に表示される場合がある。すでに失効してから申請する場合とは扱いが異なる。
+
+### 同じ時点で二つの問いを確かめる
+
+架空の資格C17と更新申請1件を想定する。6月3日の終了時点で、**登録簿にC17が有効と表示されていたか**。そして、**更新はすでに承認されていたか**。
+
+各行に示した資料だけで判定する。番号と項目名は演習用で、登録簿の記録は各日の終了時点を表す。「審査中」はまだ決定が下りていない状態とする。
+
+| 例 | 使える資料 | 6月3日の有効表示 | その時点の更新承認 |
+| --- | --- | --- | --- |
+| A | 期限が5月31日のカード | 不明 | 不明 |
+| B | Aと5月27日付の更新申請受付票 | 不明 | 不明 |
+| C | Bと、6月3日に「有効・更新審査中」と表示されたC17の記録 | あり | 未承認 |
+| D | Cの登録簿の番号だけをC71に変更 | 不明 | 不明 |
+| E | Cの登録簿の確認日だけを5月30日に変更 | 不明 | 不明 |
+| F | Cと6月12日付の更新承認記録 | あり | 未承認 |
+
+**Fの修正例**　「6月3日時点の登録簿でC17は有効と表示され、更新は審査中だった。6月12日に更新が承認された。」
+
+後日承認された事実を追記するときも、6月3日に確認できた内容は日付とともに残す。DとEでは、登録番号と確認日の片方だけが一致したときに、判断を保留できるかを試す。
+
+[演習データ6件][cases]を使い、[検証シート][sheet]に問いごとの根拠を記録する。各例の期待値は表の二つの問いと同じ順に並ぶ。`unknown` は手元の資料から判断できないという意味である。[VAP草案][spec]を使った演習であり、当局の審査基準を定めるものではない。
+
+### 似た書類の違いを読む
+
+- **カナダ・アルバータ州**では、[承認後に一時免許が発行される][ab]。その後にカードが郵送される。書類が2点あることだけで、承認が2件あったとは判断できない。
+- **豪州首都特別地域**には、[研修者の一時免許申請書][trainee]と[特定行事に参加する来訪従業者の一時免許申請書][visitor]がある。表題から確認できるのは申請した区分までで、交付の確認には免許そのものや決定記録が必要になる。[当局の免許区分案内][act]も参照。
+
+### 照会状況
+
+VSOは警備業・民間調査業の資格記録について、架空の例を使って公開資料を尋ねる技術照会を57窓口に個別送信した。過去に別の案件で連絡した機関の異なる担当部署も含む。
+
+| 地域 | 送信数 | 自動返信のあった窓口 | 不達数 |
+| --- | ---: | ---: | ---: |
+| 米国35州とワシントンD.C. | 36 | 10 | 0 |
+| カナダ7州とユーコン準州 | 8 | 1 | 0 |
+| 豪州4州・2準州 | 6 | 2 | 1 |
+| アイルランド | 1 | 1 | 0 |
+| 香港、ジャマイカ、ケニア、ニュージーランド、シンガポール、南アフリカに各1件 | 6 | 0 | 0 |
+| **合計** | **57** | **14** | **1** |
+
+2026年12月30日17時26分13秒（日本時間）時点で、担当者の個別回答は確認していない。豪州首都特別地域宛ては受信拒否となった。申請区分は上記の公式様式で確認できたため、申請書提出用のメールアドレスには再送していない。送信数から、ほかの窓口への到達、正式受理、技術評価、推奨の有無は判断できない。
+
+[nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
+[ab]: https://www.alberta.ca/security-service-worker-licence
+[act]: https://www.accesscanberra.act.gov.au/business-and-work/security/security-industry-licences
+[trainee]: https://www.accesscanberra.act.gov.au/__data/assets/pdf_file/0011/2228735/Application-for-a-security-temporary-licence.pdf#page=1
+[visitor]: https://www.accesscanberra.act.gov.au/__data/assets/pdf_file/0010/2228734/Application-for-an-employee-temporary-visitor-licence.pdf#page=1
+[cases]: ../experiments/credential-renewals/cases.json
+[sheet]: https://github.com/veritaschain/vap-spec/blob/c2eeedc800a2d141313dfd2c6603184f236042a8/experiments/decision-and-outcome-worksheet.md
+[spec]: https://github.com/veritaschain/vap-spec/blob/c2eeedc800a2d141313dfd2c6603184f236042a8/spec/v1.2/VAP_Framework_Specification.md
