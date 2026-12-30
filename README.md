@@ -1250,6 +1250,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the language change the registration count?](./disclosures/2026-12-27-vap-ip-records.md#does-the-language-change-the-registration-count)
   Match the registration number within the same register and preserve each language view.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#表示言語が変わると登録件数も変わるか)).
+  [What if switching languages changes the URL?](./disclosures/2026-12-27-vap-ip-records.md#what-if-switching-languages-changes-the-url)
+  Check whether two language-specific URLs lead to the same trade mark registration.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#言語別のページは別々の登録を示すか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message

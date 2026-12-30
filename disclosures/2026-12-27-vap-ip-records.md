@@ -596,6 +596,27 @@ issued receipt references and **69** had sent no reply or notice.
 The **1** unresolved delivery failure is included in the 40. VSO made
 **131 transmissions** (130 emails and 1 form).
 
+## What if switching languages changes the URL?
+
+A different office said the question about linking language views
+fell outside its remit. It gave no guidance on which fields to use.
+VSO thanked the office and closed the enquiry.
+
+In VSO’s exercise, an AI catalogue counts each URL as a separate
+trade mark registration. Switch the language of a search result
+and save both URLs, each with its language and retrieval date.
+If both lead to the same register entry, count the registration
+once. If the only evidence is a pair of different URLs, leave the
+registration count open.
+
+At **06:28 JST on 31 December 2026**, **57 messages** concerned **40 of
+109 offices**, including delivery reports. This office had already
+acknowledged receipt. Staff at **18 offices** had replied, including
+this response about the office’s remit. **9** had issued receipt
+references and **69** had sent no reply or notice. The **1** unresolved
+delivery failure is included in the 40. VSO made **132 transmissions**
+(131 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -1076,6 +1097,21 @@ VSOの送信はメール127通とフォーム1件の**計128件**です。
 今回の窓口からは先に受付通知がありました。担当者の返信ありが**17窓口**、受付番号の発行が
 **9窓口**、返信も通知もないのが**69窓口**です。未解消の配信失敗**1件**は40窓口に含みます。
 VSOの送信はメール130通とフォーム1件の**計131件**です。
+
+### 言語別のページは別々の登録を示すか
+
+前節とは別の窓口から、言語ごとの表示を照合する方法については所管外との回答がありました。
+照合に使う項目の案内はありませんでした。VSOはお礼を伝え、照会を終了しました。
+
+VSOの演習では、AIが商標一覧を作る際に、URLごとに別の登録として数えてしまう例を扱います。
+検索結果の表示言語を切り替え、両方のURLをそれぞれの表示言語、取得日とともに保存します。
+どちらも登録簿の同じ項目を指していれば、登録は一度だけ数えます。
+URLが異なることしか分からない場合、登録件数は未確定とします。
+
+**2026年12月31日6時28分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する57通**です。
+今回の窓口からは先に受付通知がありました。所管外との回答を含め、担当者から返信があったのは
+**18窓口**、受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
+未解消の配信失敗**1件**は40窓口に含みます。VSOの送信はメール131通とフォーム1件の**計132件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
