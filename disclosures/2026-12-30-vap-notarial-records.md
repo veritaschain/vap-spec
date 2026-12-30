@@ -60,6 +60,8 @@ VSO sent one question to each of 51 public offices and regulatory desks about no
 
 At 13:18:36 JST on 30 December 2026, the Alberta and Australian desks had each sent two notices. The messages included holiday schedules, processing estimates and a service ticket. We had seen no staff answers or delivery failures for this group. Delivery to every desk, formal acceptance, assessment and endorsement remain unconfirmed.
 
+**Update at 13:28 JST, 30 December.** A delayed delivery report identified a permanent failure at the Manitoba appointment address. VSO sent the same question to the [Companies Office’s general contact][mb]. An automatic reply gave a response estimate of three business days. This brings the total to 52 emails for the original 51 enquiries. The technical question remains open.
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -119,6 +121,9 @@ At 13:18:36 JST on 30 December 2026, the Alberta and Australian desks had each s
 
 2026年12月30日13時18分36秒（日本時間）時点で、年末休業、処理日数、受付番号などの自動通知が届いた。アルバータ州と豪州の窓口からは各2通あった。この51通について個別の質問への回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。
 
+**12月30日13時28分（日本時間）追記**　遅れて届いた不達通知で、マニトバ州の任命担当宛てのメールが宛先不明と分かった。同じ質問を[同州の企業登記局の総合窓口][mb]へ送り直し、3営業日以内に回答予定との自動返信を受け取った。照会は当初の51件のまま、再送を含む送信数は52通。技術的な回答を待っている。
+
+[mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426
 [mn]: https://www.sos.mn.gov/notary-apostille/notary-help/verify-remote-online-notarization-authorization/
 [pa]: https://notaries.pa.gov/Help/HelpNotarySearch.htm

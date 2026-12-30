@@ -417,6 +417,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Why did the dealer disappear from the search results?](./disclosures/2026-12-30-vap-vehicle-dealers.md)
+  Change one search filter on a fixed set of records. Check whether an AI summary can tell a missing row from a change in license status.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-vehicle-dealers.md#enquiry-results) cover 48 vehicle dealer licensing and registration desks in five countries.
+
 - [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
   ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#日本語))
