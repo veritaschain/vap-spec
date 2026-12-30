@@ -47,16 +47,16 @@ Try the example with the [decision and outcome worksheet][worksheet] and [VAP v1
 
 On 30 December 2026, VSO sent one question to each of **45 desks**. The questions concerned device identity (11), scope of a record or qualification (12), dates (10), requests and outcomes (10), and revisions (2). We count contact points, including different departments of previously contacted institutions.
 
-| Location | Emails sent | Automated notices by 08:54:57 JST |
+| Location | Emails sent | Automated notices by 08:59:49 JST |
 | --- | ---: | ---: |
 | United States, state and local offices across 29 states | 32 | 8 |
-| Canada, eight provinces | 8 | 1 |
+| Canada, eight provinces | 8 | 2 |
 | Australia, South Australia | 1 | 1 |
 | New Zealand, three district councils | 3 | 2 |
 | Hong Kong | 1 | 1 |
-| **Total** | **45** | **13** |
+| **Total** | **45** | **14** |
 
-Twelve notices acknowledged receipt or provided routine guidance. New York City’s automated message directed enquiries to a form. The [public FAQ][portal] answered the visibility question, so we did not resubmit. At the cutoff, we had seen no staff replies or delivery failures for this group. These figures do not establish delivery to every desk, formal acceptance, technical evaluation or endorsement.
+Thirteen notices acknowledged receipt or provided routine guidance. New York City’s automated message directed enquiries to a form. The [public FAQ][portal] answered the visibility question, so we did not resubmit. At the cutoff, we had seen no staff replies or delivery failures for this group. These figures do not establish delivery to every desk, formal acceptance, technical evaluation or endorsement.
 
 ## 日本語
 
@@ -109,12 +109,12 @@ Twelve notices acknowledged receipt or provided routine guidance. New York City�
 | --- | ---: | ---: |
 | 機器の特定 | 11 | 6 |
 | 記録・資格の対象範囲 | 12 | 3 |
-| 日付・有効期間 | 10 | 1 |
+| 日付・有効期間 | 10 | 2 |
 | 依頼・実施・結果の区別 | 10 | 3 |
 | 記録の訂正 | 2 | 0 |
-| **合計** | **45** | **13** |
+| **合計** | **45** | **14** |
 
-日本時間8時54分57秒時点で、受信確認や定型の案内が12通、ニューヨーク市から専用フォームの案内が1通届いた。市の[公開FAQ][portal]で表示範囲を確認できたため、同じ質問の再送は見送った。この45通について担当者の回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。
+日本時間8時59分49秒時点で、受信確認や定型の案内が13通、ニューヨーク市から専用フォームの案内が1通届いた。市の[公開FAQ][portal]で表示範囲を確認できたため、同じ質問の再送は見送った。この45通について担当者の回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。
 
 [device]: https://www.nyc.gov/site/buildings/safety/elevator-frequently-asked-questions.page
 [portal]: https://www.nyc.gov/site/buildings/industry/dob-now-safety-elevator-faqs.page
