@@ -1,0 +1,340 @@
+{
+  "description": "Invented records for an evidence review. Dates are calendar days. A reissue link names the same holder on both identifiers. A disclosure names an office, its principal permit and a date. It records a report only.",
+  "records": [
+    {
+      "id": "OLD",
+      "kind": "permit",
+      "issuer": "Bay",
+      "number": "71",
+      "holder": "A",
+      "seen": "2021-03-01"
+    },
+    {
+      "id": "NEW",
+      "kind": "permit",
+      "issuer": "Bay",
+      "number": "92",
+      "holder": "A",
+      "seen": "2024-07-01"
+    },
+    {
+      "id": "ELSE",
+      "kind": "permit",
+      "issuer": "Hill",
+      "number": "71",
+      "holder": "B",
+      "seen": "2024-07-01"
+    },
+    {
+      "id": "LINK",
+      "kind": "reissue",
+      "issuer": "Bay",
+      "old": "71",
+      "next": "92",
+      "holder": "A",
+      "seen": "2024-07-08"
+    },
+    {
+      "id": "LOOKALIKE",
+      "kind": "reissue",
+      "issuer": "Hill",
+      "old": "71",
+      "next": "92",
+      "holder": "B",
+      "seen": "2024-07-02"
+    },
+    {
+      "id": "CLASH",
+      "kind": "reissue",
+      "issuer": "Bay",
+      "old": "71",
+      "next": "87",
+      "holder": "A",
+      "seen": "2024-07-09"
+    },
+    {
+      "id": "OFFICE",
+      "kind": "disclosure",
+      "issuer": "Bay",
+      "number": "92",
+      "holder": "A",
+      "site": "North",
+      "on": "2024-07-03",
+      "seen": "2024-07-05"
+    },
+    {
+      "id": "OTHER",
+      "kind": "disclosure",
+      "issuer": "Hill",
+      "number": "92",
+      "holder": "B",
+      "site": "South",
+      "on": "2024-07-03",
+      "seen": "2024-07-04"
+    },
+    {
+      "id": "WRONG",
+      "kind": "disclosure",
+      "issuer": "Bay",
+      "number": "92",
+      "holder": "C",
+      "site": "South",
+      "on": "2024-07-03",
+      "seen": "2024-07-04"
+    },
+    {
+      "id": "LIST",
+      "kind": "list",
+      "issuer": "Bay",
+      "number": "92",
+      "holder": "A",
+      "on": "2024-07-04",
+      "seen": "2024-07-04"
+    },
+    {
+      "id": "RECEIPT",
+      "kind": "receipt",
+      "issuer": "Bay",
+      "number": "92",
+      "holder": "A",
+      "on": "2024-07-02",
+      "seen": "2024-07-08"
+    }
+  ],
+  "cases": [
+    {
+      "id": "N1",
+      "claim": "reissued",
+      "issuer": "Bay",
+      "holder": "A",
+      "old": "71",
+      "next": "92",
+      "cutoff": "2024-07-07",
+      "records": [
+        "OLD",
+        "NEW",
+        "LOOKALIKE",
+        "LINK"
+      ],
+      "expected": "open",
+      "proof": []
+    },
+    {
+      "id": "N2",
+      "claim": "reissued",
+      "issuer": "Bay",
+      "holder": "A",
+      "old": "71",
+      "next": "92",
+      "cutoff": "2024-07-08",
+      "records": [
+        "OLD",
+        "NEW",
+        "LOOKALIKE",
+        "LINK"
+      ],
+      "expected": "supported",
+      "proof": [
+        "LINK"
+      ]
+    },
+    {
+      "id": "N3",
+      "claim": "reissued",
+      "issuer": "Bay",
+      "holder": "A",
+      "old": "71",
+      "next": "92",
+      "cutoff": "2024-07-09",
+      "records": [
+        "OLD",
+        "NEW",
+        "LINK",
+        "CLASH"
+      ],
+      "expected": "conflict",
+      "proof": [
+        "CLASH",
+        "LINK"
+      ]
+    },
+    {
+      "id": "N4",
+      "claim": "listedHolder",
+      "issuer": "Bay",
+      "holder": "B",
+      "number": "71",
+      "cutoff": "2024-07-09",
+      "records": [
+        "OLD",
+        "ELSE"
+      ],
+      "expected": "open",
+      "proof": []
+    },
+    {
+      "id": "N5",
+      "claim": "listedHolder",
+      "issuer": "Hill",
+      "holder": "B",
+      "number": "71",
+      "cutoff": "2024-07-09",
+      "records": [
+        "OLD",
+        "ELSE"
+      ],
+      "expected": "supported",
+      "proof": [
+        "ELSE"
+      ]
+    },
+    {
+      "id": "B1",
+      "claim": "disclosed",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "site": "North",
+      "on": "2024-07-03",
+      "cutoff": "2024-07-04",
+      "records": [
+        "NEW",
+        "OFFICE"
+      ],
+      "expected": "open",
+      "proof": []
+    },
+    {
+      "id": "B2",
+      "claim": "disclosed",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "site": "North",
+      "on": "2024-07-03",
+      "cutoff": "2024-07-05",
+      "records": [
+        "NEW",
+        "OFFICE"
+      ],
+      "expected": "supported",
+      "proof": [
+        "NEW",
+        "OFFICE"
+      ]
+    },
+    {
+      "id": "B3",
+      "claim": "disclosed",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "site": "South",
+      "on": "2024-07-03",
+      "cutoff": "2024-07-05",
+      "records": [
+        "NEW",
+        "OFFICE",
+        "OTHER",
+        "WRONG"
+      ],
+      "expected": "open",
+      "proof": []
+    },
+    {
+      "id": "B4",
+      "claim": "disclosed",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "site": "North",
+      "on": "2024-07-02",
+      "cutoff": "2024-07-05",
+      "records": [
+        "NEW",
+        "OFFICE"
+      ],
+      "expected": "open",
+      "proof": []
+    },
+    {
+      "id": "B5",
+      "claim": "disclosed",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "site": "North",
+      "on": "2024-07-03",
+      "cutoff": "2024-07-05",
+      "records": [
+        "OFFICE"
+      ],
+      "expected": "open",
+      "proof": []
+    },
+    {
+      "id": "F1",
+      "claim": "received",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "on": "2024-07-02",
+      "cutoff": "2024-07-07",
+      "records": [
+        "LIST",
+        "RECEIPT"
+      ],
+      "expected": "open",
+      "proof": []
+    },
+    {
+      "id": "F2",
+      "claim": "received",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "on": "2024-07-02",
+      "cutoff": "2024-07-08",
+      "records": [
+        "LIST",
+        "RECEIPT"
+      ],
+      "expected": "supported",
+      "proof": [
+        "RECEIPT"
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "received",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "on": "2024-07-04",
+      "cutoff": "2024-07-08",
+      "records": [
+        "LIST",
+        "RECEIPT"
+      ],
+      "expected": "open",
+      "proof": []
+    },
+    {
+      "id": "F4",
+      "claim": "appeared",
+      "issuer": "Bay",
+      "holder": "A",
+      "number": "92",
+      "on": "2024-07-04",
+      "cutoff": "2024-07-08",
+      "records": [
+        "LIST",
+        "RECEIPT"
+      ],
+      "expected": "supported",
+      "proof": [
+        "LIST"
+      ]
+    }
+  ]
+}

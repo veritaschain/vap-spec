@@ -417,6 +417,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Two permit numbers. How many agencies?](./disclosures/2026-12-31-vap-collection-records.md)
+  Test whether the evidence connects old and new identifiers, offices and filing dates.
+  ([日本語](./disclosures/2026-12-31-vap-collection-records.md#日本語) · [Fourteen cases](./experiments/collection-records/cases.json) · [Checker](./experiments/collection-records/check.mjs))
+  [Enquiry results](./disclosures/2026-12-31-vap-collection-records.md#enquiry-results) cover 22 US and Canadian regulatory contacts.
+
 - [Whose licence is on the wall?](./disclosures/2026-12-30-vap-money-transmission.md)
   Check which counter a delegate certificate covers and when the reviewer could verify it.
   ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#日本語) · [Twelve cases](./experiments/transfer-records/cases.json) · [Checker](./experiments/transfer-records/check.mjs))
