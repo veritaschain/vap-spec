@@ -417,6 +417,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
+  Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-notarial-records.md#enquiry-results) cover 51 notary, appointment and authentication desks.
+
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
   ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#日本語))

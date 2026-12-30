@@ -338,6 +338,26 @@ had replied. The latest office had already issued an automatic receipt.
 notice of uncertain origin and **64** had sent no reply or failure notice.
 VSO sent **131 emails** (112 enquiries and 19 replies).
 
+## Can a shared name identify the licence holder?
+
+A licensing office explained that the public list gives basic details about
+licensed agencies and their main offices. It does not identify the licence
+holder or list branches. A main office and a branch can display the same name.
+
+In a fictional booking, the voucher says “Harbour Travel, Pier Desk” and the
+register lists “Harbour Travel” at another address. The name gives the reviewer
+a place to start. To attribute the sale to a particular licence holder, look
+for a record connecting that desk to that holder on the booking date.
+Until then, leave the relationship open.
+
+By **12:56 JST on 30 December 2026**, staff at **19 of 112 offices** had
+replied. The other offices accounted for **29** with automatic notices only,
+**1** with a timing notice of uncertain origin and **63** with no reply or
+failure notice. VSO sent **133 emails** (112 enquiries and 21 follow-up
+messages). The latest thank-you went out twice because the first attempt
+bounced. The second went to the original licensing desk. These two attempts
+concern one reply from one office.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -626,6 +646,21 @@ VSOの架空例では、販売者が登録番号を表示しています。販�
 今回の窓口からは先に自動受付が届いていました。自動通知のみが**29窓口**、回答時期の案内が
 自動送信か不明なのが**1窓口**、返信も不達通知もないのが**64窓口**です。
 VSOの送信は照会112通と返信19通の**計131通**です。
+
+### 同じ店名から免許名義人を特定できるか
+
+ある免許担当窓口によると、公開一覧には免許を持つ旅行会社と主たる営業所の基本情報が載る一方、
+免許名義人や支店の情報は載っていません。本店と支店が同じ名称を使うこともあります。
+
+架空の予約票には「みなと旅行・埠頭カウンター」、登録簿には別の住所の「みなと旅行」とあります。
+店名の一致は照合の手掛かりになります。販売した窓口と免許名義人の関係を確認するには、
+予約日にそのカウンターと名義人を結び付ける記録が必要です。見つかるまでは未確認とします。
+
+**2026年12月30日12時56分**（日本時間）までに、**112窓口中19窓口**から担当者の返信がありました。
+自動通知のみが**29窓口**、回答時期の案内が自動送信か不明なのが**1窓口**、
+返信も不達通知もないのが**63窓口**です。VSOの送信は照会112通と返信21通の**計133通**です。
+今回のお礼は最初の送信が不達になったため、当初の照会先に送り直しました。
+この2通は同じ窓口からの1件の回答に対するものです。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md
 [revision]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/publication-review/for-review/r1-r9.md
