@@ -144,7 +144,24 @@ by keeping the position identifiers with the result. Agreement
 on every shared position leaves the rest of the log unchecked.
 
 VSO asked how a future revision would represent partial coverage.
-That question remains open. This exchange adds no new test run.
+The exchange added no new test run.
+
+## Can equal totals hide different positions?
+
+In a follow-up, the author proposed reporting the scope of the
+comparison alongside agreement. VSO suggested a case in which
+each log has a position missing from the other.
+
+Suppose the reference covers **K, L, M** and the candidate covers
+**L, M, N**. The values at L and M agree. Both logs contain **3**
+positions. The reviewer compared **2**, found **2** agreements and
+**0** differences, and left **1** reference position (K) unassessed.
+The candidate also contains **1** extra position (N).
+
+Neither log is a subset of the other. Report agreement at L and M
+and list K and N separately. With no shared positions there would
+be no basis for reporting agreement. VSO asked how the proposed
+format would label the partial overlap. That question remains open.
 
 VSO prepared this note with AI assistance.
 
@@ -285,8 +302,22 @@ VSOが以前に行った試験では、基準ログの**9か所**のうち、比
 未評価だった。どこを照合したか後から確認できるよう、位置を示す識別子を結果とともに残す。
 共通部分がすべて一致しても、残りの部分は未確認のままだ。
 
-VSOは一部だけを照合した結果を次の改訂でどのように示すか尋ね、回答を待っている。
+VSOは一部だけを照合した結果を次の改訂でどのように示すか尋ねた。
 今回のやり取りで試験の追加実行はしていない。
+
+### 件数が同じでも照合範囲が異なる場合はどうするか
+
+その後、仕様の執筆者から照合範囲と一致件数を併記する案が示された。VSOは、
+どちらのログにも相手にない位置がある場合を例に加えるよう提案した。
+
+基準ログには **K、L、M**、比較対象には **L、M、N** があり、LとMの値は一致するとする。
+どちらのログにも位置は**3か所**ある。照合したのは**2か所**で、一致が**2か所**、
+不一致が**0か所**。基準ログだけにある**1か所**（K）は未評価で、比較対象だけにある
+**1か所**（N）も別に記録する。
+
+どちらも他方の部分集合ではない。LとMで一致したと報告し、KとNを分けて示す。
+共通の位置がなければ、一致を報告する根拠もない。VSOは、一部だけが重なる場合に
+どのような判定名を用いるかを尋ね、回答を待っている。
 
 VSOがAIの補助を受けてこの記録を作成した。
 

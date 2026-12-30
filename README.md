@@ -421,6 +421,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Test whether the evidence connects old and new identifiers, offices and filing dates.
   ([日本語](./disclosures/2026-12-31-vap-collection-records.md#日本語) · [Fourteen cases](./experiments/collection-records/cases.json) · [Checker](./experiments/collection-records/check.mjs))
   [Enquiry results](./disclosures/2026-12-31-vap-collection-records.md#enquiry-results) cover 22 US and Canadian regulatory contacts.
+  [Has the specialist reviewed the question?](./disclosures/2026-12-31-vap-collection-records.md#has-the-specialist-reviewed-the-question)
+  An automated routing notice adds a message to an existing enquiry. The effective date remains open.
+  ([日本語](./disclosures/2026-12-31-vap-collection-records.md#専門担当者の確認は済んだか)).
 
 - [Whose licence is on the wall?](./disclosures/2026-12-30-vap-money-transmission.md)
   Check which counter a delegate certificate covers and when the reviewer could verify it.
@@ -465,6 +468,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the agency change its name or its legal identity?](./disclosures/2026-12-30-vap-credential-renewals.md#did-the-agency-change-its-name-or-its-legal-identity)
   Check whether the same legal entity continued before linking licence records.
   ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#事業者の名称が変わったのか法人が変わったのか)).
+  [When did the new status take effect?](./disclosures/2026-12-30-vap-credential-renewals.md#when-did-the-new-status-take-effect)
+  Keep the signature date separate from the date a change took effect.
+  ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#新しい登録状態はいつから適用されたか)).
 
 - [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
   Count a base permit once, retain the add-on and check the date it applied.
@@ -798,6 +804,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How many clinicians do the two clinics list?](./disclosures/2026-12-28-vap-therapy-registers.md#how-many-clinicians-do-the-two-clinics-list)
   Keep both listings when one person works at several locations.
   ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#勤務先が複数なら何人と数えるか)).
+  [Which date does the register search cover?](./disclosures/2026-12-28-vap-therapy-registers.md#which-date-does-the-register-search-cover)
+  Keep the search filters and lookup time so a reviewer can check a dated claim.
+  ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#登録簿の検索結果はいつの状態を示すか)).
 
 - [How many specialists does the directory show?](./disclosures/2026-12-28-vap-dental-optical-registers.md)
   Two locations share an identifier. Check whether it belongs to a person or a practice
@@ -1643,6 +1652,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How much of the log did the comparison cover?](./disclosures/2026-12-19-vap-receipt-inputs.md#how-much-of-the-log-did-the-comparison-cover)
   Report the number of positions compared alongside the number that agreed.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#ログのどこまでを照合したか)).
+  [Can equal totals hide different positions?](./disclosures/2026-12-19-vap-receipt-inputs.md#can-equal-totals-hide-different-positions)
+  Check which positions appear on only one side before describing either log as a subset.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#件数が同じでも照合範囲が異なる場合はどうするか)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).

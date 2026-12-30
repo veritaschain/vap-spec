@@ -125,6 +125,23 @@ replied. **9** offices sent automatic notices only and delivery to
 **43** remained unconfirmed. VSO sent **58 emails** (55 enquiries and
 3 replies).
 
+## Which date does the register search cover?
+
+An office explained how to find the current licence status and
+filter the results by profession and licence type. VSO thanked
+the office and closed the enquiry.
+
+A directory copied a licence entry in April. Its listed expiry
+date passed before an AI summary described the licence as active
+in July. Save the search filters, the lookup time and the entry
+returned. If the reviewer checks in August and sees only the
+current status, the July claim still needs a record covering July.
+
+By **08:00 JST on 31 December 2026**, staff at **4 of 55 offices**
+had replied. **9** offices sent automatic notices only and delivery
+to **42** remained unconfirmed. VSO sent **59 emails** (55 enquiries
+and 4 replies).
+
 ## 日本語
 
 ### 受診日にどの資格を持っていたか
@@ -224,6 +241,19 @@ VSOはお礼を伝え、二つの診療所の掲載例は架空の設定だと�
 
 **2026年12月30日3時01分**（日本時間）までに、**55窓口中3窓口**から担当者の回答がありました。
 自動通知のみが**9窓口**、到達未確認が**43窓口**です。VSOの送信は照会55通と返信3通の**計58通**です。
+
+### 登録簿の検索結果はいつの状態を示すか
+
+ある窓口から、免許の現在の状態を調べる方法と、職種や免許の種類で
+一覧を絞り込む方法の案内がありました。VSOはお礼を伝え、照会を終了しました。
+
+4月に登録簿の情報が名簿に転載されました。そこに載った有効期限を過ぎた7月に、
+AIは免許が有効だと要約しました。確認者は検索条件、検索日時、取得した項目を残します。
+8月の検索でその時点の状態しか分からなければ、7月の主張を確かめるには
+7月を対象とする記録が必要です。
+
+**2026年12月31日8時00分**（日本時間）までに、**55窓口中4窓口**から担当者の回答がありました。
+自動通知のみが**9窓口**、到達未確認が**42窓口**です。VSOの送信は照会55通と返信4通の**計59通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/3dfe54cf6f6c1f1834b79b7c0ea59d2df3e2cd46/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/3dfe54cf6f6c1f1834b79b7c0ea59d2df3e2cd46/experiments/decision-and-outcome-worksheet.md

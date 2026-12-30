@@ -93,6 +93,23 @@ replied. The latest desk had sent an automatic notice earlier.
 to **40** remained unconfirmed. VSO sent **60 emails** (57 enquiries
 and 3 replies).
 
+## When did the new status take effect?
+
+VSO thanked a licensing office and closed an enquiry about
+the effective date of a status change. The public material
+available for this exercise leaves that date unverified.
+
+Suppose a licence holder signs a change form on Monday. A register
+shows the new status on Friday. A reviewer can report the signature
+date and what the register showed on Friday. To say the change took
+effect on Monday, look for a record that links that date to the
+change for the same licence.
+
+By **08:00 JST on 31 December 2026**, staff at **4 of 57 desks** had
+replied. **13** sent automatic notices only, **1** email failed and
+delivery to **39** remained unconfirmed. VSO sent **61 emails**
+(57 enquiries and 4 replies).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -178,6 +195,19 @@ VSOの送信は照会57通と返信1通の**計58通**だった。
 **2026年12月31日6時01分**（日本時間）までに、**57窓口中3窓口**から担当者の返信があった。
 今回の窓口からは先に自動通知が届いていた。自動通知のみは**13窓口**、不達は**1通**、
 到達未確認は**40窓口**だった。VSOの送信は照会57通と返信3通の**計60通**だった。
+
+### 新しい登録状態はいつから適用されたか
+
+VSOは登録状態の変更がいつから有効になるかを照会し、窓口にお礼を伝えて照会を終了した。
+演習で参照できる公開資料だけでは、発効日は未確認のままである。
+
+免許保有者が月曜日に変更届に署名し、金曜日に登録簿を見ると新しい状態が表示された。
+署名日と金曜日の表示内容は報告できる。月曜日から有効だったと記すには、
+同じ免許について月曜日を変更の発効日と明示する記録を探す。
+
+**2026年12月31日8時00分**（日本時間）までに、**57窓口中4窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、不達は**1通**、到達未確認は**39窓口**だった。
+VSOの送信は照会57通と返信4通の**計61通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence
