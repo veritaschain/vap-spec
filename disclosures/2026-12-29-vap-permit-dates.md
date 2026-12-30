@@ -62,6 +62,20 @@ One US form showed a service error after submission. Delivery remains uncertain 
 
 A contractor licensing office answered an earlier enquiry. Its [public search][lookup] distinguishes the date of first licensure from the expiry date. The office explained that checking a record again does not change when the licence was first issued. Try the same test with two searches one week apart. If the underlying entry is unchanged, only the lookup time should move. This reply falls outside the table above.
 
+## Which work does the approval cover?
+
+Two plans show the same address. In this fictional example, the approval
+names plan A for an entrance. A summary also describes the work on plan B
+as approved. Check the work description and the plan reference together.
+Until a record covers plan B, leave that part of the summary unverified.
+
+By **21:01 JST on 30 December 2026**, **1 of 44 desks** had posted a
+staff response. VSO read it through the original enquiry service. The
+question of which public record shows the scope of work remains open.
+The posting alert and the response concern the same submission. The
+**15 automatic emails** in the original table count initial notices only.
+VSO made no new submission.
+
 ## 日本語
 
 ### ダウンロード期限が切れたら、許可も切れたのか
@@ -121,6 +135,17 @@ A contractor licensing office answered an earlier enquiry. Its [public search][l
 ### 以前の照会に対する回答
 
 建設業の免許を担当する窓口から、[公開検索][lookup]上の初回免許日と有効期限は別の項目で、再検索しても初回免許日は変わらないとの説明があった。1週間あけて同じ登録を照会し、登録内容に変更がなければ、照会日時だけが変わるかを検証できる。この回答は今回の集計に含めていない。
+
+### 承認はどの工事に及ぶか
+
+架空の例で、同じ住所を記した図面が2枚ある。承認書には出入口の工事を示す図面Aが記載されている。
+要約には図面Bの工事も承認済みとある。工事内容と参照図面を照合し、図面Bの工事を対象とする記録が
+見つかるまでは、要約のその部分を未確認とする。
+
+**2026年12月30日21時01分**（日本時間）までに、**44窓口中1窓口**から担当者の回答があり、
+VSOは照会に使ったサイトで内容を確認した。工事の対象範囲をどの公開資料で確認できるかは
+未解決である。回答の掲載通知と回答本文は同じ照会に対応する。当初の表の自動メール**15通**は
+初回の通知だけを数えている。VSOは追加の照会を送っていない。
 
 [lookup]: https://search.cloud.commerce.tn.gov/
 

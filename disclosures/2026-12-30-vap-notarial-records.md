@@ -62,6 +62,150 @@ At 13:18:36 JST on 30 December 2026, the Alberta and Australian desks had each s
 
 **Update at 13:28 JST, 30 December.** A delayed delivery report identified a permanent failure at the Manitoba appointment address. VSO sent the same question to the [Companies Office’s general contact][mb]. An automatic reply gave a response estimate of three business days. This brings the total to 52 emails for the original 51 enquiries. The technical question remains open.
 
+## In what capacity did the person sign?
+
+In a fictional file, a person signs as a commissioner. A separate record
+confirms a professional role. The two records alone do not show whether
+the person acted through that role or held a separate appointment.
+Look for wording that connects the act to the capacity claimed.
+
+One office explained that it publishes no sample wording. VSO thanked
+the office and left the question open. By **22:05 JST on 30 December
+2026**, **1 of 51 desks** had sent a staff reply. That desk had already
+sent an automatic notice. **14 desks** sent automatic notices only and
+**36** had no reply or notice. The **17 automatic messages from 15 desks**
+include the acknowledgement on the replacement route. VSO sent
+**53 emails** (51 enquiries, 1 replacement and 1 reply).
+
+## Which record connects the two terms?
+
+An office explained that its search shows the current or most recent
+commission. A matching name with different numbers leaves the link
+between terms unresolved. The office later described a records request
+procedure. VSO clarified that the example was fictional and requested
+no records.
+
+Another office explained that providers keep records of individual
+acts on the corresponding platforms. VSO thanked the office. A record
+of an in-person electronic act cannot establish registration for remote
+acts. Whether a public entry lists both registrations remains open.
+
+By **23:13 JST on 30 December 2026**, **3 of 51 desks** had sent
+**4 staff replies**. **14** sent automatic notices only and **34**
+had no reply or notice. The **17 automatic messages from 15 desks**
+include a desk that later replied. VSO sent **56 emails** (51 enquiries,
+1 replacement and 4 replies).
+
+## Does a blank date mean a permanent commission?
+
+A copy loses the expiry column. A fixed term and a permanent
+commission now look the same. One office explained that the search
+results state the commission type and that the wording on a completed
+document can also identify a permanent commission. A reviewer can
+check either source and record which one supplied the evidence.
+
+Another office pointed to a public search. In the exercise, a checked
+box on an application shows the applicant requested remote authority.
+Its effective status still needs confirmation.
+
+A further office explained that the date shown
+on its site comes from the issuing authority. VSO thanked all three
+offices. Keep the supplied date separate from the first time a
+reviewer found the entry. Neither tells us when the authority
+transmitted the record.
+
+By **01:08 JST on 31 December 2026**, **6 of 51 desks** had sent
+**7 staff replies**. **14** sent automatic notices only and **31**
+had no reply or notice. VSO sent **59 emails** (51 enquiries,
+1 replacement and 7 replies).
+
+## One person or one term?
+
+A search under a former surname returns the same identifier as a
+search under the current surname. An office explained that its
+identifier stays with the person throughout their life. VSO thanked
+the office and described a separate check for the term.
+
+Keep both search results. Count the person once in that register.
+For a claim about a particular term, compare the start and end dates
+in the appointment records. The identifier could survive a renewal.
+
+By **02:00 JST on 31 December 2026**, **7 of 51 desks** had sent
+**8 staff replies**. The latest office had already sent an automatic
+notice. **13** sent only automatic notices and **31** had no reply
+or notice. VSO sent **60 emails** (51 enquiries, 1 replacement
+and 8 replies).
+
+## Does an electronic commission imply a remote act?
+
+An office explained that a person with an electronic commission
+can perform a traditional notarization in the usual way. In its
+register, a search by number identifies the electronic credential.
+VSO thanked the office and applied the distinction to the example
+above. The search leaves the method open for both documents. A
+reviewer needs evidence linking each document to a completed act.
+
+By **02:05 JST on 31 December 2026**, **8 of 51 desks** had sent
+**9 staff replies**. **13** sent automatic notices only and **30**
+had no reply or notice. VSO sent **61 emails** (51 enquiries,
+1 replacement and 9 replies).
+
+## Was the notary listed six months ago?
+
+A reviewer searches today’s list and finds no entry. An office
+explained that it updates its list daily and keeps no archive of
+earlier lists. It can take enquiries about a particular commission.
+VSO thanked the office and explained that the exercise uses a
+fictional person. No individual lookup was requested.
+
+Keep two questions separate. An earlier copy can show what the
+list displayed. A commission history may establish the person’s
+status on that date. A search today settles neither question.
+
+By **03:03 JST on 31 December 2026**, **9 of 51 desks** had sent
+**11 staff messages**. These include a closing courtesy from an
+office already counted. It added no finding and VSO had already
+sent thanks. **13** sent automatic notices only and **29** had
+no reply or notice. VSO sent **62 emails** (51 enquiries,
+1 replacement and 10 replies).
+
+## Why did an entry disappear?
+
+Suppose a reviewer has both lists. The earlier copy includes an
+entry and the later copy omits it. The office that explained the
+daily update clarified that expiry, resignation and suspension
+are among the possible reasons. VSO thanked the office. If the
+lists give no reason, report the difference and leave the cause
+open until a dated record explains it.
+
+By **03:10 JST on 31 December 2026**, **9 of 51 desks** had sent
+**12 staff messages**, including the earlier courtesy. The latest
+reply came from a desk already counted. **13** sent automatic
+notices only and **29** had no reply or notice. VSO sent **63 emails**
+(51 enquiries, 1 replacement and 11 replies).
+
+**03:11 JST, 31 December 2026.** A closing courtesy brought the
+staff message count to **13**. The office and email totals above
+are unchanged. No further finding or reply followed.
+
+## Did the number change at renewal?
+
+In one register, a change of county leaves the commission number
+unchanged. The office explained that numbering at renewal has
+varied across versions of its system. Its current practice assigns
+a new number. VSO thanked the office.
+
+For two records in different counties, check the term dates first.
+If the records span a renewal, find out which practice applied in
+that year. A new number alone cannot establish a second person.
+The lifetime identifier described earlier belongs to a different
+register.
+
+By **06:01 JST on 31 December 2026**, **10 of 51 desks** had sent
+**14 staff messages**, including the earlier courtesies. **13**
+sent automatic notices only and **28** had no reply or notice.
+VSO sent **64 emails** (51 enquiries, 1 replacement and 12 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -122,6 +266,119 @@ At 13:18:36 JST on 30 December 2026, the Alberta and Australian desks had each s
 2026年12月30日13時18分36秒（日本時間）時点で、年末休業、処理日数、受付番号などの自動通知が届いた。アルバータ州と豪州の窓口からは各2通あった。この51通について個別の質問への回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。
 
 **12月30日13時28分（日本時間）追記**　遅れて届いた不達通知で、マニトバ州の任命担当宛てのメールが宛先不明と分かった。同じ質問を[同州の企業登記局の総合窓口][mb]へ送り直し、3営業日以内に回答予定との自動返信を受け取った。照会は当初の51件のまま、再送を含む送信数は52通。技術的な回答を待っている。
+
+### どの資格で署名したか
+
+架空の記録に、ある人が宣誓を受ける担当者として署名しています。別の記録から、その人が専門職に
+就いていたことも分かります。この二つだけでは、専門職の立場で職務を行ったのか、別途任命を
+受けていたのかを判定できません。どの資格でその署名をしたかが分かる記載を探します。
+
+担当者から文例は公開していないとの説明があり、VSOはお礼を伝え、判断を保留しました。
+**2026年12月30日22時05分**（日本時間）までに、**51窓口中1窓口**から担当者の返信がありました。
+この窓口は先に自動通知を送っていました。自動通知のみは**14窓口**、返信も通知もないのは
+**36窓口**です。**15窓口からの自動通知17通**には、代替宛先からの受領通知も含まれます。
+VSOの送信は照会51通、代替宛先への送信1通、返信1通の**計53通**です。
+
+### 二つの任期を結び付ける記録はあるか
+
+ある窓口によると、検索で分かるのは現在または直近の任命情報です。氏名が一致しても、
+番号が違う場合は過去の任期と今の任期がつながるか分かりません。続いて記録の請求方法を
+案内されたため、VSOは架空の事例だと説明し、個別記録は請求しませんでした。
+
+別の窓口からは、個々の行為の記録を各方式のサービス提供者が保管すると説明があり、
+VSOはお礼を伝えました。対面で電子的に公証した記録から、遠隔公証の登録まであるとは
+判断できません。公開情報で両方の登録を確認できるかは未確認です。
+
+**2026年12月30日23時13分**（日本時間）までに、**51窓口中3窓口**から
+担当者の返信が**4通**ありました。自動通知のみは**14窓口**、返信も通知もないのは
+**34窓口**です。**15窓口からの自動通知17通**には、後に担当者が返信した窓口も含みます。
+VSOの送信は照会51通、代替宛先への送信1通、返信4通の**計56通**です。
+
+### 期限が空欄なら任期は無期限か
+
+有効期限の列が複製時に抜け落ちると、任期のある公証人と無期限の公証人が
+同じように見えます。ある窓口によると、検索結果には任命の種別が表示され、
+公証済みの文書の記載からも任期が無期限と分かる場合があります。
+検証者はどちらの記録で確認したかを残します。
+
+別の窓口は公開検索の場所を案内しました。演習では、申請書のチェック欄が示すのは
+遠隔公証を希望したことです。権限が実際に有効になったかは別途確認が必要です。
+
+さらに別の窓口によると、サイトに表示される日付は発行機関が提供したものです。
+VSOは各窓口にお礼を伝えました。発行機関が提供した日付と、検証者が初めて登録を
+確認した日を分けて記録します。どちらからも、発行機関が記録を送信した日は分かりません。
+
+**2026年12月31日1時08分**（日本時間）までに、**51窓口中6窓口**から担当者の返信が
+**7通**ありました。自動通知のみは**14窓口**、返信も通知もないのは**31窓口**です。
+VSOの送信は照会51通、代替宛先への送信1通、返信7通の**計59通**です。
+
+### 同じ人なら同じ任期といえるか
+
+旧姓と現在の姓で検索すると同じ識別番号が表示されます。ある窓口によると、
+その登録簿では同じ人が生涯にわたって同じ番号を使います。VSOはお礼を伝え、
+任期を別に確かめる方法を説明しました。
+
+両方の検索結果を保存し、この登録簿では一人として数えます。同じ任期かを確かめるには、
+任命記録の開始日と終了日を照合します。更新を経ても同じ番号が続く場合があるためです。
+
+**2026年12月31日2時00分**（日本時間）までに、**51窓口中7窓口**から担当者の返信が
+**8通**ありました。今回の窓口からは先に自動通知が届いていました。自動通知のみは
+**13窓口**、返信も通知もないのは**31窓口**です。VSOの送信は照会51通、
+代替宛先への送信1通、返信8通の**計60通**です。
+
+### 登録番号から個別の公証方法が分かるか
+
+ある窓口によると、電子公証の資格を持つ人も通常の対面公証を行えます。
+その登録簿では、登録番号で検索すると電子公証の資格を確認できます。
+VSOはお礼を伝え、冒頭の例に当てはめました。検索だけでは両方の文書とも
+公証方法は未確定です。各文書を完了済みの公証行為と結び付ける証拠が必要です。
+
+**2026年12月31日2時05分**（日本時間）までに、**51窓口中8窓口**から担当者の返信が
+**9通**ありました。自動通知のみは**13窓口**、返信も通知もないのは**30窓口**です。
+VSOの送信は照会51通、代替宛先への送信1通、返信9通の**計61通**です。
+
+### 半年前に公証人名簿に載っていたか
+
+今日の名簿で名前が見つからなかったとします。ある窓口によると、名簿は毎日更新され、
+過去の版は保存していません。個別の任命履歴については照会を受け付けています。
+VSOはお礼を伝え、架空の人物を使う演習なので個別調査は依頼しませんでした。
+
+当時の名簿があれば、その日に何が掲載されていたかを確認できます。任命履歴は
+当日の資格の有無を確かめる手がかりになります。今日の検索だけではどちらも判断できません。
+
+**2026年12月31日3時03分**（日本時間）までに、**51窓口中9窓口**から担当者の連絡が
+**11通**ありました。このうち集計済みの窓口からの結びの挨拶には新しい知見がなく、
+VSOはすでにお礼を伝えていました。自動通知のみは**13窓口**、返信も通知もないのは
+**29窓口**です。VSOの送信は照会51通、代替宛先への送信1通、返信10通の**計62通**です。
+
+### 名簿から消えた理由は分かるか
+
+新旧の名簿が両方あり、旧版だけに記載があるとします。毎日の更新について説明した
+窓口から、任期満了、辞任、資格停止など複数の理由が考えられると補足がありました。
+VSOはお礼を伝えました。名簿に理由がなければ、掲載の変化を記録し、日付入りの記録で
+理由を確認できるまで原因の判断を保留します。
+
+**2026年12月31日3時10分**（日本時間）までに、**51窓口中9窓口**から先の挨拶を含めて
+担当者の連絡が**12通**ありました。今回は集計済みの窓口からの補足です。
+自動通知のみは**13窓口**、返信も通知もないのは**29窓口**です。
+VSOの送信は照会51通、代替宛先への送信1通、返信11通の**計63通**です。
+
+**2026年12月31日3時11分**（日本時間）に結びの挨拶が届き、担当者の連絡は**13通**に
+なりました。窓口数とVSOの送信数は変わりません。新たな知見や追加の返信はありません。
+
+### 更新時に番号が変わったか
+
+ある登録簿では、登録先の郡が変わっても公証人の任命番号は変わりません。
+窓口によると、任期更新時の採番方法はシステムの版によって異なり、現在は
+新しい番号を付与します。VSOはお礼を伝えました。
+
+異なる郡の記録を比べるときは、まず任期を確認します。更新をまたぐ場合は、
+その年に適用された採番方法を調べます。新しい番号だけでは別人と断定できません。
+前に紹介した生涯同じ番号を使う例は別の登録簿のものです。
+
+**2026年12月31日6時01分**（日本時間）までに、**51窓口中10窓口**から先の挨拶も含めて
+担当者の連絡が**14通**ありました。自動通知のみは**13窓口**、返信も通知もないのは
+**28窓口**です。VSOの送信は照会51通、代替宛先への送信1通、返信12通の**計64通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

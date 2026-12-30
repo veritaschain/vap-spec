@@ -372,6 +372,75 @@ That leaves **28** automatic-only offices, **1** timing notice of uncertain
 origin and **63** offices with no reply or failure notice. Outgoing email
 volume remained **133**. The count measures correspondence only.
 
+## Can a name identify a branch?
+
+Keep the agency name and licence number fixed on two fictional booking
+pages. Change only the address from 2 Harbour Road to 8 Market Street.
+The register lists the holder at 2 Harbour Road. The same search finds
+the same entry for both pages. Only the first address matches. To check
+the second, look for a record linking that branch to the licence holder
+on the booking date.
+
+VSO thanked the office for the public reference and explained how it
+would handle a missing branch record. The automatic receipt for that
+thank-you adds no staff reply or technical assessment.
+
+By **14:04 JST on 30 December 2026**, staff at **20 of 112 offices** had
+replied. **28** offices had sent automatic notices only, **1** had sent
+a timing notice of uncertain origin and **63** had sent no reply or
+failure notice. VSO sent **134 emails** (112 enquiries, 21 replies and
+1 resend). Delivery of the earlier resend remains unconfirmed.
+
+## Which names does the holder use?
+
+The office that asked for clarification about an agency name explained
+where to find the other names a business uses. VSO thanked the office.
+Compare the name on the booking page with the names listed for the
+holder. A similar spelling alone leaves the link open. Even an exact
+name match leaves the branch and booking date to check.
+
+By **23:11 JST on 30 December 2026**, staff had replied from **20 of
+112 offices**. The follow-up came from an office already counted.
+An automatic receipt adds no staff reply. **28** offices sent automatic
+notices only, **1** sent a timing notice of uncertain origin and **63**
+had no reply or failure notice. VSO sent **135 emails** (112 enquiries,
+22 replies and 1 resend). Delivery of the resend remains unconfirmed.
+
+## Who sold this booking?
+
+A traveller sees a company listed as a wholesaler and asks who
+sold the trip. The listing describes one role. Look for the retail
+seller on the booking confirmation or agreement. If the documents
+identify only the wholesaler, the seller remains unresolved.
+
+An office directed VSO to public guidance and described the limits
+of its remit. VSO thanked the office and clarified that the exercise
+uses a fictional booking. The office did not assess a business model.
+
+By **03:03 JST on 31 December 2026**, staff at **21 of 112 offices**
+had replied. **28** sent automatic notices only, **1** sent a timing
+notice of uncertain origin and **62** had no reply or failure notice.
+VSO sent **136 emails** (112 enquiries, 23 replies and 1 resend).
+Delivery of the earlier resend remains unconfirmed.
+
+## What did the refund enquiry resolve?
+
+The office that asked for clarification directed VSO to the
+published statute. VSO thanked the office. This resolves the
+request for a reference. The office made no decision about a
+particular traveller.
+
+In the exercise, keep the seller’s registration number fixed.
+Change who cancelled the trip. A reviewer needs the cancellation
+record and the provisions that apply to that booking to assess
+the claim. The number stays the same in both cases.
+
+By **05:01 JST on 31 December 2026**, staff at **21 of 112 offices**
+had replied. **28** sent automatic notices only, **1** sent a timing
+notice of uncertain origin and **62** had no reply or failure notice.
+VSO sent **137 emails** (112 enquiries, 24 replies and 1 resend).
+Delivery of the earlier resend remains unconfirmed.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -687,6 +756,64 @@ VSOの送信は照会112通と返信19通の**計131通**です。
 それまで自動通知のみだった1窓口から担当者の回答が届きました。自動通知のみが**28窓口**、
 回答時期の案内が自動送信か不明なのが**1窓口**、返信も不達通知もないのが**63窓口**です。
 VSOの送信数は**133通**のままです。返信数は技術評価の件数を示すものではありません。
+
+### 同じ名称から支店を特定できるか
+
+架空の予約ページを2つ用意します。代理店名と免許番号は同じで、住所だけを
+ハーバー通り2番地からマーケット通り8番地に変えます。登録簿の免許名義人の住所は
+ハーバー通り2番地です。どちらのページから検索しても同じ登録項目が見つかりますが、
+住所まで一致するのは最初のページだけです。もう一方の支店については、予約日の時点で
+その支店と免許名義人を結び付ける記録を探します。
+
+VSOは公開資料を案内してくれた窓口にお礼を伝え、支店の記載が見当たらない場合の
+扱いを説明しました。お礼に対する自動受付は、担当者の回答や技術評価の件数に加えていません。
+
+**2026年12月30日14時04分**（日本時間）までに、**112窓口中20窓口**から担当者の返信がありました。
+自動通知のみが**28窓口**、回答時期の案内が自動送信か不明なのが**1窓口**、
+返信も不達通知もないのが**63窓口**です。VSOの送信は照会112通、返信21通、再送1通の
+**計134通**です。先に再送したメールの到達は引き続き未確認です。
+
+### 免許名義人が使う別名はどこで確認できるか
+
+代理店名について質問の補足を求めた窓口から、事業者が使う別名の掲載場所について
+回答があり、VSOはお礼を伝えました。予約ページの名称を、免許名義人の登録情報に
+載っている別名と照合します。表記が似ているだけなら対応関係は未確認です。
+名称が完全に一致しても、支店と予約日の確認は別に必要です。
+
+**2026年12月30日23時11分**（日本時間）までに、**112窓口中20窓口**から担当者の返信がありました。
+今回は集計済みの窓口からの続報です。自動受付は担当者の返信に含めません。
+自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
+返信も不達通知もないのは**63窓口**です。VSOの送信は照会112通、返信22通、再送1通の
+**計135通**です。再送分の到達は引き続き未確認です。
+
+### この予約の販売者は誰か
+
+旅行者が卸売業者として登録された会社を見つけ、この旅行の販売者を調べるとします。
+登録で確認できるのは卸売の立場です。小売の販売者は予約確認書や契約書で調べます。
+卸売業者しか記載されていなければ、販売者は未確認です。
+
+ある窓口から公開案内と所管範囲の説明がありました。VSOはお礼を伝え、架空の予約を
+使った演習だと補足しました。窓口は事業モデルの評価を行っていません。
+
+**2026年12月31日3時03分**（日本時間）までに、**112窓口中21窓口**から担当者の返信が
+ありました。自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
+返信も不達通知もないのは**62窓口**です。VSOの送信は照会112通、返信23通、再送1通の
+**計136通**です。先に再送したメールの到達は引き続き未確認です。
+
+### 返金の照会で何が分かったか
+
+質問の補足を求めていた窓口から、公開されている法令の参照先を教わり、VSOは
+お礼を伝えました。参照先の照会はこれで完了です。個別の旅行者への返金について
+窓口が判断したわけではありません。
+
+演習では販売者の登録番号を同じにしたまま、旅行を取り消したのが販売者か旅行者かを
+変えてみます。返金の可否を検討するには、取消記録とその予約に適用される規定が
+必要です。どちらの例でも登録番号は変わりません。
+
+**2026年12月31日5時01分**（日本時間）までに、**112窓口中21窓口**から担当者の返信が
+ありました。自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
+返信も不達通知もないのは**62窓口**です。VSOの送信は照会112通、返信24通、再送1通の
+**計137通**です。先の再送分の到達は引き続き未確認です。
 
 [register]: https://www.tia.org.hk/en/travel-agents.html
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

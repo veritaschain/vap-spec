@@ -364,6 +364,26 @@ only and **21** had sent neither. VSO sent **34 emails** (30 enquiries and
 4 replies). A closing message about an earlier reply adds no office or
 technical finding. The three rounds still cover **121 initial enquiries**.
 
+## Where was the waste measured?
+
+An office explained why the point of measurement matters. VSO thanked
+the office for the methodology reference. The reviewer needs the waste
+stream, reporting period, unit and treatment category for each figure.
+
+Suppose a table records 80 tonnes collected in May and 65 tonnes recycled
+in May. The facility can treat material collected in April and hold part
+of the May collection until June. The figures alone cannot show that
+15 tonnes of the May collection went to other treatments. Check the
+opening and closing stocks and which material each treatment total covers.
+
+By **22:05 JST on 30 December 2026**, staff at **4 of 50 offices** in the
+28 December morning round had sent **7 messages**. **8 offices** sent
+automatic notices only, **1** enquiry failed delivery and **37** had no
+reply or delivery notice. The **12 automatic messages from 11 offices**
+include a notice from the office that just replied. VSO sent **57 emails**
+(50 enquiries and 7 replies). The three rounds still cover **121 initial
+enquiries**.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -671,6 +691,21 @@ VSOは実在の許可証を調べていません。
 **2026年12月30日1時08分**（日本時間）時点で、12月28日午後の照会は**30窓口中4窓口**から担当者の回答があり、
 自動通知のみが**5窓口**、どちらもないのが**21窓口**です。VSOの送信は照会30通と返信4通の**計34通**です。
 以前の回答に続く挨拶では窓口数も技術的な回答数も増えていません。全3回の当初照会は**計121件**のままです。
+
+### 廃棄物の量をどの時点で測ったか
+
+担当者から、どの時点で量を測るかが重要だとの説明がありました。VSOは算定方法の参照先を
+案内してくれたことにお礼を伝えました。各数値について廃棄物の種類、報告期間、単位、処理区分を確認します。
+
+架空の集計表で、5月の回収量は80トン、5月の再資源化量は65トンです。施設では4月の回収分を
+処理したり、5月の回収分の一部を6月まで保管したりできます。差の15トンが5月の回収分のうち
+別の処理に回った量だとは、この表だけでは言えません。月初と月末の在庫を確認し、処理量の
+集計にどの回収分が含まれるかを照合します。
+
+**2026年12月30日22時05分**（日本時間）までに、12月28日午前の**50窓口中4窓口**から担当者の
+返信が**7通**届きました。自動通知のみは**8窓口**、配信失敗は**1件**、返信も配信通知もないのは
+**37窓口**です。**11窓口からの自動通知12通**には、今回回答した窓口からの通知も含まれます。
+VSOの送信は照会50通と返信7通の**計57通**です。全3回の当初の照会は**121件**のままです。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md

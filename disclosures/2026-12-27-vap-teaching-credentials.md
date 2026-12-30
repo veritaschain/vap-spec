@@ -206,6 +206,24 @@ updates only. **34** had sent automatic notices only, **42** deliveries
 remained unconfirmed and **1** failure remained unresolved. VSO’s total
 stayed at **93 emails** (86 enquiries and 7 replies).
 
+## Did the school record establish an issue date?
+
+A school records a hiring decision. An AI summary gives the same
+date for issue of the teaching credential. The school record
+supports the hiring date. Look for a separate credential record
+to check the type and effective period. Report the issue date
+only if a source identifies it.
+
+An office pointed to public guidance. VSO thanked the office
+and outlined the separate checks. An automatic acknowledgement
+followed. No individual credential was checked.
+
+By **04:03 JST on 31 December 2026**, **6 of 83 offices** had sent
+**8 staff replies**. **1** other office sent **2** case updates only.
+**33** sent automatic notices only, **42** deliveries remained
+unconfirmed and **1** failure remained unresolved. VSO sent
+**94 emails** (86 enquiries and 8 replies).
+
 ## 日本語
 
 ### 5月12日に第10学年の数学を教える資格があったか
@@ -367,6 +385,20 @@ VSOは追加のメールを送っていません。
 **計7通**ありました。別の**1窓口**からは案件の処理に関する連絡2通のみが届きました。
 自動通知のみは**34窓口**、到達未確認は**42窓口**、配信失敗の未解消は**1窓口**です。
 VSOの送信は照会86通と返信7通の**計93通**のままです。
+
+### 学校の採用記録から資格の交付日が分かるか
+
+学校の採用決定日を、AI要約が教員資格の交付日としても記載しました。学校の記録が
+裏付けるのは採用決定日です。資格の種類と有効期間は資格記録で別に確かめます。
+交付日は、その日付を明示する根拠がある場合に限って記載します。
+
+ある窓口から公開案内の紹介がありました。VSOはお礼を伝え、確認事項を分けて説明しました。
+その後に自動受付が届きました。実在する個人の資格は調べていません。
+
+**2026年12月31日4時03分**（日本時間）までに、**83窓口中6窓口**から担当者の返信が
+**8通**ありました。別の**1窓口**からは案件の処理に関する連絡**2通**のみが届きました。
+自動通知のみは**33窓口**、到達未確認は**42窓口**、未解消の不達は**1窓口**です。
+VSOの送信は照会86通と返信8通の**計94通**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/96c15e3b770881ec028cc871617724e4202670db/spec/v1.2/VAP_Framework_Specification.md

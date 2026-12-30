@@ -47,6 +47,52 @@ VeritasChain Standards Organization (VSO) sent 57 individual technical enquiries
 
 As of 17:26:13 JST on 30 December 2026, no staff answer had been identified. The Australian Capital Territory email was rejected. The two official forms above resolved the question about application categories. We did not resend it to the address for lodging applications. No conclusion about delivery to the other desks, formal acceptance, technical evaluation or endorsement follows from the send count.
 
+## Can a reminder establish the expiry date?
+
+One office explained that it verifies agencies individually and
+currently has no public list. VSO thanked the office and requested
+no individual check. In the exercise, a dated reminder tells the
+reviewer when the notice went out. Leave the expiry date open until
+a source identifies the licence and the period it covers.
+
+By **23:11 JST on 30 December 2026**, staff at **1 of 57 desks** had
+replied. **14** sent automatic notices only, **1** email failed and
+delivery to **41** remained unconfirmed. VSO sent **58 emails**
+(57 enquiries and 1 reply).
+
+## Did a name change create a second registration?
+
+A renewal form lists a previous name and a current name. A summary
+counts two registrations. Keep both names and look for an identifier
+or a dated record linking the entries across renewal. The two names
+alone cannot establish the number of registrations.
+
+An office forwarded the question for review. VSO thanked the office
+and is waiting to hear which identifier, if any, a reviewer can use.
+
+By **03:03 JST on 31 December 2026**, staff at **2 of 57 desks** had
+replied, including the referral. **14** sent automatic notices only,
+**1** email failed and delivery to **40** remained unconfirmed.
+VSO sent **59 emails** (57 enquiries and 2 replies).
+
+## Did the agency change its name or its legal identity?
+
+Two versions of a security agency record carry different names.
+An office described how it handles a name amendment for the same
+entity and a licence issued to a newly formed entity. VSO thanked
+the office and outlined the two cases.
+
+For the amendment, keep the name history with the existing licence.
+For a new entity, keep the licences separate. If all the reviewer
+has is a pair of names, the link remains open. The earlier enquiry
+about an individual registration is still awaiting an answer.
+
+By **06:01 JST on 31 December 2026**, staff at **3 of 57 desks** had
+replied. The latest desk had sent an automatic notice earlier.
+**13** sent automatic notices only, **1** email failed and delivery
+to **40** remained unconfirmed. VSO sent **60 emails** (57 enquiries
+and 3 replies).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -95,6 +141,43 @@ VSOは警備業・民間調査業の資格記録について、架空の例を�
 | **合計** | **57** | **14** | **1** |
 
 2026年12月30日17時26分13秒（日本時間）時点で、担当者の個別回答は確認していない。豪州首都特別地域宛ては受信拒否となった。申請区分は上記の公式様式で確認できたため、申請書提出用のメールアドレスには再送していない。送信数から、ほかの窓口への到達、正式受理、技術評価、推奨の有無は判断できない。
+
+### 更新案内から有効期限を特定できるか
+
+ある窓口によると、事業者ごとの確認には応じているが、現時点で公開一覧はない。
+VSOはお礼を伝え、個別の照会は依頼しなかった。演習では、更新案内の発送日が分かっても、
+対象の事業者免許とその有効期間を示す資料が見つかるまで、有効期限は未確認とする。
+
+**2026年12月30日23時11分**（日本時間）までに、**57窓口中1窓口**から担当者の返信があった。
+自動通知のみは**14窓口**、不達は**1通**、到達未確認は**41窓口**だった。
+VSOの送信は照会57通と返信1通の**計58通**だった。
+
+### 氏名の変更で登録が増えたといえるか
+
+更新書類に変更前と変更後の氏名があり、要約が登録を二件と数えたとする。
+両方の氏名を残し、更新前後の登録を結び付ける識別番号や日付入りの記録を探す。
+氏名が二つあるだけでは登録件数を決められない。
+
+ある窓口が照会を担当者に転送した。VSOはお礼を伝え、照合に利用できる
+識別番号があるかどうかの回答を待っている。
+
+**2026年12月31日3時03分**（日本時間）までに、転送の連絡を含めて**57窓口中2窓口**から
+担当者の返信があった。自動通知のみは**14窓口**、不達は**1通**、到達未確認は
+**40窓口**だった。VSOの送信は照会57通と返信2通の**計59通**だった。
+
+### 事業者の名称が変わったのか法人が変わったのか
+
+警備会社の記録を二つの時点で比較すると名称が異なる。ある窓口が、同一法人による
+名称変更と、新設法人への免許交付の扱いを説明した。VSOはお礼を伝え、二つの場合を
+分けて整理した。
+
+同一法人の名称変更なら既存の免許に名称の履歴を残す。新設法人なら免許を別々に扱う。
+名称が二つ分かるだけでは記録のつながりは未確認とする。先に照会した個人の登録に
+関する質問は引き続き回答待ちである。
+
+**2026年12月31日6時01分**（日本時間）までに、**57窓口中3窓口**から担当者の返信があった。
+今回の窓口からは先に自動通知が届いていた。自動通知のみは**13窓口**、不達は**1通**、
+到達未確認は**40窓口**だった。VSOの送信は照会57通と返信3通の**計60通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence

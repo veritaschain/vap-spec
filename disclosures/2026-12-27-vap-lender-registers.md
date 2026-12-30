@@ -148,6 +148,25 @@ completion screen. VSO submitted **21 forms** and sent **4 replies**
 by email. VSO still awaits an answer from the office that gave a
 timeframe. The latest reply gave no assessment of VAP.
 
+## Did the reviewer inspect the register?
+
+A reviewer searches the web for a fictional lender in June and finds
+no match. The review log should record the search terms and date, and
+mark the register as **not inspected**. The search alone leaves the
+lender’s registration status open.
+
+Suppose the reviewer then inspects the register and finds a current
+entry. Record the inspection date and the entry observed. If the claim
+concerns an offer made in March, look for evidence that covers March.
+A June observation alone cannot settle that question.
+
+By **19:58 JST on 30 December 2026**, **4 of 21 offices** had explained
+where to look and **1** had given a timeframe for a response. **3** had
+sent automated emails only. For **13**, the only evidence was the form
+completion screen. VSO submitted **21 forms** and sent **5 replies** by
+email. VSO thanked the latest office and explained how it would record
+the two checks. VSO inspected no individual entry.
+
 ## 日本語
 
 ### 登録番号が一致したら、その業者から届いたといえるか
@@ -265,6 +284,21 @@ VSOはお礼を伝え、検索結果と様式の項目を照合する方法を�
 **1窓口**からは回答時期の連絡がありました。自動メールのみが**3窓口**、送信完了画面のみが
 **14窓口**です。VSOの送信はフォーム**21件**とメールでの返信**4通**です。
 回答時期の連絡があった窓口からは、引き続き回答を待っています。今回の回答にVAPの評価は含まれていません。
+
+### 登録簿を実際に閲覧したか
+
+架空の貸金業者について、確認者が6月にウェブを検索しても該当する情報が見つかりませんでした。
+検索語と検索日を残し、登録簿は**未閲覧**と記録します。この検索だけでは登録の有無は分かりません。
+
+その後、確認者が登録簿を閲覧し、現在の登録を見つけたとします。閲覧日と確認した内容を記録します。
+検証したいのが3月に勧誘を受けた時点の登録状況なら、3月を対象とする資料を探します。
+6月の閲覧結果だけでは判断できません。
+
+**2026年12月30日19時58分**（日本時間）までに、**21窓口のうち4窓口**から参照先の案内があり、
+**1窓口**から回答時期の連絡がありました。自動メールのみが**3窓口**、送信完了画面のみが
+**13窓口**です。VSOはフォームで**21件**を提出し、メールで**5通**返信しました。
+今回の窓口にはお礼を伝え、二つの確認をどう記録するかを説明しました。
+VSOは個別の登録内容を調べていません。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/92be62578701dfde9d4317e2e15e477df561326f/experiments/decision-and-outcome-worksheet.md

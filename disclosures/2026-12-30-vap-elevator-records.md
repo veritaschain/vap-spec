@@ -75,6 +75,68 @@ replied. **14** other desks had sent only automatic notices. For **30**,
 VSO had seen no reply or failure notice. VSO sent **46 emails**
 (45 enquiries and 1 reply).
 
+## Who performed the test?
+
+An office explained that an approved company selected by the customer
+performs the annual test. The company’s forms go to the office for
+review. VSO thanked the office and distinguished three events in the
+example. A test report identifies the tester. A filing receipt can
+document submission. A visit by an inspector still needs a dated
+record for the same elevator.
+
+By **23:11 JST on 30 December 2026**, staff at **2 of 45 desks** had
+replied. **14** sent automatic notices only and **29** had no reply
+or failure notice. VSO sent **47 emails** (45 enquiries and 2 replies).
+
+## Did an inspector visit this elevator?
+
+The office that explained the annual test also described the kinds
+of inspections it conducts. VSO thanked the office. A periodic
+inspection and an inspection after an alteration are both possible.
+A description of the office’s duties cannot tell the reviewer which
+visit took place. Look for the device identifier, inspection type
+and visit date on the same record.
+
+By **01:08 JST on 31 December 2026**, **2 of 45 desks** had sent
+**3 staff replies**. **14** sent automatic notices only and **29**
+had no reply or failure notice. VSO sent **48 emails** (45 enquiries
+and 3 replies). The follow-up adds no new desk.
+
+## When does the certificate take effect?
+
+Suppose a report bears the date 12 May. Can a summary say the
+certificate runs for a year from that date? One office explained
+that the month of initial acceptance sets the annual schedule.
+In its example, a passed annual inspection starts the certificate
+period and the next scheduled month marks the end.
+
+Record the report date on its own. VSO asked which document or
+field shows when the annual inspection passed and which month
+comes next in the schedule. That question remains open.
+
+By **02:00 JST on 31 December 2026**, **3 of 45 desks** had sent
+**4 staff replies**. **14** sent automatic notices only and **28**
+had no reply or failure notice. VSO sent **49 emails** (45 enquiries
+and 4 replies).
+
+## How can a reviewer check the expiry date?
+
+The same office clarified the earlier example. The schedule uses
+the month of initial acceptance. Once the annual report shows a
+pass, a reviewer who knows the next scheduled month and year can
+check whether the proposed expiry falls on the last day of that
+month. A report date alone still leaves expiry open.
+
+VSO thanked the office and confirmed that this answered the
+exercise question. A person checks the summary against the records.
+The exchange did not establish which fields the public can see
+or the exact day an actual inspection passed.
+
+By **02:05 JST on 31 December 2026**, **3 of 45 desks** had sent
+**5 staff replies**. **14** sent automatic notices only and **28**
+had no reply or failure notice. VSO sent **50 emails** (45 enquiries
+and 5 replies).
+
 ## 日本語
 
 ### 同じ住所のエレベーター2基。検査を受けたのはどちらか
@@ -145,6 +207,54 @@ VSO had seen no reply or failure notice. VSO sent **46 emails**
 **2026年12月30日10時06分**（日本時間）までに、**45窓口中1窓口**から担当者の返信があった。
 ほかに自動通知のみが**14窓口**、返信も配信失敗通知もないのが**30窓口**である。
 VSOの送信は照会45通と返信1通の**計46通**である。
+
+### 試験を実施したのは誰か
+
+ある窓口によると、年次試験を実施するのは利用者が選んだ認定事業者で、
+窓口は提出された書類を審査する。VSOはお礼を伝え、演習で扱う三つの出来事を区別した。
+試験報告書で実施者を、受付記録で書類の提出を確かめる。検査官の訪問を確認するには、
+同じ機器について訪問日を示す記録が別途必要になる。
+
+**2026年12月30日23時11分**（日本時間）までに、**45窓口中2窓口**から担当者の返信があった。
+自動通知のみは**14窓口**、返信も不達通知もないのは**29窓口**だった。
+VSOの送信は照会45通と返信2通の**計47通**だった。
+
+### このエレベーターに検査官が来たか
+
+年次試験について説明した窓口から、担当する検査の種類について続報があり、
+VSOはお礼を伝えた。例えば、定期検査の場合もあれば改修後の検査の場合もある。
+窓口の担当業務が分かっても、どの検査で実際に訪問したかは判断できない。
+同じ記録に機器の識別番号、検査の種類、訪問日がそろっているかを確認する。
+
+**2026年12月31日1時08分**（日本時間）までに、**45窓口中2窓口**から担当者の返信が
+**3通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**29窓口**だった。
+VSOの送信は照会45通と返信3通の**計48通**だった。続報で窓口数は増えていない。
+
+### 証明書はいつから有効か
+
+報告書の日付が5月12日だとする。この日から一年間、証明書が有効だと要約できるか。
+ある窓口によると、年次検査の基準月は最初の受入月で決まる。その例では、年次検査に
+合格した時点から次の基準月まで証明書が有効となる。
+
+報告書の日付は合格日と分けて記録する。VSOは、年次検査の合格日と次の基準月を
+どの書類や欄で確認できるか質問し、回答を待っている。
+
+**2026年12月31日2時00分**（日本時間）までに、**45窓口中3窓口**から担当者の返信が
+**4通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**28窓口**だった。
+VSOの送信は照会45通と返信4通の**計49通**だった。
+
+### 有効期限をどのように照合するか
+
+同じ窓口から先の例について補足があった。基準月は最初の受入月で決まる。
+年次検査報告書で合格を確認でき、次の基準月と年が分かれば、要約にある
+有効期限がその月の末日と一致するか照合できる。報告日だけでは期限は分からない。
+
+VSOはお礼を伝え、人が元の記録と要約を照らし合わせる演習の疑問が解消したと
+回答した。どの欄が一般に公開されているかや、実際の検査の合格日は確認していない。
+
+**2026年12月31日2時05分**（日本時間）までに、**45窓口中3窓口**から担当者の返信が
+**5通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**28窓口**だった。
+VSOの送信は照会45通と返信5通の**計50通**だった。
 
 [device]: https://www.nyc.gov/site/buildings/safety/elevator-frequently-asked-questions.page
 [portal]: https://www.nyc.gov/site/buildings/industry/dob-now-safety-elevator-faqs.page

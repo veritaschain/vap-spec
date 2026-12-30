@@ -42,6 +42,154 @@ VeritasChain Standards Organization (VSO) sent one question about a fictional ca
 
 At 17:12:09 JST on 30 December 2026, one New Jersey mailbox had advised that it was checked infrequently. We sent the question once to the [Division’s published general contact][nj], asking for a sample transfer decision. Queensland and Tasman each generated two messages. One Tasman message had an empty body. We observed no delivery failures or individual staff answers in this group. These figures establish neither delivery to every office nor acceptance, assessment or endorsement.
 
+## Which date and which document?
+
+In a fictional example, a regional schedule gives a renewal deadline of
+30 June. A search result shows an issue date of 2 July. A reviewer can
+report both dates under their own labels. To say when a particular
+renewal took effect, look for a record linking that event to its
+effective date. VSO thanked the office that identified the search.
+
+Another office asked which document VSO meant. VSO clarified that the
+question concerns the page produced when a user prints an active record.
+A status of *Active* alone cannot distinguish a licence from a permit
+or certificate. Which heading identifies the document is still open.
+
+By **22:05 JST on 30 December 2026**, staff at **2 of 61 desks** had
+replied. One provided a source and one requested clarification.
+**16 desks** sent only automatic replies (**18 messages**). Delivery to
+**43** remained unconfirmed. VSO sent **64 emails** (61 enquiries,
+1 replacement and 2 replies).
+
+## Which number belongs to the permit?
+
+A retailer enters an existing licence number on an application to
+operate elsewhere. That number identifies the licence cited on the
+form. Check the issued permit for its own identifier and look for
+a record linking the two.
+
+An office explained that the public list needed for that comparison
+was unavailable. VSO thanked the office. The link remains unverified.
+
+A further reply described how to request records. VSO requested none.
+For two printouts with the same licence number and effective date,
+a later print date alone cannot establish an amendment. Check for a
+change in the terms or a record of the amendment.
+
+By **23:16 JST on 30 December 2026**, staff at **4 of 61 desks** had
+replied, including the earlier request for clarification. The question
+about the printed document remains open. **16 desks** sent only
+automatic replies (**18 messages**). Delivery to **41** remained
+unconfirmed. VSO sent **66 emails** (61 enquiries, 1 replacement
+and 4 replies).
+
+## Did the office verify an amendment?
+
+The office that described a records request later explained that
+verification requires an actual licence and a real case. VSO thanked
+the office and closed the correspondence. No individual check took
+place. Whether the later printout in the fictional example reflects
+an amendment remains unresolved.
+
+By **00:08 JST on 31 December 2026**, **4 of 61 desks** had sent
+**5 staff replies**. The follow-up came from a desk already counted.
+**16** sent automatic notices only (**18 messages**) and delivery to
+**41** remained unconfirmed. VSO sent **67 emails** (61 enquiries,
+1 replacement and 5 replies). The separate question about identifying
+the type of printed document is still open.
+
+## When was the licence issued?
+
+In the exercise, a portal sends an application to a local authority.
+A summary uses the forwarding date as the licence issue date.
+Record when the application moved, then look for the local decision
+and the issued licence. The forwarding notice alone leaves both
+outcomes open.
+
+An office identified public material on the licensing steps and
+local approval. VSO thanked the office. No individual case was
+checked. The separate question about the type of printed document
+remains open.
+
+By **01:08 JST on 31 December 2026**, **5 of 61 desks** had sent
+**6 staff replies**. **16** sent automatic notices only
+(**18 messages**) and delivery to **40** remained unconfirmed.
+VSO sent **68 emails** (61 enquiries, 1 replacement and 6 replies).
+
+## Which document did the office issue?
+
+An office explained that applicants can upload documents in many
+formats. The office identifies the type on each licence, certificate
+or permit it issues. An active status alone leaves the type open.
+If the issued copy is missing, record that gap. The exchange did
+not establish a standard field across all documents.
+
+VSO thanked the office and closed the earlier question about the
+printed document. VSO clarified that the exercise asks a person
+to compare a fictional AI summary with a public guide. It involves
+no access to customer accounts or records.
+
+By **02:00 JST on 31 December 2026**, **5 of 61 desks** had sent
+**7 staff replies**. The follow-up came from a desk already counted.
+**16** sent automatic notices only (**18 messages**) and delivery
+to **40** remained unconfirmed. VSO sent **69 emails** (61 enquiries,
+1 replacement and 7 replies).
+
+## When did the new licence cover these premises?
+
+A restaurant surrenders a licence. A summary starts the next
+operator’s temporary licence on the same day. Look for the effective
+date on the new licence and read the expiry date separately. The
+surrender record alone leaves the new start date open.
+
+One office helped VSO identify the two date fields. A sample for
+a different activity illustrates where to look. It cannot establish
+the dates for the fictional restaurant. Another office explained
+where to look for a local transfer decision. Match the licence
+number and the new premises to the decision before assigning the
+licence to the new address. VSO thanked both offices.
+
+By **04:03 JST on 31 December 2026**, **7 of 61 desks** had sent
+**9 staff replies**. One replied through a replacement contact.
+**15** sent automatic notices only (**17 messages**) and delivery
+to **39** remained unconfirmed. VSO sent **71 emails** (61 enquiries,
+1 replacement and 9 replies).
+
+## What supports the shipping claim?
+
+A fictional directory says a producer holds a separate shipping
+permit. Start with the activity in question. Check the licence
+class and any endorsement for that producer and location. If a
+source supports shipping but supplies no separate permit number,
+leave that number open. A reviewer can record the basis for the
+activity without inventing a second document.
+
+VSO thanked a desk for guidance and explained how the exercise
+would distinguish the records. No individual licence was checked.
+
+By **05:01 JST on 31 December 2026**, **8 of 61 desks** had sent
+**10 staff replies**. The latest desk had already sent an automatic
+notice. **14** sent automatic notices only (**16 messages**) and
+delivery to **39** remained unconfirmed. VSO sent **72 emails**
+(61 enquiries, 1 replacement and 10 replies).
+
+## Who held the licence at that address?
+
+An office pointed out a problem with VSO’s fictional example.
+It assumed two licences could cover the same premises at the
+same time. VSO thanked the office and withdrew that assumption.
+
+Try the exercise with records from different periods. An earlier
+record names one operator and a later record names another at the
+same address. Keep each licence number, holder and period together.
+If neither period covers the date in question, leave the holder
+on that date unresolved.
+
+By **06:01 JST on 31 December 2026**, **9 of 61 desks** had sent
+**11 staff replies**. **14** sent automatic notices only
+(**16 messages**) and delivery to **38** remained unconfirmed.
+VSO sent **73 emails** (61 enquiries, 1 replacement and 11 replies).
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -85,6 +233,123 @@ VSOは酒類の免許・許可を所管する61窓口へ、架空の事例を使
 | **合計** | **61** | **62** | **16** | **18** |
 
 2026年12月30日17時12分09秒（日本時間）時点。ニュージャージー州は当初のメール窓口を定期的に確認していないとの案内があり、[州の総合窓口][nj]に移転決議の記載例を1回照会し直した。クイーンズランド州とタスマン地区からは各2通の自動通知があり、タスマン地区の1通は本文が空欄だった。今回の照会で不達通知、担当者の個別回答は確認していない。全件の到達、正式受理、技術評価、推奨は未確認である。
+
+### どの日付とどの書類を確認したか
+
+架空の例で、地域別の更新期限は6月30日、検索結果の発行日は7月2日です。
+どちらも元の項目名を付けて記録できます。個別の更新がいつ効力を持ったかを述べるには、
+その更新と発効日を結び付ける記録が必要です。VSOは検索先を案内した窓口にお礼を伝えました。
+
+別の窓口からは、どの書類を指すのか質問がありました。VSOは、有効な記録を選んで印刷すると
+表示されるページについて尋ねていると補足しました。「有効」という表示だけでは免許証、許可証、
+証明書を区別できません。どの見出しで書類の種類を識別できるかは回答待ちです。
+
+**2026年12月30日22時05分**（日本時間）までに、**61窓口中2窓口**から担当者の返信がありました。
+一方は参照先の案内、もう一方は質問の具体化の依頼です。自動返信のみは**16窓口**（**18通**）、
+到達未確認は**43窓口**です。VSOの送信は照会61通、代替宛先への送信1通、返信2通の**計64通**です。
+
+### その番号はどの許可を指すか
+
+小売店が別の場所で営業するため、申請書に既存の免許番号を記入したとします。
+その番号が指すのは申請書で参照した免許です。発行された許可証の番号を確認し、
+両方の番号を結び付ける記録を探します。
+
+照合に必要な一覧は公開されていないとの回答があり、VSOはお礼を伝えました。
+番号の対応関係は未確認です。
+
+別の窓口からは記録の請求方法を案内されましたが、VSOは請求していません。
+免許番号と効力発生日が同じ印刷物が複数ある場合、印刷日が新しいだけでは
+免許の内容が変わったか分かりません。条件の違いや変更の記録を確認します。
+
+**2026年12月30日23時16分**（日本時間）までに、**61窓口中4窓口**から担当者の返信がありました。
+先に届いた質問の確認依頼を含み、印刷した書類の種別については回答待ちです。
+自動返信のみは**16窓口**（**18通**）、到達未確認は**41窓口**です。
+VSOの送信は照会61通、代替宛先への送信1通、返信4通の**計66通**です。
+
+### 窓口は免許の変更を確認したか
+
+記録の請求方法を案内した窓口から、確認には実際の免許と事例が必要との続報がありました。
+VSOはお礼を伝え、このやり取りを終えました。個別の照合は行っていません。
+架空の事例で、後の印刷物に免許の変更が反映されたかは未確認です。
+
+**2026年12月31日0時08分**（日本時間）までに、**61窓口中4窓口**から担当者の返信が
+**5通**ありました。今回の続報は集計済みの窓口からです。自動通知のみは**16窓口**（**18通**）、
+到達未確認は**41窓口**です。VSOの送信は照会61通、代替宛先への送信1通、返信5通の
+**計67通**です。別件の印刷書類の種別に関する照会は回答待ちです。
+
+### 免許が交付されたのはいつか
+
+演習では、申請システムが地元の自治体へ申請書を転送した日を、AIが免許交付日として
+要約します。転送日を記録した上で、自治体の判断と交付された免許を別に確認します。
+転送通知だけではどちらの結果も分かりません。
+
+ある窓口から免許取得の手順と自治体の承認に関する公開資料の案内があり、VSOは
+お礼を伝えました。個別事案の照合は行っていません。別件の印刷書類の種別に関する
+照会は引き続き回答待ちです。
+
+**2026年12月31日1時08分**（日本時間）までに、**61窓口中5窓口**から担当者の返信が**6通**ありました。
+自動通知のみは**16窓口**（**18通**）、到達未確認は**40窓口**です。
+VSOの送信は照会61通、代替宛先への送信1通、返信6通の**計68通**です。
+
+### 窓口が発行した書類はどれか
+
+ある窓口によると、申請者が提出する書類の形式はさまざまです。窓口が発行する
+免許証、証明書、許可証にはそれぞれ種類が記載されています。有効という表示だけでは
+種類を特定できません。発行書類が手元にない場合は、その点を記録します。
+すべての書類に共通する欄は確認できませんでした。
+
+VSOはお礼を伝え、印刷書類に関する照会を終えました。公開手引きと架空のAI要約を
+人が照合する演習で、利用者のアカウントや記録にはアクセスしないと説明しました。
+
+**2026年12月31日2時00分**（日本時間）までに、**61窓口中5窓口**から担当者の返信が
+**7通**ありました。今回の追加回答は集計済みの窓口からです。自動通知のみは
+**16窓口**（**18通**）、到達未確認は**40窓口**です。VSOの送信は照会61通、
+代替宛先への送信1通、返信7通の**計69通**です。
+
+### 新しい免許がこの店舗を対象にしたのはいつか
+
+飲食店が免許を返納した日に、次の営業者の臨時免許が発効したと要約が述べています。
+新しい免許の発効日と満了日をそれぞれ確認します。返納の記録だけでは次の免許の
+開始日は分かりません。
+
+ある窓口の協力で、二つの日付の記載欄を確認できました。別の活動を対象にした見本は
+欄を探す参考になりますが、架空の飲食店の有効期間を裏付けるものではありません。
+別の窓口からは、所在地の変更に関する地元の決定記録の探し方を教わりました。
+新住所に免許を結び付ける前に、決定記録と免許番号、新たな店舗の所在地を照合します。
+VSOは両窓口にお礼を伝えました。
+
+**2026年12月31日4時03分**（日本時間）までに、**61窓口中7窓口**から担当者の返信が
+**9通**ありました。うち一つは代替窓口を通じた回答です。自動通知のみは
+**15窓口**（**17通**）、到達未確認は**39窓口**です。VSOの送信は照会61通、
+代替宛先への送信1通、返信9通の**計71通**です。
+
+### 直送できるという記述の根拠は何か
+
+架空の事業者名簿に、生産者が直送用の許可証を別に持つと書かれています。
+まず対象の活動を特定し、その生産者と所在地について免許区分や付帯権限を確認します。
+直送の根拠が分かっても、別の許可番号を確認できなければ番号は未確認のままにします。
+別の書類があると仮定せず、直送できる根拠を記録できます。
+
+VSOは案内をくれた窓口にお礼を伝え、演習で記録を区別する方法を説明しました。
+個別の免許の照合は行っていません。
+
+**2026年12月31日5時01分**（日本時間）までに、**61窓口中8窓口**から担当者の返信が
+**10通**ありました。今回の窓口からは先に自動通知が届いていました。自動通知のみは
+**14窓口**（**16通**）、到達未確認は**39窓口**です。VSOの送信は照会61通、
+代替宛先への送信1通、返信10通の**計72通**です。
+
+### その住所で当時の免許名義人は誰か
+
+VSOの架空例には、同じ場所で同時に二つの免許が有効になり得るという前提がありました。
+窓口から指摘を受け、VSOはお礼を伝えてこの前提を取り下げました。
+
+演習では期間が異なる記録を比べます。同じ住所について古い記録と新しい記録で
+営業者が異なります。免許番号、名義人、有効期間を記録ごとにまとめます。
+調べたい日がどちらの期間にも含まれなければ、その日の名義人は未確認とします。
+
+**2026年12月31日6時01分**（日本時間）までに、**61窓口中9窓口**から担当者の返信が
+**11通**ありました。自動通知のみは**14窓口**（**16通**）、到達未確認は**38窓口**です。
+VSOの送信は照会61通、代替宛先への送信1通、返信11通の**計73通**です。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists

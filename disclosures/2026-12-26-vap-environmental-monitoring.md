@@ -213,6 +213,25 @@ replies. **1** office sent only general instructions and **46** sent
 nothing. The **29 automatic messages** are unchanged. VSO sent
 **79 emails** (74 enquiries and 5 thank-yous) and submitted **2 forms**.
 
+### Which consultation did the notice extend?
+
+Two projects have the same deadline for public comments. A revised
+notice extends the period for one project. An AI calendar moves
+both dates. Match each entry to the assessment reference and notice
+revision. Keep the original date for the other project unless a
+notice covers it too.
+
+An enquiry desk that had sent an automatic receipt forwarded the
+question. VSO thanked the desk and is awaiting a technical answer.
+The acknowledgement of that reply brings the automatic message
+count to **30**.
+
+By **03:03 JST on 31 December 2026**, **28 of 74 offices** had sent
+messages. VSO matched **27** to enquiries, including **5** with staff
+replies. **1** sent only general instructions and **46** sent nothing.
+VSO sent **80 emails** (74 enquiries and 6 thank-yous) and submitted
+**2 forms**.
+
 ## 日本語
 
 ### 訂正後の観測値で「日最高値」を公表できるか
@@ -401,6 +420,21 @@ VSOの架空例では、ある施設が年間120トンと届け出た後、同�
 特定の照会と照合できたのは**27窓口**で、このうち**4窓口**から担当者の返信がありました。
 一般案内のみが**1窓口**、連絡なしが**46窓口**です。自動通知は**29通**のままです。
 VSOの送信はメール**79通**（照会74通とお礼5通）とフォーム**2件**です。
+
+### 意見募集の延長はどの事業に適用されるか
+
+二つの事業で意見募集の締切が同じだったとします。一方だけを延長する改訂通知が出た後、
+AIが両方の予定を変更しました。各予定を環境評価の案件番号と通知の版に照らします。
+もう一方の事業も対象に含む通知が見つかるまでは、元の締切を維持します。
+
+先に自動受付が届いていた窓口から、担当部署に転送したとの連絡がありました。
+VSOはお礼を伝え、技術的な回答を待っています。お礼への自動受付を含めて
+自動通知は**30通**になりました。
+
+**2026年12月31日3時03分**（日本時間）までに、**74窓口中28窓口**から連絡がありました。
+照会と照合できたのは**27窓口**で、このうち**5窓口**から担当者の返信がありました。
+一般案内のみが**1窓口**、連絡なしが**46窓口**です。VSOの送信はメール**80通**
+（照会74通とお礼6通）とフォーム**2件**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/publication-review/for-review/revisions.md

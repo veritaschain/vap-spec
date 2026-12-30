@@ -35,6 +35,27 @@ changes and 100 follow-ups). The **936** open enquiries now comprise
 The administrative notice count stays at **152**. The original table
 retains its date.
 
+## What can a provider directory establish?
+
+An office could not identify a public checklist for the archive example
+and suggested contacting service providers through a directory. VSO
+confirmed receipt. The directory gives a route for further enquiries.
+It leaves open whether a provider checks the renewal signature and
+the link to the earlier receipt separately. A reviewer would need a
+description of both checks and their individual results to report
+what happened in a particular case.
+
+This was the first staff answer for an enquiry that already had an
+automatic receipt. In the group of **46** institutions, **5** have
+sent staff replies, **40** have yet to reply and **1** has uncertain
+delivery. The original table keeps its date.
+
+By **23:11 JST on 30 December 2026**, **101 of 1,026 institutions** had
+sent **116 staff replies**. VSO sent **1,155 emails** (1,026 initial
+messages, 28 resends or address changes and 101 follow-ups). Of **935**
+open enquiries, **907** await a first reply and **28** a further reply.
+The count of enquiries with administrative notices remains **152**.
+
 ## Which build processed the next batch?
 
 A service rejects a model update. A monitor then sees a worker start the
@@ -1460,6 +1481,23 @@ VSOはお礼を伝え、続報を待っている。今回の返信にVAPの評�
 初回1,026通、再送・宛先変更28通、追加連絡100通。回答待ちの**936件**のうち、
 初回返信待ちは**908件**、続報待ちは**28件**となった。事務通知は**152件**のままで、
 当初の集計表は当時の数字を残した。
+
+### 事業者一覧から何が分かるか
+
+保存記録の事例について、窓口では公開チェックリストの有無を確認できず、
+事業者一覧を使って提供元に尋ねる方法を案内した。VSOは受領を伝えた。
+一覧から分かるのは問い合わせ先だ。更新時の署名と、以前の受領記録との
+結び付きを別々に確認しているかは分からない。個別の事例で何を確かめたかを
+報告するには、それぞれの確認手順と結果が必要になる。
+
+先に自動受付が届いていた照会に対し、担当者から初めて返信があった。
+この**46機関**のうち、担当者の返信ありが**5機関**、初回返信待ちが**40機関**、
+到達不明が**1機関**となった。元の表は当初の集計時点のままとした。
+
+**2026年12月30日23時11分**（日本時間）までに、**1,026機関中101機関**から
+担当者の返信が**計116通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、
+追加連絡101通の**計1,155通**。回答待ち**935件**のうち初回返信待ちは**907件**、
+続報待ちは**28件**。事務通知があった照会は**152件**のままである。
 
 ### 次のバッチを処理したのはどの版か
 

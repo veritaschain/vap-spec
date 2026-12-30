@@ -47,6 +47,116 @@ As of 13:39:06 JST on 30 December 2026, two of the original emails had failed. W
 
 The 15 automatic replies exclude the two delivery failures. No staff answer had been identified. The exercise draws on published guidance. Delivery to all offices, formal acceptance, technical review and endorsement remain unconfirmed.
 
+## Where did the search filters go?
+
+An office explained that each export retains its own search criteria.
+A new search starts without the earlier selections. VSO thanked the
+office and explained how the reviewer would compare the files.
+
+Read the criteria in both files before comparing their rows. A dealer
+may continue operating under conditions. A filter that excludes that
+category can remove a row while the dealer remains licensed. If both
+the filter and the search time changed, the files alone cannot tell
+which change explains the absence.
+
+By **23:11 JST on 30 December 2026**, staff at **1 of 48 desks** had
+replied after an automatic notice. **14** sent automatic notices only.
+For **33** there was no reply on the current route. The automatic
+receipt after VSO’s thanks brings the number of automatic notices to **16**
+from **15 desks**. VSO sent **51 emails** (48 enquiries, 2 replacements
+and 1 reply).
+
+## Which dealership made the sale?
+
+Two offices described how to use a dealer licence number. A third
+explained the limits of current salesperson listings and how to ask
+for a start date. VSO thanked all three and requested no individual
+records.
+
+Suppose two dealerships share a street address. Compare the licence
+number and licensed name on the sale document with the register.
+If only the address matches, leave the seller unidentified. If a
+dealer moves, check which location the licence covered on the sale
+date. Even a match on the seller leaves a separate question. Did
+the salesperson work for that dealer then? A current listing and a
+licence expiry date alone cannot establish when that link began.
+
+By **00:08 JST on 31 December 2026**, staff at **4 of 48 desks** had
+replied. **13** sent automatic notices only and **31** had no reply
+on the current route. VSO sent **54 emails** (48 enquiries,
+2 replacements and 4 replies).
+
+## Which dates did the permit cover?
+
+In a fictional sale at a temporary site, the dealer asks to use a
+parking lot for a weekend. The request establishes the proposed
+site and dates. A reviewer still needs the issued permit or another
+record of the decision to say which days the approval covered.
+
+An office reached through a replacement address forwarded an answer
+explaining that it could provide no public sample. Another explained
+that a business search excludes individual salesperson licences.
+That search cannot date a transfer between dealers. VSO thanked
+both offices and requested no individual records.
+
+By **01:08 JST on 31 December 2026**, staff at **6 of 48 desks** had
+replied. **13** sent automatic notices only and **29** had no reply
+on the current route. VSO sent **56 emails** (48 enquiries,
+2 replacements and 6 replies). The forwarded answer counts once.
+
+## What can the inventory tell us?
+
+Suppose the same dealer advertises under a trade name and a legal
+name. Both pages list only used vehicles. Start by checking whether
+both names lead to the same dealer number. Then check the licence
+type for that number. The stock shown today cannot establish which
+classes of vehicle the licence covers.
+
+One office recommended the dealer number for matching. Another
+identified search options that include licence type. VSO thanked
+both offices. No individual dealership was checked.
+
+By **02:00 JST on 31 December 2026**, staff at **8 of 48 desks** had
+replied. **13** sent automatic notices only and **27** had no reply
+on the current route. VSO sent **58 emails** (48 enquiries,
+2 replacements and 8 replies).
+
+## Which location uses the dealer number?
+
+Two outlets use the same trading name. An office explained that
+a search by dealer number can return several locations. Open each
+entry and check the address. If only the main outlet matches,
+leave the link to the other outlet open.
+
+An office already counted clarified the earlier inventory example.
+In its explanation of a resale tax exemption, more than one licence
+class covers used vehicles. The stock list cannot identify the class.
+Check the recorded licence type and assess any claim about the
+exemption separately. VSO thanked both offices.
+
+By **04:03 JST on 31 December 2026**, **9 of 48 desks** had sent
+**10 staff replies**. **13** sent automatic notices only and **26**
+had no reply on the current route. VSO sent **60 emails**
+(48 enquiries, 2 replacements and 10 replies).
+
+## Which makes does the dealership represent?
+
+A dealer has a franchise for one make. An AI summary adds a second
+make. Keep the dealer number fixed and ask what evidence supports
+each relationship. A dealer name containing a brand can help locate
+a candidate entry. It cannot establish the full set of franchises.
+
+An office supplied a public list and asked what information VSO
+needed. VSO found a dealer name, licence number and year in the list.
+VSO thanked the office and asked whether a public record links the
+number to individual makes. That question remains open.
+
+By **06:01 JST on 31 December 2026**, **10 of 48 desks** had sent
+**11 staff replies**. The latest desk had already sent an automatic
+notice. **12** sent automatic notices only and **26** had no reply
+on the current route. VSO sent **61 emails** (48 enquiries,
+2 replacements and 11 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -95,6 +205,91 @@ VeritasChain Standards Organization（VSO）は、AIの要約と公開記録を�
 2026年12月30日13時39分06秒（日本時間）時点で、初回の2通に不達通知が届いた。[サウスカロライナ州][sc]と[ウェストバージニア州][wv]の現行窓口に各1通を再送し、送信数は計50通となった。前者からは受信を知らせる自動返信があり、後者は返信待ち。ペンシルベニア州では別のシステムを案内されたが、追加の問い合わせ票は送信していない。
 
 自動返信15通の集計から不達通知2通は除いた。担当者からの個別回答はまだ確認できていない。演習は各機関の公開資料を基に作成した。全件の到達、正式受理、技術評価、推奨はいずれも未確認である。
+
+### 検索条件はどこに残るか
+
+担当者によると、検索条件は出力ファイルごとに残り、次の検索画面には引き継がれない。
+VSOはお礼を伝え、ファイルの比較方法を説明した。
+
+行を見比べる前に、両ファイルの検索条件を読む。条件付きで営業を続けられる販売店は、
+その区分を除外すると登録上の資格が続いていても一覧から消える。検索時点と抽出条件がともに
+変わっていた場合、どちらが原因かはファイルだけでは決められない。
+
+**2026年12月30日23時11分**（日本時間）までに、**48窓口中1窓口**から自動通知に続き
+担当者の返信が届いた。自動通知のみは**14窓口**、現行の宛先で返信を確認できないのは
+**33窓口**だった。VSOのお礼に対する自動受付を含め、自動通知は**15窓口から計16通**。
+VSOの送信は照会48通、宛先変更2通、返信1通の**計51通**だった。
+
+### 売主はどの販売店か
+
+二つの窓口から販売店の免許番号の使い方について、別の窓口からは現在の販売員一覧で
+分かる範囲と所属開始日の照会方法について説明があった。VSOは各窓口にお礼を伝え、
+個別記録は請求しなかった。
+
+例えば、同じ住所に販売店が二つある。売買書類の免許番号と免許上の名称を登録簿と
+照合する。住所しか一致しなければ売主の特定を保留する。移転があれば、売買日に
+免許の対象だった所在地を確認する。売主が分かっても、当日に販売員がその店に
+所属していたかは別に確かめる。現在の一覧と免許の有効期限だけでは所属開始日は分からない。
+
+**2026年12月31日0時08分**（日本時間）までに、**48窓口中4窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**31窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信4通の**計54通**だった。
+
+### 許可された期間はどこで確認するか
+
+架空の事例で、販売店が週末に駐車場で臨時販売をするための申請をした。
+申請書から分かるのは希望した場所と日程だ。どの日に販売が許可されたかを
+確かめるには、発行された許可証か、決定内容を示す別の記録が必要になる。
+
+代替の宛先で受け付けた窓口から、提供できる公開見本はないとの回答が転送された。
+別の窓口によると、事業者検索の対象に販売員個人の免許は含まれない。
+この検索では所属先の変更日を確認できない。VSOは両窓口にお礼を伝え、個別記録は請求しなかった。
+
+**2026年12月31日1時08分**（日本時間）までに、**48窓口中6窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**29窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信6通の**計56通**だった。転送された回答は一度だけ数えた。
+
+### 在庫から免許区分が分かるか
+
+同じ販売店が屋号と法人名で広告を出し、どちらにも中古車しか掲載していないとする。
+まず両方の名称が同じ販売店番号に結び付くかを確かめ、その番号に対応する免許区分を
+調べる。現在の在庫だけで、免許が対象とする車両の範囲は判断できない。
+
+ある窓口は照合に販売店番号を使うよう勧め、別の窓口は免許区分を含む検索条件を案内した。
+VSOは両窓口にお礼を伝えた。実在の販売店の照合は行っていない。
+
+**2026年12月31日2時00分**（日本時間）までに、**48窓口中8窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは**27窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信8通の**計58通**だった。
+
+### 販売店番号にどの店舗が結び付いているか
+
+二つの店舗が同じ屋号を使っている。ある窓口によると、販売店番号で検索すると
+複数の店舗が表示されることがある。各店舗の記録を開いて住所を照合する。
+本店しか一致しなければ、もう一方の店舗との関係は未確認とする。
+
+集計済みの窓口から、先の在庫の例について補足があった。再販売に関する免税の説明では、
+複数の免許区分が中古車を対象としていた。在庫だけで区分は特定できない。
+記録上の免許区分を確認し、免税の適用については別に判断する。VSOは両窓口にお礼を伝えた。
+
+**2026年12月31日4時03分**（日本時間）までに、**48窓口中9窓口**から担当者の返信が
+**10通**届いた。自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは
+**26窓口**だった。VSOの送信は照会48通、宛先変更2通、返信10通の**計60通**だった。
+
+### 販売店が扱うメーカーをどこで確かめるか
+
+ある販売店が一社とフランチャイズ契約を結んでいる。AI要約はもう一社の車も
+扱うと記載した。販売店番号を固定し、それぞれの契約関係に根拠があるかを確かめる。
+店名に含まれるブランド名は検索の手がかりになるが、契約先の一覧は確定できない。
+
+ある窓口が公開一覧を案内し、何を知りたいのかを尋ねた。VSOは一覧で販売店名、
+免許番号、対象年を確認した。お礼を伝え、免許番号と個々のメーカーを結び付ける
+公開記録があるかを質問し、回答を待っている。
+
+**2026年12月31日6時01分**（日本時間）までに、**48窓口中10窓口**から担当者の返信が
+**11通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
+**12窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信11通の**計61通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

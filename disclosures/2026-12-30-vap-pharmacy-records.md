@@ -52,6 +52,84 @@ As of 18:41:01 JST on 30 December 2026, Oregon had acknowledged the email automa
 
 In a reply about online operator records, Colombia’s Coljuegos directed readers to its official channels and published administrative acts. It explained that it does not validate third-party frameworks such as VAP. Its reply conveys no institutional relationship. Our exercise for that setting asks whether an [official listing][co] covers the exact domain named in a summary. A shared brand alone leaves a second domain unverified.
 
+## Did the permit cover an earlier period?
+
+In this example, a public lookup shows the issue date, current status and current expiry
+date. Suppose a pharmacy first received a permit in 2022 and the lookup
+shows it as active in 2026. An AI summary says it was active throughout
+2024. A gap followed by reinstatement could produce the same display.
+Check a dated record for 2024 before making that claim.
+
+VSO thanked the office for identifying the fields. By **22:05 JST on
+30 December 2026**, staff at **1 of 27 desks** had replied. **2 desks**
+sent automatic notices only, including one where staff access still
+requires account setup. Delivery to **24** remained unconfirmed.
+VSO sent **28 emails** (27 enquiries and 1 reply).
+
+## Which permit does the listing show?
+
+A second office supplied the lookup and said it had no field guide.
+VSO thanked the office. If a directory groups several kinds of outlet
+together, copy the permit description from the individual entry. Where
+the description is missing, the directory heading alone cannot establish
+that the outlet is a pharmacy.
+
+By **23:11 JST on 30 December 2026**, staff at **2 of 27 desks** had
+replied. **2 desks** sent **3 automatic notices** between them. One
+sent an account setup notice and later a ticket receipt. The receipt
+leaves staff access and review unconfirmed. Delivery to **23** remained
+unconfirmed. VSO sent **29 emails** (27 enquiries and 2 replies).
+
+## When did the permit cover the new address?
+
+A pharmacy applies to move in April. A later search shows the new
+address. An AI summary dates the start of coverage there to April.
+The application dates the request. The later entry shows the address
+at the time of the search. Neither establishes when coverage began.
+Look for a dated decision that connects the permit to the new site.
+
+An office confirmed that its public view does not show the date in
+question. VSO thanked the office. By **00:08 JST on 31 December 2026**,
+staff at **3 of 27 desks** had replied. **2 desks** sent only automatic
+notices and delivery to **22** remained unconfirmed. VSO sent
+**30 emails** (27 enquiries and 3 replies).
+
+## Who holds the permit and when was it approved?
+
+A pharmacy trades under one name. A subsidiary owns it and a
+parent company owns the subsidiary. Keep the trade name,
+direct owner and indirect owner separate. To name the permit
+holder, check the permit record itself.
+
+One office helped clarify the ownership example. Another explained
+that its public search lacks the processing status assumed in the
+exercise. VSO thanked both offices and corrected that assumption.
+Keep the issue and renewal details under their own labels. The
+first day a reviewer sees a record cannot establish the date of
+final approval.
+
+By **02:00 JST on 31 December 2026**, staff at **5 of 27 desks** had
+replied. **2 desks** sent only automatic notices (**3 messages**)
+and delivery to **20** remained unconfirmed. VSO sent **32 emails**
+(27 enquiries and 5 replies).
+
+## Does this number belong to the pharmacy?
+
+A summary assigns a pharmacist’s licence number to the pharmacy
+where the person works. An office explained that it licenses
+people and facilities separately and uses different initial
+letters for their numbers. VSO thanked the office.
+
+Use the prefix as a clue in that register. Check the full number,
+record type and holder together. A match to a pharmacist leaves
+the facility’s registration open.
+
+By **03:03 JST on 31 December 2026**, staff at **6 of 27 desks**
+had replied. The latest desk sent automatic receipts for both the
+enquiry and VSO’s reply. **1 desk** sent automatic notices only
+(**2 messages**) and delivery to **20** remained unconfirmed.
+VSO sent **33 emails** (27 enquiries and 6 replies).
+
 ## 日本語
 
 ### 薬局の登録が「非アクティブ」なら、店舗は閉店したのか
@@ -100,6 +178,69 @@ VeritasChain Standards Organization（VSO）は、米国26州とワシントンD
 ### 別件の回答から学べること
 
 コロンビアのColjuegosは、事業者の許可状況について公式の公表情報と公示済みの行政文書を参照するよう案内した。同機関はVAPを含む第三者の枠組みを検証・承認せず、回答によって組織間の関係が生じることもないと説明した。VSOの演習では、[公式一覧][co]にあるドメインと要約中のドメインを照合する。同じブランドでも、別のドメインに許可が及ぶかは未確認として扱う。
+
+### 過去の期間も許可は有効だったか
+
+この例の公開検索には発行日、現在の状態、現在の有効期限が表示されます。架空の薬局が2022年に
+初めて許可を受け、2026年の検索結果で「有効」と表示されたとします。AIは2024年を通して
+有効だったと要約しました。途中に空白期間があり、その後に有効な状態に戻っても同じ表示に
+なり得ます。要約を裏付けるには、2024年の状況が分かる日付入りの記録を確認します。
+
+VSOは表示項目を説明してくれた窓口にお礼を伝えました。**2026年12月30日22時05分**（日本時間）
+までに、**27窓口中1窓口**から担当者の返信がありました。自動通知のみの**2窓口**には、
+担当者が照会を読むためにアカウント登録が必要な1窓口が含まれます。到達未確認は**24窓口**です。
+VSOの送信は照会27通と返信1通の**計28通**です。
+
+### 一覧から許可の種類を特定できるか
+
+別の窓口から検索先の案内があり、項目の解説書は用意していないとの回答を得ました。
+VSOはお礼を伝えました。複数の業態を含む一覧では、個別の登録欄から許可種別を
+転記します。種別が空欄なら、一覧の見出しだけで薬局と判断することはできません。
+
+**2026年12月30日23時11分**（日本時間）までに、**27窓口中2窓口**から担当者の返信がありました。
+自動通知のみは**2窓口、計3通**です。登録案内の後に受付通知を送った窓口があります。
+担当者が照会を閲覧し、内容を検討したかは未確認です。到達未確認は**23窓口**です。
+VSOの送信は照会27通と返信2通の**計29通**です。
+
+### 移転先で許可が有効になったのはいつか
+
+薬局が4月に移転を申請し、後日の検索で新住所が表示されました。AIの要約は移転先で
+許可が有効になったのを4月としています。申請書で分かるのは申請日、検索結果で
+分かるのは検索時点の住所です。いつから許可が有効だったかを確かめるには、
+移転先と許可を結び付け、効力発生日を示す決定書を探します。
+
+ある窓口から、公開画面に該当の日付は表示されないと回答があり、VSOはお礼を伝えました。
+**2026年12月31日0時08分**（日本時間）までに、**27窓口中3窓口**から担当者の返信がありました。
+自動通知のみは**2窓口**、到達未確認は**22窓口**です。
+VSOの送信は照会27通と返信3通の**計30通**です。
+
+### 許可名義と承認日はどこで確かめるか
+
+ある薬局が屋号を使って営業し、その薬局を所有する会社に親会社があるとします。
+屋号、直接所有者、間接所有者は分けて記録します。許可名義は許可記録そのもので確かめます。
+
+ある窓口の説明で、所有関係の例を整理できました。別の窓口によると、演習で想定していた
+処理中という表示は公開検索にありません。VSOは両窓口にお礼を伝え、演習の前提を
+訂正しました。発行と更新の情報はそれぞれの項目名に沿って記録します。確認者が
+初めて記録を見た日だけでは、最終承認日を特定できません。
+
+**2026年12月31日2時00分**（日本時間）までに、**27窓口中5窓口**から担当者の返信が
+ありました。自動通知のみは**2窓口**（**3通**）、到達未確認は**20窓口**です。
+VSOの送信は照会27通と返信5通の**計32通**です。
+
+### 番号の名義は薬局か薬剤師か
+
+要約が薬剤師の免許番号を勤務先の薬局の番号として記載したとします。ある窓口は、
+個人と施設を別々に管理し、番号の先頭に異なる英字を使うと説明しました。
+VSOはお礼を伝えました。
+
+この登録簿では先頭の英字を検索の手がかりにします。番号全体と記録の種類、名義を
+照合します。薬剤師本人と一致しても、施設の登録は引き続き未確認です。
+
+**2026年12月31日3時03分**（日本時間）までに、**27窓口中6窓口**から担当者の返信が
+ありました。今回の窓口からは照会時とお礼の後に自動受付も届きました。
+自動通知のみは**1窓口**（**2通**）、到達未確認は**20窓口**です。
+VSOの送信は照会27通と返信6通の**計33通**です。
 
 [ny]: https://www.op.nysed.gov/services/verifications/online-verification-searches
 [tx]: https://www.pharmacy.texas.gov/DBSEARCH/phy_search.asp
