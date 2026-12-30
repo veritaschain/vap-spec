@@ -139,6 +139,24 @@ By **04:03 JST on 31 December 2026**, **9 of 48 desks** had sent
 had no reply on the current route. VSO sent **60 emails**
 (48 enquiries, 2 replacements and 10 replies).
 
+## Which makes does the dealership represent?
+
+A dealer has a franchise for one make. An AI summary adds a second
+make. Keep the dealer number fixed and ask what evidence supports
+each relationship. A dealer name containing a brand can help locate
+a candidate entry. It cannot establish the full set of franchises.
+
+An office supplied a public list and asked what information VSO
+needed. VSO found a dealer name, licence number and year in the list.
+VSO thanked the office and asked whether a public record links the
+number to individual makes. That question remains open.
+
+By **06:01 JST on 31 December 2026**, **10 of 48 desks** had sent
+**11 staff replies**. The latest desk had already sent an automatic
+notice. **12** sent automatic notices only and **26** had no reply
+on the current route. VSO sent **61 emails** (48 enquiries,
+2 replacements and 11 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -257,6 +275,21 @@ VSOの送信は照会48通、宛先変更2通、返信8通の**計58通**だっ�
 **2026年12月31日4時03分**（日本時間）までに、**48窓口中9窓口**から担当者の返信が
 **10通**届いた。自動通知のみは**13窓口**、現行の宛先で返信を確認できないのは
 **26窓口**だった。VSOの送信は照会48通、宛先変更2通、返信10通の**計60通**だった。
+
+### 販売店が扱うメーカーをどこで確かめるか
+
+ある販売店が一社とフランチャイズ契約を結んでいる。AI要約はもう一社の車も
+扱うと記載した。販売店番号を固定し、それぞれの契約関係に根拠があるかを確かめる。
+店名に含まれるブランド名は検索の手がかりになるが、契約先の一覧は確定できない。
+
+ある窓口が公開一覧を案内し、何を知りたいのかを尋ねた。VSOは一覧で販売店名、
+免許番号、対象年を確認した。お礼を伝え、免許番号と個々のメーカーを結び付ける
+公開記録があるかを質問し、回答を待っている。
+
+**2026年12月31日6時01分**（日本時間）までに、**48窓口中10窓口**から担当者の返信が
+**11通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
+**12窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信11通の**計61通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

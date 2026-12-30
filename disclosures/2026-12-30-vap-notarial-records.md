@@ -188,6 +188,24 @@ notices only and **29** had no reply or notice. VSO sent **63 emails**
 staff message count to **13**. The office and email totals above
 are unchanged. No further finding or reply followed.
 
+## Did the number change at renewal?
+
+In one register, a change of county leaves the commission number
+unchanged. The office explained that numbering at renewal has
+varied across versions of its system. Its current practice assigns
+a new number. VSO thanked the office.
+
+For two records in different counties, check the term dates first.
+If the records span a renewal, find out which practice applied in
+that year. A new number alone cannot establish a second person.
+The lifetime identifier described earlier belongs to a different
+register.
+
+By **06:01 JST on 31 December 2026**, **10 of 51 desks** had sent
+**14 staff messages**, including the earlier courtesies. **13**
+sent automatic notices only and **28** had no reply or notice.
+VSO sent **64 emails** (51 enquiries, 1 replacement and 12 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -347,6 +365,20 @@ VSOの送信は照会51通、代替宛先への送信1通、返信11通の**計6
 
 **2026年12月31日3時11分**（日本時間）に結びの挨拶が届き、担当者の連絡は**13通**に
 なりました。窓口数とVSOの送信数は変わりません。新たな知見や追加の返信はありません。
+
+### 更新時に番号が変わったか
+
+ある登録簿では、登録先の郡が変わっても公証人の任命番号は変わりません。
+窓口によると、任期更新時の採番方法はシステムの版によって異なり、現在は
+新しい番号を付与します。VSOはお礼を伝えました。
+
+異なる郡の記録を比べるときは、まず任期を確認します。更新をまたぐ場合は、
+その年に適用された採番方法を調べます。新しい番号だけでは別人と断定できません。
+前に紹介した生涯同じ番号を使う例は別の登録簿のものです。
+
+**2026年12月31日6時01分**（日本時間）までに、**51窓口中10窓口**から先の挨拶も含めて
+担当者の連絡が**14通**ありました。自動通知のみは**13窓口**、返信も通知もないのは
+**28窓口**です。VSOの送信は照会51通、代替宛先への送信1通、返信12通の**計64通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

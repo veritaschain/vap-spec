@@ -457,6 +457,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did a name change create a second registration?](./disclosures/2026-12-30-vap-credential-renewals.md#did-a-name-change-create-a-second-registration)
   Look for a link across the renewal before counting separate registrations.
   ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#氏名の変更で登録が増えたといえるか)).
+  [Did the agency change its name or its legal identity?](./disclosures/2026-12-30-vap-credential-renewals.md#did-the-agency-change-its-name-or-its-legal-identity)
+  Check whether the same legal entity continued before linking licence records.
+  ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#事業者の名称が変わったのか法人が変わったのか)).
 
 - [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
   Count a base permit once, retain the add-on and check the date it applied.
@@ -483,6 +486,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What supports the shipping claim?](./disclosures/2026-12-30-vap-alcohol-licensing.md#what-supports-the-shipping-claim)
   Check which activity the licence and any endorsement cover before reporting a separate permit.
   ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#直送できるという記述の根拠は何か)).
+  [Who held the licence at that address?](./disclosures/2026-12-30-vap-alcohol-licensing.md#who-held-the-licence-at-that-address)
+  Compare successive records for the same address and keep each holder with the dates its record covers.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#その住所で当時の免許名義人は誰か)).
 
 - [Did the trade mark change when the office changed its name?](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md)
   Compare two editions of a Latvian register and keep the publisher’s name separate from the identity of the mark.
@@ -507,6 +513,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which location uses the dealer number?](./disclosures/2026-12-30-vap-vehicle-dealers.md#which-location-uses-the-dealer-number)
   Open each location listed under the dealer number and compare the street address.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#販売店番号にどの店舗が結び付いているか)).
+  [Which makes does the dealership represent?](./disclosures/2026-12-30-vap-vehicle-dealers.md#which-makes-does-the-dealership-represent)
+  Look for a record linking the dealer number to each make claimed in the summary.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#販売店が扱うメーカーをどこで確かめるか)).
 
 - [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
@@ -533,6 +542,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Why did an entry disappear?](./disclosures/2026-12-30-vap-notarial-records.md#why-did-an-entry-disappear)
   Compare dated copies to establish a change. Check the commission history for its cause.
   ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#名簿から消えた理由は分かるか)).
+  [Did the number change at renewal?](./disclosures/2026-12-30-vap-notarial-records.md#did-the-number-change-at-renewal)
+  Check the numbering practice in the renewal year before using a changed number to count people.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#更新時に番号が変わったか)).
 
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
@@ -556,6 +568,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What if the agency lists a limited line?](./disclosures/2026-12-30-vap-insurance-appointments.md#what-if-the-agency-lists-a-limited-line)
   Match the line on the business record to the responsible producer’s individual record for the date in question.
   ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#代理店にも限定種目が表示されたらどうするか)).
+  [Does a new surname mean a second licence?](./disclosures/2026-12-30-vap-insurance-appointments.md#does-a-new-surname-mean-a-second-licence)
+  Compare the licence number across dated versions before counting licences.
+  ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#姓が変わると免許も増えるか)).
 
 - [Two elevators share an address. Which one was inspected?](./disclosures/2026-12-30-vap-elevator-records.md)
   Trace one inspection through two report versions and a later correction filing.

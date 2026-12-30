@@ -190,6 +190,23 @@ counted. **15** sent automatic or routine notices only and **23**
 had no reply or failure notice. VSO sent **64 emails** (50 enquiries
 and 14 replies).
 
+## Does a new surname mean a second licence?
+
+An older printout and a later search result show different
+surnames. An office explained that a name change leaves the
+producer’s licence number unchanged in its register. VSO thanked
+the office and clarified that the exercise uses fictional records.
+The office did not validate any data.
+
+Compare the numbers in the same register. If they match, keep both
+dated names with the licence. Check the effective period separately
+before reporting the producer’s status on a particular date.
+
+By **06:01 JST on 31 December 2026**, **13 of 50 desks** had sent
+**16 staff messages**. **15** sent automatic or routine notices only
+and **22** had no reply or failure notice. VSO sent **65 emails**
+(50 enquiries and 15 replies).
+
 ## 日本語
 
 ### 「Inactive」は保険募集人の免許切れを意味するか
@@ -349,6 +366,19 @@ VSOの送信は照会50通と返信13通の**計63通**だった。
 **15通**届いた。今回は集計済みの窓口からの補足だった。自動通知や定型連絡のみは
 **15窓口**、返信も不達通知もないのは**23窓口**だった。
 VSOの送信は照会50通と返信14通の**計64通**だった。
+
+### 姓が変わると免許も増えるか
+
+古い印刷記録と後日の検索結果で姓が異なる。ある窓口によると、その登録簿では
+氏名が変わっても募集人の免許番号は変わらない。VSOはお礼を伝え、架空の記録を
+使う演習だと説明した。窓口によるデータの検証は行われていない。
+
+同じ登録簿で免許番号を比較する。一致すれば、同じ免許に両方の氏名とそれぞれの
+記録日を残す。特定の日に免許が有効だったかを述べるには、有効期間も調べる。
+
+**2026年12月31日6時01分**（日本時間）までに、**50窓口中13窓口**から担当者の連絡が
+**16通**届いた。自動通知や定型連絡のみは**15窓口**、返信も不達通知もないのは
+**22窓口**だった。VSOの送信は照会50通と返信15通の**計65通**だった。
 
 [ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
 [il]: https://idoi.illinois.gov/companies/agent-lookup.html

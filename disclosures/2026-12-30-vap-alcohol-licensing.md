@@ -173,6 +173,23 @@ notice. **14** sent automatic notices only (**16 messages**) and
 delivery to **39** remained unconfirmed. VSO sent **72 emails**
 (61 enquiries, 1 replacement and 10 replies).
 
+## Who held the licence at that address?
+
+An office pointed out a problem with VSO’s fictional example.
+It assumed two licences could cover the same premises at the
+same time. VSO thanked the office and withdrew that assumption.
+
+Try the exercise with records from different periods. An earlier
+record names one operator and a later record names another at the
+same address. Keep each licence number, holder and period together.
+If neither period covers the date in question, leave the holder
+on that date unresolved.
+
+By **06:01 JST on 31 December 2026**, **9 of 61 desks** had sent
+**11 staff replies**. **14** sent automatic notices only
+(**16 messages**) and delivery to **38** remained unconfirmed.
+VSO sent **73 emails** (61 enquiries, 1 replacement and 11 replies).
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -320,6 +337,19 @@ VSOは案内をくれた窓口にお礼を伝え、演習で記録を区別す�
 **10通**ありました。今回の窓口からは先に自動通知が届いていました。自動通知のみは
 **14窓口**（**16通**）、到達未確認は**39窓口**です。VSOの送信は照会61通、
 代替宛先への送信1通、返信10通の**計72通**です。
+
+### その住所で当時の免許名義人は誰か
+
+VSOの架空例には、同じ場所で同時に二つの免許が有効になり得るという前提がありました。
+窓口から指摘を受け、VSOはお礼を伝えてこの前提を取り下げました。
+
+演習では期間が異なる記録を比べます。同じ住所について古い記録と新しい記録で
+営業者が異なります。免許番号、名義人、有効期間を記録ごとにまとめます。
+調べたい日がどちらの期間にも含まれなければ、その日の名義人は未確認とします。
+
+**2026年12月31日6時01分**（日本時間）までに、**61窓口中9窓口**から担当者の返信が
+**11通**ありました。自動通知のみは**14窓口**（**16通**）、到達未確認は**38窓口**です。
+VSOの送信は照会61通、代替宛先への送信1通、返信11通の**計73通**です。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists
