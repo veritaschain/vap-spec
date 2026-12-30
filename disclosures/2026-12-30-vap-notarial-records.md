@@ -1,0 +1,133 @@
+# Was this document notarized remotely?
+
+**30 December 2026** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+A lender receives two documents signed on the same day. Both name the same notary. An AI assistant finds an electronic notary commission and a receipt for one video session. It labels both documents “notarized remotely.” What evidence would let a reviewer keep that label?
+
+[New York’s Department of State][ny] explains that an electronic notary can provide both traditional and remote online services. A commission can tell the reviewer what the notary is authorized to do. The question concerns what happened to **one particular document**.
+
+## Review the file in two passes
+
+The parties, dates and records below are fictional. All times use one local clock. The exercise tests a summary of the evidence. It makes no finding about the legal validity of either document.
+
+### First pass · 15:00
+
+| Record | Contents |
+| --- | --- |
+| C4 | An electronic commission for N7 covers 8 June. |
+| D1 and D2 | A declaration and a consent form both identify N7 and bear the date 8 June. |
+| S8 | A receipt for a video session with N7 at 11:00 on 8 June. It contains no document reference or completion status. |
+
+**What can we say?** The file identifies a commission and one video session. Neither document can be tied to a completed remote act. Keep the method unresolved for both.
+
+### Second pass · 16:00
+
+A dated journal extract arrives. Entry J1 links D1 to N7, session S8 and a completed remote act at 11:08. Entry J2 links D2 to N7 and a completed in-person act at 14:10. These entries are invented examples of evidence a reviewer might receive through an authorized channel. We assume no public access to a journal.
+
+| Claim | At 15:00 | After the extract arrives |
+| --- | --- | --- |
+| N7 held the relevant commission on 8 June. | Supported by C4 | Unchanged |
+| D1 was notarized remotely. | Unresolved | Supported by J1 |
+| D2 was notarized remotely. | Unresolved | Contradicted by J2 |
+| The assistant consulted the journal before its first answer. | No evidence | Still no evidence |
+
+**Repeat the test.** Remove both document references from the journal and assume there is no other way to match the entries. The extract still describes one remote act and one in-person act. The reviewer can no longer assign the method to either document. Retain the first assessment and the time each new source became available.
+
+## Before interpreting a search result
+
+| Source | A check to make |
+| --- | --- |
+| [Minnesota][mn] | The remote authorization indicator answers a question about the notary. Look for separate evidence of the specific act. |
+| [Pennsylvania][pa] | Record whether the search used “current” or “all.” The second view also includes inactive and expired commissions. |
+| [California][ca] | Date the copy of the active list used. The state updates the file each business day. A later copy alone cannot establish prior status. |
+| [Faculty Office, England and Wales][fo] | Record whether the source was the Official Roll Book or the optional spreadsheet. A practising notary can be missing from the spreadsheet because it requires consent to inclusion. |
+
+Use one [decision and outcome worksheet][sheet] per claim. Keep the document reference, the person, the event, the method, and the date the evidence was consulted together. The example uses the [VAP v1.2.0 Draft 3][spec] materials linked in the enquiries. Its sample fields add no requirements to that draft.
+
+## Enquiry results
+
+VSO sent one question to each of 51 public offices and regulatory desks about notarial acts, appointments, oaths or document authentication. The count is by contact point. Some parent institutions had already been contacted on other topics. We asked for published guidance and used fictional examples throughout.
+
+| Location | Emails sent | Desks sending automatic notices | Notices |
+| --- | ---: | ---: | ---: |
+| United States, 37 states and the District of Columbia | 38 | 6 | 6 |
+| Canada, six provinces and one territory | 8 | 6 | 7 |
+| United Kingdom | 2 | 1 | 1 |
+| Australia | 1 | 1 | 2 |
+| Singapore | 1 | 0 | 0 |
+| South Africa | 1 | 0 | 0 |
+| **Total** | **51** | **14** | **16** |
+
+At 13:18:36 JST on 30 December 2026, the Alberta and Australian desks had each sent two notices. The messages included holiday schedules, processing estimates and a service ticket. We had seen no staff answers or delivery failures for this group. Delivery to every desk, formal acceptance, assessment and endorsement remain unconfirmed.
+
+**Update at 13:28 JST, 30 December.** A delayed delivery report identified a permanent failure at the Manitoba appointment address. VSO sent the same question to the [Companies Office’s general contact][mb]. An automatic reply gave a response estimate of three business days. This brings the total to 52 emails for the original 51 enquiries. The technical question remains open.
+
+## 日本語
+
+### この書類はオンラインで公証されたか
+
+融資担当者が、同じ日に署名された2通の書類を受け取った。どちらにも同じ公証人の名前がある。AIは電子公証の資格とビデオ通話1回分の記録を見つけ、2通とも「オンラインで公証済み」と要約した。書類ごとにこの説明を裏付けるには、どの記録が必要だろうか。
+
+[ニューヨーク州務局の案内][ny]によると、電子公証の資格を持つ公証人は従来の方式とオンライン方式の両方に対応できる。資格から分かるのは、その人が扱える業務の範囲だ。ここで確認したいのは、**その書類にどの方式が使われたか**である。
+
+### 1回目の確認　15時
+
+登場する人物、書類、時刻は架空のもの。時刻はすべて同じ時間帯で示す。資料に照らしてAIの要約を検証する演習であり、書類の法的な有効性は判断しない。
+
+| 記録 | 内容 |
+| --- | --- |
+| C4 | 公証人N7の電子公証の資格は6月8日に有効だった。 |
+| D1とD2 | 宣誓書と同意書のどちらにもN7の名前と6月8日の日付がある。 |
+| S8 | 6月8日11時にN7とビデオ通話をした記録。対象書類の番号と手続きの完了状況は記載されていない。 |
+
+**この時点の結論**　資格と1回の通話を確認できた。どちらの書類についても、その通話で公証が完了したとは確認できない。方式は両方とも未確認とする。
+
+### 2回目の確認　16時
+
+日付入りの公証業務記録の抜粋が届いた。記録J1によると、N7は通話S8でD1の公証を11時8分に完了した。記録J2によると、N7はD2の公証を14時10分に対面で完了した。ここでは権限を持つ人が適切な経路で記録を入手したと仮定した。一般に公開されているという前提は置かない。
+
+| 確かめたいこと | 15時時点 | 抜粋の入手後 |
+| --- | --- | --- |
+| N7は6月8日に該当する資格を持っていたか | C4で確認 | 変わらない |
+| D1はオンラインで公証されたか | 未確認 | J1で確認 |
+| D2はオンラインで公証されたか | 未確認 | J2に対面とあり、要約と矛盾する |
+| AIが最初の回答前に業務記録を参照したか | 根拠なし | 依然として根拠なし |
+
+**条件を変えて再検証する**　J1とJ2の書類番号を両方とも消し、ほかに書類と照合できる情報はないとする。オンライン1件と対面1件という内訳は分かる。それでも、どちらの書類にどの方式が使われたかは特定できない。最初の判断と、追加資料を入手した時刻をそれぞれ残しておく。
+
+### 検索結果を読むときの確認点
+
+| 公開資料 | 確認点 |
+| --- | --- |
+| [米国ミネソタ州][mn] | オンライン公証の可否は公証人についての表示。個々の公証行為の記録は別に確認する。 |
+| [米国ペンシルベニア州][pa] | 検索条件が「current」か「all」かを記録する。後者には現在有効ではない任命記録や任期が終了した記録も含まれる。 |
+| [米国カリフォルニア州][ca] | 現役の公証人一覧は営業日ごとに更新される。確認した版の日付を残す。後日の一覧だけで過去の状態は分からない。 |
+| [イングランド・ウェールズの公証人監督機関][fo] | 公式名簿と、掲載同意者のデータをまとめた表のどちらを使ったかを記す。表に名前がなくても、現役ではないとはいえない。 |
+
+主張ごとに[検証シート][sheet]を使い、書類番号、担当者、実施した行為、方式、資料の確認日をひも付ける。照会で参照した[VAP v1.2.0 第3草案][spec]に、この演習の記録項目を新たな要件として追加するものではない。
+
+### 今回の照会結果
+
+米国37州とワシントンD.C.の38窓口、カナダ6州・1準州の8窓口、英国の2窓口、豪州・シンガポール・南アフリカの各1窓口に技術照会を送った。過去に別件で連絡した機関の別部署を含む。すべて架空の事例を使い、参照できる公開資料を尋ねた。
+
+| 主題 | 送信数 | 自動通知があった窓口 | 自動通知数 |
+| --- | ---: | ---: | ---: |
+| 人物・書類の識別 | 10 | 2 | 2 |
+| 資格や証明の対象範囲 | 12 | 4 | 6 |
+| 日付と有効期間 | 10 | 2 | 2 |
+| 申請・承認・実施の区別 | 12 | 3 | 3 |
+| 訂正・変更前後の照合 | 7 | 3 | 3 |
+| **合計** | **51** | **14** | **16** |
+
+2026年12月30日13時18分36秒（日本時間）時点で、年末休業、処理日数、受付番号などの自動通知が届いた。アルバータ州と豪州の窓口からは各2通あった。この51通について個別の質問への回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。
+
+**12月30日13時28分（日本時間）追記**　遅れて届いた不達通知で、マニトバ州の任命担当宛てのメールが宛先不明と分かった。同じ質問を[同州の企業登記局の総合窓口][mb]へ送り直し、3営業日以内に回答予定との自動返信を受け取った。照会は当初の51件のまま、再送を含む送信数は52通。技術的な回答を待っている。
+
+[mb]: https://companiesoffice.gov.mb.ca/contact_us.html
+[ny]: https://dos.ny.gov/node/62426
+[mn]: https://www.sos.mn.gov/notary-apostille/notary-help/verify-remote-online-notarization-authorization/
+[pa]: https://notaries.pa.gov/Help/HelpNotarySearch.htm
+[ca]: https://www.sos.ca.gov/notary/notary-public-listing
+[fo]: https://www.facultyoffice.org.uk/notaries/for-the-public-about-notaries/access-to-data/
+[sheet]: https://github.com/veritaschain/vap-spec/blob/67f48540882b538ed1c7d1992c6582f40f581932/experiments/decision-and-outcome-worksheet.md
+[spec]: https://github.com/veritaschain/vap-spec/blob/67f48540882b538ed1c7d1992c6582f40f581932/spec/v1.2/VAP_Framework_Specification.md

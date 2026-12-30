@@ -417,6 +417,16 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Why did the dealer disappear from the search results?](./disclosures/2026-12-30-vap-vehicle-dealers.md)
+  Change one search filter on a fixed set of records. Check whether an AI summary can tell a missing row from a change in license status.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-vehicle-dealers.md#enquiry-results) cover 48 vehicle dealer licensing and registration desks in five countries.
+
+- [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
+  Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-notarial-records.md#enquiry-results) cover 51 notary, appointment and authentication desks.
+
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
   ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#日本語))
@@ -815,8 +825,14 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the renewed registration begin?](./disclosures/2026-12-27-vap-travel-registers.md#when-did-the-renewed-registration-begin)
   Compare each night booked with the renewal period shown for the property.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#更新後の登録期間はいつ始まったか)).
+  [Can a shared name identify the licence holder?](./disclosures/2026-12-27-vap-travel-registers.md#can-a-shared-name-identify-the-licence-holder)
+  Check which details the public list gives for the main office.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#同じ店名から免許名義人を特定できるか)).
+  [What did the search match?](./disclosures/2026-12-27-vap-travel-registers.md#what-did-the-search-match)
+  Record the search term and the entry it returned.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#検索で一致したのは何か)).
   [Can a name identify a branch?](./disclosures/2026-12-27-vap-travel-registers.md#can-a-name-identify-a-branch)
-  A booking page and a licence list share a name. Check which address the list covers.
+  Change only the booking address and check whether the entry still supports it.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#同じ名称から支店を特定できるか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
@@ -1055,6 +1071,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which entry was active when the summary appeared?](./disclosures/2026-12-27-vap-road-and-rail.md#which-entry-was-active-when-the-summary-appeared)
   Trace a proposed edit through the log without applying the later decision early.
   ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#要約の時点で有効だった記録はどれか)).
+  [What does an automatic receipt confirm?](./disclosures/2026-12-27-vap-road-and-rail.md#what-does-an-automatic-receipt-confirm)
+  Distinguish receipt of the enquiry from evidence that passengers saw the notice.
+  ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#自動受付で何が確認できるか)).
 
 - [One load or two?](./disclosures/2026-12-26-vap-legal-metrology.md)
   A weighbridge prints two tickets for 8,000 kg. Which record would

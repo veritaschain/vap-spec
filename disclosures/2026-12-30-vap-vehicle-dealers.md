@@ -1,0 +1,106 @@
+# Why did the dealer disappear from the search results?
+
+**30 December 2026** · [日本語](#日本語) · [Enquiry results](#enquiry-results)
+
+A reviewer compares two spreadsheets. Dealer D7 appears in the first and is missing from the second. An AI assistant writes, “D7 lost its license.” Can the reviewer reproduce the difference without changing a single license?
+
+[Indiana’s dealer search guide][in] recommends selecting both `Valid` and `Probation` when looking for valid dealers. It also describes a real-time search and an Excel export. We asked whether an export preserves the chosen filters. The exercise below works even if the reviewer has to record the filters separately.
+
+## Try it on a fixed set of records
+
+Use two fictional rows, D7 with status `Probation` and D8 with status `Valid`. Keep the data, location, license type and all other conditions fixed. These are test identifiers and simplified columns.
+
+| Run | Status filter | Dealers returned | What the reviewer learns |
+| --- | --- | --- | --- |
+| A | Valid + Probation | D7, D8 | The broader search includes both dealers. |
+| B | Valid | D8 | The filter alone can exclude D7. |
+| C | Valid + Probation | D7, D8 | Restoring the filter brings D7 back. D8 stayed visible throughout. |
+
+**Corrected summary** — “D7 was absent from export B. The selected statuses explain the difference in this test. No change to D7’s license has been established.”
+
+With real exports made at different times, a new search may also reflect changes to the register. If the original settings are missing, record the cause as unknown. For a claim about a sale last March, look for a record covering that date. A new search cannot recreate March’s register on its own.
+
+## What to preserve for review
+
+Use the [decision and outcome worksheet][sheet] to keep the original claim and its correction together. Save the source, retrieval time and time zone, selected filters, result file reference, dealer identifier and any effective dates. If a later status record arrives, add it with its own date and explain which conclusion it changes. This is a suggested exercise for [VAP v1.2.0 Draft 3][spec].
+
+| Question | Useful evidence | What still needs checking |
+| --- | --- | --- |
+| Did this salesperson work for this dealer on the sale date? | [Wisconsin’s current report][wi] connects a salesperson with a dealer and location and lists the license expiry. | The association on the earlier date. |
+| Do two branch addresses imply two employers? | [Pennsylvania’s guidance][pa] explains how a dealer distributes salesperson licenses to its branches. | Which dealer identifier links the two records. |
+| Did this dealership complete DMV registration? | [DC DMV][dc] describes business licensing and dealership registration separately. | Evidence of the DMV registration itself. |
+
+## Enquiry results
+
+VeritasChain Standards Organization (VSO) sent 48 individual technical enquiries about checking AI summaries against public records. The unit is a contact point, including offices within institutions previously contacted about other topics. The US total includes one municipal commission.
+
+| Location | Desks contacted | Replacement emails | Desks with automatic replies |
+| --- | ---: | ---: | ---: |
+| United States, 35 states and the District of Columbia | 36 | 2 | 10 |
+| Canada, eight provinces | 8 | 0 | 3 |
+| Australia, South Australia and the Northern Territory | 2 | 0 | 1 |
+| New Zealand | 1 | 0 | 1 |
+| Jamaica | 1 | 0 | 0 |
+| **Total** | **48** | **2** | **15** |
+
+As of 13:39:06 JST on 30 December 2026, two of the original emails had failed. We sent each question once to the current contact in [South Carolina][sc] and [West Virginia][wv], bringing the email count to 50. South Carolina sent an automatic acknowledgement. West Virginia had yet to reply. Pennsylvania directed enquiries to a separate system. No support ticket was submitted there.
+
+The 15 automatic replies exclude the two delivery failures. No staff answer had been identified. The exercise draws on published guidance. Delivery to all offices, formal acceptance, technical review and endorsement remain unconfirmed.
+
+## 日本語
+
+### 販売店が検索結果から消えた理由は何か
+
+1つ目の一覧にあった販売店D7が、2つ目には見当たらない。AIは「D7は免許を失った」と要約した。免許情報を一切変えずに、同じ差を再現できるだろうか。
+
+[米インディアナ州の検索案内][in]では、有効な販売店を探す際に `Valid` と `Probation` の両方を選ぶよう説明している。検索には最新の状態が反映され、結果はExcelに出力できる。ファイル自体に検索条件が残るかどうかは州に照会した。以下の例では、条件を別に記録しても検証できる。
+
+### 同じデータで検索条件を一つだけ変える
+
+架空の販売店D7（Probation）とD8（Valid）を用意する。所在地、免許の種類、データの時点など、ほかの条件は変えない。
+
+| 検索 | 選択した状態 | 表示された販売店 | 確認できること |
+| --- | --- | --- | --- |
+| A | Valid と Probation | D7、D8 | 2店とも表示された。 |
+| B | Valid のみ | D8 | 状態の絞り込みだけでD7が消えた。 |
+| C | Valid と Probation | D7、D8 | 条件を戻すとD7が再び表示された。D8は毎回表示された。 |
+
+**修正した要約**　「一覧BにD7の行はない。この実験では検索条件の違いで説明できる。D7の免許の状態が変わったことを示す証拠はない。」
+
+実際の一覧を別々の時刻に取得した場合、その間に登録簿が更新された可能性もある。当時の検索条件が残っていなければ、行が消えた理由は不明と記録する。3月の販売時点について判断するなら、その日を対象期間に含む資料が必要になる。
+
+### 検証のために残す情報
+
+[判定と結果の記録シート][sheet]に元の要約と修正内容を残す。出典、取得日時と時間帯、検索条件、出力ファイルの参照先、販売店の識別子、記録の適用期間をひも付ける。後日、状態の変更を示す資料が届いたら、その適用日と、見直した判断を追記する。これは[VAP v1.2.0 Draft 3][spec]を用いた演習例である。
+
+| 確認したいこと | 参考になる公開資料 | 追加で必要な情報 |
+| --- | --- | --- |
+| 販売時点でその販売員はその店に所属していたか | [ウィスコンシン州の現行一覧][wi]には販売店、所在地、販売員の免許期限が載る。 | 販売日を含む所属記録 |
+| 支店の住所が二つあれば雇用主も二つか | [ペンシルベニア州の案内][pa]には販売店から各支店に販売員の免許を配る手順がある。 | 両方の記録を同じ販売店に結び付ける識別子 |
+| 販売店は車両管理局への登録を済ませたか | [ワシントンD.C.の案内][dc]では事業免許と販売店登録を区別している。 | 車両管理局への登録を示す記録 |
+
+### 照会状況
+
+VeritasChain Standards Organization（VSO）は、AIの要約と公開記録を照合する方法について5か国の48窓口に個別の質問を送った。過去に別のテーマで連絡した機関の別部署も含む。米国の集計には市の委員会が1件含まれる。
+
+| 地域 | 照会窓口 | 再送数 | 自動返信があった窓口 |
+| --- | ---: | ---: | ---: |
+| 米国35州とワシントンD.C. | 36 | 2 | 10 |
+| カナダ8州 | 8 | 0 | 3 |
+| 豪州の南オーストラリア州と北部準州 | 2 | 0 | 1 |
+| ニュージーランド | 1 | 0 | 1 |
+| ジャマイカ | 1 | 0 | 0 |
+| **合計** | **48** | **2** | **15** |
+
+2026年12月30日13時39分06秒（日本時間）時点で、初回の2通に不達通知が届いた。[サウスカロライナ州][sc]と[ウェストバージニア州][wv]の現行窓口に各1通を再送し、送信数は計50通となった。前者からは受信を知らせる自動返信があり、後者は返信待ち。ペンシルベニア州では別のシステムを案内されたが、追加の問い合わせ票は送信していない。
+
+自動返信15通の集計から不達通知2通は除いた。担当者からの個別回答はまだ確認できていない。演習は各機関の公開資料を基に作成した。全件の到達、正式受理、技術評価、推奨はいずれも未確認である。
+
+[in]: https://www.in.gov/sos/dealer/valid-dealers
+[wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx
+[pa]: https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/vehicle-manufacturers-dealers-salespersons/vehicle-salesperson-licensure-snapshot
+[dc]: https://dmv.dc.gov/service/how-become-dc-dmv-registered-dealer
+[sc]: https://www.dmv.sc.gov/sites/scdmv/files/2026-10/DLA-1A%20%28IS%29%20B%20Requirements%20for%20Renewing%20a%20Motor%20Vehicle%20Dealer%20or%20Wholesaler%20License.pdf#page=1
+[wv]: https://dmv.wv.gov/dealers-licensing
+[sheet]: https://github.com/veritaschain/vap-spec/blob/ae05890466718cfd3083867830b979655ddce558/experiments/decision-and-outcome-worksheet.md
+[spec]: https://github.com/veritaschain/vap-spec/blob/ae05890466718cfd3083867830b979655ddce558/spec/v1.2/VAP_Framework_Specification.md

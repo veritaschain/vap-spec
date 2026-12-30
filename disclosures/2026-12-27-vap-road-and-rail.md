@@ -127,6 +127,19 @@ confirmation of delivery and **1** with an unresolved failure.
 Including the latest reply, VSO sent **80 transmissions** (77 emails
 and 3 forms).
 
+## What does an automatic receipt confirm?
+
+One office acknowledged the enquiry automatically and gave an expected
+response date. This confirms receipt. We still await guidance on how to
+verify when a notice became visible at a temporary stop.
+
+At **14:04 JST on 30 December 2026**, the **74 offices** comprised **2**
+that gave technical guidance, **1** that confirmed a referral, **21** that
+sent automatic or closure notices only, **49** with delivery unconfirmed
+and **1** with an unresolved failure. VSO sent no follow-up to the
+automatic notice. The total remains **80 transmissions** (77 emails
+and 3 forms).
+
 ## 日本語
 
 ### 新しい発車時刻を誰が確認できたか
@@ -231,6 +244,16 @@ Bが有効と書かれていますが、履歴上はその時点で申請中で�
 **2026年12月30日3時01分**（日本時間）時点の**74窓口**の内訳は、技術案内**2窓口**、
 取次ぎの連絡**1窓口**、自動通知または休業案内のみ**20窓口**、到達未確認**50窓口**、
 未解決の不達**1窓口**です。今回の返信を含め、VSOはメール77通とフォーム3件の**計80件**を送信しました。
+
+### 自動受付で何が確認できるか
+
+1窓口から自動受付と回答予定日の案内が届き、照会の到達を確認できました。
+仮設の停留所で乗客がいつから掲示を見られたかを確認する方法については、回答待ちです。
+
+**2026年12月30日14時04分**（日本時間）時点の**74窓口**の内訳は、技術案内**2窓口**、
+取次ぎの連絡**1窓口**、自動通知または休業案内のみ**21窓口**、到達未確認**49窓口**、
+未解決の不達**1窓口**です。自動受付には返信せず、VSOの送信はメール77通と
+フォーム3件の**計80件**のままです。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/spec/v1.2/VAP_Framework_Specification.md
