@@ -54,20 +54,22 @@ These counts describe contact points. The earlier lender-register reply is outsi
 
 ## When did control change?
 
-An office pointed to a checklist and the applicable legislation. VSO
-thanked the office. The references describe the process. They leave
-the date of any particular transfer open.
+An office pointed to a checklist and the applicable legislation.
+A follow-up explained that the business also reports when the change
+has taken place. VSO thanked the office and described how the reviewer
+would distinguish the records.
 
-Suppose an application gives a proposed transfer date. The reviewer
-can record the filing and any later approval separately. To date the
-change itself, look for evidence that the transaction closed and
-check when the transfer took effect.
+In the exercise, record the filing, the amendment approval and any
+notice of no objection separately. If the business later reports
+completion, look for the date of execution in that report. The date
+someone sent the report may be later. Which dates a member of the
+public can see for a particular transaction remains open.
 
-By **23:11 JST on 30 December 2026**, staff at **1 of 22 desks** had
-replied. **2** sent only automatic confirmations and delivery to **19**
-remained unconfirmed. VSO sent **22 emails** (21 enquiries and 1 reply)
-and submitted **1 form**. The form confirmation and receipt concern
-the same enquiry.
+By **23:18 JST on 30 December 2026**, **1 of 22 desks** had sent
+**2 staff replies**. **2** sent only automatic confirmations and
+delivery to **19** remained unconfirmed. VSO sent **23 emails**
+(21 enquiries and 2 replies) and submitted **1 form**. The form
+confirmation and receipt concern the same enquiry.
 
 ## 日本語
 
@@ -105,16 +107,18 @@ AIが「北店と南店はそれぞれ自社の送金業免許を持つ」と要
 
 ### 経営権が移ったのはいつか
 
-窓口から手続きのチェックリストと法令の案内があり、VSOはお礼を伝えました。
-これらの資料から分かるのは手続きの流れです。個別の取引の効力発生日は未確認です。
+窓口から手続きのチェックリストと法令の案内があり、続報で、事業者は経営権が
+移った後にも報告するとの説明がありました。VSOはお礼を伝え、記録の区別を説明しました。
 
-例えば、申請書に将来の譲渡予定日が記載されているとします。申請日と、その後に
-承認された場合の承認日を別々に記録します。経営権の移転日を確かめるには、
-取引の完了を示す資料を探し、譲渡の効力がいつ発生したかを確認します。
+演習では、申請、変更の承認、異議がない旨の通知を分けて記録します。
+後日、事業者から完了報告があれば、本文で取引の実行日を確認します。
+報告の送信日は実行日より後のことがあります。個別の取引について一般の人が
+どの日付を閲覧できるかは未確認です。
 
-**2026年12月30日23時11分**（日本時間）までに、**22窓口中1窓口**から担当者の返信がありました。
-自動通知のみは**2窓口**、到達未確認は**19窓口**です。VSOは照会21通と返信1通の
-**計22通**を送り、別にフォームで**1件**提出しました。完了画面と受付メールは同じ照会に対応します。
+**2026年12月30日23時18分**（日本時間）までに、**22窓口中1窓口**から担当者の返信が
+**2通**ありました。自動通知のみは**2窓口**、到達未確認は**19窓口**です。
+VSOは照会21通と返信2通の**計23通**を送り、別にフォームで**1件**提出しました。
+完了画面と受付メールは同じ照会に対応します。
 
 [nc]: https://nccob.nc.gov/financial-institutions/money-transmitters/money-transmitter-frequently-asked-questions
 [app]: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/
