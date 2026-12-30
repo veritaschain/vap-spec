@@ -454,6 +454,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Check which claim loses its evidence when a saved permit goes missing.
   ([日本語](./disclosures/2026-12-29-vap-permit-dates.md#日本語))
   [Enquiry results](./disclosures/2026-12-29-vap-permit-dates.md#enquiry-results) cover 44 desks in Japan and the United States.
+  [Which work does the approval cover?](./disclosures/2026-12-29-vap-permit-dates.md#which-work-does-the-approval-cover)
+  Check the work description and the plan named in the approval.
+  ([日本語](./disclosures/2026-12-29-vap-permit-dates.md#承認はどの工事に及ぶか)).
 
 - [Which plots do the completion reports cover?](./disclosures/2026-12-29-vap-partial-completion.md)
   Compare two filings with a four-plot map. Test an overlap, a late filing and a revised boundary.
@@ -890,6 +893,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the search cover?](./disclosures/2026-12-27-vap-nursing-registration.md#what-did-the-search-cover)
   A search limited to one issuer leaves another issuer’s records unchecked.
   ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#検索の対象はどこまでか)).
+  [Which period covers the shift?](./disclosures/2026-12-27-vap-nursing-registration.md#which-period-covers-the-shift)
+  Compare the date on the roster with the period the certificate covers.
+  ([日本語](./disclosures/2026-12-27-vap-nursing-registration.md#勤務日を含む有効期間はどれか)).
 
 - [Does the record cover mathematics in Grade 10?](./disclosures/2026-12-27-vap-teaching-credentials.md)
   Two entries contain the right subject and grade in different rows.

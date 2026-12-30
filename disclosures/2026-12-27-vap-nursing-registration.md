@@ -211,6 +211,21 @@ to **56** remained unconfirmed. The total across all routes remained
 **29 notifications**. VSO sent **90 emails** (84 enquiry emails and
 6 replies).
 
+## Which period covers the shift?
+
+In VSO’s fictional example, a roster lists a shift on 12 May. The
+registration date is in April. The available certificate covers June
+through August. The April date alone cannot establish coverage for
+the May shift. The later certificate also leaves that question open.
+Look for a record covering 12 May before drawing a conclusion.
+VSO checked no individual practitioner.
+
+By **21:01 JST on 30 December 2026**, staff at **6 of 82 offices** had
+replied. **20** offices had sent automatic notices only and delivery to
+**56** remained unconfirmed. The **29 notifications** across all routes
+remain separate from staff replies. VSO sent **91 emails** (84 enquiry
+emails and 7 replies).
+
 ## 日本語
 
 ### 5月12日も登録は有効だったか
@@ -387,6 +402,17 @@ Aが交付した免許を確かめるには、Aの記録を含む資料が必要
 **2026年12月30日7時06分**（日本時間）までに、**82窓口中5窓口**から担当者の返信がありました。
 自動通知のみは**21窓口**、到達未確認は**56窓口**です。全送信経路の通知は引き続き**29通**です。
 VSOの送信は照会84通と返信6通の**計90通**です。
+
+### 勤務日を含む有効期間はどれか
+
+VSOの架空の例では、勤務日は5月12日、登録日は4月で、手元の証明書の有効期間は
+6月から8月までです。4月の登録日だけでは、5月の勤務日が有効期間に含まれるか分かりません。
+その後の期間を対象とする証明書からも判断できません。結論を出す前に、5月12日を含む期間の
+記録を探します。VSOは実在する個人の登録状況を調べていません。
+
+**2026年12月30日21時01分**（日本時間）までに、**82窓口中6窓口**から担当者の返信がありました。
+自動通知のみは**20窓口**、到達未確認は**56窓口**です。全送信経路の通知**29通**は担当者の返信と
+別に数えています。VSOの送信は照会84通と返信7通の**計91通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/spec/v1.2/VAP_Framework_Specification.md
 [sheet]: https://github.com/veritaschain/vap-spec/blob/f4a0c1306c4b379294fa5241c3e394421dfd59fd/experiments/decision-and-outcome-worksheet.md
