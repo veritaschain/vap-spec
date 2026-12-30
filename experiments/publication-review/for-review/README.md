@@ -19,6 +19,8 @@ Each case starts afresh, even when the same identifiers appear.
 
 [Retry replies and the check at write time / 再試行への応答と書き込み時の期限確認](replies.md)
 
+[Commit time and the final grant check / 確定時刻と承認の最終確認](commits.md)
+
 ## Publication
 
 [Original records / 元の記録](publication.json) · [PR #129](https://github.com/veritaschain/vap-spec/pull/129)
