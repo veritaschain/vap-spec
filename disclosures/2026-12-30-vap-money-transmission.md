@@ -1,0 +1,95 @@
+# Whose licence is on the wall?
+
+**30 December 2026 · [日本語](#日本語) · [Enquiry results](#enquiry-results)**
+
+> An AI summary says, “Both counters hold their own money transmitter licences.”
+
+On 6 October, a reviewer has a licence entry for **L** and a notice issued by **L** for the **North** counter. The notice says **S** operates North on L’s behalf. S also operates **South** under the same brand.
+
+**What can the reviewer say about South on 6 October?** Write one sentence before opening the next record.
+
+<details>
+<summary>Open the copy received on 11 October</summary>
+
+The second notice also covers 6 October. L issued it for S at South.
+With both the licence entry and this notice, the reviewer can now document S’s role at South on 6 October. Keep the original review open on that point and date the update 11 October. Neither notice establishes whether S has a separate licence.
+
+</details>
+
+The [North Carolina banking regulator’s FAQ][nc] explains who issues the certificate for each location where a licensee uses a delegate. The licensee issues it. One licence can cover multiple locations. The examples below use invented records and identifiers. The two-document test is an exercise design choice. Actual certificates and public registers may show different fields.
+
+## Replay the review
+
+Each example asks about a single day (`on`). The reviewer can use only copies available by `cutoff`. In this exercise an observation covers one day. An empty evidence list leaves the claim **unresolved**. A negative finding needs evidence of its own.
+
+| Cases | Question | Finding |
+| --- | --- | --- |
+| C1–C2 | Who appears as the licensee? | The entry names L. S’s own licence status remains open. |
+| C3–C5 | Which counter can the reviewer link to L? | North on the first review. South after the second copy arrives. Both copies concern 6 October. |
+| C6 | What if only the North notice survives? | The missing licence entry leaves one part of the link unverified. |
+| P1–P3 | When does P appear on the registry? | The reviewer sees P on the applicant list on 6 October and on the registry on 10 October. The first day of registration remains open. |
+| R1–R3 | What did the reviewer actually check? | A web search for Q returned no match on 6 October. A register inspection found Q on 10 October. The inspection tells us nothing conclusive about 6 October. |
+
+Run the [checker](../experiments/transfer-records/check.mjs) from the repository root with Node.js 24. It reads the [12 cases](../experiments/transfer-records/cases.json) locally.
+
+```sh
+node experiments/transfer-records/check.mjs
+```
+
+The checker prints the record IDs supporting each claim. It repeats each test with reordered, duplicated records and removes each supporting record in turn. It also tests changes to the issuer, operator and day. Use the [review worksheet][sheet] to preserve the initial finding and the reason for a later change.
+
+## Two other ways a date can mislead
+
+**Application and registration.** The Bank of Canada publishes a [list of applicants][app] and a separate [registry of payment service providers][reg]. Record the list searched, the date observed and any effective date the source explicitly gives. The first time a reviewer sees a name can be much later than the event.
+
+**Search and inspection.** An earlier [lender-register enquiry][lender] raised a question about historical status. The [Isle of Man’s public guidance][iom] explains how to inspect the register during office hours. A staff clarification on 30 December described a current register and individual consideration of requests for earlier information. No historical extract was obtained. In R1, save the search terms and the unsuccessful search. In R3, add a separate inspection event. Leave the earlier registration question open.
+
+## Enquiry results
+
+On 30 December, VSO sent **21 individual emails** to money services and financial regulation desks in 19 US states, Guam and Hong Kong. VSO also submitted **one enquiry** through the Bank of Canada’s retail payments supervision contact form. The questions concerned public sources for agent relationships, locations, licence changes and registration dates. Some agencies had received earlier questions on other subjects.
+
+As of 20:13 JST, Hong Kong Customs had automatically acknowledged one email. The Bank of Canada form showed a confirmation and generated a receipt email for the same enquiry. Delivery to the other 20 desks remained unconfirmed. No failure notice or substantive reply to these 22 enquiries had been observed.
+
+These counts describe contact points. The earlier lender-register reply is outside the 22. The exercise is illustrative and makes no claim of regulatory approval or endorsement. The [VAP v1.2.0 Draft 3 specification][spec] is unchanged.
+
+## 日本語
+
+### 店頭に掲示された証明書は、誰の免許を示すか
+
+AIが「北店と南店はそれぞれ自社の送金業免許を持つ」と要約しました。10月6日に確認できたのは、L社名義の免許記録と、L社が北店に発行した証明書です。北店ではS社がL社の代理で送金業務を行います。南店も同じS社が同じ屋号で運営しています。
+
+**10月6日の時点で南店についてどこまで書けるでしょうか。**
+
+10月11日に南店の証明書が届きました。こちらも10月6日の関係を示しています。これで南店でもS社がL社の代理を務めていたことを資料で確認できます。10月6日の初回判定は「資料不足」のまま残し、11日付で判断を更新します。S社自身が別の免許を持っているかは、引き続き未確認です。
+
+[米ノースカロライナ州の公式FAQ][nc]によると、免許を持つ事業者が代理店の各営業場所に証明書を発行し、一つの免許で複数の場所を扱えます。ここでは架空の資料を使い、免許記録と店舗別の証明書を照合します。この組み合わせは演習用に設定したものです。
+
+| 例 | 確認すること | 判定 |
+| --- | --- | --- |
+| C1〜C2 | 免許の名義 | 記録が示すのはL社。S社自身の免許の有無は保留。 |
+| C3〜C5 | 同じ屋号の別店舗 | 初回に確認できるのは北店。後から届いた資料で、南店についても6日の関係を確認できる。 |
+| C6 | 北店の証明書だけが残った場合 | L社の免許記録を照合できないため、確認は未完了。 |
+| P1〜P3 | 申請者と登録事業者 | 6日に申請者一覧、10日に登録簿でP社を確認。登録開始日はこの2回の観測だけでは分からない。 |
+| R1〜R3 | ウェブ検索と登録簿の閲覧 | 6日の検索では該当なし。10日の閲覧でQを確認。6日の登録状況は保留。 |
+
+[カナダ銀行の申請者一覧][app]と[決済サービス事業者の登録簿][reg]を例に、調べた一覧の名称、閲覧日、資料に明記された効力発生日を分けます。
+
+[マン島の貸金業者登録簿の公式案内][iom]には窓口で閲覧できる時間帯が記載されています。[以前の照会][lender]に対する12月30日の回答では、登録簿は現時点の記録で、過去の情報の照会は個別に検討するとの説明がありました。過去の記録そのものは取得していません。検索で見つからなかったときは検索条件と結果を残し、後日登録簿を閲覧したら、その日付と結果を別に記録します。
+
+[全12例](../experiments/transfer-records/cases.json)は、対象日（`on`）と資料の入手期限（`cutoff`）を分けています。各資料が示す期間は演習上1日です。[検証プログラム](../experiments/transfer-records/check.mjs)を上記のコマンドで実行すると、判定に使えた資料のIDか、保留を示す `unresolved` が表示されます。[記入用シート][sheet]に初回判定と修正理由を残せます。
+
+### 照会状況
+
+12月30日に米国19州、グアム、香港の21窓口に個別メールを送信し、カナダ銀行の小口決済監督窓口に公式フォームで1件提出しました。照会したのは、代理関係、店舗、免許の変更、登録日を確認できる公開資料の有無です。別件で連絡した機関の別部署も含みます。
+
+日本時間20:13までに香港海關から自動受付が届き、カナダ銀行では送信完了画面と受付メールを確認しました。後者は同じ照会のため1件と数えます。残る20件は到達未確認です。今回の22件について、不達通知や担当者による内容面の回答は確認されていません。
+
+22件は今回の照会窓口の数です。マン島からの回答は別件です。当局による承認や推奨を示すものではありません。[VAP v1.2.0 Draft 3の仕様][spec]に変更はありません。
+
+[nc]: https://nccob.nc.gov/financial-institutions/money-transmitters/money-transmitter-frequently-asked-questions
+[app]: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/
+[reg]: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/
+[iom]: https://www.gov.im/categories/business-and-industries/oft-licensing-and-registration/moneylenders-registration
+[lender]: ./2026-12-27-vap-lender-registers.md
+[sheet]: https://github.com/veritaschain/vap-spec/blob/2b67abdbdaeb57c2b9ee1bebe2bc69bd70d775d5/experiments/decision-and-outcome-worksheet.md
+[spec]: https://github.com/veritaschain/vap-spec/blob/2b67abdbdaeb57c2b9ee1bebe2bc69bd70d775d5/spec/v1.2/VAP_Framework_Specification.md

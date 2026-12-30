@@ -417,6 +417,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Whose licence is on the wall?](./disclosures/2026-12-30-vap-money-transmission.md)
+  Check which counter a delegate certificate covers and when the reviewer could verify it.
+  ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#日本語) · [Twelve cases](./experiments/transfer-records/cases.json) · [Checker](./experiments/transfer-records/check.mjs))
+  [Enquiry results](./disclosures/2026-12-30-vap-money-transmission.md#enquiry-results) cover 22 money services and payments contacts.
+
 - [The pharmacy record says “inactive.” Did the store close?](./disclosures/2026-12-30-vap-pharmacy-records.md)
   Test what an AI summary can infer from the status, date and reason for a change.
   ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#日本語) · [Ten cases](./experiments/pharmacy-records/cases.json) · [Checker](./experiments/pharmacy-records/check.mjs))
