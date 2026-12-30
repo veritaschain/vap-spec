@@ -1056,6 +1056,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Why did the word search find a logo?](./disclosures/2026-12-27-vap-ip-records.md#why-did-the-word-search-find-a-logo)
   Compare the recorded type and representation when two marks share a search term.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#文字検索でロゴが見つかるのはなぜか)).
+  [Do two search results show two registrations?](./disclosures/2026-12-27-vap-ip-records.md#do-two-search-results-show-two-registrations)
+  Trace both records to the register before counting a second registration.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#検索結果が2件あれば登録も2件あるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -1256,6 +1259,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the cost of each service stay the same?](./disclosures/2026-12-24-vap-accountancy-charities.md#did-the-cost-of-each-service-stay-the-same)
   Compare the estimate with the invoice even when both total 500.
   ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#合計が同じでもサービス別の費用は変わったか)).
+  [What changed when the total stayed the same?](./disclosures/2026-12-24-vap-accountancy-charities.md#what-changed-when-the-total-stayed-the-same)
+  Recalculate the total and check the cited quantity and unit price separately.
+  ([日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#合計が同じでも数量と単価は一致するか)).
 - [Does the review cover the revised drawing?](./disclosures/2026-12-24-vap-professional-review.md)
   The reviewer checked B. The contractor received A. Both drawings carried the same AI summary.
   [日本語](./disclosures/2026-12-24-vap-professional-review.md#日本語) ·

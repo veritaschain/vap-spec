@@ -559,6 +559,25 @@ had already acknowledged receipt. Staff at **15 offices** had replied,
 notice. The **1** unresolved delivery failure is included in the 40.
 VSO made **130 transmissions** (129 emails and 1 form).
 
+## Do two search results show two registrations?
+
+An office that had sent an automatic receipt pointed VSO to public
+registers and downloadable data. The reply identified sources to consult.
+It left open how to link records across editions.
+
+In a fictional example, a register and a search export display different
+names for the issuing office. Both show the word mark M17. Keep the office name
+as printed, the registration number, the event date and the date of
+each export. Check whether both sources link to the same register entry.
+If they do, count that registration once. If the only match is the text
+“M17”, leave the number of registrations open.
+
+At **15:58 JST on 30 December 2026**, **55 messages** concerned **40 of
+109 offices**, including delivery reports. Staff at **16 offices** had
+replied, **9** had issued receipt references and **69** had sent no reply
+or notice. The **1** unresolved delivery failure is included in the 40.
+VSO made **130 transmissions** (129 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -1009,6 +1028,20 @@ VSOの送信はメール127通とフォーム1件の**計128件**です。
 **2026年12月30日0時06分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する54通**です。
 今回の窓口からは先に受付通知が届いていました。担当者から回答があったのは**15窓口**、
 受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
+未解消の配信失敗**1件**は40窓口に含めています。VSOの送信はメール129通とフォーム1件の**計130件**です。
+
+### 検索結果が2件あれば登録も2件あるか
+
+先に自動受付を送っていた窓口から、公開登録簿やダウンロードできるデータの案内がありました。
+参照先は分かりましたが、版をまたいで記録を結び付ける方法は未確認です。
+
+架空の例で、登録簿と検索結果の出力には発行機関の名称が異なる表記で載り、
+どちらにも文字商標「M17」があります。機関名を原表記のまま残し、登録番号、記録された
+出来事の日付、各データの出力日を控えます。両方が登録簿の同じ項目を参照していれば、
+登録は1件と数えます。「M17」という文字だけが一致する場合、登録件数は未確定とします。
+
+**2026年12月30日15時58分**（日本時間）時点で、配信報告を含む受信は**109窓口中40窓口に関する55通**です。
+担当者から回答があったのは**16窓口**、受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
 未解消の配信失敗**1件**は40窓口に含めています。VSOの送信はメール129通とフォーム1件の**計130件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
