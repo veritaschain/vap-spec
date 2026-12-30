@@ -417,6 +417,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
+  Count a base permit once, retain the add-on and check the date it applied.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#日本語))
+  [Enquiry results](./disclosures/2026-12-30-vap-alcohol-licensing.md#enquiry-results) cover 61 alcohol licensing desks in four countries.
+
+- [Did the trade mark change when the office changed its name?](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md)
+  Compare two editions of a Latvian register and keep the publisher’s name separate from the identity of the mark.
+  ([日本語](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md#日本語))
+
 - [Why did the dealer disappear from the search results?](./disclosures/2026-12-30-vap-vehicle-dealers.md)
   Change one search filter on a fixed set of records. Check whether an AI summary can tell a missing row from a change in license status.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#日本語))
