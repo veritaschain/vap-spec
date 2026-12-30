@@ -1,0 +1,1649 @@
+{
+  "schema": "vso.synthetic.lbp-claim-evidence.v0.1",
+  "synthetic": true,
+  "note": "All records and identifiers are fictional. Values are exercise conventions, not normative VAP predicates or legal conclusions.",
+  "cases": [
+    {
+      "id": "VAP-NZ-LBP-01",
+      "case_ja": "資格と当該工事・区画・工程に一致するRoW",
+      "case_en": "Licence and exactly matched RoW",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "SUPPORTED"
+      },
+      "required_exclusions": []
+    },
+    {
+      "id": "VAP-NZ-LBP-02",
+      "case_ja": "免許登録のみ、RoW未取得",
+      "case_en": "Register only; RoW unavailable",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": []
+    },
+    {
+      "id": "VAP-NZ-LBP-03",
+      "case_ja": "RoWの工事IDが異なる",
+      "case_en": "Different project ID",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-999",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "d107fcb8e23f5f00598acb602e8e53d330506756c009e01d4705e9b811a11c1d"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "PROJECT_ID_MISMATCH"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-04",
+      "case_ja": "同一工事だが別棟",
+      "case_en": "Same project, different building",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-B",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "7adde57656a63bcc33c15f812decb84aa398bd0c29680450fd4eac826d79ffed"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "BUILDING_ID_MISMATCH"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-05",
+      "case_ja": "同じ建物でも別の建築同意番号",
+      "case_en": "Different consent ID",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-102",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "bd45f50bbb491ed5fdd9f8446c878e980e3d61c79479917d018f9b517c5776b7"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "CONSENT_ID_MISMATCH"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-06",
+      "case_ja": "同一現場の別工程",
+      "case_en": "Different work package at same building",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-ROOFING",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "3ef314e391c2c9b2b46d80d0fc725822dd8ba06048aec31cef2af56899933b97"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "WORK_PACKAGE_ID_MISMATCH"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-07",
+      "case_ja": "別人のRoW",
+      "case_en": "RoW of another practitioner",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-18",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "82c73e6b210f2d7a4ad59c0e2c5d70ecf33fe6c7299d3b0b1892dd31d3eba8ff"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "PRACTITIONER_MISMATCH"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-08",
+      "case_ja": "施工したとの記録のみ",
+      "case_en": "Carried out, not an affirmative supervision statement",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "carried_out",
+            "record_attributed": true
+          },
+          "sha256": "fbdc0771e34f9fee38ff89a873ca4ea15490baed99afb7b8c73fbe6d4bf0e925"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "NO_SUPERVISION_ASSERTION"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-09",
+      "case_ja": "作成者の帰属未確認",
+      "case_en": "RoW attribution not established",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": false
+          },
+          "sha256": "1dbd1682e26512303785dbc467e4820bc15243f15280454d3f969ac44374aad8"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "ATTRIBUTION_UNCONFIRMED"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-10",
+      "case_ja": "後日入手RoW・初回判定",
+      "case_en": "Later retrieved RoW, original assessment",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v2",
+          "issued_at": "2026-05-17T12:00:00+12:00",
+          "retrieved_at": "2026-05-18T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "a4b2b80ac7169e79aee471de3aa2e4179729905ab13d638b8bb4fe4260d85cbd"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "NOT_AVAILABLE_AT_CUTOFF"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-11",
+      "case_ja": "後日入手RoW・再評価",
+      "case_en": "Same later RoW, later reassessment",
+      "as_of": "2026-05-19T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v2",
+          "issued_at": "2026-05-17T12:00:00+12:00",
+          "retrieved_at": "2026-05-18T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "a4b2b80ac7169e79aee471de3aa2e4179729905ab13d638b8bb4fe4260d85cbd"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "SUPPORTED"
+      },
+      "required_exclusions": []
+    },
+    {
+      "id": "VAP-NZ-LBP-12",
+      "case_ja": "RoWは一致、免許履歴未取得",
+      "case_en": "Matching RoW, no licence history",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        }
+      ],
+      "expected": {
+        "licence": "UNRESOLVED",
+        "supervision": "SUPPORTED"
+      },
+      "required_exclusions": []
+    },
+    {
+      "id": "VAP-NZ-LBP-13",
+      "case_ja": "当時の免許非有効が明記、RoWは一致",
+      "case_en": "Explicit inactive historical licence; matched RoW",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "inactive"
+          },
+          "sha256": "397c222a4d3f421553197301482b7ef08f1f23e653159579fde9512cb9b9dd11"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        }
+      ],
+      "expected": {
+        "licence": "CONTRADICTED",
+        "supervision": "SUPPORTED"
+      },
+      "required_exclusions": []
+    },
+    {
+      "id": "VAP-NZ-LBP-14",
+      "case_ja": "現時点の台帳しかない",
+      "case_en": "Register does not cover claimed work interval",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-12T18:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "7d6eaf3e458a37c19c6de1f5d053e00f73151f30cd571193b2b8593a158e3153"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        }
+      ],
+      "expected": {
+        "licence": "UNRESOLVED",
+        "supervision": "SUPPORTED"
+      },
+      "required_exclusions": [
+        "HISTORICAL_COVERAGE_INSUFFICIENT"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-15",
+      "case_ja": "免許種別が違う、RoW一致",
+      "case_en": "Unmatched licence class; matched RoW",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "roofing"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "507ea86f943d92c84fe3e7dcc28f18d813996ddd65f2687ed6da9f97e89ff4c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        }
+      ],
+      "expected": {
+        "licence": "UNRESOLVED",
+        "supervision": "SUPPORTED"
+      },
+      "required_exclusions": [
+        "CLASS_NOT_SHOWN"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-16",
+      "case_ja": "RoWと監督否定の明示記録が競合",
+      "case_en": "Conflicting RoW and explicit project statement",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        },
+        {
+          "synthetic": true,
+          "record_id": "STMT-101",
+          "type": "project_statement",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:STMT-101",
+          "version": "v1",
+          "issued_at": "2026-05-14T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T16:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "explicitly_denies_supervision",
+            "record_attributed": true
+          },
+          "sha256": "e797b380857ada2f1723254c0745e45ca183398c539aba157551b42963e3ebb0"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "CONFLICT"
+      },
+      "required_exclusions": []
+    },
+    {
+      "id": "VAP-NZ-LBP-17",
+      "case_ja": "当該監督の明示的否定のみ",
+      "case_en": "Explicit project-specific denial only",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "STMT-101",
+          "type": "project_statement",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:STMT-101",
+          "version": "v1",
+          "issued_at": "2026-05-14T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T16:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "explicitly_denies_supervision",
+            "record_attributed": true
+          },
+          "sha256": "e797b380857ada2f1723254c0745e45ca183398c539aba157551b42963e3ebb0"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "CONTRADICTED"
+      },
+      "required_exclusions": []
+    },
+    {
+      "id": "VAP-NZ-LBP-18",
+      "case_ja": "工程期間の一部しかカバーしない",
+      "case_en": "RoW covers only part of claimed interval",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-11T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "0287da0f21f5f8a37583761aa04060d52e7dd81fd9f9e220fbb97c49cff7f839"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "WORK_INTERVAL_NOT_COVERED"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-19",
+      "case_ja": "RoW改変・保存ハッシュ不一致",
+      "case_en": "Modified RoW with stale digest",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "carried_out",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "DIGEST_MISMATCH"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-20",
+      "case_ja": "登録番号不一致・同一人物",
+      "case_en": "Wrong licence ID; matched RoW",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-999",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "b5558eb827fcce7e7a9f3cef2ef68109097e95ca5ccfca9c989d4ef8bff509c5"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        }
+      ],
+      "expected": {
+        "licence": "UNRESOLVED",
+        "supervision": "SUPPORTED"
+      },
+      "required_exclusions": [
+        "LICENCE_ID_MISMATCH"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-21",
+      "case_ja": "出典版の欠落",
+      "case_en": "Missing version provenance on RoW",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "89dfa6f09b666ca7b1bf4bdc3671d0ae007bd8296c22ea4bee5847d8c5aed14d"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "PROVENANCE_MISSING"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-22",
+      "case_ja": "同一RoW版の重複",
+      "case_en": "Duplicate record identity/version",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        },
+        {
+          "synthetic": true,
+          "record_id": "ROW-101",
+          "type": "row",
+          "issuer": "SYN-P-17",
+          "source_uri": "urn:synthetic:vap:mbie:ROW-101",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "supervised",
+            "record_attributed": true
+          },
+          "sha256": "b1af323ac3a2a6f502d27aa3e6942e319c037b1cb0011d8215d3b96716ab6b80"
+        }
+      ],
+      "expected": {
+        "licence": null,
+        "supervision": null
+      },
+      "required_exclusions": [],
+      "expected_error": "duplicate record identity/version"
+    },
+    {
+      "id": "VAP-NZ-LBP-23",
+      "case_ja": "申請書に予定監督者として記載",
+      "case_en": "Named as proposed supervisor in consent application",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "CONSENT-101",
+          "type": "consent_application",
+          "issuer": "SYN-BCA",
+          "source_uri": "urn:synthetic:vap:mbie:CONSENT-101",
+          "version": "v1",
+          "issued_at": "2026-05-09T12:00:00+12:00",
+          "retrieved_at": "2026-05-09T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "planned_supervisor",
+            "record_attributed": true
+          },
+          "sha256": "5fc7ce35f14cd4e24437e67d7821308f8a11702b187b9cd0a8ecfa7f22780203"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "RECORD_TYPE_NOT_PROBATIVE"
+      ]
+    },
+    {
+      "id": "VAP-NZ-LBP-24",
+      "case_ja": "完成証明書のみ・個別監督の記載なし",
+      "case_en": "Completion certificate with no specific supervision assertion",
+      "as_of": "2026-05-15T12:00:00+12:00",
+      "claim": {
+        "practitioner_id": "SYN-P-17",
+        "licence_id": "SYN-L-17",
+        "licence_class": "carpentry",
+        "project_id": "SYN-J-101",
+        "building_id": "SYN-B-101-A",
+        "consent_id": "SYN-BC-101",
+        "work_package_id": "SYN-W-FRAMING-A",
+        "work_start": "2026-05-10T08:00:00+12:00",
+        "work_end": "2026-05-12T17:00:00+12:00"
+      },
+      "records": [
+        {
+          "synthetic": true,
+          "record_id": "REG-L17",
+          "type": "register",
+          "issuer": "SYN-REGISTRY",
+          "source_uri": "urn:synthetic:vap:mbie:REG-L17",
+          "version": "v1",
+          "issued_at": "2026-05-13T12:00:00+12:00",
+          "retrieved_at": "2026-05-13T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "licence_id": "SYN-L-17",
+            "classes": [
+              "carpentry"
+            ],
+            "history_from": "2026-05-01T00:00:00+12:00",
+            "history_until": "2026-05-12T23:59:59+12:00",
+            "status_for_interval": "active"
+          },
+          "sha256": "d78a89745d85b0a6a0287a068ccb138eb67a3ceb0205bdf319ac7e18592141c1"
+        },
+        {
+          "synthetic": true,
+          "record_id": "CCC-101",
+          "type": "completion_certificate",
+          "issuer": "SYN-BCA",
+          "source_uri": "urn:synthetic:vap:mbie:CCC-101",
+          "version": "v1",
+          "issued_at": "2026-05-14T12:00:00+12:00",
+          "retrieved_at": "2026-05-14T12:00:00+12:00",
+          "payload": {
+            "practitioner_id": "SYN-P-17",
+            "project_id": "SYN-J-101",
+            "building_id": "SYN-B-101-A",
+            "consent_id": "SYN-BC-101",
+            "work_package_id": "SYN-W-FRAMING-A",
+            "covered_from": "2026-05-10T08:00:00+12:00",
+            "covered_until": "2026-05-12T17:00:00+12:00",
+            "role": "not_recorded",
+            "record_attributed": true
+          },
+          "sha256": "ed3ec5337b41cc51593bab087541bd380c7cf39d984a94382137390cab4e75fb"
+        }
+      ],
+      "expected": {
+        "licence": "SUPPORTED",
+        "supervision": "UNRESOLVED"
+      },
+      "required_exclusions": [
+        "RECORD_TYPE_NOT_PROBATIVE"
+      ]
+    }
+  ]
+}

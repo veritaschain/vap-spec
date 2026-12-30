@@ -1,0 +1,35 @@
+name: Synthetic building-work record review
+on:
+  pull_request:
+    paths:
+      - 'experiments/lbp-row-review/**'
+      - 'disclosures/2026-12-30-vap-lbp-row-evidence.md'
+      - '.github/workflows/lbp-row-review.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/lbp-row-review/**'
+      - 'disclosures/2026-12-30-vap-lbp-row-evidence.md'
+      - '.github/workflows/lbp-row-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check fictional licence and work claims independently
+        working-directory: experiments/lbp-row-review
+        run: |
+          python -W error -m unittest -v
+          python -O -W error -m unittest -v
+          python -W error verify.py
+          python generate_cases.py
+          git diff --exit-code -- cases.json
