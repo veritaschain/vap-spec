@@ -58,6 +58,23 @@ On 30 December 2026, VSO sent one question to each of **45 desks**. The question
 
 Thirteen notices acknowledged receipt or provided routine guidance. New York City’s automated message directed enquiries to a form. The [public FAQ][portal] answered the visibility question, so we did not resubmit. At the cutoff, we had seen no staff replies or delivery failures for this group. These figures do not establish delivery to every desk, formal acceptance, technical evaluation or endorsement.
 
+## What did the permit cover?
+
+A staff member explained how to request public records. VSO thanked
+the office and clarified that the example was fictional. VSO filed
+no records request. The reply identified a procedure and left the
+question about permit types open.
+
+Add a permit to modernise elevator A to the example above. A reviewer
+can identify the device and the authorised work. To say the operator
+could run A on a particular date, look for a record that covers
+operation of A on that date. Until then, leave that claim unverified.
+
+By **10:06 JST on 30 December 2026**, staff at **1 of 45 desks** had
+replied. **14** other desks had sent only automatic notices. For **30**,
+VSO had seen no reply or failure notice. VSO sent **46 emails**
+(45 enquiries and 1 reply).
+
 ## 日本語
 
 ### 同じ住所のエレベーター2基。検査を受けたのはどちらか
@@ -115,6 +132,19 @@ Thirteen notices acknowledged receipt or provided routine guidance. New York Cit
 | **合計** | **45** | **14** |
 
 日本時間8時59分49秒時点で、受信確認や定型の案内が13通、ニューヨーク市から専用フォームの案内が1通届いた。市の[公開FAQ][portal]で表示範囲を確認できたため、同じ質問の再送は見送った。この45通について担当者の回答と不達通知は届いていない。全件の到達、正式受理、技術評価、推奨はいずれも確認されていない。
+
+### 許可の対象は改修か運転か
+
+担当者から公文書の請求方法について案内があった。VSOはお礼を伝え、架空の事例だと説明した。
+公文書の請求は行っていない。確認できたのは請求手続きで、許可の種類を見分ける方法は未確認である。
+
+冒頭の例にエレベーターAの改修許可を追加する。対象機器と許可された工事は特定できる。
+ある日にAの運転が認められていたと書くには、その日のAの運転を対象とする記録を探す。
+それが見つかるまでは運転の許可を未確認とする。
+
+**2026年12月30日10時06分**（日本時間）までに、**45窓口中1窓口**から担当者の返信があった。
+ほかに自動通知のみが**14窓口**、返信も配信失敗通知もないのが**30窓口**である。
+VSOの送信は照会45通と返信1通の**計46通**である。
 
 [device]: https://www.nyc.gov/site/buildings/safety/elevator-frequently-asked-questions.page
 [portal]: https://www.nyc.gov/site/buildings/industry/dob-now-safety-elevator-faqs.page

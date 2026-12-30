@@ -130,6 +130,26 @@ automatic notices, **1** had sent a timing notice of uncertain origin
 and **68** had sent no reply or failure notice. VSO sent **96 emails**
 (92 enquiries and 4 replies).
 
+## When did the new provider take over?
+
+A licensing team pointed VSO to public guidance on changing providers.
+VSO thanked the team and explained how it would distinguish the date
+of the application from the date the licence amendment took effect.
+
+In the fictional example, the service keeps the same licence number.
+The application names the incoming provider on 3 May. A later amendment
+names that provider with effect from 18 May. Use 18 May for the change.
+If only the application is available, leave the effective date open.
+The number links the records but cannot tell the reviewer when the
+provider changed.
+
+By **10:06 JST on 30 December 2026**, **4 of 92 offices** had sent
+**5 staff replies**. The latest office had already acknowledged the
+enquiry automatically. **19** offices had sent only automatic notices,
+**1** had sent a timing notice of uncertain origin and **68** had sent
+no reply or failure notice. VSO sent **97 emails** (92 enquiries and
+5 replies).
+
 ## 日本語
 
 ### 検査担当者が改善を確認したのはどちらか
@@ -239,6 +259,21 @@ VSOは架空の事例への回答を待っています。家庭での保育に�
 お礼に対する回答時期の自動案内は担当者の返信に含めません。自動通知のみが**20窓口**、
 自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**68窓口**です。
 VSOの送信は照会92通と返信4通の**計96通**です。
+
+### 新しい事業者への変更はいつ有効になったか
+
+許可担当の窓口から事業者変更に関する公開資料の案内がありました。VSOはお礼を伝え、
+申請日と許可の変更が有効になった日を区別して扱うと説明しました。
+
+架空の例では、事業者が変わっても許可番号は同じです。5月3日付の申請書に新事業者が記載され、
+後から届いた変更通知では5月18日から新事業者に切り替わると明記されています。
+この場合の変更日は5月18日です。申請書しかなければ、変更日は未確認とします。
+許可番号で二つの資料を結び付けることはできますが、番号から変更日は分かりません。
+
+**2026年12月30日10時06分**（日本時間）までに、**92窓口中4窓口**から担当者の返信が**計5通**届きました。
+今回の窓口からは先に自動受信確認が届いていました。自動通知のみが**19窓口**、
+自動送信か不明な回答時期の案内が**1窓口**、返信も配信失敗通知もないのが**68窓口**です。
+VSOの送信は照会92通と返信5通の**計97通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/eccb317e82569068773f3c2cef045be4c3a3ab4f/experiments/decision-and-outcome-worksheet.md

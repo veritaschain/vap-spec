@@ -416,6 +416,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Trace one inspection through two report versions and a later correction filing.
   ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#日本語))
   [Enquiry results](./disclosures/2026-12-30-vap-elevator-records.md#enquiry-results) cover 45 elevator and building oversight desks in five jurisdictions.
+  [What did the permit cover?](./disclosures/2026-12-30-vap-elevator-records.md#what-did-the-permit-cover)
+  A permit for work on a device leaves permission to operate it unverified.
+  ([日本語](./disclosures/2026-12-30-vap-elevator-records.md#許可の対象は改修か運転か)).
 
 - [Who sponsored the loan originator when the quote went out?](./disclosures/2026-12-29-vap-mortgage-sponsorship.md)
   Compare a sponsorship request with a later approval and test what the reviewer knew at dispatch.
@@ -821,6 +824,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What does the listing show?](./disclosures/2026-12-27-vap-child-care-oversight.md#what-does-the-listing-show)
   A directory lists an exempt programme. An active licence claim needs its own evidence.
   ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#免除の一覧から許可の有効性は分かるか)).
+  [When did the new provider take over?](./disclosures/2026-12-27-vap-child-care-oversight.md#when-did-the-new-provider-take-over)
+  If the licence number stays the same, which record dates the change of provider?
+  ([日本語](./disclosures/2026-12-27-vap-child-care-oversight.md#新しい事業者への変更はいつ有効になったか)).
 
 - [Was the registration active on 12 May?](./disclosures/2026-12-27-vap-nursing-registration.md)
   Two searches show the same nurse as active. A later correction changes
