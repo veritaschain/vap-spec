@@ -153,6 +153,28 @@ reply. **13** desks sent automatic notices only, **1** email failed
 and delivery to **37** remained unconfirmed. VSO sent **63 emails**
 (57 enquiries and 6 replies).
 
+## What do the date and the licence number identify?
+
+**Temporary authority.** A staff reply followed an automatic notice.
+The office explained that the deadline for supplying missing material
+does not set the duration of temporary authority. A search result can
+show that the business operates. Open the licence record to check its
+status. If the only date available is the start of temporary authority,
+leave the issue date of the full licence unknown.
+
+**Agency licence.** The office that supplied the list clarified the
+number column. The number refers to an agency licence. The office
+tracks each person separately under the agency. Group the rows by
+business name before counting people. A separate row alone cannot
+establish a separate agency or a personal licence.
+
+VSO thanked both offices and closed both enquiries. By **04:03 JST on 1 January 2027**,
+staff at **7 of 57 desks** had sent **9 messages**,
+including the earlier courtesy. The clarification adds a message
+from a desk already counted. **12** desks sent automatic notices only,
+**1** email failed and delivery to **37** remained unconfirmed. VSO
+sent **65 emails** (57 enquiries and 8 replies).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -284,6 +306,24 @@ VSOの送信は照会57通と返信6通の**計63通**だった。
 回答済みの窓口からの挨拶が含まれ、新たな根拠の提示はなかった。照会は終了したままとし、
 VSOは追加の返信を送っていない。自動通知のみは**13窓口**、不達は**1通**、到達未確認は
 **37窓口**だった。VSOの送信は照会57通と返信6通の**計63通**だった。
+
+### 日付と免許番号はそれぞれ何を示すか
+
+**仮許可。** 自動受付の後に担当者から回答が届いた。不足書類の提出期限から
+仮許可の有効期間は決まらない。検索結果で事業者の営業状況が分かっても、
+免許の状態は免許の詳細記録で確認する。仮許可の開始日しか分からなければ、
+正式免許の発行日は未確認とする。
+
+**事業者免許。** 一覧を提供した窓口から、番号欄は事業者の免許番号を示すと
+説明があった。窓口は事業者ごとに所属する個人を区別して管理している。
+人数を数えるときは事業者名で行をまとめる。行が別というだけでは、
+事業者が異なるとも、個人に免許が発行されたとも判断できない。
+
+VSOは両窓口にお礼を伝え、両件の照会を終えた。**2027年1月1日4時03分**（日本時間）
+までに、**57窓口中7窓口**から先の挨拶を含めて担当者の連絡が**9通**届いた。
+番号欄の説明は回答済みの窓口からの続報として通数だけを加えた。
+自動通知のみは**12窓口**、不達は**1通**、到達未確認は**37窓口**だった。
+VSOの送信は照会57通と返信8通の**計65通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence

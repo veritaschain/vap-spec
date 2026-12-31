@@ -438,6 +438,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the trade name apply on the receipt date?](./disclosures/2026-12-30-vap-money-transmission.md#did-the-trade-name-apply-on-the-receipt-date)
   A directory can link a trade name to a licence today. Look for a dated record covering the earlier receipt.
   ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#領収書の発行日にその屋号を使っていたか)).
+  [Did the same party control the company throughout?](./disclosures/2026-12-30-vap-money-transmission.md#did-the-same-party-control-the-company-throughout)
+  A company can keep its name and licence number when control changes.
+  ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#期間を通じて同じ者が会社を支配していたか)).
 
 - [The pharmacy record says “inactive.” Did the store close?](./disclosures/2026-12-30-vap-pharmacy-records.md)
   Test what an AI summary can infer from the status, date and reason for a change.
@@ -486,6 +489,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the follow-up change the finding?](./disclosures/2026-12-30-vap-credential-renewals.md#did-the-follow-up-change-the-finding)
   A courtesy reply increases the message count while the number of responding desks stays the same.
   ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#続報で判定は変わったか)).
+  [What do the date and the licence number identify?](./disclosures/2026-12-30-vap-credential-renewals.md#what-do-the-date-and-the-licence-number-identify)
+  Check the full licence date in the licence record and the holder in the agency list.
+  ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#日付と免許番号はそれぞれ何を示すか)).
 
 - [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
   Count a base permit once, retain the add-on and check the date it applied.
@@ -1734,6 +1740,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which payment does the decision cover?](./disclosures/2026-12-16-vap-enquiries.md#which-payment-does-the-decision-cover)
   A reviewer can verify the issuer while the link between the record and a payment remains uncertain.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定記録はどの支払いに対応するか)).
+  [Why did the payment stop?](./disclosures/2026-12-16-vap-enquiries.md#why-did-the-payment-stop)
+  Record what the reviewer could establish and what the payment system did.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#支払いを止めた理由は何か)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).

@@ -108,6 +108,23 @@ replies**, including the earlier referral. **1** sent only an automatic
 confirmation and delivery to **18** remained unconfirmed. VSO sent
 **25 emails** (21 enquiries and 4 replies) and submitted **1 form**.
 
+## Did the same party control the company throughout?
+
+An office explained that its public licence search gives an incomplete
+history of control. A company can keep its legal name and identifiers
+through a change in control. VSO thanked the office and closed the enquiry.
+
+In the exercise, the same name and licence number appear at the start
+and end of a period. Use them to match the company across records.
+To establish continuous control, look for dated evidence of who held
+control and which intervals each record covers. If a gap remains,
+leave continuity unverified.
+
+By **04:03 JST on 1 January 2027**, **4 of 22 desks** had sent
+**5 staff replies**, including the earlier referral. **1** sent only an automatic
+confirmation and delivery to **17** remained unconfirmed. VSO sent
+**26 emails** (21 enquiries and 5 replies) and submitted **1 form**.
+
 ## 日本語
 
 ### 店頭に掲示された証明書は、誰の免許を示すか
@@ -184,6 +201,21 @@ VSOは照会21通と返信3通の**計24通**を送り、別にフォームで**
 **2027年1月1日2時02分**（日本時間）までに、**22窓口中3窓口**から先の取次ぎを含めて
 担当者の返信が**4通**ありました。自動受付のみは**1窓口**、到達未確認は**18窓口**です。
 VSOは照会21通と返信4通の**計25通**を送り、別にフォームで**1件**提出しました。
+
+### 期間を通じて同じ者が会社を支配していたか
+
+担当者によると、公開の免許検索では支配関係の履歴をすべて確認できません。
+会社を支配する者が変わっても、法人名や識別番号が変わらない場合があります。
+VSOはお礼を伝え、この照会を終えました。
+
+演習では、期間の初めと終わりに同じ法人名と免許番号が記載されています。
+これらを使って両記録の会社を照合します。支配関係の継続を確認するには、
+誰がいつ会社を支配していたかを示す日付入りの資料を探し、各資料がどの期間を
+カバーするかを調べます。空白期間が残れば、継続の有無は未確認とします。
+
+**2027年1月1日4時03分**（日本時間）までに、**22窓口中4窓口**から先の取次ぎを含めて
+担当者の返信が**5通**ありました。自動受付のみは**1窓口**、到達未確認は**17窓口**です。
+VSOは照会21通と返信5通の**計26通**を送り、別にフォームで**1件**提出しました。
 
 [nc]: https://nccob.nc.gov/financial-institutions/money-transmitters/money-transmitter-frequently-asked-questions
 [app]: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/

@@ -1195,6 +1195,20 @@ decision record so the reviewer can check the link directly.
 These are proposed outcomes. The public exchanges and their email
 notifications leave the institutional enquiry and pilot counts unchanged.
 
+## Why did the payment stop?
+
+A follow-up in the public discussion proposed recording the evidence
+assessment separately from the action taken. If the reviewer cannot
+identify the issuer of the decision record, the system may withhold
+payment. Whether the payment conflicts with the underlying authority
+remains **indeterminate**.
+
+For the proposed review, identify who maintains the link between a
+payment and its authorisation, who checks that link independently and
+who handles unresolved cases. Replaying the same decision alone cannot
+answer those questions. This discussion adds no test result, institutional
+reply or pilot.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -2654,6 +2668,16 @@ VSOは公開されたリリースノートを読み、評価用パッケージ�
 検証済みの判定記録に同じ一意の識別子を入れる対照例が提案された。
 
 いずれも提案段階の想定結果である。公開討議とそのメール通知で機関への照会件数や試行件数は変わらない。
+
+### 支払いを止めた理由は何か
+
+公開討議の続報では、証拠から判断できたことと、支払いシステムが取った措置を
+分けて記録する案が示された。審査者が判定記録の発行者を特定できない場合、
+システムは支払いを保留し得る。支払いが実際の許可内容に反するかは**判定不能**のままだ。
+
+審査案では、支払いと許可の対応関係を誰が管理し、誰が独立に確認し、未解決の案件を
+誰が引き受けるかを確認する。同じ判定を再現できても、これらの役割は分からない。
+今回の議論による試験結果、機関からの回答、試行件数の追加はない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
