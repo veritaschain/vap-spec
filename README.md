@@ -471,6 +471,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the new status take effect?](./disclosures/2026-12-30-vap-credential-renewals.md#when-did-the-new-status-take-effect)
   Keep the signature date separate from the date a change took effect.
   ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#新しい登録状態はいつから適用されたか)).
+  [Whose licence does the number identify?](./disclosures/2026-12-30-vap-credential-renewals.md#whose-licence-does-the-number-identify)
+  Check the licence class and holder before relying on a number in a list.
+  ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#その番号は誰の免許を示すか)).
 
 - [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
   Count a base permit once, retain the add-on and check the date it applied.
@@ -1661,6 +1664,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What changes when one shared value differs?](./disclosures/2026-12-19-vap-receipt-inputs.md#what-changes-when-one-shared-value-differs)
   Keep the positions fixed and change one value to separate coverage from agreement.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#共通の位置で値が一つ異なると何が変わるか)).
+  [How much of each log did we compare?](./disclosures/2026-12-19-vap-receipt-inputs.md#how-much-of-each-log-did-we-compare)
+  Show the denominator for each log alongside the count of matching values.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#各ログのどこまで照合できたか)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).

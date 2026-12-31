@@ -110,6 +110,23 @@ replied. **13** sent automatic notices only, **1** email failed and
 delivery to **39** remained unconfirmed. VSO sent **61 emails**
 (57 enquiries and 4 replies).
 
+## Whose licence does the number identify?
+
+A licensing office supplied a current list. VSO thanked the office
+and asked whether the number identifies an individual licence,
+an agency licence or another record. That question remains open.
+
+In a fictional example, an agency holds a general business licence.
+A reviewer needs to check whether the agency holds a licence for
+a particular activity. Look for a record that links the issuing
+authority, licence class and holder to the same number. Until that
+link is clear, leave the activity-specific licence unconfirmed.
+
+By **10:00 JST on 31 December 2026**, staff at **5 of 57 desks** had
+replied. **13** sent automatic notices only, **1** email failed and
+delivery to **38** remained unconfirmed. VSO sent **62 emails**
+(57 enquiries and 5 replies).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -208,6 +225,19 @@ VSOは登録状態の変更がいつから有効になるかを照会し、窓�
 **2026年12月31日8時00分**（日本時間）までに、**57窓口中4窓口**から担当者の返信があった。
 自動通知のみは**13窓口**、不達は**1通**、到達未確認は**39窓口**だった。
 VSOの送信は照会57通と返信4通の**計61通**だった。
+
+### その番号は誰の免許を示すか
+
+免許を扱う窓口から現時点の一覧が届いた。VSOはお礼を伝え、記載の番号が個人の免許、
+事業者の免許、その他の記録のどれを示すかを尋ねた。回答を待っている。
+
+架空の例で、一般の営業許可を持つ事業者が、特定の業務に必要な免許も持っているかを調べる。
+同じ番号に対して、発行機関、免許の種類、名義人を結び付ける記録を探す。
+この対応関係が分かるまでは、特定の業務に必要な免許の有無は未確認とする。
+
+**2026年12月31日10時00分**（日本時間）までに、**57窓口中5窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、不達は**1通**、到達未確認は**38窓口**だった。
+VSOの送信は照会57通と返信5通の**計62通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence

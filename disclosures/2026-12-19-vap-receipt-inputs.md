@@ -179,6 +179,25 @@ N, its positions would form a subset of the reference. Changing
 the value at M alone cannot do that. These are worked examples
 for reporting results. VSO did not test a new implementation.
 
+## How much of each log did we compare?
+
+On **31 December 2026**, the author said they planned to include
+the example above in a future draft. VSO thanked the author and
+is waiting to see the wording.
+
+Here is a further example from VSO. Keep the difference at M
+and remove only N. The candidate now contains L and M, a subset
+of the reference positions K, L and M.
+
+| Candidate positions | Reference positions compared | Candidate positions compared | Shared values that agree |
+| --- | ---: | ---: | ---: |
+| L, M, N | 2 of 3 | 2 of 3 | 1 of 2 |
+| L, M | 2 of 3 | 2 of 2 | 1 of 2 |
+
+In the second row, the reviewer checked the entire candidate.
+K is still unassessed and the values at M still differ. These
+figures describe the example only. VSO did not run a verifier.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -348,6 +367,22 @@ VSOは一部だけを照合した結果を次の改訂でどのように示す�
 どちらもKは未評価で、Nは比較対象だけにある。比較対象からNを除けば、
 その位置の集合は基準の部分集合になる。Mの値を変えただけではこの関係は変わらない。
 これは結果の報告例であり、VSOは新しい実装を試験していない。
+
+### 各ログのどこまで照合できたか
+
+**2026年12月31日**、執筆者から、上の例を今後の草案に盛り込む予定との連絡があった。
+VSOはお礼を伝え、文案を待っている。
+
+VSOの追加例では、Mの値が食い違う状態でNだけを除く。
+比較対象に残る位置はLとMで、基準に含まれる位置K、L、Mの部分集合になる。
+
+| 比較対象の位置 | 基準のうち照合した位置 | 比較対象のうち照合した位置 | 共通の位置で値が一致した数 |
+| --- | ---: | ---: | ---: |
+| L、M、N | 3か所中2か所 | 3か所中2か所 | 2か所中1か所 |
+| L、M | 3か所中2か所 | 2か所中2か所 | 2か所中1か所 |
+
+下の行では、比較対象の全位置を照合できた。それでもKは未評価であり、Mの値は食い違う。
+数値はこの例に限ったもので、VSOは検証ソフトを実行していない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 
