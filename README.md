@@ -1461,6 +1461,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the office register the enquiry?](./disclosures/2026-12-25-vap-public-procurement.md#did-the-office-register-the-enquiry)
   An office explained the filing requirements. The question about the affected lot remains open.
   ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#照会は正式に登録されたか)).
+  [Which delivery schedule did the buyer approve?](./disclosures/2026-12-25-vap-public-procurement.md#which-delivery-schedule-did-the-buyer-approve)
+  The price stays the same when monthly deliveries become a single shipment. Check the scope of the approval.
+  ([日本語](./disclosures/2026-12-25-vap-public-procurement.md#発注者が承認したのはどの納入日程か)).
 - [Can a $500 invoice show how many kits arrived?](./disclosures/2026-12-24-vap-accountancy-charities.md)
   Four kits at $125 and two at $250 produce the same total. What would show how many the school received?
   [日本語](./disclosures/2026-12-24-vap-accountancy-charities.md#日本語) ·
@@ -1558,6 +1561,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which time did the receipt test change?](./disclosures/2026-12-16-vap-enquiries.md#which-time-did-the-receipt-test-change)
   VSO changed the signed observation time in memory. By 15:01 JST the totals were 1,157 emails sent and 117 staff replies.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受領証の試験で確認したのはどの時刻か)).
+  [Which model selected the first claim for review?](./disclosures/2026-12-16-vap-enquiries.md#which-model-selected-the-first-claim-for-review)
+  Match the version in the decision log to the approval, then check the order of events.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#最初の保険金請求を審査対象に選んだのはどの版か)).
   [Did approval precede first use?](./disclosures/2026-12-16-vap-enquiries.md#did-approval-precede-first-use)
   The 29 December update brings the total to 115 staff replies from 100 institutions.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回使用より前に承認されたか)).
@@ -1691,6 +1697,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How much of each log did we compare?](./disclosures/2026-12-19-vap-receipt-inputs.md#how-much-of-each-log-did-we-compare)
   Show the denominator for each log alongside the count of matching values.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#各ログのどこまで照合できたか)).
+  [Which receipt results can we compare?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-receipt-results-can-we-compare)
+  Distinguish a failed comparison from a check that never ran. Confirm the inputs before comparing runs.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#受領証の検証結果はどこまで比較できるか)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).

@@ -105,6 +105,26 @@ messages, 28 resends or address changes and 103 follow-ups). Of **936**
 open enquiries, **906** await a first reply and **30** a further reply.
 The count of enquiries with administrative notices remains **152**.
 
+## Which model selected the first claim for review?
+
+VSO clarified the purpose of a 14 December enquiry after a first staff
+reply. The question concerns a simulated insurance workflow. VSO asked
+which channel to use for a technical discussion and awaits guidance.
+It has submitted no application for a trial.
+
+In the example, a model selects claims for manual review. Start with
+the first recorded selection. Which model version did the service use?
+Find the approval for that version and check when it took effect.
+A dated approval for a different version leaves the question open.
+If the versions match, compare the effective time with the selection
+time. Check for gaps in the log before calling this the first use.
+
+By **18:58 JST on 31 December 2026**, **103 of 1,026 institutions** had
+sent **118 staff replies**. VSO sent **1,158 emails** (1,026 initial
+messages, 28 resends or address changes and 104 follow-ups). Of **936**
+open enquiries, **905** await a first reply and **31** a further reply.
+The count of enquiries with administrative notices remains **152**.
+
 ## Which build processed the next batch?
 
 A service rejects a model update. A monitor then sees a worker start the
@@ -1606,6 +1626,24 @@ VSOは照合のために何を保存すべきかを尋ね、案内を待って�
 **2026年12月31日15時01分**（日本時間）までに、**1,026機関中102機関**から担当者の返信が
 **計117通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、追加連絡103通の
 **計1,157通**。回答待ち**936件**のうち、初回返信待ちは**906件**、続報待ちは**30件**。
+事務通知があった照会は引き続き**152件**である。
+
+### 最初の保険金請求を審査対象に選んだのはどの版か
+
+12月14日に始めた照会に担当者から初めて返信が届いた。VSOは、保険業務を想定した
+架空例について技術的な意見交換を希望していると説明し、どの窓口を利用すればよいかを尋ねた。
+現在は案内を待っている。実証実験への申請はしていない。
+
+この例では、担当者による審査が必要な保険金請求をモデルが選ぶ。
+まず記録に残る最初の選別で、サービスがどの版を使ったかを確認する。
+次にその版の承認記録を探し、承認がいつ有効になったかを確かめる。
+別の版の承認日が分かっても、この問いには答えられない。
+版が一致したら、承認の発効時刻と選別時刻を比較する。
+この選別を初回利用と呼ぶ前に、それ以前のログに欠落がないかを確認する。
+
+**2026年12月31日18時58分**（日本時間）までに、**1,026機関中103機関**から担当者の返信が
+**計118通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、追加連絡104通の
+**計1,158通**。回答待ち**936件**のうち、初回返信待ちは**905件**、続報待ちは**31件**。
 事務通知があった照会は引き続き**152件**である。
 
 ### 次のバッチを処理したのはどの版か

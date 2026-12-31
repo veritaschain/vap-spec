@@ -117,6 +117,26 @@ answer on the example, **1** registration issue, **2** automated receipts,
 without a notice. Delivery remained unconfirmed for **49**, including
 the delay. VSO sent **58 emails** to **54 bodies**, including **2** replies.
 
+## Which delivery schedule did the buyer approve?
+
+In VSO’s fictional exercise, the buyer approves monthly deliveries.
+The revised order calls for a single shipment at the same total price.
+An AI summary still labels the order approved.
+
+The exercise assumes the approval covers only the schedule the buyer
+reviewed. Preserve both versions of the order. If the decision names
+only the monthly schedule, report that schedule as approved. Leave
+approval of the single shipment open until a decision covering the
+revised schedule can be shown.
+
+VSO thanked the office that answered this enquiry and closed the exchange.
+By **18:58 JST on 31 December 2026**, the **56** enquiry emails accounted
+for **2** answers on the examples, **1** registration issue, **2** automated
+receipts, **1** form referral, **2** failures, **1** unresolved delay and **47**
+without a reply or notice. Delivery remained unconfirmed for **48**,
+including the delay. VSO sent **59 emails** to **54 bodies**, including
+**3** replies.
+
 ## 日本語
 
 ### 締切が一週間延びたのはどのロットか
@@ -212,6 +232,20 @@ VSOは手続きの説明にお礼を伝えました。正式な依頼は未提�
 **2026年12月28日23時16分**（日本時間）時点で、照会**56通**の内訳は事例への回答**1通**、登録不可の案内**1通**、
 自動受付**2通**、フォーム案内**1通**、配信失敗**2通**、遅延未解消**1通**、通知なし**48通**です。
 遅延分を含めた**49通**が到達未確認です。VSOは**54機関**に返信**2通**を含む**計58通**を送りました。
+
+### 発注者が承認したのはどの納入日程か
+
+VSOの架空例では、発注者が毎月の分納を承認しました。変更後の注文では総額を変えずに
+一括納入に切り替えましたが、AIの要約は引き続き「承認済み」としています。
+
+この演習では、承認は発注者が確認した日程だけに及ぶと仮定します。
+変更前後の注文を両方保存し、決裁記録が毎月の分納だけを指定していれば、その日程を承認済みと報告します。
+一括納入については、変更後の日程を対象にした決裁記録が確認できるまで承認の有無を未確定とします。
+
+VSOは回答した窓口にお礼を伝え、照会を終了しました。
+**2026年12月31日18時58分**（日本時間）時点で、照会**56通**の内訳は事例への回答**2通**、登録不可の案内**1通**、
+自動受付**2通**、フォーム案内**1通**、配信失敗**2通**、遅延未解消**1通**、返信・通知なし**47通**です。
+遅延分を含む**48通**が到達未確認です。VSOは**54機関**に返信**3通**を含む**計59通**を送りました。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/spec/v1.2/VAP_Framework_Specification.md
 [revisions]: https://github.com/veritaschain/vap-spec/blob/bf88d50d6bdc9e0c561042f99ede5117ba9e8766/experiments/publication-review/for-review/revisions.md

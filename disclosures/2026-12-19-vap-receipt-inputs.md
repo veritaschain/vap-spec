@@ -198,6 +198,34 @@ In the second row, the reviewer checked the entire candidate.
 K is still unassessed and the values at M still differ. These
 figures describe the example only. VSO did not run a verifier.
 
+## Which receipt results can we compare?
+
+On **31 December 2026**, an external reviewer reported using a separate
+verifier on VCP examples. The reviewer reported matching roots for the
+original pair of receipts. In a different set, **3** receipts passed
+the digest and signature checks. For a fourth, the digest differed and
+the verifier stopped before checking the signature. Record that signature
+as **not checked**. The reviewer did not assess key authorisation or
+log consistency.
+
+For **24** supplemental cases, VSO calculated SHA-256 over the repository
+bytes of `replay/additional/generate.py` in the receipt proposal at
+`vcp-spec` revision `32776ffd`. The result differed from the digest in
+the report. This leaves the source of the inputs unresolved. It does
+not establish that the generated cases differ. Compare the actual
+input files before drawing conclusions about those cases. VSO checked
+the generator file only and did not run the external verifier.
+
+A separate public comment on the proposed counting criteria raised a
+related question. Which checks ran in each attempt? For example, if a
+report describes **2** runs but provides files only for the first,
+identify the run those files support. List expected, completed and
+skipped checks for each run. Preserve any disagreement between runs
+even when they share a single entry.
+
+These are **2** public comments. Email notifications add no further
+reports. The [enquiry counts][counts] and proposed criteria are unchanged.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -383,6 +411,28 @@ VSOの追加例では、Mの値が食い違う状態でNだけを除く。
 
 下の行では、比較対象の全位置を照合できた。それでもKは未評価であり、Mの値は食い違う。
 数値はこの例に限ったもので、VSOは検証ソフトを実行していない。
+
+### 受領証の検証結果はどこまで比較できるか
+
+**2026年12月31日**、外部の検証者から、別の検証ソフトでVCPの事例を調べたとの報告があった。
+報告によると、元の一組の受領証ではルート値が想定と一致した。別の組では**3件**が
+ダイジェスト照合と署名検証の両方に通った。残る一件ではダイジェストが一致せず、
+署名検証に進む前に処理が止まった。この署名は**未検証**と記録する。
+鍵の使用権限とログの整合性は比較の対象外だった。
+
+追加の**24例**について、VSOは `vcp-spec` の版 `32776ffd` にある受領証提案の
+`replay/additional/generate.py` をリポジトリに保存されたバイト列のまま読み、SHA-256を計算した。
+結果は報告中の値と異なった。入力の生成元が同じかどうかは未確認であり、
+生成した事例自体に差があるとも断定できない。この部分を評価するには、実際に使った入力ファイルを照合する必要がある。
+VSOが確認したのは生成用ファイルだけで、外部の検証ソフトは実行していない。
+
+集計基準案に対する別の公開コメントは、各回で実施した検査の範囲を取り上げた。
+例えば**2回**の実行報告に初回のファイルしか添付されていなければ、その資料が裏付けるのは初回だと明示する。
+予定した検査、実施した検査、省略した検査を実行ごとに記録する。
+同じ項目にまとめる場合でも、実行ごとの結果の食い違いを残す。
+
+公開コメントは**2件**で、メール通知は別の報告に数えない。
+[照会集計][counts-ja]と集計基準案に変更はない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 
