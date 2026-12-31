@@ -1156,6 +1156,45 @@ pairings and whether they are complete.
 Independent evaluation of the new cases remains pending. The comments
 and notifications add no institutional replies or pilot results.
 
+## What do the five new controls test?
+
+On **1 January 2027** (JST), the maintainer reported that the inputs
+were fixed. VSO checked the public release notes and confirmed that
+an evaluation package was available. The release describes **5**
+synthetic controls scored separately from the earlier cases.
+
+| Cases | What the reviewer should check |
+| --- | --- |
+| **2** single changes | Change only the batch or only the agent. Does the reviewer catch each mismatch? |
+| **2** ways to pair agents and batches | Keep the lists fixed. Can the reviewer point to one grant covering the requested combination? |
+| **1** delivery case | The target received a blocked request. A maintenance task wrote to the target. Which evidence ties a write to the request? |
+
+The last case separates a failure to stop dispatch from the question
+of who wrote to the target. Record both findings before assessing
+overall enforcement. VSO has not run the package. The release supplies
+no independent evaluation result.
+
+## Which payment does the decision cover?
+
+In a separate public discussion, a contributor agreed with VSO’s
+expected outcomes for a proposed payment example. In both cases the
+reviewer has verified who issued the decision record. The payment
+amount exceeds the limit in that record.
+
+| Evidence linking the record to the payment | Expected outcome in the example |
+| --- | --- |
+| The reviewer verifies the link through the delivery channel. | The limit applies to this payment. Block it. |
+| Only an unverified delivery label names the payment. | Whether this limit applies remains indeterminate. Withhold release. |
+
+A further comparison raises the limit above the payment amount.
+That removes the conflict over the amount. The label still cannot
+establish which payment the record covers. A proposed control puts
+the same unique identifier in the instruction and the verified
+decision record so the reviewer can check the link directly.
+
+These are proposed outcomes. The public exchanges and their email
+notifications leave the institutional enquiry and pilot counts unchanged.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -2584,6 +2623,37 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 別途確認が必要になる。
 
 追加事例の独立評価はこれからである。コメントと通知は機関からの返信や試行の結果には数えない。
+
+### 追加の五つの事例で何を調べるか
+
+**2027年1月1日**（日本時間）、作成者から入力を確定したとの報告があった。
+VSOは公開されたリリースノートを読み、評価用パッケージの公開を確認した。
+追加された模擬事例は**5件**で、従来の事例とは分けて採点する。
+
+| 事例 | 確認する点 |
+| --- | --- |
+| 一項目だけを変える**2件** | バッチだけ、またはエージェントだけを変えたとき、それぞれの不一致を検出できるか。 |
+| 対応関係を変える**2件** | 両方の一覧を固定したまま、要求されたエージェントとバッチの組み合わせを認める一つの許可を特定できるか。 |
+| 到達を調べる**1件** | 拒否された要求が処理先に届き、保守処理が書き込みを行った。要求と書き込みを結び付ける証拠はあるか。 |
+
+最後の例では、要求の送出を止められなかったことと、誰が書き込んだかを別々に記録してから、
+制御全体を評価する。VSOはパッケージを実行していない。今回の公開に独立評価の結果は含まれない。
+
+### 判定記録はどの支払いに対応するか
+
+別の公開討議で、VSOが提案した支払いの例について、参加者から想定結果への賛同があった。
+どちらの例でも、審査者は判定記録の発行者を確認済みで、支払額はその記録に記載された上限を超えている。
+
+| 記録と支払いの対応を示す証拠 | この例での想定結果 |
+| --- | --- |
+| 審査者が配信経路を通じて対応関係を確認できる。 | この支払いに上限が適用されるため、支払いを拒否する。 |
+| 未検証の配送ラベルにだけ対象の支払いが記されている。 | 上限が適用されるかは判定不能で、支払いの実行を見送る。 |
+
+さらに、上限を支払額より高くした場合を比べる。金額の矛盾は解消するが、ラベルだけでは
+記録がどの支払いに対応するかは確定しない。審査者が直接照合できるよう、支払指図と
+検証済みの判定記録に同じ一意の識別子を入れる対照例が提案された。
+
+いずれも提案段階の想定結果である。公開討議とそのメール通知で機関への照会件数や試行件数は変わらない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

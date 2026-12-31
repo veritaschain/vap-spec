@@ -1728,6 +1728,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which grant covers this operation on this target?](./disclosures/2026-12-16-vap-enquiries.md#which-grant-covers-this-operation-on-this-target)
   Hold the request fixed and change how the grant connects operations to targets.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#この対象への操作を認める許可はどれか)).
+  [What do the five new controls test?](./disclosures/2026-12-16-vap-enquiries.md#what-do-the-five-new-controls-test)
+  Check for one grant covering the whole request. Track delivery and any resulting write separately.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の五つの事例で何を調べるか)).
+  [Which payment does the decision cover?](./disclosures/2026-12-16-vap-enquiries.md#which-payment-does-the-decision-cover)
+  A reviewer can verify the issuer while the link between the record and a payment remains uncertain.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定記録はどの支払いに対応するか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
