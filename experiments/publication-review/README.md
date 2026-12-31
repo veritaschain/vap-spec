@@ -24,6 +24,10 @@ Compare the receipt, write count, expiry and evidence of the check across 14 cas
 Review the same retry at two cutoffs. Compare a refusal with the service history.
 [Results and offline replay / 結果と再現手順](../../disclosures/2026-12-29-vap-withdrawal-review.md)
 
+[Can the next editor retry? / 引き継いだ編集者は再実行できるか](for-review/handoff.md)
+Review ten alternatives after the same timeout. Save one judgment before opening the supplements.
+[Results and SQLite runs / 結果と再現手順](../../disclosures/2026-12-31-vap-handoff.md)
+
 [Did the transaction commit in time? / 編集の確定は期限に間に合ったか](for-review/commits.md)
 Compare two passes over ten cases where the same conditional INSERT stages one row.
 [Results and SQLite runs / 結果と再現手順](../../disclosures/2026-12-30-vap-commit-window.md)

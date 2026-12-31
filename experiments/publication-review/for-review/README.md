@@ -21,6 +21,8 @@ Each case starts afresh, even when the same identifiers appear.
 
 [Commit time and the final grant check / 確定時刻と承認の最終確認](commits.md)
 
+[Investigation after a timeout / タイムアウト後の調査と再実行](handoff.md)
+
 ## Publication
 
 [Original records / 元の記録](publication.json) · [PR #129](https://github.com/veritaschain/vap-spec/pull/129)

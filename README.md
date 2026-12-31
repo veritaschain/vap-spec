@@ -264,6 +264,11 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[A page edit timed out. What can the next editor do?](./experiments/publication-review/for-review/handoff.md)
+Check whether the original can still write before considering a replacement.
+[Worked examples](./disclosures/2026-12-31-vap-handoff.md) ·
+[日本語](./disclosures/2026-12-31-vap-handoff.md#日本語)
+
 [The insert succeeded. Did the edit commit before expiry?](./experiments/publication-review/for-review/commits.md)
 Compare an early history with a later read and a record of the final grant check.
 [Worked examples](./disclosures/2026-12-30-vap-commit-window.md) ·

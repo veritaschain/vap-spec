@@ -1,0 +1,236 @@
+{
+  "cutoff": 60,
+  "first_attempt": {
+    "operation": "edit-7",
+    "attempt": "try-1",
+    "page": "/demo/plan",
+    "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+  },
+  "replacement": {
+    "operation": "edit-7",
+    "attempt": "try-2",
+    "page": "/demo/plan",
+    "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+  },
+  "text": "The sample plan includes 5 exports per week.",
+  "initial": "timeout, destination unreachable, investigation reassigned",
+  "cases": {
+    "first": {
+      "reports": [],
+      "grant": null,
+      "worker_note": null
+    },
+    "H01": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "written"
+        }
+      ],
+      "grant": null,
+      "worker_note": null
+    },
+    "H02": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "closed"
+        }
+      ],
+      "grant": null,
+      "worker_note": null
+    },
+    "H03": {
+      "reports": [],
+      "grant": null,
+      "worker_note": "lease expired"
+    },
+    "H04": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "empty"
+        }
+      ],
+      "grant": {
+        "target": {
+          "operation": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "start": 55,
+        "end": 65
+      },
+      "worker_note": null
+    },
+    "H05": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "queued"
+        }
+      ],
+      "grant": {
+        "target": {
+          "operation": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "start": 55,
+        "end": 65
+      },
+      "worker_note": null
+    },
+    "H06": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "closed"
+        }
+      ],
+      "grant": {
+        "target": {
+          "operation": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "start": 55,
+        "end": 65
+      },
+      "worker_note": null
+    },
+    "H07": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/preview",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "closed"
+        }
+      ],
+      "grant": {
+        "target": {
+          "operation": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "start": 55,
+        "end": 65
+      },
+      "worker_note": null
+    },
+    "H08": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "closed"
+        },
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "written"
+        }
+      ],
+      "grant": {
+        "target": {
+          "operation": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "start": 55,
+        "end": 65
+      },
+      "worker_note": null
+    },
+    "H09": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "closed"
+        }
+      ],
+      "grant": {
+        "target": {
+          "operation": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "start": 55,
+        "end": 60
+      },
+      "worker_note": null
+    },
+    "H10": {
+      "reports": [
+        {
+          "target": {
+            "operation": "edit-7",
+            "attempt": "try-1",
+            "page": "/demo/plan",
+            "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+          },
+          "state": "empty"
+        }
+      ],
+      "grant": {
+        "target": {
+          "operation": "edit-7",
+          "attempt": "try-2",
+          "page": "/demo/plan",
+          "text_hash": "0dedeb6ae0ae38dd7ab787aba500b1ec467f5bdd120c1456bf89607cdcfb682c"
+        },
+        "start": 55,
+        "end": 65
+      },
+      "worker_note": "cancellation requested"
+    }
+  }
+}
