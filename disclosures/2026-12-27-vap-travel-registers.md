@@ -476,6 +476,10 @@ notice of uncertain origin and **62** had no reply or failure notice.
 VSO sent **138 emails** (112 enquiries, 25 replies and 1 resend).
 Delivery of the earlier resend remains unconfirmed.
 
+**31 December 2026, 19:58 JST.** An automatic notice confirmed that the
+receiving team’s case had closed again. It contained no further staff
+comment. VSO sent no reply. The totals above remain unchanged.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -876,6 +880,10 @@ Aについてです。Bも対象だと記すには、Bを特定でき、広告�
 自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
 返信も不達通知もないのは**62窓口**です。VSOの送信は照会112通、返信25通、再送1通の
 **計138通**です。先の再送分の到達は引き続き未確認です。
+
+**2026年12月31日19時58分**（日本時間）時点で、転送先で再開した受付が再び終了したことを
+自動通知で確認しました。担当者の新たなコメントはなく、VSOは返信していません。
+上記の集計に変更はありません。
 
 [register]: https://www.tia.org.hk/en/travel-agents.html
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

@@ -1035,6 +1035,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#転送で終了したのはどの手続きか)).
   [Does an operator account identify the permitted flat?](./disclosures/2026-12-27-vap-travel-registers.md#does-an-operator-account-identify-the-permitted-flat)
   Check the unit named in the permit before carrying a finding from one flat to another.
+  The receiving team’s system later confirmed closure without a further staff reply.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#事業者の登録から許可対象の住戸が分かるか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
