@@ -455,6 +455,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does this number belong to the pharmacy?](./disclosures/2026-12-30-vap-pharmacy-records.md#does-this-number-belong-to-the-pharmacy)
   Use the prefix to choose a search and match the full number to its holder.
   ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#番号の名義は薬局か薬剤師か)).
+  [Where was the pharmacy on the inspection date?](./disclosures/2026-12-30-vap-pharmacy-records.md#where-was-the-pharmacy-on-the-inspection-date)
+  Check the address on the inspection record before using a later directory entry to describe the site.
+  ([日本語](./disclosures/2026-12-30-vap-pharmacy-records.md#検査日に薬局はどこにあったか)).
 
 - [The date on the badge has passed. Is the certificate still active?](./disclosures/2026-12-30-vap-credential-renewals.md)
   Check an AI summary against a dated register entry, then change one reference or observation date.
@@ -509,6 +512,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Who held the licence at that address?](./disclosures/2026-12-30-vap-alcohol-licensing.md#who-held-the-licence-at-that-address)
   Compare successive records for the same address and keep each holder with the dates its record covers.
   ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#その住所で当時の免許名義人は誰か)).
+  [Which record expires at year end?](./disclosures/2026-12-30-vap-alcohol-licensing.md#which-record-expires-at-year-end)
+  Check which registration the date belongs to before assigning an expiry date to the supplier’s licence.
+  ([日本語](./disclosures/2026-12-30-vap-alcohol-licensing.md#年末に期限を迎えるのはどの記録か)).
 
 - [Did the trade mark change when the office changed its name?](./disclosures/2026-12-30-vap-latvia-trade-mark-sources.md)
   Compare two editions of a Latvian register and keep the publisher’s name separate from the identity of the mark.
@@ -1704,6 +1710,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What would a completeness check add?](./disclosures/2026-12-16-vap-enquiries.md#what-would-a-completeness-check-add)
   A reviewer may verify one entry and still lack a way to find other entries in scope.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録一式の完全性を調べると何が分かるか)).
+  [What evidence would resolve the finding?](./disclosures/2026-12-16-vap-enquiries.md#what-evidence-would-resolve-the-finding)
+  Keep the statements fixed and vary what the reviewer can see. Record the evidence needed to resolve each open question.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定を確定するにはどんな証拠が必要か)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).

@@ -130,6 +130,24 @@ enquiry and VSO’s reply. **1 desk** sent automatic notices only
 (**2 messages**) and delivery to **20** remained unconfirmed.
 VSO sent **33 emails** (27 enquiries and 6 replies).
 
+## Where was the pharmacy on the inspection date?
+
+A second office replied about a move. VSO thanked the office and
+closed the enquiry. The earlier example asks when the permit began
+to cover the new address. Here the question is which site an inspector
+visited.
+
+Suppose a register shows the new address in June. The inspection took
+place in March. A move in February and a move in April could produce
+the same June entry. Look for the site address on the March inspection
+record or a dated address history for the same pharmacy. If neither
+identifies the site in March, leave the location unconfirmed.
+
+By **00:58 JST on 1 January 2027**, staff at **7 of 27 desks** had
+replied. **1 desk** sent automatic notices only (**2 messages**).
+Delivery to **19** remained unconfirmed. VSO sent **34 emails**
+(27 enquiries and 7 replies).
+
 ## 日本語
 
 ### 薬局の登録が「非アクティブ」なら、店舗は閉店したのか
@@ -241,6 +259,21 @@ VSOはお礼を伝えました。
 ありました。今回の窓口からは照会時とお礼の後に自動受付も届きました。
 自動通知のみは**1窓口**（**2通**）、到達未確認は**20窓口**です。
 VSOの送信は照会27通と返信6通の**計33通**です。
+
+### 検査日に薬局はどこにあったか
+
+移転について別の窓口からも回答が届きました。VSOはお礼を伝えて照会を終えました。
+先の例では、移転先で許可が有効になった時期を取り上げました。今回は検査員が
+どの店舗を訪れたかを確認します。
+
+六月に検索すると新住所が表示され、検査は三月に行われたとします。移転が二月でも
+四月でも、六月の表示は同じになり得ます。三月の検査記録に記載された所在地か、
+同じ薬局の日付付き住所履歴を調べます。いずれからも検査日の所在地が分からなければ、
+未確認とします。
+
+**2027年1月1日0時58分**（日本時間）までに、**27窓口中7窓口**から担当者の返信が
+ありました。自動通知のみは**1窓口**（**2通**）、到達未確認は**19窓口**です。
+VSOの送信は照会27通と返信7通の**計34通**です。
 
 [ny]: https://www.op.nysed.gov/services/verifications/online-verification-searches
 [tx]: https://www.pharmacy.texas.gov/DBSEARCH/phy_search.asp

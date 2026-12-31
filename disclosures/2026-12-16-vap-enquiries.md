@@ -1123,6 +1123,20 @@ A contributor offered to prepare the paired example above. No result
 is available from that comparison. The follow-up comments and email
 notifications add no institutional replies or pilot results.
 
+## What evidence would resolve the finding?
+
+On **1 January 2027** (JST), a follow-up in the public discussion
+suggested adding a review step to the proposed comparison. Keep the
+statements identical in both cases and change which ones the reviewer
+can discover. For each case, record the finding, the uncertainty and
+what evidence or review would allow the organisation to close the case.
+
+For example, if the reviewer can find both conflicting totals, the
+disagreement is clear. To identify a missing item, the reviewer still
+needs a record placing that item in scope and a copy of the set presented.
+The comparison remains untested by VSO. The comment and its notification
+leave the enquiry and pilot counts unchanged.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -2525,6 +2539,18 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 
 参加者から、前節の比較例を用意するとの申し出があった。比較結果はまだ出ていない。
 続報とそのメール通知は機関からの返信や試行の結果には加えない。
+
+### 判定を確定するにはどんな証拠が必要か
+
+**2027年1月1日**（日本時間）、公開討議で、提案中の比較に審査の手順を加える案が出た。
+両方の事例で申告内容をそろえ、審査者がどの申告を見つけられるかだけを変える。
+それぞれについて、確認できたこと、未確定の点、組織が対応を終えるために必要な
+追加資料や審査を記録する。
+
+例えば、合計件数が異なる二つの申告を確認できれば、食い違いは分かる。
+欠落した項目を特定するには、その項目が対象範囲に含まれると示す記録と、実際に提示された
+資料一式の写しが必要になる。VSOはこの比較をまだ実施していない。コメントとその通知で
+照会件数や試行件数は変わらない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
