@@ -226,6 +226,22 @@ even when they share a single entry.
 These are **2** public comments. Email notifications add no further
 reports. The [enquiry counts][counts] and proposed criteria are unchanged.
 
+## Which comparisons require every proof to match?
+
+On **31 December 2026**, a contributor reported two synthetic checks
+in a public discussion. Both kept the newer root and its signature fixed.
+
+| What changed | What the contributor reported |
+| --- | --- |
+| One inclusion proof covered a different statement. | The proofs still agreed on the newer root. The candidate statement failed the comparison because its digest had to match every inclusion proof. |
+| The consistency proofs started from **3** earlier roots. | Only **1** matched the root the reviewer had already verified. That match sufficed for the comparison with the earlier state. |
+
+Both cases assume that all proofs yield the same newer root. A reader
+missing the candidate statement or the trusted earlier root should
+leave the corresponding comparison open. VSO has not reproduced these
+checks. The discussion adds no institutional reply or implementation
+assessment.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -433,6 +449,20 @@ VSOが確認したのは生成用ファイルだけで、外部の検証ソフ�
 
 公開コメントは**2件**で、メール通知は別の報告に数えない。
 [照会集計][counts-ja]と集計基準案に変更はない。
+
+### すべての証明で一致が必要なのはどの照合か
+
+**2026年12月31日**、公開の議論で、合成データを使った二つの確認例が報告された。
+どちらも新しいルート値とその署名は変えていない。
+
+| 変更点 | 報告された結果 |
+| --- | --- |
+| 包含証明の一つが別の文書を対象としていた。 | 新しいルート値は一致した。対象文書のダイジェストはすべての包含証明と一致する必要があり、この照合には通らなかった。 |
+| 整合性証明が異なる**3個**の旧ルート値を起点としていた。 | 審査者が以前に検証した旧ルート値と一致したのは**1個**だった。その一致で過去の状態との照合には十分だった。 |
+
+両例とも、すべての証明から同じ新しいルート値が得られることが前提である。
+対象文書や検証済みの旧ルート値がなければ、対応する照合は未評価のまま残す。
+VSOはこの二例を追試していない。機関からの返信や実装評価の件数には加えない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 

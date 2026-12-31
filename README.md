@@ -477,6 +477,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Do two services mean two licences?](./disclosures/2026-12-30-vap-credential-renewals.md#do-two-services-mean-two-licences)
   Check whether the register lists both services under the same company licence number.
   ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#業務が二つなら免許も二つか)).
+  [Did the follow-up change the finding?](./disclosures/2026-12-30-vap-credential-renewals.md#did-the-follow-up-change-the-finding)
+  A courtesy reply increases the message count while the number of responding desks stays the same.
+  ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#続報で判定は変わったか)).
 
 - [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
   Count a base permit once, retain the add-on and check the date it applied.
@@ -539,6 +542,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does a reprint count as another registration?](./disclosures/2026-12-30-vap-vehicle-dealers.md#does-a-reprint-count-as-another-registration)
   Look for a separate registration entry before counting a second printout as another event.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#再印刷で車両登録が増えるか)).
+  [Which location does the manufacturer list?](./disclosures/2026-12-30-vap-vehicle-dealers.md#which-location-does-the-manufacturer-list)
+  Look up the specific location before attributing a franchise to another dealer in the same group.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#メーカーの販売店一覧にはどの店舗が載っているか)).
 
 - [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
@@ -880,6 +886,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How many offices acknowledged receipt?](./disclosures/2026-12-28-vap-product-recovery.md#how-many-offices-acknowledged-receipt)
   One more automatic notice brought the total to five offices.
   ([日本語](./disclosures/2026-12-28-vap-product-recovery.md#受信を自動通知した窓口数)).
+  [When did the producer join the scheme?](./disclosures/2026-12-28-vap-product-recovery.md#when-did-the-producer-join-the-scheme)
+  Check membership dates separately from the year for which the scheme held approval.
+  ([日本語](./disclosures/2026-12-28-vap-product-recovery.md#生産者が制度に加入した日は分かるか)).
 
 - [Did the registered lender send this message?](./disclosures/2026-12-27-vap-lender-registers.md)
   Compare two registers with the same number, then check what a later
@@ -1580,6 +1589,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which model selected the first claim for review?](./disclosures/2026-12-16-vap-enquiries.md#which-model-selected-the-first-claim-for-review)
   Match the version in the decision log to the approval, then check the order of events.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#最初の保険金請求を審査対象に選んだのはどの版か)).
+  [Did the model run during the suspension?](./disclosures/2026-12-16-vap-enquiries.md#did-the-model-run-during-the-suspension)
+  A count of zero needs evidence that the monitor covered each execution route for the whole interval.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#停止期間中にモデルは処理を実行したか)).
   [Did approval precede first use?](./disclosures/2026-12-16-vap-enquiries.md#did-approval-precede-first-use)
   The 29 December update brings the total to 115 staff replies from 100 institutions.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回使用より前に承認されたか)).
@@ -1689,6 +1701,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#もう一方の申告を見つけられるか)).
+  [What would a completeness check add?](./disclosures/2026-12-16-vap-enquiries.md#what-would-a-completeness-check-add)
+  A reviewer may verify one entry and still lack a way to find other entries in scope.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録一式の完全性を調べると何が分かるか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
@@ -1722,6 +1737,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which receipt results can we compare?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-receipt-results-can-we-compare)
   Distinguish a failed comparison from a check that never ran. Confirm the inputs before comparing runs.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#受領証の検証結果はどこまで比較できるか)).
+  [Which comparisons require every proof to match?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-comparisons-require-every-proof-to-match)
+  Compare a mixed set of inclusion proofs with several consistency proofs for different earlier roots.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#すべての証明で一致が必要なのはどの照合か)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).

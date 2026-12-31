@@ -144,6 +144,15 @@ replied. **13** sent automatic notices only, **1** email failed and
 delivery to **37** remained unconfirmed. VSO sent **63 emails**
 (57 enquiries and 6 replies).
 
+## Did the follow-up change the finding?
+
+By **00:03 JST on 1 January 2027**, staff at **6 of 57 desks** had
+sent **7 messages**, including a courtesy from a desk already counted.
+It added no evidence. VSO kept the enquiry closed and sent no further
+reply. **13** desks sent automatic notices only, **1** email failed
+and delivery to **37** remained unconfirmed. VSO sent **63 emails**
+(57 enquiries and 6 replies).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -268,6 +277,13 @@ VSOの送信は照会57通と返信5通の**計62通**だった。
 **2026年12月31日21時05分**（日本時間）までに、**57窓口中6窓口**から担当者の返信があった。
 自動通知のみは**13窓口**、不達は**1通**、到達未確認は**37窓口**だった。
 VSOの送信は照会57通と返信6通の**計63通**だった。
+
+### 続報で判定は変わったか
+
+**2027年1月1日0時03分**（日本時間）までに、**57窓口中6窓口**から担当者の連絡が**7通**届いた。
+回答済みの窓口からの挨拶が含まれ、新たな根拠の提示はなかった。照会は終了したままとし、
+VSOは追加の返信を送っていない。自動通知のみは**13窓口**、不達は**1通**、到達未確認は
+**37窓口**だった。VSOの送信は照会57通と返信6通の**計63通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence

@@ -192,6 +192,24 @@ notice. **10** sent automatic notices only and **26** had no reply
 on the current route. VSO sent **63 emails** (48 enquiries,
 2 replacements and 13 replies).
 
+## Which location does the manufacturer list?
+
+The office that supplied the dealer list answered the follow-up about
+makes. It suggested checking manufacturers’ directories and the group’s
+own list of dealerships. VSO thanked the office and closed the enquiry.
+The exchange left the link between each make and the licence number
+unconfirmed.
+
+In the exercise, the group owns two locations. A manufacturer lists the
+second location. That supports a claim about the listed location. To
+report that the first location also represents that make, look for an
+entry identifying the first location and the make together.
+
+By **00:03 JST on 1 January 2027**, **12 of 48 desks** had sent
+**14 staff replies**. **10** sent automatic notices only and **26**
+had no reply on the current route. VSO sent **64 emails** (48 enquiries,
+2 replacements and 14 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -353,6 +371,20 @@ VSOの送信は照会48通、宛先変更2通、返信12通の**計62通**だっ
 **13通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
 **10窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
 VSOの送信は照会48通、宛先変更2通、返信13通の**計63通**だった。
+
+### メーカーの販売店一覧にはどの店舗が載っているか
+
+販売店一覧を紹介した窓口から、取扱メーカーに関する追加質問への回答があった。
+メーカーの販売店一覧とグループの傘下店舗一覧を参照する案内を受け、VSOはお礼を伝えて
+照会を終えた。各メーカーと免許番号の対応関係は未確認のままである。
+
+演習では、同じグループが二つの店舗を所有している。メーカーの一覧に二号店が載っていれば、
+二号店の取扱メーカーを示す根拠になる。一号店も同じメーカーを扱うと記すには、
+一号店とそのメーカーを結び付ける記録を探す。
+
+**2027年1月1日0時03分**（日本時間）までに、**48窓口中12窓口**から担当者の返信が
+**14通**届いた。自動通知のみは**10窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信14通の**計64通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

@@ -125,6 +125,26 @@ messages, 28 resends or address changes and 104 follow-ups). Of **936**
 open enquiries, **905** await a first reply and **31** a further reply.
 The count of enquiries with administrative notices remains **152**.
 
+## Did the model run during the suspension?
+
+A first reply to a **15 December** enquiry raised a question about
+data minimisation. How could a reviewer check whether a suspended model
+ran without keeping the contents of the files it processed? Service
+availability and a model version help identify what to check.
+
+VSO thanked the office and proposed counting operations by route for
+that version during the suspension. Suppose the monitor counted zero
+operations on the direct route but missed the queue. A reviewer can
+report zero on the direct route. Activity through the queue remains
+unknown. VSO closed the enquiry. This example describes a proposed
+check, with no claim about a live service.
+
+By **00:03 JST on 1 January 2027**, **104 of 1,026 institutions** had
+sent **119 staff replies**. VSO sent **1,159 emails** (1,026 initial
+messages, 28 resends or address changes and 105 follow-ups). Of **935**
+open enquiries, **904** await a first reply and **31** a further reply.
+The count of enquiries with administrative notices remains **152**.
+
 ## Which build processed the next batch?
 
 A service rejects a model update. A monitor then sees a worker start the
@@ -1091,6 +1111,18 @@ search of the designated log leaves events outside it unobserved.
 The comparison remains a proposal. VSO has not run it. The public
 comment and its notification add no institutional reply or pilot result.
 
+## What would a completeness check add?
+
+On **31 December 2026**, participants in the public discussion kept
+the completeness of a set of records as a candidate question for later
+work. The current text remains unchanged. The suggested next step is
+to refer to the existing checks for individual records and ask how a
+reader could discover the rest of the set.
+
+A contributor offered to prepare the paired example above. No result
+is available from that comparison. The follow-up comments and email
+notifications add no institutional replies or pilot results.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -1686,6 +1718,22 @@ VSOは照合のために何を保存すべきかを尋ね、案内を待って�
 **2026年12月31日18時58分**（日本時間）までに、**1,026機関中103機関**から担当者の返信が
 **計118通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、追加連絡104通の
 **計1,158通**。回答待ち**936件**のうち、初回返信待ちは**905件**、続報待ちは**31件**。
+事務通知があった照会は引き続き**152件**である。
+
+### 停止期間中にモデルは処理を実行したか
+
+**12月15日**に始めた照会への初回回答で、データの最小化に関する論点が挙がった。
+案件の中身を保存せずに、停止期間中にモデルが処理を実行したかをどう確認するか。
+サービスの稼働状況とモデルの版は、確認対象を絞る手がかりになる。
+
+VSOはお礼を伝え、停止期間中に対象の版が実行した処理を経路別に数える方法を提案した。
+例えば、直接実行する経路の処理件数がゼロでも、キュー経由の処理を監視できていなければ、
+ゼロと報告できるのは直接実行の経路に限られる。キュー経由の処理の有無は未確認のまま残る。
+照会は終了した。この方法は提案段階で、実際のサービスの稼働実績は調べていない。
+
+**2027年1月1日0時03分**（日本時間）までに、**1,026機関中104機関**から担当者の返信が
+**計119通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、追加連絡105通の
+**計1,159通**。回答待ち**935件**のうち、初回返信待ちは**904件**、続報待ちは**31件**。
 事務通知があった照会は引き続き**152件**である。
 
 ### 次のバッチを処理したのはどの版か
@@ -2468,6 +2516,15 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 
 比較は提案段階で、VSOはまだ実施していない。公開コメントとその通知は機関からの返信や
 試行の結果には数えない。
+
+### 記録一式の完全性を調べると何が分かるか
+
+**2026年12月31日**の公開討議で、記録一式の完全性を今後の検討課題の候補に残す方針が示された。
+現行の本文に変更はない。個々の記録については既存の確認項目を参照し、対象範囲にある
+ほかの記録を読み手がどのように探せるかを問う案が出た。
+
+参加者から、前節の比較例を用意するとの申し出があった。比較結果はまだ出ていない。
+続報とそのメール通知は機関からの返信や試行の結果には加えない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
