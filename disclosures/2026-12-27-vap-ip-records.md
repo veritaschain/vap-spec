@@ -665,6 +665,26 @@ offices had issued receipt references and **68** had sent no reply or
 notice. The **2** failure reports still concern **1** unresolved enquiry
 among the 41. VSO made **135 transmissions** (134 emails and 1 form).
 
+## Which colours did the cited edition show?
+
+An office pointed VSO to an archive of earlier trade mark publications.
+VSO thanked the office and closed the enquiry. The reply provided a
+source for the exercise and gave no assessment of VAP.
+
+Suppose an AI summary cites a spring issue but describes a blue border
+visible in a later register image. Retrieve the cited issue, locate the
+mark by its reference and keep the published image with the issue date
+and page. If the archived copy is monochrome, it cannot establish that
+the border was blue. Record what the later image shows separately.
+
+By **21:05 JST on 31 December 2026**, **63 messages** concerned **41 of
+109 offices**, including delivery reports. The office had already
+acknowledged receipt. Its automatic response to the thank-you added
+only a message. Staff at **21 offices** had replied, **9** had
+issued receipt references and **68** had sent no reply or notice.
+The **2** failure reports concern **1** unresolved enquiry among the 41.
+VSO made **136 transmissions** (135 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -1201,6 +1221,22 @@ VSOの架空例では、AIが「制作会社は9月の広告にこの音源を�
 お礼に対する自動受付は受信通数だけに加えました。受付番号を発行したのは**9窓口**、
 返信も通知もないのは**68窓口**です。41窓口のうち、配信を確認できていない照会は**1件**です。不達報告**2通**はいずれもこの照会に関するものです。
 VSOの送信はメール134通とフォーム1件の**計135件**です。
+
+### 引用した号には何色の図柄が載っていたか
+
+ある窓口から商標公報のバックナンバーを調べる方法について案内がありました。
+VSOはお礼を伝え、照会を終了しました。回答は演習に使える資料の紹介で、VAPの評価は含まれていません。
+
+例えば、AIの要約が春の公報を引用しながら、後日の登録簿の画像にある青い縁取りを説明しています。
+引用した号を開き、番号で商標を特定し、掲載画像を発行日とページ番号とともに保存します。
+保存版が白黒なら、その画像から縁取りが青かったとは判断できません。後日の画像から読み取れることは別に記録します。
+
+**2026年12月31日21時05分**（日本時間）までに、配信報告を含めて
+**109窓口中41窓口に関する63通**を受信しました。今回の窓口からはすでに受付通知が届いていました。
+お礼に対する自動返信は受信通数だけに加えました。
+担当者から返信があったのは**21窓口**、受付番号を発行したのは**9窓口**、返信も通知もないのは**68窓口**です。
+不達報告**2通**は、41窓口のうち未解消の照会**1件**に関するものです。
+VSOの送信はメール135通とフォーム1件の**計136件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

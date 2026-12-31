@@ -1049,6 +1049,31 @@ meeting unconfirmed.
 VSO awaits procedural guidance. This separate exchange leaves the
 institutional enquiry, editorial submission and pilot counts unchanged.
 
+## What remains unknown after a case closes?
+
+On **31 December 2026**, a contributor reported a synthetic test of
+**4** search outcomes. The reader preserved each distinction while the
+payment decision stayed the same. A completed search with no match,
+a search never attempted, an unreachable source and a result with gaps
+or conflicts each tell the reviewer something different. VSO has not
+repeated that test. A signed entry records what the operator reported.
+It cannot establish on its own what the source contained.
+
+VSO proposed keeping the source inaccessible and the reasons for closure
+fixed. In one case the reviewer can accept the remaining risk. In the
+other the records do not establish that authority. The evidence gap
+remains open in both. The comparison is still a proposal.
+
+| Question from the public discussions | Evidence to look for |
+| --- | --- |
+| Did a cancellation work? | Keep the original forwarding error in the record. Link the cancellation request to a service confirmation showing whether it took effect before commitment. |
+| Did a permission cover the whole request? | Identify a single grant covering every requested action. Naming it alone cannot show how the checker reached its verdict. |
+| Did the collection omit an item? | Conflicting declarations for the same scope establish a discrepancy. To identify an omission, show that a particular item belonged in that scope and was absent. |
+
+The public comments and their email notifications describe the same
+exchanges. They add no institutional replies, pilot results or formal
+submissions. The separate question about filing remains open.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -2392,6 +2417,26 @@ VSOは公開の課題管理ページで掲載を提案した。メール、機�
 台帳への掲載だけでは、会合で検討されるかどうかは分からない。
 
 手続きについての回答を待っている。機関への照会、編集部への提案、試行提案の集計は変わらない。
+
+### 対応を終了しても何が未確認のまま残るか
+
+**2026年12月31日**、公開の議論で、架空のデータを使って**4種類**の検索結果を試したとの報告があった。
+支払いの判定は変わらず、読み取り側では、検索したが該当なし、検索未実施、情報源に接続できず、
+結果に欠落や矛盾がある場合を区別できたという。VSOはこの試験を追試していない。
+署名付きの記録で確認できるのは運用者の報告内容であり、それだけで情報源の中身は確定できない。
+
+VSOは、情報源に接続できない状態と対応を終了する理由を固定し、残るリスクを引き受ける権限が
+審査者にあると確認できる場合と、資料からは確認できない場合を比べるよう提案した。
+どちらも証拠の不足は残る。この比較はまだ提案段階にある。
+
+| 公開の議論で挙がった問い | 確認する記録 |
+| --- | --- |
+| 取消しは有効になったか | 元の転送ミスを記録に残す。取消依頼とサービス側の確認記録を結び付け、処理の確定前に取消しが効いたかを確かめる。 |
+| 一つの許可で要求全体を扱えるか | 要求された操作をすべて含む一つの許可を特定する。許可を示すだけでは検証側の判定過程までは分からない。 |
+| 資料から特定の項目が欠けていたか | 同じ範囲の申告同士が食い違えば矛盾は確認できる。欠落を特定するには、ある項目が対象範囲に含まれ、提出資料にないことを示す。 |
+
+公開コメントとメール通知は同じやり取りを指す。機関からの返信、試行の結果、正式な提出の件数には加えない。
+別途提出の要否については、引き続き回答を待っている。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

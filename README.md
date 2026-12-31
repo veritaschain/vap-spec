@@ -474,6 +474,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Whose licence does the number identify?](./disclosures/2026-12-30-vap-credential-renewals.md#whose-licence-does-the-number-identify)
   Check the licence class and holder before relying on a number in a list.
   ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#その番号は誰の免許を示すか)).
+  [Do two services mean two licences?](./disclosures/2026-12-30-vap-credential-renewals.md#do-two-services-mean-two-licences)
+  Check whether the register lists both services under the same company licence number.
+  ([日本語](./disclosures/2026-12-30-vap-credential-renewals.md#業務が二つなら免許も二つか)).
 
 - [Do two rows mean two permits?](./disclosures/2026-12-30-vap-alcohol-licensing.md)
   Count a base permit once, retain the add-on and check the date it applied.
@@ -1295,6 +1298,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does the listing show permission to use the work?](./disclosures/2026-12-27-vap-ip-records.md#does-the-listing-show-permission-to-use-the-work)
   A catalogue identifies a recording. Which document covers its use in a September advert?
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#作品の掲載情報から利用許諾まで分かるか)).
+  [Which colours did the cited edition show?](./disclosures/2026-12-27-vap-ip-records.md#which-colours-did-the-cited-edition-show)
+  Check the image in the archived issue before using a later register image to describe it.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#引用した号には何色の図柄が載っていたか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -1668,6 +1674,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [Does a public proposal need a separate filing?](./disclosures/2026-12-16-vap-enquiries.md#does-a-public-proposal-need-a-separate-filing)
   VSO asked how a written proposal reaches meeting review. Guidance is pending.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開した提案には別途提出が必要か)).
+  [What remains unknown after a case closes?](./disclosures/2026-12-16-vap-enquiries.md#what-remains-unknown-after-a-case-closes)
+  A reviewer can close a case while the evidence source remains out of reach.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#対応を終了しても何が未確認のまま残るか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).

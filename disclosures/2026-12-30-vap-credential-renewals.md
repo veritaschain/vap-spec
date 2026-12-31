@@ -127,6 +127,23 @@ replied. **13** sent automatic notices only, **1** email failed and
 delivery to **38** remained unconfirmed. VSO sent **62 emails**
 (57 enquiries and 5 replies).
 
+## Do two services mean two licences?
+
+A licensing desk directed VSO to its public search guide. VSO thanked
+the desk and closed the enquiry. The guide gives a way to search.
+The reply did not establish how many licences a particular company holds.
+
+In the fictional example, an AI counts each service in a licence class
+as a separate licence. Check the holder, issuing authority, class and
+licence number. If the same entry lists both services under one number,
+report one licence covering two services. If the search shows only the
+service names, leave the licence count open.
+
+By **21:05 JST on 31 December 2026**, staff at **6 of 57 desks** had
+replied. **13** sent automatic notices only, **1** email failed and
+delivery to **37** remained unconfirmed. VSO sent **63 emails**
+(57 enquiries and 6 replies).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -238,6 +255,19 @@ VSOの送信は照会57通と返信4通の**計61通**だった。
 **2026年12月31日10時00分**（日本時間）までに、**57窓口中5窓口**から担当者の返信があった。
 自動通知のみは**13窓口**、不達は**1通**、到達未確認は**38窓口**だった。
 VSOの送信は照会57通と返信5通の**計62通**だった。
+
+### 業務が二つなら免許も二つか
+
+免許を扱う窓口から公開の検索ガイドを紹介された。VSOはお礼を伝え、照会を終了した。
+ガイドで分かるのは検索方法で、今回の回答から特定の事業者が保有する免許の数は分からない。
+
+架空の例では、AIが一つの免許区分に並ぶ業務をそれぞれ別の免許として数えた。
+名義人、発行機関、区分、免許番号を照合する。同じ登録項目の一つの番号に両方の業務が載っていれば、
+二つの業務を対象とする一つの免許と報告する。業務名しか表示されなければ、免許の数は未確定とする。
+
+**2026年12月31日21時05分**（日本時間）までに、**57窓口中6窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、不達は**1通**、到達未確認は**37窓口**だった。
+VSOの送信は照会57通と返信6通の**計63通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence
