@@ -265,6 +265,22 @@ sent **10 replies**. **22** offices had sent only automatic notices
 and delivery to **47** remained unconfirmed. VSO sent **87 emails**
 (77 initial and replacement messages plus 10 replies).
 
+## Does company registration identify the firm responsible for a project?
+
+An automatic receipt confirmed that an office logged VSO’s question.
+VSO filed the receipt and is waiting for guidance on which public
+record links a registered firm to a particular project.
+
+In VSO’s example, the firm’s registration was active on the day of
+the work. To check whether it held technical responsibility for this
+project, look for a record naming the firm, the project and the firm’s
+role on that date. Until then, leave that responsibility unverified.
+
+By **13:04 JST on 31 December 2026**, staff at **7 of 76 offices** had
+sent **10 replies**. The new receipt brings the number of offices with
+only automatic notices to **23**. Delivery to **46** remains unconfirmed.
+VSO sent **87 emails** (77 initial and replacement messages plus 10 replies).
+
 ## 日本語
 
 ### 4号室の配線工事を監督したのは誰か
@@ -463,6 +479,19 @@ VSOはお礼を伝え、照会を終えました。架空の事例のため、�
 
 **2026年12月30日8時06分**（日本時間）までに、**76窓口中7窓口**の担当者から**計10通**の返信がありました。
 自動通知のみは**22窓口**、到達未確認は**47窓口**です。
+VSOの送信は再送を含む77通と返信10通の**計87通**です。
+
+### 会社の登録だけで個別工事の責任を確認できるか
+
+照会を受け付けたとの自動通知が届きました。VSOは通知を保存し、登録済みの会社と
+個別の工事を結び付ける公開記録について、窓口からの案内を待っています。
+
+VSOの例では、工事日に会社の登録が有効だったことを登録簿で確認できます。
+その会社が工事の技術上の責任を負っていたと記すには、会社名、対象工事、
+その日の役割を示す記録を探します。それまでは技術上の責任は未確認とします。
+
+**2026年12月31日13時04分**（日本時間）までに、**76窓口中7窓口**の担当者から**計10通**の返信がありました。
+今回の受付で自動通知のみは**23窓口**、到達未確認は**46窓口**になりました。
 VSOの送信は再送を含む77通と返信10通の**計87通**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/6fea1fd7b340cf33de521f7a6fb0aecd40d83e9b/experiments/decision-and-outcome-worksheet.md

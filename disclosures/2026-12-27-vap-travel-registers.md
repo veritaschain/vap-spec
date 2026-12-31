@@ -446,6 +446,17 @@ notice of uncertain origin and **62** had no reply or failure notice.
 VSO sent **137 emails** (112 enquiries, 24 replies and 1 resend).
 Delivery of the earlier resend remains unconfirmed.
 
+## What closed when the office transferred the enquiry?
+
+On **31 December 2026**, a staff member confirmed that the office
+had passed the [question about the flat](#which-flat-does-the-permit-name)
+to another team and closed the original case. The receiving team’s
+system issued an automatic receipt. VSO is waiting for guidance on
+how to match the permit to the advertised flat.
+
+Both notices concern the same enquiry. VSO sent no further email.
+The office and email totals above are unchanged.
+
 ## 日本語
 
 ### この登録で、予約する部屋と宿泊日を確認できるか
@@ -823,6 +834,15 @@ VSOは公開資料を案内してくれた窓口にお礼を伝え、支店の�
 ありました。自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
 返信も不達通知もないのは**62窓口**です。VSOの送信は照会112通、返信24通、再送1通の
 **計137通**です。先の再送分の到達は引き続き未確認です。
+
+### 転送で終了したのはどの手続きか
+
+**2026年12月31日**、担当者から、[住戸と許可の照合に関する質問](#許可記録に載っているのはどの住戸か)を
+別の部署に転送し、元の窓口での処理を終えたとの連絡がありました。転送先からは自動受付が届きました。
+VSOは、許可の対象と広告の住戸をどう照合するかについて回答を待っています。
+
+どちらも同じ照会に関する連絡です。VSOは追加のメールを送っていません。
+上記の窓口数と送信数は変わりません。
 
 [register]: https://www.tia.org.hk/en/travel-agents.html
 [sheet]: https://github.com/veritaschain/vap-spec/blob/9f61eb768c91679698dca158298fc3ad85241d10/experiments/decision-and-outcome-worksheet.md

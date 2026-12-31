@@ -1030,6 +1030,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the refund enquiry resolve?](./disclosures/2026-12-27-vap-travel-registers.md#what-did-the-refund-enquiry-resolve)
   The office identified a public reference. A refund decision still depends on the booking and cancellation.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#返金の照会で何が分かったか)).
+  [What closed when the office transferred the enquiry?](./disclosures/2026-12-27-vap-travel-registers.md#what-closed-when-the-office-transferred-the-enquiry)
+  The first desk closed its case. Guidance on matching the permit to the flat is still pending.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#転送で終了したのはどの手続きか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -1165,6 +1168,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Who could clarify the site record?](./disclosures/2026-12-27-vap-trade-registers.md#who-could-clarify-the-site-record)
   A suggested contact leaves the supervisor field open.
   ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#現場記録の不明点を誰に確認するか)).
+  [Does company registration identify the firm responsible for a project?](./disclosures/2026-12-27-vap-trade-registers.md#does-company-registration-identify-the-firm-responsible-for-a-project)
+  Look for a record naming the firm, the project and its role.
+  ([日本語](./disclosures/2026-12-27-vap-trade-registers.md#会社の登録だけで個別工事の責任を確認できるか)).
 
 - [Was the contractor licensed for both trades on 12 May?](./disclosures/2026-12-27-vap-building-records.md)
   A saved register entry, a renewal receipt and a later decision give different
