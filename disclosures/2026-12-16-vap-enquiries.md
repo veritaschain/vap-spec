@@ -6,6 +6,7 @@ Updates through 28 December cover [email delivery](#what-happened-to-the-four-de
 the [SDK listing proposal](#why-did-the-sdk-proposal-close) and the
 [trading event viewer](#why-was-the-viewer-listing-declined).
 The 30 December update covers [two directory decisions](#what-did-the-directory-publish).
+On 31 December VSO checked [which framework the list added](#which-framework-did-the-list-add).
 The institutional figures below retain their original date.
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
@@ -974,6 +975,18 @@ resubmit. The notice adds no email proposal or confirmed staff reply.
 
 Neither outcome changes the institutional or pilot counts.
 
+### Which framework did the list add?
+
+On **31 December 2026**, VSO checked a public resource list and the
+change its maintainer cited. The **26 December** revision (UTC)
+added **VAP v1.2.0 Draft 3**. The previous version already listed VCP.
+The maintainer’s comment and the closure notice describe the same listing.
+
+The entry shows where readers can find the draft. It provides no
+evidence of technical testing, endorsement or adoption. VSO submitted
+the suggestion through a public issue. The email, institutional and
+pilot counts remain unchanged.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -1476,6 +1489,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 12月28日までに、掲載提案の[メールの配信結果](#遅延した4通はどうなったか)、
 [SDKの掲載手続き](#sdkの掲載提案が終了した理由)、[取引記録の閲覧ツールの掲載判断](#閲覧ツールの掲載が見送られた理由)を追記した。
 12月30日に[掲載に関する判断2件](#掲載が確認できたのはどちらか)を追記した。
+12月31日に[一覧に追加された文書](#一覧に追加されたのはどの文書か)を確認した。
 以下の機関数は当初の集計時点のままとした。
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
@@ -2257,6 +2271,15 @@ VSOは再申請していない。メールでの新規提案や担当者の回�
 | **2026年12月30日1時08分時点の累計** | **135** | **137** | **146** | **7** |
 
 いずれの結果も機関への照会や試行提案の集計には含めていない。
+
+#### 一覧に追加されたのはどの文書か
+
+**2026年12月31日**、VSOは公開資料の一覧と管理者が示した変更履歴を照合した。
+**12月26日**（UTC）の更新で追加されたのは **VAP v1.2.0 Draft 3** で、
+VCPは以前から掲載されていた。管理者のコメントと終了通知は同じ掲載を指す。
+
+確認できたのは草案への案内が掲載されたことまでで、技術試験、推奨、採用を示す証拠はない。
+VSOは公開の課題管理ページで掲載を提案した。メール、機関への照会、試行提案の集計は変わらない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

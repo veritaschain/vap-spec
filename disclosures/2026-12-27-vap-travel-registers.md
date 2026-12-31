@@ -338,6 +338,11 @@ had replied. The latest office had already issued an automatic receipt.
 notice of uncertain origin and **64** had sent no reply or failure notice.
 VSO sent **131 emails** (112 enquiries and 19 replies).
 
+**31 December 2026** · The same office acknowledged VSO’s reply.
+VSO closed the enquiry. The office count and the number of emails
+VSO sent are unchanged. In the example, the night of 9 May still
+requires a check of the previous registration.
+
 ## Can a shared name identify the licence holder?
 
 A licensing office explained that the public list gives basic details about
@@ -729,6 +734,10 @@ VSOの架空例では、販売者が登録番号を表示しています。販�
 今回の窓口からは先に自動受付が届いていました。自動通知のみが**29窓口**、回答時期の案内が
 自動送信か不明なのが**1窓口**、返信も不達通知もないのが**64窓口**です。
 VSOの送信は照会112通と返信19通の**計131通**です。
+
+**2026年12月31日**、同じ窓口からVSOの返信を受け取ったとの連絡があり、照会を終了しました。
+回答のあった窓口数とVSOの送信数は変わりません。例の5月9日の宿泊については、
+引き続き更新前の登録期間を確認する必要があります。
 
 ### 同じ店名から免許名義人を特定できるか
 

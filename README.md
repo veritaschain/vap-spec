@@ -1010,7 +1010,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Check what happens if the seller cancels the trip.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#販売者の登録で返金の可否が分かるか)).
   [When did the renewed registration begin?](./disclosures/2026-12-27-vap-travel-registers.md#when-did-the-renewed-registration-begin)
-  Compare each night booked with the renewal period shown for the property.
+  The office acknowledged the reply. Check each night against the registration period that covers it.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#更新後の登録期間はいつ始まったか)).
   [Can a shared name identify the licence holder?](./disclosures/2026-12-27-vap-travel-registers.md#can-a-shared-name-identify-the-licence-holder)
   Check which details the public list gives for the main office.
@@ -1616,6 +1616,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What did the directory publish?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-directory-publish)
   A reading guide has a public entry. A separate tool submission received a decision only.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#掲載が確認できたのはどちらか)).
+  [Which framework did the list add?](./disclosures/2026-12-16-vap-enquiries.md#which-framework-did-the-list-add)
+  A public list added the VAP draft. Its VCP entry was already there.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#一覧に追加されたのはどの文書か)).
   [Can 1,000 rows still leave 100 records missing?](./disclosures/2026-12-16-vap-enquiries.md#can-1000-rows-still-leave-100-records-missing)
   VSO compared the received IDs with the expected index in three synthetic cases
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#1000行届いても100件不足するのはなぜか)).
