@@ -132,6 +132,19 @@ VSO has no confirmation of publication or of delivery
 to the other address. Both delay notices and the moderation notice refer
 to the same comment. VSO is awaiting the decision and has not reposted it.
 
+## Did another reader get the same digest for each encoding?
+
+On **1 January 2027** (JST), another reader reported results for
+the same sample receipt. VSO compared the **3** reported digests
+with its earlier results, pairing each with the encoding of the
+empty map. Each pair matched. The digests still differed across
+encodings.
+
+VSO thanked the reader and explained why both sides need the same
+rule when reconstructing the bytes. The comparison leaves inclusion
+of a particular signed statement open. VSO did not rerun the test.
+This technical exchange leaves the institutional counts unchanged.
+
 ## How much of the log did the comparison cover?
 
 On **31 December 2026**, VSO suggested a reporting example in
@@ -388,6 +401,16 @@ VSOは追加の技術コメントを2通送った。作成側と検証側の双�
 一方の宛先から、2通目のコメントを受け付け、掲載審査待ちとする自動通知が届いた。
 掲載の有無と、もう一方の宛先への到達は未確認だ。配信遅延の通知2通と審査待ちの通知1通は
 同じコメントに関するものだ。VSOは再投稿せず、審査結果を待っている。
+
+### 別の読み手も表現ごとに同じハッシュ値を得たか
+
+**2027年1月1日**（日本時間）、別の読み手から同じサンプル受領証での結果が届いた。
+VSOは報告された**3通り**のハッシュ値を、空マップの表現ごとに以前の結果と照合した。
+同じ表現ではすべて一致し、異なる表現の間では値が異なった。
+
+VSOはお礼を伝え、バイト列を復元する際に作成側と検証側で同じ規則が必要な理由を説明した。
+特定の署名付き文書の包含は未確認のままだ。VSOは試験を再実行していない。
+この技術的なやり取りによる機関別集計の変更はない。
 
 ### ログのどこまでを照合したか
 

@@ -452,6 +452,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the same party control the company throughout?](./disclosures/2026-12-30-vap-money-transmission.md#did-the-same-party-control-the-company-throughout)
   A company can keep its name and licence number when control changes.
   ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#期間を通じて同じ者が会社を支配していたか)).
+  [Does the activity identify the licence?](./disclosures/2026-12-30-vap-money-transmission.md#does-the-activity-identify-the-licence)
+  Keep the activity and the licence type in separate fields.
+  ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#業務内容から免許の種類は分かるか)).
 
 - [The pharmacy record says “inactive.” Did the store close?](./disclosures/2026-12-30-vap-pharmacy-records.md)
   Test what an AI summary can infer from the status, date and reason for a change.
@@ -1778,6 +1781,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#どのバイト列からハッシュ値を計算するか)).
   [The posting update](./disclosures/2026-12-19-vap-receipt-inputs.md#posting-status) explains what a moderation notice
   establishes for one of the two addresses ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#掲載状況)).
+  [Did another reader get the same digest for each encoding?](./disclosures/2026-12-19-vap-receipt-inputs.md#did-another-reader-get-the-same-digest-for-each-encoding)
+  Each reported digest matched the earlier result for its encoding.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#別の読み手も表現ごとに同じハッシュ値を得たか)).
   [How much of the log did the comparison cover?](./disclosures/2026-12-19-vap-receipt-inputs.md#how-much-of-the-log-did-the-comparison-cover)
   Report the number of positions compared alongside the number that agreed.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#ログのどこまでを照合したか)).

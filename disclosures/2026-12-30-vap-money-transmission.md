@@ -125,6 +125,25 @@ By **04:03 JST on 1 January 2027**, **4 of 22 desks** had sent
 confirmation and delivery to **17** remained unconfirmed. VSO sent
 **26 emails** (21 enquiries and 5 replies) and submitted **1 form**.
 
+## Does the activity identify the licence?
+
+VSO asked how a register would display two licences for the same
+company. An office explained that one licence can already cover
+the activity in question. VSO thanked the office and explained
+how the exercise would distinguish the activity from the licence.
+
+In the exercise, a counter offers currency exchange. Record the
+activity, the licence type as displayed and the identifier. An
+exchange entry alone leaves a claim about a broader money
+transmitter licence unverified. Look for a record naming that
+licence and its holder.
+
+By **07:04 JST on 1 January 2027**, **5 of 22 desks** had sent
+**6 staff replies**, including the earlier referral. **1** sent only an
+automatic confirmation and delivery to **16** remained unconfirmed.
+VSO sent **27 emails** (21 enquiries and 6 replies) and submitted
+**1 form**.
+
 ## 日本語
 
 ### 店頭に掲示された証明書は、誰の免許を示すか
@@ -216,6 +235,20 @@ VSOはお礼を伝え、この照会を終えました。
 **2027年1月1日4時03分**（日本時間）までに、**22窓口中4窓口**から先の取次ぎを含めて
 担当者の返信が**5通**ありました。自動受付のみは**1窓口**、到達未確認は**17窓口**です。
 VSOは照会21通と返信5通の**計26通**を送り、別にフォームで**1件**提出しました。
+
+### 業務内容から免許の種類は分かるか
+
+VSOは、同じ会社が二種類の免許を持つ場合の登録簿の表示について尋ねました。
+窓口からは、一つの免許で対象業務を行える場合があると説明を受けました。
+VSOはお礼を伝え、演習で業務内容と免許の種類を区別する方法を説明しました。
+
+演習では、窓口で両替を扱っています。業務内容、登録簿に表示された免許の種類、
+識別番号を別々に記録します。両替の登録だけでは、より広い業務を対象とする
+送金業の免許を持つかどうかは未確認です。その免許と名義人を示す記録を探します。
+
+**2027年1月1日7時04分**（日本時間）までに、**22窓口中5窓口**から先の取次ぎを含めて
+担当者の返信が**6通**ありました。自動受付のみは**1窓口**、到達未確認は**16窓口**です。
+VSOは照会21通と返信6通の**計27通**を送り、別にフォームで**1件**提出しました。
 
 [nc]: https://nccob.nc.gov/financial-institutions/money-transmitters/money-transmitter-frequently-asked-questions
 [app]: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/
