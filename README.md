@@ -422,6 +422,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Two valid credentials. Did the firm list this person?](./disclosures/2027-01-01-vap-credential-links.md)
+  Check the individual, the business and a dated link between them. See how a late record changes one finding.
+  ([日本語](./disclosures/2027-01-01-vap-credential-links.md#日本語) · [16 cases](./experiments/credential-links/cases.json) · [Checker](./experiments/credential-links/check.mjs))
+  [Enquiry results](./disclosures/2027-01-01-vap-credential-links.md#enquiry-results) cover 40 regulatory contacts in five countries.
+
 - [Two permit numbers. How many agencies?](./disclosures/2026-12-31-vap-collection-records.md)
   Test whether the evidence connects old and new identifiers, offices and filing dates.
   ([日本語](./disclosures/2026-12-31-vap-collection-records.md#日本語) · [Fourteen cases](./experiments/collection-records/cases.json) · [Checker](./experiments/collection-records/check.mjs))
