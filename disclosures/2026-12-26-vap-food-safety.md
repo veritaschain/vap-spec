@@ -323,6 +323,25 @@ had asked for clarification. **22** had sent notices only (21 automatic
 and one logging the enquiry). Delivery remained unconfirmed for **53**.
 VSO sent **95 emails** (84 enquiries, 2 replacements and 9 replies).
 
+## Which detail disappeared from the alert?
+
+The office handling the bilingual alert enquiry declined to comment
+on the fictional example. VSO thanked the office and closed the enquiry.
+This updates one of the earlier referrals.
+
+In VSO’s example, the source lists only packs of 2 items. The summary retains
+the lot code and omits the pack count. A reader with a single item could
+mistake the matching lot code for confirmation that the notice covers it.
+Keep the wording for each language with its revision and check the pack
+description alongside the lot code.
+
+By **16:03 JST on 31 December 2026**, **5 of 84 bodies** had provided
+guidance or public references, **2** had reported referrals only,
+**1** had declined to comment and **1** had asked for clarification.
+**22** had sent notices only (21 automatic and 1 logging the enquiry).
+Delivery to **53** remained unconfirmed. VSO sent **96 emails**
+(84 enquiries, 2 replacements and 10 replies).
+
 ## 日本語
 
 ### 回収のお知らせが対象としたのはどのパックか
@@ -591,6 +610,22 @@ VSOは質問を絞り、同じロット番号の製品のうち、改訂通知�
 **3機関**から取次ぎの連絡、**1機関**から質問の具体化の依頼がありました。通知のみは**22機関**
 （自動通知21機関、受付登録の通知1機関）、到達未確認は**53機関**です。
 VSOの送信は当初の照会84通、代替宛先への送信2通、返信9通の**計95通**です。
+
+### 要約から消えた包装の条件は何か
+
+二言語の告知について照会したところ、担当部署から架空の例へのコメントは差し控えるとの
+回答がありました。VSOはお礼を伝え、照会を終えました。先に取次ぎの連絡があった
+機関の続報です。
+
+VSOの例では、原文は2個入りだけを対象にしています。要約にはロット番号が残り、
+何個入りかが抜けています。単品を持つ読者がロット番号の一致だけで自分の商品も
+対象だと思い込むおそれがあります。各言語の文面を版ごとに残し、ロット番号と
+包装の記述をあわせて照合します。
+
+**2026年12月31日16時03分**（日本時間）までに、**84機関中5機関**から説明または公開資料の案内がありました。
+取次ぎのみが**2機関**、コメントの辞退が**1機関**、質問の具体化の依頼が**1機関**です。
+通知のみは**22機関**（自動通知21機関、受付登録の通知1機関）、到達未確認は**53機関**です。
+VSOの送信は当初の照会84通、代替宛先への送信2通、返信10通の**計96通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/spec/v1.2/VAP_Framework_Specification.md
 [exercise]: https://github.com/veritaschain/vap-spec/blob/07a4e8f0518d8ac37de919c0b6ee3548a38c8e6d/experiments/publication-review/for-review/revisions.md

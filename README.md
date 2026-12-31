@@ -1031,8 +1031,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The office identified a public reference. A refund decision still depends on the booking and cancellation.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#返金の照会で何が分かったか)).
   [What closed when the office transferred the enquiry?](./disclosures/2026-12-27-vap-travel-registers.md#what-closed-when-the-office-transferred-the-enquiry)
-  The first desk closed its case. Guidance on matching the permit to the flat is still pending.
+  The first desk closed its case when it transferred the question about the flat.
   ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#転送で終了したのはどの手続きか)).
+  [Does an operator account identify the permitted flat?](./disclosures/2026-12-27-vap-travel-registers.md#does-an-operator-account-identify-the-permitted-flat)
+  Check the unit named in the permit before carrying a finding from one flat to another.
+  ([日本語](./disclosures/2026-12-27-vap-travel-registers.md#事業者の登録から許可対象の住戸が分かるか)).
 
 - [Which finding did the inspector verify?](./disclosures/2026-12-27-vap-child-care-oversight.md)
   A corrected record points to the maintenance log instead of the gate latch.
@@ -1353,7 +1356,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   A bulletin drops the last character. Two production runs now share the displayed code.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#末尾が欠けた製造コードでどの製造分を特定できるか)).
   [Did the second acknowledgement resolve the pack question?](./disclosures/2026-12-26-vap-food-safety.md#did-the-second-acknowledgement-resolve-the-pack-question)
-  The team is processing the same enquiry. Which packs the alert covers remains open.
+  The second acknowledgement concerned the same enquiry and gave no finding on pack size.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#続報で対象の包装は分かったか)).
   [Which wording reached readers?](./disclosures/2026-12-26-vap-food-safety.md#which-wording-reached-readers)
   Compare a dated copy of the distributed leaflet with the source correction.
@@ -1370,6 +1373,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What would a public example show?](./disclosures/2026-12-26-vap-food-safety.md#what-would-a-public-example-show)
   Compare the size in the revised notice with the wording in the summary.
   ([日本語](./disclosures/2026-12-26-vap-food-safety.md#公開例があれば何を照合できるか)).
+  [Which detail disappeared from the alert?](./disclosures/2026-12-26-vap-food-safety.md#which-detail-disappeared-from-the-alert)
+  A lot code can survive translation while a restriction to twin packs disappears.
+  ([日本語](./disclosures/2026-12-26-vap-food-safety.md#要約から消えた包装の条件は何か)).
 - [Did two people approve the change?](./disclosures/2026-12-26-vap-gambling-oversight.md)
   One decision and its correction both say “approved”. An AI handover counts two reviewers.
   Follow the correction back to the original decision
@@ -1649,6 +1655,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The reviewer [closed that proposal](./disclosures/2026-12-16-vap-enquiries.md#why-did-the-sdk-proposal-close)
   after receiving no further submission. The reviewer reported no technical assessment
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#sdkの掲載提案が終了した理由)).
+- [Does a public proposal need a separate filing?](./disclosures/2026-12-16-vap-enquiries.md#does-a-public-proposal-need-a-separate-filing)
+  VSO asked how a written proposal reaches meeting review. Guidance is pending.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開した提案には別途提出が必要か)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).

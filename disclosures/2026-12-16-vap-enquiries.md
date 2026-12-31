@@ -1018,6 +1018,17 @@ evidence of technical testing, endorsement or adoption. VSO submitted
 the suggestion through a public issue. The email, institutional and
 pilot counts remain unchanged.
 
+## Does a public proposal need a separate filing?
+
+On **31 December 2026**, VSO sent a follow-up asking whether a proposal
+already logged in a public tracker needs a separate submission for a
+meeting. VSO also asked whether the author can participate in writing
+without attending. A public entry alone leaves consideration at the
+meeting unconfirmed.
+
+VSO awaits procedural guidance. This separate exchange leaves the
+institutional enquiry, editorial submission and pilot counts unchanged.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -2335,6 +2346,14 @@ VCPは以前から掲載されていた。管理者のコメントと終了通�
 
 確認できたのは草案への案内が掲載されたことまでで、技術試験、推奨、採用を示す証拠はない。
 VSOは公開の課題管理ページで掲載を提案した。メール、機関への照会、試行提案の集計は変わらない。
+
+### 公開した提案には別途提出が必要か
+
+**2026年12月31日**、VSOは公開の管理台帳に載った提案について、会合での検討には
+別途提出が必要かを改めて尋ねた。出席せずに書面で参加できるかも確認を求めた。
+台帳への掲載だけでは、会合で検討されるかどうかは分からない。
+
+手続きについての回答を待っている。機関への照会、編集部への提案、試行提案の集計は変わらない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
