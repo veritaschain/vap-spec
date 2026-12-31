@@ -617,9 +617,73 @@ references and **69** had sent no reply or notice. The **1** unresolved
 delivery failure is included in the 40. VSO made **132 transmissions**
 (131 emails and 1 form).
 
-### Delivery update
+### Retry of the trade name enquiry
 
 By **06:35 JST on 31 December 2026**, VSO had retried the failed enquiry using a second address published by the same office. The question was how to distinguish a registered trade name from a registered word mark with the same text. Delivery of the retry remained unconfirmed. The retry brought the total to **133 transmissions** (132 emails and 1 form) across the same **109 offices**.
+
+## Did the retry reach the office?
+
+A second failure report concerned the retry. The returned message
+identifier and recipient matched the second attempt. VSO could
+not authenticate the source of the report. Delivery remains
+unconfirmed. VSO made no further attempt.
+
+By **09:06 JST on 31 December 2026**, **58 messages** concerned **40 of
+109 offices**, including delivery reports. Staff at **18 offices** had
+replied, **9** had issued receipt references and **69** had sent no
+reply or notice. The **2** failure reports concern **1** unresolved
+enquiry within the 40. VSO made **133 transmissions** (132 emails
+and 1 form).
+
+## Does the listing show permission to use the work?
+
+One office suggested seeking specialist advice on how to check the
+underlying records. It did not verify any permission. VSO thanked that
+office and another that replied to an earlier enquiry. Both enquiries
+are closed.
+
+In VSO’s fictional example, an AI summary says a producer may use a
+recording in a September advert. Save the catalogue version the model
+saw. It identifies the recording and its administrator. What would
+support the claim about the advert?
+
+| Evidence for the same recording | What the reviewer can report |
+| --- | --- |
+| Catalogue entry alone | The entry identifies the work. Permission for the advert remains unknown. |
+| Entry plus a licence covering the producer’s use in that advert through August | The stated term ends before September. This licence cannot support the September claim. |
+| The same records plus an amendment extending that licence through September | Check that the amendment names the same licence and covers the proposed use. If it does, cite both documents for the September claim. |
+
+Keep the date of the catalogue search separate from the period of use.
+An expired licence leaves open whether the producer obtained a separate
+permission.
+
+By **17:58 JST on 31 December 2026**, **61 messages** concerned **41 of
+109 offices**, including delivery reports. Staff at **20 offices** had
+replied. One of the two offices had already acknowledged receipt. An
+automatic acknowledgement of a thank-you added a message only. **9**
+offices had issued receipt references and **68** had sent no reply or
+notice. The **2** failure reports still concern **1** unresolved enquiry
+among the 41. VSO made **135 transmissions** (134 emails and 1 form).
+
+## Which colours did the cited edition show?
+
+An office pointed VSO to an archive of earlier trade mark publications.
+VSO thanked the office and closed the enquiry. The reply provided a
+source for the exercise and gave no assessment of VAP.
+
+Suppose an AI summary cites a spring issue but describes a blue border
+visible in a later register image. Retrieve the cited issue, locate the
+mark by its reference and keep the published image with the issue date
+and page. If the archived copy is monochrome, it cannot establish that
+the border was blue. Record what the later image shows separately.
+
+By **21:05 JST on 31 December 2026**, **63 messages** concerned **41 of
+109 offices**, including delivery reports. The office had already
+acknowledged receipt. Its automatic response to the thank-you added
+only a message. Staff at **21 offices** had replied, **9** had
+issued receipt references and **68** had sent no reply or notice.
+The **2** failure reports concern **1** unresolved enquiry among the 41.
+VSO made **136 transmissions** (135 emails and 1 form).
 
 ## 日本語
 
@@ -1120,6 +1184,59 @@ URLが異なることしか分からない場合、登録件数は未確定と�
 ### 再送の記録
 
 **2026年12月31日6時35分**（日本時間）までに、不達だった照会を同じ機関が公表する別のアドレスに一度だけ再送しました。同じ文字列の商号登録と文字商標の登録を、どの項目で区別できるかという質問です。再送分の到達は未確認です。対象は**109窓口**のまま、VSOからの送信はメール132通とフォーム1件の**計133件**になりました。
+
+### 再送した照会は届いたか
+
+再送分についても不達報告が届きました。返送されたメールの識別子と宛先は再送時の記録と
+一致しましたが、通知元は認証できませんでした。到達は未確認です。追加送信はしていません。
+
+**2026年12月31日9時06分**（日本時間）までに、配信報告を含めて
+**109窓口中40窓口に関する58通**を受信しました。担当者から返信があったのは**18窓口**、
+受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
+不達報告**2通**は同じ照会に関するもので、40窓口のうち未解消の照会は**1件**です。
+VSOの送信はメール132通とフォーム1件の**計133件**です。
+
+### 作品の掲載情報から利用許諾まで分かるか
+
+ある窓口から、資料の真偽を確認する方法については専門家に相談するよう案内がありました。
+この回答から個別の利用許諾の有無は分かりません。別の照会にも担当者から返信がありました。
+VSOは両窓口にお礼を伝え、照会を終了しました。
+
+VSOの架空例では、AIが「制作会社は9月の広告にこの音源を使える」と要約しました。
+まずモデルが参照した目録の版を保存します。そこには音源と管理者の情報があります。
+広告への利用を裏付けるには、何が必要でしょうか。
+
+| 同じ音源について手元にある資料 | 確認できること |
+| --- | --- |
+| 目録の掲載情報のみ | 作品を特定できます。広告への利用許諾は不明です。 |
+| 掲載情報と、この制作会社が当該広告に音源を使うことを8月末まで認める許諾書 | 記載された期間は9月より前に終わります。この許諾書では9月の利用を裏付けられません。 |
+| 上記の資料と、許諾期間を9月末まで延長する変更書 | 変更書が同じ許諾書を指し、予定する用途を含むか確認します。確認できれば、許諾書と変更書を併せて9月の利用の根拠にします。 |
+
+目録を検索した日と利用を認めた期間は別々に記録します。
+一つの許諾が期限を迎えても、制作会社が別の許諾を得たかどうかは分かりません。
+
+**2026年12月31日17時58分**（日本時間）までに、配信報告を含めて
+**109窓口中41窓口に関する61通**を受信しました。担当者から返信があったのは**20窓口**です。
+今回の二つの窓口のうち一方は、すでに受付を通知していました。
+お礼に対する自動受付は受信通数だけに加えました。受付番号を発行したのは**9窓口**、
+返信も通知もないのは**68窓口**です。41窓口のうち、配信を確認できていない照会は**1件**です。不達報告**2通**はいずれもこの照会に関するものです。
+VSOの送信はメール134通とフォーム1件の**計135件**です。
+
+### 引用した号には何色の図柄が載っていたか
+
+ある窓口から商標公報のバックナンバーを調べる方法について案内がありました。
+VSOはお礼を伝え、照会を終了しました。回答は演習に使える資料の紹介で、VAPの評価は含まれていません。
+
+例えば、AIの要約が春の公報を引用しながら、後日の登録簿の画像にある青い縁取りを説明しています。
+引用した号を開き、番号で商標を特定し、掲載画像を発行日とページ番号とともに保存します。
+保存版が白黒なら、その画像から縁取りが青かったとは判断できません。後日の画像から読み取れることは別に記録します。
+
+**2026年12月31日21時05分**（日本時間）までに、配信報告を含めて
+**109窓口中41窓口に関する63通**を受信しました。今回の窓口からはすでに受付通知が届いていました。
+お礼に対する自動返信は受信通数だけに加えました。
+担当者から返信があったのは**21窓口**、受付番号を発行したのは**9窓口**、返信も通知もないのは**68窓口**です。
+不達報告**2通**は、41窓口のうち未解消の照会**1件**に関するものです。
+VSOの送信はメール135通とフォーム1件の**計136件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

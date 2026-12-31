@@ -206,6 +206,37 @@ By **06:01 JST on 31 December 2026**, **10 of 51 desks** had sent
 sent automatic notices only and **28** had no reply or notice.
 VSO sent **64 emails** (51 enquiries, 1 replacement and 12 replies).
 
+## Do the commission terms overlap?
+
+In VSO’s example, two commissions show the same name and county but
+different expiry dates. A staff member suggested checking whether the
+terms overlap. VSO thanked the office and closed the enquiry.
+
+An overlap calls a simple renewal into question. Even if the terms run
+back to back, look for a record linking both commissions to the same
+person before reporting a renewal. Without that link, leave the match open.
+
+By **23:04 JST on 31 December 2026**, **11 of 51 desks** had sent
+**15 staff messages**, including earlier courtesies. **13** sent
+automatic notices only and **27** had no reply or notice. VSO sent
+**65 emails** (51 enquiries, 1 replacement and 13 replies).
+
+## Does payment establish the new term?
+
+An office explained that staff receive the signed renewal paperwork
+and oath before updating the commission record and issuing a new
+certificate. VSO thanked the office and closed the enquiry.
+
+In the exercise, an online receipt documents the fee payment. A copy
+of the signed paperwork can show what the applicant signed. To date
+the new term, check the updated entry or certificate for that commission.
+If only the payment receipt is available, leave the start date open.
+
+By **02:02 JST on 1 January 2027**, **12 of 51 desks** had sent
+**16 staff messages**, including earlier courtesies. **13** sent
+automatic notices only and **26** had no reply or notice. VSO sent
+**66 emails** (51 enquiries, 1 replacement and 14 replies).
+
 ## 日本語
 
 ### この書類はオンラインで公証されたか
@@ -379,6 +410,33 @@ VSOの送信は照会51通、代替宛先への送信1通、返信11通の**計6
 **2026年12月31日6時01分**（日本時間）までに、**51窓口中10窓口**から先の挨拶も含めて
 担当者の連絡が**14通**ありました。自動通知のみは**13窓口**、返信も通知もないのは
 **28窓口**です。VSOの送信は照会51通、代替宛先への送信1通、返信12通の**計64通**です。
+
+### 公証人の任期は重なっているか
+
+VSOの演習では、公証人の氏名と郡が同じで、任期満了日が異なる任命記録が二つあります。
+担当者から、任期が重なっているか確認するよう助言がありました。VSOはお礼を伝え、
+照会を終えました。
+
+任期が重なれば、単純な更新とみなせるか疑問が生じます。任期が連続していても、
+更新と記す前に、両方の任命を同じ人物に結び付ける記録を探します。見つからなければ、
+同一人物かどうかは未確認とします。
+
+**2026年12月31日23時04分**（日本時間）までに、**51窓口中11窓口**から先の挨拶も含めて
+担当者の連絡が**15通**ありました。自動通知のみは**13窓口**、返信も通知もないのは
+**27窓口**です。VSOの送信は照会51通、代替宛先への送信1通、返信13通の**計65通**です。
+
+### 手数料の支払いで新しい任期を確認できるか
+
+担当者から、署名済みの更新申請書と宣誓書を受け取った後に任命記録を更新し、
+新しい証明書を発行するとの説明がありました。VSOはお礼を伝えて照会を終えました。
+
+演習では、オンラインの領収書は手数料の支払いを、署名済み書類の写しは申請者が
+署名した内容を示します。新しい任期は、該当する任命の更新後の記録か証明書で
+確認します。領収書しかなければ、任期の開始日は未確認とします。
+
+**2027年1月1日2時02分**（日本時間）までに、**51窓口中12窓口**から先の挨拶も含めて
+担当者の連絡が**16通**ありました。自動通知のみは**13窓口**、返信も通知もないのは
+**26窓口**です。VSOの送信は照会51通、代替宛先への送信1通、返信14通の**計66通**です。
 
 [mb]: https://companiesoffice.gov.mb.ca/contact_us.html
 [ny]: https://dos.ny.gov/node/62426

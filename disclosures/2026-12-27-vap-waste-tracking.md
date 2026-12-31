@@ -384,6 +384,24 @@ include a notice from the office that just replied. VSO sent **57 emails**
 (50 enquiries and 7 replies). The three rounds still cover **121 initial
 enquiries**.
 
+## Does the permit cover both areas?
+
+In VSO’s exercise, a search for a waste code in area A returns a
+collector. An AI summary extends that result to area B. Check the
+permit and its conditions for the same code in area B on the collection
+date. If the only evidence concerns area A, leave coverage in area B
+unconfirmed. VSO thanked the office for its guidance and closed the
+enquiry without requesting any operator records.
+
+By **23:04 JST on 31 December 2026**, staff at **5 of 50 offices** in
+the **28 December** morning round had sent **8 messages**. The latest
+office had already sent two automatic notices about the same enquiry.
+Another automatic receipt followed VSO’s thanks, bringing the total
+to **13 automatic messages from 11 offices**. **7 offices** sent only
+automatic notices. **1** enquiry failed delivery and **37** had no
+reply or delivery notice. VSO sent **58 emails** (50 enquiries and
+8 replies). The **3 rounds** still cover **121 initial enquiries**.
+
 ## 日本語
 
 ### 搬出した10トンはすべて再生利用されたのか
@@ -706,6 +724,20 @@ VSOは実在の許可証を調べていません。
 返信が**7通**届きました。自動通知のみは**8窓口**、配信失敗は**1件**、返信も配信通知もないのは
 **37窓口**です。**11窓口からの自動通知12通**には、今回回答した窓口からの通知も含まれます。
 VSOの送信は照会50通と返信7通の**計57通**です。全3回の当初の照会は**121件**のままです。
+
+### 収集許可は両方の区域に及ぶか
+
+VSOの演習では、区域Aと廃棄物コードを指定して検索すると収集業者が見つかります。
+AIはその結果を区域Bにも当てはめました。収集日に区域Bでも同じコードの廃棄物を
+収集できたかを許可証と付帯条件で確認します。区域Aの資料しかなければ、区域Bは
+未確認とします。VSOは案内へのお礼を伝え、個別の事業者の記録を求めずに照会を終えました。
+
+**2026年12月31日23時04分**（日本時間）までに、**12月28日**午前の**50窓口中5窓口**から
+担当者の返信が**8通**届きました。今回の窓口からは同じ照会に対する自動通知が先に二通届いていました。
+VSOのお礼にも自動受付が届き、自動通知は**11窓口から計13通**になりました。
+自動通知のみは**7窓口**、配信失敗は**1件**、
+返信も配信通知もないのは**37窓口**です。VSOの送信は照会50通と返信8通の**計58通**です。
+全**3回**の当初の照会は**121件**のままです。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/2c7cc3dda9f4dbb38f94e8c4b174ba71780e4977/experiments/decision-and-outcome-worksheet.md

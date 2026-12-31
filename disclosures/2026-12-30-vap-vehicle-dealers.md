@@ -157,6 +157,59 @@ notice. **12** sent automatic notices only and **26** had no reply
 on the current route. VSO sent **61 emails** (48 enquiries,
 2 replacements and 11 replies).
 
+## Does active status establish the issue date?
+
+An office explained that a search by dealer licence number can
+confirm whether the licence is currently active. VSO thanked the
+office and closed the enquiry without requesting individual records.
+
+In the exercise, a dealer passes a premises inspection on Monday.
+A search on Friday shows an active licence. Preserve the inspection
+date and the time of the lookup. Neither record establishes the day
+the office issued the licence. To add that date to the summary, find
+a dated entry that records issuance for the same licence number.
+
+By **07:08 JST on 31 December 2026**, **11 of 48 desks** had sent
+**12 staff replies**. The latest desk had already sent an automatic
+notice. **11** sent automatic notices only and **26** had no reply
+on the current route. VSO sent **62 emails** (48 enquiries,
+2 replacements and 12 replies).
+
+## Does a reprint count as another registration?
+
+A staff member explained the limited purpose of a temporary vehicle
+document during a roadside check. The reply left open which field
+would identify a reprint. VSO thanked the office and closed the enquiry.
+
+In the exercise, the dealer prints the same document twice. Count the
+printouts separately. Before reporting another registration, look for
+a distinct registration entry for that vehicle. The later print time
+establishes when the dealer produced the copy.
+
+By **23:04 JST on 31 December 2026**, **12 of 48 desks** had sent
+**13 staff replies**. The latest desk had already sent an automatic
+notice. **10** sent automatic notices only and **26** had no reply
+on the current route. VSO sent **63 emails** (48 enquiries,
+2 replacements and 13 replies).
+
+## Which location does the manufacturer list?
+
+The office that supplied the dealer list answered the follow-up about
+makes. It suggested checking manufacturers’ directories and the group’s
+own list of dealerships. VSO thanked the office and closed the enquiry.
+The exchange left the link between each make and the licence number
+unconfirmed.
+
+In the exercise, the group owns two locations. A manufacturer lists the
+second location. That supports a claim about the listed location. To
+report that the first location also represents that make, look for an
+entry identifying the first location and the make together.
+
+By **00:03 JST on 1 January 2027**, **12 of 48 desks** had sent
+**14 staff replies**. **10** sent automatic notices only and **26**
+had no reply on the current route. VSO sent **64 emails** (48 enquiries,
+2 replacements and 14 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -290,6 +343,48 @@ VSOの送信は照会48通、宛先変更2通、返信8通の**計58通**だっ�
 **11通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
 **12窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
 VSOの送信は照会48通、宛先変更2通、返信11通の**計61通**だった。
+
+### 現在の有効性から免許の発行日が分かるか
+
+販売業者の免許番号で検索すると、現在その免許が有効か確認できるとの案内があった。
+VSOはお礼を伝え、個別の記録を請求せずに照会を終了した。
+
+演習では、月曜日に販売店が施設検査に合格し、金曜日に免許を検索すると有効と表示された。
+施設検査の日付と免許を検索した日時をそれぞれ残す。どちらの記録からも免許の発行日は
+分からない。要約に発行日を加えるには、同じ免許番号について発行の事実と日付を示す記録を探す。
+
+**2026年12月31日7時08分**（日本時間）までに、**48窓口中11窓口**から担当者の返信が
+**12通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
+**11窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信12通の**計62通**だった。
+
+### 再印刷で車両登録が増えるか
+
+担当者から、車両の仮登録書類は路上で確認を受ける際に使うという説明があった。
+どの欄で再印刷と判別できるかは未確認のままである。VSOはお礼を伝えて照会を終えた。
+
+演習では、販売店が同じ書類を二度印刷する。印刷物の枚数は別に数える。
+車両を再度登録したと記す前に、同じ車両について別の登録記録を探す。
+後の印刷日時だけで分かるのは、販売店がその写しを出力した時点までである。
+
+**2026年12月31日23時04分**（日本時間）までに、**48窓口中12窓口**から担当者の返信が
+**13通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
+**10窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信13通の**計63通**だった。
+
+### メーカーの販売店一覧にはどの店舗が載っているか
+
+販売店一覧を紹介した窓口から、取扱メーカーに関する追加質問への回答があった。
+メーカーの販売店一覧とグループの傘下店舗一覧を参照する案内を受け、VSOはお礼を伝えて
+照会を終えた。各メーカーと免許番号の対応関係は未確認のままである。
+
+演習では、同じグループが二つの店舗を所有している。メーカーの一覧に二号店が載っていれば、
+二号店の取扱メーカーを示す根拠になる。一号店も同じメーカーを扱うと記すには、
+一号店とそのメーカーを結び付ける記録を探す。
+
+**2027年1月1日0時03分**（日本時間）までに、**48窓口中12窓口**から担当者の返信が
+**14通**届いた。自動通知のみは**10窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信14通の**計64通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

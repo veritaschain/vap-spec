@@ -144,6 +144,24 @@ leaves **19** offices with administrative notices only and **31** with
 delivery unconfirmed. VSO sent **57 emails** and submitted **2 forms**, for
 **59 transmissions**.
 
+## Who qualified the contractor on the project date?
+
+An office pointed VSO to a contractor search, published lists and
+a records request process. VSO thanked the office and closed the
+enquiry without requesting any individual records.
+
+Suppose a contractor’s current licence entry names a qualifying
+party. An AI summary assigns that person to an earlier project.
+Look for a dated entry linking the person to that licence on the
+project date. If the only record is the current entry, leave the
+earlier association unconfirmed.
+
+By **02:02 JST on 1 January 2027**, staff at **4 of 53 offices** had
+replied. The automatic receipts for the original enquiry and the
+thank-you both concern the same office. **18** offices sent only
+administrative notices and delivery to **31** remained unconfirmed.
+VSO sent **58 emails** and submitted **2 forms**, for **60 transmissions**.
+
 ## 日本語
 
 ### 5月12日に両方の業種で許可が有効だったか
@@ -263,6 +281,20 @@ AIが「この施工業者が初めて免許を受けたのは5月19日」と要
 **2026年12月29日5時03分**（日本時間）時点で、**53窓口中3窓口**から担当者の回答がありました。
 取次ぎの通知と回答を同じ窓口のものとして数え、事務連絡のみは**19窓口**、到達未確認は**31窓口**です。
 VSOはメール**57通**とフォーム**2件**の**計59件**を送信しました。
+
+### 工事の時点で誰が事業者の資格要件を満たしていたか
+
+担当者から、事業者検索、公開一覧、記録の請求手続きについて案内がありました。
+VSOはお礼を伝え、個別の記録を請求せずに照会を終えました。
+
+現在の免許情報に、事業者の資格要件を満たす担当者の氏名が載っています。
+AIの要約では、過去の工事でもその人が担当していたとしています。
+工事の日にその人と免許を結び付ける記録を探します。現時点の登録情報しか
+なければ、当時の担当者は未確認とします。
+
+**2027年1月1日2時02分**（日本時間）までに、**53窓口中4窓口**から担当者の回答がありました。
+当初の照会とお礼に対する自動受付は同じ窓口から届きました。事務連絡のみは**18窓口**、
+到達未確認は**31窓口**です。VSOはメール**58通**とフォーム**2件**の**計60件**を送信しました。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/ed13b08dfbc8f69e508c445132af0767a5d81d16/spec/v1.2/VAP_Framework_Specification.md

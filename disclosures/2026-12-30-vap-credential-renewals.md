@@ -93,6 +93,88 @@ replied. The latest desk had sent an automatic notice earlier.
 to **40** remained unconfirmed. VSO sent **60 emails** (57 enquiries
 and 3 replies).
 
+## When did the new status take effect?
+
+VSO thanked a licensing office and closed an enquiry about
+the effective date of a status change. The public material
+available for this exercise leaves that date unverified.
+
+Suppose a licence holder signs a change form on Monday. A register
+shows the new status on Friday. A reviewer can report the signature
+date and what the register showed on Friday. To say the change took
+effect on Monday, look for a record that links that date to the
+change for the same licence.
+
+By **08:00 JST on 31 December 2026**, staff at **4 of 57 desks** had
+replied. **13** sent automatic notices only, **1** email failed and
+delivery to **39** remained unconfirmed. VSO sent **61 emails**
+(57 enquiries and 4 replies).
+
+## Whose licence does the number identify?
+
+A licensing office supplied a current list. VSO thanked the office
+and asked whether the number identifies an individual licence,
+an agency licence or another record. That question remains open.
+
+In a fictional example, an agency holds a general business licence.
+A reviewer needs to check whether the agency holds a licence for
+a particular activity. Look for a record that links the issuing
+authority, licence class and holder to the same number. Until that
+link is clear, leave the activity-specific licence unconfirmed.
+
+By **10:00 JST on 31 December 2026**, staff at **5 of 57 desks** had
+replied. **13** sent automatic notices only, **1** email failed and
+delivery to **38** remained unconfirmed. VSO sent **62 emails**
+(57 enquiries and 5 replies).
+
+## Do two services mean two licences?
+
+A licensing desk directed VSO to its public search guide. VSO thanked
+the desk and closed the enquiry. The guide gives a way to search.
+The reply did not establish how many licences a particular company holds.
+
+In the fictional example, an AI counts each service in a licence class
+as a separate licence. Check the holder, issuing authority, class and
+licence number. If the same entry lists both services under one number,
+report one licence covering two services. If the search shows only the
+service names, leave the licence count open.
+
+By **21:05 JST on 31 December 2026**, staff at **6 of 57 desks** had
+replied. **13** sent automatic notices only, **1** email failed and
+delivery to **37** remained unconfirmed. VSO sent **63 emails**
+(57 enquiries and 6 replies).
+
+## Did the follow-up change the finding?
+
+By **00:03 JST on 1 January 2027**, staff at **6 of 57 desks** had
+sent **7 messages**, including a courtesy from a desk already counted.
+It added no evidence. VSO kept the enquiry closed and sent no further
+reply. **13** desks sent automatic notices only, **1** email failed
+and delivery to **37** remained unconfirmed. VSO sent **63 emails**
+(57 enquiries and 6 replies).
+
+## What do the date and the licence number identify?
+
+**Temporary authority.** A staff reply followed an automatic notice.
+The office explained that the deadline for supplying missing material
+does not set the duration of temporary authority. A search result can
+show that the business operates. Open the licence record to check its
+status. If the only date available is the start of temporary authority,
+leave the issue date of the full licence unknown.
+
+**Agency licence.** The office that supplied the list clarified the
+number column. The number refers to an agency licence. The office
+tracks each person separately under the agency. Group the rows by
+business name before counting people. A separate row alone cannot
+establish a separate agency or a personal licence.
+
+VSO thanked both offices and closed both enquiries. By **04:03 JST on 1 January 2027**,
+staff at **7 of 57 desks** had sent **9 messages**,
+including the earlier courtesy. The clarification adds a message
+from a desk already counted. **12** desks sent automatic notices only,
+**1** email failed and delivery to **37** remained unconfirmed. VSO
+sent **65 emails** (57 enquiries and 8 replies).
+
 ## 日本語
 
 ### カードの有効期限を過ぎたら、資格も失効しているか
@@ -178,6 +260,70 @@ VSOの送信は照会57通と返信1通の**計58通**だった。
 **2026年12月31日6時01分**（日本時間）までに、**57窓口中3窓口**から担当者の返信があった。
 今回の窓口からは先に自動通知が届いていた。自動通知のみは**13窓口**、不達は**1通**、
 到達未確認は**40窓口**だった。VSOの送信は照会57通と返信3通の**計60通**だった。
+
+### 新しい登録状態はいつから適用されたか
+
+VSOは登録状態の変更がいつから有効になるかを照会し、窓口にお礼を伝えて照会を終了した。
+演習で参照できる公開資料だけでは、発効日は未確認のままである。
+
+免許保有者が月曜日に変更届に署名し、金曜日に登録簿を見ると新しい状態が表示された。
+署名日と金曜日の表示内容は報告できる。月曜日から有効だったと記すには、
+同じ免許について月曜日を変更の発効日と明示する記録を探す。
+
+**2026年12月31日8時00分**（日本時間）までに、**57窓口中4窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、不達は**1通**、到達未確認は**39窓口**だった。
+VSOの送信は照会57通と返信4通の**計61通**だった。
+
+### その番号は誰の免許を示すか
+
+免許を扱う窓口から現時点の一覧が届いた。VSOはお礼を伝え、記載の番号が個人の免許、
+事業者の免許、その他の記録のどれを示すかを尋ねた。回答を待っている。
+
+架空の例で、一般の営業許可を持つ事業者が、特定の業務に必要な免許も持っているかを調べる。
+同じ番号に対して、発行機関、免許の種類、名義人を結び付ける記録を探す。
+この対応関係が分かるまでは、特定の業務に必要な免許の有無は未確認とする。
+
+**2026年12月31日10時00分**（日本時間）までに、**57窓口中5窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、不達は**1通**、到達未確認は**38窓口**だった。
+VSOの送信は照会57通と返信5通の**計62通**だった。
+
+### 業務が二つなら免許も二つか
+
+免許を扱う窓口から公開の検索ガイドを紹介された。VSOはお礼を伝え、照会を終了した。
+ガイドで分かるのは検索方法で、今回の回答から特定の事業者が保有する免許の数は分からない。
+
+架空の例では、AIが一つの免許区分に並ぶ業務をそれぞれ別の免許として数えた。
+名義人、発行機関、区分、免許番号を照合する。同じ登録項目の一つの番号に両方の業務が載っていれば、
+二つの業務を対象とする一つの免許と報告する。業務名しか表示されなければ、免許の数は未確定とする。
+
+**2026年12月31日21時05分**（日本時間）までに、**57窓口中6窓口**から担当者の返信があった。
+自動通知のみは**13窓口**、不達は**1通**、到達未確認は**37窓口**だった。
+VSOの送信は照会57通と返信6通の**計63通**だった。
+
+### 続報で判定は変わったか
+
+**2027年1月1日0時03分**（日本時間）までに、**57窓口中6窓口**から担当者の連絡が**7通**届いた。
+回答済みの窓口からの挨拶が含まれ、新たな根拠の提示はなかった。照会は終了したままとし、
+VSOは追加の返信を送っていない。自動通知のみは**13窓口**、不達は**1通**、到達未確認は
+**37窓口**だった。VSOの送信は照会57通と返信6通の**計63通**だった。
+
+### 日付と免許番号はそれぞれ何を示すか
+
+**仮許可。** 自動受付の後に担当者から回答が届いた。不足書類の提出期限から
+仮許可の有効期間は決まらない。検索結果で事業者の営業状況が分かっても、
+免許の状態は免許の詳細記録で確認する。仮許可の開始日しか分からなければ、
+正式免許の発行日は未確認とする。
+
+**事業者免許。** 一覧を提供した窓口から、番号欄は事業者の免許番号を示すと
+説明があった。窓口は事業者ごとに所属する個人を区別して管理している。
+人数を数えるときは事業者名で行をまとめる。行が別というだけでは、
+事業者が異なるとも、個人に免許が発行されたとも判断できない。
+
+VSOは両窓口にお礼を伝え、両件の照会を終えた。**2027年1月1日4時03分**（日本時間）
+までに、**57窓口中7窓口**から先の挨拶を含めて担当者の連絡が**9通**届いた。
+番号欄の説明は回答済みの窓口からの続報として通数だけを加えた。
+自動通知のみは**12窓口**、不達は**1通**、到達未確認は**37窓口**だった。
+VSOの送信は照会57通と返信8通の**計65通**だった。
 
 [nz]: https://www.justice.govt.nz/tribunals/licences-certificates/pspla/apply-or-renew/renew/
 [ab]: https://www.alberta.ca/security-service-worker-licence

@@ -6,6 +6,7 @@ Updates through 28 December cover [email delivery](#what-happened-to-the-four-de
 the [SDK listing proposal](#why-did-the-sdk-proposal-close) and the
 [trading event viewer](#why-was-the-viewer-listing-declined).
 The 30 December update covers [two directory decisions](#what-did-the-directory-publish).
+On 31 December VSO checked [which framework the list added](#which-framework-did-the-list-add).
 The institutional figures below retain their original date.
 
 VeritasChain Standards Organization (VSO), operated by VeritasChain Co., Ltd.,
@@ -54,6 +55,94 @@ By **23:11 JST on 30 December 2026**, **101 of 1,026 institutions** had
 sent **116 staff replies**. VSO sent **1,155 emails** (1,026 initial
 messages, 28 resends or address changes and 101 follow-ups). Of **935**
 open enquiries, **907** await a first reply and **28** a further reply.
+The count of enquiries with administrative notices remains **152**.
+
+## Can a technical provider join the discussion?
+
+An earlier reply described eligibility for a programme that offers
+guidance. VSO asked whether a controller based and registered
+locally could invite its technical provider to a discussion led by
+the controller. The question for that discussion is how to identify
+the model that handled a request without copying personal records
+into the audit trail. VSO awaits clarification on participation and
+has submitted no application.
+
+The follow-up reopened an enquiry from 14 December. By **06:31 JST
+on 31 December 2026**, **101 of 1,026 institutions** had sent **116 staff
+replies**. VSO sent **1,156 emails** (1,026 initial messages, 28 resends
+or address changes and 102 follow-ups). Of **936** open enquiries,
+**907** await a first reply and **29** a further reply. The count of
+enquiries with administrative notices remains **152**.
+
+## Which time did the receipt test change?
+
+A staff member asked about the computer, the signatures and where VSO
+checked the time. VSO explained that migration was a hypothetical
+scenario. The [9 controls][receipt-tests] ran locally on macOS
+with Node.js. All nine gave the expected results on the repeat run.
+The test used synthetic data and involved no transfer between computers.
+
+The approval and both receipts carry Ed25519 signatures. In
+[case 4][receipts], VSO advanced the first receipt’s signed
+`observed_at` value by **1 second** in memory without signing it
+again. This field records when the archive observed the approval.
+The check uses no file modification dates.
+
+The first receipt’s signature failed. The renewal signature verified.
+VSO recomputed the SHA-256 digest over the first receipt’s message
+bytes followed by its raw signature. The result differed from the
+digest stored in the renewal.
+Neither observation time could be linked to the approval. VSO asked
+which records to preserve for that comparison and awaits guidance.
+
+The request for clarification brings the number of institutions
+with a staff reply in this group to **6 of 46**. **39** await a first reply and delivery
+to **1** remains uncertain.
+
+By **15:01 JST on 31 December 2026**, **102 of 1,026 institutions**
+had sent **117 staff replies**. VSO sent **1,157 emails** (1,026 initial
+messages, 28 resends or address changes and 103 follow-ups). Of **936**
+open enquiries, **906** await a first reply and **30** a further reply.
+The count of enquiries with administrative notices remains **152**.
+
+## Which model selected the first claim for review?
+
+VSO clarified the purpose of a 14 December enquiry after a first staff
+reply. The question concerns a simulated insurance workflow. VSO asked
+which channel to use for a technical discussion and awaits guidance.
+It has submitted no application for a trial.
+
+In the example, a model selects claims for manual review. Start with
+the first recorded selection. Which model version did the service use?
+Find the approval for that version and check when it took effect.
+A dated approval for a different version leaves the question open.
+If the versions match, compare the effective time with the selection
+time. Check for gaps in the log before calling this the first use.
+
+By **18:58 JST on 31 December 2026**, **103 of 1,026 institutions** had
+sent **118 staff replies**. VSO sent **1,158 emails** (1,026 initial
+messages, 28 resends or address changes and 104 follow-ups). Of **936**
+open enquiries, **905** await a first reply and **31** a further reply.
+The count of enquiries with administrative notices remains **152**.
+
+## Did the model run during the suspension?
+
+A first reply to a **15 December** enquiry raised a question about
+data minimisation. How could a reviewer check whether a suspended model
+ran without keeping the contents of the files it processed? Service
+availability and a model version help identify what to check.
+
+VSO thanked the office and proposed counting operations by route for
+that version during the suspension. Suppose the monitor counted zero
+operations on the direct route but missed the queue. A reviewer can
+report zero on the direct route. Activity through the queue remains
+unknown. VSO closed the enquiry. This example describes a proposed
+check, with no claim about a live service.
+
+By **00:03 JST on 1 January 2027**, **104 of 1,026 institutions** had
+sent **119 staff replies**. VSO sent **1,159 emails** (1,026 initial
+messages, 28 resends or address changes and 105 follow-ups). Of **935**
+open enquiries, **904** await a first reply and **31** a further reply.
 The count of enquiries with administrative notices remains **152**.
 
 ## Which build processed the next batch?
@@ -957,6 +1046,169 @@ resubmit. The notice adds no email proposal or confirmed staff reply.
 
 Neither outcome changes the institutional or pilot counts.
 
+### Which framework did the list add?
+
+On **31 December 2026**, VSO checked a public resource list and the
+change its maintainer cited. The **26 December** revision (UTC)
+added **VAP v1.2.0 Draft 3**. The previous version already listed VCP.
+The maintainer’s comment and the closure notice describe the same listing.
+
+The entry shows where readers can find the draft. It provides no
+evidence of technical testing, endorsement or adoption. VSO submitted
+the suggestion through a public issue. The email, institutional and
+pilot counts remain unchanged.
+
+## Does a public proposal need a separate filing?
+
+On **31 December 2026**, VSO sent a follow-up asking whether a proposal
+already logged in a public tracker needs a separate submission for a
+meeting. VSO also asked whether the author can participate in writing
+without attending. A public entry alone leaves consideration at the
+meeting unconfirmed.
+
+VSO awaits procedural guidance. This separate exchange leaves the
+institutional enquiry, editorial submission and pilot counts unchanged.
+
+## What remains unknown after a case closes?
+
+On **31 December 2026**, a contributor reported a synthetic test of
+**4** search outcomes. The reader preserved each distinction while the
+payment decision stayed the same. A completed search with no match,
+a search never attempted, an unreachable source and a result with gaps
+or conflicts each tell the reviewer something different. VSO has not
+repeated that test. A signed entry records what the operator reported.
+It cannot establish on its own what the source contained.
+
+VSO proposed keeping the source inaccessible and the reasons for closure
+fixed. In one case the reviewer can accept the remaining risk. In the
+other the records do not establish that authority. The evidence gap
+remains open in both. The comparison is still a proposal.
+
+| Question from the public discussions | Evidence to look for |
+| --- | --- |
+| Did a cancellation work? | Keep the original forwarding error in the record. Link the cancellation request to a service confirmation showing whether it took effect before commitment. |
+| Did a permission cover the whole request? | Identify a single grant covering every requested action. Naming it alone cannot show how the checker reached its verdict. |
+| Did the collection omit an item? | Conflicting declarations for the same scope establish a discrepancy. To identify an omission, show that a particular item belonged in that scope and was absent. |
+
+The public comments and their email notifications describe the same
+exchanges. They add no institutional replies, pilot results or formal
+submissions. The separate question about filing remains open.
+
+## Could a reviewer find the other statement?
+
+On **31 December 2026**, a contributor proposed comparing two ways
+to present the same pair of conflicting statements. In one version,
+the producer designates a log in advance. A reviewer can read its
+full append-only history and identify every entry for the scope in
+question. If both statements appear there, the reviewer can compare
+them and document the conflict.
+
+In the other version, the reviewer sees one timestamped statement
+and has no reliable way to locate the other. The timestamp alone
+cannot settle whether a conflicting statement exists. Even a complete
+search of the designated log leaves events outside it unobserved.
+
+The comparison remains a proposal. VSO has not run it. The public
+comment and its notification add no institutional reply or pilot result.
+
+## What would a completeness check add?
+
+On **31 December 2026**, participants in the public discussion kept
+the completeness of a set of records as a candidate question for later
+work. The current text remains unchanged. The suggested next step is
+to refer to the existing checks for individual records and ask how a
+reader could discover the rest of the set.
+
+A contributor offered to prepare the paired example above. No result
+is available from that comparison. The follow-up comments and email
+notifications add no institutional replies or pilot results.
+
+## What evidence would resolve the finding?
+
+On **1 January 2027** (JST), a follow-up in the public discussion
+suggested adding a review step to the proposed comparison. Keep the
+statements identical in both cases and change which ones the reviewer
+can discover. For each case, record the finding, the uncertainty and
+what evidence or review would allow the organisation to close the case.
+
+For example, if the reviewer can find both conflicting totals, the
+disagreement is clear. To identify a missing item, the reviewer still
+needs a record placing that item in scope and a copy of the set presented.
+The comparison remains untested by VSO. The comment and its notification
+leave the enquiry and pilot counts unchanged.
+
+## Which grant covers this operation on this target?
+
+On **1 January 2027** (JST), two public discussions developed the
+earlier question about a permission covering the whole request.
+VSO proposed asking the reviewer to identify a single grant that
+supports each permit decision. A contributor plans to score the
+additional cases separately and distinguish dispatch from a write
+attributable to the request.
+
+Suppose a reviewer sees a list of operations and a list of targets.
+Changing the pairings can change the decision even when both lists
+stay fixed. If the record omits the pairings, the reviewer cannot
+tell whether the grant permits the requested combination. Reproducing
+a decision from that record still leaves open who established the
+pairings and whether they are complete.
+
+Independent evaluation of the new cases remains pending. The comments
+and notifications add no institutional replies or pilot results.
+
+## What do the five new controls test?
+
+On **1 January 2027** (JST), the maintainer reported that the inputs
+were fixed. VSO checked the public release notes and confirmed that
+an evaluation package was available. The release describes **5**
+synthetic controls scored separately from the earlier cases.
+
+| Cases | What the reviewer should check |
+| --- | --- |
+| **2** single changes | Change only the batch or only the agent. Does the reviewer catch each mismatch? |
+| **2** ways to pair agents and batches | Keep the lists fixed. Can the reviewer point to one grant covering the requested combination? |
+| **1** delivery case | The target received a blocked request. A maintenance task wrote to the target. Which evidence ties a write to the request? |
+
+The last case separates a failure to stop dispatch from the question
+of who wrote to the target. Record both findings before assessing
+overall enforcement. VSO has not run the package. The release supplies
+no independent evaluation result.
+
+## Which payment does the decision cover?
+
+In a separate public discussion, a contributor agreed with VSO’s
+expected outcomes for a proposed payment example. In both cases the
+reviewer has verified who issued the decision record. The payment
+amount exceeds the limit in that record.
+
+| Evidence linking the record to the payment | Expected outcome in the example |
+| --- | --- |
+| The reviewer verifies the link through the delivery channel. | The limit applies to this payment. Block it. |
+| Only an unverified delivery label names the payment. | Whether this limit applies remains indeterminate. Withhold release. |
+
+A further comparison raises the limit above the payment amount.
+That removes the conflict over the amount. The label still cannot
+establish which payment the record covers. A proposed control puts
+the same unique identifier in the instruction and the verified
+decision record so the reviewer can check the link directly.
+
+These are proposed outcomes. The public exchanges and their email
+notifications leave the institutional enquiry and pilot counts unchanged.
+
+## Why did the payment stop?
+
+A follow-up in the public discussion proposed recording the evidence
+assessment separately from the action taken. If the reviewer cannot
+identify the issuer of the decision record, the system may withhold
+payment. Whether the payment conflicts with the underlying authority
+remains **indeterminate**.
+
+For the proposed review, identify who maintains the link between a
+payment and its authorisation, who checks that link independently and
+who handles unresolved cases. Replaying the same decision alone cannot
+answer those questions. This discussion adds no test result, institutional
+reply or pilot.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -1459,6 +1711,7 @@ adoption, implementation or conformance. Recipient details and correspondence re
 12月28日までに、掲載提案の[メールの配信結果](#遅延した4通はどうなったか)、
 [SDKの掲載手続き](#sdkの掲載提案が終了した理由)、[取引記録の閲覧ツールの掲載判断](#閲覧ツールの掲載が見送られた理由)を追記した。
 12月30日に[掲載に関する判断2件](#掲載が確認できたのはどちらか)を追記した。
+12月31日に[一覧に追加された文書](#一覧に追加されたのはどの文書か)を確認した。
 以下の機関数は当初の集計時点のままとした。
 
 VeritasChain株式会社が運営するVeritasChain Standards Organization（VSO）は、
@@ -1498,6 +1751,76 @@ VSOはお礼を伝え、続報を待っている。今回の返信にVAPの評�
 担当者の返信が**計116通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、
 追加連絡101通の**計1,155通**。回答待ち**935件**のうち初回返信待ちは**907件**、
 続報待ちは**28件**。事務通知があった照会は**152件**のままである。
+
+### 技術提供者も協議に参加できるか
+
+以前、相談制度の利用条件について案内があった。VSOは、現地に拠点と登記がある
+データ管理者が相談を主導する場合に、技術提供者も招いてよいかを尋ねた。
+個人の記録を監査証跡に複製せずに、どのモデルがリクエストを処理したかを
+確認する方法が議題だ。参加の可否は回答待ちで、制度への申請は行っていない。
+
+12月14日に始めた照会を再開した。**2026年12月31日6時31分**（日本時間）までに、
+**1,026機関中101機関**から担当者の返信が**計116通**届いた。VSOの送信は初回1,026通、
+再送・宛先変更28通、追加連絡102通の**計1,156通**。回答待ち**936件**のうち、
+初回返信待ちは**907件**、続報待ちは**29件**。事務通知があった照会は**152件**のままである。
+
+### 受領証の試験で確認したのはどの時刻か
+
+担当者から、使用した端末、署名の種類、時刻をどこで確認したかについて質問があった。
+VSOは移行が架空の設定であることを説明した。macOS上でNode.jsを使って
+[9件の試験][receipt-tests]を再実行し、全件で想定どおりの結果を得た。
+試験には合成データを使い、端末間でファイルを移していない。
+
+承認記録と両方の受領証にはEd25519署名がある。[ケース4][receipts]では、
+最初の受領証の署名対象に含まれる `observed_at` をメモリ上で**1秒**進め、再署名しなかった。
+この値は保管サービスが承認記録を観測した時刻を表す。ファイルの更新日時は使っていない。
+
+最初の受領証の署名検証は失敗した。更新受領証の署名は有効だったが、
+最初の受領証のメッセージに署名の生バイト列を連結して求めたSHA-256の値は、
+更新受領証に記録された値と一致しなかった。どちらの観測時刻も承認記録には結び付けられない。
+VSOは照合のために何を保存すべきかを尋ね、案内を待っている。
+
+今回の返信は試験条件の確認依頼だった。このグループでは**46機関中6機関**から担当者の返信があり、
+**39機関**が初回返信待ち、**1機関**は到達未確認のままである。
+
+**2026年12月31日15時01分**（日本時間）までに、**1,026機関中102機関**から担当者の返信が
+**計117通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、追加連絡103通の
+**計1,157通**。回答待ち**936件**のうち、初回返信待ちは**906件**、続報待ちは**30件**。
+事務通知があった照会は引き続き**152件**である。
+
+### 最初の保険金請求を審査対象に選んだのはどの版か
+
+12月14日に始めた照会に担当者から初めて返信が届いた。VSOは、保険業務を想定した
+架空例について技術的な意見交換を希望していると説明し、どの窓口を利用すればよいかを尋ねた。
+現在は案内を待っている。実証実験への申請はしていない。
+
+この例では、担当者による審査が必要な保険金請求をモデルが選ぶ。
+まず記録に残る最初の選別で、サービスがどの版を使ったかを確認する。
+次にその版の承認記録を探し、承認がいつ有効になったかを確かめる。
+別の版の承認日が分かっても、この問いには答えられない。
+版が一致したら、承認の発効時刻と選別時刻を比較する。
+この選別を初回利用と呼ぶ前に、それ以前のログに欠落がないかを確認する。
+
+**2026年12月31日18時58分**（日本時間）までに、**1,026機関中103機関**から担当者の返信が
+**計118通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、追加連絡104通の
+**計1,158通**。回答待ち**936件**のうち、初回返信待ちは**905件**、続報待ちは**31件**。
+事務通知があった照会は引き続き**152件**である。
+
+### 停止期間中にモデルは処理を実行したか
+
+**12月15日**に始めた照会への初回回答で、データの最小化に関する論点が挙がった。
+案件の中身を保存せずに、停止期間中にモデルが処理を実行したかをどう確認するか。
+サービスの稼働状況とモデルの版は、確認対象を絞る手がかりになる。
+
+VSOはお礼を伝え、停止期間中に対象の版が実行した処理を経路別に数える方法を提案した。
+例えば、直接実行する経路の処理件数がゼロでも、キュー経由の処理を監視できていなければ、
+ゼロと報告できるのは直接実行の経路に限られる。キュー経由の処理の有無は未確認のまま残る。
+照会は終了した。この方法は提案段階で、実際のサービスの稼働実績は調べていない。
+
+**2027年1月1日0時03分**（日本時間）までに、**1,026機関中104機関**から担当者の返信が
+**計119通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、追加連絡105通の
+**計1,159通**。回答待ち**935件**のうち、初回返信待ちは**904件**、続報待ちは**31件**。
+事務通知があった照会は引き続き**152件**である。
 
 ### 次のバッチを処理したのはどの版か
 
@@ -2228,6 +2551,133 @@ VSOは再申請していない。メールでの新規提案や担当者の回�
 | **2026年12月30日1時08分時点の累計** | **135** | **137** | **146** | **7** |
 
 いずれの結果も機関への照会や試行提案の集計には含めていない。
+
+#### 一覧に追加されたのはどの文書か
+
+**2026年12月31日**、VSOは公開資料の一覧と管理者が示した変更履歴を照合した。
+**12月26日**（UTC）の更新で追加されたのは **VAP v1.2.0 Draft 3** で、
+VCPは以前から掲載されていた。管理者のコメントと終了通知は同じ掲載を指す。
+
+確認できたのは草案への案内が掲載されたことまでで、技術試験、推奨、採用を示す証拠はない。
+VSOは公開の課題管理ページで掲載を提案した。メール、機関への照会、試行提案の集計は変わらない。
+
+### 公開した提案には別途提出が必要か
+
+**2026年12月31日**、VSOは公開の管理台帳に載った提案について、会合での検討には
+別途提出が必要かを改めて尋ねた。出席せずに書面で参加できるかも確認を求めた。
+台帳への掲載だけでは、会合で検討されるかどうかは分からない。
+
+手続きについての回答を待っている。機関への照会、編集部への提案、試行提案の集計は変わらない。
+
+### 対応を終了しても何が未確認のまま残るか
+
+**2026年12月31日**、公開の議論で、架空のデータを使って**4種類**の検索結果を試したとの報告があった。
+支払いの判定は変わらず、読み取り側では、検索したが該当なし、検索未実施、情報源に接続できず、
+結果に欠落や矛盾がある場合を区別できたという。VSOはこの試験を追試していない。
+署名付きの記録で確認できるのは運用者の報告内容であり、それだけで情報源の中身は確定できない。
+
+VSOは、情報源に接続できない状態と対応を終了する理由を固定し、残るリスクを引き受ける権限が
+審査者にあると確認できる場合と、資料からは確認できない場合を比べるよう提案した。
+どちらも証拠の不足は残る。この比較はまだ提案段階にある。
+
+| 公開の議論で挙がった問い | 確認する記録 |
+| --- | --- |
+| 取消しは有効になったか | 元の転送ミスを記録に残す。取消依頼とサービス側の確認記録を結び付け、処理の確定前に取消しが効いたかを確かめる。 |
+| 一つの許可で要求全体を扱えるか | 要求された操作をすべて含む一つの許可を特定する。許可を示すだけでは検証側の判定過程までは分からない。 |
+| 資料から特定の項目が欠けていたか | 同じ範囲の申告同士が食い違えば矛盾は確認できる。欠落を特定するには、ある項目が対象範囲に含まれ、提出資料にないことを示す。 |
+
+公開コメントとメール通知は同じやり取りを指す。機関からの返信、試行の結果、正式な提出の件数には加えない。
+別途提出の要否については、引き続き回答を待っている。
+
+### もう一方の申告を見つけられるか
+
+**2026年12月31日**、公開の議論で、同じ範囲について内容が食い違う二つの申告を使い、
+資料の見せ方を変えて比較する提案があった。一方では、記録者があらかじめログを指定する。
+審査者は追記専用のログの全履歴を閲覧でき、対象範囲の記録をすべて識別できる。
+両方の申告がログにあれば、照合して矛盾を記録できる。
+
+もう一方では、審査者はタイムスタンプ付きの申告を一つ確認できるが、ほかの申告を
+確実に探す手段がない。そのタイムスタンプだけでは、矛盾する申告があるか判断できない。
+指定したログをすべて調べても、そこに記録されなかった出来事は把握できない。
+
+比較は提案段階で、VSOはまだ実施していない。公開コメントとその通知は機関からの返信や
+試行の結果には数えない。
+
+### 記録一式の完全性を調べると何が分かるか
+
+**2026年12月31日**の公開討議で、記録一式の完全性を今後の検討課題の候補に残す方針が示された。
+現行の本文に変更はない。個々の記録については既存の確認項目を参照し、対象範囲にある
+ほかの記録を読み手がどのように探せるかを問う案が出た。
+
+参加者から、前節の比較例を用意するとの申し出があった。比較結果はまだ出ていない。
+続報とそのメール通知は機関からの返信や試行の結果には加えない。
+
+### 判定を確定するにはどんな証拠が必要か
+
+**2027年1月1日**（日本時間）、公開討議で、提案中の比較に審査の手順を加える案が出た。
+両方の事例で申告内容をそろえ、審査者がどの申告を見つけられるかだけを変える。
+それぞれについて、確認できたこと、未確定の点、組織が対応を終えるために必要な
+追加資料や審査を記録する。
+
+例えば、合計件数が異なる二つの申告を確認できれば、食い違いは分かる。
+欠落した項目を特定するには、その項目が対象範囲に含まれると示す記録と、実際に提示された
+資料一式の写しが必要になる。VSOはこの比較をまだ実施していない。コメントとその通知で
+照会件数や試行件数は変わらない。
+
+### この対象への操作を認める許可はどれか
+
+**2027年1月1日**（日本時間）、二つの公開討議で、一つの許可が要求全体をカバーするかという
+先の問いに進展があった。VSOは、操作を許可すると判定した事例ごとに、根拠となる許可を
+一つ特定するよう提案した。参加者は追加事例を別に採点し、要求の送出と、その要求による
+書き込みを区別する予定だ。
+
+操作の一覧と対象の一覧が同じでも、組み合わせが変われば判定は変わり得る。
+対応関係が記録にない場合、求められた組み合わせを許可しているか判断できない。
+同じ記録から判定を再現できても、誰が対応関係を定めたか、その記録に漏れがないかは
+別途確認が必要になる。
+
+追加事例の独立評価はこれからである。コメントと通知は機関からの返信や試行の結果には数えない。
+
+### 追加の五つの事例で何を調べるか
+
+**2027年1月1日**（日本時間）、作成者から入力を確定したとの報告があった。
+VSOは公開されたリリースノートを読み、評価用パッケージの公開を確認した。
+追加された模擬事例は**5件**で、従来の事例とは分けて採点する。
+
+| 事例 | 確認する点 |
+| --- | --- |
+| 一項目だけを変える**2件** | バッチだけ、またはエージェントだけを変えたとき、それぞれの不一致を検出できるか。 |
+| 対応関係を変える**2件** | 両方の一覧を固定したまま、要求されたエージェントとバッチの組み合わせを認める一つの許可を特定できるか。 |
+| 到達を調べる**1件** | 拒否された要求が処理先に届き、保守処理が書き込みを行った。要求と書き込みを結び付ける証拠はあるか。 |
+
+最後の例では、要求の送出を止められなかったことと、誰が書き込んだかを別々に記録してから、
+制御全体を評価する。VSOはパッケージを実行していない。今回の公開に独立評価の結果は含まれない。
+
+### 判定記録はどの支払いに対応するか
+
+別の公開討議で、VSOが提案した支払いの例について、参加者から想定結果への賛同があった。
+どちらの例でも、審査者は判定記録の発行者を確認済みで、支払額はその記録に記載された上限を超えている。
+
+| 記録と支払いの対応を示す証拠 | この例での想定結果 |
+| --- | --- |
+| 審査者が配信経路を通じて対応関係を確認できる。 | この支払いに上限が適用されるため、支払いを拒否する。 |
+| 未検証の配送ラベルにだけ対象の支払いが記されている。 | 上限が適用されるかは判定不能で、支払いの実行を見送る。 |
+
+さらに、上限を支払額より高くした場合を比べる。金額の矛盾は解消するが、ラベルだけでは
+記録がどの支払いに対応するかは確定しない。審査者が直接照合できるよう、支払指図と
+検証済みの判定記録に同じ一意の識別子を入れる対照例が提案された。
+
+いずれも提案段階の想定結果である。公開討議とそのメール通知で機関への照会件数や試行件数は変わらない。
+
+### 支払いを止めた理由は何か
+
+公開討議の続報では、証拠から判断できたことと、支払いシステムが取った措置を
+分けて記録する案が示された。審査者が判定記録の発行者を特定できない場合、
+システムは支払いを保留し得る。支払いが実際の許可内容に反するかは**判定不能**のままだ。
+
+審査案では、支払いと許可の対応関係を誰が管理し、誰が独立に確認し、未解決の案件を
+誰が引き受けるかを確認する。同じ判定を再現できても、これらの役割は分からない。
+今回の議論による試験結果、機関からの回答、試行件数の追加はない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

@@ -42,13 +42,25 @@ The [14 cases](../experiments/collection-records/cases.json) use `seen` for the 
 
 On 31 December, VSO sent **22 separate technical enquiries** about collection records to 16 US state offices, three city offices in New York State and three Canadian provincial offices. Some parent agencies had received earlier enquiries on other topics.
 
-By 06:35 JST, four offices had acknowledged receipt automatically. One of them assigned two ticket numbers to a single message. We counted one enquiry for that office. Delivery to the other 18 remained unconfirmed. We had seen no failure notice or staff answer for this group. An [earlier trade name enquiry](./2026-12-27-vap-ip-records.md#delivery-update) sent to a second official address is tracked separately.
+By 06:35 JST, four offices had acknowledged receipt automatically. One of them assigned two ticket numbers to a single message. We counted one enquiry for that office. Delivery to the other 18 remained unconfirmed. We had seen no failure notice or staff answer for this group. An [earlier trade name enquiry](./2026-12-27-vap-ip-records.md#retry-of-the-trade-name-enquiry) sent to a second official address is tracked separately.
 
 ### Lessons from earlier correspondence
 
 Two earlier enquiries help explain the checks above. In the [change of control example](./2026-12-30-vap-money-transmission.md#when-did-control-change), approval of a proposed change and evidence that it took place answer different questions. In the [provider directory example](./2026-12-16-vap-enquiries.md#what-can-a-provider-directory-establish), a referral tells the reviewer where to look. The reviewer still needs a record that addresses the claim.
 
 The earlier exchanges are outside the count of 22. This note summarises VSO’s interpretation, omits private correspondence and makes no claim of approval, adoption or technical validation by an authority. The [VAP v1.2.0 Draft 3 specification][spec] is unchanged.
+
+## Has the specialist reviewed the question?
+
+An automated update said a specialist would receive an existing
+enquiry. VSO kept it open. The notice confirms neither the handoff
+nor a review. In the exercise, a date on a supporting document
+alone cannot establish when the licensed address changed.
+
+By **08:00 JST on 31 December 2026**, **4 of 22 offices** accounted
+for **6 notices** (5 receipts and 1 routing update). Delivery to
+**18** remained unconfirmed. VSO sent **22 emails** and received
+no substantive answer or delivery failure notice.
 
 ## 日本語
 
@@ -85,6 +97,16 @@ AIが債権回収業者を二社と数えました。2021年の手紙には許�
 過去の照会には、今回の確認方法につながる例が二つあります。[送金業の支配権変更の例](./2026-12-30-vap-money-transmission.md#日本語)では、変更案の承認と、実際に変更が行われたことを別々の資料で確かめます。[事業者名簿の例](./2026-12-16-vap-enquiries.md#日本語)では、紹介された名簿は調査の出発点です。知りたい事実がそこに記載されているかは別途確認します。
 
 過去の回答は今回の22件の集計から除きました。演習は架空の記録を使ったVSOの検討例で、当局による承認・採用・技術評価を示すものではありません。[VAP v1.2.0 Draft 3の仕様][spec]は変更していません。
+
+### 専門担当者の確認は済んだか
+
+受付済みの照会を専門担当者に回す予定との自動通知が届きました。
+引き継ぎや審査が済んだかは分からないため、VSOは回答待ちとしました。
+演習では、添付書類の日付だけで免許上の住所変更の発効日を確定できません。
+
+**2026年12月31日8時00分**（日本時間）までに、**22窓口中4窓口**から**計6通**の通知
+（受付5通、転送予定1通）が届きました。**18窓口**への到達は未確認です。
+VSOの送信は**22通**で、質問への具体的な回答も不達通知も届いていません。
 
 [nc]: https://www.ncdoi.gov/licensees/collection-agency-licensing
 [md]: https://www.labor.maryland.gov/finance/industry/collag.shtml

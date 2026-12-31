@@ -207,6 +207,23 @@ By **06:01 JST on 31 December 2026**, **13 of 50 desks** had sent
 and **22** had no reply or failure notice. VSO sent **65 emails**
 (50 enquiries and 15 replies).
 
+## Which line of insurance goes with which insurer?
+
+An office explained that its search shows licence details and
+company affiliations separately. Updates can take time to appear.
+VSO thanked the office and closed the enquiry.
+
+Suppose the entry lists lines A and B and insurers X and Y.
+An AI summary assigns both lines to each insurer. To support the
+claim about line A and insurer X, look for a record naming the
+agent, insurer X and line A together for the period in question.
+If the lists omit the pairing, leave that claim unresolved.
+
+By **02:02 JST on 1 January 2027**, **14 of 50 desks** had sent
+**17 staff messages**. **15** sent automatic or routine notices only
+and **21** had no reply or failure notice. VSO sent **66 emails**
+(50 enquiries and 16 replies).
+
 ## 日本語
 
 ### 「Inactive」は保険募集人の免許切れを意味するか
@@ -379,6 +396,20 @@ VSOの送信は照会50通と返信14通の**計64通**だった。
 **2026年12月31日6時01分**（日本時間）までに、**50窓口中13窓口**から担当者の連絡が
 **16通**届いた。自動通知や定型連絡のみは**15窓口**、返信も不達通知もないのは
 **22窓口**だった。VSOの送信は照会50通と返信15通の**計65通**だった。
+
+### どの保険種目と保険会社が対応するか
+
+担当者によると、検索結果には免許の詳細と保険会社との関係が別々に表示され、
+更新が反映されるまで時間がかかる場合がある。VSOはお礼を伝えて照会を終えた。
+
+保険種目の欄にAとB、保険会社の欄にX社とY社があるとする。AIは両社について
+両方の種目を扱うと要約した。X社の種目Aを扱うという記述を裏付けるには、
+対象期間について募集人、X社、種目Aを結び付ける記録を探す。一覧から
+対応関係が分からなければ、この記述は未確認とする。
+
+**2027年1月1日2時02分**（日本時間）までに、**50窓口中14窓口**から担当者の連絡が
+**17通**届いた。自動通知や定型連絡のみは**15窓口**、返信も不達通知もないのは
+**21窓口**だった。VSOの送信は照会50通と返信16通の**計66通**だった。
 
 [ny]: https://myportal.dfs.ny.gov/nylinxext/psSearchHelp.alice?helpCode=PROSEARCHHELP
 [il]: https://idoi.illinois.gov/companies/agent-lookup.html

@@ -90,6 +90,25 @@ notices only. For **31**, VSO had seen neither a reply nor a delivery
 failure. The number of emails sent remained **36**. No staff member had
 answered the questions or reported an assessment of VAP.
 
+## When did the producer join the scheme?
+
+An office pointed VSO to annual registers of producers and approved
+schemes. The respondent knew of no public source for the exact dates
+when a producer joined or left a scheme. VSO thanked the office and
+closed the enquiry.
+
+Suppose a scheme held approval for a full calendar year. A producer
+listed for that year could have joined in July. Before reporting that the
+producer belonged to the scheme in March, look for a dated record
+linking that producer to the scheme in March. Without it, leave the
+membership period open.
+
+By **00:03 JST on 1 January 2027**, **1 of 36 offices** had sent a
+staff reply. That office had already acknowledged receipt automatically.
+Of the **5 offices** that sent automatic notices, **4** sent those
+notices only. For **31** offices, VSO saw no reply or delivery failure
+notice. VSO sent **37 emails** (36 enquiries and 1 reply).
+
 ## 日本語
 
 ### 回収した冷媒はすべて再生されたか
@@ -165,6 +184,21 @@ AIが「6月に冷凍機1台から冷媒を24 kg回収し、全量を再生し�
 **12月28日15時09分（日本時間）時点**で、**36窓口のうち5窓口**から自動通知のみが届き、
 **31窓口**からは返信も不達通知も届いていません。VSOの送信数は**36通**のままです。
 担当者からの回答やVAPに対する評価は確認していません。
+
+### 生産者が制度に加入した日は分かるか
+
+担当者から、生産者の登録と承認済みの制度を年度別に調べられる公開台帳の案内がありました。
+担当者の知る限り、個々の生産者の加入日や脱退日を正確に示す公開資料はないとのことです。
+VSOはお礼を伝えて照会を終えました。
+
+制度が暦年を通じて承認されていても、その年の台帳に載る生産者が七月に加入した可能性があります。
+三月に加入していたと報告するには、その生産者と制度の関係を三月時点で確認できる日付付きの
+記録を探します。見つからなければ、加入期間は未確認とします。
+
+**2027年1月1日0時03分**（日本時間）までに、**36窓口中1窓口**から担当者の返信が届きました。
+この窓口からは先に自動受付が届いていました。自動通知を送った**5窓口**のうち、自動通知のみは
+**4窓口**です。残る**31窓口**については返信も不達通知も確認していません。
+VSOの送信は照会36通と返信1通の**計37通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/0147f453629c92a3f1cc4196f15bc03d60d1e606/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/0147f453629c92a3f1cc4196f15bc03d60d1e606/experiments/decision-and-outcome-worksheet.md

@@ -190,6 +190,21 @@ By **06:01 JST on 31 December 2026**, **9 of 61 desks** had sent
 (**16 messages**) and delivery to **38** remained unconfirmed.
 VSO sent **73 emails** (61 enquiries, 1 replacement and 11 replies).
 
+## Which record expires at year end?
+
+In VSO’s exercise, a brand label registration expires at the end of
+the year. An AI summary applies that date to the supplier’s licence.
+Check the record type and number beside the date. A date attached
+only to the label registration leaves the licence term open. Look for
+a dated entry that identifies the supplier and the licence together.
+
+VSO thanked the office for pointing to public guidance and closed the
+enquiry without requesting individual records. By **00:59 JST on
+1 January 2027**, **10 of 61 desks** had sent **12 staff replies**.
+**14** sent automatic notices only (**16 messages**) and delivery
+to **37** remained unconfirmed. VSO sent **74 emails** (61 enquiries,
+1 replacement and 12 replies).
+
 ## 日本語
 
 ### 一覧に2行あれば、許可も2件か
@@ -350,6 +365,18 @@ VSOの架空例には、同じ場所で同時に二つの免許が有効にな�
 **2026年12月31日6時01分**（日本時間）までに、**61窓口中9窓口**から担当者の返信が
 **11通**ありました。自動通知のみは**14窓口**（**16通**）、到達未確認は**38窓口**です。
 VSOの送信は照会61通、代替宛先への送信1通、返信11通の**計73通**です。
+
+### 年末に期限を迎えるのはどの記録か
+
+VSOの演習では、年末に期限を迎える銘柄ラベルの登録を見て、AIがその日を供給業者の
+免許の有効期限と要約しました。日付に対応する記録の種類と番号を確かめます。
+ラベル登録の期限しか分からなければ、免許の有効期間は未確認のままにします。
+供給業者と免許を結び付け、有効期間を示す記録を探します。
+
+VSOは公開資料の案内にお礼を伝え、個別の記録を請求せずに照会を終えました。
+**2027年1月1日0時59分**（日本時間）までに、**61窓口中10窓口**から担当者の返信が
+**12通**ありました。自動通知のみは**14窓口**（**16通**）、到達未確認は**37窓口**です。
+VSOの送信は照会61通、代替宛先への送信1通、返信12通の**計74通**です。
 
 [in]: https://www.in.gov/ai/appfiles/atc-license-lookup/
 [wa]: https://lcb.wa.gov/records/frequently-requested-lists

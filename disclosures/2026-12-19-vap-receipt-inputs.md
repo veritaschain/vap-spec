@@ -132,6 +132,130 @@ VSO has no confirmation of publication or of delivery
 to the other address. Both delay notices and the moderation notice refer
 to the same comment. VSO is awaiting the decision and has not reposted it.
 
+## How much of the log did the comparison cover?
+
+On **31 December 2026**, VSO suggested a reporting example in
+response to a request for feedback on a receipt specification.
+
+In an earlier VSO test, the reference log had **9 positions**.
+The candidate log covered **5**. All **5** agreed, leaving **4**
+unassessed. A reviewer can reproduce the scope of that finding
+by keeping the position identifiers with the result. Agreement
+on every shared position leaves the rest of the log unchecked.
+
+VSO asked how a future revision would represent partial coverage.
+The exchange added no new test run.
+
+## Can equal totals hide different positions?
+
+In a follow-up, the author proposed reporting the scope of the
+comparison alongside agreement. VSO suggested a case in which
+each log has a position missing from the other.
+
+Suppose the reference covers **K, L, M** and the candidate covers
+**L, M, N**. The values at L and M agree. Both logs contain **3**
+positions. The reviewer compared **2**, found **2** agreements and
+**0** differences, and left **1** reference position (K) unassessed.
+The candidate also contains **1** extra position (N).
+
+Neither log is a subset of the other. Report agreement at L and M
+and list K and N separately. With no shared positions there would
+be no basis for reporting agreement. VSO asked how the proposed
+format would label the partial overlap.
+
+## What changes when one shared value differs?
+
+The author proposed calling this relationship partial overlap.
+VSO agreed and suggested changing only the candidate value at M.
+The positions stay the same in both versions of the example.
+
+| Candidate values at shared positions | Coverage | Compared | Agreed | Differed | First difference |
+| --- | --- | ---: | ---: | ---: | --- |
+| Both agree with the reference | Partial overlap | 2 | 2 | 0 | None |
+| Only L agrees | Partial overlap | 2 | 1 | 1 | M |
+
+K remains unassessed and N remains extra. If the candidate omitted
+N, its positions would form a subset of the reference. Changing
+the value at M alone cannot do that. These are worked examples
+for reporting results. VSO did not test a new implementation.
+
+## How much of each log did we compare?
+
+On **31 December 2026**, the author said they planned to include
+the example above in a future draft. VSO thanked the author and
+is waiting to see the wording.
+
+Here is a further example from VSO. Keep the difference at M
+and remove only N. The candidate now contains L and M, a subset
+of the reference positions K, L and M.
+
+| Candidate positions | Reference positions compared | Candidate positions compared | Shared values that agree |
+| --- | ---: | ---: | ---: |
+| L, M, N | 2 of 3 | 2 of 3 | 1 of 2 |
+| L, M | 2 of 3 | 2 of 2 | 1 of 2 |
+
+In the second row, the reviewer checked the entire candidate.
+K is still unassessed and the values at M still differ. These
+figures describe the example only. VSO did not run a verifier.
+
+## Which receipt results can we compare?
+
+On **31 December 2026**, an external reviewer reported using a separate
+verifier on VCP examples. The reviewer reported matching roots for the
+original pair of receipts. In a different set, **3** receipts passed
+the digest and signature checks. For a fourth, the digest differed and
+the verifier stopped before checking the signature. Record that signature
+as **not checked**. The reviewer did not assess key authorisation or
+log consistency.
+
+For **24** supplemental cases, VSO calculated SHA-256 over the repository
+bytes of `replay/additional/generate.py` in the receipt proposal at
+`vcp-spec` revision `32776ffd`. The result differed from the digest in
+the report. This leaves the source of the inputs unresolved. It does
+not establish that the generated cases differ. Compare the actual
+input files before drawing conclusions about those cases. VSO checked
+the generator file only and did not run the external verifier.
+
+A separate public comment on the proposed counting criteria raised a
+related question. Which checks ran in each attempt? For example, if a
+report describes **2** runs but provides files only for the first,
+identify the run those files support. List expected, completed and
+skipped checks for each run. Preserve any disagreement between runs
+even when they share a single entry.
+
+These are **2** public comments. Email notifications add no further
+reports. The [enquiry counts][counts] and proposed criteria are unchanged.
+
+## Which comparisons require every proof to match?
+
+On **31 December 2026**, a contributor reported two synthetic checks
+in a public discussion. Both kept the newer root and its signature fixed.
+
+| What changed | What the contributor reported |
+| --- | --- |
+| One inclusion proof covered a different statement. | The proofs still agreed on the newer root. The candidate statement failed the comparison because its digest had to match every inclusion proof. |
+| The consistency proofs started from **3** earlier roots. | Only **1** matched the root the reviewer had already verified. That match sufficed for the comparison with the earlier state. |
+
+Both cases assume that all proofs yield the same newer root. A reader
+missing the candidate statement or the trusted earlier root should
+leave the corresponding comparison open. VSO has not reproduced these
+checks. The discussion adds no institutional reply or implementation
+assessment.
+
+## Which inputs are available in each test case?
+
+On **1 January 2027** (JST), VSO asked for the data and expected
+results for **9** synthetic cases offered in the discussion. The request
+focused on the two situations in the [opening example](#one-receipt-two-reviewers).
+
+- With only the signed statement, does every inclusion proof match its digest?
+- With only the previously verified earlier root, does any consistency proof reproduce it?
+
+For each case, record which input the reviewer had and which comparison
+remained open. Keep the expected result separate from any result a
+reviewer obtains. VSO is awaiting the files and has not run these cases.
+The request leaves the [enquiry counts][counts] unchanged.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -260,6 +384,112 @@ VSOは追加の技術コメントを2通送った。作成側と検証側の双�
 一方の宛先から、2通目のコメントを受け付け、掲載審査待ちとする自動通知が届いた。
 掲載の有無と、もう一方の宛先への到達は未確認だ。配信遅延の通知2通と審査待ちの通知1通は
 同じコメントに関するものだ。VSOは再投稿せず、審査結果を待っている。
+
+### ログのどこまでを照合したか
+
+**2026年12月31日**、受領証の仕様について意見を求められたVSOは、
+照合範囲と一致件数を併記する例を提案した。
+
+VSOが以前に行った試験では、基準ログの**9か所**のうち、比較対象のログに
+含まれていたのは**5か所**だった。照合した**5か所**はすべて一致し、残る**4か所**は
+未評価だった。どこを照合したか後から確認できるよう、位置を示す識別子を結果とともに残す。
+共通部分がすべて一致しても、残りの部分は未確認のままだ。
+
+VSOは一部だけを照合した結果を次の改訂でどのように示すか尋ねた。
+今回のやり取りで試験の追加実行はしていない。
+
+### 件数が同じでも照合範囲が異なる場合はどうするか
+
+その後、仕様の執筆者から照合範囲と一致件数を併記する案が示された。VSOは、
+どちらのログにも相手にない位置がある場合を例に加えるよう提案した。
+
+基準ログには **K、L、M**、比較対象には **L、M、N** があり、LとMの値は一致するとする。
+どちらのログにも位置は**3か所**ある。照合したのは**2か所**で、一致が**2か所**、
+不一致が**0か所**。基準ログだけにある**1か所**（K）は未評価で、比較対象だけにある
+**1か所**（N）も別に記録する。
+
+どちらも他方の部分集合ではない。LとMで一致したと報告し、KとNを分けて示す。
+共通の位置がなければ、一致を報告する根拠もない。VSOは、一部だけが重なる場合に
+どのような判定名を用いるかを尋ねた。
+
+### 共通の位置で値が一つ異なると何が変わるか
+
+執筆者は、この関係を「部分的な重なり」と呼ぶ案を示した。VSOはこれに賛同し、
+比較対象のMの値だけを変える例を提案した。どちらの例でも、各ログに含まれる位置は同じだ。
+
+| 共通の位置で比較した値 | 照合範囲の関係 | 照合 | 一致 | 不一致 | 最初の不一致 |
+| --- | --- | ---: | ---: | ---: | --- |
+| 両方とも基準と一致 | 部分的な重なり | 2 | 2 | 0 | なし |
+| Lだけ基準と一致 | 部分的な重なり | 2 | 1 | 1 | M |
+
+どちらもKは未評価で、Nは比較対象だけにある。比較対象からNを除けば、
+その位置の集合は基準の部分集合になる。Mの値を変えただけではこの関係は変わらない。
+これは結果の報告例であり、VSOは新しい実装を試験していない。
+
+### 各ログのどこまで照合できたか
+
+**2026年12月31日**、執筆者から、上の例を今後の草案に盛り込む予定との連絡があった。
+VSOはお礼を伝え、文案を待っている。
+
+VSOの追加例では、Mの値が食い違う状態でNだけを除く。
+比較対象に残る位置はLとMで、基準に含まれる位置K、L、Mの部分集合になる。
+
+| 比較対象の位置 | 基準のうち照合した位置 | 比較対象のうち照合した位置 | 共通の位置で値が一致した数 |
+| --- | ---: | ---: | ---: |
+| L、M、N | 3か所中2か所 | 3か所中2か所 | 2か所中1か所 |
+| L、M | 3か所中2か所 | 2か所中2か所 | 2か所中1か所 |
+
+下の行では、比較対象の全位置を照合できた。それでもKは未評価であり、Mの値は食い違う。
+数値はこの例に限ったもので、VSOは検証ソフトを実行していない。
+
+### 受領証の検証結果はどこまで比較できるか
+
+**2026年12月31日**、外部の検証者から、別の検証ソフトでVCPの事例を調べたとの報告があった。
+報告によると、元の一組の受領証ではルート値が想定と一致した。別の組では**3件**が
+ダイジェスト照合と署名検証の両方に通った。残る一件ではダイジェストが一致せず、
+署名検証に進む前に処理が止まった。この署名は**未検証**と記録する。
+鍵の使用権限とログの整合性は比較の対象外だった。
+
+追加の**24例**について、VSOは `vcp-spec` の版 `32776ffd` にある受領証提案の
+`replay/additional/generate.py` をリポジトリに保存されたバイト列のまま読み、SHA-256を計算した。
+結果は報告中の値と異なった。入力の生成元が同じかどうかは未確認であり、
+生成した事例自体に差があるとも断定できない。この部分を評価するには、実際に使った入力ファイルを照合する必要がある。
+VSOが確認したのは生成用ファイルだけで、外部の検証ソフトは実行していない。
+
+集計基準案に対する別の公開コメントは、各回で実施した検査の範囲を取り上げた。
+例えば**2回**の実行報告に初回のファイルしか添付されていなければ、その資料が裏付けるのは初回だと明示する。
+予定した検査、実施した検査、省略した検査を実行ごとに記録する。
+同じ項目にまとめる場合でも、実行ごとの結果の食い違いを残す。
+
+公開コメントは**2件**で、メール通知は別の報告に数えない。
+[照会集計][counts-ja]と集計基準案に変更はない。
+
+### すべての証明で一致が必要なのはどの照合か
+
+**2026年12月31日**、公開の議論で、合成データを使った二つの確認例が報告された。
+どちらも新しいルート値とその署名は変えていない。
+
+| 変更点 | 報告された結果 |
+| --- | --- |
+| 包含証明の一つが別の文書を対象としていた。 | 新しいルート値は一致した。対象文書のダイジェストはすべての包含証明と一致する必要があり、この照合には通らなかった。 |
+| 整合性証明が異なる**3個**の旧ルート値を起点としていた。 | 審査者が以前に検証した旧ルート値と一致したのは**1個**だった。その一致で過去の状態との照合には十分だった。 |
+
+両例とも、すべての証明から同じ新しいルート値が得られることが前提である。
+対象文書や検証済みの旧ルート値がなければ、対応する照合は未評価のまま残す。
+VSOはこの二例を追試していない。機関からの返信や実装評価の件数には加えない。
+
+### 各試験例でどの照合資料が使えるか
+
+**2027年1月1日**（日本時間）、VSOは公開討議で提供の申し出があった合成事例**9件**について、
+試験データと期待結果の共有を依頼した。特に[冒頭の例](#同じ受領証を確認する二人の例)にある
+二つの状況に注目した。
+
+- 署名付き文書だけがある場合、すべての包含証明が文書のダイジェストと一致するか。
+- 検証済みの旧ルート値だけがある場合、その値を再現する整合性証明が一つでもあるか。
+
+各例で審査者が持っていた資料と、未評価のまま残る照合を記録する。
+期待結果と審査者が実際に得た結果は分けて扱う。VSOは資料の提供を待っており、
+これらの事例をまだ実行していない。[照会集計][counts-ja]に変更はない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 

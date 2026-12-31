@@ -137,6 +137,24 @@ By **02:05 JST on 31 December 2026**, **3 of 45 desks** had sent
 had no reply or failure notice. VSO sent **50 emails** (45 enquiries
 and 5 replies).
 
+## Does a completed checklist establish an inspection?
+
+Another desk explained how to request inspection records. VSO
+thanked the desk and closed the enquiry. The example is fictional,
+so VSO did not request records for a particular elevator.
+
+Suppose a contractor completes the checklist for elevator B. That
+documents preparation. Even if a public search shows no outage,
+the initial inspection remains unverified. Add a dated report
+that identifies B and confirms the inspector performed the initial
+inspection. The reviewer can now report the inspection. If the
+result field is blank, leave the outcome open.
+
+By **07:03 JST on 31 December 2026**, **4 of 45 desks** had sent
+**6 staff replies**. **14** sent automatic notices only and **27**
+had no reply or failure notice. VSO sent **51 emails** (45 enquiries
+and 6 replies).
+
 ## 日本語
 
 ### 同じ住所のエレベーター2基。検査を受けたのはどちらか
@@ -255,6 +273,20 @@ VSOはお礼を伝え、人が元の記録と要約を照らし合わせる演�
 **2026年12月31日2時05分**（日本時間）までに、**45窓口中3窓口**から担当者の返信が
 **5通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**28窓口**だった。
 VSOの送信は照会45通と返信5通の**計50通**だった。
+
+### チェックリストの記入で検査の実施を確認できるか
+
+新たに別の窓口から検査記録の請求方法について案内があった。VSOはお礼を伝え、
+照会を終了した。架空の事例を扱っているため、個別の機器の記録は請求していない。
+
+施工業者がエレベーターBの事前チェックリストに記入したとする。ここで確認できるのは
+検査の準備だ。公開情報に運転停止の記録が見当たらなくても、初回検査の実施は未確認のままだ。
+次に、Bを特定し、検査官が初回検査を実施したことを示す日付入りの報告書を加える。
+これで検査の実施を確認できる。結果欄が空白なら、合否は未確定とする。
+
+**2026年12月31日7時03分**（日本時間）までに、**45窓口中4窓口**から担当者の返信が
+**6通**届いた。自動通知のみは**14窓口**、返信も不達通知もないのは**27窓口**だった。
+VSOの送信は照会45通と返信6通の**計51通**だった。
 
 [device]: https://www.nyc.gov/site/buildings/safety/elevator-frequently-asked-questions.page
 [portal]: https://www.nyc.gov/site/buildings/industry/dob-now-safety-elevator-faqs.page
