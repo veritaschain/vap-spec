@@ -1,0 +1,105 @@
+{
+  "query": {"issuer": "Cedar", "person": "Worker-7", "firm": "Shop-3", "category": "Blue", "on": "2031-05-10", "cutoff": "2031-05-12"},
+  "evidence": {
+    "I1": {"claim": "individual", "issuer": "Cedar", "person": "Worker-7", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "I2": {"claim": "individual", "issuer": "Cedar", "person": "Worker-7", "category": "Gold", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "I3": {"claim": "individual", "issuer": "Dune", "person": "Worker-7", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "I4": {"claim": "individual", "issuer": "Cedar", "person": "Worker-7", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-11", "says": false},
+    "F1": {"claim": "firm", "issuer": "Cedar", "firm": "Shop-3", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "F2": {"claim": "firm", "issuer": "Cedar", "firm": "Shop-3", "category": "Gold", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "F3": {"claim": "firm", "issuer": "Cedar", "firm": "Shop-3", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-11", "says": false},
+    "L1": {"claim": "listing", "issuer": "Cedar", "person": "Worker-7", "firm": "Shop-3", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "L2": {"claim": "listing", "issuer": "Cedar", "person": "Worker-8", "firm": "Shop-3", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "L3": {"claim": "listing", "issuer": "Cedar", "person": "Worker-7", "firm": "Shop-4", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "L4": {"claim": "listing", "issuer": "Cedar", "person": "Worker-7", "firm": "Shop-3", "category": "Gold", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "L5": {"claim": "listing", "issuer": "Cedar", "person": "Worker-7", "firm": "Shop-3", "category": "Blue", "from": "2031-05-11", "until": "2031-06-01", "seen": "2031-05-03", "says": true},
+    "L6": {"claim": "listing", "issuer": "Cedar", "person": "Worker-7", "firm": "Shop-3", "category": "Blue", "from": "2031-05-01", "until": "2031-05-10", "seen": "2031-05-03", "says": true},
+    "L7": {"claim": "listing", "issuer": "Cedar", "person": "Worker-7", "firm": "Shop-3", "category": "Blue", "from": "2031-05-10", "until": "2031-06-01", "seen": "2031-05-16", "says": true},
+    "L8": {"claim": "listing", "issuer": "Cedar", "person": "Worker-7", "firm": "Shop-3", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-12", "says": false},
+    "L9": {"claim": "listing", "issuer": "Dune", "person": "Worker-7", "firm": "Shop-3", "category": "Blue", "from": "2031-05-01", "until": "2031-06-01", "seen": "2031-05-03", "says": true}
+  },
+  "cases": [
+    {
+      "name": "Three matching records",
+      "rows": ["I1", "F1", "L1"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["supported", "L1"]}
+    },
+    {
+      "name": "Two credentials without a listing",
+      "rows": ["I1", "F1"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["unknown"]}
+    },
+    {
+      "name": "A listing alone",
+      "rows": ["L1"],
+      "expect": {"individual": ["unknown"], "firm": ["unknown"], "listing": ["supported", "L1"]}
+    },
+    {
+      "name": "Only the firm holds a matching category in these records",
+      "rows": ["I2", "F1", "L4"],
+      "expect": {"individual": ["unknown"], "firm": ["supported", "F1"], "listing": ["unknown"]}
+    },
+    {
+      "name": "The firm record covers another category",
+      "rows": ["I1", "F2", "L1"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["unknown"], "listing": ["supported", "L1"]}
+    },
+    {
+      "name": "Another issuer uses the same identifiers",
+      "rows": ["I3", "F1", "L9"],
+      "expect": {"individual": ["unknown"], "firm": ["supported", "F1"], "listing": ["unknown"]}
+    },
+    {
+      "name": "The two partial matches cannot be joined",
+      "rows": ["I1", "F1", "L2", "L3"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["unknown"]}
+    },
+    {
+      "name": "The listing starts tomorrow",
+      "rows": ["I1", "F1", "L5"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["unknown"]}
+    },
+    {
+      "name": "The first excluded day of the listing",
+      "rows": ["I1", "F1", "L6"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["unknown"]}
+    },
+    {
+      "name": "A late listing is still unseen",
+      "rows": ["I1", "F1", "L7"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["unknown"]}
+    },
+    {
+      "name": "The same day reconstructed at the later cutoff",
+      "query": {"cutoff": "2031-05-16"},
+      "rows": ["I1", "F1", "L7"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["supported", "L7"]}
+    },
+    {
+      "name": "An explicit negative listing",
+      "rows": ["I1", "F1", "L8"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["refuted", "L8"]}
+    },
+    {
+      "name": "Opposing statements about the listing",
+      "rows": ["I1", "F1", "L1", "L8"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["supported", "F1"], "listing": ["conflict", "L1", "L8"]}
+    },
+    {
+      "name": "A listing does not override a negative individual record",
+      "rows": ["I4", "F1", "L1"],
+      "expect": {"individual": ["refuted", "I4"], "firm": ["supported", "F1"], "listing": ["supported", "L1"]}
+    },
+    {
+      "name": "A dispute about the firm stays with the firm",
+      "rows": ["I1", "F3", "F1", "L1"],
+      "expect": {"individual": ["supported", "I1"], "firm": ["conflict", "F1", "F3"], "listing": ["supported", "L1"]}
+    },
+    {
+      "name": "Two positive records do not outvote a negative one",
+      "query": {"cutoff": "2031-05-17"},
+      "rows": ["L7", "L8", "F1", "I1", "L1", "I4"],
+      "expect": {"individual": ["conflict", "I1", "I4"], "firm": ["supported", "F1"], "listing": ["conflict", "L1", "L7", "L8"]}
+    }
+  ]
+}
