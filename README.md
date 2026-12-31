@@ -1544,8 +1544,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   A directory identifies whom to ask about an archive check. The check itself remains open.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#事業者一覧から何が分かるか)).
   [Can a technical provider join the discussion?](./disclosures/2026-12-16-vap-enquiries.md#can-a-technical-provider-join-the-discussion)
-  The 31 December follow-up brings the total to 1,156 emails. The number of staff replies remains 116.
+  At 06:31 JST on 31 December the totals were 1,156 emails sent and 116 staff replies.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#技術提供者も協議に参加できるか)).
+  [Which time did the receipt test change?](./disclosures/2026-12-16-vap-enquiries.md#which-time-did-the-receipt-test-change)
+  VSO changed the signed observation time in memory. By 15:01 JST the totals were 1,157 emails sent and 117 staff replies.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受領証の試験で確認したのはどの時刻か)).
   [Did approval precede first use?](./disclosures/2026-12-16-vap-enquiries.md#did-approval-precede-first-use)
   The 29 December update brings the total to 115 staff replies from 100 institutions.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回使用より前に承認されたか)).

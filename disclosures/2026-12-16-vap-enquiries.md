@@ -74,6 +74,37 @@ or address changes and 102 follow-ups). Of **936** open enquiries,
 **907** await a first reply and **29** a further reply. The count of
 enquiries with administrative notices remains **152**.
 
+## Which time did the receipt test change?
+
+A staff member asked about the computer, the signatures and where VSO
+checked the time. VSO explained that migration was a hypothetical
+scenario. The [9 controls][receipt-tests] ran locally on macOS
+with Node.js. All nine gave the expected results on the repeat run.
+The test used synthetic data and involved no transfer between computers.
+
+The approval and both receipts carry Ed25519 signatures. In
+[case 4][receipts], VSO advanced the first receipt’s signed
+`observed_at` value by **1 second** in memory without signing it
+again. This field records when the archive observed the approval.
+The check uses no file modification dates.
+
+The first receipt’s signature failed. The renewal signature verified.
+VSO recomputed the SHA-256 digest over the first receipt’s message
+bytes followed by its raw signature. The result differed from the
+digest stored in the renewal.
+Neither observation time could be linked to the approval. VSO asked
+which records to preserve for that comparison and awaits guidance.
+
+The request for clarification brings the number of institutions
+with a staff reply in this group to **6 of 46**. **39** await a first reply and delivery
+to **1** remains uncertain.
+
+By **15:01 JST on 31 December 2026**, **102 of 1,026 institutions**
+had sent **117 staff replies**. VSO sent **1,157 emails** (1,026 initial
+messages, 28 resends or address changes and 103 follow-ups). Of **936**
+open enquiries, **906** await a first reply and **30** a further reply.
+The count of enquiries with administrative notices remains **152**.
+
 ## Which build processed the next batch?
 
 A service rejects a model update. A monitor then sees a worker start the
@@ -1541,6 +1572,30 @@ VSOはお礼を伝え、続報を待っている。今回の返信にVAPの評�
 **1,026機関中101機関**から担当者の返信が**計116通**届いた。VSOの送信は初回1,026通、
 再送・宛先変更28通、追加連絡102通の**計1,156通**。回答待ち**936件**のうち、
 初回返信待ちは**907件**、続報待ちは**29件**。事務通知があった照会は**152件**のままである。
+
+### 受領証の試験で確認したのはどの時刻か
+
+担当者から、使用した端末、署名の種類、時刻をどこで確認したかについて質問があった。
+VSOは移行が架空の設定であることを説明した。macOS上でNode.jsを使って
+[9件の試験][receipt-tests]を再実行し、全件で想定どおりの結果を得た。
+試験には合成データを使い、端末間でファイルを移していない。
+
+承認記録と両方の受領証にはEd25519署名がある。[ケース4][receipts]では、
+最初の受領証の署名対象に含まれる `observed_at` をメモリ上で**1秒**進め、再署名しなかった。
+この値は保管サービスが承認記録を観測した時刻を表す。ファイルの更新日時は使っていない。
+
+最初の受領証の署名検証は失敗した。更新受領証の署名は有効だったが、
+最初の受領証のメッセージに署名の生バイト列を連結して求めたSHA-256の値は、
+更新受領証に記録された値と一致しなかった。どちらの観測時刻も承認記録には結び付けられない。
+VSOは照合のために何を保存すべきかを尋ね、案内を待っている。
+
+今回の返信は試験条件の確認依頼だった。このグループでは**46機関中6機関**から担当者の返信があり、
+**39機関**が初回返信待ち、**1機関**は到達未確認のままである。
+
+**2026年12月31日15時01分**（日本時間）までに、**1,026機関中102機関**から担当者の返信が
+**計117通**届いた。VSOの送信は初回1,026通、再送・宛先変更28通、追加連絡103通の
+**計1,157通**。回答待ち**936件**のうち、初回返信待ちは**906件**、続報待ちは**30件**。
+事務通知があった照会は引き続き**152件**である。
 
 ### 次のバッチを処理したのはどの版か
 
