@@ -161,7 +161,23 @@ The candidate also contains **1** extra position (N).
 Neither log is a subset of the other. Report agreement at L and M
 and list K and N separately. With no shared positions there would
 be no basis for reporting agreement. VSO asked how the proposed
-format would label the partial overlap. That question remains open.
+format would label the partial overlap.
+
+## What changes when one shared value differs?
+
+The author proposed calling this relationship partial overlap.
+VSO agreed and suggested changing only the candidate value at M.
+The positions stay the same in both versions of the example.
+
+| Candidate values at shared positions | Coverage | Compared | Agreed | Differed | First difference |
+| --- | --- | ---: | ---: | ---: | --- |
+| Both agree with the reference | Partial overlap | 2 | 2 | 0 | None |
+| Only L agrees | Partial overlap | 2 | 1 | 1 | M |
+
+K remains unassessed and N remains extra. If the candidate omitted
+N, its positions would form a subset of the reference. Changing
+the value at M alone cannot do that. These are worked examples
+for reporting results. VSO did not test a new implementation.
 
 VSO prepared this note with AI assistance.
 
@@ -317,7 +333,21 @@ VSOは一部だけを照合した結果を次の改訂でどのように示す�
 
 どちらも他方の部分集合ではない。LとMで一致したと報告し、KとNを分けて示す。
 共通の位置がなければ、一致を報告する根拠もない。VSOは、一部だけが重なる場合に
-どのような判定名を用いるかを尋ね、回答を待っている。
+どのような判定名を用いるかを尋ねた。
+
+### 共通の位置で値が一つ異なると何が変わるか
+
+執筆者は、この関係を「部分的な重なり」と呼ぶ案を示した。VSOはこれに賛同し、
+比較対象のMの値だけを変える例を提案した。どちらの例でも、各ログに含まれる位置は同じだ。
+
+| 共通の位置で比較した値 | 照合範囲の関係 | 照合 | 一致 | 不一致 | 最初の不一致 |
+| --- | --- | ---: | ---: | ---: | --- |
+| 両方とも基準と一致 | 部分的な重なり | 2 | 2 | 0 | なし |
+| Lだけ基準と一致 | 部分的な重なり | 2 | 1 | 1 | M |
+
+どちらもKは未評価で、Nは比較対象だけにある。比較対象からNを除けば、
+その位置の集合は基準の部分集合になる。Mの値を変えただけではこの関係は変わらない。
+これは結果の報告例であり、VSOは新しい実装を試験していない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 

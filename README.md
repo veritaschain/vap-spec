@@ -1276,6 +1276,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Retry of the trade name enquiry](./disclosures/2026-12-27-vap-ip-records.md#retry-of-the-trade-name-enquiry)
   A second address brought the total to 133 transmissions across the same 109 offices.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#再送の記録)).
+  [Did the retry reach the office?](./disclosures/2026-12-27-vap-ip-records.md#did-the-retry-reach-the-office)
+  Two delivery reports concern one enquiry sent to two addresses. Delivery remains unconfirmed.
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#再送した照会は届いたか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
@@ -1655,6 +1658,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Can equal totals hide different positions?](./disclosures/2026-12-19-vap-receipt-inputs.md#can-equal-totals-hide-different-positions)
   Check which positions appear on only one side before describing either log as a subset.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#件数が同じでも照合範囲が異なる場合はどうするか)).
+  [What changes when one shared value differs?](./disclosures/2026-12-19-vap-receipt-inputs.md#what-changes-when-one-shared-value-differs)
+  Keep the positions fixed and change one value to separate coverage from agreement.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#共通の位置で値が一つ異なると何が変わるか)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).

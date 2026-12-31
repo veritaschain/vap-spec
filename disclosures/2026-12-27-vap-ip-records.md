@@ -621,6 +621,20 @@ delivery failure is included in the 40. VSO made **132 transmissions**
 
 By **06:35 JST on 31 December 2026**, VSO had retried the failed enquiry using a second address published by the same office. The question was how to distinguish a registered trade name from a registered word mark with the same text. Delivery of the retry remained unconfirmed. The retry brought the total to **133 transmissions** (132 emails and 1 form) across the same **109 offices**.
 
+## Did the retry reach the office?
+
+A second failure report concerned the retry. The returned message
+identifier and recipient matched the second attempt. VSO could
+not authenticate the source of the report. Delivery remains
+unconfirmed. VSO made no further attempt.
+
+By **09:06 JST on 31 December 2026**, **58 messages** concerned **40 of
+109 offices**, including delivery reports. Staff at **18 offices** had
+replied, **9** had issued receipt references and **69** had sent no
+reply or notice. The **2** failure reports concern **1** unresolved
+enquiry within the 40. VSO made **133 transmissions** (132 emails
+and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -1120,6 +1134,17 @@ URLが異なることしか分からない場合、登録件数は未確定と�
 ### 再送の記録
 
 **2026年12月31日6時35分**（日本時間）までに、不達だった照会を同じ機関が公表する別のアドレスに一度だけ再送しました。同じ文字列の商号登録と文字商標の登録を、どの項目で区別できるかという質問です。再送分の到達は未確認です。対象は**109窓口**のまま、VSOからの送信はメール132通とフォーム1件の**計133件**になりました。
+
+### 再送した照会は届いたか
+
+再送分についても不達報告が届きました。返送されたメールの識別子と宛先は再送時の記録と
+一致しましたが、通知元は認証できませんでした。到達は未確認です。追加送信はしていません。
+
+**2026年12月31日9時06分**（日本時間）までに、配信報告を含めて
+**109窓口中40窓口に関する58通**を受信しました。担当者から返信があったのは**18窓口**、
+受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
+不達報告**2通**は同じ照会に関するもので、40窓口のうち未解消の照会は**1件**です。
+VSOの送信はメール132通とフォーム1件の**計133件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md
