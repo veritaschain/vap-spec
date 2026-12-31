@@ -461,15 +461,16 @@ not change the office or email totals.
 
 The receiving team explained how an operator registers and pointed
 VSO to guidance on obtaining a permit for a unit. VSO thanked the
-team and closed the enquiry. The referral and the answer belong
-to the same enquiry.
+team and said that no further action was needed. An automatic
+notice then reported that the reply had reopened the case.
+VSO asked no new question. The notice adds no office or staff reply.
 
 In the example, the operator manages both flats. A permit naming
 Flat A supports a finding about A. To report that Flat B is covered,
 look for a record identifying B and covering the dates advertised.
 The reply gave no finding about a specific property.
 
-By **16:03 JST on 31 December 2026**, staff at **21 of 112 offices**
+By **16:06 JST on 31 December 2026**, staff at **21 of 112 offices**
 had replied. **28** sent automatic notices only, **1** sent a timing
 notice of uncertain origin and **62** had no reply or failure notice.
 VSO sent **138 emails** (112 enquiries, 25 replies and 1 resend).
@@ -864,13 +865,14 @@ VSOは公開資料を案内してくれた窓口にお礼を伝え、支店の�
 ### 事業者の登録から許可対象の住戸が分かるか
 
 転送先の担当部署から、事業者の登録方法と住戸ごとの許可申請に関する資料の案内がありました。
-VSOはお礼を伝え、照会を終えました。転送の連絡と今回の回答は同じ照会に関するものです。
+VSOはお礼を伝え、追加対応は不要と記しました。その後、返信で受付が再開したとの自動通知が届きました。
+VSOから新しい質問はしていません。この通知で窓口数も担当者の返信数も増えていません。
 
 例では住戸Aと住戸Bを同じ事業者が管理しています。住戸Aを明記した許可記録で確認できるのは
 Aについてです。Bも対象だと記すには、Bを特定でき、広告の宿泊日を含む記録を探します。
 回答には個別物件についての判断はありませんでした。
 
-**2026年12月31日16時03分**（日本時間）までに、**112窓口中21窓口**から担当者の返信がありました。
+**2026年12月31日16時06分**（日本時間）までに、**112窓口中21窓口**から担当者の返信がありました。
 自動通知のみは**28窓口**、回答時期の案内が自動送信か不明なのは**1窓口**、
 返信も不達通知もないのは**62窓口**です。VSOの送信は照会112通、返信25通、再送1通の
 **計138通**です。先の再送分の到達は引き続き未確認です。
