@@ -342,6 +342,9 @@ Compare the evidence for each event and check which corrections the editor can r
 [Did the summary omit a correction?](./disclosures/2026-12-27-vap-report-review.md#did-the-summary-omit-a-correction)
 See how to distinguish a confirmed omission from a gap in the evidence when exporting a review to CSV
 ([日本語](./disclosures/2026-12-27-vap-report-review.md#要約から修正点が抜けていたか)).
+  [Can a correct rate hide a missing event?](./disclosures/2026-12-27-vap-report-review.md#can-a-correct-rate-hide-a-missing-event)
+  Check the operation count and elapsed time, then compare the trace with an independent source.
+  ([日本語](./disclosures/2026-12-27-vap-report-review.md#計算が正しくても記録に漏れはあるか)).
 The [four-case review plan](./disclosures/2026-12-27-vap-report-review.md#who-checks-the-rows-and-scores-the-records)
 explains who checks the rows and scores the records. See
 [what each participant receives](./disclosures/2026-12-27-vap-report-review.md#what-does-each-participant-receive)
@@ -429,6 +432,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Has the specialist reviewed the question?](./disclosures/2026-12-31-vap-collection-records.md#has-the-specialist-reviewed-the-question)
   An automated routing notice adds a message to an existing enquiry. The effective date remains open.
   ([日本語](./disclosures/2026-12-31-vap-collection-records.md#専門担当者の確認は済んだか)).
+  [Does a shared manager identify the same agency?](./disclosures/2026-12-31-vap-collection-records.md#does-a-shared-manager-identify-the-same-agency)
+  Keep each licence record and check the manager relationship separately.
+  ([日本語](./disclosures/2026-12-31-vap-collection-records.md#管理者が同じなら同じ事業者か)).
 
 - [Whose licence is on the wall?](./disclosures/2026-12-30-vap-money-transmission.md)
   Check which counter a delegate certificate covers and when the reviewer could verify it.
@@ -832,6 +838,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Whose name did the reviewer search for?](./disclosures/2026-12-28-vap-register-searches.md#whose-name-did-the-reviewer-search-for)
   A search under a clinic’s trading name leaves each practitioner’s licence status open.
   ([日本語](./disclosures/2026-12-28-vap-register-searches.md#誰の名前で検索したか)).
+  [How many offices have now replied?](./disclosures/2026-12-28-vap-register-searches.md#how-many-offices-have-now-replied)
+  Count each office once even when an automatic notice and a staff reply arrive separately.
+  ([日本語](./disclosures/2026-12-28-vap-register-searches.md#担当者から回答があった窓口は何件か)).
 
 - [Was the therapist licensed on the visit date?](./disclosures/2026-12-28-vap-therapy-registers.md)
   Compare the visit log with a later lookup and the license history.
@@ -851,6 +860,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which date does the register search cover?](./disclosures/2026-12-28-vap-therapy-registers.md#which-date-does-the-register-search-cover)
   Keep the search filters and lookup time so a reviewer can check a dated claim.
   ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#登録簿の検索結果はいつの状態を示すか)).
+  [Does appearing on a list mean the licence is active?](./disclosures/2026-12-28-vap-therapy-registers.md#does-appearing-on-a-list-mean-the-licence-is-active)
+  Read the status and the period it covers before describing the licence as active.
+  ([日本語](./disclosures/2026-12-28-vap-therapy-registers.md#一覧に載っていれば免許は有効か)).
 
 - [How many specialists does the directory show?](./disclosures/2026-12-28-vap-dental-optical-registers.md)
   Two locations share an identifier. Check whether it belongs to a person or a practice
@@ -1785,7 +1797,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Compare a mixed set of inclusion proofs with several consistency proofs for different earlier roots.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#すべての証明で一致が必要なのはどの照合か)).
   [Which inputs are available in each test case?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-inputs-are-available-in-each-test-case)
-  VSO requested the nine examples and their expected results. Independent checks remain pending.
+  VSO received the nine examples and checked the references. Independent verification remains open.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#各試験例でどの照合資料が使えるか)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses

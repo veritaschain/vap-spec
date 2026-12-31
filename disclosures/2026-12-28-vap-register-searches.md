@@ -208,6 +208,18 @@ had replied. **18** sent authenticated automatic notices only, **1**
 sent a notice of unverified origin and **40** sent no reply or
 failure notice. VSO sent **75 emails** (66 enquiries and 9 replies).
 
+## How many offices have now replied?
+
+By **06:00 JST on 1 January 2027**, staff at **8 of 66 offices**
+had replied. VSO thanked the latest office and closed that enquiry.
+A staff reply now accounts for the office previously listed only
+under a notice of unverified origin. The earlier notice remains
+unverified. Automatic messages add no further offices.
+
+**18** offices sent authenticated automatic notices only and **40**
+sent no reply or failure notice. VSO sent **76 emails** (66 enquiries
+and 10 replies).
+
 ## 日本語
 
 ### 名簿検索で該当なし。どこまで言えるか
@@ -381,6 +393,16 @@ D17が有効でも、それだけでは専門認定は未確認です。
 **2026年12月31日5時01分**（日本時間）までに、**66窓口中7窓口**から担当者の返信がありました。
 送信元を確認できた自動通知のみが**18窓口**、送信元未確認の通知が**1窓口**、
 返信も不達通知もないのが**40窓口**です。VSOの送信は照会66通と返信9通の**計75通**です。
+
+### 担当者から回答があった窓口は何件か
+
+**2027年1月1日6時00分**（日本時間）までに、**66窓口中8窓口**から担当者の回答がありました。
+VSOは今回の回答にお礼を伝え、照会を終えました。以前は発信元未確認の通知だけがあった
+窓口を、担当者から回答のあった窓口に移しました。先の通知自体は未確認のままです。
+自動通知が別に届いても窓口数は増えません。
+
+発信元を確認した自動通知のみは**18窓口**、回答も不達通知もないのは**40窓口**です。
+VSOの送信は照会66通と返信10通の**計76通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/7fdc5a5b58a08c56d4db6c71e4f6f138f8a9828c/experiments/decision-and-outcome-worksheet.md

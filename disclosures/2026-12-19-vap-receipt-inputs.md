@@ -253,7 +253,11 @@ focused on the two situations in the [opening example](#one-receipt-two-reviewer
 
 For each case, record which input the reviewer had and which comparison
 remained open. Keep the expected result separate from any result a
-reviewer obtains. VSO is awaiting the files and has not run these cases.
+reviewer obtains.
+
+VSO received the data and confirmed that each case refers to a receipt
+in the set. VSO acknowledged receipt. Proof and signature verification
+remain open.
 The request leaves the [enquiry counts][counts] unchanged.
 
 VSO prepared this note with AI assistance.
@@ -488,8 +492,10 @@ VSOはこの二例を追試していない。機関からの返信や実装評�
 - 検証済みの旧ルート値だけがある場合、その値を再現する整合性証明が一つでもあるか。
 
 各例で審査者が持っていた資料と、未評価のまま残る照合を記録する。
-期待結果と審査者が実際に得た結果は分けて扱う。VSOは資料の提供を待っており、
-これらの事例をまだ実行していない。[照会集計][counts-ja]に変更はない。
+期待結果と審査者が実際に得た結果は分けて扱う。
+
+VSOはデータを受領し、各事例の参照先に該当する受領証が含まれていることを確認した。
+提供者に受領を伝えた。証明と署名の検証は未実施である。[照会集計][counts-ja]に変更はない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 
