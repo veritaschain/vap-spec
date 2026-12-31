@@ -1779,6 +1779,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which comparisons require every proof to match?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-comparisons-require-every-proof-to-match)
   Compare a mixed set of inclusion proofs with several consistency proofs for different earlier roots.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#すべての証明で一致が必要なのはどの照合か)).
+  [Which inputs are available in each test case?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-inputs-are-available-in-each-test-case)
+  VSO requested the nine examples and their expected results. Independent checks remain pending.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#各試験例でどの照合資料が使えるか)).
 - [Which policy governed the original check?](./disclosures/2026-12-19-vap-policy-history.md)
   covers six technical replies from three people to one request and VSO’s responses
   ([日本語](./disclosures/2026-12-19-vap-policy-history.md#日本語)).

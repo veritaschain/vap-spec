@@ -242,6 +242,20 @@ leave the corresponding comparison open. VSO has not reproduced these
 checks. The discussion adds no institutional reply or implementation
 assessment.
 
+## Which inputs are available in each test case?
+
+On **1 January 2027** (JST), VSO asked for the data and expected
+results for **9** synthetic cases offered in the discussion. The request
+focused on the two situations in the [opening example](#one-receipt-two-reviewers).
+
+- With only the signed statement, does every inclusion proof match its digest?
+- With only the previously verified earlier root, does any consistency proof reproduce it?
+
+For each case, record which input the reviewer had and which comparison
+remained open. Keep the expected result separate from any result a
+reviewer obtains. VSO is awaiting the files and has not run these cases.
+The request leaves the [enquiry counts][counts] unchanged.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -463,6 +477,19 @@ VSOが確認したのは生成用ファイルだけで、外部の検証ソフ�
 両例とも、すべての証明から同じ新しいルート値が得られることが前提である。
 対象文書や検証済みの旧ルート値がなければ、対応する照合は未評価のまま残す。
 VSOはこの二例を追試していない。機関からの返信や実装評価の件数には加えない。
+
+### 各試験例でどの照合資料が使えるか
+
+**2027年1月1日**（日本時間）、VSOは公開討議で提供の申し出があった合成事例**9件**について、
+試験データと期待結果の共有を依頼した。特に[冒頭の例](#同じ受領証を確認する二人の例)にある
+二つの状況に注目した。
+
+- 署名付き文書だけがある場合、すべての包含証明が文書のダイジェストと一致するか。
+- 検証済みの旧ルート値だけがある場合、その値を再現する整合性証明が一つでもあるか。
+
+各例で審査者が持っていた資料と、未評価のまま残る照合を記録する。
+期待結果と審査者が実際に得た結果は分けて扱う。VSOは資料の提供を待っており、
+これらの事例をまだ実行していない。[照会集計][counts-ja]に変更はない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 
