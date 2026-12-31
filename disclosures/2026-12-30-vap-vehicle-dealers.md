@@ -175,6 +175,23 @@ notice. **11** sent automatic notices only and **26** had no reply
 on the current route. VSO sent **62 emails** (48 enquiries,
 2 replacements and 12 replies).
 
+## Does a reprint count as another registration?
+
+A staff member explained the limited purpose of a temporary vehicle
+document during a roadside check. The reply left open which field
+would identify a reprint. VSO thanked the office and closed the enquiry.
+
+In the exercise, the dealer prints the same document twice. Count the
+printouts separately. Before reporting another registration, look for
+a distinct registration entry for that vehicle. The later print time
+establishes when the dealer produced the copy.
+
+By **23:04 JST on 31 December 2026**, **12 of 48 desks** had sent
+**13 staff replies**. The latest desk had already sent an automatic
+notice. **10** sent automatic notices only and **26** had no reply
+on the current route. VSO sent **63 emails** (48 enquiries,
+2 replacements and 13 replies).
+
 ## 日本語
 
 ### 販売店が検索結果から消えた理由は何か
@@ -322,6 +339,20 @@ VSOはお礼を伝え、個別の記録を請求せずに照会を終了した�
 **12通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
 **11窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
 VSOの送信は照会48通、宛先変更2通、返信12通の**計62通**だった。
+
+### 再印刷で車両登録が増えるか
+
+担当者から、車両の仮登録書類は路上で確認を受ける際に使うという説明があった。
+どの欄で再印刷と判別できるかは未確認のままである。VSOはお礼を伝えて照会を終えた。
+
+演習では、販売店が同じ書類を二度印刷する。印刷物の枚数は別に数える。
+車両を再度登録したと記す前に、同じ車両について別の登録記録を探す。
+後の印刷日時だけで分かるのは、販売店がその写しを出力した時点までである。
+
+**2026年12月31日23時04分**（日本時間）までに、**48窓口中12窓口**から担当者の返信が
+**13通**届いた。今回の窓口からは先に自動通知が届いていた。自動通知のみは
+**10窓口**、現行の宛先で返信を確認できないのは**26窓口**だった。
+VSOの送信は照会48通、宛先変更2通、返信13通の**計63通**だった。
 
 [in]: https://www.in.gov/sos/dealer/valid-dealers
 [wi]: https://wisconsindot.gov/Pages/dmv/dlr-agents/tips-tls-dlr/buyerslicissued.aspx

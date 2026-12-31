@@ -1074,6 +1074,23 @@ The public comments and their email notifications describe the same
 exchanges. They add no institutional replies, pilot results or formal
 submissions. The separate question about filing remains open.
 
+## Could a reviewer find the other statement?
+
+On **31 December 2026**, a contributor proposed comparing two ways
+to present the same pair of conflicting statements. In one version,
+the producer designates a log in advance. A reviewer can read its
+full append-only history and identify every entry for the scope in
+question. If both statements appear there, the reviewer can compare
+them and document the conflict.
+
+In the other version, the reviewer sees one timestamped statement
+and has no reliable way to locate the other. The timestamp alone
+cannot settle whether a conflicting statement exists. Even a complete
+search of the designated log leaves events outside it unobserved.
+
+The comparison remains a proposal. VSO has not run it. The public
+comment and its notification add no institutional reply or pilot result.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -2437,6 +2454,20 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 
 公開コメントとメール通知は同じやり取りを指す。機関からの返信、試行の結果、正式な提出の件数には加えない。
 別途提出の要否については、引き続き回答を待っている。
+
+### もう一方の申告を見つけられるか
+
+**2026年12月31日**、公開の議論で、同じ範囲について内容が食い違う二つの申告を使い、
+資料の見せ方を変えて比較する提案があった。一方では、記録者があらかじめログを指定する。
+審査者は追記専用のログの全履歴を閲覧でき、対象範囲の記録をすべて識別できる。
+両方の申告がログにあれば、照合して矛盾を記録できる。
+
+もう一方では、審査者はタイムスタンプ付きの申告を一つ確認できるが、ほかの申告を
+確実に探す手段がない。そのタイムスタンプだけでは、矛盾する申告があるか判断できない。
+指定したログをすべて調べても、そこに記録されなかった出来事は把握できない。
+
+比較は提案段階で、VSOはまだ実施していない。公開コメントとその通知は機関からの返信や
+試行の結果には数えない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

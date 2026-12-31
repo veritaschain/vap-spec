@@ -536,6 +536,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does active status establish the issue date?](./disclosures/2026-12-30-vap-vehicle-dealers.md#does-active-status-establish-the-issue-date)
   A premises inspection and a current licence lookup leave the original issue date open.
   ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#現在の有効性から免許の発行日が分かるか)).
+  [Does a reprint count as another registration?](./disclosures/2026-12-30-vap-vehicle-dealers.md#does-a-reprint-count-as-another-registration)
+  Look for a separate registration entry before counting a second printout as another event.
+  ([日本語](./disclosures/2026-12-30-vap-vehicle-dealers.md#再印刷で車両登録が増えるか)).
 
 - [Was this document notarized remotely?](./disclosures/2026-12-30-vap-notarial-records.md)
   Compare a notary’s authorization with a record of one session. See what changes when two documents share a date.
@@ -565,6 +568,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the number change at renewal?](./disclosures/2026-12-30-vap-notarial-records.md#did-the-number-change-at-renewal)
   Check the numbering practice in the renewal year before using a changed number to count people.
   ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#更新時に番号が変わったか)).
+  [Do the commission terms overlap?](./disclosures/2026-12-30-vap-notarial-records.md#do-the-commission-terms-overlap)
+  Compare the terms before linking two commissions that share a name and county.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#公証人の任期は重なっているか)).
 
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
@@ -963,6 +969,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Where was the waste measured?](./disclosures/2026-12-27-vap-waste-tracking.md#where-was-the-waste-measured)
   Check which collections entered treatment before subtracting monthly totals.
   ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#廃棄物の量をどの時点で測ったか)).
+  [Does the permit cover both areas?](./disclosures/2026-12-27-vap-waste-tracking.md#does-the-permit-cover-both-areas)
+  Check whether the permit covers the same waste code in each collection area.
+  ([日本語](./disclosures/2026-12-27-vap-waste-tracking.md#収集許可は両方の区域に及ぶか)).
 
 - [Does this registration cover the stay?](./disclosures/2026-12-27-vap-travel-registers.md)
   Two nights, two units and one renewal receipt. Check each night against the
@@ -1677,6 +1686,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What remains unknown after a case closes?](./disclosures/2026-12-16-vap-enquiries.md#what-remains-unknown-after-a-case-closes)
   A reviewer can close a case while the evidence source remains out of reach.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#対応を終了しても何が未確認のまま残るか)).
+  [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
+  A timestamp on one statement leaves open what else a reviewer could find in the log.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#もう一方の申告を見つけられるか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
