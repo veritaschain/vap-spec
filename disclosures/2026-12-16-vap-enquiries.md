@@ -1137,6 +1137,25 @@ needs a record placing that item in scope and a copy of the set presented.
 The comparison remains untested by VSO. The comment and its notification
 leave the enquiry and pilot counts unchanged.
 
+## Which grant covers this operation on this target?
+
+On **1 January 2027** (JST), two public discussions developed the
+earlier question about a permission covering the whole request.
+VSO proposed asking the reviewer to identify a single grant that
+supports each permit decision. A contributor plans to score the
+additional cases separately and distinguish dispatch from a write
+attributable to the request.
+
+Suppose a reviewer sees a list of operations and a list of targets.
+Changing the pairings can change the decision even when both lists
+stay fixed. If the record omits the pairings, the reviewer cannot
+tell whether the grant permits the requested combination. Reproducing
+a decision from that record still leaves open who established the
+pairings and whether they are complete.
+
+Independent evaluation of the new cases remains pending. The comments
+and notifications add no institutional replies or pilot results.
+
 ## What if the archive lacks a signed receipt?
 
 A separate technical exchange concerned a timestamp covering every byte
@@ -2551,6 +2570,20 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 欠落した項目を特定するには、その項目が対象範囲に含まれると示す記録と、実際に提示された
 資料一式の写しが必要になる。VSOはこの比較をまだ実施していない。コメントとその通知で
 照会件数や試行件数は変わらない。
+
+### この対象への操作を認める許可はどれか
+
+**2027年1月1日**（日本時間）、二つの公開討議で、一つの許可が要求全体をカバーするかという
+先の問いに進展があった。VSOは、操作を許可すると判定した事例ごとに、根拠となる許可を
+一つ特定するよう提案した。参加者は追加事例を別に採点し、要求の送出と、その要求による
+書き込みを区別する予定だ。
+
+操作の一覧と対象の一覧が同じでも、組み合わせが変われば判定は変わり得る。
+対応関係が記録にない場合、求められた組み合わせを許可しているか判断できない。
+同じ記録から判定を再現できても、誰が対応関係を定めたか、その記録に漏れがないかは
+別途確認が必要になる。
+
+追加事例の独立評価はこれからである。コメントと通知は機関からの返信や試行の結果には数えない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

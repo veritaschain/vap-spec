@@ -435,6 +435,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the provider first appear on the register?](./disclosures/2026-12-30-vap-money-transmission.md#when-did-the-provider-first-appear-on-the-register)
   Distinguish an applicant listing from registration and the date a reviewer first saw the entry.
   ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#登録簿に初めて掲載されたのはいつか)).
+  [Did the trade name apply on the receipt date?](./disclosures/2026-12-30-vap-money-transmission.md#did-the-trade-name-apply-on-the-receipt-date)
+  A directory can link a trade name to a licence today. Look for a dated record covering the earlier receipt.
+  ([日本語](./disclosures/2026-12-30-vap-money-transmission.md#領収書の発行日にその屋号を使っていたか)).
 
 - [The pharmacy record says “inactive.” Did the store close?](./disclosures/2026-12-30-vap-pharmacy-records.md)
   Test what an AI summary can infer from the status, date and reason for a change.
@@ -583,6 +586,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Do the commission terms overlap?](./disclosures/2026-12-30-vap-notarial-records.md#do-the-commission-terms-overlap)
   Compare the terms before linking two commissions that share a name and county.
   ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#公証人の任期は重なっているか)).
+  [Does payment establish the new term?](./disclosures/2026-12-30-vap-notarial-records.md#does-payment-establish-the-new-term)
+  Use the receipt for payment and the updated commission record or certificate for the new term.
+  ([日本語](./disclosures/2026-12-30-vap-notarial-records.md#手数料の支払いで新しい任期を確認できるか)).
 
 - [Does “Inactive” mean the agent’s license expired?](./disclosures/2026-12-30-vap-insurance-appointments.md)
   Check an AI summary against a regulator’s field definitions. Revisit an earlier quote when dated appointment records arrive.
@@ -609,6 +615,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Does a new surname mean a second licence?](./disclosures/2026-12-30-vap-insurance-appointments.md#does-a-new-surname-mean-a-second-licence)
   Compare the licence number across dated versions before counting licences.
   ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#姓が変わると免許も増えるか)).
+  [Which line of insurance goes with which insurer?](./disclosures/2026-12-30-vap-insurance-appointments.md#which-line-of-insurance-goes-with-which-insurer)
+  Two lists can show a relationship with an insurer while leaving the scope of that appointment open.
+  ([日本語](./disclosures/2026-12-30-vap-insurance-appointments.md#どの保険種目と保険会社が対応するか)).
 
 - [Two elevators share an address. Which one was inspected?](./disclosures/2026-12-30-vap-elevator-records.md)
   Trace one inspection through two report versions and a later correction filing.
@@ -1221,6 +1230,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which date changed?](./disclosures/2026-12-27-vap-building-records.md#which-date-changed)
   Two searches a week apart show the same first issue and expiry dates. What if one field is missing?
   ([日本語](./disclosures/2026-12-27-vap-building-records.md#照会日だけが変わると何が変わるか)).
+  [Who qualified the contractor on the project date?](./disclosures/2026-12-27-vap-building-records.md#who-qualified-the-contractor-on-the-project-date)
+  Check whether a dated record connects the qualifying party to the licence during the project.
+  ([日本語](./disclosures/2026-12-27-vap-building-records.md#工事の時点で誰が事業者の資格要件を満たしていたか)).
 
 - [Did the office publish a second application?](./disclosures/2026-12-27-vap-ip-records.md)
   Two titles appear under the same publication number. Trace the correction
@@ -1713,6 +1725,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What evidence would resolve the finding?](./disclosures/2026-12-16-vap-enquiries.md#what-evidence-would-resolve-the-finding)
   Keep the statements fixed and vary what the reviewer can see. Record the evidence needed to resolve each open question.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定を確定するにはどんな証拠が必要か)).
+  [Which grant covers this operation on this target?](./disclosures/2026-12-16-vap-enquiries.md#which-grant-covers-this-operation-on-this-target)
+  Hold the request fixed and change how the grant connects operations to targets.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#この対象への操作を認める許可はどれか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
@@ -1856,6 +1871,9 @@ remains an open draft.
 Two reviewers verify the same signatures. Only one accepts the witness as evidence that
 the checkpoint came from the log. [Compare their findings](./disclosures/2026-12-24-vcp-witness-time.md#one-checkpoint-two-policies)
 ([日本語](./disclosures/2026-12-24-vcp-witness-time.md#日本語)). This technical exchange is separate from the enquiry totals.
+  [What if only the later checkpoint survives?](./disclosures/2026-12-24-vcp-witness-time.md#what-if-only-the-later-checkpoint-survives)
+  A later observation can settle one deadline while leaving an earlier deadline unresolved.
+  ([日本語](./disclosures/2026-12-24-vcp-witness-time.md#後のチェックポイントしか残っていない場合はどうなるか)).
 
 **VCP change control (updated 29 December 2026).** VCP-PROC-001 took effect and VCP-CP-2026-002 was adopted on
 13 December 2026. VCP-CP-2026-003 was accepted on 27 December

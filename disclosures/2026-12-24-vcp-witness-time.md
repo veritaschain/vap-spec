@@ -55,6 +55,22 @@ This example concerns a log checkpoint. It changes no VCP requirement
 and makes no finding about a live service or a particular receipt.
 See also [the inputs for a separate receipt comparison](2026-12-19-vap-receipt-inputs.md#one-receipt-two-reviewers).
 
+## What if only the later checkpoint survives?
+
+On **1 January 2027** (JST), a contributor reported a separate
+synthetic comparison in the same public discussion. Removing the
+earlier checkpoint left the other inputs unchanged. The earliest
+observation available to the reviewer moved forward.
+
+Using the illustrative times above, suppose only the **10:00**
+checkpoint survives. Under the same trust assumptions, that record
+establishes presence by **10:30**. It leaves presence at **09:30**
+unresolved. Losing the earlier record supplies no evidence that the
+entry was absent then.
+
+VSO has not rerun this comparison. The earlier offline checks remain
+separate. The report adds no regulatory enquiry or staff reply.
+
 VSO prepared this note with AI assistance.
 
 ---
@@ -111,5 +127,19 @@ VSOは模擬事例2件をオフラインで再検証した。入力ファイル1
 技術上の質問1件と回答1件は、[規制当局への照会集計](2026-12-24-vap-accountancy-charities.md#全7回の送信状況)に含めていない。
 この例はログのチェックポイントを扱う。VCPの要件に変更はなく、稼働中のサービスや個別の受領証の評価も行っていない。
 [別の受領証の照合に必要な資料](2026-12-19-vap-receipt-inputs.md#同じ受領証を確認する二人の例)も参照されたい。
+
+### 後のチェックポイントしか残っていない場合はどうなるか
+
+**2027年1月1日**（日本時間）、同じ公開討議で、参加者から別の模擬比較の報告があった。
+早い方のチェックポイントだけを除き、それ以外の入力を変えずに比べると、
+手元の資料で確認できる最も早い観測時刻が後ろにずれた。
+
+上の例の時刻を使い、**10時00分**のチェックポイントだけが残ったとする。
+信頼の前提が同じなら、**10時30分**までに記録がログに入っていたことは確認できる。
+一方、**9時30分**までに入っていたかは未確認である。早い方の記録が失われても、
+その時点でログに記録がなかったという根拠にはならない。
+
+VSOはこの比較を追試していない。先に実施したオフラインの確認とは区別し、
+規制当局への照会件数や担当者の回答件数には加えない。
 
 VSOはAIの支援を受けて本稿を作成した。

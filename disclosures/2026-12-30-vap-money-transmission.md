@@ -90,6 +90,24 @@ automatic confirmation and delivery to **19** remained unconfirmed.
 VSO sent **24 emails** (21 enquiries and 3 replies) and submitted
 **1 form**.
 
+## Did the trade name apply on the receipt date?
+
+An office directed VSO to sources for trade names. It does not
+publish a history of when each name first appeared against a licence
+number. VSO thanked the office and closed this enquiry. The earlier
+question about a provider’s first listing remains separate.
+
+In the exercise, a receipt predates the first directory copy showing
+the name. Record the licence number, the name and when the reviewer
+saw them together. To apply the name to the earlier receipt, look
+for evidence linking them on that date. The first observation alone
+cannot date the start of that relationship.
+
+By **02:02 JST on 1 January 2027**, **3 of 22 desks** had sent **4 staff
+replies**, including the earlier referral. **1** sent only an automatic
+confirmation and delivery to **18** remained unconfirmed. VSO sent
+**25 emails** (21 enquiries and 4 replies) and submitted **1 form**.
+
 ## 日本語
 
 ### 店頭に掲示された証明書は、誰の免許を示すか
@@ -151,6 +169,21 @@ VSOは照会21通と返信2通の**計23通**を送り、別にフォームで**
 **2026年12月31日4時03分**（日本時間）までに、**22窓口中2窓口**から取次ぎを含めて
 担当者の返信が**3通**ありました。自動受付のみは**1窓口**、到達未確認は**19窓口**です。
 VSOは照会21通と返信3通の**計24通**を送り、別にフォームで**1件**提出しました。
+
+### 領収書の発行日にその屋号を使っていたか
+
+担当者から屋号の確認先を案内されました。この窓口では、屋号が免許番号に初めて
+紐付いた日を示す履歴は公開していません。VSOはお礼を伝え、この照会を終えました。
+先の事業者の初回掲載日に関する照会とは別件です。
+
+演習では、屋号を確認できる最も古い登録簿の写しよりも前に領収書が発行されています。
+免許番号、屋号、両者を一緒に確認した日を記録します。過去の領収書にその屋号を
+当てはめるには、発行日時点の対応関係を示す資料を探します。初めて確認した日だけでは、
+いつからその屋号を使っていたかは分かりません。
+
+**2027年1月1日2時02分**（日本時間）までに、**22窓口中3窓口**から先の取次ぎを含めて
+担当者の返信が**4通**ありました。自動受付のみは**1窓口**、到達未確認は**18窓口**です。
+VSOは照会21通と返信4通の**計25通**を送り、別にフォームで**1件**提出しました。
 
 [nc]: https://nccob.nc.gov/financial-institutions/money-transmitters/money-transmitter-frequently-asked-questions
 [app]: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/
