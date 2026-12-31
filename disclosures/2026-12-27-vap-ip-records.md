@@ -635,6 +635,36 @@ reply or notice. The **2** failure reports concern **1** unresolved
 enquiry within the 40. VSO made **133 transmissions** (132 emails
 and 1 form).
 
+## Does the listing show permission to use the work?
+
+One office suggested seeking specialist advice on how to check the
+underlying records. It did not verify any permission. VSO thanked that
+office and another that replied to an earlier enquiry. Both enquiries
+are closed.
+
+In VSO’s fictional example, an AI summary says a producer may use a
+recording in a September advert. Save the catalogue version the model
+saw. It identifies the recording and its administrator. What would
+support the claim about the advert?
+
+| Evidence for the same recording | What the reviewer can report |
+| --- | --- |
+| Catalogue entry alone | The entry identifies the work. Permission for the advert remains unknown. |
+| Entry plus a licence covering the producer’s use in that advert through August | The stated term ends before September. This licence cannot support the September claim. |
+| The same records plus an amendment extending that licence through September | Check that the amendment names the same licence and covers the proposed use. If it does, cite both documents for the September claim. |
+
+Keep the date of the catalogue search separate from the period of use.
+An expired licence leaves open whether the producer obtained a separate
+permission.
+
+By **17:58 JST on 31 December 2026**, **61 messages** concerned **41 of
+109 offices**, including delivery reports. Staff at **20 offices** had
+replied. One of the two offices had already acknowledged receipt. An
+automatic acknowledgement of a thank-you added a message only. **9**
+offices had issued receipt references and **68** had sent no reply or
+notice. The **2** failure reports still concern **1** unresolved enquiry
+among the 41. VSO made **135 transmissions** (134 emails and 1 form).
+
 ## 日本語
 
 ### 出願は本当に2件あったか
@@ -1145,6 +1175,32 @@ URLが異なることしか分からない場合、登録件数は未確定と�
 受付番号を発行したのは**9窓口**、返信も通知もないのは**69窓口**です。
 不達報告**2通**は同じ照会に関するもので、40窓口のうち未解消の照会は**1件**です。
 VSOの送信はメール132通とフォーム1件の**計133件**です。
+
+### 作品の掲載情報から利用許諾まで分かるか
+
+ある窓口から、資料の真偽を確認する方法については専門家に相談するよう案内がありました。
+この回答から個別の利用許諾の有無は分かりません。別の照会にも担当者から返信がありました。
+VSOは両窓口にお礼を伝え、照会を終了しました。
+
+VSOの架空例では、AIが「制作会社は9月の広告にこの音源を使える」と要約しました。
+まずモデルが参照した目録の版を保存します。そこには音源と管理者の情報があります。
+広告への利用を裏付けるには、何が必要でしょうか。
+
+| 同じ音源について手元にある資料 | 確認できること |
+| --- | --- |
+| 目録の掲載情報のみ | 作品を特定できます。広告への利用許諾は不明です。 |
+| 掲載情報と、この制作会社が当該広告に音源を使うことを8月末まで認める許諾書 | 記載された期間は9月より前に終わります。この許諾書では9月の利用を裏付けられません。 |
+| 上記の資料と、許諾期間を9月末まで延長する変更書 | 変更書が同じ許諾書を指し、予定する用途を含むか確認します。確認できれば、許諾書と変更書を併せて9月の利用の根拠にします。 |
+
+目録を検索した日と利用を認めた期間は別々に記録します。
+一つの許諾が期限を迎えても、制作会社が別の許諾を得たかどうかは分かりません。
+
+**2026年12月31日17時58分**（日本時間）までに、配信報告を含めて
+**109窓口中41窓口に関する61通**を受信しました。担当者から返信があったのは**20窓口**です。
+今回の二つの窓口のうち一方は、すでに受付を通知していました。
+お礼に対する自動受付は受信通数だけに加えました。受付番号を発行したのは**9窓口**、
+返信も通知もないのは**68窓口**です。41窓口のうち、配信を確認できていない照会は**1件**です。不達報告**2通**はいずれもこの照会に関するものです。
+VSOの送信はメール134通とフォーム1件の**計135件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0c85f2df7b3d26d6e848b289aa02e43f41bc6421/spec/v1.2/VAP_Framework_Specification.md

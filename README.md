@@ -1291,6 +1291,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the retry reach the office?](./disclosures/2026-12-27-vap-ip-records.md#did-the-retry-reach-the-office)
   Two delivery reports concern one enquiry sent to two addresses. Delivery remains unconfirmed.
   ([日本語](./disclosures/2026-12-27-vap-ip-records.md#再送した照会は届いたか)).
+  [Does the listing show permission to use the work?](./disclosures/2026-12-27-vap-ip-records.md#does-the-listing-show-permission-to-use-the-work)
+  A catalogue identifies a recording. Which document covers its use in a September advert?
+  ([日本語](./disclosures/2026-12-27-vap-ip-records.md#作品の掲載情報から利用許諾まで分かるか)).
 
 - [Who saw the new departure time?](./disclosures/2026-12-27-vap-road-and-rail.md)
   A dispatcher approved a timetable change. What can two displays and a message
