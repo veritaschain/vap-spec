@@ -1197,6 +1197,44 @@ The last two cases replayed the same earlier record. Only the approval
 history distinguished them. The example assumes that history is reliable.
 A reviewer still needs a source for it outside the decision record.
 
+## Did the system evaluate the fields it received?
+
+VSO asked how to distinguish a new delegation status report from
+another delivery of an old one. In both cases the system reads the
+report **1 second** before deciding. The example allows up to **300 seconds**
+from issue to decision.
+
+| What the system reads | Age at decision | Decision |
+| --- | ---: | --- |
+| Another delivery of the original report | 302 seconds | Indeterminate |
+| A newly issued report | 2 seconds | Permit |
+
+Measuring from the last read would let both through. Keep the issue
+time, read time and decision time together with the report identifier.
+
+On **1 January 2027**, the contributor revised the explanation for each
+case where the authority check stopped the review. VSO compared the
+two versions. The input table was identical and all **9** decisions
+agreed. The system permitted **4** actions, left **4** indeterminate
+and blocked **1**. All records contained the required fields. In the
+**5** cases that stopped at the authority check, the system never
+evaluated those fields. A reviewer should distinguish this from missing
+fields and from fields examined but set aside.
+
+The revised example uses **5** local reasons. In four cases the
+report was too old by decision time. The record distinguishes a single
+read, an unread later delivery, a second read of a
+cached copy and a second delivery of the same report. The remaining
+case records an explicit revocation.
+
+The contributor reported detecting all **20** substitutions of one
+reason for another. VSO used a separate AI-assisted check on the
+supplied data. It derived the reason from the events available at
+decision time, then replaced each reason with each of the other **4**
+in turn. All **20** replacements conflicted with the events. VSO did
+not run the contributor’s code. These results concern the synthetic
+example only. The local reasons add no requirement to VAP.
+
 ## Which attempt did the service cancel?
 
 VSO proposed a retry under the same transaction ID. The service confirmed
@@ -2942,6 +2980,37 @@ VSOは操作時点の承認履歴と記録上の版を別に照合した。
 
 表の下段と中段では旧版の同じ記録を使った。結果を分けたのは承認履歴の有無だ。
 この例は履歴の信頼性を前提とする。審査には判定記録とは別に履歴の出所が必要だ。
+
+### 受け取った必須項目を評価したか
+
+VSOは、権限の委任状況を示す報告が新たに発行された場合と、古い報告が再配信された
+場合をどう区別するか尋ねた。どちらも判定の**1秒前**に報告を読む。例示された
+規則では、発行から判定までが**300秒**以内なら時間の条件を満たす。
+
+| 読み取った報告 | 発行から判定まで | 判定 |
+| --- | ---: | --- |
+| 元の報告を再配信したもの | 302秒 | 判定保留 |
+| 新たに発行した報告 | 2秒 | 許可 |
+
+最後に読んだ時刻を基準にすると、どちらも許可されてしまう。報告の識別子と
+併せて、発行時刻、読取時刻、判定時刻を残す。
+
+**2027年1月1日**、参加者は権限確認で審査が止まった各事例の理由を詳しく記した。
+VSOが新旧の資料を照合したところ、入力表は同一で、**9件**の判定もすべて一致した。
+内訳は許可**4件**、判定保留**4件**、拒否**1件**だった。全件で必須項目は
+届いていたが、権限確認で止まった**5件**ではその項目を評価していない。
+審査時には、項目が届かなかった場合や、評価した上で採用しなかった場合と区別する。
+
+改訂例では、審査が止まった理由を**5種類**に分けた。判定時に報告の有効期限が
+過ぎていた四つの事例では、一度だけ読み取った場合、後から届いた報告が未読の
+場合、保存済みの報告を読み直した場合、同じ報告が再配信された場合を区別する。
+残る事例は権限の明示的な取消しだった。
+
+参加者は理由を入れ替えた全**20通り**を検出したと報告した。VSOもAIの支援で
+別の照合処理を作成し、提供されたデータを調べた。判定時点で把握できた事実から
+理由を導き、各理由を残り**4種類**に一つずつ置き換えた。全**20通り**で記録と
+矛盾した。参加者のコードは実行していない。理由の分類はこの合成事例に固有で、
+VAPの要件に変更はない。
 
 ### サービス側が取り消したのはどの試行か
 

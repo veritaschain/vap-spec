@@ -1799,6 +1799,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 records replayed to permit. Only 2 had matching approval histories.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
+  [Did the system evaluate the fields it received?](./disclosures/2026-12-16-vap-enquiries.md#did-the-system-evaluate-the-fields-it-received)
+  All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受け取った必須項目を評価したか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
   Separate the evidence needed to permit a retry from the evidence that it was cancelled.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
