@@ -264,6 +264,12 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[A payment lookup found nothing. Can an old sender still settle? / 照会後に元の決済が確定するか](./experiments/payment-runtime-pilot/handoff.md)
+Compare six synthetic handoffs. Track the original receipt, attempts and balance changes separately.
+
+[Which approval did the gate check? / ゲートはどの承認書を調べたか](./experiments/ltep/ca01/paired-runs.md)
+Review two runs before revealing which one supplied the approval. Check the destination records for an actual start.
+
 [A signed refusal arrived. Did the edit happen?](./experiments/publication-review/for-review/refusals.md)
 Trace the local decision and both write routes. Score later corrections separately from first answers.
 [Worked examples](./disclosures/2027-01-01-vap-refusal-review.md) ·
