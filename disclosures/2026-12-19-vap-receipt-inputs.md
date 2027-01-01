@@ -239,6 +239,27 @@ even when they share a single entry.
 These are **2** public comments. Email notifications add no further
 reports. The [enquiry counts][counts] and proposed criteria are unchanged.
 
+## What does a match establish?
+
+On **1 January 2027**, a participant responded to VSO’s questions about
+the proposed counting criteria. The participant suggested that VSO could
+check the logs first if readers can obtain the files as well as their
+digests.
+
+Consider an independent verifier using test vectors supplied by VSO.
+The participant proposed counting a qualifying run only under **2B**
+(independent implementation), so it would not also count under **2A**
+(external rerun). A mismatch would still document an independent check.
+The participant would limit claims of independent reproduction to the
+outputs that matched. For example, a comparison of statuses and values
+leaves agreement on reason codes unknown.
+
+For every **2B** report, the participant suggested disclosing what the
+author saw before implementation, including interpretation notes and
+expected results, and any use of AI tools or VSO source code. This
+would apply even when a person starts the run. These suggestions remain
+under review. The comment changes no criteria or counts.
+
 ## Which comparisons require every proof to match?
 
 On **31 December 2026**, a contributor reported two synthetic checks
@@ -490,6 +511,22 @@ VSOが確認したのは生成用ファイルだけで、外部の検証ソフ�
 
 公開コメントは**2件**で、メール通知は別の報告に数えない。
 [照会集計][counts-ja]と集計基準案に変更はない。
+
+### 一致したと言える範囲はどこまでか
+
+**2027年1月1日**、集計基準案についてVSOが提示した質問に参加者が回答した。
+読者がダイジェストとログファイルの両方を入手できるなら、VSOが先にログを
+照合してよいという意見だった。
+
+VSO提供のテストベクターを独自の検証器で調べた場合、条件を満たす実行は
+**2B**（独立した実装による検証）だけに計上し、**2A**（外部での再実行）との
+二重計上を避ける案が示された。不一致でも独立した検証の記録にはなる。
+独立に再現できたとするのは、比較した出力のうち一致した範囲に限るという提案だ。
+例えば、判定結果と値だけを比較した場合、理由コードの一致は不明のままだ。
+
+また、**2B**の報告ごとに、実装前に参照した解釈資料や期待値、AIツールやVSOの
+ソースコードの利用の有無を明らかにするよう提案があった。人が実行を開始した場合も
+対象とする案だ。いずれも検討中で、集計基準と件数に変更はない。
 
 ### すべての証明で一致が必要なのはどの照合か
 

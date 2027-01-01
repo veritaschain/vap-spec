@@ -1845,6 +1845,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which receipt results can we compare?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-receipt-results-can-we-compare)
   Distinguish a failed comparison from a check that never ran. Confirm the inputs before comparing runs.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#受領証の検証結果はどこまで比較できるか)).
+  [What does a match establish?](./disclosures/2026-12-19-vap-receipt-inputs.md#what-does-a-match-establish)
+  Matching statuses and values alone leaves agreement on reason codes unknown.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#一致したと言える範囲はどこまでか)).
   [Which comparisons require every proof to match?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-comparisons-require-every-proof-to-match)
   Compare a mixed set of inclusion proofs with several consistency proofs for different earlier roots.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#すべての証明で一致が必要なのはどの照合か)).
