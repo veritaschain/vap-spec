@@ -1058,6 +1058,28 @@ evidence of technical testing, endorsement or adoption. VSO submitted
 the suggestion through a public issue. The email, institutional and
 pilot counts remain unchanged.
 
+### What did the article publication confirm?
+
+On **1 January 2027**, an editor reported that the invited article on
+model starts was online. VSO checked the public page, thanked the editor
+and asked about the byline. A separate decision on the original news
+submission remains unconfirmed.
+
+The article describes why a missing interval in queue monitoring can
+hide a launch after a refusal. Publication makes the example available
+to readers. Independent reproduction of the simulation remains unconfirmed.
+
+The original invitation already counted as a staff reply. The article
+went through a second thread for the same proposal. VSO replied there.
+
+| Editorial email activity | Proposals | Threads | Emails sent | Proposals with a staff reply |
+| --- | ---: | ---: | ---: | ---: |
+| Through 30 December | 135 | 137 | 146 | 7 |
+| Publication notice and VSO’s reply | 0 | 0 | 1 | 0 |
+| **Total** | **135** | **137** | **147** | **7** |
+
+The institutional enquiry and pilot counts are unchanged.
+
 ## Does a public proposal need a separate filing?
 
 On **31 December 2026**, VSO sent a follow-up asking whether a proposal
@@ -1310,6 +1332,20 @@ remain open. In the next review, hide the answer key and check whether
 the record distinguishes the two reasons. Consistent entries alone
 cannot establish independent reproduction. No revised test run or
 adoption has been confirmed.
+
+## Which evidence did the reviewer exclude?
+
+A contributor pointed to a submitted draft that records the result of
+each check and identifies excluded evidence. In the payment example,
+a reviewer who cannot verify the issuer sets aside the whole record.
+If the issuer is verified but only an unchecked label connects the
+record to the payment, the reviewer excludes the label and preserves
+the issuer finding. The draft leaves the proposed reason codes undefined.
+
+The draft calls for a fresh evaluation on a later attempt. An alternative
+operation needs its own authorization. A participant suggested naming the
+person responsible for resolving the open issue in companion guidance.
+The discussion adds no test result or evidence of adoption.
 
 ## What if the archive lacks a signed receipt?
 
@@ -2663,6 +2699,26 @@ VCPは以前から掲載されていた。管理者のコメントと終了通�
 確認できたのは草案への案内が掲載されたことまでで、技術試験、推奨、採用を示す証拠はない。
 VSOは公開の課題管理ページで掲載を提案した。メール、機関への照会、試行提案の集計は変わらない。
 
+#### 寄稿記事の公開で何を確認できたか
+
+**2027年1月1日**、編集担当者からモデルの起動を扱った依頼原稿の掲載連絡があった。
+VSOは公開ページを確認し、お礼を伝えて著者名の表示について尋ねた。
+当初のニュース投稿を別途掲載するかは未確認だ。
+
+記事では、キューを監視していない時間帯があると、拒否後の起動を見落とし得る理由を
+説明した。読者が事例を閲覧できることは確認した。模擬試験の独立した再現は未確認だ。
+
+最初の寄稿依頼を担当者からの返信としてすでに数えている。同じ提案の原稿を送った
+別のスレッドで、今回VSOが返信した。
+
+| 編集・教材提案のメール | 提案数 | スレッド数 | 送信数 | 担当者から返信のあった提案数 |
+| --- | ---: | ---: | ---: | ---: |
+| 12月30日まで | 135 | 137 | 146 | 7 |
+| 掲載連絡とVSOの返信 | 0 | 0 | 1 | 0 |
+| **累計** | **135** | **137** | **147** | **7** |
+
+機関への照会と試行提案の集計に変更はない。
+
 ### 公開した提案には別途提出が必要か
 
 **2026年12月31日**、VSOは公開の管理台帳に載った提案について、会合での検討には
@@ -2865,6 +2921,17 @@ VSOは、判定結果と併せて理由も検査するよう提案し、参加�
 版管理は未決定だ。次の審査では正解表を伏せ、記録から両方の理由を区別できるかを
 確かめる。記録の内部で整合しているだけでは、結果を独立に再現できたとは言えない。
 改訂例での試験実施や採用は確認されていない。
+
+### 審査者はどの証拠を除外したか
+
+参加者が示した提出済みの草案では、各検査の結果と除外した証拠を記録する。
+支払いの例で発行者を検証できない場合、審査者は記録全体を除外する。
+発行者は検証済みで、支払いとの対応を示すのが未検証のラベルだけなら、
+ラベルを除外して発行者の検証結果は残す。提案された理由コードは草案では未定義だ。
+
+草案では再試行の際に改めて評価する。別の操作で処理を続けるには、その操作に対する
+許可が必要になる。未解決の問題を誰が引き受けるかを補足文書に明記する案も出た。
+この討議による試験結果や採用を示す証拠の追加はない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

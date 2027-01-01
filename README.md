@@ -1739,10 +1739,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#受領記録がなければインストールは失敗か)).
   VSO asked a new contact about installation outcomes on 24 December. See [what a later retry can establish](./disclosures/2026-12-18-vap-enquiry-updates.md#what-can-a-later-retry-establish).
   This separate enquiry awaits a reply ([日本語](./disclosures/2026-12-18-vap-enquiry-updates.md#再試行の記録から何が分かるか)).
-- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) on 22–30 December
-  covered 135 proposals in 137 threads. VSO sent 146 emails, including ten follow-ups and one resend to another address
+- [Editorial and resource submissions](./disclosures/2026-12-16-vap-enquiries.md#which-submission-led-to-a-public-listing) from 22 December 2026 to 1 January 2027
+  covered 135 proposals in 137 threads. VSO sent 147 emails, including 11 follow-ups and one resend to another address
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
   Seven proposals received a staff reply. One reviewer deferred a production listing for a research tool.
+  [What did the article publication confirm?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-article-publication-confirm)
+  The invited article is online. VSO asked about the byline. Independent reproduction remains unconfirmed.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#寄稿記事の公開で何を確認できたか)).
   [What did the directory publish?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-directory-publish)
   A reading guide has a public entry. A separate tool submission received a decision only.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#掲載が確認できたのはどちらか)).
@@ -1812,6 +1815,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Can evidence outside the record identify the payment?](./disclosures/2026-12-16-vap-enquiries.md#can-evidence-outside-the-record-identify-the-payment)
   Check the payment ID and distinguish the action, the evidence finding and the reason for the decision.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録の外にある証拠で支払いを特定できるか)).
+  [Which evidence did the reviewer exclude?](./disclosures/2026-12-16-vap-enquiries.md#which-evidence-did-the-reviewer-exclude)
+  Distinguish an unverified record from a verified record with an unsupported payment label.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#審査者はどの証拠を除外したか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
