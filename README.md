@@ -427,6 +427,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [One transfer, two reports. What did the payment cover?](./disclosures/2027-01-01-vap-remittance-allocation.md)
+  Follow a receipt through two report revisions. Replay the same evidence under a different allocation rule.
+  ([日本語](./disclosures/2027-01-01-vap-remittance-allocation.md#日本語) · [22 cases](./experiments/remittance-allocation/cases.json) · [Checker](./experiments/remittance-allocation/check.mjs))
+  [Enquiry results](./disclosures/2027-01-01-vap-remittance-allocation.md#enquiry-results) cover 57 reporting contacts in three countries.
+
 - [The guesthouse qualifies. Is its meter on that tariff?](./disclosures/2027-01-01-vap-tariff-eligibility.md)
   Check registration, use and assignment separately. See what changes when a record covers a different meter.
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#日本語) · [24 cases](./experiments/tariff-eligibility/cases.json) · [Checker](./experiments/tariff-eligibility/check.mjs))
