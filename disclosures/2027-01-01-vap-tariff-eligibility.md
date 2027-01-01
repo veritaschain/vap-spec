@@ -69,6 +69,12 @@ VSO sent 29 individual technical enquiries on 1 January 2027. We asked for exist
 
 As of 14:31:26 JST, one address had rejected the message. A separate request went to the state information desk for forwarding or a current contact. That makes **30 outgoing messages for 29 enquiries**. Forwarding remains unconfirmed. No delivery failure had been observed for the other 28 enquiries. No acknowledgement, substantive response, assessment or formal acceptance had been confirmed. This log omits recipient addresses and private correspondence.
 
+### Has the proposed category been approved?
+
+**1 January 2027, 17:06 JST.** Staff at **1 of 29** contacts replied. They confirmed that the supplier had filed a proposal and the decision was pending. For **27** enquiries, receipt remains unconfirmed. For **1**, forwarding after a delivery failure remains unconfirmed. VSO sent **1** thank-you in addition to the **30** messages above. The reply addressed the procedure and provided no technical assessment of VAP.
+
+In the example, keep the category marked **proposed**. Once a final order is available, compare its wording and effective date with the proposal and the service period. Even if the category survives unchanged, the reviewer still needs an assignment record for the meter.
+
 ## 日本語
 
 ### 適用条件を満たした宿泊施設は、その料金で契約済みか
@@ -103,3 +109,9 @@ AIが宿泊施設の掲載ページを見つけ、「すでに特別料金が適
 2027年1月1日 14:31:26（日本時間）時点で、インド12、米国11、ナイジェリア6の計29窓口へ公開資料の探し方や具体例を照会しました。規制実務を支える担当部署や、以前に別のテーマで連絡した機関の別窓口を含みます。
 
 このうち1件は宛先が無効でした。州政府に転送または現行窓口の案内を別途依頼したため、メールは計30通です。転送完了は未確認です。ほかの28件には不達通知が届いていません。到達、担当者の回答、技術評価、正式受理や採用は確認されていません。上記の公表資料は、今回の照会への回答とは別に調査したものです。
+
+#### 提案された料金区分は承認されたか
+
+**2027年1月1日 17:06（日本時間）時点**で、29窓口のうち1窓口の担当者から回答がありました。事業者は提案を提出済みで、決定はまだ出ていません。27件は到達未確認、1件は不達後の転送が未確認です。VSOは上記の30通とは別に、お礼を1通送りました。回答は手続きの進捗に関するもので、VAPの技術評価は含まれていません。
+
+架空の例では、料金区分を提案段階として扱います。正式な決定が公表されたら、区分の文言を提案と照合し、適用開始日を利用期間と照らし合わせます。提案どおりの区分が認められても、対象メーターにその区分が設定されたかを確かめるには、別途設定記録が必要です。

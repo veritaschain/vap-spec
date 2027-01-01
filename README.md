@@ -442,6 +442,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Check registration, use and assignment separately. See what changes when a record covers a different meter.
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#日本語) · [24 cases](./experiments/tariff-eligibility/cases.json) · [Checker](./experiments/tariff-eligibility/check.mjs))
   [Enquiry results](./disclosures/2027-01-01-vap-tariff-eligibility.md#enquiry-results) cover 29 contacts in three countries.
+  [Has the proposed category been approved?](./disclosures/2027-01-01-vap-tariff-eligibility.md#has-the-proposed-category-been-approved)
+  Staff at 1 of 29 contacts confirmed a filing. A decision was still pending.
+  ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#提案された料金区分は承認されたか)).
 
 - [Which tariff sheet applied on the day of service?](./disclosures/2027-01-01-vap-tariff-timeline.md)
   Separate filing, approval and effective dates. Replay a decision when a replacement sheet arrives late.
@@ -1804,7 +1807,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Check whether the missing evidence concerns the issuer or the link to the payment.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#なぜ支払いの可否を判定できなかったか)).
   [Can evidence outside the record identify the payment?](./disclosures/2026-12-16-vap-enquiries.md#can-evidence-outside-the-record-identify-the-payment)
-  A reviewer can verify the link through the delivery channel. An unchecked label leaves it open.
+  The proposed check uses a unique payment ID and asks reviewers to recover the reason from the record.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録の外にある証拠で支払いを特定できるか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline

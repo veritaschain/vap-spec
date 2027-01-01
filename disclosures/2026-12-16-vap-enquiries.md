@@ -1285,19 +1285,26 @@ On **1 January 2027** (JST), the author outlined a revision to the
 payment example. The reviewer would check the integrity of each piece
 of evidence and assess what it establishes, wherever it came from.
 
-In the control, the instruction and the verified decision record share
-a unique payment ID. A reviewer could also verify the link through the
-delivery channel. In the proposed comparison, only an unverified label
-names the payment. The reviewer sets that label aside.
+Two payments can have the same amount and beneficiary. In the proposed
+control, the instruction and the verified decision record share a unique
+payment ID. A reviewer could also verify the link through the delivery
+channel. In the comparison case, only an unverified label names the
+payment. The reviewer sets that label aside.
 
 In the earlier example with the lower limit, the amount exceeds the
 recorded limit. The reviewer still needs to show that the limit covers
 this payment before treating the excess as grounds to block it.
 
-The author plans to record the evidence assessment separately from
-the payment decision. The discussion closed with the draft wording
-still to be checked. The next step is to look for both findings in a
-revised example. No revised test run or adoption has been confirmed.
+The discussion reopened. The author supported VSO’s proposal to check
+the reason for the verdict and suggested putting the reason in the
+decision record itself. With the reason only in the answer key, a
+second reviewer would have to guess which check failed. The author
+plans to record the evidence assessment separately from the decision.
+
+The draft wording, placement of the reason field and need for distinct
+failure codes remain open. In the next review, hide the answer key and
+check whether the record distinguishes an unknown issuer from a missing
+payment link. No revised test run or adoption has been confirmed.
 
 ## What if the archive lacks a signed receipt?
 
@@ -2834,16 +2841,21 @@ VSOは、判定結果と併せて理由も検査するよう提案し、参加�
 証拠が判定記録の内側にあっても外側にあっても、審査者は個々の証拠の完全性を確かめ、
 そこから何が分かるかを評価する。
 
-対照例では、支払指図と検証済みの判定記録に同じ一意の支払いIDがある。
+金額と受取人が同じ支払いは複数あり得る。提案された対照例では、支払指図と
+検証済みの判定記録に同じ一意の支払いIDを記載する。
 審査者が配送経路を通じて両者の対応を検証できる場合もある。
 比較案では、支払いを示すのは未検証のラベルだけで、審査者はこのラベルを証拠から除外する。
 
 上限を低く設定した先の例では、支払額が記録上の上限を超える。それでも、超過を理由に
 支払いを拒否するには、その上限が今回の支払いに適用されることを先に確認する必要がある。
 
-作成者は証拠の評価と支払いの判定を分けて記録する予定だ。討議は終了したが、根拠となる
-草案の文言の確認は残っている。次に、改訂例に両方の結果が記載されたかを確認する。
-改訂例での試験実施や採用は確認されていない。
+討議が再開した。作成者は判定理由も検査するというVSOの案に賛同し、その理由を判定記録に
+残すよう提案した。正解表にしか理由がなければ、別の審査者は何を確認できなかったかを
+推測するしかない。作成者は証拠の評価と支払いの判定を分けて記録する予定だ。
+
+根拠となる草案の文言、理由欄の配置、不足する証拠の種類ごとにコードを設けるかは未決定だ。
+次の審査では正解表を伏せ、発行者が不明な場合と支払いとの対応が不明な場合を記録から
+区別できるかを確かめる。改訂例での試験実施や採用は確認されていない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
