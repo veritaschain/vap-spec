@@ -132,6 +132,19 @@ VSO has no confirmation of publication or of delivery
 to the other address. Both delay notices and the moderation notice refer
 to the same comment. VSO is awaiting the decision and has not reposted it.
 
+## Did another reader get the same digest for each encoding?
+
+On **1 January 2027** (JST), another reader reported results for
+the same sample receipt. VSO compared the **3** reported digests
+with its earlier results, pairing each with the encoding of the
+empty map. Each pair matched. The digests still differed across
+encodings.
+
+VSO thanked the reader and explained why both sides need the same
+rule when reconstructing the bytes. The comparison leaves inclusion
+of a particular signed statement open. VSO did not rerun the test.
+This technical exchange leaves the institutional counts unchanged.
+
 ## How much of the log did the comparison cover?
 
 On **31 December 2026**, VSO suggested a reporting example in
@@ -226,6 +239,42 @@ even when they share a single entry.
 These are **2** public comments. Email notifications add no further
 reports. The [enquiry counts][counts] and proposed criteria are unchanged.
 
+## What does a match establish?
+
+On **1 January 2027**, a participant responded to VSO’s questions about
+the proposed counting criteria. The participant suggested that VSO could
+check the logs first if readers can obtain the files as well as their
+digests.
+
+Consider an independent verifier using test vectors supplied by VSO.
+The participant proposed counting a qualifying run only under **2B**
+(independent implementation), so it would not also count under **2A**
+(external rerun). A mismatch would still document an independent check.
+The participant would limit claims of independent reproduction to the
+outputs that matched. For example, a comparison of statuses and values
+leaves agreement on reason codes unknown.
+
+For every **2B** report, the participant suggested disclosing what the
+author saw before implementation, including interpretation notes and
+expected results, and any use of AI tools or VSO source code. This
+would apply even when a person starts the run. These suggestions remain
+under review. The comment changes no criteria or counts.
+
+## What should an uncounted review disclose?
+
+A participant proposed disclosing any use of AI when VSO names a
+reviewer whose work falls outside both counts. In a review of **3** synthetic
+cases, the participant used AI for analysis and recorded the findings
+before comparing them with the output of VSO’s checker.
+
+A useful disclosure would name the cases, say whether AI helped with
+analysis, coding, execution or drafting, and identify who takes
+responsibility for the conclusions. The comparison covers only those
+cases. The reviewer built no independent verifier and did not test the
+full dataset or a live system. Disclosure helps readers understand the
+work without adding evidence. The proposal remains open and adds no new review
+or change to the counts.
+
 ## Which comparisons require every proof to match?
 
 On **31 December 2026**, a contributor reported two synthetic checks
@@ -253,7 +302,11 @@ focused on the two situations in the [opening example](#one-receipt-two-reviewer
 
 For each case, record which input the reviewer had and which comparison
 remained open. Keep the expected result separate from any result a
-reviewer obtains. VSO is awaiting the files and has not run these cases.
+reviewer obtains.
+
+VSO received the data and confirmed that each case refers to a receipt
+in the set. VSO acknowledged receipt. Proof and signature verification
+remain open.
 The request leaves the [enquiry counts][counts] unchanged.
 
 VSO prepared this note with AI assistance.
@@ -385,6 +438,16 @@ VSOは追加の技術コメントを2通送った。作成側と検証側の双�
 掲載の有無と、もう一方の宛先への到達は未確認だ。配信遅延の通知2通と審査待ちの通知1通は
 同じコメントに関するものだ。VSOは再投稿せず、審査結果を待っている。
 
+### 別の読み手も表現ごとに同じハッシュ値を得たか
+
+**2027年1月1日**（日本時間）、別の読み手から同じサンプル受領証での結果が届いた。
+VSOは報告された**3通り**のハッシュ値を、空マップの表現ごとに以前の結果と照合した。
+同じ表現ではすべて一致し、異なる表現の間では値が異なった。
+
+VSOはお礼を伝え、バイト列を復元する際に作成側と検証側で同じ規則が必要な理由を説明した。
+特定の署名付き文書の包含は未確認のままだ。VSOは試験を再実行していない。
+この技術的なやり取りによる機関別集計の変更はない。
+
 ### ログのどこまでを照合したか
 
 **2026年12月31日**、受領証の仕様について意見を求められたVSOは、
@@ -464,6 +527,34 @@ VSOが確認したのは生成用ファイルだけで、外部の検証ソフ�
 公開コメントは**2件**で、メール通知は別の報告に数えない。
 [照会集計][counts-ja]と集計基準案に変更はない。
 
+### 一致したと言える範囲はどこまでか
+
+**2027年1月1日**、集計基準案についてVSOが提示した質問に参加者が回答した。
+読者がダイジェストとログファイルの両方を入手できるなら、VSOが先にログを
+照合してよいという意見だった。
+
+VSO提供のテストベクターを独自の検証器で調べた場合、条件を満たす実行は
+**2B**（独立した実装による検証）だけに計上し、**2A**（外部での再実行）との
+二重計上を避ける案が示された。不一致でも独立した検証の記録にはなる。
+独立に再現できたとするのは、比較した出力のうち一致した範囲に限るという提案だ。
+例えば、判定結果と値だけを比較した場合、理由コードの一致は不明のままだ。
+
+また、**2B**の報告ごとに、実装前に参照した解釈資料や期待値、AIツールやVSOの
+ソースコードの利用の有無を明らかにするよう提案があった。人が実行を開始した場合も
+対象とする案だ。いずれも検討中で、集計基準と件数に変更はない。
+
+### 集計対象外のレビューで何を開示するか
+
+どちらの集計にも含めないレビューで審査者の名前を掲載する場合にも、AIの利用状況を
+開示する案が出た。
+例に挙がったのは、合成データを使った**3**事例のレビューだ。審査者によると、分析に
+AIを使い、所見を書き留めてからVSOの検査ツールの出力と比較した。
+
+対象事例を示し、分析、コード作成、実行、執筆のどこでAIを使ったか、結論に誰が責任を
+持つかを明記すると、読者は作業の範囲を把握しやすい。審査者は独自の検証器を実装しておらず、
+データ全体や稼働中のシステムも検証していない。開示自体で証拠が増えることはない。
+開示範囲は検討中で、レビューの追加や集計の変更はない。
+
 ### すべての証明で一致が必要なのはどの照合か
 
 **2026年12月31日**、公開の議論で、合成データを使った二つの確認例が報告された。
@@ -488,8 +579,10 @@ VSOはこの二例を追試していない。機関からの返信や実装評�
 - 検証済みの旧ルート値だけがある場合、その値を再現する整合性証明が一つでもあるか。
 
 各例で審査者が持っていた資料と、未評価のまま残る照合を記録する。
-期待結果と審査者が実際に得た結果は分けて扱う。VSOは資料の提供を待っており、
-これらの事例をまだ実行していない。[照会集計][counts-ja]に変更はない。
+期待結果と審査者が実際に得た結果は分けて扱う。
+
+VSOはデータを受領し、各事例の参照先に該当する受領証が含まれていることを確認した。
+提供者に受領を伝えた。証明と署名の検証は未実施である。[照会集計][counts-ja]に変更はない。
 
 VSOがAIの補助を受けてこの記録を作成した。
 

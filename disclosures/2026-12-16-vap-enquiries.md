@@ -1058,6 +1058,30 @@ evidence of technical testing, endorsement or adoption. VSO submitted
 the suggestion through a public issue. The email, institutional and
 pilot counts remain unchanged.
 
+### What did the article publication confirm?
+
+On **1 January 2027**, an editor reported that the invited article on
+model starts was online. VSO checked the public page, thanked the editor
+and asked about the byline. The editor explained that cached copies
+could differ. VSO saw an older byline on a cached copy and confirmed
+the author credit and biography on a fresh copy of the same article.
+The status of the original news submission remains unconfirmed.
+
+The article describes why a missing interval in queue monitoring can
+hide a launch after a refusal. Publication makes the example available
+to readers. Independent reproduction of the simulation remains unconfirmed.
+
+The original invitation already counted as a staff reply. The article
+went through a second thread for the same proposal. VSO replied there.
+
+| Editorial email activity | Proposals | Threads | Emails sent | Proposals with a staff reply |
+| --- | ---: | ---: | ---: | ---: |
+| Through 30 December | 135 | 137 | 146 | 7 |
+| Publication notice and VSO’s reply | 0 | 0 | 1 | 0 |
+| **Total** | **135** | **137** | **147** | **7** |
+
+The institutional enquiry and pilot counts are unchanged.
+
 ## Does a public proposal need a separate filing?
 
 On **31 December 2026**, VSO sent a follow-up asking whether a proposal
@@ -1093,6 +1117,97 @@ remains open in both. The comparison is still a proposal.
 The public comments and their email notifications describe the same
 exchanges. They add no institutional replies, pilot results or formal
 submissions. The separate question about filing remains open.
+
+## Could the reviewer accept the remaining risk?
+
+On **1 January 2027** (JST), VSO proposed adding a third case.
+Keep the reviewer’s role, the signed decision to close the case,
+the reasons for closure and the inaccessible source fixed. In each
+case the reviewer can close the investigation. Change only what the
+applicable mandate says about accepting the remaining risk.
+
+| Case | What the mandate says about accepting this risk | Proposed finding on authority |
+| --- | --- | --- |
+| A | Grants the reviewer that power | Established |
+| B | Says nothing about it | Indeterminate |
+| C | Explicitly excludes it | Not established |
+
+Another participant supported the comparison and suggested keeping
+the exact exclusion clause beside the finding in C. That lets a reader
+check why C differs from B. The source remains inaccessible in all
+three cases. The proposal and discussion add no completed assessment,
+institutional reply or pilot result.
+
+## Which rule did the check apply?
+
+On **1 January 2027** (JST), VSO described a local simulation.
+The minimum memory requirement rose after approval. Both runs fetched
+the revised rule. Only one applied it.
+
+| Machine memory | Check using the revised rule | Check using the old rule |
+| --- | --- | --- |
+| Above both thresholds | Pass | Pass |
+| Between the thresholds | Fail | Pass |
+
+The first machine meets the new requirement. Its passing result alone
+leaves reassessment unverified. The second machine exposes the difference.
+
+A participant supported linking each check to the rule version it used,
+the proposed action, inputs, decision time and result. The review should
+also identify who maintains the rule, who deploys revisions and who can
+verify reassessment before release.
+
+For a purchase order, VSO proposed that the buyer’s IT team approve
+the change and its effective time. The deployment team would roll it
+out. Before release, an authorized reviewer would compare the rule used
+for that order with the approved change. A participant suggested keeping
+the deployed version alongside the order ID, decision time, version
+applied and release or hold decision. Identify who investigates any gap.
+
+If the log shows that the old rule ran after the new rule took effect,
+the required reassessment was missed even if the machine passed. If the
+log shows only rollout, retrieval and a pass, reassessment remains
+unverified. These are proposed review steps. No additional run was reported.
+
+## Did the recorded version govern the action?
+
+A contributor proposed versioning the evidence requirements along with
+the policy text. VSO tested this idea in **4** AI-assisted synthetic cases.
+The policy sentence, context and both sets of fields stayed fixed. The
+revision changed which set the reviewer had to check for that context.
+
+All **4** records replayed to **permit** under the version each named.
+VSO checked that version separately against the approval history supplied
+for the time of the action.
+
+| Approval history | Cases | Version finding |
+| --- | ---: | --- |
+| Confirms the recorded version | 2 | Match |
+| Shows that the newer version governed | 1 | Wrong version |
+| Unavailable | 1 | Unverified |
+
+The last two cases replayed the same earlier record. Only the approval
+history distinguished them. The example assumes that history is reliable.
+A reviewer still needs a source for it outside the decision record.
+
+## Which attempt did the service cancel?
+
+VSO proposed a retry under the same transaction ID. The service confirmed
+cancellation of the first attempt. On the retry it received twice the
+authorised quantity. The sender requested cancellation again, but the
+reviewer has only the earlier confirmation.
+
+The forwarding error stands. The sender can prove the second request.
+Whether the service cancelled the retry remains open. A participant
+suggested recording the attempt ID alongside the transaction ID.
+The person reconciling the transaction should obtain confirmation for
+the retry and check whether any adjustment took effect.
+
+VSO proposed putting both attempt references side by side in the
+closure record. A participant supported adding this case to a separate
+guide. The reviewer should record the original error, the effect of the
+correction on the retry and the authority to close the investigation
+separately. The proposal leaves the original test cases unchanged.
 
 ## Could a reviewer find the other statement?
 
@@ -1208,6 +1323,94 @@ payment and its authorisation, who checks that link independently and
 who handles unresolved cases. Replaying the same decision alone cannot
 answer those questions. This discussion adds no test result, institutional
 reply or pilot.
+
+## Why was the payment decision indeterminate?
+
+VSO proposed checking the reason alongside the verdict. A participant
+supported scoring both. In one case the reviewer cannot verify who
+issued the decision record. In the other the reviewer verifies the
+issuer, but only an unverified delivery label links the record to the
+payment. A checker that reports an unknown issuer in both cases
+loses a verified fact in the second.
+
+For the second case and its control, keep the payment and the higher
+spending limit fixed. Give the control a verifiable link to the payment.
+A useful review names the missing evidence and identifies who can
+supply it. The person who can verify the issuer may have no record
+of the payment.
+
+These public discussions add no institutional replies or pilot results.
+The retry and payment comparisons remain proposals.
+
+## Can evidence outside the record identify the payment?
+
+On **1 January 2027** (JST), the author outlined a revision to the
+payment example. The reviewer would check the integrity of each piece
+of evidence and assess what it establishes, wherever it came from.
+
+Two payments can have the same amount and beneficiary. In the proposed
+control, the instruction and the verified decision record share a unique
+payment ID. A reviewer could also verify the link through the delivery
+channel. In the comparison case, only an unverified label names the
+payment. The reviewer sets that label aside.
+
+In the earlier example with the lower limit, the amount exceeds the
+recorded limit. The reviewer still needs to show that the limit covers
+this payment before treating the excess as grounds to block it.
+
+When the discussion reopened, the author supported VSO’s proposal to
+check the reason for the verdict. Participants supported recording the
+action taken, the evidence finding and a stable machine-readable reason
+code separately. For example, an unknown issuer and an unverified link
+to a payment can both leave the evidence inconclusive and the payment
+on hold. Different reasons tell a reviewer whom to ask for the missing
+evidence. The record should identify who will resolve the issue even
+when no payment goes through.
+
+The proposal would keep the reason with the decision and the list of
+codes in a companion document. The wording, code list and versioning
+remain open. In the next review, hide the answer key and check whether
+the record distinguishes the two reasons. Consistent entries alone
+cannot establish independent reproduction. A run of the contributor’s
+revised example and adoption both remain unconfirmed.
+
+## Which evidence did the reviewer exclude?
+
+A contributor pointed to a submitted draft that records the result of
+each check and identifies excluded evidence. In the payment example,
+a reviewer who cannot verify the issuer sets aside the whole record.
+If the issuer is verified but only an unchecked label connects the
+record to the payment, the reviewer excludes the label and preserves
+the issuer finding. The draft leaves the proposed reason codes undefined.
+
+The draft calls for a fresh evaluation on a later attempt. An alternative
+operation needs its own authorization. A participant suggested naming the
+person responsible for resolving the open issue in companion guidance.
+The draft supplies no test result or evidence of adoption.
+
+## Can the log explain the decision without a reason code?
+
+VSO held the decision at **indeterminate** in **5** AI-assisted synthetic
+cases. The checker first read the verification entries with the reason
+code hidden. It could tell an unknown issuer from a verified issuer whose
+record lacked a proven link to the payment. It then compared that finding
+with the recorded code.
+
+| What changed | Cases | Result |
+| --- | ---: | --- |
+| Original entries and codes | 2 | The codes matched the findings. |
+| Only the codes were swapped | 2 | The entries supported a different reason. |
+| The entry recording exclusion of the payment label was removed | 1 | The checker left the reason blank. |
+
+A participant suggested distinguishing missing entries, conflicting
+entries and evidence examined but excluded. The swaps tested disagreement
+between a code and the entries. Conflicts within the entries remain
+untested. Score the completeness of the log before comparing the code.
+
+VSO published the scripts and outputs for both comparisons. Rerunning
+the scripts reproduced all **9** rows byte for byte. These checks use
+supplied records and VSO’s own code. They add no independent implementation,
+institutional response or pilot result.
 
 ## What if the archive lacks a signed receipt?
 
@@ -2561,6 +2764,29 @@ VCPは以前から掲載されていた。管理者のコメントと終了通�
 確認できたのは草案への案内が掲載されたことまでで、技術試験、推奨、採用を示す証拠はない。
 VSOは公開の課題管理ページで掲載を提案した。メール、機関への照会、試行提案の集計は変わらない。
 
+#### 寄稿記事の公開で何を確認できたか
+
+**2027年1月1日**、編集担当者からモデルの起動を扱った依頼原稿の掲載連絡があった。
+VSOは公開ページを確認し、お礼を伝えて著者名の表示について尋ねた。
+編集担当者から、キャッシュによって表示が異なることがあると説明があった。
+VSOが確認したところ、保存されていたページには古い署名が残っていた。
+同じ記事を新たに取得すると著者名と略歴が表示された。
+当初のニュース投稿を別途掲載するかは未確認だ。
+
+記事では、キューを監視していない時間帯があると、拒否後の起動を見落とし得る理由を
+説明した。読者が事例を閲覧できることは確認した。模擬試験の独立した再現は未確認だ。
+
+最初の寄稿依頼を担当者からの返信としてすでに数えている。同じ提案の原稿を送った
+別のスレッドで、今回VSOが返信した。
+
+| 編集・教材提案のメール | 提案数 | スレッド数 | 送信数 | 担当者から返信のあった提案数 |
+| --- | ---: | ---: | ---: | ---: |
+| 12月30日まで | 135 | 137 | 146 | 7 |
+| 掲載連絡とVSOの返信 | 0 | 0 | 1 | 0 |
+| **累計** | **135** | **137** | **147** | **7** |
+
+機関への照会と試行提案の集計に変更はない。
+
 ### 公開した提案には別途提出が必要か
 
 **2026年12月31日**、VSOは公開の管理台帳に載った提案について、会合での検討には
@@ -2588,6 +2814,84 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 
 公開コメントとメール通知は同じやり取りを指す。機関からの返信、試行の結果、正式な提出の件数には加えない。
 別途提出の要否については、引き続き回答を待っている。
+
+### 残るリスクを引き受ける権限はあったか
+
+**2027年1月1日**（日本時間）、VSOは三つ目の事例を加えるよう提案した。
+審査者の役割、署名付きの調査終了記録、終了の理由、情報源に接続できない状況は同じとする。
+どの事例でも審査者には調査を終了する権限がある。変えるのは、残るリスクの引受けについて
+適用される権限規程がどう定めているかだけだ。
+
+| 事例 | リスクの引受けに関する規程の記載 | 権限の判定案 |
+| --- | --- | --- |
+| A | 審査者に権限を与えている | 権限あり |
+| B | 記載がない | 判定不能 |
+| C | 審査者の権限から明示的に除外している | 権限なし |
+
+別の参加者がこの比較に賛同し、Cの判定の横に除外条項の原文を残すよう提案した。
+これで読み手がBとCの判定の違いを確かめられる。どの事例でも情報源には接続できない。
+今回の提案と議論は、評価の完了、機関からの回答、試行結果の件数に加えない。
+
+### 判定に使ったのはどの版か
+
+**2027年1月1日**（日本時間）、VSOは手元で行ったシミュレーションを紹介した。
+承認後にメモリ容量の最低要件を引き上げた。どちらの実行でも新版を取得したが、
+判定に新版を使ったのは片方だけだった。
+
+| メモリ容量 | 新版で判定 | 旧版で判定 |
+| --- | --- | --- |
+| 新旧どちらの基準も上回る | 合格 | 合格 |
+| 新旧の基準の間にある | 不合格 | 合格 |
+
+前者の機器は新しい要件を満たす。ただし、合格という結果だけでは、新版で再評価したかは
+確認できない。後者の機器では、使った版によって結果が分かれる。
+
+参加者は、各判定に実際に使った規則の版、対象の操作、入力、判定時刻、結果を
+ひも付ける案に賛同した。規則の管理者、改訂をシステムに反映する担当者、
+実行前に再評価の完了を確認する権限を持つ人も区別するよう提案した。
+
+調達の例でVSOは、購入側のIT担当者が変更と適用開始時刻を承認し、配布担当者が
+新版を展開する分担を提案した。権限のある審査者が発注前に注文ごとの適用版と
+承認された変更を照合する。参加者は、配布した版、注文ID、判定時刻、適用した版、
+発注の許可または保留の決定を記録し、食い違いの調査担当者も明確にするよう提案した。
+
+新版の適用開始後に旧版を使ったと分かれば、機器が合格しても必要な再評価を
+行わなかったことが分かる。新版の配布と取得、合格だけを記録した場合は再評価を
+確認できない。以上は審査手順の提案で、追加の試験実施は報告されていない。
+
+### 記録された版は当時の適用版だったか
+
+参加者から、方針の文言と一緒に必要な証拠の条件も版管理する案が出た。
+VSOはAIの支援を受け、合成データによる**4件**でこの案を検証した。
+方針の文言、適用条件、提示する両方の項目群を固定し、改訂版では同じ条件の下で
+審査者が確かめるべき項目群を入れ替えた。
+
+**4件**とも記録された版で判定を再現すると**許可**になった。
+VSOは操作時点の承認履歴と記録上の版を別に照合した。
+
+| 承認履歴 | 件数 | 版の照合結果 |
+| --- | ---: | --- |
+| 記録上の版が適用されていた | 2 | 一致 |
+| 新しい版が適用されていた | 1 | 適用版が異なる |
+| 入手できない | 1 | 未確認 |
+
+表の下段と中段では旧版の同じ記録を使った。結果を分けたのは承認履歴の有無だ。
+この例は履歴の信頼性を前提とする。審査には判定記録とは別に履歴の出所が必要だ。
+
+### サービス側が取り消したのはどの試行か
+
+VSOは、同じ取引IDで再試行する例を提案した。初回はサービス側が取消しを確認した。
+再試行では、サービス側が受け取った数量は許可された数量の倍だった。
+送信側は再び取消しを依頼したが、審査者の手元には初回の取消確認しかない。
+
+転送ミスは確定している。再試行の取消しを依頼したことは証明できるが、サービス側で
+取消しが成立したかは未確認だ。参加者は、取引IDと併せて試行IDを記録するよう提案した。
+照合担当者は再試行に対応する確認記録を取り寄せ、数量の変更が確定したかを調べる。
+
+VSOは、調査の終了記録に、審査対象の試行とサービス側が取消しを確認した試行を
+並べて記す案を示した。参加者は、この事例を補足資料に加える案に賛同した。
+当初の誤り、再試行に対する是正の効果、調査を終了する権限を別々に記録する。
+この提案による元の試験事例の変更はない。
 
 ### もう一方の申告を見つけられるか
 
@@ -2678,6 +2982,78 @@ VSOは公開されたリリースノートを読み、評価用パッケージ�
 審査案では、支払いと許可の対応関係を誰が管理し、誰が独立に確認し、未解決の案件を
 誰が引き受けるかを確認する。同じ判定を再現できても、これらの役割は分からない。
 今回の議論による試験結果、機関からの回答、試行件数の追加はない。
+
+### なぜ支払いの可否を判定できなかったか
+
+VSOは、判定結果と併せて理由も検査するよう提案し、参加者も両方を採点する案に賛同した。
+一方では判定記録の発行者を確認できない。もう一方では発行者を確認できるが、
+記録と支払いを結び付けるのは未検証の配送ラベルだけだ。どちらも発行者不明と報告すると、
+後者で確認できた事実が失われる。
+
+後者とその対照例では、支払額と、それを上回る利用上限を同じにする。対照例には、
+記録と支払いの対応を検証できる証拠を用意する。審査では不足する証拠と
+提供できる担当者を明記する。発行者を確認できる人が支払いの記録も持っているとは限らない。
+
+これらの公開討議による機関からの回答や試行実績の追加はない。再試行と支払いの比較は
+いずれも提案段階にある。
+
+### 記録の外にある証拠で支払いを特定できるか
+
+**2027年1月1日**（日本時間）、支払い事例の作成者が改訂方針を示した。
+証拠が判定記録の内側にあっても外側にあっても、審査者は個々の証拠の完全性を確かめ、
+そこから何が分かるかを評価する。
+
+金額と受取人が同じ支払いは複数あり得る。提案された対照例では、支払指図と
+検証済みの判定記録に同じ一意の支払いIDを記載する。
+審査者が配送経路を通じて両者の対応を検証できる場合もある。
+比較案では、支払いを示すのは未検証のラベルだけで、審査者はこのラベルを証拠から除外する。
+
+上限を低く設定した先の例では、支払額が記録上の上限を超える。それでも、超過を理由に
+支払いを拒否するには、その上限が今回の支払いに適用されることを先に確認する必要がある。
+
+再開した討議で、作成者は判定理由も検査するというVSOの案に賛同した。
+また、実際に取った措置、証拠から分かること、機械で読み取れる安定した
+理由コードを分けて記録する案に賛同があった。発行者が不明な場合も、記録と支払いの
+対応を検証できない場合も、証拠からは判断できず、支払いを保留することがある。
+理由が分かれば、不足する証拠を誰に求めるべきかを判断できる。
+支払いを実行しない場合にも、解決を担当する人を記録に残す。
+
+提案では判定に理由を添え、コードの一覧は別の文書に載せる。文言、コード一覧とその
+版管理は未決定だ。次の審査では正解表を伏せ、記録から両方の理由を区別できるかを
+確かめる。記録の内部で整合しているだけでは、結果を独立に再現できたとは言えない。
+参加者が改訂した事例自体の試験実施や採用は確認されていない。
+
+### 審査者はどの証拠を除外したか
+
+参加者が示した提出済みの草案では、各検査の結果と除外した証拠を記録する。
+支払いの例で発行者を検証できない場合、審査者は記録全体を除外する。
+発行者は検証済みで、支払いとの対応を示すのが未検証のラベルだけなら、
+ラベルを除外して発行者の検証結果は残す。提案された理由コードは草案では未定義だ。
+
+草案では再試行の際に改めて評価する。別の操作で処理を続けるには、その操作に対する
+許可が必要になる。未解決の問題を誰が引き受けるかを補足文書に明記する案も出た。
+草案からは試験結果や採用を確認できない。
+
+### 理由コードを伏せても記録から判定理由が分かるか
+
+VSOはAIの支援を受け、合成データによる**5件**の判定をすべて**判定不能**に固定した。
+検査プログラムは理由コードを伏せて検証記録を読み、発行者が不明な場合と、
+発行者は検証できても支払いとの対応が分からない場合を区別した。
+次に、その所見を記録上のコードと照合した。
+
+| 変更点 | 件数 | 結果 |
+| --- | ---: | --- |
+| 元の記録とコードを使用 | 2 | 所見とコードが一致した。 |
+| コードだけを交換 | 2 | 記録は別の理由を示した。 |
+| 支払いラベルを除外したという記録を削除 | 1 | 検査プログラムは理由欄を空欄にした。 |
+
+参加者から、記録の欠落、記録同士の矛盾、調べた上での証拠の除外を区別する案が出た。
+コードの交換で検出したのは記録とコードの不一致で、記録同士の矛盾は未試験だ。
+まず記録だけで所見を再現できるかを調べ、その後にコードを照合する。
+
+VSOは両方の比較に使ったスクリプトと出力を公開した。再実行すると**9行**すべてが
+公開済みの出力とバイト単位で一致した。検証には用意した記録とVSO自身のコードを使った。
+独立した実装、機関からの回答、試行実績の追加はない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

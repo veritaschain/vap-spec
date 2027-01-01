@@ -29,6 +29,39 @@ milestone by itself establishes a decision to accept the contents.
 content, flag a conflict and preserve both versions. Counting another delivery
 would leave the conflict unresolved. A new execution would need its own record.
 
+## Can a correct rate hide a missing event?
+
+On **1 January 2027** (JST), VSO recalculated the sum and rate in
+a published example and reported that both figures agreed. VSO used
+the published counts and duration. It did not replay the underlying trace.
+
+Consider a separate example. A recorder logs **20** calls in **4**
+seconds. The arithmetic gives **5** recorded calls per second.
+If an independent record shows that a required call was omitted before
+the recorder sealed the log, the completeness check fails. Without a
+source for that comparison, leave the check blocked. In either case,
+withhold a rate for the full execution.
+
+If the same authenticated record arrives twice, count one execution.
+Preserve conflicting content under the same identifier
+for review. Count a fresh run with its own evidence in its own time
+window. Check authority to start the run, delivery, verification,
+acceptance and settlement separately.
+
+## Which record tells us what the trace should contain?
+
+On **1 January 2027** (JST), a follow-up described a plan to require
+an independent record of expected events. The contributor also
+reported local tests with synthetic data. VSO has not replayed the
+underlying trace.
+
+For the example above, identify the source that defines the required
+events for this execution. A second total from the same recorder
+cannot reveal a call the recorder missed. If the trace contains an
+unknown operation type or the full time window has zero or negative
+duration, retain the observations and withhold the rate. Record why
+the rate is unavailable separately from the coverage finding.
+
 ## Can an editor recover every correction?
 
 Suppose a daily report must include one row per depot. An independent roster lists
@@ -163,6 +196,29 @@ VAPを使う検証者が何を数えるかによって判断がどう変わる�
 **条件を一つ変えます。** 同じ範囲の同じIDに対して認証済みの内容が異なるなら、
 矛盾として両方を保存します。配送をもう1回と数えても矛盾は解消しません。
 新たな実行を認定するには、その実行の記録が必要です。
+
+### 計算が正しくても記録に漏れはあるか
+
+**2027年1月1日**（日本時間）、VSOは公開例の操作回数と経過時間から合計と毎秒の回数を
+再計算し、両方が記載値と一致したと回答した。元の実行記録の再生は行っていない。
+
+別の例を考える。**4秒**間に**20回**の呼び出しを記録した場合、記録上は毎秒**5回**になる。
+記録の確定前に必須の呼び出しが抜けたと独立の資料から分かれば、完全性の検査は不合格となる。
+照合元の資料がなければ検査を保留する。どちらの場合も実行全体の毎秒の回数は確定できない。
+
+同じ認証済みの実行記録を再度取り込んでも、実行は一度だけ数える。同じ識別子で内容が
+食い違えば両方を残し、調査する。別の実行を示す証拠があれば、その実行の時間枠で計測する。
+実行開始の権限、配送、検証、受入、決済はそれぞれ個別に確認する。
+
+### 実行記録に何が含まれるべきかをどう確かめるか
+
+**2027年1月1日**（日本時間）の続報で、必要な事象を独立した資料で示すことを要件にする案が
+示された。提案者は合成データを使った手元での試験も報告した。VSOは元の実行記録を再生していない。
+
+上の例では、この実行に必要な事象をどの資料が定めているかを確認する。
+同じ記録装置の出力から合計を計算し直しても、その装置が取りこぼした呼び出しは見つからない。
+種類が不明な操作がある場合や、計測区間全体の長さがゼロ以下の場合は、観測結果を残し、
+毎秒の回数の提示は控える。その理由は、必要な事象をすべて記録したかどうかの判定とは別に残す。
 
 ### 編集者は修正点をすべて読み取れるか
 

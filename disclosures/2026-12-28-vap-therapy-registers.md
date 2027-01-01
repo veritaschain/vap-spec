@@ -142,6 +142,20 @@ had replied. **9** offices sent automatic notices only and delivery
 to **42** remained unconfirmed. VSO sent **59 emails** (55 enquiries
 and 4 replies).
 
+## Does appearing on a list mean the licence is active?
+
+The same office identified another list that includes several
+licence statuses. VSO thanked the office. In the example above,
+a reviewer can find an inactive licence on the same list as an
+active one. For the July claim, check the status field and the
+period covered by the record.
+
+By **06:00 JST on 1 January 2027**, staff at **4 of 55 offices**
+had replied. The follow-up leaves the office count unchanged.
+**9** offices sent automatic notices only and delivery to **42**
+remained unconfirmed. VSO sent **60 emails** (55 enquiries and
+5 replies).
+
 ## 日本語
 
 ### 受診日にどの資格を持っていたか
@@ -254,6 +268,16 @@ AIは免許が有効だと要約しました。確認者は検索条件、検索
 
 **2026年12月31日8時00分**（日本時間）までに、**55窓口中4窓口**から担当者の回答がありました。
 自動通知のみが**9窓口**、到達未確認が**42窓口**です。VSOの送信は照会55通と返信4通の**計59通**です。
+
+### 一覧に載っていれば免許は有効か
+
+同じ窓口から、状態の異なる免許が一緒に載る別の一覧を案内され、VSOはお礼を伝えました。
+上の例では、有効な免許と休止中の免許が同じ一覧に載っていることがあります。
+7月に有効だったと記すには、状態欄の表示と記録の対象期間を確認します。
+
+**2027年1月1日6時00分**（日本時間）までに、**55窓口中4窓口**から担当者の回答がありました。
+続報のため窓口数は変わりません。自動通知のみが**9窓口**、到達未確認が**42窓口**です。
+VSOの送信は照会55通と返信5通の**計60通**です。
 
 [spec]: https://github.com/veritaschain/vap-spec/blob/3dfe54cf6f6c1f1834b79b7c0ea59d2df3e2cd46/spec/v1.2/VAP_Framework_Specification.md
 [worksheet]: https://github.com/veritaschain/vap-spec/blob/3dfe54cf6f6c1f1834b79b7c0ea59d2df3e2cd46/experiments/decision-and-outcome-worksheet.md

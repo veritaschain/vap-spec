@@ -69,6 +69,18 @@ VSO sent 29 individual technical enquiries on 1 January 2027. We asked for exist
 
 As of 14:31:26 JST, one address had rejected the message. A separate request went to the state information desk for forwarding or a current contact. That makes **30 outgoing messages for 29 enquiries**. Forwarding remains unconfirmed. No delivery failure had been observed for the other 28 enquiries. No acknowledgement, substantive response, assessment or formal acceptance had been confirmed. This log omits recipient addresses and private correspondence.
 
+### Has the proposed category been approved?
+
+Staff reported that a supplier had filed a proposal and was awaiting a decision. VSO thanked them. A separate check found a published order for the same tariff year that already lists the category subject to a condition on use. The earlier entry treated the category itself as pending. It remains unclear whether the staff reply and the order concern the same filing.
+
+Match the filing reference to the order and check its effective dates against the service period. Even if the category applies to the premises, a reviewer still needs a separate record showing which tariff the supplier assigned to the meter.
+
+### Which supplier served this location?
+
+Another office described a distribution area that covers only part of a region. VSO asked whether those boundaries also applied when the earlier order was in force. That question remains open. To check coverage, use a boundary record for the service date and locate the premises within it.
+
+**1 January 2027, 18:01 JST.** Staff at **2 of 29** contacts replied. Receipt remains unconfirmed for **26** enquiries and forwarding after a delivery failure remains unconfirmed for **1**. VSO sent **2** replies in addition to the **30** original and routing messages. Neither office provided a technical assessment of VAP.
+
 ## 日本語
 
 ### 適用条件を満たした宿泊施設は、その料金で契約済みか
@@ -103,3 +115,15 @@ AIが宿泊施設の掲載ページを見つけ、「すでに特別料金が適
 2027年1月1日 14:31:26（日本時間）時点で、インド12、米国11、ナイジェリア6の計29窓口へ公開資料の探し方や具体例を照会しました。規制実務を支える担当部署や、以前に別のテーマで連絡した機関の別窓口を含みます。
 
 このうち1件は宛先が無効でした。州政府に転送または現行窓口の案内を別途依頼したため、メールは計30通です。転送完了は未確認です。ほかの28件には不達通知が届いていません。到達、担当者の回答、技術評価、正式受理や採用は確認されていません。上記の公表資料は、今回の照会への回答とは別に調査したものです。
+
+#### 提案された料金区分は承認されたか
+
+担当者から、事業者が申請を提出し、決定を待っているとの回答があり、VSOはお礼を送りました。別途確認した同じ料金年度の公表済みの命令には、用途に条件を設けた該当区分がすでに記載されています。前の記録では区分自体を決定待ちとしましたが、回答と命令が同じ申請を指すかは未確認です。
+
+申請番号を命令と照合し、適用期間を利用期間と照らし合わせます。対象の施設が条件を満たしても、事業者がそのメーターに設定した料金区分を確かめるには、別途設定記録が必要です。
+
+#### この場所にはどの事業者が供給していたか
+
+別の窓口から、ある地域の一部だけを含む配電区域について説明がありました。VSOは以前の命令が適用された時点でも同じ区域だったかを質問し、回答を待っています。対象かどうかを判断するには、利用日当時の区域を示す記録に施設の所在地を照らし合わせます。
+
+**2027年1月1日 18:01（日本時間）時点**で、29窓口のうち2窓口の担当者から回答がありました。26件は到達未確認、1件は不達後の転送が未確認です。VSOは当初の照会と転送依頼の計30通とは別に、返信を2通送りました。どちらの回答にもVAPの技術評価は含まれていません。

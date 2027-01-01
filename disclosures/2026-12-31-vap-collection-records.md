@@ -62,6 +62,21 @@ for **6 notices** (5 receipts and 1 routing update). Delivery to
 **18** remained unconfirmed. VSO sent **22 emails** and received
 no substantive answer or delivery failure notice.
 
+## Does a shared manager identify the same agency?
+
+An office explained that its public records do not show the manager
+relationship. VSO thanked the office and closed the enquiry.
+
+In the exercise, an AI summary combines two agencies because a
+worksheet lists the same manager. Keep both licence numbers and
+check the holder of each licence with the issuer. Leave the manager
+relationship open until another source supports it.
+
+By **06:00 JST on 1 January 2027**, staff at **1 of 22 offices** had
+replied. **4** other offices accounted for **6** automatic notices.
+Delivery to **17** remained unconfirmed. VSO sent **23 emails**
+(22 enquiries and 1 reply).
+
 ## 日本語
 
 ### 許可番号が二つあれば、業者も二社か
@@ -107,6 +122,19 @@ AIが債権回収業者を二社と数えました。2021年の手紙には許�
 **2026年12月31日8時00分**（日本時間）までに、**22窓口中4窓口**から**計6通**の通知
 （受付5通、転送予定1通）が届きました。**18窓口**への到達は未確認です。
 VSOの送信は**22通**で、質問への具体的な回答も不達通知も届いていません。
+
+### 管理者が同じなら同じ事業者か
+
+ある窓口から、公開記録では事業者と管理者の関係を確認できないと回答がありました。
+VSOはお礼を伝え、照会を終えました。
+
+演習では、作業表の管理者名が同じため、AIが二つの事業者を一つにまとめました。
+両方の許可番号を残し、それぞれの名義を発行元の記録で確認します。
+管理者との関係は、別の根拠が得られるまで未確認とします。
+
+**2027年1月1日6時00分**（日本時間）までに、**22窓口中1窓口**から担当者の回答がありました。
+ほかの**4窓口**からは自動通知が**6通**届き、**17窓口**は到達未確認でした。
+VSOの送信は照会22通と返信1通の**計23通**です。
 
 [nc]: https://www.ncdoi.gov/licensees/collection-agency-licensing
 [md]: https://www.labor.maryland.gov/finance/industry/collag.shtml
