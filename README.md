@@ -1783,7 +1783,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   An explicit exclusion and a silent mandate lead to different findings.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#残るリスクを引き受ける権限はあったか)).
   [Which rule did the check apply?](./disclosures/2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply)
-  A machine can pass both versions of a rule. Check which version the evaluator used.
+  Compare the approved rule, the deployed version and the version used for the order.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 records replayed to permit. Only 2 had matching approval histories.

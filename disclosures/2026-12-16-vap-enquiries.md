@@ -1157,6 +1157,18 @@ the proposed action, inputs, decision time and result. The review should
 also identify who maintains the rule, who deploys revisions and who can
 verify reassessment before release.
 
+For a purchase order, VSO proposed that the buyer’s IT team approve
+the change and its effective time. The deployment team would roll it
+out. Before release, an authorized reviewer would compare the rule used
+for that order with the approved change. A participant suggested keeping
+the deployed version alongside the order ID, decision time, version
+applied and release or hold decision. Identify who investigates any gap.
+
+If the log shows that the old rule ran after the new rule took effect,
+the required reassessment was missed even if the machine passed. If the
+log shows only rollout, retrieval and a pass, reassessment remains
+unverified. These are proposed review steps. No additional run was reported.
+
 ## Did the recorded version govern the action?
 
 A contributor proposed versioning the evidence requirements along with
@@ -2831,6 +2843,15 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 参加者は、各判定に実際に使った規則の版、対象の操作、入力、判定時刻、結果を
 ひも付ける案に賛同した。規則の管理者、改訂をシステムに反映する担当者、
 実行前に再評価の完了を確認する権限を持つ人も区別するよう提案した。
+
+調達の例でVSOは、購入側のIT担当者が変更と適用開始時刻を承認し、配布担当者が
+新版を展開する分担を提案した。権限のある審査者が発注前に注文ごとの適用版と
+承認された変更を照合する。参加者は、配布した版、注文ID、判定時刻、適用した版、
+発注の許可または保留の決定を記録し、食い違いの調査担当者も明確にするよう提案した。
+
+新版の適用開始後に旧版を使ったと分かれば、機器が合格しても必要な再評価を
+行わなかったことが分かる。新版の配布と取得、合格だけを記録した場合は再評価を
+確認できない。以上は審査手順の提案で、追加の試験実施は報告されていない。
 
 ### 記録された版は当時の適用版だったか
 
