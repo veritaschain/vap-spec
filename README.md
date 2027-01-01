@@ -1809,10 +1809,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Record the initial finding before revealing which action took effect first.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#苦情対応の終了を止めたのは何か)).
   [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
-  Distinguish a blocked posting from a pending one. After recovery, match the hold before checking timing.
+  A participant reported checking four ledger scenarios. The conversion check still needs the source files.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの保留を解除したか)).
   [Does the next action address the finding?](./disclosures/2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding)
-  Compare correct, swapped and missing actions just after assignment, before anyone acts.
+  Compare actions at assignment. Check separately who can close the case.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
@@ -1828,7 +1828,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#この対象への操作を認める許可はどれか)).
   [What do the five new controls test?](./disclosures/2026-12-16-vap-enquiries.md#what-do-the-five-new-controls-test)
   Check for one grant covering the whole request. Track delivery and any resulting write separately.
-  One reviewer reported recording all five observations. A second plans a separate review. No findings are public.
+  Both reviewers report recording observations on all five inputs. Their findings remain unpublished.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の五つの事例で何を調べるか)).
   [Which payment does the decision cover?](./disclosures/2026-12-16-vap-enquiries.md#which-payment-does-the-decision-cover)
   A reviewer can verify the issuer while the link between the record and a payment remains uncertain.

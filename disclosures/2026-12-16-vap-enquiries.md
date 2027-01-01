@@ -1350,6 +1350,13 @@ decision, reason, quantity posted and any pending entry. If the buyer
 later recovers the original, retain the initial finding and assess the
 release separately.
 
+The participant later reported checking the ledger outcomes for all
+**4** scenarios from their descriptions. The report gave no individual
+results. The participant could not retrieve the files and requested
+the original notices and their converted copies to check what changed
+during conversion. The participant gave no results for the conversion
+or the release timing test.
+
 ## Does the next action address the finding?
 
 VSO proposed two cases under a hypothetical policy. In both, the
@@ -1368,8 +1375,12 @@ alone leaves the outcome open.
 A participant proposed comparing both records immediately after the
 organisation assigns the owner and before either follow-up begins.
 This would let the reviewer assess the action on file at assignment
-even if the owner later corrects it. Both comparisons remain proposals.
-No additional run was reported.
+even if the owner later corrects it. Another participant supported
+that timing and distinguished the person responsible for the next
+action from the person authorised to close the case. The proposed
+comparison would assess the choice of action at assignment. The reviewer
+would need later evidence to tell whether the action worked. No one
+reported running this comparison.
 
 ## Could a reviewer find the other statement?
 
@@ -1459,18 +1470,16 @@ The findings remain unpublished. VSO records the reported run separately.
 Agreement on individual cases remains unknown. VSO does not count this
 as a blind or independent evaluation.
 
-The maintainer confirmed that the review would be treated separately.
-The plan is to let another reviewer record observations before seeing
-the first reviewer’s findings. Before comparing the findings, the
-maintainer plans to check the results file against the digest recorded in advance.
-A matching digest would identify the file. The reviewers still need to
-compare their findings to determine where they agree.
+The second reviewer also reported recording observations on all **5**
+inputs before consulting the reference checker or the first reviewer’s
+findings. The reviewer had already read the public discussion and
+explored related controls. VSO records this as a separate review with
+prior knowledge. Neither reviewer has published the findings.
 
-The second reviewer plans to record observations on all **5** inputs
-before consulting the reference checker or anyone else’s results.
-The reviewer has already read the discussion and explored related
-controls. This would be a separate review with prior knowledge.
-The reviewer has yet to report completing it.
+The maintainer agreed to treat the first review separately and plans
+to check that reviewer’s file against the digest recorded in advance.
+A matching digest would identify the file. The reviewers still need to
+compare their observations to see which decisions agree.
 
 ## Which payment does the decision cover?
 
@@ -3195,6 +3204,11 @@ VSOは、予約窓口が苦情への対応を終了すると判断する時点�
 未処理の明細の有無と内容を記録する。後で原本を回収できた場合も初回の判定を残し、
 保留の解除は別に評価する。
 
+その後、参加者は事例の説明を基に**4件**すべての台帳上の結果を確認したと報告した。
+各事例の結果は示していない。ファイルを取得できず、変換による差を調べるために
+通知原本と変換後の写しの提供を求めた。変換内容と保留解除のタイミングについては、
+まだ検証結果の報告がない。
+
 ### 次の対応は指摘内容に合っているか
 
 VSOは、仮の規程に基づく二つのケースを提案した。どちらも技術判定は
@@ -3210,8 +3224,10 @@ VSOは、仮の規程に基づく二つのケースを提案した。どちら�
 
 参加者は、担当者を割り当てた直後で、どちらの対応にも着手していない時点の
 記録を比較する案を示した。後で担当者が内容を訂正しても、割り当て時点で
-記載されていた対応を評価できる。いずれの比較も提案段階で、追加の試験実施は
-報告されていない。
+記載されていた対応を評価できる。別の参加者はこの時点での比較に賛同し、次の対応を
+担う人と案件を終了する権限を持つ人を区別した。この案で評価するのは割り当て時点での
+対応の選び方だ。実際に問題が解決したかを確かめるには、その後の証拠が必要になる。
+この比較を実施したとの報告はない。
 
 ### もう一方の申告を見つけられるか
 
@@ -3283,14 +3299,15 @@ VSOは公開されたリリースノートを読み、評価用パッケージ�
 VSOは実行の報告を別に記録し、個々の判定が一致したかは未確認とする。
 ブラインド評価や独立評価の実績には数えない。
 
-作成者もこの評価を別に扱うと確認した。別の審査者が先の所見を見る前に
-自分の所見を記録し、比較前に作成者が結果ファイルを事前のダイジェストと
-照合する予定だ。ダイジェストが一致すれば比較対象のファイルを特定できる。
-審査者同士の判定が一致したかは、双方の所見を比較して初めて分かる。
+もう一人の審査者も、参照用の検証ツールや先の審査者の所見を見る前に、
+**5件**すべての所見を記録したと報告した。既に公開討議を読み、関連する対照事例も
+検討していたため、VSOは事前知識のある別の評価として記録する。どちらの審査者も
+所見は公表していない。
 
-もう一人の審査者は、参照用の検証ツールや他の人の結果を見る前に、**5件**すべての
-所見を記録する予定だ。既に公開討議を読み、関連する対照事例も検討しているため、
-事前知識のある別の評価として扱う。この審査者から完了の報告はまだない。
+作成者も最初の評価を別に扱うと確認した。最初の審査者の結果ファイルを事前に
+記録したダイジェストと照合する予定だ。
+ダイジェストが一致すれば比較対象のファイルを特定できる。どの判定が一致したかは、
+双方の所見を比較して初めて分かる。
 
 ### 判定記録はどの支払いに対応するか
 
