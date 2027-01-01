@@ -427,6 +427,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Which tariff sheet applied on the day of service?](./disclosures/2027-01-01-vap-tariff-timeline.md)
+  Separate filing, approval and effective dates. Replay a decision when a replacement sheet arrives late.
+  ([日本語](./disclosures/2027-01-01-vap-tariff-timeline.md#日本語) · [16 cases](./experiments/tariff-timeline/cases.json) · [Checker](./experiments/tariff-timeline/check.mjs))
+  [Enquiry results](./disclosures/2027-01-01-vap-tariff-timeline.md#enquiry-results) cover 31 regulatory contacts in five countries.
+
 - [Two valid credentials. Did the firm list this person?](./disclosures/2027-01-01-vap-credential-links.md)
   Check the individual, the business and a dated link between them. See how a late record changes one finding.
   ([日本語](./disclosures/2027-01-01-vap-credential-links.md#日本語) · [16 cases](./experiments/credential-links/cases.json) · [Checker](./experiments/credential-links/check.mjs))
