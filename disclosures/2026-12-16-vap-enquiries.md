@@ -1260,13 +1260,37 @@ conditions and scope of the reviewer's authority. Even if the reviewer
 accepts the risk, the forwarding error stands and cancellation of the
 retry remains unconfirmed.
 
-A participant asked what evidence was available when the system allowed
-the retry. Under the proposed rule, the service must already have confirmed
-that the first attempt ended without executing and could no longer take
-effect. A reviewer should check when that confirmation reached the
-system. Finding it in the closure file alone cannot establish
-that it arrived in time. It also says nothing about whether the service
-cancelled the retry.
+A participant asked what the system knew when it permitted the retry.
+The maintainer supported making the precondition explicit in a separate
+test. Before granting permission, the system must have received
+confirmation from the service that the first attempt ended without
+executing and could no longer take effect. Check when the system
+received the confirmation. Finding it in the closure file alone leaves
+the timing open. It covers only the first attempt. The original cases remain unchanged.
+
+## What kept the complaint open?
+
+VSO proposed checking an agent’s authority to close a complaint when
+the booking office decides. Assume the passenger can withdraw
+the agent’s authority with immediate effect and the office sees the
+withdrawal at once. The agent had authority when it requested closure.
+
+| When the withdrawal takes effect | Finding at the decision |
+| --- | --- |
+| 1 second before | The agent no longer has authority. Leave the complaint open. |
+| 1 second after | The agent still has authority at that point. |
+
+For the earlier withdrawal, a participant proposed comparing a clerk’s
+hold with an automated check. Show the reviewer only the two request
+times and the final complaint status. In both versions the clerk clicked first
+and the complaint stayed open. That evidence alone leaves the cause unresolved.
+
+Then show which action actually prevented closure. In one version the
+clerk’s hold took effect first. In the other the automated check stopped
+closure while the clerk’s request was pending. The second version leaves
+the clerk’s ability to intervene in time untested. The booking remains
+active in both versions. Whether the ride took place requires separate
+evidence. No test result was reported for this comparison.
 
 ## Which hold did the reviewer release?
 
@@ -1393,6 +1417,13 @@ reported that the expected decisions had been discussed publicly.
 The findings remain unpublished. VSO records the reported run separately.
 Agreement on individual cases remains unknown. VSO does not count this
 as a blind or independent evaluation.
+
+The maintainer confirmed that the review would be treated separately.
+The plan is to let another reviewer record observations before seeing
+the first reviewer’s findings. Before comparing the findings, the
+maintainer plans to check the results file against the digest recorded in advance.
+A matching digest would identify the file. The reviewers still need to
+compare their findings to determine where they agree.
 
 ## Which payment does the decision cover?
 
@@ -3040,11 +3071,34 @@ VSOは、残るリスクについての審査者の判断を、サービス側�
 ことを提案した。審査者がリスクを引き受けても、転送の誤りは確定したままで、
 再試行の取消しは未確認のままとなる。
 
-参加者は、再試行を許可した時点で判定システムが何を把握していたかを尋ねた。
-規程案では、初回の処理が実行されずに終了し、今後も効力を生じないことを、
-サービス側が事前に確認している必要がある。審査者は、その確認が判定システムに
-届いた時点を調べる。調査の終了記録に確認書が残っていても、許可に間に合ったかは
-分からない。再試行の取消しが成立したかも、この確認書からは分からない。
+参加者が、再試行を許可した時点で判定システムが何を把握していたかを尋ねた。
+作成者は、補足試験に前提条件を明記する案に賛同した。初回の処理が実行されずに
+終了し、今後も効力を生じないというサービス側の確認が、再試行の許可前に
+判定システムに届いていなければならない。審査者はその到達時刻を調べる。
+調査の終了記録に確認書があるだけでは、許可に間に合ったかは分からない。
+確認の対象は初回に限られる。元の事例に変更はない。
+
+### 苦情対応の終了を止めたのは何か
+
+VSOは、予約窓口が苦情への対応を終了すると判断する時点で、乗客から委任された
+権限が有効かを確認する案を示した。エージェントが終了を求めた時点では権限が
+あったとする。乗客が委任を撤回すると直ちに効力が生じ、窓口にも即時に伝わる。
+
+| 撤回の効力が生じる時点 | 窓口の判断時点での結論 |
+| --- | --- |
+| 判断の1秒前 | エージェントは権限を失っている。苦情への対応は継続する。 |
+| 判断の1秒後 | 判断時点ではエージェントに権限がある。 |
+
+参加者は、前者について二つの状況を比較する案を示した。まず、担当者と
+自動チェックの要求時刻と、苦情への対応が続いていることだけを
+審査者に示す。どちらでも先に操作したのは担当者だ。この情報だけでは、
+何が終了処理を止めたかは分からない。
+
+次に、どちらの処理が先に効力を生じたかを示す。一方では担当者の保留操作が
+先に反映された。もう一方では、担当者の要求が処理待ちの間に自動チェックが
+終了を止めた。後者では、担当者が時間内に介入できたかは未確認のままだ。
+どちらも配車予約は有効で、実際に乗車したかは別の証拠を要する。
+この比較の試験結果は報告されていない。
 
 ### どの保留を解除したか
 
@@ -3149,6 +3203,11 @@ VSOは公開されたリリースノートを読み、評価用パッケージ�
 入力も事前に読んでいた。想定判定については既に公開の議論があった。所見は未公表である。
 VSOは実行の報告を別に記録し、個々の判定が一致したかは未確認とする。
 ブラインド評価や独立評価の実績には数えない。
+
+作成者もこの評価を別に扱うと確認した。別の審査者が先の所見を見る前に
+自分の所見を記録し、比較前に作成者が結果ファイルを事前のダイジェストと
+照合する予定だ。ダイジェストが一致すれば比較対象のファイルを特定できる。
+審査者同士の判定が一致したかは、双方の所見を比較して初めて分かる。
 
 ### 判定記録はどの支払いに対応するか
 
