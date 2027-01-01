@@ -1114,6 +1114,38 @@ check why C differs from B. The source remains inaccessible in all
 three cases. The proposal and discussion add no completed assessment,
 institutional reply or pilot result.
 
+## Which rule did the check apply?
+
+On **1 January 2027** (JST), VSO described a local simulation.
+The minimum memory requirement rose after approval. Both runs fetched
+the revised rule. Only one applied it.
+
+| Machine memory | Check using the revised rule | Check using the old rule |
+| --- | --- | --- |
+| Above both thresholds | Pass | Pass |
+| Between the thresholds | Fail | Pass |
+
+The first machine meets the new requirement. Its passing result alone
+leaves reassessment unverified. The second machine exposes the difference.
+
+A participant supported linking each check to the rule version it used,
+the proposed action, inputs, decision time and result. The review should
+also identify who maintains the rule, who deploys revisions and who can
+verify reassessment before release.
+
+## Which attempt did the service cancel?
+
+VSO proposed a retry under the same transaction ID. The service confirmed
+cancellation of the first attempt. On the retry it received twice the
+authorised quantity. The sender requested cancellation again, but the
+reviewer has only the earlier confirmation.
+
+The forwarding error stands. The sender can prove the second request.
+Whether the service cancelled the retry remains open. A participant
+suggested recording the attempt ID alongside the transaction ID.
+The person reconciling the transaction should obtain confirmation for
+the retry and check whether any adjustment took effect.
+
 ## Could a reviewer find the other statement?
 
 On **31 December 2026**, a contributor proposed comparing two ways
@@ -1228,6 +1260,24 @@ payment and its authorisation, who checks that link independently and
 who handles unresolved cases. Replaying the same decision alone cannot
 answer those questions. This discussion adds no test result, institutional
 reply or pilot.
+
+## Why was the payment decision indeterminate?
+
+VSO proposed checking the reason alongside the verdict. A participant
+supported scoring both. In one case the reviewer cannot verify who
+issued the decision record. In the other the reviewer verifies the
+issuer, but only an unverified delivery label links the record to the
+payment. A checker that reports an unknown issuer in both cases
+loses a verified fact in the second.
+
+For the second case and its control, keep the payment and the higher
+spending limit fixed. Give the control a verifiable link to the payment.
+A useful review names the missing evidence and identifies who can
+supply it. The person who can verify the issuer may have no record
+of the payment.
+
+These public discussions add no institutional replies or pilot results.
+The retry and payment comparisons remain proposals.
 
 ## What if the archive lacks a signed receipt?
 
@@ -2626,6 +2676,34 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 これで読み手がBとCの判定の違いを確かめられる。どの事例でも情報源には接続できない。
 今回の提案と議論は、評価の完了、機関からの回答、試行結果の件数に加えない。
 
+### 判定に使ったのはどの版か
+
+**2027年1月1日**（日本時間）、VSOは手元で行ったシミュレーションを紹介した。
+承認後にメモリ容量の最低要件を引き上げた。どちらの実行でも新版を取得したが、
+判定に新版を使ったのは片方だけだった。
+
+| メモリ容量 | 新版で判定 | 旧版で判定 |
+| --- | --- | --- |
+| 新旧どちらの基準も上回る | 合格 | 合格 |
+| 新旧の基準の間にある | 不合格 | 合格 |
+
+前者の機器は新しい要件を満たす。ただし、合格という結果だけでは、新版で再評価したかは
+確認できない。後者の機器では、使った版によって結果が分かれる。
+
+参加者は、各判定に実際に使った規則の版、対象の操作、入力、判定時刻、結果を
+ひも付ける案に賛同した。規則の管理者、改訂をシステムに反映する担当者、
+実行前に再評価の完了を確認する権限を持つ人も区別するよう提案した。
+
+### サービス側が取り消したのはどの試行か
+
+VSOは、同じ取引IDで再試行する例を提案した。初回はサービス側が取消しを確認した。
+再試行では、サービス側が受け取った数量は許可された数量の倍だった。
+送信側は再び取消しを依頼したが、審査者の手元には初回の取消確認しかない。
+
+転送ミスは確定している。再試行の取消しを依頼したことは証明できるが、サービス側で
+取消しが成立したかは未確認だ。参加者は、取引IDと併せて試行IDを記録するよう提案した。
+照合担当者は再試行に対応する確認記録を取り寄せ、数量の変更が確定したかを調べる。
+
 ### もう一方の申告を見つけられるか
 
 **2026年12月31日**、公開の議論で、同じ範囲について内容が食い違う二つの申告を使い、
@@ -2715,6 +2793,20 @@ VSOは公開されたリリースノートを読み、評価用パッケージ�
 審査案では、支払いと許可の対応関係を誰が管理し、誰が独立に確認し、未解決の案件を
 誰が引き受けるかを確認する。同じ判定を再現できても、これらの役割は分からない。
 今回の議論による試験結果、機関からの回答、試行件数の追加はない。
+
+### なぜ支払いの可否を判定できなかったか
+
+VSOは、判定結果と併せて理由も検査するよう提案し、参加者も両方を採点する案に賛同した。
+一方では判定記録の発行者を確認できない。もう一方では発行者を確認できるが、
+記録と支払いを結び付けるのは未検証の配送ラベルだけだ。どちらも発行者不明と報告すると、
+後者で確認できた事実が失われる。
+
+後者とその対照例では、支払額と、それを上回る利用上限を同じにする。対照例には、
+記録と支払いの対応を検証できる証拠を用意する。審査では不足する証拠と
+提供できる担当者を明記する。発行者を確認できる人が支払いの記録も持っているとは限らない。
+
+これらの公開討議による機関からの回答や試行実績の追加はない。再試行と支払いの比較は
+いずれも提案段階にある。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

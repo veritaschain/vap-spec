@@ -1748,6 +1748,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Could the reviewer accept the remaining risk?](./disclosures/2026-12-16-vap-enquiries.md#could-the-reviewer-accept-the-remaining-risk)
   An explicit exclusion and a silent mandate lead to different findings.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#残るリスクを引き受ける権限はあったか)).
+  [Which rule did the check apply?](./disclosures/2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply)
+  A machine can pass both versions of a rule. Check which version the evaluator used.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
+  [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
+  A cancellation can be genuine and still cover only the earlier attempt.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#もう一方の申告を見つけられるか)).
@@ -1769,6 +1775,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Why did the payment stop?](./disclosures/2026-12-16-vap-enquiries.md#why-did-the-payment-stop)
   Record what the reviewer could establish and what the payment system did.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#支払いを止めた理由は何か)).
+  [Why was the payment decision indeterminate?](./disclosures/2026-12-16-vap-enquiries.md#why-was-the-payment-decision-indeterminate)
+  Check whether the missing evidence concerns the issuer or the link to the payment.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#なぜ支払いの可否を判定できなかったか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
