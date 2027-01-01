@@ -345,6 +345,9 @@ See how to distinguish a confirmed omission from a gap in the evidence when expo
   [Can a correct rate hide a missing event?](./disclosures/2026-12-27-vap-report-review.md#can-a-correct-rate-hide-a-missing-event)
   Check the operation count and elapsed time, then compare the trace with an independent source.
   ([日本語](./disclosures/2026-12-27-vap-report-review.md#計算が正しくても記録に漏れはあるか)).
+  [Which record tells us what the trace should contain?](./disclosures/2026-12-27-vap-report-review.md#which-record-tells-us-what-the-trace-should-contain)
+  Compare the observed calls with an independent record of the required events.
+  ([日本語](./disclosures/2026-12-27-vap-report-review.md#実行記録に何が含まれるべきかをどう確かめるか)).
 The [four-case review plan](./disclosures/2026-12-27-vap-report-review.md#who-checks-the-rows-and-scores-the-records)
 explains who checks the rows and scores the records. See
 [what each participant receives](./disclosures/2026-12-27-vap-report-review.md#what-does-each-participant-receive)
@@ -1742,6 +1745,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What remains unknown after a case closes?](./disclosures/2026-12-16-vap-enquiries.md#what-remains-unknown-after-a-case-closes)
   A reviewer can close a case while the evidence source remains out of reach.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#対応を終了しても何が未確認のまま残るか)).
+  [Could the reviewer accept the remaining risk?](./disclosures/2026-12-16-vap-enquiries.md#could-the-reviewer-accept-the-remaining-risk)
+  An explicit exclusion and a silent mandate lead to different findings.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#残るリスクを引き受ける権限はあったか)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#もう一方の申告を見つけられるか)).

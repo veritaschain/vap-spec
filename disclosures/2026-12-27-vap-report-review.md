@@ -48,6 +48,20 @@ for review. Count a fresh run with its own evidence in its own time
 window. Check authority to start the run, delivery, verification,
 acceptance and settlement separately.
 
+## Which record tells us what the trace should contain?
+
+On **1 January 2027** (JST), a follow-up described a plan to require
+an independent record of expected events. The contributor also
+reported local tests with synthetic data. VSO has not replayed the
+underlying trace.
+
+For the example above, identify the source that defines the required
+events for this execution. A second total from the same recorder
+cannot reveal a call the recorder missed. If the trace contains an
+unknown operation type or the full time window has zero or negative
+duration, retain the observations and withhold the rate. Record why
+the rate is unavailable separately from the coverage finding.
+
 ## Can an editor recover every correction?
 
 Suppose a daily report must include one row per depot. An independent roster lists
@@ -195,6 +209,16 @@ VAPを使う検証者が何を数えるかによって判断がどう変わる�
 同じ認証済みの実行記録を再度取り込んでも、実行は一度だけ数える。同じ識別子で内容が
 食い違えば両方を残し、調査する。別の実行を示す証拠があれば、その実行の時間枠で計測する。
 実行開始の権限、配送、検証、受入、決済はそれぞれ個別に確認する。
+
+### 実行記録に何が含まれるべきかをどう確かめるか
+
+**2027年1月1日**（日本時間）の続報で、必要な事象を独立した資料で示すことを要件にする案が
+示された。提案者は合成データを使った手元での試験も報告した。VSOは元の実行記録を再生していない。
+
+上の例では、この実行に必要な事象をどの資料が定めているかを確認する。
+同じ記録装置の出力から合計を計算し直しても、その装置が取りこぼした呼び出しは見つからない。
+種類が不明な操作がある場合や、計測区間全体の長さがゼロ以下の場合は、観測結果を残し、
+毎秒の回数の提示は控える。その理由は、必要な事象をすべて記録したかどうかの判定とは別に残す。
 
 ### 編集者は修正点をすべて読み取れるか
 

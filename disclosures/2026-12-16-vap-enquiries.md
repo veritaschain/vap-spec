@@ -1094,6 +1094,26 @@ The public comments and their email notifications describe the same
 exchanges. They add no institutional replies, pilot results or formal
 submissions. The separate question about filing remains open.
 
+## Could the reviewer accept the remaining risk?
+
+On **1 January 2027** (JST), VSO proposed adding a third case.
+Keep the reviewer’s role, the signed decision to close the case,
+the reasons for closure and the inaccessible source fixed. In each
+case the reviewer can close the investigation. Change only what the
+applicable mandate says about accepting the remaining risk.
+
+| Case | What the mandate says about accepting this risk | Proposed finding on authority |
+| --- | --- | --- |
+| A | Grants the reviewer that power | Established |
+| B | Says nothing about it | Indeterminate |
+| C | Explicitly excludes it | Not established |
+
+Another participant supported the comparison and suggested keeping
+the exact exclusion clause beside the finding in C. That lets a reader
+check why C differs from B. The source remains inaccessible in all
+three cases. The proposal and discussion add no completed assessment,
+institutional reply or pilot result.
+
 ## Could a reviewer find the other statement?
 
 On **31 December 2026**, a contributor proposed comparing two ways
@@ -2588,6 +2608,23 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 
 公開コメントとメール通知は同じやり取りを指す。機関からの返信、試行の結果、正式な提出の件数には加えない。
 別途提出の要否については、引き続き回答を待っている。
+
+### 残るリスクを引き受ける権限はあったか
+
+**2027年1月1日**（日本時間）、VSOは三つ目の事例を加えるよう提案した。
+審査者の役割、署名付きの調査終了記録、終了の理由、情報源に接続できない状況は同じとする。
+どの事例でも審査者には調査を終了する権限がある。変えるのは、残るリスクの引受けについて
+適用される権限規程がどう定めているかだけだ。
+
+| 事例 | リスクの引受けに関する規程の記載 | 権限の判定案 |
+| --- | --- | --- |
+| A | 審査者に権限を与えている | 権限あり |
+| B | 記載がない | 判定不能 |
+| C | 審査者の権限から明示的に除外している | 権限なし |
+
+別の参加者がこの比較に賛同し、Cの判定の横に除外条項の原文を残すよう提案した。
+これで読み手がBとCの判定の違いを確かめられる。どの事例でも情報源には接続できない。
+今回の提案と議論は、評価の完了、機関からの回答、試行結果の件数に加えない。
 
 ### もう一方の申告を見つけられるか
 
