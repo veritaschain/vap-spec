@@ -1789,7 +1789,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   All 4 records replayed to permit. Only 2 had matching approval histories.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
-  A cancellation can be genuine and still cover only the earlier attempt.
+  Compare the attempt under review with the one the service confirmed it cancelled.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.

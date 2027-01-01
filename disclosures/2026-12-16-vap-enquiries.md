@@ -1203,6 +1203,12 @@ suggested recording the attempt ID alongside the transaction ID.
 The person reconciling the transaction should obtain confirmation for
 the retry and check whether any adjustment took effect.
 
+VSO proposed putting both attempt references side by side in the
+closure record. A participant supported adding this case to a separate
+guide. The reviewer should record the original error, the effect of the
+correction on the retry and the authority to close the investigation
+separately. The proposal leaves the original test cases unchanged.
+
 ## Could a reviewer find the other statement?
 
 On **31 December 2026**, a contributor proposed comparing two ways
@@ -2881,6 +2887,11 @@ VSOは、同じ取引IDで再試行する例を提案した。初回はサービ
 転送ミスは確定している。再試行の取消しを依頼したことは証明できるが、サービス側で
 取消しが成立したかは未確認だ。参加者は、取引IDと併せて試行IDを記録するよう提案した。
 照合担当者は再試行に対応する確認記録を取り寄せ、数量の変更が確定したかを調べる。
+
+VSOは、調査の終了記録に、審査対象の試行とサービス側が取消しを確認した試行を
+並べて記す案を示した。参加者は、この事例を補足資料に加える案に賛同した。
+当初の誤り、再試行に対する是正の効果、調査を終了する権限を別々に記録する。
+この提案による元の試験事例の変更はない。
 
 ### もう一方の申告を見つけられるか
 
