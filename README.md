@@ -1888,7 +1888,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Matching statuses and values alone leaves agreement on reason codes unknown.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#一致したと言える範囲はどこまでか)).
   [What should an uncounted review disclose?](./disclosures/2026-12-19-vap-receipt-inputs.md#what-should-an-uncounted-review-disclose)
-  A proposal asks reviewers to say where they used AI and who takes responsibility for the findings.
+  Identify who checked the files, how AI helped and which questions the checks left open.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#集計対象外のレビューで何を開示するか)).
   [Which comparisons require every proof to match?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-comparisons-require-every-proof-to-match)
   Compare a mixed set of inclusion proofs with several consistency proofs for different earlier roots.
