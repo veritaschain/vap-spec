@@ -24,6 +24,10 @@ Compare the receipt, write count, expiry and evidence of the check across 14 cas
 Review the same retry at two cutoffs. Compare a refusal with the service history.
 [Results and offline replay / 結果と再現手順](../../disclosures/2026-12-29-vap-withdrawal-review.md)
 
+[Did the edit happen after a refusal? / 拒否報告と実際の書き込み](for-review/refusals.md)
+Compare the gate report, the local rule and the retry history in twelve cases.
+[Results and scoring / 結果と集計](../../disclosures/2027-01-01-vap-refusal-review.md)
+
 [Can the next editor retry? / 引き継いだ編集者は再実行できるか](for-review/handoff.md)
 Review ten alternatives after the same timeout. Save one judgment before opening the supplements.
 [Results and SQLite runs / 結果と再現手順](../../disclosures/2026-12-31-vap-handoff.md)

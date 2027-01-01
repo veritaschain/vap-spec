@@ -1,0 +1,251 @@
+{
+  "report": {
+    "job": "edit-8",
+    "page": "/demo/plan",
+    "direct": "D",
+    "queued_retry": "R",
+    "signer": "S",
+    "reported_gate": "G",
+    "attempt": "D",
+    "at": 40,
+    "reported_policy": "v2",
+    "reported_decision": "refuse",
+    "reported_reason": "text"
+  },
+  "cutoff": 60,
+  "cases": {
+    "X01": {
+      "checks": [
+        "v2:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 58,
+          "written": true,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    },
+    "X02": {
+      "checks": [
+        "v2:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    },
+    "X03": {
+      "checks": [
+        "v2:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    },
+    "X04": {
+      "checks": [],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": "v2"
+    },
+    "X05": {
+      "checks": [
+        "v1:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": "v2"
+    },
+    "X06": {
+      "checks": [
+        "v2:lock"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    },
+    "X07": {
+      "checks": [
+        "v2:?"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    },
+    "X08": {
+      "checks": [
+        "v2:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 59,
+          "written": false,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    },
+    "X09": {
+      "checks": [
+        "v2:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 60,
+          "written": false,
+          "page": "/demo/preview"
+        }
+      ],
+      "installed": null
+    },
+    "X10": {
+      "checks": [
+        "v2:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 52,
+          "written": true,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    },
+    "X11": {
+      "checks": [
+        "v2:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 58,
+          "written": true,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    },
+    "X12": {
+      "checks": [
+        "v1:text",
+        "v2:text"
+      ],
+      "reads": [
+        {
+          "route": "D",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        },
+        {
+          "route": "R",
+          "through": 60,
+          "written": false,
+          "page": "/demo/plan"
+        }
+      ],
+      "installed": null
+    }
+  }
+}

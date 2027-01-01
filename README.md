@@ -264,6 +264,11 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[A signed refusal arrived. Did the edit happen?](./experiments/publication-review/for-review/refusals.md)
+Trace the local decision and both write routes. Score later corrections separately from first answers.
+[Worked examples](./disclosures/2027-01-01-vap-refusal-review.md) ·
+[日本語](./disclosures/2027-01-01-vap-refusal-review.md#日本語)
+
 [A page edit timed out. What can the next editor do?](./experiments/publication-review/for-review/handoff.md)
 Check whether the original can still write before considering a replacement.
 [Worked examples](./disclosures/2026-12-31-vap-handoff.md) ·
