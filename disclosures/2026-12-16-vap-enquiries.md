@@ -1476,10 +1476,16 @@ findings. The reviewer had already read the public discussion and
 explored related controls. VSO records this as a separate review with
 prior knowledge. Neither reviewer has published the findings.
 
+On **2 January 2027** (JST), the first reviewer reported inviting
+the maintainer to inspect the results and supporting evidence. At
+that point, the reviewer said they had yet to see the second reviewer’s
+observations.
+
 The maintainer agreed to treat the first review separately and plans
 to check that reviewer’s file against the digest recorded in advance.
-A matching digest would identify the file. The reviewers still need to
-compare their observations to see which decisions agree.
+The public record confirms neither receipt of the file nor a digest
+check. A match would identify the file. Determining which decisions
+agree still requires comparing the two sets of observations.
 
 ## Which payment does the decision cover?
 
@@ -3304,10 +3310,13 @@ VSOは実行の報告を別に記録し、個々の判定が一致したかは�
 検討していたため、VSOは事前知識のある別の評価として記録する。どちらの審査者も
 所見は公表していない。
 
+**2027年1月2日**（日本時間）、最初の審査者は、結果とその根拠を閲覧できるよう
+作成者を招待したと報告した。この時点でもう一人の審査者の所見はまだ見ていないという。
+
 作成者も最初の評価を別に扱うと確認した。最初の審査者の結果ファイルを事前に
-記録したダイジェストと照合する予定だ。
-ダイジェストが一致すれば比較対象のファイルを特定できる。どの判定が一致したかは、
-双方の所見を比較して初めて分かる。
+記録したダイジェストと照合する予定だ。公開情報からは、作成者によるファイルの受領も
+照合の実施も確認できない。ダイジェストが一致すれば比較対象のファイルを特定できる。
+どの判定が一致したかは、双方の所見を比較して初めて分かる。
 
 ### 判定記録はどの支払いに対応するか
 

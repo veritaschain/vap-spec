@@ -1828,7 +1828,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#この対象への操作を認める許可はどれか)).
   [What do the five new controls test?](./disclosures/2026-12-16-vap-enquiries.md#what-do-the-five-new-controls-test)
   Check for one grant covering the whole request. Track delivery and any resulting write separately.
-  Both reviewers report recording observations on all five inputs. Their findings remain unpublished.
+  Both reviewers report recording observations on all five inputs. The first offered the maintainer access
+  to the results. No comparison has been reported.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の五つの事例で何を調べるか)).
   [Which payment does the decision cover?](./disclosures/2026-12-16-vap-enquiries.md#which-payment-does-the-decision-cover)
   A reviewer can verify the issuer while the link between the record and a payment remains uncertain.
