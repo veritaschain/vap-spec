@@ -427,6 +427,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [The guesthouse qualifies. Is its meter on that tariff?](./disclosures/2027-01-01-vap-tariff-eligibility.md)
+  Check registration, use and assignment separately. See what changes when a record covers a different meter.
+  ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#日本語) · [24 cases](./experiments/tariff-eligibility/cases.json) · [Checker](./experiments/tariff-eligibility/check.mjs))
+  [Enquiry results](./disclosures/2027-01-01-vap-tariff-eligibility.md#enquiry-results) cover 29 contacts in three countries.
+
 - [Which tariff sheet applied on the day of service?](./disclosures/2027-01-01-vap-tariff-timeline.md)
   Separate filing, approval and effective dates. Replay a decision when a replacement sheet arrives late.
   ([日本語](./disclosures/2027-01-01-vap-tariff-timeline.md#日本語) · [16 cases](./experiments/tariff-timeline/cases.json) · [Checker](./experiments/tariff-timeline/check.mjs))
