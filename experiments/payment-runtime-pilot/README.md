@@ -10,6 +10,9 @@ provider POST. Repeated submissions and read-only reconciliation use the saved
 identity and original signed receipt. No bank, real funds or external service is
 contacted.
 
+[Review six payment handoffs](handoff.md) to see what a successor can recover
+and when a paused sender can still change the balance after a lookup miss.
+
 The pilot starts **after the trusted caller's business authorization**. It does
 not verify maker/checker approval, credential revocation, a live authorization
 policy or collector availability. Every result declares

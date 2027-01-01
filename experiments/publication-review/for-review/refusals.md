@@ -1,5 +1,13 @@
 # A signed refusal arrived. Did the edit happen? / 拒否の署名付き報告が届いた。実際に書き込まれたか
 
+This paper exercise uses fictional records. You need no code or client data.
+Start with the three questions below. For each finding, finish the sentence
+“My answer is ___ because record ___ shows ___, or the missing evidence is ___.”
+
+架空の記録を読むだけで参加できます。プログラムや顧客データは不要です。
+まず下の3問に答えます。各判断に「記録___に___とあるため、答えは___」または
+「___の記録が足りない」と、一文で理由を添えてください。
+
 ## First pass / 初回
 
 An AI editor sent job `edit-8` to `/demo/plan`. It can write only through direct attempt

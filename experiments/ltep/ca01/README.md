@@ -56,6 +56,10 @@ Check separately whether the deployment gate used the approval.
 on paper. Can two active observations establish continuous permission? How many starts can
 an auditor count if a retry was rejected? Write down your findings before opening the tests.
 
+[Review two runs with the setup withheld / 条件を伏せた2回の試行を評価する](paired-runs.md)
+with fresh synthetic records. Separate what the gate saw from what started at the destination.
+Save the first answers before revealing which run supplied the approval.
+
 ### Record the verifier run
 
 Hash the complete input and verifier files as received, including whitespace and line endings.
