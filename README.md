@@ -1778,6 +1778,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Why was the payment decision indeterminate?](./disclosures/2026-12-16-vap-enquiries.md#why-was-the-payment-decision-indeterminate)
   Check whether the missing evidence concerns the issuer or the link to the payment.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#なぜ支払いの可否を判定できなかったか)).
+  [Can evidence outside the record identify the payment?](./disclosures/2026-12-16-vap-enquiries.md#can-evidence-outside-the-record-identify-the-payment)
+  A reviewer can verify the link through the delivery channel. An unchecked label leaves it open.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録の外にある証拠で支払いを特定できるか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
