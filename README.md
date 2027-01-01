@@ -1806,13 +1806,13 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   The maintainer reported a false cancellation match when the check used only the transaction ID.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
   [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
-  Compare four event times and check which action prevented closure of this complaint.
+  Record the initial finding before revealing which action took effect first.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#苦情対応の終了を止めたのは何か)).
   [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
-  Match the hold to the posting before checking which event came first.
+  Distinguish a blocked posting from a pending one. After recovery, match the hold before checking timing.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの保留を解除したか)).
   [Does the next action address the finding?](./disclosures/2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding)
-  Swap the actions between two open cases to see what a check for blank fields misses.
+  Compare correct, swapped and missing actions just after assignment, before anyone acts.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
@@ -1828,7 +1828,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#この対象への操作を認める許可はどれか)).
   [What do the five new controls test?](./disclosures/2026-12-16-vap-enquiries.md#what-do-the-five-new-controls-test)
   Check for one grant covering the whole request. Track delivery and any resulting write separately.
-  A contributor reported checking all five inputs. The findings remain unpublished.
+  One reviewer reported recording all five observations. A second plans a separate review. No findings are public.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の五つの事例で何を調べるか)).
   [Which payment does the decision cover?](./disclosures/2026-12-16-vap-enquiries.md#which-payment-does-the-decision-cover)
   A reviewer can verify the issuer while the link between the record and a payment remains uncertain.

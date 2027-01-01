@@ -1291,7 +1291,11 @@ hold with an automated check. Show the reviewer only the two request
 times and the final complaint status. In both versions the clerk clicked first
 and the complaint stayed open. That evidence alone leaves the cause unresolved.
 
-Then show which action actually prevented closure. In one version the
+A participant proposed showing the same initial information in both
+versions. Ask the reviewer to record whether the cause is known before
+seeing the execution records.
+
+Then reveal the records for the hold and the automated check. In one version the
 clerk’s hold took effect first. In the other the automated check stopped
 closure while the clerk’s request was pending. The second version leaves
 the clerk’s ability to intervene in time untested. The booking remains
@@ -1334,6 +1338,18 @@ In the last case, leave timing unassessed until the correct record is
 available. Identify who reassessed the order, who had authority to
 release the hold and who checked the sequence.
 
+On **2 January 2027** (JST), a participant proposed keeping the release
+checks separate from the buyer’s initial decision. For the **4** initial
+cases, reset the ledger each time and keep the requested quantity fixed.
+An original notice that confirms the quantity would allow posting.
+A conflicting original would block it. With only the converted copy
+of either notice, the buyer would hold the request pending evidence.
+
+A block and a hold can both leave the balance unchanged. Record the
+decision, reason, quantity posted and any pending entry. If the buyer
+later recovers the original, retain the initial finding and assess the
+release separately.
+
 ## Does the next action address the finding?
 
 VSO proposed two cases under a hypothetical policy. In both, the
@@ -1347,8 +1363,13 @@ then leave both fields blank. A check for blank fields would miss the
 swap. A participant supported distinguishing an appropriate action,
 a conflicting action and a missing action. Record who owns the work,
 who can close the case and what evidence shows resolution. A referral
-alone leaves the outcome open. Both comparisons are proposals. No
-additional run was reported.
+alone leaves the outcome open.
+
+A participant proposed comparing both records immediately after the
+organisation assigns the owner and before either follow-up begins.
+This would let the reviewer assess the action on file at assignment
+even if the owner later corrects it. Both comparisons remain proposals.
+No additional run was reported.
 
 ## Could a reviewer find the other statement?
 
@@ -1444,6 +1465,12 @@ the first reviewer’s findings. Before comparing the findings, the
 maintainer plans to check the results file against the digest recorded in advance.
 A matching digest would identify the file. The reviewers still need to
 compare their findings to determine where they agree.
+
+The second reviewer plans to record observations on all **5** inputs
+before consulting the reference checker or anyone else’s results.
+The reviewer has already read the discussion and explored related
+controls. This would be a separate review with prior knowledge.
+The reviewer has yet to report completing it.
 
 ## Which payment does the decision cover?
 
@@ -3118,7 +3145,10 @@ VSOは、予約窓口が苦情への対応を終了すると判断する時点�
 審査者に示す。どちらでも先に操作したのは担当者だ。この情報だけでは、
 何が終了処理を止めたかは分からない。
 
-次に、どちらの処理が先に効力を生じたかを示す。一方では担当者の保留操作が
+参加者は、両方の事例で最初に見せる情報をそろえ、実行記録を開く前に、
+終了を止めた原因についてその時点で何が分かるかを審査者に記録してもらう案を示した。
+
+次に、保留と自動チェックの実行記録を示す。一方では担当者の保留操作が
 先に反映された。もう一方では、担当者の要求が処理待ちの間に自動チェックが
 終了を止めた。後者では、担当者が時間内に介入できたかは未確認のままだ。
 どちらも配車予約は有効で、実際に乗車したかは別の証拠を要する。
@@ -3156,6 +3186,15 @@ VSOは、予約窓口が苦情への対応を終了すると判断する時点�
 最後のケースでは、該当する記録が得られるまで順序の判定を見送る。
 発注を再評価した人、保留の解除権限を持っていた人、順序を確認した人を記す。
 
+**2027年1月2日**（日本時間）、参加者は、買い手の初回判定と保留解除の確認を
+別々に行う案を示した。初回判定の**4件**では、毎回台帳を同じ初期状態に戻し、
+要求数量を固定する。通知原本の数量が要求と一致すれば計上を認め、食い違えば
+計上を拒否する。どちらの通知も変換後の写ししかなければ、証拠がそろうまで保留する。
+
+拒否でも保留でも残高が変わらない場合がある。判定、理由、計上した数量、
+未処理の明細の有無と内容を記録する。後で原本を回収できた場合も初回の判定を残し、
+保留の解除は別に評価する。
+
 ### 次の対応は指摘内容に合っているか
 
 VSOは、仮の規程に基づく二つのケースを提案した。どちらも技術判定は
@@ -3167,8 +3206,12 @@ VSOは、仮の規程に基づく二つのケースを提案した。どちら�
 空欄にする。空欄の検出だけでは入れ替えを見逃す。参加者は、対応が適切な
 場合、指摘内容と矛盾する場合、記載がない場合を分ける案に賛同した。
 対応の担当者、案件を終了できる権限者、解決を示す証拠を記録する。
-承認手続きに回しただけでは結果は分からない。いずれの比較も提案段階で、
-追加の試験実施は報告されていない。
+承認手続きに回しただけでは結果は分からない。
+
+参加者は、担当者を割り当てた直後で、どちらの対応にも着手していない時点の
+記録を比較する案を示した。後で担当者が内容を訂正しても、割り当て時点で
+記載されていた対応を評価できる。いずれの比較も提案段階で、追加の試験実施は
+報告されていない。
 
 ### もう一方の申告を見つけられるか
 
@@ -3244,6 +3287,10 @@ VSOは実行の報告を別に記録し、個々の判定が一致したかは�
 自分の所見を記録し、比較前に作成者が結果ファイルを事前のダイジェストと
 照合する予定だ。ダイジェストが一致すれば比較対象のファイルを特定できる。
 審査者同士の判定が一致したかは、双方の所見を比較して初めて分かる。
+
+もう一人の審査者は、参照用の検証ツールや他の人の結果を見る前に、**5件**すべての
+所見を記録する予定だ。既に公開討議を読み、関連する対照事例も検討しているため、
+事前知識のある別の評価として扱う。この審査者から完了の報告はまだない。
 
 ### 判定記録はどの支払いに対応するか
 
