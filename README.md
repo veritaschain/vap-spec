@@ -1744,7 +1744,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#公開掲載を確認できたのはどの申請か)).
   Seven proposals received a staff reply. One reviewer deferred a production listing for a research tool.
   [What did the article publication confirm?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-article-publication-confirm)
-  The invited article is online. VSO asked about the byline. Independent reproduction remains unconfirmed.
+  VSO confirmed the byline on a fresh copy. Independent reproduction of the simulation remains unconfirmed.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#寄稿記事の公開で何を確認できたか)).
   [What did the directory publish?](./disclosures/2026-12-16-vap-enquiries.md#what-did-the-directory-publish)
   A reading guide has a public entry. A separate tool submission received a decision only.
@@ -1785,6 +1785,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which rule did the check apply?](./disclosures/2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply)
   A machine can pass both versions of a rule. Check which version the evaluator used.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
+  [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
+  All 4 records replayed to permit. Only 2 had matching approval histories.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
   A cancellation can be genuine and still cover only the earlier attempt.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
@@ -1818,6 +1821,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which evidence did the reviewer exclude?](./disclosures/2026-12-16-vap-enquiries.md#which-evidence-did-the-reviewer-exclude)
   Distinguish an unverified record from a verified record with an unsupported payment label.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#審査者はどの証拠を除外したか)).
+  [Can the log explain the decision without a reason code?](./disclosures/2026-12-16-vap-enquiries.md#can-the-log-explain-the-decision-without-a-reason-code)
+  In 5 synthetic cases, 2 codes matched, 2 disagreed and 1 log lacked the exclusion entry.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#理由コードを伏せても記録から判定理由が分かるか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).

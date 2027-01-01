@@ -1062,8 +1062,10 @@ pilot counts remain unchanged.
 
 On **1 January 2027**, an editor reported that the invited article on
 model starts was online. VSO checked the public page, thanked the editor
-and asked about the byline. A separate decision on the original news
-submission remains unconfirmed.
+and asked about the byline. The editor explained that cached copies
+could differ. VSO saw an older byline on a cached copy and confirmed
+the author credit and biography on a fresh copy of the same article.
+The status of the original news submission remains unconfirmed.
 
 The article describes why a missing interval in queue monitoring can
 hide a launch after a refusal. Publication makes the example available
@@ -1154,6 +1156,27 @@ A participant supported linking each check to the rule version it used,
 the proposed action, inputs, decision time and result. The review should
 also identify who maintains the rule, who deploys revisions and who can
 verify reassessment before release.
+
+## Did the recorded version govern the action?
+
+A contributor proposed versioning the evidence requirements along with
+the policy text. VSO tested this idea in **4** AI-assisted synthetic cases.
+The policy sentence, context and both sets of fields stayed fixed. The
+revision changed which set the reviewer had to check for that context.
+
+All **4** records replayed to **permit** under the version each named.
+VSO checked that version separately against the approval history supplied
+for the time of the action.
+
+| Approval history | Cases | Version finding |
+| --- | ---: | --- |
+| Confirms the recorded version | 2 | Match |
+| Shows that the newer version governed | 1 | Wrong version |
+| Unavailable | 1 | Unverified |
+
+The last two cases replayed the same earlier record. Only the approval
+history distinguished them. The example assumes that history is reliable.
+A reviewer still needs a source for it outside the decision record.
 
 ## Which attempt did the service cancel?
 
@@ -1330,8 +1353,8 @@ The proposal would keep the reason with the decision and the list of
 codes in a companion document. The wording, code list and versioning
 remain open. In the next review, hide the answer key and check whether
 the record distinguishes the two reasons. Consistent entries alone
-cannot establish independent reproduction. No revised test run or
-adoption has been confirmed.
+cannot establish independent reproduction. A run of the contributor’s
+revised example and adoption both remain unconfirmed.
 
 ## Which evidence did the reviewer exclude?
 
@@ -1345,7 +1368,31 @@ the issuer finding. The draft leaves the proposed reason codes undefined.
 The draft calls for a fresh evaluation on a later attempt. An alternative
 operation needs its own authorization. A participant suggested naming the
 person responsible for resolving the open issue in companion guidance.
-The discussion adds no test result or evidence of adoption.
+The draft supplies no test result or evidence of adoption.
+
+## Can the log explain the decision without a reason code?
+
+VSO held the decision at **indeterminate** in **5** AI-assisted synthetic
+cases. The checker first read the verification entries with the reason
+code hidden. It could tell an unknown issuer from a verified issuer whose
+record lacked a proven link to the payment. It then compared that finding
+with the recorded code.
+
+| What changed | Cases | Result |
+| --- | ---: | --- |
+| Original entries and codes | 2 | The codes matched the findings. |
+| Only the codes were swapped | 2 | The entries supported a different reason. |
+| The entry recording exclusion of the payment label was removed | 1 | The checker left the reason blank. |
+
+A participant suggested distinguishing missing entries, conflicting
+entries and evidence examined but excluded. The swaps tested disagreement
+between a code and the entries. Conflicts within the entries remain
+untested. Score the completeness of the log before comparing the code.
+
+VSO published the scripts and outputs for both comparisons. Rerunning
+the scripts reproduced all **9** rows byte for byte. These checks use
+supplied records and VSO’s own code. They add no independent implementation,
+institutional response or pilot result.
 
 ## What if the archive lacks a signed receipt?
 
@@ -2703,6 +2750,9 @@ VSOは公開の課題管理ページで掲載を提案した。メール、機�
 
 **2027年1月1日**、編集担当者からモデルの起動を扱った依頼原稿の掲載連絡があった。
 VSOは公開ページを確認し、お礼を伝えて著者名の表示について尋ねた。
+編集担当者から、キャッシュによって表示が異なることがあると説明があった。
+VSOが確認したところ、保存されていたページには古い署名が残っていた。
+同じ記事を新たに取得すると著者名と略歴が表示された。
 当初のニュース投稿を別途掲載するかは未確認だ。
 
 記事では、キューを監視していない時間帯があると、拒否後の起動を見落とし得る理由を
@@ -2781,6 +2831,25 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 参加者は、各判定に実際に使った規則の版、対象の操作、入力、判定時刻、結果を
 ひも付ける案に賛同した。規則の管理者、改訂をシステムに反映する担当者、
 実行前に再評価の完了を確認する権限を持つ人も区別するよう提案した。
+
+### 記録された版は当時の適用版だったか
+
+参加者から、方針の文言と一緒に必要な証拠の条件も版管理する案が出た。
+VSOはAIの支援を受け、合成データによる**4件**でこの案を検証した。
+方針の文言、適用条件、提示する両方の項目群を固定し、改訂版では同じ条件の下で
+審査者が確かめるべき項目群を入れ替えた。
+
+**4件**とも記録された版で判定を再現すると**許可**になった。
+VSOは操作時点の承認履歴と記録上の版を別に照合した。
+
+| 承認履歴 | 件数 | 版の照合結果 |
+| --- | ---: | --- |
+| 記録上の版が適用されていた | 2 | 一致 |
+| 新しい版が適用されていた | 1 | 適用版が異なる |
+| 入手できない | 1 | 未確認 |
+
+表の下段と中段では旧版の同じ記録を使った。結果を分けたのは承認履歴の有無だ。
+この例は履歴の信頼性を前提とする。審査には判定記録とは別に履歴の出所が必要だ。
 
 ### サービス側が取り消したのはどの試行か
 
@@ -2920,7 +2989,7 @@ VSOは、判定結果と併せて理由も検査するよう提案し、参加�
 提案では判定に理由を添え、コードの一覧は別の文書に載せる。文言、コード一覧とその
 版管理は未決定だ。次の審査では正解表を伏せ、記録から両方の理由を区別できるかを
 確かめる。記録の内部で整合しているだけでは、結果を独立に再現できたとは言えない。
-改訂例での試験実施や採用は確認されていない。
+参加者が改訂した事例自体の試験実施や採用は確認されていない。
 
 ### 審査者はどの証拠を除外したか
 
@@ -2931,7 +3000,28 @@ VSOは、判定結果と併せて理由も検査するよう提案し、参加�
 
 草案では再試行の際に改めて評価する。別の操作で処理を続けるには、その操作に対する
 許可が必要になる。未解決の問題を誰が引き受けるかを補足文書に明記する案も出た。
-この討議による試験結果や採用を示す証拠の追加はない。
+草案からは試験結果や採用を確認できない。
+
+### 理由コードを伏せても記録から判定理由が分かるか
+
+VSOはAIの支援を受け、合成データによる**5件**の判定をすべて**判定不能**に固定した。
+検査プログラムは理由コードを伏せて検証記録を読み、発行者が不明な場合と、
+発行者は検証できても支払いとの対応が分からない場合を区別した。
+次に、その所見を記録上のコードと照合した。
+
+| 変更点 | 件数 | 結果 |
+| --- | ---: | --- |
+| 元の記録とコードを使用 | 2 | 所見とコードが一致した。 |
+| コードだけを交換 | 2 | 記録は別の理由を示した。 |
+| 支払いラベルを除外したという記録を削除 | 1 | 検査プログラムは理由欄を空欄にした。 |
+
+参加者から、記録の欠落、記録同士の矛盾、調べた上での証拠の除外を区別する案が出た。
+コードの交換で検出したのは記録とコードの不一致で、記録同士の矛盾は未試験だ。
+まず記録だけで所見を再現できるかを調べ、その後にコードを照合する。
+
+VSOは両方の比較に使ったスクリプトと出力を公開した。再実行すると**9行**すべてが
+公開済みの出力とバイト単位で一致した。検証には用意した記録とVSO自身のコードを使った。
+独立した実装、機関からの回答、試行実績の追加はない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
