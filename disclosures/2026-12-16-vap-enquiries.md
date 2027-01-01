@@ -1222,6 +1222,14 @@ conditions and scope of the reviewer's authority. Even if the reviewer
 accepts the risk, the forwarding error stands and cancellation of the
 retry remains unconfirmed.
 
+A participant asked what evidence was available when the system allowed
+the retry. Under the proposed rule, the service must already have confirmed
+that the first attempt ended without executing and could no longer take
+effect. A reviewer should check when that confirmation reached the
+system. Finding it in the closure file alone cannot establish
+that it arrived in time. It also says nothing about whether the service
+cancelled the retry.
+
 ## Which hold did the reviewer release?
 
 On **1 January 2027**, VSO proposed a purchase order example. The buyer
@@ -2954,6 +2962,12 @@ VSOは、残るリスクについての審査者の判断を、サービス側�
 案を示した。参加者は賛同し、判断の理由と条件、審査者の権限の範囲も記す
 ことを提案した。審査者がリスクを引き受けても、転送の誤りは確定したままで、
 再試行の取消しは未確認のままとなる。
+
+参加者は、再試行を許可した時点で判定システムが何を把握していたかを尋ねた。
+規程案では、初回の処理が実行されずに終了し、今後も効力を生じないことを、
+サービス側が事前に確認している必要がある。審査者は、その確認が判定システムに
+届いた時点を調べる。調査の終了記録に確認書が残っていても、許可に間に合ったかは
+分からない。再試行の取消しが成立したかも、この確認書からは分からない。
 
 ### どの保留を解除したか
 
