@@ -21,6 +21,8 @@ Each case starts afresh, even when the same identifiers appear.
 
 [Commit time and the final grant check / 確定時刻と承認の最終確認](commits.md)
 
+[Signed refusal and retry history / 署名付きの拒否報告と再試行の履歴](refusals.md)
+
 [Investigation after a timeout / タイムアウト後の調査と再実行](handoff.md)
 
 ## Publication

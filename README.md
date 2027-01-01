@@ -264,6 +264,11 @@ VAP produces evidence relevant to provisions such as the following. This is not 
 
 ### For Reviewers
 
+[A signed refusal arrived. Did the edit happen?](./experiments/publication-review/for-review/refusals.md)
+Trace the local decision and both write routes. Score later corrections separately from first answers.
+[Worked examples](./disclosures/2027-01-01-vap-refusal-review.md) ·
+[日本語](./disclosures/2027-01-01-vap-refusal-review.md#日本語)
+
 [A page edit timed out. What can the next editor do?](./experiments/publication-review/for-review/handoff.md)
 Check whether the original can still write before considering a replacement.
 [Worked examples](./disclosures/2026-12-31-vap-handoff.md) ·
@@ -427,6 +432,26 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 [22 worked examples](./experiments/invoice-review/README.md) · [日本語](./experiments/invoice-review/README.md#日本語)
 
 ### For Regulators
+
+- [One transfer, two reports. What did the payment cover?](./disclosures/2027-01-01-vap-remittance-allocation.md)
+  Follow a receipt through two report revisions. Replay the same evidence under a different allocation rule.
+  ([日本語](./disclosures/2027-01-01-vap-remittance-allocation.md#日本語) · [22 cases](./experiments/remittance-allocation/cases.json) · [Checker](./experiments/remittance-allocation/check.mjs))
+  [Enquiry results](./disclosures/2027-01-01-vap-remittance-allocation.md#enquiry-results) cover 57 reporting contacts in three countries.
+
+- [The guesthouse qualifies. Is its meter on that tariff?](./disclosures/2027-01-01-vap-tariff-eligibility.md)
+  Check registration, use and assignment separately. See what changes when a record covers a different meter.
+  ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#日本語) · [24 cases](./experiments/tariff-eligibility/cases.json) · [Checker](./experiments/tariff-eligibility/check.mjs))
+  [Enquiry results](./disclosures/2027-01-01-vap-tariff-eligibility.md#enquiry-results) cover 29 contacts in three countries.
+
+- [Which tariff sheet applied on the day of service?](./disclosures/2027-01-01-vap-tariff-timeline.md)
+  Separate filing, approval and effective dates. Replay a decision when a replacement sheet arrives late.
+  ([日本語](./disclosures/2027-01-01-vap-tariff-timeline.md#日本語) · [16 cases](./experiments/tariff-timeline/cases.json) · [Checker](./experiments/tariff-timeline/check.mjs))
+  [Enquiry results](./disclosures/2027-01-01-vap-tariff-timeline.md#enquiry-results) cover 31 regulatory contacts in five countries.
+
+- [Two valid credentials. Did the firm list this person?](./disclosures/2027-01-01-vap-credential-links.md)
+  Check the individual, the business and a dated link between them. See how a late record changes one finding.
+  ([日本語](./disclosures/2027-01-01-vap-credential-links.md#日本語) · [16 cases](./experiments/credential-links/cases.json) · [Checker](./experiments/credential-links/check.mjs))
+  [Enquiry results](./disclosures/2027-01-01-vap-credential-links.md#enquiry-results) cover 40 regulatory contacts in five countries.
 
 - [Two permit numbers. How many agencies?](./disclosures/2026-12-31-vap-collection-records.md)
   Test whether the evidence connects old and new identifiers, offices and filing dates.
