@@ -443,8 +443,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#日本語) · [24 cases](./experiments/tariff-eligibility/cases.json) · [Checker](./experiments/tariff-eligibility/check.mjs))
   [Enquiry results](./disclosures/2027-01-01-vap-tariff-eligibility.md#enquiry-results) cover 29 contacts in three countries.
   [Has the proposed category been approved?](./disclosures/2027-01-01-vap-tariff-eligibility.md#has-the-proposed-category-been-approved)
-  Staff at 1 of 29 contacts confirmed a filing. A decision was still pending.
+  A published order covers the category. Does it resolve the filing that staff described?
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#提案された料金区分は承認されたか)).
+  [Which supplier served this location?](./disclosures/2027-01-01-vap-tariff-eligibility.md#which-supplier-served-this-location)
+  Staff at 2 of 29 contacts replied. The boundaries at the time of the order remain unconfirmed.
+  ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#この場所にはどの事業者が供給していたか)).
 
 - [Which tariff sheet applied on the day of service?](./disclosures/2027-01-01-vap-tariff-timeline.md)
   Separate filing, approval and effective dates. Replay a decision when a replacement sheet arrives late.
@@ -1807,7 +1810,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Check whether the missing evidence concerns the issuer or the link to the payment.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#なぜ支払いの可否を判定できなかったか)).
   [Can evidence outside the record identify the payment?](./disclosures/2026-12-16-vap-enquiries.md#can-evidence-outside-the-record-identify-the-payment)
-  The proposed check uses a unique payment ID and asks reviewers to recover the reason from the record.
+  Check the payment ID and distinguish the action, the evidence finding and the reason for the decision.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録の外にある証拠で支払いを特定できるか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
@@ -1848,6 +1851,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What does a match establish?](./disclosures/2026-12-19-vap-receipt-inputs.md#what-does-a-match-establish)
   Matching statuses and values alone leaves agreement on reason codes unknown.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#一致したと言える範囲はどこまでか)).
+  [What should an uncounted review disclose?](./disclosures/2026-12-19-vap-receipt-inputs.md#what-should-an-uncounted-review-disclose)
+  A proposal asks reviewers to say where they used AI and who takes responsibility for the findings.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#集計対象外のレビューで何を開示するか)).
   [Which comparisons require every proof to match?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-comparisons-require-every-proof-to-match)
   Compare a mixed set of inclusion proofs with several consistency proofs for different earlier roots.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#すべての証明で一致が必要なのはどの照合か)).

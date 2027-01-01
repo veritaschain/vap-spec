@@ -260,6 +260,21 @@ expected results, and any use of AI tools or VSO source code. This
 would apply even when a person starts the run. These suggestions remain
 under review. The comment changes no criteria or counts.
 
+## What should an uncounted review disclose?
+
+A participant proposed disclosing any use of AI when VSO names a
+reviewer whose work falls outside both counts. In a review of **3** synthetic
+cases, the participant used AI for analysis and recorded the findings
+before comparing them with the output of VSO’s checker.
+
+A useful disclosure would name the cases, say whether AI helped with
+analysis, coding, execution or drafting, and identify who takes
+responsibility for the conclusions. The comparison covers only those
+cases. The reviewer built no independent verifier and did not test the
+full dataset or a live system. Disclosure helps readers understand the
+work without adding evidence. The proposal remains open and adds no new review
+or change to the counts.
+
 ## Which comparisons require every proof to match?
 
 On **31 December 2026**, a contributor reported two synthetic checks
@@ -527,6 +542,18 @@ VSO提供のテストベクターを独自の検証器で調べた場合、条�
 また、**2B**の報告ごとに、実装前に参照した解釈資料や期待値、AIツールやVSOの
 ソースコードの利用の有無を明らかにするよう提案があった。人が実行を開始した場合も
 対象とする案だ。いずれも検討中で、集計基準と件数に変更はない。
+
+### 集計対象外のレビューで何を開示するか
+
+どちらの集計にも含めないレビューで審査者の名前を掲載する場合にも、AIの利用状況を
+開示する案が出た。
+例に挙がったのは、合成データを使った**3**事例のレビューだ。審査者によると、分析に
+AIを使い、所見を書き留めてからVSOの検査ツールの出力と比較した。
+
+対象事例を示し、分析、コード作成、実行、執筆のどこでAIを使ったか、結論に誰が責任を
+持つかを明記すると、読者は作業の範囲を把握しやすい。審査者は独自の検証器を実装しておらず、
+データ全体や稼働中のシステムも検証していない。開示自体で証拠が増えることはない。
+開示範囲は検討中で、レビューの追加や集計の変更はない。
 
 ### すべての証明で一致が必要なのはどの照合か
 

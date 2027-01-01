@@ -1295,16 +1295,21 @@ In the earlier example with the lower limit, the amount exceeds the
 recorded limit. The reviewer still needs to show that the limit covers
 this payment before treating the excess as grounds to block it.
 
-The discussion reopened. The author supported VSO’s proposal to check
-the reason for the verdict and suggested putting the reason in the
-decision record itself. With the reason only in the answer key, a
-second reviewer would have to guess which check failed. The author
-plans to record the evidence assessment separately from the decision.
+When the discussion reopened, the author supported VSO’s proposal to
+check the reason for the verdict. Participants supported recording the
+action taken, the evidence finding and a stable machine-readable reason
+code separately. For example, an unknown issuer and an unverified link
+to a payment can both leave the evidence inconclusive and the payment
+on hold. Different reasons tell a reviewer whom to ask for the missing
+evidence. The record should identify who will resolve the issue even
+when no payment goes through.
 
-The draft wording, placement of the reason field and need for distinct
-failure codes remain open. In the next review, hide the answer key and
-check whether the record distinguishes an unknown issuer from a missing
-payment link. No revised test run or adoption has been confirmed.
+The proposal would keep the reason with the decision and the list of
+codes in a companion document. The wording, code list and versioning
+remain open. In the next review, hide the answer key and check whether
+the record distinguishes the two reasons. Consistent entries alone
+cannot establish independent reproduction. No revised test run or
+adoption has been confirmed.
 
 ## What if the archive lacks a signed receipt?
 
@@ -2849,13 +2854,17 @@ VSOは、判定結果と併せて理由も検査するよう提案し、参加�
 上限を低く設定した先の例では、支払額が記録上の上限を超える。それでも、超過を理由に
 支払いを拒否するには、その上限が今回の支払いに適用されることを先に確認する必要がある。
 
-討議が再開した。作成者は判定理由も検査するというVSOの案に賛同し、その理由を判定記録に
-残すよう提案した。正解表にしか理由がなければ、別の審査者は何を確認できなかったかを
-推測するしかない。作成者は証拠の評価と支払いの判定を分けて記録する予定だ。
+再開した討議で、作成者は判定理由も検査するというVSOの案に賛同した。
+また、実際に取った措置、証拠から分かること、機械で読み取れる安定した
+理由コードを分けて記録する案に賛同があった。発行者が不明な場合も、記録と支払いの
+対応を検証できない場合も、証拠からは判断できず、支払いを保留することがある。
+理由が分かれば、不足する証拠を誰に求めるべきかを判断できる。
+支払いを実行しない場合にも、解決を担当する人を記録に残す。
 
-根拠となる草案の文言、理由欄の配置、不足する証拠の種類ごとにコードを設けるかは未決定だ。
-次の審査では正解表を伏せ、発行者が不明な場合と支払いとの対応が不明な場合を記録から
-区別できるかを確かめる。改訂例での試験実施や採用は確認されていない。
+提案では判定に理由を添え、コードの一覧は別の文書に載せる。文言、コード一覧とその
+版管理は未決定だ。次の審査では正解表を伏せ、記録から両方の理由を区別できるかを
+確かめる。記録の内部で整合しているだけでは、結果を独立に再現できたとは言えない。
+改訂例での試験実施や採用は確認されていない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
