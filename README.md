@@ -1803,10 +1803,10 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受け取った必須項目を評価したか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
-  Separate the evidence needed to permit a retry from the evidence that it was cancelled.
+  The maintainer reported a false cancellation match when the check used only the transaction ID.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
   [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
-  The clerk clicked first. Which action took effect first?
+  Compare four event times and check which action prevented closure of this complaint.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#苦情対応の終了を止めたのは何か)).
   [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
   Match the hold to the posting before checking which event came first.

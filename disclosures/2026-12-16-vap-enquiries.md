@@ -1260,13 +1260,19 @@ conditions and scope of the reviewer's authority. Even if the reviewer
 accepts the risk, the forwarding error stands and cancellation of the
 retry remains unconfirmed.
 
-A participant asked what the system knew when it permitted the retry.
-The maintainer supported making the precondition explicit in a separate
-test. Before granting permission, the system must have received
-confirmation from the service that the first attempt ended without
-executing and could no longer take effect. Check when the system
-received the confirmation. Finding it in the closure file alone leaves
-the timing open. It covers only the first attempt. The original cases remain unchanged.
+A participant asked what evidence the system needed before allowing
+the retry. Under the proposed rule, the service must confirm that the
+first attempt never ran and can no longer take effect. The system needs
+that confirmation before it permits the retry. A copy in the closure
+file alone leaves the time of receipt open.
+
+The maintainer reported implementing a separate test for this scenario
+and running **14 regression tests**. Matching only the transaction ID
+led the checker to treat the retry as cancelled. Checking the attempt ID
+and when the evidence became available exposed the mistake. The service
+had confirmed cancellation of the first attempt only. The forwarding
+error stands and cancellation of the retry remains unconfirmed.
+The original cases were unchanged. VSO did not rerun those tests.
 
 ## What kept the complaint open?
 
@@ -1290,7 +1296,21 @@ clerk’s hold took effect first. In the other the automated check stopped
 closure while the clerk’s request was pending. The second version leaves
 the clerk’s ability to intervene in time untested. The booking remains
 active in both versions. Whether the ride took place requires separate
-evidence. No test result was reported for this comparison.
+evidence.
+
+Another participant supported the comparison and proposed recording
+**4 timestamps** for each history.
+
+| Event | What to check |
+| --- | --- |
+| The clerk requests a hold | When did the clerk submit it? |
+| The automated check runs | When did it evaluate the request or block closure? |
+| The hold takes effect | Did the hold apply to this complaint, and if so, when? |
+| The office decides | When did it close the complaint or prevent closure? |
+
+If the timestamps or execution records cannot show which action stopped
+closure, leave the cause unresolved. No test result was reported for
+this comparison.
 
 ## Which hold did the reviewer release?
 
@@ -3071,12 +3091,16 @@ VSOは、残るリスクについての審査者の判断を、サービス側�
 ことを提案した。審査者がリスクを引き受けても、転送の誤りは確定したままで、
 再試行の取消しは未確認のままとなる。
 
-参加者が、再試行を許可した時点で判定システムが何を把握していたかを尋ねた。
-作成者は、補足試験に前提条件を明記する案に賛同した。初回の処理が実行されずに
-終了し、今後も効力を生じないというサービス側の確認が、再試行の許可前に
-判定システムに届いていなければならない。審査者はその到達時刻を調べる。
-調査の終了記録に確認書があるだけでは、許可に間に合ったかは分からない。
-確認の対象は初回に限られる。元の事例に変更はない。
+参加者から、再試行を許可する前に必要な証拠について質問があった。
+規程案では、初回の処理が実行されずに終了し、今後も効力を生じないという
+サービス側の確認が、許可前に判定システムに届いている必要がある。
+調査の終了記録に確認書が残っていても、いつ届いたかは分からない。
+
+作成者は、この事例を補足試験として実装し、**14件の回帰テスト**を実施したと
+報告した。取引IDだけを照合すると、再試行も取り消されたと誤判定した。
+試行IDと証拠が利用可能になった時刻を確かめると、この誤りを検出できた。
+サービス側が取消しを確認したのは初回だけだ。転送ミスは確定しており、再試行の
+取消しは未確認のままだ。元の事例に変更はない。VSOはこのテストを再実行していない。
 
 ### 苦情対応の終了を止めたのは何か
 
@@ -3098,6 +3122,18 @@ VSOは、予約窓口が苦情への対応を終了すると判断する時点�
 先に反映された。もう一方では、担当者の要求が処理待ちの間に自動チェックが
 終了を止めた。後者では、担当者が時間内に介入できたかは未確認のままだ。
 どちらも配車予約は有効で、実際に乗車したかは別の証拠を要する。
+
+別の参加者はこの比較に賛同し、二つの事例でそれぞれ次の**4つの時刻**を
+記録する案を示した。
+
+| 出来事 | 確認する点 |
+| --- | --- |
+| 担当者が保留を要求 | 要求を送ったのはいつか。 |
+| 自動チェックが作動 | 要求を評価した時刻、または終了を止めた時刻はいつか。 |
+| 保留が発効 | この苦情に保留が適用されたか。適用されたならいつか。 |
+| 窓口が判断 | 苦情への対応を終了したのはいつか、または終了を止めたのはいつか。 |
+
+時刻や実行記録からどの操作が終了を止めたか特定できなければ、原因は未確定とする。
 この比較の試験結果は報告されていない。
 
 ### どの保留を解除したか
