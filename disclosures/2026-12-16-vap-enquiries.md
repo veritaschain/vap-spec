@@ -1169,6 +1169,13 @@ the required reassessment was missed even if the machine passed. If the
 log shows only rollout, retrieval and a pass, reassessment remains
 unverified. These are proposed review steps. No additional run was reported.
 
+VSO proposed recording why the reviewer held the order. If the old
+rule ran, investigate how it affected the decision. If the log omits
+the version, find out which rule ran. A participant agreed.
+Name the investigator and identify who can authorise release. Link any
+later release to a fresh check of that order, including the applicable
+version, decision time and supporting evidence.
+
 ## Did the recorded version govern the action?
 
 A contributor proposed versioning the evidence requirements along with
@@ -1208,6 +1215,50 @@ closure record. A participant supported adding this case to a separate
 guide. The reviewer should record the original error, the effect of the
 correction on the retry and the authority to close the investigation
 separately. The proposal leaves the original test cases unchanged.
+
+VSO proposed a separate entry for the reviewer's decision on the
+remaining risk. A participant agreed and suggested recording the reasons,
+conditions and scope of the reviewer's authority. Even if the reviewer
+accepts the risk, the forwarding error stands and cancellation of the
+retry remains unconfirmed.
+
+## Which hold did the reviewer release?
+
+On **1 January 2027**, VSO proposed a purchase order example. The buyer
+recovers the supplier's original notice, reassesses the order and posts
+the same quantity in every case. The buyer requires separate approval
+to release the hold before posting. A participant supported adding a
+case where a reviewer releases another hold on the same order line.
+
+First match the order line, operation and hold ID. Then check the
+sequence. The final quantity alone cannot distinguish these cases.
+
+| Release record | Finding | Evidence to retain or seek |
+| --- | --- | --- |
+| Same hold, release before posting | Timely | Records establishing that sequence |
+| Same hold, release after posting | Late | Records showing that posting came first |
+| Same hold, order of events unknown | Timing unverified | A sequence log covering both events |
+| Another hold on the same line, released earlier | Release does not cover this posting | Release record for the applicable hold |
+
+In the last case, leave timing unassessed until the correct record is
+available. Identify who reassessed the order, who had authority to
+release the hold and who checked the sequence.
+
+## Does the next action address the finding?
+
+VSO proposed two cases under a hypothetical policy. In both, the
+technical check returns `permit`, the organisation withholds reliance,
+an owner is assigned and the case stays open. A confirmed gap in
+authority requires referral for authorisation. Uncertainty about the
+scope of an existing authorisation requires checking the evidence.
+
+Start with the required action in each record, swap only the actions,
+then leave both fields blank. A check for blank fields would miss the
+swap. A participant supported distinguishing an appropriate action,
+a conflicting action and a missing action. Record who owns the work,
+who can close the case and what evidence shows resolution. A referral
+alone leaves the outcome open. Both comparisons are proposals. No
+additional run was reported.
 
 ## Could a reviewer find the other statement?
 
@@ -2859,6 +2910,12 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 行わなかったことが分かる。新版の配布と取得、合格だけを記録した場合は再評価を
 確認できない。以上は審査手順の提案で、追加の試験実施は報告されていない。
 
+VSOは、発注を保留した理由を記録する案を示し、参加者が賛同した。旧版を
+使ったと判明した場合はその影響を調べる。版の記録が欠けている場合は、実際に
+使った版を特定する証拠を探す。調査担当者と保留の解除権限者を明記する。
+後で解除する際は、同じ発注を改めて審査した記録に結び付け、適用版、判定時刻、
+判定の根拠を残す。
+
 ### 記録された版は当時の適用版だったか
 
 参加者から、方針の文言と一緒に必要な証拠の条件も版管理する案が出た。
@@ -2892,6 +2949,45 @@ VSOは、調査の終了記録に、審査対象の試行とサービス側が�
 並べて記す案を示した。参加者は、この事例を補足資料に加える案に賛同した。
 当初の誤り、再試行に対する是正の効果、調査を終了する権限を別々に記録する。
 この提案による元の試験事例の変更はない。
+
+VSOは、残るリスクについての審査者の判断を、サービス側の記録とは別に残す
+案を示した。参加者は賛同し、判断の理由と条件、審査者の権限の範囲も記す
+ことを提案した。審査者がリスクを引き受けても、転送の誤りは確定したままで、
+再試行の取消しは未確認のままとなる。
+
+### どの保留を解除したか
+
+**2027年1月1日**、VSOは発注の事例を提案した。どのケースでも買い手は
+仕入先の通知原本を回収し、発注を再評価して同じ数量を台帳に計上する。
+買い手は計上前に保留の解除について別途承認を求めている。参加者は、
+同じ発注明細の別の保留を審査者が解除するケースの追加に賛同した。
+
+まず発注明細、対象の処理、保留IDを照合し、その上で前後関係を確認する。
+最終的な数量だけでは、次の違いを判別できない。
+
+| 解除記録 | 判定 | 保存または追加で確認する証拠 |
+| --- | --- | --- |
+| 同じ保留を計上前に解除 | 計上前の解除を確認 | 解除が先だったことを示す記録 |
+| 同じ保留を計上後に解除 | 解除が遅れた | 計上が先だったことを示す記録 |
+| 同じ保留で前後関係が不明 | 解除のタイミングは未確認 | 両者の順序を特定できる証拠 |
+| 同じ明細の別の保留を先に解除 | 今回の計上は解除の対象外 | 今回の計上に該当する保留の解除記録 |
+
+最後のケースでは、該当する記録が得られるまで順序の判定を見送る。
+発注を再評価した人、保留の解除権限を持っていた人、順序を確認した人を記す。
+
+### 次の対応は指摘内容に合っているか
+
+VSOは、仮の規程に基づく二つのケースを提案した。どちらも技術判定は
+`permit` で、組織はその結果に基づく処理を見送り、担当者を割り当て、
+案件を未解決のままとする。権限の不足が判明した場合は承認手続きに回す。
+既存の承認がどこまで及ぶか不明な場合は証拠を確認する。
+
+まず両方に規程どおりの対応を記し、次に対応だけを入れ替え、最後に両方を
+空欄にする。空欄の検出だけでは入れ替えを見逃す。参加者は、対応が適切な
+場合、指摘内容と矛盾する場合、記載がない場合を分ける案に賛同した。
+対応の担当者、案件を終了できる権限者、解決を示す証拠を記録する。
+承認手続きに回しただけでは結果は分からない。いずれの比較も提案段階で、
+追加の試験実施は報告されていない。
 
 ### もう一方の申告を見つけられるか
 

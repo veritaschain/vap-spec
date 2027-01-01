@@ -1789,14 +1789,20 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   An explicit exclusion and a silent mandate lead to different findings.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#残るリスクを引き受ける権限はあったか)).
   [Which rule did the check apply?](./disclosures/2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply)
-  Compare the approved rule, the deployed version and the version used for the order.
+  Record why the reviewer held the order and what a fresh check must show.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 records replayed to permit. Only 2 had matching approval histories.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
-  Compare the attempt under review with the one the service confirmed it cancelled.
+  Accepting the remaining risk leaves cancellation of the retry unconfirmed.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
+  [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
+  Match the hold to the posting before checking which event came first.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの保留を解除したか)).
+  [Does the next action address the finding?](./disclosures/2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding)
+  Swap the actions between two open cases to see what a check for blank fields misses.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#もう一方の申告を見つけられるか)).
