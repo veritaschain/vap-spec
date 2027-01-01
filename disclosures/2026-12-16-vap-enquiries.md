@@ -1386,6 +1386,14 @@ of who wrote to the target. Record both findings before assessing
 overall enforcement. VSO has not run the package. The release supplies
 no independent evaluation result.
 
+A contributor later reported using a separate AI-assisted evaluator
+and recording observations on all **5** inputs before any comparison.
+The contributor had designed **2** controls, seen the inputs in advance and
+reported that the expected decisions had been discussed publicly.
+The findings remain unpublished. VSO records the reported run separately.
+Agreement on individual cases remains unknown. VSO does not count this
+as a blind or independent evaluation.
+
 ## Which payment does the decision cover?
 
 In a separate public discussion, a contributor agreed with VSO’s
@@ -3135,6 +3143,12 @@ VSOは公開されたリリースノートを読み、評価用パッケージ�
 
 最後の例では、要求の送出を止められなかったことと、誰が書き込んだかを別々に記録してから、
 制御全体を評価する。VSOはパッケージを実行していない。今回の公開に独立評価の結果は含まれない。
+
+その後、参加者から、AIの支援で作成した別の評価ツールを使い、結果を比較する前に
+**5件**すべての所見を記録したとの報告があった。参加者は**2件**の設計に関わり、
+入力も事前に読んでいた。想定判定については既に公開の議論があった。所見は未公表である。
+VSOは実行の報告を別に記録し、個々の判定が一致したかは未確認とする。
+ブラインド評価や独立評価の実績には数えない。
 
 ### 判定記録はどの支払いに対応するか
 
