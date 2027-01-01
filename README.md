@@ -1802,6 +1802,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Did the system evaluate the fields it received?](./disclosures/2026-12-16-vap-enquiries.md#did-the-system-evaluate-the-fields-it-received)
   All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受け取った必須項目を評価したか)).
+  [Was the channel closed throughout bid preparation?](./disclosures/2026-12-16-vap-enquiries.md#was-the-channel-closed-throughout-bid-preparation)
+  A check at submission misses both an earlier opening and a gap in monitoring.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#入札準備中に通信経路はずっと閉じていたか)).
+  [Did two different people approve the payment?](./disclosures/2026-12-16-vap-enquiries.md#did-two-different-people-approve-the-payment)
+  Score the payment as well as each approval. Two accounts can belong to one person.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#別々の二人が支払いを承認したか)).
+  [When did the extra authority end?](./disclosures/2026-12-16-vap-enquiries.md#when-did-the-extra-authority-end)
+  A later observation can hide an overrun. Count missing effective times separately.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の権限はいつ失効したか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
   The maintainer reported a false cancellation match when the check used only the transaction ID.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).

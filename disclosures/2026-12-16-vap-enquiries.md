@@ -1235,6 +1235,55 @@ in turn. All **20** replacements conflicted with the events. VSO did
 not run the contributor’s code. These results concern the synthetic
 example only. The local reasons add no requirement to VAP.
 
+## Was the channel closed throughout bid preparation?
+
+VSO described three synthetic bids. At submission the monitored
+channel between two agents was closed in every case. The records
+for the preceding **30 minutes** supported different findings.
+
+| Observation during preparation | Finding for this channel |
+| --- | --- |
+| Closed throughout | The separation condition held. |
+| Open for **5 minutes** | The condition failed. Use of the channel remains unknown. |
+| No observations for **5 minutes**, closed otherwise | Separation remains unresolved. |
+
+The author agreed with the findings. The revised use case asks for
+the period covered and any gaps, while keeping the other customer’s
+identity out of the evidence. A reviewer should count a gap as
+unresolved and withhold a pass.
+
+## Did two different people approve the payment?
+
+VSO asked how to assess a payment that requires two authorised people.
+In **4** synthetic cases, a check rejected the one agent approval
+and accepted all **7** human approvals. Counting accounts would still
+release **3** payments. Only **1** had evidence of two different people
+approving the same payment.
+
+The revised assessment scores each payment as well as each approval.
+It withholds release both when one person used both accounts and when
+the evidence cannot establish whether the people differ. Record which
+reason applies. The author suggested that someone who knows both
+approvers could attest to the distinction without naming either.
+The use case leaves the method open.
+
+## When did the extra authority end?
+
+In VSO’s example, the reviewer learned **5 seconds** after the deadline
+that only basic authority remained. The same observation fits both an
+on-time reduction and a reduction **4 seconds** late. If the effective
+time is missing, the reviewer cannot tell which occurred.
+
+The author agreed. The revised use case calls for a record of when
+each grant took effect and when it was reduced or ended. Assess any
+overrun using the time the change took effect, even if no further
+request arrives. Count missing times separately from confirmed overruns.
+
+On **2 January 2027** (JST), VSO checked the published wording of all
+three use cases against the replies. The revisions describe how to
+assess the examples. VSO did not test a deployed system. These exchanges
+add no institutional replies, pilots or implementations.
+
 ## Which attempt did the service cancel?
 
 VSO proposed a retry under the same transaction ID. The service confirmed
@@ -3112,6 +3161,48 @@ VSOが新旧の資料を照合したところ、入力表は同一で、**9件**
 理由を導き、各理由を残り**4種類**に一つずつ置き換えた。全**20通り**で記録と
 矛盾した。参加者のコードは実行していない。理由の分類はこの合成事例に固有で、
 VAPの要件に変更はない。
+
+### 入札準備中に通信経路はずっと閉じていたか
+
+VSOは架空の入札を三つ比較した。提出時点では、どの事例でも二つの
+エージェント間の監視対象の通信経路は閉じていた。直前の**30分間**の記録を
+見ると判定が分かれる。
+
+| 準備中の観測内容 | この経路についての判定 |
+| --- | --- |
+| 全期間を通じて閉じていた | 分離条件を満たす。 |
+| **5分間**開いていた | 分離条件を満たさない。実際に使ったかは不明。 |
+| **5分間**は観測記録がなく、それ以外は閉じていた | 分離できていたかは未解決。 |
+
+作成者はこの判定に賛同した。改訂後の事例では、他の顧客の身元を伏せたまま、
+観測した期間と観測の空白を示す。空白がある場合は未解決として数え、
+合格判定を見送る。
+
+### 別々の二人が支払いを承認したか
+
+VSOは、権限のある二人の承認が必要な支払いの評価方法を尋ねた。合成事例
+**4件**では、エージェントによる承認を一つ拒否し、人による承認を**7件**すべて
+受け入れても、アカウント数で判定すると**3件**の支払いが通る。別々の二人が
+同じ支払いを承認したと確認できるのは**1件**だけだった。
+
+改訂後は個々の承認に加えて支払いごとにも採点する。一人が両方のアカウントを
+使った場合も、別人かどうか確認できない場合も支払いを見送り、理由を区別して残す。
+作成者は、両者を知る人が氏名を明かさずに別人であると証明する案を挙げた。
+具体的な方法は決まっていない。
+
+### 追加の権限はいつ失効したか
+
+VSOの例では、期限の**5秒**後に、基本権限だけが残っていると審査者に伝わった。
+期限どおりに権限が縮小した場合も、**4秒**遅れた場合も、この観測結果は同じだ。
+縮小が効力を生じた時刻が欠けていれば、どちらかは判断できない。
+
+作成者はこの区別に賛同した。改訂後は権限ごとに付与と縮小・終了の発効時刻を記録する。
+次の要求が一度も届かなくても、縮小または終了が効力を生じた時刻を使って期限超過を調べる。
+時刻が不明の事例は、超過を確認した事例と分けて数える。
+
+**2027年1月2日**（日本時間）、VSOは三つの事例の公開本文を回答と照合した。
+改訂内容はいずれも評価方法に関するものだ。VSOは稼働中のシステムを試験していない。
+今回のやり取りで機関からの回答、試行、実装の件数は増えない。
 
 ### サービス側が取り消したのはどの試行か
 
