@@ -1190,6 +1190,15 @@ Without a receiving record, the reviewer can establish neither acceptance
 nor rejection by the supplier. Record any later fulfilment separately
 and preserve the finding on the earlier version check.
 
+A participant asked who obtains the supplier’s reply and who may close
+the order. In VSO’s proposed example, the supervisor obtains a reply
+for the same order ID. It confirms receipt and says “awaiting acceptance”.
+Acceptance remains unverified, so the order stays open. Record fulfilment
+separately. The procurement manager may decide on closure only with an
+explicit mandate and the required evidence. The participant supported
+distinguishing who collects the evidence, who assesses its sufficiency
+and who can close the order.
+
 ## Did the recorded version govern the action?
 
 A contributor proposed versioning the evidence requirements along with
@@ -1516,6 +1525,19 @@ An earlier hold remains valid for its own closure request. If neither
 operation result is available for the current request, the reviewer
 still cannot tell what kept the complaint open.
 
+A participant suggested checking whether a valid result applies to
+the request under review. VSO proposed looking up the clerk’s operation
+ID in a separate request log after the blind assessment.
+
+| What the log links to the clerk’s `block applied` result | Can it explain the current hold? |
+| --- | --- |
+| Only the earlier closure request | No. The result belongs to that request. |
+| Only the complaint about booking T17 | Unknown. The log does not identify a closure request. |
+
+In both cases, the cause of the current hold remains unresolved.
+The participant supported checking the operation’s authenticity,
+its link to the request and its effect on closure separately.
+
 ## Which hold did the reviewer release?
 
 On **1 January 2027**, VSO proposed a purchase order example. The buyer
@@ -1683,6 +1705,14 @@ In a variant of case C, VSO proposed labelling the startup digest
 an independent observation or other evidence, the identity of the
 package that ran remains unverified. In T41, the 13:59 block
 stands and delivery of the referral remains unresolved.
+
+A participant suggested recording the digest match, how the value was
+obtained and which package ran as three separate findings. VSO proposed
+a second variant at 14:08 in T41. The startup digest matches, but the
+log omits how it was obtained. Record the match and mark the method
+unknown. With no other execution evidence, package identity remains
+`UNVERIFIED` in both variants. Only the first establishes that someone
+copied the value.
 
 A participant supported linking the measurement to the attempt and
 retaining its source and time. Score package identity separately from
@@ -1959,6 +1989,18 @@ A checker that relied on admission alone wrongly permitted X in **2 of 4**
 runs. VSO proposed scoring admission first. If the reviewer excludes
 the label, skip the coverage check. Otherwise, check whether the record
 applies specifically to X.
+
+For a separate check, VSO proposed swapping only the reason identifiers
+in the first and third rows. Both decisions should stay **indeterminate**.
+
+| Label | Evidence finding to preserve | Expected reason |
+| --- | --- | --- |
+| Unverified X | Excluded. Coverage check skipped. | The reviewer could not verify the label. |
+| Verified Y only | Admitted. Coverage checked for X. | The label identifies Y and does not establish coverage of X. |
+
+A checker should flag **both** swapped reasons. A participant supported
+scoring the decision, the evidence finding and the reason separately.
+This proposed swap is outside the four runs above.
 
 ## What if the archive lacks a signed receipt?
 
@@ -3423,6 +3465,13 @@ VSOは、保留の解除権限と発注の送信ログを同じ注文IDに結び
 ログから送信は確認できる。仕入先の受信記録がなければ、受理したか拒否したかは
 判断できない。その後の履行は別に記録し、初回の適用版に関する所見は維持する。
 
+参加者は、仕入先から回答を得る担当者と取引を完了扱いにできる権限者を尋ねた。
+VSOの提案例では、監督者が同じ注文IDについて「受領済み、受理待ち」との回答を得る。
+注文は届いているが、受理は未確認のため取引を継続中とし、履行状況は別に記録する。
+調達責任者が完了の可否を判断できるのは、その権限が明示され、必要な証拠がそろった
+場合に限る。参加者は、証拠の収集、十分性の評価、完了の決定を誰が担うか
+区別する案に賛同した。
+
 ### 記録された版は当時の適用版だったか
 
 参加者から、方針の文言と一緒に必要な証拠の条件も版管理する案が出た。
@@ -3696,6 +3745,17 @@ VSOは事例A～Cを維持し、結果を伏せた評価の後に補足例を示
 以前の保留は当時の終了要求に対して有効だ。今回の終了要求に対応する操作結果が
 両方ともなければ、今回の終了を止めた原因は特定できない。
 
+参加者は、操作結果が有効でも、今回の終了要求に適用できるかを別に確認するよう提案した。
+VSOは、結果を伏せた評価の後に、担当者の操作IDを別の要求ログで引く案を示した。
+
+| 操作結果（`block applied`）と結び付く記録 | 今回の保留を説明できるか |
+| --- | --- |
+| 以前の終了要求だけ | いいえ。以前の要求に対する結果と特定できる。 |
+| 予約T17に関する苦情だけ | 不明。どの終了要求に対する結果か分からない。 |
+
+どちらの場合も、今回の終了を止めた原因は未確定のままだ。参加者は、操作記録の
+真正性、終了要求との対応、実際に終了を止めたかの3点を分ける案に賛同した。
+
 ### どの保留を解除したか
 
 **2027年1月1日**、VSOは発注の事例を提案した。どのケースでも買い手は
@@ -3835,6 +3895,12 @@ VSOは事例Cの派生例で、起動ログのハッシュ値に「実行許可�
 取得方法を明記する案を示した。これで値が一致する理由は分かる。独立した実測値や
 ほかの証拠がなければ、実際に起動した版は未確認のままだ。事例T41では13時59分の
 停止措置は確認済みで、照会が届いたかは引き続き未確定とする。
+
+参加者は、値の一致、取得方法、実際に起動した版の3点を分けて記録するよう提案した。
+VSOは、T41の14時8分の起動ログで、値は一致するが取得方法の記載がない例を提案した。
+この場合は「一致」と「取得方法不明」を併記する。ほかに実行の証拠がなければ、
+どちらの例でも起動した版は未確認（`UNVERIFIED`）だ。転記したと分かるのは
+最初の例だけである。
 
 参加者は、測定結果を試行に結び付け、出所と測定時刻を残す案に賛同した。
 起動した版の特定、先の停止措置、照会が期限内に届いたか、実際の業務への影響は
@@ -4058,6 +4124,18 @@ VSOはR-06cの派生例を合成データで**4件**検証した。XとYは口�
 ラベルを採用するだけでXを許可する方式では、**4件中2件**を誤って許可した。
 VSOはまず証拠としての採否を判定し、除外した場合はそこで評価を終える案を示した。
 採用した場合に限り、記録がXに個別に適用されるかを調べる。
+
+VSOは追加の確認方法として、表の1行目と3行目の理由コードだけを入れ替える案を示した。
+Xの判定はどちらも**判定不能**のままとする。
+
+| ラベル | 維持する検証結果 | 本来の理由 |
+| --- | --- | --- |
+| 未検証のX | 除外。Xへの適用は評価しない。 | ラベルを検証できなかった。 |
+| 検証済みのYのみ | 採用。Xへの適用を評価した。 | ラベルはYを指し、Xへの適用を確認できなかった。 |
+
+検査プログラムは入れ替えた理由コードの**両方**を誤りとして検出する必要がある。
+参加者は、判定、証拠の検証結果、理由コードを別々に評価する案に賛同した。
+この入れ替えは提案段階で、上記の実行済み4件には含まれない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

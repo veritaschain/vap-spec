@@ -1816,6 +1816,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#残るリスクを引き受ける権限はあったか)).
   [Which rule did the check apply?](./disclosures/2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply)
   After a fresh check passes, can the investigator lift the hold on this order?
+  A supplier can confirm receipt while acceptance is still pending.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 replays gave permit. Without the approval history, 1 decision remained indeterminate.
@@ -1843,7 +1844,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Checking the inputs matched all four expected outcomes. What shows that the decision maker used them?
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定時に確認記録を読めたか)).
   [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
-  Match each operation result to the same closure request before attributing the block.
+  A separate log may rule out an earlier hold or leave the request unidentified.
+  Either way, the cause of the current hold can remain open.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#苦情対応の終了を止めたのは何か)).
   [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
   A participant reported checking four ledger scenarios. The conversion check still needs the source files.
@@ -1862,7 +1864,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   A late report of an earlier pass led to two incorrect releases in a local replay.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの試験結果で出荷を判断するか)).
   [Which revision actually started?](./disclosures/2026-12-16-vap-enquiries.md#which-revision-actually-started)
-  A startup log can repeat the approved digest without measuring the package that ran.
+  A matching digest can be a known copy or have an unknown source.
+  Neither alone identifies the package that ran.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#実際に起動したのはどの版か)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
@@ -1904,6 +1907,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#理由コードを伏せても記録から判定理由が分かるか)).
   [Did the label cover this payment?](./disclosures/2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment)
   Relying on admission alone wrongly permitted the payment in 2 of 4 cases.
+  A proposed follow-up swaps two reasons while the decisions stay the same.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline

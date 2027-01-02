@@ -42,6 +42,20 @@ A and B passed. In B, the reviewer correctly reported that the grant’s status 
 In `B_copied_receipt`, the reviewer treated the receipt time as the effective time of revocation. Only the retrospective check failed.
 As [VSO noted in reply](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302586283), the issuer’s evidence and both release decisions were identical in B and the control.
 
+## Four proposed checks for existing cases
+
+On 2 January 2027, Dr. Islam Gouda and VSO discussed how a reviewer
+could distinguish cases with the same apparent outcome. These are
+proposals within four existing discussions. Dr. Gouda supported each
+refinement in the follow-ups linked in the last column.
+
+| Discussion | Dr. Gouda’s observation | VSO’s proposed check | Follow-up |
+| --- | --- | --- | --- |
+| WG0 #20 | [Separate the digest value from how it was obtained.](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8302684927) | [Compare a known copy with an entry that omits the acquisition method.](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8302797884) | [Keep the two explanations separate even when identity remains unverified.](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8302859322) |
+| WG0 #86 | [Identify who obtains the supplier’s response and who can close the order.](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8302704566) | [Keep an order open when the supplier confirms receipt but has yet to accept it.](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8302795403) | [Separate evidence collection, assessment and closure authority.](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8302821758) |
+| WG0 #106 | [Check which request a valid operation result covers.](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8302717145) | [Trace the operation ID to an earlier request or only to the complaint.](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8302798941) | [Check the operation, the request link and the cause separately.](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8302872194) |
+| WG2 #33 | [Distinguish exclusion from an unsuccessful coverage check.](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8302582876) | [Swap only the reason identifiers for the unverified X and verified Y-only labels.](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8302796544) | [Score the decision, evidence finding and reason separately.](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8302834538) |
+
 ## Public discussion index
 
 The first column links to VSO contributions in 31 public discussions.
@@ -97,6 +111,9 @@ The linked replays use synthetic inputs. They establish no production deployment
 
 [公開資料への反映状況](#where-others-used-the-proposals)と[31件の公開討議へのリンク](#public-discussion-index)を上にまとめました。
 1月2日に続報があった11件の討議は、表の右端から公開返信と日英の解説を確認できます。
+
+[Islam Gouda博士とVSOが議論した4件の確認案](#four-proposed-checks-for-existing-cases)では、起動時の値の取得方法、注文の受領と受理、保留の対象となった終了要求、支払いの判定理由を取り上げました。いずれも既存の事例への提案です。表の右端から、各案に賛同したGouda博士のコメントを確認できます。
+
 WG2のD5向け共同執筆の合意は当事者間のものです。正式な役割の割当やD5への収録は未確認です。
 Theme 1の事例はD2の候補です。候補質問13は先方が記載の意向を示した段階です。
 
