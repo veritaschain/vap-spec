@@ -1867,6 +1867,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which ranges can four requests identify?](./disclosures/2026-12-16-vap-enquiries.md#which-ranges-can-four-requests-identify)
   The four requests identify each example range uniquely. Across all 861 intervals they yield 15 patterns.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#四つの要求量でどの区間を特定できるか)).
+  [What does a dispatch count miss?](./disclosures/2026-12-16-vap-enquiries.md#what-does-a-dispatch-count-miss)
+  Discarding accepted progress changed two blocks to indeterminate. The total stayed at two dispatches in 12 tests.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#実行件数だけでは何を見落とすか)).
   [Which test should govern release?](./disclosures/2026-12-16-vap-enquiries.md#which-test-should-govern-release)
   A late report of an earlier pass led to two incorrect releases in a local replay.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの試験結果で出荷を判断するか)).
