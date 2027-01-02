@@ -1,0 +1,39 @@
+{
+  "reports": [
+    {"id":"R1","record":"construction","point":"Grid-4","depth_m":42},
+    {"id":"R2","record":"construction","point":"Grid-4","depth_m":42},
+    {"id":"R3","record":"alteration","point":"Grid-4","depth_m":55},
+    {"id":"R4","record":"test","point":"Grid-9","depth_m":55},
+    {"id":"R5","record":"construction","point":"Grid-4","depth_m":60},
+    {"id":"R6","record":"decommissioning","point":"Grid-4","depth_m":42}
+  ],
+  "links": [
+    {"id":"A","pair":["R1","R3"],"relation":"same","seen":2,"basis":"Alteration cites the original well on R1"},
+    {"id":"B","pair":["R1","R2"],"relation":"distinct","seen":3,"basis":"Site inventory identifies two separate wells"},
+    {"id":"C","pair":["R3","R4"],"relation":"same","seen":4,"basis":"Survey correction and test refer to the altered well"},
+    {"id":"D","pair":["R2","R5"],"relation":"distinct","seen":4,"basis":"Replacement register distinguishes the old and new wells"},
+    {"id":"E","pair":["R2","R6"],"relation":"same","seen":5,"basis":"Closure report identifies the original well on R2"},
+    {"id":"F","pair":["R1","R4"],"relation":"distinct","seen":6,"basis":"A second inventory disputes the test attribution"},
+    {"id":"G","pair":["R4","R1"],"relation":"same","seen":7,"basis":"Later review repeats the original attribution"}
+  ],
+  "cases": [
+    {"pair":["R1","R2"],"at":1,"expect":["unknown",[]]},
+    {"pair":["R1","R3"],"at":1,"expect":["unknown",[]]},
+    {"pair":["R1","R3"],"at":2,"expect":["same",["A"]]},
+    {"pair":["R1","R2"],"at":3,"expect":["distinct",["B"]]},
+    {"pair":["R2","R3"],"at":3,"expect":["distinct",["A","B"]]},
+    {"pair":["R1","R4"],"at":3,"expect":["unknown",[]]},
+    {"pair":["R1","R4"],"at":4,"expect":["same",["A","C"]]},
+    {"pair":["R1","R5"],"at":4,"expect":["unknown",[]]},
+    {"pair":["R2","R5"],"at":4,"expect":["distinct",["D"]]},
+    {"pair":["R2","R6"],"at":4,"expect":["unknown",[]]},
+    {"pair":["R2","R6"],"at":5,"expect":["same",["E"]]},
+    {"pair":["R5","R6"],"at":5,"expect":["distinct",["D","E"]]},
+    {"pair":["R4","R6"],"at":5,"expect":["distinct",["A","B","C","E"]]},
+    {"pair":["R1","R4"],"at":6,"expect":["conflict",["A","C","F"]]},
+    {"pair":["R1","R4"],"at":7,"expect":["conflict",["A","C","F","G"]]},
+    {"pair":["R3","R2"],"at":7,"expect":["conflict",["A","C","F","G"]]},
+    {"pair":["R5","R6"],"at":7,"expect":["distinct",["D","E"]]},
+    {"pair":["R2","R6"],"at":7,"expect":["same",["E"]]}
+  ]
+}
