@@ -1,0 +1,33 @@
+{
+  "claim": {"employer":"E1", "policy":"A", "workday":"2026-01-08", "searched":"2026-01-20"},
+  "rows": [
+    {"employer":"E1", "policy":"A", "id":"A1", "version":1, "replaces":null, "observed":"2026-01-01",
+     "periods":[["2026-01-01","2026-02-01"]]},
+    {"employer":"E1", "policy":"A", "id":"A2", "version":2, "replaces":"A1", "observed":"2026-01-12",
+     "periods":[["2026-01-01","2026-01-06"]]},
+    {"employer":"E1", "policy":"A", "id":"A3-gap", "version":3, "replaces":"A2", "observed":"2026-01-18",
+     "periods":[["2026-01-01","2026-01-06"],["2026-01-10","2026-02-01"]]},
+    {"employer":"E1", "policy":"A", "id":"A3-back", "version":3, "replaces":"A2", "observed":"2026-01-18",
+     "periods":[["2026-01-01","2026-01-06"],["2026-01-06","2026-02-01"]]}
+  ],
+  "cases": [
+    {"name":"Before correction", "change":{"searched":"2026-01-09"}, "expect":["listed","A1"]},
+    {"name":"Correction first seen", "change":{"searched":"2026-01-12"}, "expect":["unverified","A2"]},
+    {"name":"After correction", "change":{"searched":"2026-01-14"}, "expect":["unverified","A2"]},
+    {"name":"Reinstated from Jan 10", "expect":["unverified","A3-gap"]},
+    {"name":"Reinstated from Jan 6", "backdated":true, "expect":["listed","A3-back"]},
+    {"name":"Current search with gap", "change":{"workday":"2026-01-20"}, "expect":["listed","A3-gap"]},
+    {"name":"Current search with backdating", "backdated":true, "change":{"workday":"2026-01-20"}, "expect":["listed","A3-back"]},
+    {"name":"Last day before gap", "change":{"workday":"2026-01-05"}, "expect":["listed","A3-gap"]},
+    {"name":"First day of gap", "change":{"workday":"2026-01-06"}, "expect":["unverified","A3-gap"]},
+    {"name":"First day after gap", "change":{"workday":"2026-01-10"}, "expect":["listed","A3-gap"]},
+    {"name":"Exclusive end", "change":{"workday":"2026-02-01","searched":"2026-02-01"}, "expect":["unverified","A3-gap"]},
+    {"name":"Missing correction", "omit":"A2", "expect":["incomplete"]},
+    {"name":"Unknown search date", "change":{"searched":null}, "expect":["incomplete"]},
+    {"name":"Invalid workday", "change":{"workday":"2025-02-29"}, "expect":["incomplete"]},
+    {"name":"Future workday", "change":{"searched":"2026-01-07"}, "expect":["incomplete"]},
+    {"name":"Different employer", "change":{"employer":"E2"}, "expect":["unverified"]},
+    {"name":"Different policy", "change":{"policy":"B"}, "expect":["unverified"]},
+    {"name":"Two competing replacements", "both":true, "expect":["conflict"]}
+  ]
+}
