@@ -1,6 +1,7 @@
 # Which receipt checks have the inputs they need?
 
 **19 December 2026** · [日本語](#日本語) · [25–27 December update](#which-bytes-go-into-the-digest)
+· [2 January 2027 acknowledgment](#acknowledgment-in-revision-05)
 
 A receipt can carry two kinds of proof. Inclusion concerns a particular
 signed statement. Consistency asks whether the newer log extends
@@ -232,12 +233,24 @@ Only L and M enter the denominator. Changing M takes agreement from
 **2 of 2** to **1 of 2**. With no shared positions, agreement cannot
 be assessed.
 
-VSO approved the use of the reviewer’s name and affiliation only in
-the proposed acknowledgment for `-05`. It credits these technical
-suggestions and explicitly states that the credit implies no
-endorsement. Publication of the credit remains unconfirmed.
-VSO ran no additional verifier tests. The [enquiry counts][counts]
-remain unchanged.
+## Acknowledgment in revision 05
+
+On **2 January 2027**, VSO checked [Appendix F][wick-credit] of Don Wick’s
+Internet-Draft `draft-wick-ai-inference-receipt-05`. It credits Tokachi Kamimura
+(VeritasChain Standards Organization) for suggesting that reviewers distinguish
+`partial_overlap` from `subset` and use a fixed set of positions to show how
+coverage and value agreement can differ.
+
+[Section 10.6][wick-coverage] calls for separate reporting of coverage and agreement.
+The [worked example in Section 10.6.1][wick-example] uses A, B, C and D in place of
+K, L, M and N above. Both cases compare only B and C. Each result identifies
+A as unassessed and D as extra. Changing only the value at C reduces agreement
+from **2 of 2** to **1 of 2**. Coverage stays `partial_overlap`.
+
+The wording matches the approved text, including the statement that the
+credit implies no endorsement. VSO approved the use of the name and
+affiliation only for this acknowledgment in `-05`. VSO ran no additional
+verifier tests. The [enquiry counts][counts] remain unchanged.
 
 ## Which receipt results can we compare?
 
@@ -370,6 +383,7 @@ VSO prepared this note with AI assistance.
 ### 受領証の検証に必要な照合資料はそろっているか
 
 **2026年12月19日**　[12月25〜27日の追記](#どのバイト列からハッシュ値を計算するか)
+· [2027年1月2日の謝辞掲載](#第05版の謝辞)
 
 一つの受領証に、包含証明と整合性証明の両方が入っているとする。包含証明で確認したいのは、
 特定の署名付き文書がログに含まれるかどうかだ。整合性証明で確認したいのは、過去の項目を変えずに
@@ -576,9 +590,23 @@ VSOは[部分的に重なる2例](#共通の位置で値が一つ異なると何
 分母に入るのはLとMだけだ。Mの値を変えると一致は**2か所中2か所**から
 **2か所中1か所**に変わる。共通の位置がなければ一致は評価できない。
 
-VSOは、草案 `-05` の謝辞として提示された文面に限り、レビュー担当者の氏名と所属の掲載を許可した。
-文案は技術的な提案への謝意を示し、推奨を意味しないと明記している。
-実際の掲載は未確認だ。今回のやり取りで検証ソフトの追加実行はなく、[照会集計][counts-ja]も変わらない。
+### 第05版の謝辞
+
+**2027年1月2日**、VSOはDon Wick氏のインターネットドラフト
+`draft-wick-ai-inference-receipt-05` の[付録F][wick-credit]に、
+上村十勝（Tokachi Kamimura、VeritasChain Standards Organization）への謝辞が掲載されたことを確認した。
+謝辞は、部分的な重なり（`partial_overlap`）と部分集合（`subset`）を区別し、
+位置を固定した例で照合範囲と値の一致度の違いを示すという提案に触れている。
+
+[第10.6節][wick-coverage]では、照合範囲と値の一致度を分けて報告するよう求めている。
+[第10.6.1節の例][wick-example]では、上のK・L・M・NにそれぞれA・B・C・Dが対応する。
+照合するのはBとCだけで、どちらの結果にもAは未評価、Dは比較対象だけにあると明記されている。
+Cの値だけを変えると、一致は**2か所中2か所**から**2か所中1か所**に減る。
+照合範囲の関係は `partial_overlap` のままだ。
+
+掲載文は承認した文面と一致し、謝辞は推奨を意味しないと明記している。
+VSOが氏名と所属の掲載を許可したのは `-05` のこの謝辞に限る。
+検証ソフトの追加実行はなく、[照会集計][counts-ja]も変わらない。
 
 ### 受領証の検証結果はどこまで比較できるか
 
@@ -678,6 +706,9 @@ VSOはデータを受領し、各事例の参照先に該当する受領証が�
 
 VSOがAIの補助を受けてこの記録を作成した。
 
+[wick-credit]: https://www.ietf.org/archive/id/draft-wick-ai-inference-receipt-05.html#appendix-F-5
+[wick-coverage]: https://www.ietf.org/archive/id/draft-wick-ai-inference-receipt-05.html#section-10.6
+[wick-example]: https://www.ietf.org/archive/id/draft-wick-ai-inference-receipt-05.html#section-10.6.1
 [counts]: 2026-12-16-vap-enquiries.md#how-to-read-the-figures
 [counts-ja]: 2026-12-16-vap-enquiries.md#照会を始めた日ごとの集計
 [report]: ../maintenance/2026-12-17/registration-check-reporting.md#one-report-for-both-cases
