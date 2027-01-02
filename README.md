@@ -1978,7 +1978,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Appendix F of revision 05 credits Tokachi Kamimura (VSO) for proposing a way to separate coverage from value agreement.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#第05版の謝辞)).
   [Which receipt results can we compare?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-receipt-results-can-we-compare)
-  Distinguish a failed comparison from a check that never ran. Confirm the inputs before comparing runs.
+  Roberto Locatelli’s pq-scitt replay covers K1 and K2 on macOS only.
+  VSO could compare Receipt calculations for 19 of 24 supplemental cases. The report remains uncounted.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#受領証の検証結果はどこまで比較できるか)).
   [What does a match establish?](./disclosures/2026-12-19-vap-receipt-inputs.md#what-does-a-match-establish)
   Matching statuses and values alone leaves agreement on reason codes unknown.

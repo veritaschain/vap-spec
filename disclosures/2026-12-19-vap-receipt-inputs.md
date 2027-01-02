@@ -254,31 +254,46 @@ verifier tests. The [enquiry counts][counts] remain unchanged.
 
 ## Which receipt results can we compare?
 
-On **31 December 2026**, an external reviewer reported using a separate
-verifier on VCP examples. The reviewer reported matching roots for the
-original pair of receipts. In a different set, **3** receipts passed
-the digest and signature checks. For a fourth, the digest differed and
-the verifier stopped before checking the signature. Record that signature
-as **not checked**. The reviewer did not assess key authorisation or
-log consistency.
+On **31 December 2026**, [Roberto Locatelli][pq-report] reported using
+pq-scitt 0.6.0, a separately written verifier, on VSO’s Receipt examples.
+On **2 January 2027**, he [published the saved macOS output][pq-output]
+and corrected the platform coverage. The macOS runs included K1 and K2.
+He reports that an earlier Linux script produced only the last 29 of the
+31 lines. No separate Linux transcript was supplied.
 
-For **24** supplemental cases, VSO calculated SHA-256 over the repository
-bytes of `replay/additional/generate.py` in the receipt proposal at
-`vcp-spec` revision `32776ffd`. The result differed from the digest in
-the report. This leaves the source of the inputs unresolved. It does
-not establish that the generated cases differ. Compare the actual
-input files before drawing conclusions about those cases. VSO checked
-the generator file only and did not run the external verifier.
+[VSO checked the transcript][pq-reply] against the pinned files. The
+31 lines total 2,668 bytes and match the reported SHA-256
+(`136f8a81…d78d`). VSO did not run pq-scitt.
 
-A separate public comment on the proposed counting criteria raised a
-related question. Which checks ran in each attempt? For example, if a
-report describes **2** runs but provides files only for the first,
-identify the run those files support. List expected, completed and
-skipped checks for each run. Preserve any disagreement between runs
-even when they share a single entry.
+| Inputs | Comparison with VSO’s records |
+| --- | --- |
+| K1 and K2 | Both roots match the expected root on macOS. |
+| 24 supplemental cases | All 14 valid cases passed and all 5 invalid cases were refused. For the remaining 5, VSO recorded `not_checked`. |
+| I, M and M1only | All three passed with root R4. |
+| Mtwo | The digest differed. pq-scitt stopped before the signature check. |
+| C34 alone | The verifier did not support this consistency-only check. |
 
-These are **2** public comments. Email notifications add no further
-reports. The [enquiry counts][counts] and proposed criteria are unchanged.
+For the five CX-08 cases, Locatelli attributes three refusals to encoding
+and one to a missing payload. Only `nonminimal_tag` reached the Receipt
+signature check in his account. VSO stopped at the input check for all
+five, leaving **19 of 24** supplemental results available for comparison.
+
+**Correction to the input comparison.** VSO initially compared the
+reporter’s digest with the generator script (`a51ea1ae…c319`).
+[The reported digest][pq-input] matches the **generated file**
+(`7b18cf71…006d`, 64,518 bytes). The [dated comparison][pq-note]
+gives the full digests, fixture revisions and stopping points.
+
+A [separate comment on 31 December][pq-skipped] asked how to report
+skipped checks. If a report describes two runs but supplies files for
+only one, identify which run the files support. For each run, list the
+planned, completed and skipped checks and preserve any differences.
+
+The new output supplements Locatelli’s report, one of the two original public comments.
+Email notifications add no reports. This replay remains **received, not counted**
+while the [counting criteria][pq-counts] are under discussion.
+The [enquiry counts][counts] are unchanged. Key authorisation, service
+trust and log consistency remain outside this comparison.
 
 ## What does a match establish?
 
@@ -610,25 +625,39 @@ VSOが氏名と所属の掲載を許可したのは `-05` のこの謝辞に限�
 
 ### 受領証の検証結果はどこまで比較できるか
 
-**2026年12月31日**、外部の検証者から、別の検証ソフトでVCPの事例を調べたとの報告があった。
-報告によると、元の一組の受領証ではルート値が想定と一致した。別の組では**3件**が
-ダイジェスト照合と署名検証の両方に通った。残る一件ではダイジェストが一致せず、
-署名検証に進む前に処理が止まった。この署名は**未検証**と記録する。
-鍵の使用権限とログの整合性は比較の対象外だった。
+**2026年12月31日**、[Roberto Locatelli氏][pq-report]は、独自に実装した検証ソフト
+pq-scitt 0.6.0でVSOの受領証の例を検証したと報告した。
+**2027年1月2日**、同氏は[保存していたmacOSの出力を公開し、環境別の実行範囲を訂正した][pq-output]。
+K1とK2を含む31行はmacOSの結果だ。Linuxでは以前のスクリプトを使い、末尾の29行だけが
+得られたという。Linuxの出力は別途提供されていない。
 
-追加の**24例**について、VSOは `vcp-spec` の版 `32776ffd` にある受領証提案の
-`replay/additional/generate.py` をリポジトリに保存されたバイト列のまま読み、SHA-256を計算した。
-結果は報告中の値と異なった。入力の生成元が同じかどうかは未確認であり、
-生成した事例自体に差があるとも断定できない。この部分を評価するには、実際に使った入力ファイルを照合する必要がある。
-VSOが確認したのは生成用ファイルだけで、外部の検証ソフトは実行していない。
+[VSOは公開された出力を指定の版のファイルと照合した][pq-reply]。
+31行の出力は2,668バイトで、SHA-256は報告値（`136f8a81…d78d`）と一致した。
+VSOはpq-scittを実行していない。
 
-集計基準案に対する別の公開コメントは、各回で実施した検査の範囲を取り上げた。
-例えば**2回**の実行報告に初回のファイルしか添付されていなければ、その資料が裏付けるのは初回だと明示する。
-予定した検査、実施した検査、省略した検査を実行ごとに記録する。
-同じ項目にまとめる場合でも、実行ごとの結果の食い違いを残す。
+| 対象 | VSOの記録との照合結果 |
+| --- | --- |
+| K1とK2 | macOSで両方のルート値が想定と一致した。 |
+| 追加24例 | 有効な14例はすべて通過し、無効な5例はすべて拒否された。残る5例はVSO側で `not_checked` となった。 |
+| I、M、M1only | 3件とも通過し、ルート値はR4と一致した。 |
+| Mtwo | ダイジェストが一致せず、pq-scittは署名検証の前に停止した。 |
+| C34単体 | 検証ソフトが整合性だけを調べる検査に対応していなかった。 |
 
-公開コメントは**2件**で、メール通知は別の報告に数えない。
-[照会集計][counts-ja]と集計基準案に変更はない。
+Locatelli氏の説明によると、CX-08の5例のうち3例は符号化の検査で、1例はペイロードの欠落で停止した。
+受領証の署名検証まで進んだのは `nonminimal_tag` だけだ。VSO側は5例とも入力検査で停止したため、
+受領証の計算結果を比較できるのは追加**24例中19例**となる。
+
+**入力の照合に関する訂正**　VSOは当初、報告値を生成スクリプトのダイジェスト（`a51ea1ae…c319`）と比較していた。
+[報告値が一致したのは生成後のファイル][pq-input]（`7b18cf71…006d`、64,518バイト）だ。
+[照合記録][pq-note]にダイジェストの全文、使用した版、処理の停止箇所を示した。
+
+[12月31日の別のコメント][pq-skipped]では、省略した検査をどう示すかが話題になった。
+2回の実行報告に片方のファイルしか添付されていない場合は、どちらの実行を裏付けるかを明示する。
+各回で予定した検査、実施した検査、省略した検査を記録し、実行間の違いも残す。
+
+今回の訂正は当初の公開コメント2件のうち1件の補足だ。メール通知は別の報告に数えない。
+[集計基準案][pq-counts]は検討中で、今回の報告は**受領済み・未計上**とする。
+[照会集計][counts-ja]に変更はない。鍵の使用権限、サービスの信頼性、ログの整合性は今回の比較対象外だ。
 
 ### 一致したと言える範囲はどこまでか
 
@@ -706,6 +735,13 @@ VSOはデータを受領し、各事例の参照先に該当する受領証が�
 
 VSOがAIの補助を受けてこの記録を作成した。
 
+[pq-report]: https://github.com/veritaschain/vcp-spec/issues/37#issuecomment-8250672689
+[pq-output]: https://github.com/veritaschain/vcp-spec/issues/37#issuecomment-8305082137
+[pq-reply]: https://github.com/veritaschain/vcp-spec/issues/37#issuecomment-8305159741
+[pq-input]: https://github.com/veritaschain/vcp-spec/issues/37#issuecomment-8303802096
+[pq-note]: https://github.com/veritaschain/vcp-spec/blob/361fa8deab0796d641c242158c65a36844954183/docs/scitt-receipt-replay-2026-12-31.md
+[pq-skipped]: https://github.com/veritaschain/vap-spec/issues/271#issuecomment-8249601507
+[pq-counts]: https://github.com/veritaschain/vap-spec/issues/271
 [wick-credit]: https://www.ietf.org/archive/id/draft-wick-ai-inference-receipt-05.html#appendix-F-5
 [wick-coverage]: https://www.ietf.org/archive/id/draft-wick-ai-inference-receipt-05.html#section-10.6
 [wick-example]: https://www.ietf.org/archive/id/draft-wick-ai-inference-receipt-05.html#section-10.6.1
