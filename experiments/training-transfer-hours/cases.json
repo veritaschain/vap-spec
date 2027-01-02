@@ -1,0 +1,34 @@
+{
+  "base": {
+    "sourceHours": 300,
+    "acceptedViaB": 200,
+    "newAtB": 120,
+    "totalAtB": 320,
+    "acceptedDirect": 150,
+    "newAtC": 80,
+    "unit": "school-hour",
+    "overlap": null
+  },
+  "cases": [
+    {"name":"Two routes, no cross-reference","set":{},"expect":["range",400,500]},
+    {"name":"Smallest possible overlap","set":{"overlap":50},"expect":["exact",500]},
+    {"name":"Shared training identified","set":{"overlap":100},"expect":["exact",450]},
+    {"name":"All direct hours already credited","set":{"overlap":150},"expect":["exact",400]},
+    {"name":"Less overlap than the source permits","set":{"overlap":49},"expect":["conflict"]},
+    {"name":"More overlap than the direct award","set":{"overlap":151},"expect":["conflict"]},
+    {"name":"Direct award pending","set":{"acceptedDirect":null},"expect":["incomplete"]},
+    {"name":"Explicit zero direct award","set":{"acceptedDirect":0},"expect":["exact",400]},
+    {"name":"No credit via B","set":{"acceptedViaB":0,"totalAtB":120},"expect":["exact",350]},
+    {"name":"All original hours via B","set":{"acceptedViaB":300,"totalAtB":420},"expect":["exact",500]},
+    {"name":"B subtotal differs from transcript","set":{"totalAtB":321},"expect":["conflict"]},
+    {"name":"New hours cannot be verified","set":{"newAtB":null},"expect":["incomplete"]},
+    {"name":"Source total unavailable","set":{"sourceHours":null},"expect":["incomplete"]},
+    {"name":"Apprentice hours require a separate evaluation","set":{"unit":"mixed"},"expect":["unit-review"]},
+    {"name":"More hours claimed than recorded","set":{"acceptedDirect":301},"expect":["conflict"]},
+    {"name":"Two awards could be disjoint","set":{"acceptedDirect":60},"expect":["range",400,460]},
+    {"name":"Disjoint awards established","set":{"acceptedDirect":60,"overlap":0},"expect":["exact",460]},
+    {"name":"Equal awards with different possible content","set":{"acceptedDirect":200},"expect":["range",400,500]},
+    {"name":"A transcript with no local hours at B","set":{"newAtB":0,"totalAtB":200},"expect":["range",280,380]},
+    {"name":"Known direct award, local hours at C pending","set":{"newAtC":null},"expect":["incomplete"]}
+  ]
+}

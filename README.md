@@ -445,6 +445,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Three schools, two routes for the same training hours](./disclosures/2027-01-02-vap-training-transfer-hours.md)
+  Work out why 550 hours cannot be correct and which records would settle the total.
+  ([日本語](./disclosures/2027-01-02-vap-training-transfer-hours.md#日本語) · [20 cases](./experiments/training-transfer-hours/cases.json) · [Checker](./experiments/training-transfer-hours/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-training-transfer-hours.md#enquiry-results) cover 51 enquiries in three countries.
+
 - [One tank is listed as closed. Which one?](./disclosures/2027-01-02-vap-tank-record-scope.md)
   See when a facility count can identify a tank and when a reviewer must leave the question open.
   ([日本語](./disclosures/2027-01-02-vap-tank-record-scope.md#日本語) · [20 cases](./experiments/tank-record-scope/cases.json) · [Checker](./experiments/tank-record-scope/check.mjs))
