@@ -1,0 +1,501 @@
+{
+  "B01-ten-generations": {
+    "historical": "VALID",
+    "closed": "VALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "VALID"
+    ]
+  },
+  "B02-two-valid-alternatives": {
+    "historical": "VALID",
+    "closed": "VALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "VALID",
+      "VALID"
+    ]
+  },
+  "B03-invalid-branch-valid-alternative": {
+    "historical": "VALID",
+    "closed": "VALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID",
+      "VALID"
+    ]
+  },
+  "B04-unresolved-branch-valid-alternative": {
+    "historical": "VALID",
+    "closed": "VALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE",
+      "VALID"
+    ]
+  },
+  "B05-all-selected-invalid": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID",
+      "INVALID"
+    ]
+  },
+  "B06-no-valid-unresolved": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID",
+      "INDETERMINATE"
+    ]
+  },
+  "B07-missing-terminal": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B08-missing-middle": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B09-missing-observation": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B10-root-missing": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INDETERMINATE",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B11-root-byte-mismatch": {
+    "historical": "INVALID",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INVALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B12-original-altered": {
+    "historical": "INVALID",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INVALID",
+    "routes": [
+      "INVALID",
+      "INVALID"
+    ]
+  },
+  "B13-original-missing": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INDETERMINATE",
+    "routes": [
+      "INDETERMINATE",
+      "INDETERMINATE"
+    ]
+  },
+  "B14-optional-invalid-node": {
+    "historical": "VALID",
+    "closed": "VALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "VALID"
+    ]
+  },
+  "B15-hash-renewal-too-late": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B16-partial-scope": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B17-cutover-upper-only": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B18-cutover-mismatch": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B19-unknown-key-loss": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INDETERMINATE",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B20-terminal-revoked": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B21-wrong-observer-binding": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B22-contradictory-observation-order": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B23-exact-hash-loss-boundary": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B24-missing-observer-key": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INDETERMINATE",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B25-observer-loss": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INDETERMINATE",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B26-missing-context-pin": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "INDETERMINATE",
+    "pack": "INDETERMINATE",
+    "root": "INDETERMINATE",
+    "routes": []
+  },
+  "B27-wrong-context-pin": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "INVALID",
+    "pack": "INDETERMINATE",
+    "root": "INDETERMINATE",
+    "routes": []
+  },
+  "B28-prohibited-hash-change": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B29-wrong-holder-role": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B30-policy-digest-mismatch": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B31-predecessor-bytes-mismatch": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B32-no-upper-bound": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B33-observation-after-assessment": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B34-reversed-observation": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B35-proof-only-terminal-retired-hash": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B36-other-genesis": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B37-root-only-historical-direct": {
+    "historical": "VALID",
+    "closed": "VALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "VALID"
+    ]
+  },
+  "B38-missing-and-mismatch": {
+    "historical": "INVALID",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INVALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B39-duplicate-pack-member": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "INVALID",
+    "root": "INDETERMINATE",
+    "routes": []
+  },
+  "B40-bounded-inventory": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "INDETERMINATE",
+    "root": "INDETERMINATE",
+    "routes": []
+  },
+  "B41-missing-terminal-key": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B42-terminal-signature-tamper": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B43-observer-signature-tamper": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B44-unknown-hash-loss": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "INDETERMINATE",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B45-both-route-terminals-missing": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE",
+      "INDETERMINATE"
+    ]
+  },
+  "B46-cycle-alias": {
+    "historical": "INDETERMINATE",
+    "closed": "INVALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INVALID"
+    ]
+  },
+  "B47-depth-limit": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE"
+    ]
+  },
+  "B48-unaccepted-sha512-context": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "INDETERMINATE",
+    "pack": "INDETERMINATE",
+    "root": "INDETERMINATE",
+    "routes": []
+  },
+  "B49-depth-boundary-valid": {
+    "historical": "VALID",
+    "closed": "VALID",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "VALID"
+    ]
+  },
+  "B50-missing-and-invalid-alternatives": {
+    "historical": "INDETERMINATE",
+    "closed": "INDETERMINATE",
+    "context": "VALID",
+    "pack": "VALID",
+    "root": "VALID",
+    "routes": [
+      "INDETERMINATE",
+      "INVALID"
+    ]
+  }
+}
