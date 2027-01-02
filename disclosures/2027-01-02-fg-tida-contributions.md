@@ -69,6 +69,9 @@ The three policies above still made 3, 4 and 5 decision errors respectively.
 Checking each finding against the original evidence caught exactly the two altered rows.
 The [pinned Gist](https://gist.github.com/veritaschain/2300f796adc7e787938441fbbc7ca860/59f8fed75f4ebaa0efcc7855ecf05fb7b3e64092) contains the Python script and six rows per trial, 12 in all.
 
+On 2 January 2027, [Junseong Park reported](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8305532237) that he independently reran VSO’s `check_swap.py` for the test that swapped two version findings.
+He compared the output with the published `results.csv` using `diff -u` and found an exact match across all 12 rows and 15 columns.
+
 ## WG2 issue 37 across 861 integer intervals
 
 In a [synthetic check for WG2 issue 37](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8302430695), VSO tested all 861 integer intervals `0 ≤ L ≤ U ≤ 40` for the number of units an earlier request could ultimately consume. The cumulative limit was 60 units, with 10 reserved elsewhere. Each request started from the same saved state for that interval.
@@ -101,6 +104,9 @@ was three seconds old, beyond the two-second limit. The one-second-old report be
 Both runs retained `[0, 40]`, returned `indeterminate` and recorded zero entries for B.
 Checking the timestamps and attempt IDs caught both incorrect reasons.
 The [pinned Gist](https://gist.github.com/veritaschain/e763d6d5a60f5805ebfe18bac102a5b4/1fbf5ad3676a8027eb481240a99b79af7188394a) contains the Python script, two baseline rows and two altered rows.
+
+On 2 January 2027, [Junseong Park reported](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8305544837) that he independently reran VSO’s `check_swap.py` for the test that swapped two exclusion reasons at B = 11.
+He compared the output with the published `results.csv` using `diff -u` and found an exact match across all 4 rows and 24 columns.
 
 ## Four proposed checks for existing cases
 
@@ -350,6 +356,9 @@ AとBは合格しました。Bでは、証拠から10時時点の状態を確定
 元の証拠と行ごとに照合すると、入れ替えた2行だけで誤りを検出できました。
 [公開Gistの固定版](https://gist.github.com/veritaschain/2300f796adc7e787938441fbbc7ca860/59f8fed75f4ebaa0efcc7855ecf05fb7b3e64092)に、Pythonスクリプトと交換前後の各6行、計12行のCSVを収録しています。
 
+2027年1月2日、[Junseong Park氏は版の照合結果を入れ替える試験を独立に追試したと報告しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8305532237)。
+VSOの `check_swap.py` の出力を公開済みの `results.csv` と `diff -u` で比較し、全12行・15列が完全に一致したことを確認しました。
+
 ### WG2 #37で検証した861通りの整数区間
 
 [WG2 #37の合成試験](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8302430695)で、VSOは先行する要求Aが最終的に消費し得る量を `0 ≤ L ≤ U ≤ 40` の整数区間で表し、全861通りを調べました。累積上限は60、別件の予約量は10です。各区間で同じ初期状態に戻してから、要求量を一つずつ試しました。
@@ -381,6 +390,9 @@ AとBは合格しました。Bでは、証拠から10時時点の状態を確定
 どちらも保持した区間は `[0, 40]`、最終判定は `indeterminate`（判定不能）で、Bの記録は0件でした。
 報告時刻と試行IDを照合すると、除外理由の誤りを2件とも検出できました。
 [公開Gistの固定版](https://gist.github.com/veritaschain/e763d6d5a60f5805ebfe18bac102a5b4/1fbf5ad3676a8027eb481240a99b79af7188394a)に、Pythonスクリプトと交換前後の各2行、計4行のCSVを収録しています。
+
+2027年1月2日、[Junseong Park氏はB = 11で除外理由を入れ替える試験を独立に追試したと報告しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8305544837)。
+VSOの `check_swap.py` の出力を公開済みの `results.csv` と `diff -u` で比較し、全4行・24列が完全に一致したことを確認しました。
 
 ---
 
