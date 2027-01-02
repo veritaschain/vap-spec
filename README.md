@@ -445,6 +445,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Who called the bids for lot 17?](./disclosures/2027-01-02-vap-auction-records.md)
+  Compare a licence, a schedule and the sale log. Check which record supports each name.
+  ([日本語](./disclosures/2027-01-02-vap-auction-records.md#日本語) · [16 cases](./experiments/auction-records/cases.json) · [Checker](./experiments/auction-records/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-auction-records.md#enquiry-results) cover 45 enquiries in four countries.
+
 - [One transfer, two reports. What did the payment cover?](./disclosures/2027-01-01-vap-remittance-allocation.md)
   Follow a receipt through two report revisions. Replay the same evidence under a different allocation rule.
   ([日本語](./disclosures/2027-01-01-vap-remittance-allocation.md#日本語) · [22 cases](./experiments/remittance-allocation/cases.json) · [Checker](./experiments/remittance-allocation/check.mjs))
