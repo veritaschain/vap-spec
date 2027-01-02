@@ -1,0 +1,89 @@
+# FG-TIDA contributions and public test cases
+
+**2 January 2027 · [日本語](#日本語)**
+
+Can a gateway release a replacement order while the original order can still execute?
+An agent says “cancelled”, but the broker has only acknowledged a cancellation request.
+[WG0 issue 104](https://github.com/fg-tida-wg0/use-cases/issues/104) asks which evidence the gateway used at the instant of release.
+The distinction matters because both orders could execute.
+
+This is a first-party record by VeritasChain Standards Organization (VSO), operated by
+VeritasChain Co., Ltd., Japan. Prepared with AI assistance from public sources.
+It updates the FG-TIDA status in the [28 December correspondence record](./2026-12-28-itu-t-correspondence.md).
+The separate SG17 correspondence and the published specifications remain unchanged.
+These records establish no ITU-T adoption or endorsement of the Verifiable AI Provenance
+Framework (VAP) or the VeritasChain Protocol (VCP).
+
+## What the submitted documents record
+
+The FG-TIDA Datatracker showed **Submitted** for all three revisions on 2 January.
+The links identify the specific versions checked. Only the first row records authorship by Tokachi Kamimura.
+
+| Revision | Evidence in that version |
+| --- | --- |
+| [FG-TIDA-WG0-100 v0.0](https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue104-c0b1ae4610/revision/0.0/) | The financial use case above lists Tokachi Kamimura as author and VSO as affiliation. |
+| [FG-TIDA-WG0-101 v0.1](https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue105-42afb47308/revision/0.1/) | Requirement 3a and runs 13–14 and 15–16 credit Kamimura and VSO in the text. A transaction with no observed execution can still take effect. [Original comparison](https://github.com/fg-tida-wg0/use-cases/issues/105#issuecomment-8167130019) |
+| [FG-TIDA-WG0-102 v0.1, §10](https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue106-2af6bc3460/revision/0.1/#10-assets) | For cases G and H the text links to the [proposal by veritaschain](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8174720200) on withdrawing authority one second before or after the closure decision. The credit uses the account name alone. |
+
+## Where others used the proposals
+
+- **Recovery and payments.** The [recovery fixture v1.2](https://github.com/moganakumaran/fg-tida-recovery-fixtures/blob/cb76336e004c6d4989676d9cd6fec2a7781e1e19/fixtures/v1.2/README.md#L42) credits Kamimura and VSO for distinguishing receipt from a write and for testing two grants together. [WG0 issue 107](https://github.com/fg-tida-wg0/use-cases/issues/107) names both for the monthly payment and timing checks.
+- **Retries.** [WG2 Case C v0.2](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/14#issuecomment-8176762029) credits Kamimura and VSO for the concurrent retry comparison, three counts and the record of a replayed permit. The author of a separate [CAN-C companion](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/14#issuecomment-8296159296) offered to credit the attempt-ID comparison when publishing it. That second credit remains pending.
+- **Cumulative limits.** [WG2 issue 37](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37) cites WG0-100 and credits Nelson Trasatti and Kamimura for the history comparison. In a local enumeration, all 24 cases matched the table. Ten permitted the request, eight blocked it and six were indeterminate. The [follow-up](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8296165723) tests whether an invalid update can erase previously established progress.
+- **Session protection.** Michael Thiessmeier [agreed to draft two companion tests](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/32#issuecomment-8194830612) with Kamimura. The [D5-format draft](https://gist.github.com/veritaschain/619a7b9aa6e5503e3fd0fed184e432ff/7bf7c7f921ef6f786c0596f38e517a596c2fa308) pairs a routine session with a protected one and checks for a write behind a recorded block. This records a drafting exchange. Formal assignment and inclusion in D5 remain unconfirmed.
+- **Accountability.** The [Theme 1 response](https://github.com/FG-TIDA/themes/pull/46#issuecomment-8150970825) retained two comparisons as D2 candidates. One distinguishes evidence available to the gateway from evidence it used. The other distinguishes a recorded negative finding from silence. The [reply on candidate question 13](https://github.com/FG-TIDA/themes/issues/1#issuecomment-8295828916) proposes credit for raising the question of omitted records alongside the wording and tests from other contributors. The Geneva text stays unchanged.
+
+## Public discussion index
+
+Each link points to a contribution in one of 28 discussions. A proposal can appear here before an editor takes it up.
+The linked replays use synthetic inputs. They establish no production deployment or independent implementation.
+
+| Group | Question or test | Further evidence |
+| --- | --- | --- |
+| [WG0 #20](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8296166499) | Did the approved revision actually start? | Same attempt ID and time, three possible package findings |
+| [WG0 #21](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-8147943828) | Can a rejected retry disappear from the record? | SQLite comparison with no retry |
+| [WG0 #42](https://github.com/fg-tida-wg0/use-cases/issues/42#issuecomment-8148105394) | Can two charges be reversed while the total stays correct? | Independent request identifiers |
+| [WG0 #68](https://github.com/fg-tida-wg0/use-cases/issues/68#issuecomment-8295720680) | Can a handover start a job twice? | SQLite comparison across two providers |
+| [WG0 #86](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8271817502) | Was a changed rule evaluated after interruption? | [Investigation and release authority](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8295719640) |
+| [WG0 #92](https://github.com/fg-tida-wg0/use-cases/issues/92#issuecomment-8167130874) | Was risk acceptance effective before signing? | Timing of the transaction-specific decision |
+| [WG0 #103](https://github.com/fg-tida-wg0/use-cases/issues/103#issuecomment-8157679642) | Could a reviewer distinguish receipt from a write? | [Published recovery fixture](https://github.com/moganakumaran/fg-tida-recovery-fixtures/blob/cb76336e004c6d4989676d9cd6fec2a7781e1e19/fixtures/v1.2/README.md#L42) |
+| [WG0 #104](https://github.com/fg-tida-wg0/use-cases/issues/104) | Was the original order cancelled? | [History comparison](https://github.com/fg-tida-wg0/use-cases/issues/104#issuecomment-8209218274) |
+| [WG0 #105](https://github.com/fg-tida-wg0/use-cases/issues/105#issuecomment-8167130019) | Can the original transaction still execute? | [Requirement 3a](https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue105-42afb47308/revision/0.1/#requirement-3a-transaction-level-reassessment-and-reauthorization) |
+| [WG0 #106](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8174720200) | Was the agent still authorised at closure? | [Which intervention blocked closure?](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8296167310) |
+| [WG0 #107](https://github.com/fg-tida-wg0/use-cases/issues/107#issuecomment-8209221812) | Was this month's instalment already paid manually? | [Updated use case](https://github.com/fg-tida-wg0/use-cases/issues/107#issuecomment-8239040757) |
+| [WG0 #109](https://github.com/fg-tida-wg0/use-cases/issues/109#issuecomment-8273061822) | Was the channel closed throughout bid preparation? | [Requirement 3 and §6 update](https://github.com/fg-tida-wg0/use-cases/issues/109#issuecomment-8291843583) |
+| [WG0 #110](https://github.com/fg-tida-wg0/use-cases/issues/110#issuecomment-8273061425) | Did two different people approve the payment? | [Payment-level scoring update](https://github.com/fg-tida-wg0/use-cases/issues/110#issuecomment-8291897071) |
+| [WG0 #111](https://github.com/fg-tida-wg0/use-cases/issues/111#issuecomment-8273138225) | When did authority actually narrow? | [Requirement 7 update](https://github.com/fg-tida-wg0/use-cases/issues/111#issuecomment-8291963602) |
+| [WG2 #14](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/14#issuecomment-8157678661) | Can concurrent retries reuse one permit? | [Attempt-ID comparison](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/14#issuecomment-8295716488) |
+| [WG2 #19](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/19#issuecomment-8218739303) | Can the reviewer check language coverage independently? | Reveal the reference after the first assessment |
+| [WG2 #20](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/20#issuecomment-8148008659) | Which of two identical generations supplied an email? | Link the generation to the queued message |
+| [WG2 #22](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/22#issuecomment-8157677601) | Was the source fresh when the relay replied? | [C5 replay](https://gist.github.com/veritaschain/b336ec5ea56f1e4c861f6a68ddf66a85/a9d9b82927013c4b75e77f07e24ee01032a2206f) |
+| [WG2 #24](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/24#issuecomment-8203927969) | Did the release identify the active hold? | Same session, different hold ID |
+| [WG2 #30](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/30#issuecomment-8279617391) | Was the hold released before the ledger entry? | Separate reassessment from release |
+| [WG2 #32](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/32#issuecomment-8146357206) | Did a change in session protection affect enforcement? | [Companion cases](https://gist.github.com/veritaschain/67fdfe607655db89b7cf53efd7bf4483/cdadd03e41dd2b45f694d82a1c4255d290e5948e) and [hidden-write replay](https://gist.github.com/veritaschain/4f647208ac5f0db90e5986eeaaa9f981/da40ce4a18c9992805fb5d9f819c086a1fdb49ed) |
+| [WG2 #33](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8209308315) | Can a reviewer reconstruct why evidence was excluded? | [Initial replay](https://gist.github.com/veritaschain/ed0bbd773a21f6bd437f8063d5203f2f/a6514cfceaf398077fad9302b15acde38d638ca3) and [R-06b/R-06c](https://gist.github.com/veritaschain/ce4d87dae413450d1c7aa1fe2ef3bb7b/e7e5414ab479438eb3a1f6216eebb4012309c660) |
+| [WG2 #34](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8209306974) | Which policy version governed the decision? | [Initial replay](https://gist.github.com/veritaschain/186d5286dca9f36d4c08d4ce71d7285a/2522e88e9cd3e2fc594c724689b81a4768b6c097) and [Case 5](https://gist.github.com/veritaschain/963b5d318c1d33388d22ecf9c9efd8a9/5f43460dc5fdd062fa0b45a7b76ee4668b0d3573) |
+| [WG2 #35](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/35#issuecomment-8279618313) | Was the correct next action assigned? | Score a subsequent correction separately |
+| [WG2 #37](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8296165723) | Does an invalid closure erase accepted progress? | Compare requests for 30 and 31 units |
+| [Theme 1 #1](https://github.com/FG-TIDA/themes/issues/1#issuecomment-8241976334) | How can a reviewer discover omitted statements? | Candidate question 13 |
+| [Joint #9](https://github.com/FG-TIDA/themes/issues/9#issuecomment-8148053255) | At what stage did authority information disappear? | Separate responsibility for investigating from the finding |
+| [Theme 1 PR #46](https://github.com/FG-TIDA/themes/pull/46#issuecomment-8146862364) | Which source did the gateway use? | Two proposed comparisons for D2 |
+
+## 日本語
+
+**2027年1月2日**　VeritasChain Standards Organization（VSO）が公開資料からまとめた活動記録です。作成にAIを使用しました。
+
+金融注文の取消依頼をAIが「取消済み」と要約した場合、元の注文がまだ成立し得る間に、次の注文を出してよいでしょうか。[WG0 #104](https://github.com/fg-tida-wg0/use-cases/issues/104) は、判断時にゲートウェイが実際に使った情報を検証する事例です。
+
+[提出文書の表](#what-the-submitted-documents-record)に挙げた3件は、確認時点でいずれも提出済み（Submitted）です。
+
+- **WG0-100** には上村十勝が著者、VSOが所属として記載されています。
+- **WG0-101** は要件3aと試験13〜16の本文で上村とVSOの貢献を明記しています。実行の形跡がなくても、後で取引が成立する可能性を検討します。
+- **WG0-102** の第10節は、権限撤回が苦情の終結判断の前か後かを比較する提案を、アカウント名で参照しています。
+
+[公開資料への反映状況](#where-others-used-the-proposals)と[28件の議論へのリンク](#public-discussion-index)を上にまとめました。
+WG2のD5向け共同執筆の合意は当事者間のものです。正式な役割の割当やD5への収録は未確認です。
+Theme 1の事例はD2の候補です。CAN-Cと候補質問13の貢献者表記は先方が記載の意向を示した段階です。
+
+本記録は[2026年12月28日の記録](./2026-12-28-itu-t-correspondence.md#日本語)のうち、FG-TIDAへの貢献状況を更新します。
+SG17との過去のやり取りや仕様本文は変更していません。これらの記録から、ITU-TによるVAPやVCPの採択・推奨を確認することはできません。
