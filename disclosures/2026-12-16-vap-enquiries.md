@@ -1330,11 +1330,18 @@ report and differ only in how the reviewer interprets it.
 | `B_copied_receipt` | Same as B | Claims revocation came later by treating 10:05 as the effective time | Fail |
 
 VSO reran its AI-assisted Python example and reproduced all **3** CSV
-rows byte for byte. Only the retrospective check fails in the last
-row. The example assumes the event order and complete independent
+rows byte for byte.
+
+On 2 January 2027, a participant
+[reported an exact CSV match](./2027-01-02-fg-tida-contributions.md#external-rerun-of-the-rb3-payment-example)
+after running the same script with Python 3.12.16 on Linux. A and B
+passed. In `B_copied_receipt`, only the retrospective check failed.
+Both release decisions stayed the same across all three cases.
+
+The example assumes the event order and complete independent
 observation of **zero handoffs** to the executor. Neither release
-decision starts execution. This local check adds no institutional
-reply, independent implementation or pilot.
+decision starts execution. These runs add no institutional reply,
+independent implementation or pilot.
 
 ## Which attempt did the service cancel?
 
@@ -3536,10 +3543,16 @@ VSOの例では、期限の**5秒**後に、基本権限だけが残っている
 | `B_copied_receipt` | Bと同じ | 受信時刻の10時5分を発効時刻に転記し、取消しは10時より後と判断 | 不合格 |
 
 VSOはAIの支援を受けて作成したPythonの検証例を再実行し、公開したCSVの
-**3行すべて**とバイト単位で一致する結果を得た。最後の行で不合格となるのは
-事後評価だけだ。出来事の順序と、独立した観測者が全期間を通じて執行先への
-引き渡し**0件**を確認したことは、この例の前提である。どちらの判定でも執行は
-始まらない。この検証で機関からの回答、独立実装、試行の件数は増えない。
+**3行すべて**とバイト単位で一致する結果を得た。
+
+2027年1月2日、参加者が同じスクリプトをLinux上のPython 3.12.16で実行し、
+[CSVが完全に一致したと報告した](./2027-01-02-fg-tida-contributions.md#rb3の支払指図の再現報告)。
+AとBは合格し、`B_copied_receipt` では事後評価だけが不合格になった。
+初回と再試行の引き渡し判定は3例とも同じだった。
+
+出来事の順序と、独立した観測者が全期間を通じて執行先への引き渡し**0件**を
+確認したことは、この例の前提である。どちらの判定でも執行は始まらない。
+今回の再実行で機関からの回答、独立実装、試行の件数は増えない。
 
 ### サービス側が取り消したのはどの試行か
 

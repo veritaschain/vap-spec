@@ -34,6 +34,14 @@ The links identify the specific versions checked. Only the first row records aut
 - **Session protection.** Michael Thiessmeier [agreed to draft two companion tests](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/32#issuecomment-8194830612) with Kamimura. The [D5-format draft](https://gist.github.com/veritaschain/619a7b9aa6e5503e3fd0fed184e432ff/7bf7c7f921ef6f786c0596f38e517a596c2fa308) pairs a routine session with a protected one and checks for a write behind a recorded block. This records a drafting exchange. Formal assignment and inclusion in D5 remain unconfirmed.
 - **Accountability.** The [Theme 1 response](https://github.com/FG-TIDA/themes/pull/46#issuecomment-8150970825) retained two comparisons as D2 candidates. One distinguishes evidence available to the gateway from evidence it used. The other distinguishes a recorded negative finding from silence. The [reply on candidate question 13](https://github.com/FG-TIDA/themes/issues/1#issuecomment-8295828916) proposes credit for raising the question of omitted records alongside the wording and tests from other contributors. The Geneva text stays unchanged.
 
+## External rerun of the RB3 payment example
+
+On 2 January 2027, [Cullen Meyers reported](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302435714) independently rerunning VSO’s script for all three cases at [revision `685c6da92653`](https://gist.github.com/veritaschain/92b7bee0162fe32aaa8ad34460d03cb0/685c6da926532bbbc48ff09fbc3ae95432855c57) with Python 3.12.16 on Linux. The CSV output matched the published file exactly.
+
+A and B passed. In B, the reviewer correctly reported that the grant’s status at 10:00 could not be established.
+In `B_copied_receipt`, the reviewer treated the receipt time as the effective time of revocation. Only the retrospective check failed.
+As [VSO noted in reply](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302586283), the issuer’s evidence and both release decisions were identical in B and the control.
+
 ## Public discussion index
 
 The first column links to VSO contributions in 31 public discussions.
@@ -46,7 +54,7 @@ The linked replays use synthetic inputs. They establish no production deployment
 | [WG0 #20](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8296166499) | Did the approved revision actually start? | Same attempt ID and time, three possible package findings · [Source of the startup digest](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8301870508) ([EN](./2026-12-16-vap-enquiries.md#which-revision-actually-started) / [日本語](./2026-12-16-vap-enquiries.md#実際に起動したのはどの版か)) |
 | [WG0 #21](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-8147943828) | Can a rejected retry disappear from the record? | SQLite comparison with no retry |
 | [WG0 #42](https://github.com/fg-tida-wg0/use-cases/issues/42#issuecomment-8148105394) | Can two charges be reversed while the total stays correct? | Independent request identifiers |
-| [WG0 #58](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8301073080) | Was the grant already revoked when the bank deferred payment? | [Scoring uncertainty](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302101973) · [Three separate findings](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302104355) · [VSO reply](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302274312) · [Python and CSV](https://gist.github.com/veritaschain/92b7bee0162fe32aaa8ad34460d03cb0/685c6da926532bbbc48ff09fbc3ae95432855c57) ([EN](./2026-12-16-vap-enquiries.md#was-the-grant-already-revoked-at-the-first-decision) / [日本語](./2026-12-16-vap-enquiries.md#初回の判定時に委任はすでに取り消されていたか)) |
+| [WG0 #58](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8301073080) | Was the grant already revoked when the bank deferred payment? | [Scoring uncertainty](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302101973) · [Three separate findings](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302104355) · [VSO reply](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302274312) · [Python and CSV](https://gist.github.com/veritaschain/92b7bee0162fe32aaa8ad34460d03cb0/685c6da926532bbbc48ff09fbc3ae95432855c57) · [External rerun](#external-rerun-of-the-rb3-payment-example) ([EN](./2026-12-16-vap-enquiries.md#was-the-grant-already-revoked-at-the-first-decision) / [日本語](./2026-12-16-vap-enquiries.md#初回の判定時に委任はすでに取り消されていたか)) |
 | [WG0 #68](https://github.com/fg-tida-wg0/use-cases/issues/68#issuecomment-8295720680) | Can a handover start a job twice? | SQLite comparison across two providers |
 | [WG0 #86](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8271817502) | Was a changed rule evaluated after interruption? | [Investigation and release authority](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8295719640) · [Dispatch and supplier acceptance](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8301871781) ([EN](./2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply) / [日本語](./2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)) |
 | [WG0 #92](https://github.com/fg-tida-wg0/use-cases/issues/92#issuecomment-8167130874) | Was risk acceptance effective before signing? | Timing of the transaction-specific decision |
@@ -94,6 +102,17 @@ Theme 1の事例はD2の候補です。候補質問13は先方が記載の意向
 
 1月2日公開の[CAN-C v0.1](https://github.com/moganakumaran/fg-tida-recovery-fixtures/blob/56154ee2fc3df804aa67cdcf83d84ca243fd53ab/CAN-C-v0.1/README.md#L45)は、試行IDの比較とCAN-Cの命名について上村とVSOを明記しました。
 [WG2 #36の提案版v0.3](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/36)も、実行履歴の比較、受領だけを確認できる対照例、権限の組み合わせを入れ替える試験について上村とVSOを明記しています。追加試験は既存の採点の対象外です。
+
+### RB3の支払指図の再現報告
+
+2027年1月2日、[Cullen Meyers氏がWG0 #58で再現結果を報告しました](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302435714)。
+VSOが公開した[検証コード（版 `685c6da92653`）](https://gist.github.com/veritaschain/92b7bee0162fe32aaa8ad34460d03cb0/685c6da926532bbbc48ff09fbc3ae95432855c57)をLinux上のPython 3.12.16で独自に再実行し、3例のCSVが公開版と完全に一致したとのことです。
+
+AとBは合格しました。Bでは、証拠から10時時点の状態を確定できないと正しく判断しました。
+受信時刻を取消しの発効時刻として扱った `B_copied_receipt` だけが事後評価で不合格になりました。
+[VSOの返信](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302586283)では、Bとこの対照例で発行者の証拠も初回と再試行の引き渡し判定も同じだった点を確認しました。
+
+---
 
 本記録は[2026年12月28日の記録](./2026-12-28-itu-t-correspondence.md#日本語)のうち、FG-TIDAへの貢献状況を更新します。
 SG17との過去のやり取りや仕様本文は変更していません。これらの記録から、ITU-TによるVAPやVCPの採択・推奨を確認することはできません。
