@@ -1,0 +1,37 @@
+{
+  "register": [
+    {"issuer":"N","unit":"07","design":"D","group":"G"},
+    {"issuer":"N","unit":"08","design":"D","group":"G"},
+    {"issuer":"S","unit":"07","design":"D","group":"H"}
+  ],
+  "documents": [
+    {"issuer":"N","id":"P1","unit":"07"},
+    {"issuer":"N","id":"P2","unit":"07","replaces":"P1"},
+    {"issuer":"N","id":"P3","unit":"07"},
+    {"issuer":"N","id":"P4","unit":"08"},
+    {"issuer":"S","id":"P1","unit":"07"},
+    {"issuer":"N","id":"P5","group":"G"}
+  ],
+  "cases": [
+    {"name":"Full file","expect":{"documents":6,"units":3,"lineages":4,"unresolved":["N/P5"]}},
+    {"name":"Register alone","keep":[],"expect":{"documents":0,"units":0,"lineages":0,"unresolved":[]}},
+    {"name":"Original","keep":[0],"expect":{"documents":1,"units":1,"lineages":1,"unresolved":[]}},
+    {"name":"Exact copy","keep":[0,0],"expect":{"documents":1,"units":1,"lineages":1,"unresolved":[]}},
+    {"name":"Reissue","keep":[0,1],"expect":{"documents":2,"units":1,"lineages":1,"unresolved":[]}},
+    {"name":"New lineage on same unit","keep":[0,1,2],"expect":{"documents":3,"units":1,"lineages":2,"unresolved":[]}},
+    {"name":"Shared design and group","keep":[0,3],"expect":{"documents":2,"units":2,"lineages":2,"unresolved":[]}},
+    {"name":"Same numbers in two registers","keep":[0,4],"expect":{"documents":2,"units":2,"lineages":2,"unresolved":[]}},
+    {"name":"Group only","keep":[5],"expect":{"documents":1,"units":0,"lineages":0,"unresolved":["N/P5"]}},
+    {"name":"Design only","keep":[],"add":{"issuer":"N","id":"P6","design":"D"},"expect":{"documents":1,"units":0,"lineages":0,"unresolved":["N/P6"]}},
+    {"name":"Unit identified","keep":[0,1,2,3,4],"add":{"issuer":"N","id":"P5","unit":"08","group":"G"},"expect":{"documents":6,"units":3,"lineages":5,"unresolved":[]}},
+    {"name":"Unknown unit","keep":[],"add":{"issuer":"N","id":"P6","unit":"09"},"expect":{"documents":1,"units":0,"lineages":0,"unresolved":["N/P6"]}},
+    {"name":"Predecessor only in another register","keep":[1,4],"expect":{"documents":2,"units":1,"lineages":1,"unresolved":["N/P2"]}},
+    {"name":"Second reissue","keep":[0,1],"add":{"issuer":"N","id":"P6","unit":"07","replaces":"P2"},"expect":{"documents":3,"units":1,"lineages":1,"unresolved":[]}},
+    {"name":"Same ID with two units","add":{"issuer":"N","id":"P1","unit":"08"},"expect":{"error":"conflict"}},
+    {"name":"Reissue changes unit","keep":[0],"add":{"issuer":"N","id":"P6","unit":"08","replaces":"P1"},"expect":{"error":"conflict"}},
+    {"name":"Wrong group","add":{"issuer":"N","id":"P6","unit":"07","group":"H"},"expect":{"error":"conflict"}},
+    {"name":"Circular reference","keep":[1],"add":{"issuer":"N","id":"P1","unit":"07","replaces":"P2"},"expect":{"error":"conflict"}},
+    {"name":"Conflicting successors","add":{"issuer":"N","id":"P6","unit":"07","replaces":"P1"},"expect":{"error":"conflict"}},
+    {"name":"Missing issuer","add":{"id":"P7","unit":"07"},"expect":{"error":"incomplete"}}
+  ]
+}
