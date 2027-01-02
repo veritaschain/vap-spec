@@ -266,6 +266,13 @@ Compare six synthetic handoffs. Track the original receipt, attempts and balance
 [Which approval did the gate check? / ゲートはどの承認書を調べたか](./experiments/ltep/ca01/paired-runs.md)
 Review two runs before revealing which one supplied the approval. Check the destination records for an actual start.
 
+[The Log Says “Denied.” Did the AI Model Start Anyway?](https://www.cybersecurity-insiders.com/the-log-says-denied-did-the-ai-model-start-anyway/)
+(Cybersecurity Insiders, 1 January 2027) explains VSO’s [offline CA01 experiment](./experiments/ltep/ca01/first-party-results.md#execution-evidence).
+Omit the last observation on the queued route and two trials look identical. In one the model never started. In the other it started late.
+The article describes the existing experiment and adds no independent run.
+
+拒否を記録した後、モデルは起動したか。VSOの模擬試験では、キュー経由の処理の最後の観測を除くと、起動を止めた場合と遅れて起動した場合を区別できません。
+
 [A signed refusal arrived. Did the edit happen?](./experiments/publication-review/for-review/refusals.md)
 Trace the local decision and both write routes. Score later corrections separately from first answers.
 [Worked examples](./disclosures/2027-01-01-vap-refusal-review.md) ·
@@ -329,6 +336,9 @@ One report covers two automated runs of the supplied code. Neither run tested a 
 [What counts as a run?](./disclosures/2026-12-29-vcp-kit-runs.md#what-counts-as-a-run)
 Keep plans, attempts and reported results distinct, including attempts that stop before the tests.
 ([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#実行予定と実行結果をどう区別するか)).
+[How did the first runs differ from later runs?](./disclosures/2026-12-29-vcp-kit-runs.md#what-did-the-first-comparisons-show)
+Python counted cases and Go counted values. Only a later Python run matched every expected result.
+([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#初回の比較で何が分かったか)).
 
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
@@ -443,12 +453,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [The guesthouse qualifies. Is its meter on that tariff?](./disclosures/2027-01-01-vap-tariff-eligibility.md)
   Check registration, use and assignment separately. See what changes when a record covers a different meter.
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#日本語) · [24 cases](./experiments/tariff-eligibility/cases.json) · [Checker](./experiments/tariff-eligibility/check.mjs))
-  [Enquiry results](./disclosures/2027-01-01-vap-tariff-eligibility.md#enquiry-results) cover 29 contacts in three countries.
+  [Enquiry results](./disclosures/2027-01-01-vap-tariff-eligibility.md#enquiry-results) cover 29 contacts in three countries. Two contacts sent three replies, including one correction.
   [Has the proposed category been approved?](./disclosures/2027-01-01-vap-tariff-eligibility.md#has-the-proposed-category-been-approved)
-  A published order covers the category. Does it resolve the filing that staff described?
+  The order covers the category for the year in question. The pending proposal is for the following year.
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#提案された料金区分は承認されたか)).
   [Which supplier served this location?](./disclosures/2027-01-01-vap-tariff-eligibility.md#which-supplier-served-this-location)
-  Staff at 2 of 29 contacts replied. The boundaries at the time of the order remain unconfirmed.
+  The boundaries at the time of the order remain unconfirmed.
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#この場所にはどの事業者が供給していたか)).
 
 - [Which tariff sheet applied on the day of service?](./disclosures/2027-01-01-vap-tariff-timeline.md)
@@ -1866,7 +1876,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Matching statuses and values alone leaves agreement on reason codes unknown.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#一致したと言える範囲はどこまでか)).
   [What should an uncounted review disclose?](./disclosures/2026-12-19-vap-receipt-inputs.md#what-should-an-uncounted-review-disclose)
-  A proposal asks reviewers to say where they used AI and who takes responsibility for the findings.
+  Identify who checked the files, how AI helped and which questions the checks left open.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#集計対象外のレビューで何を開示するか)).
   [Which comparisons require every proof to match?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-comparisons-require-every-proof-to-match)
   Compare a mixed set of inclusion proofs with several consistency proofs for different earlier roots.
