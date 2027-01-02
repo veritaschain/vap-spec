@@ -448,6 +448,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Six documents. How many equipment records can we identify?](./disclosures/2027-01-02-vap-equipment-and-certificates.md)
+  Trace a reissued certificate, separate two issuers’ use of the same number and flag a group-only reference.
+  ([日本語](./disclosures/2027-01-02-vap-equipment-and-certificates.md#日本語) · [20 cases](./experiments/equipment-and-certificates/cases.json) · [Checker](./experiments/equipment-and-certificates/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-equipment-and-certificates.md#enquiry-results) cover 53 offices in six countries and territories.
+
 - [A dam’s impact class changed. Did an inspection find a change too?](./disclosures/2027-01-02-vap-impact-and-condition.md)
   Check which entry supports a sentence about the latest inspection and when that evidence became available.
   ([日本語](./disclosures/2027-01-02-vap-impact-and-condition.md#日本語) · [18 cases](./experiments/impact-and-condition/cases.json) · [Checker](./experiments/impact-and-condition/check.mjs))
