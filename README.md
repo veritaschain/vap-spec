@@ -1816,7 +1816,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   VSO reproduced the false match and tested a one-second delay.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
   [Could the decision maker read the confirmation in time?](./disclosures/2026-12-16-vap-enquiries.md#could-the-decision-maker-read-the-confirmation-in-time)
-  Checking the decision inputs matched all four expected outcomes. Each timestamp rule matched two.
+  Checking the inputs matched all four expected outcomes. What shows that the decision maker used them?
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定時に確認記録を読めたか)).
   [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
   Match each operation result to the same closure request before attributing the block.
@@ -1826,7 +1826,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   VSO proposed using the same held entry for each release check after recovery of the original notice.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの保留を解除したか)).
   [Does the next action address the finding?](./disclosures/2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding)
-  Preserve the original assignment, the later correction and the status of the work.
+  The required referral was missing at assignment. Five minutes later it was pending and still unsent.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)).
   [What survives a report for the wrong attempt?](./disclosures/2026-12-16-vap-enquiries.md#what-survives-a-report-for-the-wrong-attempt)
   After 20 units of confirmed progress, a request for 30 remains uncertain and 31 exceeds the limit.
@@ -1835,7 +1835,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   A late report of an earlier pass led to two incorrect releases in a local replay.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの試験結果で出荷を判断するか)).
   [Which revision actually started?](./disclosures/2026-12-16-vap-enquiries.md#which-revision-actually-started)
-  Compare an independent startup measurement with the approved package for that attempt.
+  A startup log can repeat the approved digest without measuring the package that ran.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#実際に起動したのはどの版か)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.

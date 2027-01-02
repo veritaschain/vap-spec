@@ -1184,6 +1184,10 @@ stays on hold. A participant supported recording the delegation, the
 release decision, execution and the supplier’s response separately.
 Neither case changes the finding about the earlier check.
 
+VSO proposed a further check after an authorised release. If the
+dispatch log confirms transmission and the supplier’s records are
+unavailable, record dispatch as confirmed and acceptance as unverified.
+
 ## Did the recorded version govern the action?
 
 A contributor proposed versioning the evidence requirements along with
@@ -1398,6 +1402,11 @@ snapshot before drawing a conclusion about availability. If the order
 remains unclear, identify who will reconcile the records and who may
 decide how to handle the remaining risk.
 
+VSO proposed two cases in which the confirmation was readable before
+the retry decision at second 10. Only the first decision record cites
+it as a reason. Both cases establish availability. In the second,
+whether the decision maker relied on the confirmation remains unresolved.
+
 ## What kept the complaint open?
 
 VSO proposed checking an agent’s authority to close a complaint when
@@ -1449,6 +1458,10 @@ found the block already in place. Swap those results and the attribution
 reverses. Withhold both results and the cause remains open. A participant
 supported this design and cautioned that an automated block leaves the
 clerk’s ability to intervene in time untested.
+
+VSO proposed showing a successful hold on an earlier closure request
+for the same complaint. If both results for the current request are
+missing, the reviewer still cannot tell what kept the complaint open.
 
 ## Which hold did the reviewer release?
 
@@ -1504,29 +1517,27 @@ an owner is assigned and the case stays open. A confirmed gap in
 authority requires referral for authorisation. Uncertainty about the
 scope of an existing authorisation requires checking the evidence.
 
-Start with the required action in each record, swap only the actions,
-then leave both fields blank. A check for blank fields would miss the
-swap. A participant supported distinguishing an appropriate action,
-a conflicting action and a missing action. Record who owns the work,
-who can close the case and what evidence shows resolution. A referral
-alone leaves the outcome open.
+VSO proposed starting with the required actions, swapping them, then
+leaving both fields blank. A blank-field check misses the swap. A
+participant suggested distinguishing a mismatch between an action and
+a finding from a contradiction between records. Both records can be
+accurate even when the assigned action fails to address the finding.
+Score each action as appropriate, mismatched or missing.
 
-A participant proposed comparing both records immediately after the
-organisation assigns the owner and before either follow-up begins.
-This would let the reviewer assess the action on file at assignment
-even if the owner later corrects it. Another participant supported
-that timing and distinguished the person responsible for the next
-action from the person authorised to close the case. The proposed
-comparison would assess the choice of action at assignment. The reviewer
-would need later evidence to tell whether the action worked. No one
-reported running this comparison.
+In VSO’s example the owner receives an assignment to verify evidence
+even though the reviewer has confirmed a gap in authority. A participant
+agreed that a later correction should preserve the original assessment.
 
-In VSO’s example, someone first assigns evidence verification despite
-a confirmed lack of authority. Five minutes later, they refer the case
-for authorisation. A participant supported keeping the original finding
-of a conflicting assignment. Preserve the correction with its time,
-author and reason, then track whether anyone acted on it. In the other
-case, a referral alone would leave the scope of authorisation unclear.
+| When | What the reviewer can establish |
+| --- | --- |
+| At assignment, before work begins | The assigned action does not address the finding. The required referral is missing. |
+| Five minutes later | The owner assigns the referral. It is now pending. Link the correction to the original entry and record who made it, when and why. |
+| At the latest review | The owner still has to send the referral. |
+
+The pending status belongs only to the later record. In the other case,
+a referral alone would leave the scope of authorisation unclear.
+Identify who owns the next action, who can close the case and what
+evidence would establish resolution. The comparison remains a proposal.
 
 ## What survives a report for the wrong attempt?
 
@@ -1542,7 +1553,11 @@ has already accepted 20 units of irreversible progress and a timely
 completion report arrives for a different attempt.
 
 A participant reported these results from a separate accounting model.
-Each request starts from the state shown in its row.
+VSO proposed restoring the same saved state for each request in a row,
+keeping the separate reservation at 10. The request for 30 distinguishes
+a valid completion report from one for a different attempt when both
+rows include earlier progress. The request for 31 reveals whether the
+earlier progress survived exclusion.
 
 | Evidence for the earlier request | Units still counted | New request for 30 | New request for 31 |
 | --- | --- | --- | --- |
@@ -1573,6 +1588,13 @@ and reason for holding the order. A participant suggested recording
 whether the evidence channel could rule out a newer applicable test.
 If it cannot, the reviewer should flag that gap for reconciliation.
 
+VSO proposed a comparison where the only report received by 11:00 is
+the 09:00 pass. If the tester’s complete history rules out a later
+applicable test, keep the original release decision under the same
+risk acceptance. Otherwise, hold dispatch while someone reconciles the
+history. Identify who checks with the tester and who may then release
+the order.
+
 ## Which revision actually started?
 
 VSO proposed holding the approval, attempt ID and start time fixed.
@@ -1580,6 +1602,11 @@ Compare an independent measurement at startup with the digest of the
 approved revision. A match confirms the revision. A match to the earlier
 blocked package shows that the wrong revision started. Without a
 measurement or other identifying evidence the revision stays unverified.
+
+VSO proposed copying the expected digest from the admission record
+into the startup log. The values agree, but the copy supplies no
+independent observation of what ran. Without other evidence the
+reviewer still cannot identify the package.
 
 A participant supported linking the measurement to the attempt and
 retaining its source and time. Score package identity separately from
@@ -3275,6 +3302,9 @@ VSOは、新版での再審査に合格し、同じ調査担当者が署名し�
 仕入先での処理結果を分けて記録する案に賛同した。どちらのケースでも初回の判定に
 関する所見は変わらない。
 
+VSOは、権限に基づいて保留を解除した後の判定例も提案した。送信ログで発注を
+確認できても仕入先の記録がなければ、送信は確認済み、受理は未確認とする。
+
 ### 記録された版は当時の適用版だったか
 
 参加者から、方針の文言と一緒に必要な証拠の条件も版管理する案が出た。
@@ -3454,6 +3484,10 @@ VSOは、確認記録と判定時の入力を結び付ける記録の例を示�
 利用可能と判断する前に、入力記録に改変がないことと記録時刻を確かめる。前後関係が不明なら、
 記録を照合する担当者と、残るリスクの扱いを決める権限者を明示する。
 
+VSOは、10秒時点の再試行判定に先立ち、どちらも確認記録を読めた2例を提案した。
+一方の判定記録だけがその確認記録を判断の根拠に挙げている。両方とも利用可能だった
+ことは分かるが、もう一方で実際に判断の根拠にしたかは未確定のままとする。
+
 ### 苦情対応の終了を止めたのは何か
 
 VSOは、予約窓口が苦情への対応を終了すると判断する時点で、乗客から委任された
@@ -3497,6 +3531,10 @@ VSOは、二つの介入を同じ秒に記録した3例で、まず共通の資�
 もう一方はすでに保留中だったことを示す。この結果を入れ替えれば原因も逆転し、
 両方の結果を伏せれば原因は未確定のままだ。参加者はこの案に賛同し、自動処理が
 止めた場合には担当者が間に合ったかを評価できないと指摘した。
+
+VSOは、同じ苦情に対する以前の終了要求を担当者が止めた記録を見せる案を加えた。
+今回の終了要求に対応する操作結果が両方ともなければ、今回の終了を止めた原因は
+特定できない。
 
 ### どの保留を解除したか
 
@@ -3543,23 +3581,24 @@ VSOは、仮の規程に基づく二つのケースを提案した。どちら�
 案件を未解決のままとする。権限の不足が判明した場合は承認手続きに回す。
 既存の承認がどこまで及ぶか不明な場合は証拠を確認する。
 
-まず両方に規程どおりの対応を記し、次に対応だけを入れ替え、最後に両方を
-空欄にする。空欄の検出だけでは入れ替えを見逃す。参加者は、対応が適切な
-場合、指摘内容と矛盾する場合、記載がない場合を分ける案に賛同した。
-対応の担当者、案件を終了できる権限者、解決を示す証拠を記録する。
-承認手続きに回しただけでは結果は分からない。
+VSOは、まず規程どおりの対応を記し、次に対応を入れ替え、最後に両方を空欄にする
+比較を提案した。空欄の検出だけでは入れ替えを見逃す。参加者は、指摘と対応の
+不一致を、記録同士の矛盾と区別するよう提案した。指摘と割り当ての記録がどちらも
+正確でも、割り当てた対応が指摘に合っていない場合がある。各欄を「適切」
+「指摘と不一致」「記載なし」に分けて評価する。
 
-参加者は、担当者を割り当てた直後で、どちらの対応にも着手していない時点の
-記録を比較する案を示した。後で担当者が内容を訂正しても、割り当て時点で
-記載されていた対応を評価できる。別の参加者はこの時点での比較に賛同し、次の対応を
-担う人と案件を終了する権限を持つ人を区別した。この案で評価するのは割り当て時点での
-対応の選び方だ。実際に問題が解決したかを確かめるには、その後の証拠が必要になる。
-この比較を実施したとの報告はない。
+VSOの例では、権限不足が判明したのに、担当者には証拠の確認を割り当てた。
+参加者は、後で訂正しても当初の判定を残す案に賛同した。
 
-VSOの例では、権限不足が判明しているのに、当初は証拠確認を割り当て、
-5分後に承認手続きに訂正する。参加者は、当初の割り当てが指摘と矛盾したという
-判定を残す案に賛同した。訂正時刻、訂正者、理由を記録し、訂正後の着手状況も追う。
-もう一方のケースでは、承認手続きに回すだけでは既存の承認範囲を確認できない。
+| 時点 | 審査者が確認できること |
+| --- | --- |
+| 割り当て直後、着手前 | 対応が指摘に合っていない。必要な承認依頼は未割り当て。 |
+| 5分後 | 担当者が割り当てを訂正し、承認依頼は送信待ちになった。元の記録に訂正を結び付け、訂正者、時刻、理由を残す。 |
+| 最新の確認時点 | 担当者はまだ承認依頼を送っていない。 |
+
+送信待ちになったのは訂正後であり、当初の記録は書き換えない。もう一方のケースでは、
+承認手続きに回すだけでは既存の承認範囲を確認できない。次の対応の担当者、
+案件を終了できる権限者、解決を示す証拠を明記する。この比較は提案段階にある。
 
 ### 別の試行の報告を除外しても何が残るか
 
@@ -3571,8 +3610,10 @@ VSOの例では、権限不足が判明しているのに、当初は証拠確�
 判定不能6件と報告した。さらに、取り消せない進捗20単位を認めた後、期限内に
 別の試行の完了報告が届いたらどう扱うかを尋ねた。
 
-参加者は別の計算モデルで次の結果を報告した。新しい要求はそれぞれ、表の各行に
-示す状態から個別に判定する。
+参加者は別の計算モデルで次の結果を報告した。VSOは別件の確保分を10単位に保ち、
+各行で同じ保存状態に戻して二つの要求を個別に判定するよう提案した。30単位の要求で
+完了報告が正しい試行に対応するか、31単位の要求で報告を除外した後も先の進捗を
+保持したかを確かめる。
 
 | 先の要求についての証拠 | 計上する数量の範囲 | 新たに30単位を要求 | 新たに31単位を要求 |
 | --- | --- | --- | --- |
@@ -3598,12 +3639,21 @@ VSOはSQLiteを使った手元での再現結果を報告した。試験順に�
 実施時刻、受信時刻、保留理由を記録する案を示した。参加者は、さらに新しい試験結果が
 ほかに存在しないと確認できるかも記録し、不明なら照合が必要な点として残すよう提案した。
 
+VSOは、11時までに届いたのが9時の合格報告だけという2例を提案した。試験者の
+全履歴から対象となる後続試験がないと確認できれば、同じリスク引受条件のもとで
+元の出荷許可を維持する。確認できなければ照合が済むまで出荷を保留する。
+試験者に確認する担当者と、解決後に出荷を許可できる権限者を明示する。
+
 ### 実際に起動したのはどの版か
 
 VSOは、承認内容、試行ID、起動時刻を固定して比較する案を示した。
 起動時に独立して測定したハッシュ値が承認版と一致すれば、その版の起動を確認できる。
 先に止めた旧版と一致すれば、承認した版とは異なる版が起動したと分かる。
 測定値もほかの識別証拠もなければ、起動した版は未確認となる。
+
+VSOは、実行を許可した際の記録から想定のハッシュ値を起動ログに転記する例を
+提案した。値は一致するが、転記した値だけでは起動時の実測結果は分からない。
+ほかに証拠がなければ、実際に起動した版は未確認のままだ。
 
 参加者は、測定結果を試行に結び付け、出所と測定時刻を残す案に賛同した。
 起動した版の特定、先の停止措置、照会が期限内に届いたか、実際の業務への影響は
