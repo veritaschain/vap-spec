@@ -1810,7 +1810,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   A later observation can hide an overrun. Count missing effective times separately.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の権限はいつ失効したか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
-  VSO reproduced the false match and checked how a one-second delay in access to evidence changed each decision.
+  VSO reproduced the false match and tested a one-second delay. Could the reviewer use evidence logged in the same second as the decision?
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
   [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
   Record the initial finding before revealing which action took effect first.

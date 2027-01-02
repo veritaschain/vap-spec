@@ -1346,6 +1346,19 @@ cutoff. Two records stamped in the same second can leave their order
 unclear. This rerun of a supplied example adds no independent
 implementation or pilot.
 
+A participant reported that an AI assistant reproduced the output and
+checked both cutoffs separately. All 14 tests passed in that rerun.
+The participant proposed adding both exact cutoff cases to the suite.
+VSO asked that each case state explicitly that the decision maker
+could already use the evidence at that instant.
+
+**Proposed follow-up.** Keep the recorded times at seconds 10 and 20
+but leave the order of events unresolved. VSO would then report the
+retry decision as `indeterminate` and cancellation as `unconfirmed`.
+Keep the timestamp so a reviewer can distinguish a missing record
+from a record whose availability at decision time is unknown.
+These are proposed outcomes, separate from the results above.
+
 ## What kept the complaint open?
 
 VSO proposed checking an agent’s authority to close a complaint when
@@ -3282,6 +3295,17 @@ Python 3.14.3で再実行した**14件のテスト**はすべて合格した。�
 転送ミスは残った。同じ秒に記録された二つの出来事は、時刻だけでは順序が
 分からない場合がある。VSOは、判定時点で証拠を利用できることが条件だと
 明記するよう作成者に求めた。今回の再実行は独立実装や試行の件数に加えない。
+
+参加者から、AIアシスタントが出力を再現し、同じ14件のテストに合格したうえで、
+二つの判定時刻も別途確認したとの報告があった。参加者は、判定時刻ちょうどに
+証拠が利用可能になる2例をテストに加えるよう提案した。VSOは、どちらの例でも
+判定者がその時点ですでに証拠を使えたという前提を明記するよう求めた。
+
+**追加試験案**では、記録上の時刻を10秒と20秒に保ち、出来事の順序だけを
+確定できない条件を設ける。VSOは、再試行を許可できるかは判定不能
+（`indeterminate`）、取消しは未確認（`unconfirmed`）とする案を示した。
+記録自体がない場合と、記録はあっても判定時に使えたか分からない場合を
+区別するため、既知の時刻は残す。これらの想定は上の実行結果と分けて扱う。
 
 ### 苦情対応の終了を止めたのは何か
 
