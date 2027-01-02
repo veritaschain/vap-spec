@@ -1352,12 +1352,35 @@ The participant proposed adding both exact cutoff cases to the suite.
 VSO asked that each case state explicitly that the decision maker
 could already use the evidence at that instant.
 
-**Proposed follow-up.** Keep the recorded times at seconds 10 and 20
-but leave the order of events unresolved. VSO would then report the
-retry decision as `indeterminate` and cancellation as `unconfirmed`.
-Keep the timestamp so a reviewer can distinguish a missing record
-from a record whose availability at decision time is unknown.
-These are proposed outcomes, separate from the results above.
+### Could the decision maker read the confirmation in time?
+
+On **2 January 2027** (JST), VSO ran four synthetic cases in a separate
+local model. Each pair kept the same confirmation and decision, both
+logged in the same second. VSO varied only the evidence linking that
+confirmation to the inputs the decision maker could read at the cutoff.
+
+| Decision | Confirmation in the verified inputs | Order unresolved |
+| --- | --- | --- |
+| Retry at 10 seconds | Retry permitted | Retry `indeterminate` |
+| Cancellation review at 20 seconds | Cancellation effective | Cancellation `unconfirmed` |
+
+The input record was partial. A missing entry left availability
+unknown. A verified entry established that the decision maker could
+read the confirmation. Whether they relied on it remained open.
+In both reviews at 20 seconds, the first confirmation was available
+at second 9 and the forwarding error stood.
+
+Checking the confirmation ID against the input snapshot for that
+decision matched **4 of 4** expected outcomes. Each rule based on the
+intake time alone matched **2 of 4**. Accepting records logged in the
+same second allowed the retry and confirmed cancellation without
+evidence of order. Requiring an earlier second missed both cases with
+evidence of timely availability.
+
+VSO asked the maintainer to illustrate how a record could link a
+confirmation to a decision’s inputs. The two timing rules were local
+comparisons. The original 14 tests and the enquiry and pilot counts
+remain unchanged.
 
 ## What kept the complaint open?
 
@@ -1628,7 +1651,8 @@ supply it. The person who can verify the issuer may have no record
 of the payment.
 
 These public discussions add no institutional replies or pilot results.
-The retry and payment comparisons remain proposals.
+The payment comparison remains a proposal. VSO has run the
+[separate retry comparison](#could-the-decision-maker-read-the-confirmation-in-time).
 
 ## Can evidence outside the record identify the payment?
 
@@ -3301,11 +3325,31 @@ Python 3.14.3で再実行した**14件のテスト**はすべて合格した。�
 証拠が利用可能になる2例をテストに加えるよう提案した。VSOは、どちらの例でも
 判定者がその時点ですでに証拠を使えたという前提を明記するよう求めた。
 
-**追加試験案**では、記録上の時刻を10秒と20秒に保ち、出来事の順序だけを
-確定できない条件を設ける。VSOは、再試行を許可できるかは判定不能
-（`indeterminate`）、取消しは未確認（`unconfirmed`）とする案を示した。
-記録自体がない場合と、記録はあっても判定時に使えたか分からない場合を
-区別するため、既知の時刻は残す。これらの想定は上の実行結果と分けて扱う。
+#### 判定時に確認記録を読めたか
+
+**2027年1月2日**（日本時間）、VSOは別のモデルを使い、合成データによる4例を
+手元で検証した。各組で、同じ秒に記録されたサービス側の確認記録と判定を
+固定した。判定者がその時点で読めた入力に、該当の確認記録が含まれていたと
+示す証拠の有無だけを変えた。
+
+| 判定 | 判定時の入力に確認記録が含まれていたと検証できた場合 | 前後関係が不明な場合 |
+| --- | --- | --- |
+| 10秒時点の再試行 | 許可 | 判定不能（`indeterminate`） |
+| 20秒時点の取消し審査 | 取消しが成立 | 取消し未確認（`unconfirmed`） |
+
+入力の記録は部分的で、記載がなければ読めたかどうかは分からない。
+記載を検証できれば、読めたことまでは分かる。実際に判断の根拠にしたかは分からない。
+20秒時点の審査では、どちらの例でも初回の確認記録を9秒時点で利用でき、
+転送ミスは残った。
+
+確認記録のIDをその判定時の入力と照合すると、**4例すべて**で想定と一致した。
+受信時刻だけを使う二つの判定方法は、それぞれ**4例中2例**で一致した。
+同じ秒の受信を認めると、前後関係が不明でも再試行を許可し、取消しも成立とした。
+前の秒までの受信を求めると、判定時に読めたことを確認できた2例を見落とした。
+
+VSOは、確認記録と判定時の入力を結び付ける記録の例を示すよう作成者に求めた。
+受信時刻だけを使う二つの方法は、今回の比較用に設けた。元の14件のテストに変更はなく、
+照会件数や試行件数も変わらない。
 
 ### 苦情対応の終了を止めたのは何か
 
@@ -3522,8 +3566,8 @@ VSOは、判定結果と併せて理由も検査するよう提案し、参加�
 記録と支払いの対応を検証できる証拠を用意する。審査では不足する証拠と
 提供できる担当者を明記する。発行者を確認できる人が支払いの記録も持っているとは限らない。
 
-これらの公開討議による機関からの回答や試行実績の追加はない。再試行と支払いの比較は
-いずれも提案段階にある。
+これらの公開討議による機関からの回答や試行実績の追加はない。支払いの比較は
+提案段階にある。VSOは別途、[再試行の比較](#判定時に確認記録を読めたか)を実施した。
 
 ### 記録の外にある証拠で支払いを特定できるか
 
