@@ -445,6 +445,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Every three fields match. Does the laboratory list all four together?](./disclosures/2027-01-02-vap-laboratory-scope.md)
+  Check whether one entry supports the site, sample, parameter and method an AI assistant recommended.
+  ([日本語](./disclosures/2027-01-02-vap-laboratory-scope.md#日本語) · [20 cases](./experiments/laboratory-scope/cases.json) · [Checker](./experiments/laboratory-scope/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-laboratory-scope.md#enquiry-results) cover 46 offices in 15 countries and territories.
+
 - [Three schools, two routes for the same training hours](./disclosures/2027-01-02-vap-training-transfer-hours.md)
   Work out why 550 hours cannot be correct and which records would settle the total.
   ([日本語](./disclosures/2027-01-02-vap-training-transfer-hours.md#日本語) · [20 cases](./experiments/training-transfer-hours/cases.json) · [Checker](./experiments/training-transfer-hours/check.mjs))
