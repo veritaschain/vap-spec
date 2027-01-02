@@ -1321,14 +1321,30 @@ led the checker to treat the retry as cancelled. Checking the attempt ID
 and when the evidence became available exposed the mistake. The service
 had confirmed cancellation of the first attempt only. The forwarding
 error stands and cancellation of the retry remains unconfirmed.
-The original cases were unchanged. VSO did not rerun those tests.
+The original cases were unchanged.
 
-On **2 January 2027** (JST), VSO clarified that in its example the
-system had received the service’s confirmation about the first attempt
-before it permitted the retry. VSO asked which version the maintainer
-had tested. The maintainer agreed to share a link to that version,
-the regression tests and the steps to reproduce the result. Whether
-the same error can be reproduced on that version remains open.
+On **2 January 2027** (JST), VSO clarified that in the original example
+the system had the first confirmation before permitting the retry.
+At VSO’s request, the maintainer published the tested version and
+reproduction steps. VSO matched all six file digests to the supplied
+manifest and reproduced the sample output. All **14 tests** passed on
+a local rerun with Python 3.14.3. Matching only the transaction ID
+gave a false positive. The reference check left cancellation unconfirmed.
+
+VSO then changed only when each confirmation became available to the
+decision maker. The times below are seconds from the start of the example.
+
+| Decision | Evidence available at the cutoff | Evidence available one second late |
+| --- | --- | --- |
+| Retry decision at second 10 | Confirmation at 10 allowed the retry. | Confirmation at 11 left the decision indeterminate. |
+| Cancellation review at second 20 | At 20, a matching service record established cancellation of the retry. | The same record at 21 left cancellation unconfirmed at review. |
+
+For the second row, the first confirmation stayed at second 9. The
+forwarding error stood in both runs. VSO asked the maintainer to clarify
+that the decision maker must already be able to use the evidence at the
+cutoff. Two records stamped in the same second can leave their order
+unclear. This rerun of a supplied example adds no independent
+implementation or pilot.
 
 ## What kept the complaint open?
 
@@ -3245,12 +3261,27 @@ VSOは、残るリスクについての審査者の判断を、サービス側�
 報告した。取引IDだけを照合すると、再試行も取り消されたと誤判定した。
 試行IDと証拠が利用可能になった時刻を確かめると、この誤りを検出できた。
 サービス側が取消しを確認したのは初回だけだ。転送ミスは確定しており、再試行の
-取消しは未確認のままだ。元の事例に変更はない。VSOはこのテストを再実行していない。
+取消しは未確認のままだ。元の事例に変更はない。
 
-**2027年1月2日**（日本時間）、VSOは、提案した事例では再試行を許可する前に
-判定システムが初回の処理についてサービス側の確認を得ていたと説明した。
-VSOがテストに使った版を尋ねたところ、作成者はその版へのリンクと回帰テスト、
-再現手順を共有すると回答した。同じ版で誤判定を再現できるかは未確認だ。
+**2027年1月2日**（日本時間）、VSOは、元の事例では再試行の許可前に判定システムが
+初回の確認記録を得ていたと説明した。VSOの依頼を受けて、作成者がテストに使った版と
+再現手順を公開した。VSOは6ファイルのハッシュ値が付属のマニフェストと一致することを
+確認し、出力例を再現した。
+Python 3.14.3で再実行した**14件のテスト**はすべて合格した。取引IDだけで
+照合すると再試行も取消し済みと誤判定し、参照実装では取消し未確認となった。
+
+次にVSOは、判定者がそれぞれの確認記録を利用できる時刻だけを変えた。
+時刻は事例の開始からの経過秒数を示す。
+
+| 判定 | 判定時刻に証拠を利用できた場合 | 利用可能になるのが1秒遅い場合 |
+| --- | --- | --- |
+| 10秒時点で再試行を許可するか | 10秒に初回の確認記録を利用でき、再試行を許可した。 | 利用可能になったのが11秒の場合は許可の可否を判定できなかった。 |
+| 20秒時点で再試行が取り消されたか | 20秒に再試行と対応するサービス側の記録で取消しを確認した。 | 同じ記録を利用できるのが21秒の場合は審査時点で取消しを確認できなかった。 |
+
+2行目では、初回の確認記録を利用できる時刻を9秒に固定した。どちらの実行でも
+転送ミスは残った。同じ秒に記録された二つの出来事は、時刻だけでは順序が
+分からない場合がある。VSOは、判定時点で証拠を利用できることが条件だと
+明記するよう作成者に求めた。今回の再実行は独立実装や試行の件数に加えない。
 
 ### 苦情対応の終了を止めたのは何か
 

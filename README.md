@@ -35,8 +35,6 @@ VAP's scope is deliberately strict: **domains where system failures can cause ir
 
 **Updated 29 December 2026:** the items below leave both counts at zero. Since 15 December this repository has recorded five more reviews of synthetic cases by named reviewers, two in [recovery evidence](experiments/recovery-evidence/README.md) and three in [publication review](experiments/publication-review/revisions.md). Those entries do not state the reviewers' relationship to VSO. VSO also received one [reproduction report](https://github.com/veritaschain/vcp-reproduction-kit/issues/2) for the VCP reproduction kit, filed on 24 December (UTC). It reran VSO's own code and test vectors, and says itself that this is not an independent verification of the specification. The proposed counting criteria have not been adopted, so VSO still reports no count of independent verifications or reproductions.
 
-**1 January 2027.** VSO received a comparison of two separately written VCP verifiers. The report distinguishes the first results from a later run using SDK guidance. VSO has yet to adopt the proposed criteria. This report changes neither published count.
-
 **Commercial disclosure correction — 24 October 2026:** the previously published paid-service contract figure has not been substantiated through reconciliation with primary records. It is withdrawn from current public claims pending that review; this does **not** establish a count of zero. No verified contract count, customer count or revenue figure is asserted here. Commercial service activity must be distinguished from external implementations, independent validation and accepted Evidence Packs. See the [dated correction and counting criteria](disclosures/2026-10-24-commercial-contracts.md). Previously distributed fixed source and evidence archives remain unchanged.
 
 VAP has not been adopted by, and carries no standing within, the IETF, ISO/IEC JTC 1/SC 42, ITU-T, or any other established standards body.
@@ -1812,7 +1810,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   A later observation can hide an overrun. Count missing effective times separately.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の権限はいつ失効したか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
-  The maintainer reported a false cancellation match when the check used only the transaction ID.
+  VSO reproduced the false match and checked how a one-second delay in access to evidence changed each decision.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
   [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
   Record the initial finding before revealing which action took effect first.
