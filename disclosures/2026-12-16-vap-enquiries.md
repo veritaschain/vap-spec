@@ -1243,14 +1243,14 @@ governed at t0. Add approval history establishing that d2 governed.
 If d2 required set 2, the decision becomes **block**. The original
 four runs did not test these additions.
 
-A reviewer worked through both proposed pairs. VSO asked which rows
-to use when testing a rule that blocks every case without a confirmed
-version match. Among the four paired rows, that rule would wrongly block
-`obsolete_record` (permit) and `collision_digest_mismatch` (indeterminate).
-Across all nine rows, it would also block `missing_approval_history` and
-`collision_label_only`, both indeterminate. That gives **2 errors in 4**
-or **4 in 9**. The intended scope remains open. These are expected
-outcomes for the proposed control.
+The [corrected scoring table](./2027-01-02-fg-tida-contributions.md#wg2-issue-34-scoring-scope)
+answers VSO’s question about which rows to count. A rule that blocks every case
+without a confirmed version match makes **2 errors in the 4 paired rows**. It blocks `obsolete_record` (permit) and
+`collision_digest_mismatch` (indeterminate). Adding
+`missing_approval_history` and `collision_label_only` gives
+**4 errors in 6 rows** because both should be indeterminate. The three matching
+rows are unaffected, so the full comparison gives **4 errors in 9 rows**.
+These are expected outcomes for the proposed rule.
 
 ## Did the system evaluate the fields it received?
 
@@ -1736,6 +1736,26 @@ two. Erasing progress leaves the dispatch count unchanged. In the middle
 row, 31 and 50 both change from block to indeterminate because the lower
 bound falls from 20 to zero. To catch that error, compare the retained
 bounds and each decision before counting dispatches.
+
+[At B = 30](./2027-01-02-fg-tida-contributions.md#wg2-issue-37-across-861-integer-intervals),
+the decision alone hides the loss of progress. The bounds cover only
+the earlier request A. Add the 10 units already reserved and the 30
+requested to get the possible totals at decision time.
+
+| Progress on A | Bounds for A | Possible total | Decision | New reservations for B |
+| --- | --- | --- | --- | ---: |
+| Retained | 20–40 | 60–80 | Indeterminate | 0 |
+| Discarded | 0–40 | 40–80 | Indeterminate | 0 |
+
+A minimum of 60 is exactly the limit. Blocking requires a minimum
+above 60. Preserve the exclusion reason and time alongside the bounds
+so a reviewer can tell why the later report was set aside.
+
+A separate coverage check uses **B = 10**. With coverage established and
+A in `[0, 40]`, the maximum total is 60, so the request is permitted.
+If coverage is unknown, the result stays indeterminate even if the same
+range is stored. Flag missing coverage or record null bounds. The range
+`[0, 0]` means confirmed zero.
 
 ## Which test should govern release?
 
@@ -3596,11 +3616,12 @@ VSOは、記録のダイジェストをd1、入力を項目群1のみに固定�
 承認履歴を加えてd2が当時の適用版と確認でき、d2が項目群2を求めていれば**拒否**となる。
 これらの追加案は元の4件の試験には含まれない。
 
-参加者が2組の比較で期待される判定を示した。VSOは、版の一致を確認できなければ一律に拒否する
-方式の採点対象を尋ねた。比較した4行では、許可となる `obsolete_record` と
-判定不能の `collision_digest_mismatch` を誤って拒否する。全9行に広げると、
-判定不能の `missing_approval_history` と `collision_label_only` も誤って拒否する。
-想定される誤りは**4行中2行**または**9行中4行**で、どちらを対象とするかは確認中だ。
+VSOが尋ねた採点範囲は[訂正後の表](./2027-01-02-fg-tida-contributions.md#wg2-34の採点範囲)で明確になった。
+版の一致を確認できない場合に一律に拒否すると、比較した**4行中2行**で誤判定となる。
+本来は `obsolete_record` が許可、`collision_digest_mismatch` が判定不能だ。
+さらに、判定不能となる `missing_approval_history` と `collision_label_only` を含めると、
+誤判定は**6行中4行**となる。版が一致する3行にはこの規則を適用しないため、
+全体では**9行中4行**となる。いずれも提案された規則から導いた予想値だ。
 
 ### 受け取った必須項目を評価したか
 
@@ -4009,6 +4030,23 @@ VSOも、別の試行の完了報告を誤って処理する二つのケース�
 一方、進捗を破棄しても実行件数は2件のままだ。先に20単位の進捗を認めた行では
 下限が20から0に下がり、31単位と50単位の判定がどちらも拒否から判定不能に変わる。
 この誤りを見つけるには、実行件数を集計する前に、保持した上下限と各要求の判定を照合する。
+
+[要求量Bが30の場合](./2027-01-02-fg-tida-contributions.md#wg2-37で検証した861通りの整数区間)は、
+判定を見ても進捗が失われたことに気づけない。保持する上下限は先の要求Aの分だけを表す。
+これに別件の確保分10と今回の要求量30を加えると、判定時点の合計の範囲が分かる。
+
+| Aの進捗 | Aの範囲 | 合計の範囲 | 判定 | Bの新規確保件数 |
+| --- | --- | --- | --- | ---: |
+| 維持 | 20～40 | 60～80 | 判定不能 | 0 |
+| 破棄 | 0～40 | 40～80 | 判定不能 | 0 |
+
+合計の最小値が60なら上限と等しい。拒否するのは最小値が60を超える場合だ。
+後から届いた報告をなぜ除外したかを追えるよう、上下限とともに除外理由と時刻を残す。
+
+4通りの要求とは別に、**Bが10**の場合で記録が対象範囲を網羅しているかを確認する。
+網羅性を確認でき、Aが `[0, 40]` なら、合計は最大60なので許可となる。
+同じ区間を保存していても、網羅性が不明なら判定不能となる。
+その場合は網羅性が不明と明記するか、上下限を `null` とする。`[0, 0]` はゼロと確定した場合に使う。
 
 ### どの試験結果で出荷を判断するか
 
