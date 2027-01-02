@@ -56,12 +56,39 @@ refinement in the follow-ups linked in the last column.
 | WG0 #106 | [Check which request a valid operation result covers.](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8302717145) | [Trace the operation ID to an earlier request or only to the complaint.](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8302798941) | [Check the operation, the request link and the cause separately.](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8302872194) |
 | WG2 #33 | [Distinguish exclusion from an unsuccessful coverage check.](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8302582876) | [Swap only the reason identifiers for the unverified X and verified Y-only labels.](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8302796544) | [Score the decision, evidence finding and reason separately.](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8302834538) |
 
+## Six follow-ups on 2 January
+
+### A separate scorer for the RB3 payment example
+
+[Wei Wu reported](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302868170) writing a [separate Python scorer at `a9da7ccc3497`](https://github.com/wwumit/agentic-trust-lab/tree/a9da7ccc3497404fa9b2495d5128029564068431/experiments/uc58/rb3-payment-retry)
+after reading the published example. Wu used Python 3.13.12 on macOS arm64.
+[VSO ran Wu’s code](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8303049318) with Python 3.14.3 on macOS arm64.
+Both runs matched the three rows of the [reference CSV](https://gist.github.com/veritaschain/92b7bee0162fe32aaa8ad34460d03cb0/685c6da926532bbbc48ff09fbc3ae95432855c57) byte for byte.
+All [six supplementary verdicts](https://github.com/wwumit/agentic-trust-lab/blob/a9da7ccc3497404fa9b2495d5128029564068431/experiments/uc58/rb3-payment-retry/supplementary-results.csv) matched expectations.
+S1, S2 and S6 caught deliberate errors. S3, S4 and S5 passed.
+
+Two pairs show why the issuer’s evidence matters. A and S1 both report
+09:59, but only A has support for that time. S5 and `B_copied_receipt`
+both report 10:05, but only S5 has that support. S5 uses a different
+history. These results concern scoring a synthetic example. Cullen Meyers
+had previously [rerun VSO’s own script](#external-rerun-of-the-rb3-payment-example).
+
+### Five proposals and clarifications
+
+| Discussion | Public exchange | What the reviewer should check |
+| --- | --- | --- |
+| WG2 #33 | [Junseong Park’s four coverage states](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8302923669) · [VSO’s paired swap](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303049875) · [Dr. Gouda’s response](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303087742) | Derive coverage from the label. Two recorded fields can agree with each other and still contradict the evidence. |
+| WG2 #34 | [Park’s version examples](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8303017243) · [VSO’s proposed pair](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8303076483) | A local table can differ from the recorded one. Which table did the approval history authorise at the time? |
+| WG0 #20 | [VSO’s reply on the startup digest](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8303050440) | A matching value of unknown origin leaves copying unproven. Preserve the earlier intervention and referral findings. |
+| WG0 #86 | [VSO’s reply on the supplier’s response](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8303050887) | The supervisor can finish collecting evidence while the order remains open. Record who assessed it and who can close the order. |
+| WG0 #106 | [VSO’s reply on the request log](https://github.com/fg-tida-wg0/use-cases/issues/106#issuecomment-8303051383) | Ruling out an operation tied to a prior request still leaves the current cause unresolved. Keep A–C unchanged. |
+
 ## Public discussion index
 
 The first column links to VSO contributions in 31 public discussions.
 For 11 discussions with follow-ups on 2 January, the last column links to the public reply and to notes in English and Japanese.
 A proposal can appear here before an editor takes it up.
-The linked replays use synthetic inputs. They establish no production deployment or independent implementation.
+The linked examples use synthetic inputs. They leave the counts of production deployments and independent VAP implementations unchanged.
 
 | Group | Question or test | Further evidence |
 | --- | --- | --- |
@@ -119,6 +146,15 @@ Theme 1の事例はD2の候補です。候補質問13は先方が記載の意向
 
 1月2日公開の[CAN-C v0.1](https://github.com/moganakumaran/fg-tida-recovery-fixtures/blob/56154ee2fc3df804aa67cdcf83d84ca243fd53ab/CAN-C-v0.1/README.md#L45)は、試行IDの比較とCAN-Cの命名について上村とVSOを明記しました。
 [WG2 #36の提案版v0.3](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/36)も、実行履歴の比較、受領だけを確認できる対照例、権限の組み合わせを入れ替える試験について上村とVSOを明記しています。追加試験は既存の採点の対象外です。
+
+### 1月2日の6件の続報
+
+[Wei Wu氏の報告](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302868170)によると、同氏は公開例を読んだ上で[採点処理を別途実装](https://github.com/wwumit/agentic-trust-lab/tree/a9da7ccc3497404fa9b2495d5128029564068431/experiments/uc58/rb3-payment-retry)し、macOS（arm64）のPython 3.13.12で検証しました。
+[VSOも同じ版をPython 3.14.3で実行](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8303049318)し、どちらの実行でも元の3行が公開CSVとバイト単位で一致しました。
+追加の6例も、意図的に誤りを入れたS1・S2・S6は不合格、S3～S5は合格となり、すべて想定どおりです。
+下記のCullen Meyers氏が再実行したのはVSOのコードです。
+
+[ほかの5件の提案と確認事項](#five-proposals-and-clarifications)では、支払いへの適用と理由の入れ替え、判定時の適用版、起動時の値の取得方法、取引を完了扱いにする権限、保留と終了要求の対応を取り上げました。
 
 ### RB3の支払指図の再現報告
 
