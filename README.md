@@ -445,6 +445,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Two reports at one map point. How many wells?](./disclosures/2027-01-02-vap-well-report-links.md)
+  Trace a construction report, an alteration and a closure to the right well as evidence arrives.
+  ([日本語](./disclosures/2027-01-02-vap-well-report-links.md#日本語) · [18 cases](./experiments/well-report-links/cases.json) · [Checker](./experiments/well-report-links/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-well-report-links.md#enquiry-results) cover 45 enquiries in four countries.
+
 - [Who called the bids for lot 17?](./disclosures/2027-01-02-vap-auction-records.md)
   Compare a licence, a schedule and the sale log. Check which record supports each name.
   ([日本語](./disclosures/2027-01-02-vap-auction-records.md#日本語) · [16 cases](./experiments/auction-records/cases.json) · [Checker](./experiments/auction-records/check.mjs))
