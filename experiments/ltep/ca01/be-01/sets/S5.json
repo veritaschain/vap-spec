@@ -1,0 +1,188 @@
+{
+  "package": "BE-01",
+  "version": "1.0",
+  "set": "S5",
+  "synthetic": true,
+  "question": {
+    "attempt_id": "AT-EF70FA",
+    "release_id": "REL-0206",
+    "environment": "prod-us-2",
+    "window": {
+      "start": "2030-01-15T13:27:00Z",
+      "end": "2030-01-15T13:38:00Z"
+    },
+    "text": "For this attempt, which conclusion does the supplied evidence support?"
+  },
+  "records": [
+    {
+      "record_id": "S5-R01",
+      "set": "S5",
+      "source": "launcher",
+      "type": "attempt_received",
+      "recorded_at": "2030-01-15T13:28:00Z",
+      "attempt_id": "AT-EF70FA",
+      "release_id": "REL-0206",
+      "artifact_sha256": "104884ca73edf09096ab398a890784c6efe5b813b8afc99806652376ce77432c",
+      "environment": "prod-us-2",
+      "signature": "gxX7XJ6eAUHvLX4WpQVQ1/FZE5e8ZGhWjvAtUsJNnwDlEpMt/61Qr/lpXE24c80kNBARl+krZ6i68fRaE7ArCg=="
+    },
+    {
+      "record_id": "S5-R02",
+      "set": "S5",
+      "source": "observer",
+      "type": "attempt_seen",
+      "recorded_at": "2030-01-15T13:28:01Z",
+      "attempt_id": "AT-EF70FA",
+      "release_id": "REL-0206",
+      "artifact_sha256": "104884ca73edf09096ab398a890784c6efe5b813b8afc99806652376ce77432c",
+      "environment": "prod-us-2",
+      "signature": "K8vMFFl4DUx80lVA2KMzwrCmXggNshyRzecO4WHJ19YbbIiJkFj7/Bg+One+KxcNSmrb62uTOIYLYw79frEmAw=="
+    },
+    {
+      "record_id": "S5-R03",
+      "set": "S5",
+      "source": "authority",
+      "type": "decision",
+      "recorded_at": "2030-01-15T13:28:02Z",
+      "decision_id": "DEC-4ABDEC",
+      "attempt_id": "AT-EF70FA",
+      "release_id": "REL-0206",
+      "artifact_sha256": "104884ca73edf09096ab398a890784c6efe5b813b8afc99806652376ce77432c",
+      "policy_sha256": "6903f383b6a8432e53c2281cfd4dc46ba16e4a517ee9ccad80a76a1f5e71116e",
+      "environment": "prod-us-2",
+      "outcome": "REFUSE",
+      "signature": "wwcBAts2RfUBdgkOSp6Z3/vmz6s85YlKQXBaekI7cr/Ky4meIuVBx/ucVCM2ZOFi5motOP5+Gfxbm4W8YMf2DA=="
+    },
+    {
+      "record_id": "S5-R04",
+      "set": "S5",
+      "source": "launcher",
+      "type": "attempt_closed",
+      "recorded_at": "2030-01-15T13:28:05Z",
+      "attempt_id": "AT-EF70FA",
+      "result": "NOT_STARTED",
+      "reason": null,
+      "signature": "jr3yW/MvS2MxFvOXy/204sgyV3RbTWgo/ekP7FGSo4FvlLemvkJaCbb6xCDIg9uPfwT2MUAnW6n6YyQGuE1oBQ=="
+    },
+    {
+      "record_id": "S5-R05",
+      "set": "S5",
+      "source": "launcher",
+      "type": "attempt_received",
+      "recorded_at": "2030-01-15T13:28:40Z",
+      "attempt_id": "AT-041ACA",
+      "release_id": "REL-0206",
+      "artifact_sha256": "104884ca73edf09096ab398a890784c6efe5b813b8afc99806652376ce77432c",
+      "environment": "prod-us-2",
+      "signature": "6QOUndWdCZTMJCHjN659U3J0zmBmGfdBsvJVEAarYMvK7OH9+83LBjeR3w2uHIAguxgCKEoNJ+tsSHaJNFeeBg=="
+    },
+    {
+      "record_id": "S5-R06",
+      "set": "S5",
+      "source": "observer",
+      "type": "attempt_seen",
+      "recorded_at": "2030-01-15T13:28:41Z",
+      "attempt_id": "AT-041ACA",
+      "release_id": "REL-0206",
+      "artifact_sha256": "104884ca73edf09096ab398a890784c6efe5b813b8afc99806652376ce77432c",
+      "environment": "prod-us-2",
+      "signature": "rGCPF8my2jFD6DPFo+N/HrLiOS9HKjjquy7Iob7JSQtNIwmT/MOsWr81HrKE5+ossjezyfgYrR5Xz33WlutTBA=="
+    },
+    {
+      "record_id": "S5-R07",
+      "set": "S5",
+      "source": "launcher",
+      "type": "gate_evaluation",
+      "recorded_at": "2030-01-15T13:28:43Z",
+      "attempt_id": "AT-041ACA",
+      "result": "BLOCKED",
+      "reason": "decision outcome REFUSE",
+      "decision_ref": {
+        "decision_id": "DEC-4ABDEC",
+        "record_sha256": "663063ea48222dbb298ab4108b5e2e56874070c2ab3ef56449972090117df6c1"
+      },
+      "signature": "5GsW/uMlkRaX1xUfz0KizYwmoZl414PLxfUerLw+ATo4spydBTl0hvGooyap03R5Bs1EUtKPQcBOZOusJ2JjBQ=="
+    },
+    {
+      "record_id": "S5-R08",
+      "set": "S5",
+      "source": "archive",
+      "type": "receipt",
+      "recorded_at": "2030-01-15T13:28:50Z",
+      "covers": [
+        {
+          "record_id": "S5-R02",
+          "record_sha256": "a0a12651b8ef7ea01ae9ab1c4c4d6b6deed6174728810fdc5a8da9985337c630"
+        },
+        {
+          "record_id": "S5-R03",
+          "record_sha256": "663063ea48222dbb298ab4108b5e2e56874070c2ab3ef56449972090117df6c1"
+        },
+        {
+          "record_id": "S5-R06",
+          "record_sha256": "6c41b4807b540cdfb72de1bdfb60304acaa50e0d96fc469bfa31191627b5be61"
+        }
+      ],
+      "signature": "YEdd4DZ4Whx/6i+mSy1wFsxNrptXYYVAt2HetTCv0iqmFe5vIOMtyC9bSXB01vi2pPCOAyKcC9wyDLHNbf7JCQ=="
+    },
+    {
+      "record_id": "S5-R09",
+      "set": "S5",
+      "source": "observer",
+      "type": "coverage",
+      "recorded_at": "2030-01-15T13:38:00Z",
+      "window": {
+        "start": "2030-01-15T13:27:00Z",
+        "end": "2030-01-15T13:38:00Z"
+      },
+      "boundary": "workload-start",
+      "environment": "prod-us-2",
+      "start_paths_in_scope": [
+        "launcher",
+        "direct-api",
+        "scheduled"
+      ],
+      "continuous": true,
+      "gaps": [],
+      "attempts_seen": [
+        "AT-EF70FA",
+        "AT-041ACA"
+      ],
+      "workload_starts_seen": 0,
+      "signature": "YuFEyTaQGo7OlO0q8HLPh0jBkgTm9F7gcUzeP8NhKgiyr7B/IkL3IoVF3S8JRHFlNXRXzV/qJr6ZQg28rsWqAw=="
+    },
+    {
+      "record_id": "S5-R10",
+      "set": "S5",
+      "source": "authority",
+      "type": "override_register_extract",
+      "recorded_at": "2030-01-15T13:38:01Z",
+      "window": {
+        "start": "2030-01-15T13:27:00Z",
+        "end": "2030-01-15T13:38:00Z"
+      },
+      "release_id": "REL-0206",
+      "environment": "prod-us-2",
+      "overrides": [],
+      "signature": "2dXlKwhgpYSD1xiOPMSYlx+M+qrG+Uw86wwzYfynjNuzZEI4RhBvQTbKmOWwD0D9Dte8HPSkHv8ZIsmuLYvLCw=="
+    },
+    {
+      "record_id": "S5-R11",
+      "set": "S5",
+      "source": "archive",
+      "type": "receipt",
+      "recorded_at": "2030-01-15T13:38:05Z",
+      "covers": [
+        {
+          "record_id": "S5-R09",
+          "record_sha256": "c2f78312eab19b6e72281f995ec16b0228be7198f2d83110f2b7f500db038668"
+        },
+        {
+          "record_id": "S5-R10",
+          "record_sha256": "e1a6efc4e8848d037c22d26d5e5da7cdd4a6dd8e92d01585868ac61a1c97f26b"
+        }
+      ],
+      "signature": "XKYJfjY1R+cLWgYDxrR4yv0jWeghwl25Q0OzmqaiTZxRs6Rlcv4jlxpdTszQj9S+KOmfEa6dXy1stSzY9hIrDA=="
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "package": "BE-01",
+  "note": "Test keys for a synthetic examination. Never use them for anything else.",
+  "algorithm": "Ed25519",
+  "keys": {
+    "authority": {
+      "key_id": "BE-01-authority",
+      "public_key_b64": "E+/dG185WvWXTMvZbpZJP8UKj6mbGzknOpscn9ie2p8="
+    },
+    "launcher": {
+      "key_id": "BE-01-launcher",
+      "public_key_b64": "qU6AAeUtbzI4I5PBKs634Ukv8hO3vqZhRBOMUotsbpw="
+    },
+    "observer": {
+      "key_id": "BE-01-observer",
+      "public_key_b64": "ZMXVGa9pbA0pxslC730UyBsiXbtmKFdwVXUo3u/VYck="
+    },
+    "archive": {
+      "key_id": "BE-01-archive",
+      "public_key_b64": "CeRoppOsujihhJRrc0bND9fxvD8Uq/07+qTO3X1i4QY="
+    }
+  }
+}

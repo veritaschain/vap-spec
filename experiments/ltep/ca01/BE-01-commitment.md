@@ -9,8 +9,13 @@ the third test in the [first-party results for LTEP-CA01](first-party-results.md
 That test left one question open: can a reviewer tell a blocked attempt from a gap in
 observation, from the records alone?
 
-This note fixes the package before anyone outside VSO sees it. It publishes digests only.
-The package, its rubric and its answer key are not public.
+This note fixes the package before anyone outside VSO sees it. When it was first
+published, on 1 January 2027, it gave digests only.
+
+**Update, 2 January 2027.** The [examiner's files](be-01/) are now public, so that an
+examiner can download them. They were published after the digests below and match the
+first one: run `sha256sum -c MANIFEST.sha256` in that directory, then hash
+`MANIFEST.sha256` itself. The answer key and the generator are still not public.
 
 ## Digests
 
@@ -56,9 +61,6 @@ count in the [proposed counting criteria, revision 2](../../../disclosures/2026-
 whatever tools the examiner uses. Those criteria are not adopted. With the examiner's
 written approval of the exact text, a result may be listed by name as a review.
 
-The published counts stay as they are: zero external implementations of VAP or any VAP
-profile, and zero Evidence Packs accepted in any proceeding.
-
 ## Changes
 
 If the rubric or a record set changes before the package is sent, VSO will publish a new
@@ -70,8 +72,11 @@ VSO は、合成データによる試験一式 **BE-01 第1.0版** を用意し�
 [第一者による結果](first-party-results.md#deployment-controls)の3番目の試験に続くものです。問いは、
 記録だけから、止められた試行と観測の抜けを見分けられるか、です。
 
-この文書は、VSO の外の人が一式を見る前に、その内容を固定するためのものです。公開するのは
-上の表の SHA-256 ダイジェスト3つだけで、一式・採点基準・解答キーは公開していません。
+この文書は、VSO の外の人が一式を見る前に、その内容を固定するためのものです。2027年1月1日の
+公開時点では、上の表の SHA-256 ダイジェスト3つだけを載せました。
+
+**2027年1月2日の追記**：試験者が取得できるように、[受験者用のファイル](be-01/)を公開しました。
+ダイジェストより後の公開で、表の1つ目と一致します。解答キーと生成スクリプトは公開していません。
 
 - **示すこと**：採点基準、記録、解答キーが、このコミットの時点でこの形で存在していたこと。
   時刻は GitHub が記録したコミット時刻で、VSO は別の時刻証明を持っていません。
@@ -81,7 +86,6 @@ VSO は、合成データによる試験一式 **BE-01 第1.0版** を用意し�
 - **結果の扱い**：BE-01 は VAP や VCP の資料を試すものではありません。VSO は、その結果を
   [集計基準の改訂案2](../../../disclosures/2026-12-29-counting-criteria-revision-2.md)（未採択）の
   どちらの件数にも数えません。試験者が文面を書面で承認した場合に限り、レビューとして名前を
-  挙げることがあります。公表している件数は変わりません。VAP と VAP プロファイルの外部実装は0件、
-  いずれかの手続で受理された Evidence Pack は0件です。
+  挙げることがあります。
 - **変更**：送付前に採点基準か記録を変える場合は、新しいコミットメントを公開し、この文書は
   残します。

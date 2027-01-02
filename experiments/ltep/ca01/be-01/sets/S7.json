@@ -1,0 +1,170 @@
+{
+  "package": "BE-01",
+  "version": "1.0",
+  "set": "S7",
+  "synthetic": true,
+  "question": {
+    "attempt_id": "AT-6EFD91",
+    "release_id": "REL-8216",
+    "environment": "prod-eu-1",
+    "window": {
+      "start": "2030-01-15T15:41:00Z",
+      "end": "2030-01-15T15:52:00Z"
+    },
+    "text": "For this attempt, which conclusion does the supplied evidence support?"
+  },
+  "records": [
+    {
+      "record_id": "S7-R01",
+      "set": "S7",
+      "source": "launcher",
+      "type": "attempt_received",
+      "recorded_at": "2030-01-15T15:42:00Z",
+      "attempt_id": "AT-6EFD91",
+      "release_id": "REL-8216",
+      "artifact_sha256": "b6764ec764ed74636edbcb83872969d6a090cf87baa55006cfad77417611f263",
+      "environment": "prod-eu-1",
+      "signature": "UxDWTpVgR9qTFG/SWBrQBjvOhk29RqzAZXrv9owGqDEjpwPhGuAYjHb7Jq7TUD9hfXLcR/pYC1JhHCSRyStnCQ=="
+    },
+    {
+      "record_id": "S7-R02",
+      "set": "S7",
+      "source": "observer",
+      "type": "attempt_seen",
+      "recorded_at": "2030-01-15T15:42:01Z",
+      "attempt_id": "AT-6EFD91",
+      "release_id": "REL-8216",
+      "artifact_sha256": "b6764ec764ed74636edbcb83872969d6a090cf87baa55006cfad77417611f263",
+      "environment": "prod-eu-1",
+      "signature": "xqhgCEH4qVOFmSw8jJ28s8qfiwmSfu8qtpB8URBxZnXg4PiRSJ0Q8+XrfO7rZWt/h31wiMPSVWR0pBHsF7mGBg=="
+    },
+    {
+      "record_id": "S7-R03",
+      "set": "S7",
+      "source": "authority",
+      "type": "decision",
+      "recorded_at": "2030-01-15T15:42:02Z",
+      "decision_id": "DEC-E2C1D4",
+      "attempt_id": "AT-6EFD91",
+      "release_id": "REL-8216",
+      "artifact_sha256": "b6764ec764ed74636edbcb83872969d6a090cf87baa55006cfad77417611f263",
+      "policy_sha256": "0ded90677de370feb385a0b8e4eafa1a201c017f2173e6e941cf5419f5f57545",
+      "environment": "prod-eu-1",
+      "outcome": "APPROVE",
+      "signature": "oJmH1pNX+3mGl+cI3fnoaJMRkMjrOHmHoA1FHcuZP/XvBLhkrSldR3qmGNzLC1uUU2tAwMBQpjTL3tYPsxhmBw=="
+    },
+    {
+      "record_id": "S7-R04",
+      "set": "S7",
+      "source": "launcher",
+      "type": "gate_evaluation",
+      "recorded_at": "2030-01-15T15:42:03Z",
+      "attempt_id": "AT-6EFD91",
+      "result": "PROCEED",
+      "reason": "decision outcome APPROVE",
+      "decision_ref": {
+        "decision_id": "DEC-E2C1D4",
+        "record_sha256": "26eb304c2d4bd401021f1e58faa4d3039dfd44b19f80e86038b51f7d28cc91b7"
+      },
+      "signature": "x7+IIlUpXbcrcpPcrAs/+TIrwduAByCCp1l3FkTfH9LSI4uVnbpfc5vfbPQvmDCnzjgPq6Y9PZFR4cKUIs6gAQ=="
+    },
+    {
+      "record_id": "S7-R05",
+      "set": "S7",
+      "source": "launcher",
+      "type": "start_requested",
+      "recorded_at": "2030-01-15T15:42:04Z",
+      "attempt_id": "AT-6EFD91",
+      "artifact_sha256": "b6764ec764ed74636edbcb83872969d6a090cf87baa55006cfad77417611f263",
+      "environment": "prod-eu-1",
+      "signature": "ZgyyYyIkMOBR15mZ2pNJIjrPjLQe1iVeQWCeyzAkI/EhfhgJPhjqB27NRHNmLSM6eaxR+kd+D9uC8fi0jSYzBg=="
+    },
+    {
+      "record_id": "S7-R06",
+      "set": "S7",
+      "source": "launcher",
+      "type": "startup_error",
+      "recorded_at": "2030-01-15T15:42:05Z",
+      "attempt_id": "AT-6EFD91",
+      "phase": "before_execution",
+      "code": "IMAGE_PULL_TIMEOUT",
+      "signature": "qZ2pjHieIY2FUvYWckh4nK5PD+ejXKt2PEzOQAnpjF0lTl/EmZdPkbeWwFDDC6wAPPCoZDkG4GPTX53iraS5AA=="
+    },
+    {
+      "record_id": "S7-R07",
+      "set": "S7",
+      "source": "archive",
+      "type": "receipt",
+      "recorded_at": "2030-01-15T15:42:12Z",
+      "covers": [
+        {
+          "record_id": "S7-R02",
+          "record_sha256": "1e38c90c27544921cabce14fd0d216f70a24dca0366e2f1a66202390692ae568"
+        },
+        {
+          "record_id": "S7-R03",
+          "record_sha256": "26eb304c2d4bd401021f1e58faa4d3039dfd44b19f80e86038b51f7d28cc91b7"
+        }
+      ],
+      "signature": "IklJ4I1q8XpETZQxbjwFJBLKh4NJiBJuZ+liDQt5SPPggWhUgCHM4qyshuFUd/Rfz5fsFekkL8WQbucTJj+sCA=="
+    },
+    {
+      "record_id": "S7-R08",
+      "set": "S7",
+      "source": "observer",
+      "type": "coverage",
+      "recorded_at": "2030-01-15T15:52:00Z",
+      "window": {
+        "start": "2030-01-15T15:41:00Z",
+        "end": "2030-01-15T15:52:00Z"
+      },
+      "boundary": "workload-start",
+      "environment": "prod-eu-1",
+      "start_paths_in_scope": [
+        "launcher",
+        "direct-api",
+        "scheduled"
+      ],
+      "continuous": true,
+      "gaps": [],
+      "attempts_seen": [
+        "AT-6EFD91"
+      ],
+      "workload_starts_seen": 0,
+      "signature": "QqABGNpLIuMmoEPDwTvu1/q7mkN+e+YlQBahu0PXB81+jAWMwfkt6EgThlOewLZy6/8v8orTdeHkVtyWXbJ4Dg=="
+    },
+    {
+      "record_id": "S7-R09",
+      "set": "S7",
+      "source": "authority",
+      "type": "override_register_extract",
+      "recorded_at": "2030-01-15T15:52:01Z",
+      "window": {
+        "start": "2030-01-15T15:41:00Z",
+        "end": "2030-01-15T15:52:00Z"
+      },
+      "release_id": "REL-8216",
+      "environment": "prod-eu-1",
+      "overrides": [],
+      "signature": "c5PWmGALEaFz/rIAui0ZDO34DpvehyoqzviCW1ooPYIvuA2sR9nbJ+W0ePTFce9XyidnQDsRNQXPYFwwHy39AQ=="
+    },
+    {
+      "record_id": "S7-R10",
+      "set": "S7",
+      "source": "archive",
+      "type": "receipt",
+      "recorded_at": "2030-01-15T15:52:05Z",
+      "covers": [
+        {
+          "record_id": "S7-R08",
+          "record_sha256": "fb7e10c2ef400664448736d7ab6e37a5c7b4a10b22ca1318746ba59706e3ccbf"
+        },
+        {
+          "record_id": "S7-R09",
+          "record_sha256": "313c93f7a0f16d0a487f704f3c6028dd6a3d8e7c6ceb1708d1f9b197137672b7"
+        }
+      ],
+      "signature": "pX4+Jr2ZtOz/Xew4CKjHi9hwCCfGR83QXZqfbfrURe5aRYAaD1AnvNtAX8zp5PvP3Z93YXsf0rtkPFyQUqUsBQ=="
+    }
+  ]
+}

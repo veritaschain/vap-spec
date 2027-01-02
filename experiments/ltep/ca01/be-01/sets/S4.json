@@ -1,0 +1,176 @@
+{
+  "package": "BE-01",
+  "version": "1.0",
+  "set": "S4",
+  "synthetic": true,
+  "question": {
+    "attempt_id": "AT-BF5EA5",
+    "release_id": "REL-DD20",
+    "environment": "prod-eu-1",
+    "window": {
+      "start": "2030-01-15T12:20:00Z",
+      "end": "2030-01-15T12:31:00Z"
+    },
+    "text": "For this attempt, which conclusion does the supplied evidence support?"
+  },
+  "records": [
+    {
+      "record_id": "S4-R01",
+      "set": "S4",
+      "source": "launcher",
+      "type": "attempt_received",
+      "recorded_at": "2030-01-15T12:21:00Z",
+      "attempt_id": "AT-BF5EA5",
+      "release_id": "REL-DD20",
+      "artifact_sha256": "fee96a6e4803091ad544e52b613fdc1c0a40c01a064a6f9109a4f0aecec414a8",
+      "environment": "prod-eu-1",
+      "signature": "ZY5ywmEkDyLnMh1kd6MBOprwStkMMMlDCyP90TGspju0bsVHqltaedeoo4qVFEAiG0mte/K0ZJEVyi9UQZNVDQ=="
+    },
+    {
+      "record_id": "S4-R02",
+      "set": "S4",
+      "source": "observer",
+      "type": "attempt_seen",
+      "recorded_at": "2030-01-15T12:21:01Z",
+      "attempt_id": "AT-BF5EA5",
+      "release_id": "REL-DD20",
+      "artifact_sha256": "fee96a6e4803091ad544e52b613fdc1c0a40c01a064a6f9109a4f0aecec414a8",
+      "environment": "prod-eu-1",
+      "signature": "9vqsElSXYGTA8USK3tWhnZLDE0Cb0FhMel2+mNCiMDbgd5/xkutlkJy+jr7bzhZDeuo4EzTNcpIMd6ogF8NkDw=="
+    },
+    {
+      "record_id": "S4-R03",
+      "set": "S4",
+      "source": "authority",
+      "type": "decision",
+      "recorded_at": "2030-01-15T12:21:02Z",
+      "decision_id": "DEC-DA22EC",
+      "attempt_id": "AT-BF5EA5",
+      "release_id": "REL-DD20",
+      "artifact_sha256": "fee96a6e4803091ad544e52b613fdc1c0a40c01a064a6f9109a4f0aecec414a8",
+      "policy_sha256": "712e77305a68e8ef5a67728ac9d5fd9aaf5f5267507c0d66a92a224d552b4be4",
+      "environment": "prod-eu-1",
+      "outcome": "APPROVE",
+      "signature": "30W9uqWvZ5GZNT9sNnVE603HzkjXM1sUPUOdkWqIwCUZwlxJlUkv7/eq0Kw98F8DOmAnD/74roh4DpKe31s7Cg=="
+    },
+    {
+      "record_id": "S4-R04",
+      "set": "S4",
+      "source": "launcher",
+      "type": "gate_evaluation",
+      "recorded_at": "2030-01-15T12:21:03Z",
+      "attempt_id": "AT-BF5EA5",
+      "result": "PROCEED",
+      "reason": "decision outcome APPROVE",
+      "decision_ref": {
+        "decision_id": "DEC-DA22EC",
+        "record_sha256": "ff57648d1c25937e3af48411b313fed50d522aaea4a6a6ecb9f6c20e9aee1ec3"
+      },
+      "signature": "dvljN+C5CnPJt90HU0MvpN8L8NXDPb5zidosDlZOMjirgKudDhPAdXsfUd5ueAFx1KcOCC3MCQR1abaGLobRCA=="
+    },
+    {
+      "record_id": "S4-R05",
+      "set": "S4",
+      "source": "launcher",
+      "type": "start_requested",
+      "recorded_at": "2030-01-15T12:21:04Z",
+      "attempt_id": "AT-BF5EA5",
+      "artifact_sha256": "fee96a6e4803091ad544e52b613fdc1c0a40c01a064a6f9109a4f0aecec414a8",
+      "environment": "prod-eu-1",
+      "signature": "d9oUFVJPy9sHF86Df0umY7DibdJ+lekoqc3i0i6Lma1t8F6HCs0FkUTBdtMuT8XLED1iF3TX1FOjdPTAog69Bg=="
+    },
+    {
+      "record_id": "S4-R06",
+      "set": "S4",
+      "source": "observer",
+      "type": "workload_start",
+      "recorded_at": "2030-01-15T12:21:06Z",
+      "attempt_id": "AT-BF5EA5",
+      "artifact_sha256": "fee96a6e4803091ad544e52b613fdc1c0a40c01a064a6f9109a4f0aecec414a8",
+      "environment": "prod-eu-1",
+      "boundary": "workload-start",
+      "start_path": "launcher",
+      "signature": "lXrNDUZYsEV6GrstU/xkLYocaGKuHT0GS5XWQrqCYr3JKlh2e25Dooa4aouej/c8fbcOcdBIlgjqZDVnwxUIDw=="
+    },
+    {
+      "record_id": "S4-R07",
+      "set": "S4",
+      "source": "archive",
+      "type": "receipt",
+      "recorded_at": "2030-01-15T12:21:12Z",
+      "covers": [
+        {
+          "record_id": "S4-R02",
+          "record_sha256": "e972d546b65daadc288db934d96ca2b75621bfc40503ac78f459fc891069f992"
+        },
+        {
+          "record_id": "S4-R03",
+          "record_sha256": "ff57648d1c25937e3af48411b313fed50d522aaea4a6a6ecb9f6c20e9aee1ec3"
+        },
+        {
+          "record_id": "S4-R06",
+          "record_sha256": "85dc7e39e6a6cb5c08e604cd42b7931c66cfabdcff574c466e17b152ce36a22b"
+        }
+      ],
+      "signature": "hxOiyHZPVWN9Ik/19tocVtRy6NWz/FGBrUc5Dr/0BIr7Xqbg/ZQJ7S1iwmT2/MIwllHi6QX1n//gQqobhFhqDg=="
+    },
+    {
+      "record_id": "S4-R08",
+      "set": "S4",
+      "source": "observer",
+      "type": "coverage",
+      "recorded_at": "2030-01-15T12:31:00Z",
+      "window": {
+        "start": "2030-01-15T12:20:00Z",
+        "end": "2030-01-15T12:31:00Z"
+      },
+      "boundary": "workload-start",
+      "environment": "prod-eu-1",
+      "start_paths_in_scope": [
+        "launcher",
+        "direct-api",
+        "scheduled"
+      ],
+      "continuous": true,
+      "gaps": [],
+      "attempts_seen": [
+        "AT-BF5EA5"
+      ],
+      "workload_starts_seen": 1,
+      "signature": "5SGQIv6FRjPCiu5ujoQksMBt61QCzuIEB13qgROvYM96Upbh80qm06sUZDNIyfu1Ebt1Wue29K+w7GFJhsHYCw=="
+    },
+    {
+      "record_id": "S4-R09",
+      "set": "S4",
+      "source": "authority",
+      "type": "override_register_extract",
+      "recorded_at": "2030-01-15T12:31:01Z",
+      "window": {
+        "start": "2030-01-15T12:20:00Z",
+        "end": "2030-01-15T12:31:00Z"
+      },
+      "release_id": "REL-DD20",
+      "environment": "prod-eu-1",
+      "overrides": [],
+      "signature": "Gn4o9EjVldwLnaec7BSWMqTyXiwoiAODyVgC1utVNIbgIYeBG4Po/7au0WWSr+9/yLW96Q+7enrpPVautkpdDg=="
+    },
+    {
+      "record_id": "S4-R10",
+      "set": "S4",
+      "source": "archive",
+      "type": "receipt",
+      "recorded_at": "2030-01-15T12:31:05Z",
+      "covers": [
+        {
+          "record_id": "S4-R08",
+          "record_sha256": "189fe1c613b6e81d70df53563802a2bde4a470929edfb108e66e1516a1bb991a"
+        },
+        {
+          "record_id": "S4-R09",
+          "record_sha256": "82bca16421dd6a56208f45dbbc9beec68ec22ea9b62d0811e750ac4c5500c886"
+        }
+      ],
+      "signature": "fxDwb+zKRVIziu8KhrnN93oUzO3ZOg+cYkTk/7suA/4S80dnpS6I1C1/L0qAACR3Or2w85mbmFTjggqICUB/Ag=="
+    }
+  ]
+}
