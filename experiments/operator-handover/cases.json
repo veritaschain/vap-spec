@@ -1,0 +1,33 @@
+{
+  "claim": {"site":"S","area":"East","operator":"C","cutoff":"2026-01-12"},
+  "rows": [
+    {"id":"A1","site":"S","area":"East","operator":"A","date":"2026-01-02","kind":"start"},
+    {"id":"A2","site":"S","area":"West","operator":"A","date":"2026-01-03","kind":"start"},
+    {"id":"B1","site":"S","area":"East","operator":"B","date":"2026-01-04","kind":"start"},
+    {"id":"C0","site":"S","area":"East","operator":"C","date":"2026-01-08","kind":"application"},
+    {"id":"E1","site":"S","area":"East","operator":"A","date":"2026-01-10","kind":"end","ends":"A1"},
+    {"id":"C1","site":"S","area":"East","operator":"C","date":"2026-01-14","kind":"start"}
+  ],
+  "cases": [
+    {"name":"Incoming operator","expect":{"status":"application-only","ids":["C0"]}},
+    {"name":"Departing operator","change":{"operator":"A"},"expect":{"status":"ended","ids":["A1","E1"]}},
+    {"name":"Same operator, other area","change":{"operator":"A","area":"West"},"expect":{"status":"listed","ids":["A2"]}},
+    {"name":"Other operator, same area","change":{"operator":"B"},"expect":{"status":"listed","ids":["B1"]}},
+    {"name":"Day before application","change":{"cutoff":"2026-01-07"},"expect":{"status":"unverified","ids":[]}},
+    {"name":"Application date","change":{"cutoff":"2026-01-08"},"expect":{"status":"application-only","ids":["C0"]}},
+    {"name":"Day before end","change":{"operator":"A","cutoff":"2026-01-09"},"expect":{"status":"listed","ids":["A1"]}},
+    {"name":"End date","change":{"operator":"A","cutoff":"2026-01-10"},"expect":{"status":"ended","ids":["A1","E1"]}},
+    {"name":"Day before start","change":{"cutoff":"2026-01-13"},"expect":{"status":"application-only","ids":["C0"]}},
+    {"name":"Start date","change":{"cutoff":"2026-01-14"},"expect":{"status":"listed","ids":["C1"]}},
+    {"name":"Other site","change":{"site":"T","operator":"B"},"expect":{"status":"unverified","ids":[]}},
+    {"name":"No matching area","change":{"area":"West","operator":"B"},"expect":{"status":"unverified","ids":[]}},
+    {"name":"Other site has a start","add":{"id":"T1","site":"T","area":"East","operator":"C","date":"2026-01-11","kind":"start"},"expect":{"status":"application-only","ids":["C0"]}},
+    {"name":"Exact copy","add":{"id":"C0","site":"S","area":"East","operator":"C","date":"2026-01-08","kind":"application"},"expect":{"status":"application-only","ids":["C0"]}},
+    {"name":"Same ID, different meaning","add":{"id":"C0","site":"S","area":"East","operator":"C","date":"2026-01-08","kind":"start"},"expect":{"status":"conflict"}},
+    {"name":"End points to another area","change":{"operator":"A"},"add":{"id":"E2","site":"S","area":"East","operator":"A","date":"2026-01-11","kind":"end","ends":"A2"},"expect":{"status":"conflict"}},
+    {"name":"End points to another operator","change":{"operator":"B"},"add":{"id":"E2","site":"S","area":"East","operator":"B","date":"2026-01-11","kind":"end","ends":"A1"},"expect":{"status":"conflict"}},
+    {"name":"End with no matching start","add":{"id":"E2","site":"S","area":"East","operator":"C","date":"2026-01-11","kind":"end","ends":"X"},"expect":{"status":"incomplete"}},
+    {"name":"Unknown area","add":{"id":"E2","site":"S","operator":"C","date":"2026-01-11","kind":"start"},"expect":{"status":"incomplete"}},
+    {"name":"Invalid cutoff","change":{"cutoff":"2026-02-29"},"expect":{"status":"incomplete"}}
+  ]
+}

@@ -448,6 +448,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [One operator leaves. What changed at the site?](./disclosures/2027-01-02-vap-operator-handover.md)
+  Trace one closure to its work area and check what the register showed when a new operator filed an application.
+  ([日本語](./disclosures/2027-01-02-vap-operator-handover.md#日本語) · [20 cases](./experiments/operator-handover/cases.json) · [Checker](./experiments/operator-handover/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-operator-handover.md#enquiry-results) cover 67 public offices in seven countries.
+
 - [Six documents. How many equipment records can we identify?](./disclosures/2027-01-02-vap-equipment-and-certificates.md)
   Trace a reissued certificate, separate two issuers’ use of the same number and flag a group-only reference.
   ([日本語](./disclosures/2027-01-02-vap-equipment-and-certificates.md#日本語) · [20 cases](./experiments/equipment-and-certificates/cases.json) · [Checker](./experiments/equipment-and-certificates/check.mjs))
