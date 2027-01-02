@@ -1836,7 +1836,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 replays gave permit. Without the approval history, 1 decision remained indeterminate.
-  Blocking every case without a confirmed match would misclassify 2 of 4 paired cases or 4 of 9 across the wider set. VSO asked which rows to include.
+  [Junseong Park clarified the scoring scope](./disclosures/2027-01-02-fg-tida-contributions.md#wg2-issue-34-scoring-scope).
+  Blocking every case without a confirmed version match gives 2 errors in the 4 paired rows and 4 in all 9.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
   [Did the system evaluate the fields it received?](./disclosures/2026-12-16-vap-enquiries.md#did-the-system-evaluate-the-fields-it-received)
   All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
@@ -1880,6 +1881,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#四つの要求量でどの区間を特定できるか)).
   [What does a dispatch count miss?](./disclosures/2026-12-16-vap-enquiries.md#what-does-a-dispatch-count-miss)
   Discarding accepted progress changed two blocks to indeterminate. The total stayed at two dispatches in 12 tests.
+  At 30 units, even the verdict stayed the same. The minimum possible total fell from 60 to 40.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#実行件数だけでは何を見落とすか)).
   [Which test should govern release?](./disclosures/2026-12-16-vap-enquiries.md#which-test-should-govern-release)
   A late report of an earlier pass led to two incorrect releases in a local replay.
