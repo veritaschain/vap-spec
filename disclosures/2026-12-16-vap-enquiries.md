@@ -1667,6 +1667,26 @@ VSO proposed keeping both extra requests and stating that limit.
 This calculation checks only the example rule. It establishes no
 implementation conformance and adds no pilot or institutional reply.
 
+### What does a dispatch count miss?
+
+A participant reported the same 15 patterns across 861 intervals in a
+separate calculation. VSO also checked two ways to mishandle a completion
+report for the wrong attempt. Each test starts from one of the three
+saved states above and asks for 11, 30, 31 or 50 units. Only a permit
+triggers a simulated dispatch.
+
+| Treatment of the report | Permits | Blocks | Indeterminate | Dispatches |
+| --- | ---: | ---: | ---: | ---: |
+| Reject it and retain any accepted progress | 2 | 4 | 6 | 2 |
+| Accept it as proof of completion at 20 | 6 | 6 | 0 | 6 |
+| Reject it and erase accepted progress | 2 | 2 | 8 | 2 |
+
+Accepting the wrong report permits four extra requests and wrongly blocks
+two. Erasing progress leaves the dispatch count unchanged. In the middle
+row, 31 and 50 both change from block to indeterminate because the lower
+bound falls from 20 to zero. To catch that error, compare the retained
+bounds and each decision before counting dispatches.
+
 ## Which test should govern release?
 
 VSO reported a local SQLite replay. Both selection rules matched all
@@ -3863,6 +3883,24 @@ VSOの提案を受け、参加者は模擬計算で30単位と31単位の要求�
 **15通り**に限られる。VSOは追加の2条件を残し、特定できる範囲を明記するよう
 提案した。計算で確認したのはこの例の判定規則だけで、実装の適合性は評価していない。
 試行件数や機関からの返信件数に変更はない。
+
+#### 実行件数だけでは何を見落とすか
+
+参加者から、別の計算でも全861区間で同じ15通りの判定パターンを得たとの報告があった。
+VSOも、別の試行の完了報告を誤って処理する二つのケースを検証した。
+上の3行それぞれで、保存した状態に毎回戻して11・30・31・50単位を個別に要求した。
+この模擬試験では許可した要求だけを実行する。
+
+| 別の試行の完了報告の扱い | 許可 | 拒否 | 判定不能 | 実行件数 |
+| --- | ---: | ---: | ---: | ---: |
+| 報告を除外し、認めた進捗を維持 | 2 | 4 | 6 | 2 |
+| 20単位で完了した証拠として採用 | 6 | 6 | 0 | 6 |
+| 報告を除外し、認めた進捗も破棄 | 2 | 2 | 8 | 2 |
+
+別の試行の報告を採用すると、誤って4件を許可し、2件を拒否する。
+一方、進捗を破棄しても実行件数は2件のままだ。先に20単位の進捗を認めた行では
+下限が20から0に下がり、31単位と50単位の判定がどちらも拒否から判定不能に変わる。
+この誤りを見つけるには、実行件数を集計する前に、保持した上下限と各要求の判定を照合する。
 
 ### どの試験結果で出荷を判断するか
 

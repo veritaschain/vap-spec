@@ -57,6 +57,8 @@ The table counts intervals that give the same sequence of decisions (permit, blo
 Across all 861 intervals, the four requests produced only **15 distinct decision patterns**. Many intervals therefore remain indistinguishable.
 VSO calculated each decision from the interval bounds and checked it by testing every integer in the interval. The two methods agreed on **all 3,444 decisions**. The [public Gist at revision `90e1c000fe51`](https://gist.github.com/veritaschain/4311ebfdd782f8bb0d4d298442a3b420/90e1c000fe5139405a7948776ebe563542e28701) includes both Python scripts and both CSV files.
 
+[Two controls over 12 cases](./2026-12-16-vap-enquiries.md#what-does-a-dispatch-count-miss) show why a reviewer should compare the decisions even when the dispatch count matches.
+
 ## Four proposed checks for existing cases
 
 On 2 January 2027, Dr. Islam Gouda and VSO discussed how a reviewer
@@ -158,6 +160,8 @@ AとBは合格しました。Bでは、証拠から10時時点の状態を確定
 
 全861区間で判定の組み合わせは**15通り**にとどまり、同じ判定になる区間が多数残ります。
 上下限から求めた判定と、区間内の整数を一つずつ調べた判定は**全3,444件で一致**しました。[公開Gistの固定版（`90e1c000fe51`）](https://gist.github.com/veritaschain/4311ebfdd782f8bb0d4d298442a3b420/90e1c000fe5139405a7948776ebe563542e28701)にPythonスクリプト2本とCSV 2点を収録しています。
+
+[12通りの要求で二つの誤りを試した結果](./2026-12-16-vap-enquiries.md#実行件数だけでは何を見落とすか)から、実行件数が一致しても個々の判定を照合する必要があると分かります。
 
 ---
 
