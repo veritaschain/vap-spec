@@ -1959,6 +1959,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [How much of each log did we compare?](./disclosures/2026-12-19-vap-receipt-inputs.md#how-much-of-each-log-did-we-compare)
   Show the denominator for each log alongside the count of matching values.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#各ログのどこまで照合できたか)).
+  [Which positions does the agreement count leave out?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-positions-does-the-agreement-count-leave-out)
+  Both shared values can agree while one reference position remains unassessed and the candidate has an extra position.
+  ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#一致率の計算から外れる位置はどこか)).
   [Which receipt results can we compare?](./disclosures/2026-12-19-vap-receipt-inputs.md#which-receipt-results-can-we-compare)
   Distinguish a failed comparison from a check that never ran. Confirm the inputs before comparing runs.
   ([日本語](./disclosures/2026-12-19-vap-receipt-inputs.md#受領証の検証結果はどこまで比較できるか)).
