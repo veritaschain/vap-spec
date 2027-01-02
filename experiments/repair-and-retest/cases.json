@@ -1,0 +1,37 @@
+{
+  "claim": {"site":"S","device":"X","repair":"R1","inspector":"I","cutoff":"2026-03-05"},
+  "rows": [
+    {"id":"P1","date":"2026-03-01","site":"S","device":"X","actor":"I","role":"inspector","kind":"test","result":"pass"},
+    {"id":"R1","date":"2026-03-02","site":"S","device":"X","actor":"M","role":"repairer","kind":"repair"},
+    {"id":"T1","date":"2026-03-03","site":"S","device":"X","actor":"M","role":"repairer","kind":"test","repair":"R1","result":"pass"},
+    {"id":"Y1","date":"2026-03-04","site":"S","device":"Y","actor":"I","role":"inspector","kind":"test","result":"pass"},
+    {"id":"F1","date":"2026-03-06","site":"S","device":"X","actor":"I","role":"inspector","kind":"test","repair":"R1","result":"fail"},
+    {"id":"P2","date":"2026-03-08","site":"S","device":"X","actor":"I","role":"inspector","kind":"test","repair":"R1","result":"pass"}
+  ],
+  "cases": [
+    {"name":"Before the inspector retests X","expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"First linked inspection","claim":{"cutoff":"2026-03-06"},"expect":{"status":"fail-only","ids":["R1","F1"]}},
+    {"name":"First linked pass","claim":{"cutoff":"2026-03-08"},"expect":{"status":"pass-recorded","ids":["R1","P2"]}},
+    {"name":"Before the repair","claim":{"cutoff":"2026-03-01"},"expect":{"status":"unverified","ids":[]}},
+    {"name":"Day of repair","claim":{"cutoff":"2026-03-02"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Repairer checks X","claim":{"cutoff":"2026-03-03"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Inspector checks Y","claim":{"cutoff":"2026-03-04"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Day before the linked pass","claim":{"cutoff":"2026-03-07"},"expect":{"status":"fail-only","ids":["R1","F1"]}},
+    {"name":"Other inspector","claim":{"inspector":"J","cutoff":"2026-03-08"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Correct actor in the wrong role","edit":{"id":"T1","actor":"I"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Correct role with the wrong actor","edit":{"id":"T1","role":"inspector"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Correct actor and role together","edit":{"id":"T1","role":"inspector","actor":"I"},"expect":{"status":"pass-recorded","ids":["R1","T1"]}},
+    {"name":"Later pass without a repair reference","edit":{"id":"Y1","device":"X"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Later pass citing another repair","edit":{"id":"Y1","device":"X","repair":"R9"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Earlier pass citing R1","edit":{"id":"P1","repair":"R1"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Same date cannot establish order","edit":{"id":"P1","repair":"R1","date":"2026-03-02"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Wrong device despite the link","edit":{"id":"Y1","repair":"R1"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Wrong site despite the link","edit":{"id":"Y1","site":"B","device":"X","repair":"R1"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"Test ID used as repair ID","claim":{"repair":"T1"},"expect":{"status":"unverified","ids":[]}},
+    {"name":"Missing actor","edit":{"id":"T1","actor":""},"expect":{"status":"incomplete"}},
+    {"name":"Invalid calendar date","claim":{"cutoff":"2026-02-29"},"expect":{"status":"incomplete"}},
+    {"name":"Conflicting copies of one test","add":{"id":"T1","date":"2026-03-03","site":"S","device":"X","actor":"M","role":"repairer","kind":"test","repair":"R1","result":"fail"},"expect":{"status":"conflict"}},
+    {"name":"Future copy cannot change an earlier answer","add":{"id":"T1","date":"2026-03-09","site":"S","device":"X","actor":"M","role":"repairer","kind":"test","repair":"R1","result":"fail"},"expect":{"status":"unverified","ids":["R1"]}},
+    {"name":"A later failure does not erase a recorded pass","claim":{"cutoff":"2026-03-10"},"add":{"id":"F2","date":"2026-03-10","site":"S","device":"X","actor":"I","role":"inspector","kind":"test","repair":"R1","result":"fail"},"expect":{"status":"pass-recorded","ids":["R1","P2"]}}
+  ]
+}
