@@ -1829,6 +1829,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の権限はいつ失効したか)).
   [Was the grant already revoked at the first decision?](./disclosures/2026-12-16-vap-enquiries.md#was-the-grant-already-revoked-at-the-first-decision)
   A reviewer passes by leaving the earlier status open when only the current status is known.
+  An [external rerun on Linux](./disclosures/2027-01-02-fg-tida-contributions.md#external-rerun-of-the-rb3-payment-example) reproduced all three CSV rows.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回の判定時に委任はすでに取り消されていたか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
   VSO reproduced the false match and tested a one-second delay.
