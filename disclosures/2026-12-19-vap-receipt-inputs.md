@@ -262,6 +262,12 @@ under review. The comment changes no criteria or counts.
 
 ## What should an uncounted review disclose?
 
+The [draft criteria](./2026-12-29-counting-criteria-revision-2.md) distinguish
+a rerun of supplied code (2A) from a check using an independent implementation (2B).
+[VSO’s response on 2 January](https://github.com/veritaschain/vap-spec/issues/271#issuecomment-8295833242)
+summarises proposals for describing work outside both counts. The consultation
+stays open until at least 12 January 2027 at 04:30 UTC.
+
 A participant proposed disclosing any use of AI when VSO names a
 reviewer whose work falls outside both counts. In a review of **3** synthetic
 cases, the participant used AI for analysis and recorded the findings
@@ -274,6 +280,24 @@ cases. The reviewer built no independent verifier and did not test the
 full dataset or a live system. Disclosure helps readers understand the
 work without adding evidence. The proposal remains open and adds no new review
 or change to the counts.
+
+On **2 January 2027** (JST), another participant proposed distinguishing
+a review of the written account from a check of the underlying files.
+In one earlier synthetic case, the reviewer reported file digests and
+VSO matched them. That comparison established agreement on the digests.
+It left the order of events unresolved.
+
+The participant suggested recording where the evidence came from,
+who ran each check, who confirmed the result and what methods each used.
+Separate what the checks established from questions left open and
+tests nobody ran.
+Describe any limits on independence and how AI helped. Before naming
+a reviewer, ask them to approve use of their name and confirm the description
+of their work.
+
+The participant proposed listing the review outside both **2A** and
+**2B** without adding a third count. The suggestion remains open for
+consideration after the comment period. No criteria or counts changed.
 
 ## Which comparisons require every proof to match?
 
@@ -545,6 +569,10 @@ VSO提供のテストベクターを独自の検証器で調べた場合、条�
 
 ### 集計対象外のレビューで何を開示するか
 
+[集計基準の改訂案](./2026-12-29-counting-criteria-revision-2.md#日本語)は、配布コードの再実行（2A）と独自実装による検証（2B）を区別する。
+[1月2日のVSOの回答](https://github.com/veritaschain/vap-spec/issues/271#issuecomment-8295833242)には、両者に含めない作業をどう記すかについての提案がある。
+意見募集は少なくとも2027年1月12日13時30分（日本時間）まで続く。
+
 どちらの集計にも含めないレビューで審査者の名前を掲載する場合にも、AIの利用状況を
 開示する案が出た。
 例に挙がったのは、合成データを使った**3**事例のレビューだ。審査者によると、分析に
@@ -554,6 +582,19 @@ AIを使い、所見を書き留めてからVSOの検査ツールの出力と比
 持つかを明記すると、読者は作業の範囲を把握しやすい。審査者は独自の検証器を実装しておらず、
 データ全体や稼働中のシステムも検証していない。開示自体で証拠が増えることはない。
 開示範囲は検討中で、レビューの追加や集計の変更はない。
+
+**2027年1月2日**（日本時間）、別の参加者は、説明資料を読んで判断した場合と、
+根拠となるファイルも調べた場合を分けて記すよう提案した。過去の合成事例では、
+審査者が報告したファイルのダイジェストをVSOが照合し、一致を確認した。
+この照合だけでは、どの出来事が先だったかは分からなかった。
+
+提案では、証拠の出所、各検査を行った人、結果を確認した人、それぞれの方法を記す。
+確認できたこと、結論が出なかったこと、検査しなかったことを分ける。独立性の制約や
+AIの利用状況も示す。審査者の名前を公表する場合は、掲載への同意と、担当した作業を
+説明する文面の両方を本人に確認する。
+
+このレビューは**2A**にも**2B**にも数えず、第三の集計項目も設けずに記録する案だ。
+意見募集の終了後に検討する事項であり、集計基準と件数に変更はない。
 
 ### すべての証明で一致が必要なのはどの照合か
 
