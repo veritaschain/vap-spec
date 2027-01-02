@@ -13,10 +13,9 @@ after the fact. It does not prevent, block, or intercept any AI behaviour.
 
 ---
 
-## Implementation status (mandatory disclosure)
+<a id="implementation-status-mandatory-disclosure"></a>
 
-The published September 2026 baseline reports **zero external implementations** of VAP or any VAP
-profile, and **zero Evidence Packs accepted in any proceeding**.
+## Commercial claims and standards status
 
 **Commercial disclosure correction — 24 October 2026:** the previously published paid-service contract figure and associated commercial details have not been substantiated through reconciliation with primary records. The claim is withdrawn pending verification; this does **not** establish a count of zero. No verified contract count, customer count or revenue figure is asserted here. Commercial activity is separate from external implementation, independent validation and Evidence Pack acceptance. See the [dated correction and counting criteria](https://github.com/veritaschain/vap-spec/blob/main/disclosures/2026-10-24-commercial-contracts.md). Fixed distributions and historical evidence remain unchanged.
 

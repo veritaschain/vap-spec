@@ -7,8 +7,7 @@ in VAP v1.2 §4.6.2: **DAP** (Delegated Access Provenance, VAP-AGENT) and **SMP*
 > **Status.** Both documents are **Working Drafts**. VAP v1.2 §4.5.2 defines a
 > Working Draft as "Published for technical discussion"; it is not for
 > production conformance claims. Neither capability has an implementation or a
-> conformance test suite. VAP has no external implementation and no Evidence
-> Pack accepted in any proceeding. Publication here changes no requirement,
+> conformance test suite. Publication here changes no requirement,
 > field, conformance level, registry entry or compatibility status of VAP
 > v1.2.0 Draft 3, whose text and digest are unchanged.
 
@@ -136,8 +135,7 @@ Draft 2 changed; it will need the same revision before publication.
 VAP v1.2 §4.6.2 に登録されている 2 つの横断能力、DAP（委任アクセスの来歴）と
 SMP（自己変更の来歴）の作業草案の本文を置く。どちらも Working Draft で、VAP
 v1.2 §4.5.2 のとおり「技術的な議論のために公開されたもの」であり、製品での
-適合主張には使えない。実装も適合試験もない。VAP には外部実装がなく、手続で
-受理された Evidence Pack もない。
+適合主張には使えない。実装も適合試験もない。
 
 6 月時点の本文は未公開だった。公開の前に VAP v1.2.0 Draft 3 と照合し、DAP は
 28 件と 3 件、SMP は 38 件の食い違いを処置記録（RD-002、RD-003、SMP RD-001）
