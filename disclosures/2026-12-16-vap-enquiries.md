@@ -1252,6 +1252,13 @@ without a confirmed version match makes **2 errors in the 4 paired rows**. It bl
 rows are unaffected, so the full comparison gives **4 errors in 9 rows**.
 These are expected outcomes for the proposed rule.
 
+A participant suggested pairing two rows with different decisions.
+VSO rescored the six baseline rows after exchanging fields between
+`obsolete_record` and `missing_approval_history`. Swapping the version
+findings alone produced two finding errors and no decision errors.
+Swapping decisions alone produced the reverse. Swapping both produced
+two errors in each column. VSO proposed keeping the three trials separate.
+
 ## Did the system evaluate the fields it received?
 
 VSO asked how to distinguish a new delegation status report from
@@ -1573,20 +1580,21 @@ An earlier hold remains valid for its own closure request. If neither
 operation result is available for the current request, the reviewer
 still cannot tell what kept the complaint open.
 
-A participant suggested checking whether a valid result applies to
-the request under review. VSO proposed looking up the clerk’s operation
-ID in a separate request log after the blind assessment.
+Check the operation’s authenticity separately from its effect on closure.
+A participant proposed saving the reviewer’s assessment before revealing
+either result. VSO proposed keeping A–C unchanged and using a separate
+request log to answer two questions after that first assessment.
 
-| What the log links to the clerk’s `block applied` result | Can it explain the current hold? |
-| --- | --- |
-| Only the earlier closure request | No. The result belongs to that request. |
-| Only the complaint about booking T17 | Unknown. The log does not identify a closure request. |
+| Evidence for the clerk’s operation | Can the reviewer rule it out for this request? | What stopped closure? |
+| --- | --- | --- |
+| The log ties it to an earlier closure request | Yes | Unresolved |
+| The log identifies only the complaint | Unknown | Unresolved |
+| The log ties it to the earlier request and the closure service identifies the automated block on the current request | Yes | The automated check |
 
-In both cases, the cause of the current hold remains unresolved.
-The participant supported checking the operation’s authenticity,
-its link to the request and its effect on closure separately.
-VSO proposed keeping A–C unchanged. Ruling out the earlier operation
-still leaves the cause of the current hold unresolved.
+A participant supported separating the two findings. In the third row,
+VSO proposed adding just one record to the first row. The closure
+service links the current request ID to the operation ID of the check
+that applied the block. That link supplies the evidence for attribution.
 
 ## Which hold did the reviewer release?
 
@@ -1658,6 +1666,16 @@ agreed that a later correction should preserve the original assessment.
 | At the cutoff in case B | The owner was assigned to verify evidence. The required referral is missing. Record an `action-to-finding mismatch`. |
 | Five minutes later | The owner corrects the assignment. Link the correction to B and record who made it, when and why. The referral is pending and unsent. |
 | At the latest review | The referral remains unsent. The correction alone establishes neither authorisation nor resolution. |
+
+A participant proposed fixing the cutoff for B and C immediately after
+assignment, before either follow-up. VSO proposed replaying B at that
+cutoff before and after adding the correction. Both replays should show
+the mismatch and the missing referral.
+
+A reviewer suggested identifying the evidence version used for replay.
+VSO proposed a control in which the second replay reads a later snapshot
+that still predates the correction. A reviewer should accept both findings and flag the difference between
+the version actually read and the one saved at assignment.
 
 The pending status belongs only to the later record. In the other case,
 a referral alone would leave the scope of authorisation unclear.
@@ -1756,6 +1774,14 @@ A in `[0, 40]`, the maximum total is 60, so the request is permitted.
 If coverage is unknown, the result stays indeterminate even if the same
 range is stored. Flag missing coverage or record null bounds. The range
 `[0, 0]` means confirmed zero.
+
+At **B = 11**, a participant proposed keeping the report and update times
+and the expected and reported attempt IDs to check the exclusion reason. VSO
+suggested recording that an age of exactly two seconds is allowed.
+With complete coverage, compare an excluded report with no report by
+the cutoff. Both leave A at 0–40, the decision indeterminate and B with
+zero new entries. VSO proposed leaving the report time and its attempt
+ID empty only when no report arrived.
 
 ## Which test should govern release?
 
@@ -2593,6 +2619,20 @@ open which answer the system used.
 
 VSO ran the [eight tests][tests] as an AI-assisted simulation. To repeat them from the repository root,
 run `node --test experiments/ltep/ca01/authority-lookup.test.mjs`.
+
+## What can a verifier run establish?
+
+In public feedback on the [proposed counting criteria](./2026-12-29-counting-criteria-revision-2.md),
+a participant suggested counting a qualifying independent verifier using
+VSO test inputs under 2B alone. Record the specification and profile
+tested, what the developer saw before implementation and which expected
+results were available at execution.
+
+For example, a verifier checked SCITT Receipts. It returned refusals on
+five of 24 additional inputs for which VSO had recorded `not_checked`
+for `receipt_math`. Those five inputs ran. There is no reference result
+to score as a match or mismatch for that check. The comment concerns
+reporting and leaves the criteria and counts unchanged.
 
 ## Scope
 
@@ -3623,6 +3663,12 @@ VSOが尋ねた採点範囲は[訂正後の表](./2027-01-02-fg-tida-contributio
 誤判定は**6行中4行**となる。版が一致する3行にはこの規則を適用しないため、
 全体では**9行中4行**となる。いずれも提案された規則から導いた予想値だ。
 
+参加者は、判定の異なる2行を組み合わせるよう提案した。VSOは `obsolete_record` と
+`missing_approval_history` の間で項目を入れ替え、基準の6行を再採点した。
+版の照合結果だけを替えると照合結果の誤りは2件、判定の誤りは0件だった。
+判定だけを替えると順に0件と2件、両方を替えると各2件になった。VSOはこの3試験を
+分けて記録するよう提案した。
+
 ### 受け取った必須項目を評価したか
 
 VSOは、権限の委任状況を示す報告が新たに発行された場合と、古い報告が再配信された
@@ -3892,18 +3938,20 @@ VSOは事例A～Cを維持し、結果を伏せた評価の後に補足例を示
 以前の保留は当時の終了要求に対して有効だ。今回の終了要求に対応する操作結果が
 両方ともなければ、今回の終了を止めた原因は特定できない。
 
-参加者は、操作結果が有効でも、今回の終了要求に適用できるかを別に確認するよう提案した。
-VSOは、結果を伏せた評価の後に、担当者の操作IDを別の要求ログで引く案を示した。
+操作記録の真正性と、実際に終了を止めたかは別々に確認する。
+参加者は、どちらの操作結果も開示する前に審査者の初回評価を保存するよう提案した。
+VSOは事例A～Cを維持し、初回評価の後に別の要求ログを参照して、二つの問いに
+分けて答える案を示した。
 
-| 操作結果（`block applied`）と結び付く記録 | 今回の保留を説明できるか |
-| --- | --- |
-| 以前の終了要求だけ | いいえ。以前の要求に対する結果と特定できる。 |
-| 予約T17に関する苦情だけ | 不明。どの終了要求に対する結果か分からない。 |
+| 担当者の操作に関する証拠 | 今回の終了要求についてこの操作を除外できるか | 終了を止めた原因は何か |
+| --- | --- | --- |
+| ログから以前の終了要求に対する操作だと分かる | はい | 未確定 |
+| ログから分かるのは苦情の識別子だけ | 不明 | 未確定 |
+| 以前の要求への操作だと分かり、さらに終了処理側の記録から今回の要求を止めた自動検査を特定できる | はい | その自動検査 |
 
-どちらの場合も、今回の終了を止めた原因は未確定のままだ。参加者は、操作記録の
-真正性、終了要求との対応、実際に終了を止めたかの3点を分ける案に賛同した。
-VSOは事例A～Cを維持し、以前の操作を候補から除外できても今回の原因までは
-特定できないと回答した。
+参加者は二つの判断を分ける案に賛同した。3行目は、VSOが1行目に記録を一つだけ
+追加するよう提案した例だ。終了処理側の記録が今回の要求IDと、保留を適用した
+自動検査の操作IDを結び付けているため、原因を特定できる。
 
 ### どの保留を解除したか
 
@@ -3964,6 +4012,14 @@ VSOの例では、権限不足が判明したのに、担当者には証拠の�
 | 事例Bの評価時点 | 担当者には証拠の確認を割り当てた。必要な承認依頼が欠けており、「指摘と対応の不一致」（`action-to-finding mismatch`）と記録する。 |
 | 5分後 | 担当者が割り当てを訂正した。訂正をBに結び付け、訂正者、時刻、理由を残す。承認依頼は送信待ちで、まだ送っていない。 |
 | 最新の確認時点 | 承認依頼は未送信のままだ。訂正だけでは承認も案件の解決も確認できない。 |
+
+参加者は、事例BとCの評価時点を、どちらの対応も始まっていない割り当て直後に
+そろえるよう提案した。VSOは、訂正を追記する前と後に、同じ評価時点のBを再現する
+案を示した。どちらも指摘と対応の不一致と承認依頼の欠落を示すはずだ。
+
+参加者は、再現に使った証拠の版を特定するよう提案した。VSOの比較案では、
+2回目だけ、割り当て時より後で訂正より前に保存した版を使う。二つの所見は
+どちらも正しくても、実際に読んだ版と割り当て時に保存した版の照合は不一致となる。
 
 送信待ちになったのは訂正後であり、当初の記録は書き換えない。もう一方のケースでは、
 承認手続きに回すだけでは既存の承認範囲を確認できない。次の対応の担当者、
@@ -4047,6 +4103,12 @@ VSOも、別の試行の完了報告を誤って処理する二つのケース�
 網羅性を確認でき、Aが `[0, 40]` なら、合計は最大60なので許可となる。
 同じ区間を保存していても、網羅性が不明なら判定不能となる。
 その場合は網羅性が不明と明記するか、上下限を `null` とする。`[0, 0]` はゼロと確定した場合に使う。
+
+**B = 11** では、参加者が、報告時刻と更新時刻、想定した試行IDと報告にある試行IDを
+残して除外理由を確認する案を示した。VSOは経過時間がちょうど2秒なら許容すると明記するよう提案した。
+網羅性が確認できる場合に、受け取った報告を除外した例と、期限までに報告が
+届かなかった例を比べる。どちらもAは0～40、判定は判定不能、Bの新規記録は0件だ。
+VSOは未着の場合だけ、報告時刻と報告側の試行IDを空欄にする案を示した。
 
 ### どの試験結果で出荷を判断するか
 
@@ -4748,6 +4810,18 @@ VSOはAIの支援を受けて[8件の模擬試験][tests]を行った。リポ�
 ```sh
 node --test experiments/ltep/ca01/authority-lookup.test.mjs
 ```
+
+### 検証を実行して何が分かるか
+
+[集計基準案](./2026-12-29-counting-criteria-revision-2.md#日本語)への公開意見で、独立に開発した
+検証器が要件を満たす場合、VSOの試験入力を使っても2Bだけに数える案が出た。
+対象の仕様とプロファイル、開発者が実装前に見た資料、実行時に参照できた期待値を
+それぞれ記録するという提案だ。
+
+例では検証器がSCITTの受領証を調べ、追加入力24件のうち5件で拒否を返した。
+この5件は実行済みだが、VSOの `receipt_math` 欄は `not_checked` で、照合に使える
+基準値がない。この検査について一致・不一致のどちらにも数えられない。
+報告方法への意見であり、基準や集計値に変更はない。
 
 ### 集計の範囲
 

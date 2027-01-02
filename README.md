@@ -1853,6 +1853,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   All 4 replays gave permit. Without the approval history, 1 decision remained indeterminate.
   [Junseong Park clarified the scoring scope](./disclosures/2027-01-02-fg-tida-contributions.md#wg2-issue-34-scoring-scope).
   Blocking every case without a confirmed version match gives 2 errors in the 4 paired rows and 4 in all 9.
+  Three follow-up trials scored the version finding and the decision separately.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
   [Did the system evaluate the fields it received?](./disclosures/2026-12-16-vap-enquiries.md#did-the-system-evaluate-the-fields-it-received)
   All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
@@ -1878,15 +1879,15 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Checking the inputs matched all four expected outcomes. What shows that the decision maker used them?
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定時に確認記録を読めたか)).
   [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
-  A separate log may rule out an earlier hold or leave the request unidentified.
-  Either way, the cause of the current hold can remain open.
+  Save the first assessment before revealing results. Ruling out an earlier operation leaves the cause open.
+  A separate service record can identify the automated check that stopped closure.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#苦情対応の終了を止めたのは何か)).
   [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
   A participant reported checking four ledger scenarios. The conversion check still needs the source files.
   VSO proposed using the same held entry for each release check after recovery of the original notice.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの保留を解除したか)).
   [Does the next action address the finding?](./disclosures/2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding)
-  The required referral was missing at assignment. Five minutes later it was pending and still unsent.
+  Replay the assignment before and after a correction. Two identical findings can still come from different evidence versions.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)).
   [What survives a report for the wrong attempt?](./disclosures/2026-12-16-vap-enquiries.md#what-survives-a-report-for-the-wrong-attempt)
   After 20 units of confirmed progress, a request for 30 remains uncertain and 31 exceeds the limit.
@@ -1897,6 +1898,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What does a dispatch count miss?](./disclosures/2026-12-16-vap-enquiries.md#what-does-a-dispatch-count-miss)
   Discarding accepted progress changed two blocks to indeterminate. The total stayed at two dispatches in 12 tests.
   At 30 units, even the verdict stayed the same. The minimum possible total fell from 60 to 40.
+  At 11, what distinguishes an excluded report from one that never arrived?
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#実行件数だけでは何を見落とすか)).
   [Which test should govern release?](./disclosures/2026-12-16-vap-enquiries.md#which-test-should-govern-release)
   A late report of an earlier pass led to two incorrect releases in a local replay.
@@ -1948,6 +1950,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Three swap tests and a baseline](./disclosures/2027-01-02-fg-tida-contributions.md#wg2-issue-33-swap-tests-for-r-06c) produced eight failed checks across six of 16 rows.
   ([採点結果](./disclosures/2027-01-02-fg-tida-contributions.md#wg2-33のr-06c交換試験)).
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)).
+- [What can a verifier run establish?](./disclosures/2026-12-16-vap-enquiries.md#what-can-a-verifier-run-establish)
+  Five inputs ran without a reference value for one check. The feedback leaves the counts unchanged.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#検証を実行して何が分かるか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
