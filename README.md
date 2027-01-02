@@ -452,12 +452,12 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 - [The guesthouse qualifies. Is its meter on that tariff?](./disclosures/2027-01-01-vap-tariff-eligibility.md)
   Check registration, use and assignment separately. See what changes when a record covers a different meter.
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#日本語) · [24 cases](./experiments/tariff-eligibility/cases.json) · [Checker](./experiments/tariff-eligibility/check.mjs))
-  [Enquiry results](./disclosures/2027-01-01-vap-tariff-eligibility.md#enquiry-results) cover 29 contacts in three countries.
+  [Enquiry results](./disclosures/2027-01-01-vap-tariff-eligibility.md#enquiry-results) cover 29 contacts in three countries. Two contacts sent three replies, including one correction.
   [Has the proposed category been approved?](./disclosures/2027-01-01-vap-tariff-eligibility.md#has-the-proposed-category-been-approved)
-  A published order covers the category. Does it resolve the filing that staff described?
+  The order covers the category for the year in question. The pending proposal is for the following year.
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#提案された料金区分は承認されたか)).
   [Which supplier served this location?](./disclosures/2027-01-01-vap-tariff-eligibility.md#which-supplier-served-this-location)
-  Staff at 2 of 29 contacts replied. The boundaries at the time of the order remain unconfirmed.
+  The boundaries at the time of the order remain unconfirmed.
   ([日本語](./disclosures/2027-01-01-vap-tariff-eligibility.md#この場所にはどの事業者が供給していたか)).
 
 - [Which tariff sheet applied on the day of service?](./disclosures/2027-01-01-vap-tariff-timeline.md)

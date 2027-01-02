@@ -1323,6 +1323,13 @@ had confirmed cancellation of the first attempt only. The forwarding
 error stands and cancellation of the retry remains unconfirmed.
 The original cases were unchanged. VSO did not rerun those tests.
 
+On **2 January 2027** (JST), VSO clarified that in its example the
+system had received the service’s confirmation about the first attempt
+before it permitted the retry. VSO asked which version the maintainer
+had tested. The maintainer agreed to share a link to that version,
+the regression tests and the steps to reproduce the result. Whether
+the same error can be reproduced on that version remains open.
+
 ## What kept the complaint open?
 
 VSO proposed checking an agent’s authority to close a complaint when
@@ -3239,6 +3246,11 @@ VSOは、残るリスクについての審査者の判断を、サービス側�
 試行IDと証拠が利用可能になった時刻を確かめると、この誤りを検出できた。
 サービス側が取消しを確認したのは初回だけだ。転送ミスは確定しており、再試行の
 取消しは未確認のままだ。元の事例に変更はない。VSOはこのテストを再実行していない。
+
+**2027年1月2日**（日本時間）、VSOは、提案した事例では再試行を許可する前に
+判定システムが初回の処理についてサービス側の確認を得ていたと説明した。
+VSOがテストに使った版を尋ねたところ、作成者はその版へのリンクと回帰テスト、
+再現手順を共有すると回答した。同じ版で誤判定を再現できるかは未確認だ。
 
 ### 苦情対応の終了を止めたのは何か
 

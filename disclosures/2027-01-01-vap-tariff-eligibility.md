@@ -71,7 +71,9 @@ As of 14:31:26 JST, one address had rejected the message. A separate request wen
 
 ### Has the proposed category been approved?
 
-Staff reported that a supplier had filed a proposal and was awaiting a decision. VSO thanked them. A separate check found a published order for the same tariff year that already lists the category subject to a condition on use. The earlier entry treated the category itself as pending. It remains unclear whether the staff reply and the order concern the same filing.
+VSO initially recorded the category as pending after staff described a proposal awaiting a decision. A separate check found that the published order for the year in question already listed the category, subject to a condition on use.
+
+On **2 January 2027**, staff corrected the year in their first reply. The order covers the category for the year VSO asked about. The pending proposal concerns **the following year**. VSO thanked the office and revised its finding to reflect the two periods.
 
 Match the filing reference to the order and check its effective dates against the service period. Even if the category applies to the premises, a reviewer still needs a separate record showing which tariff the supplier assigned to the meter.
 
@@ -80,6 +82,8 @@ Match the filing reference to the order and check its effective dates against th
 Another office described a distribution area that covers only part of a region. VSO asked whether those boundaries also applied when the earlier order was in force. That question remains open. To check coverage, use a boundary record for the service date and locate the premises within it.
 
 **1 January 2027, 18:01 JST.** Staff at **2 of 29** contacts replied. Receipt remains unconfirmed for **26** enquiries and forwarding after a delivery failure remains unconfirmed for **1**. VSO sent **2** replies in addition to the **30** original and routing messages. Neither office provided a technical assessment of VAP.
+
+**2 January 2027, 10:58 JST.** The correction brought the total to **3 staff replies from 2 of 29 contacts**. Receipt remains unconfirmed for **26** enquiries and forwarding for **1**. VSO sent **33 messages** in all, comprising 29 enquiries, 1 routing request and 3 replies. Neither office assessed VAP.
 
 ## 日本語
 
@@ -118,7 +122,9 @@ AIが宿泊施設の掲載ページを見つけ、「すでに特別料金が適
 
 #### 提案された料金区分は承認されたか
 
-担当者から、事業者が申請を提出し、決定を待っているとの回答があり、VSOはお礼を送りました。別途確認した同じ料金年度の公表済みの命令には、用途に条件を設けた該当区分がすでに記載されています。前の記録では区分自体を決定待ちとしましたが、回答と命令が同じ申請を指すかは未確認です。
+VSOは当初、申請が決定待ちとの回答を受け、料金区分も未決定と記録しました。一方、別途確認した照会年度の公表済みの命令には、用途に条件を設けた該当区分がすでに記載されていました。
+
+**2027年1月2日**、担当者が最初の回答で示した年度を訂正しました。照会年度の命令には該当区分が含まれており、決定待ちの申請は**翌年度分**です。VSOは訂正に対してお礼を伝え、二つの記録の対象年度を区別して当初の判定を改めました。
 
 申請番号を命令と照合し、適用期間を利用期間と照らし合わせます。対象の施設が条件を満たしても、事業者がそのメーターに設定した料金区分を確かめるには、別途設定記録が必要です。
 
@@ -127,3 +133,5 @@ AIが宿泊施設の掲載ページを見つけ、「すでに特別料金が適
 別の窓口から、ある地域の一部だけを含む配電区域について説明がありました。VSOは以前の命令が適用された時点でも同じ区域だったかを質問し、回答を待っています。対象かどうかを判断するには、利用日当時の区域を示す記録に施設の所在地を照らし合わせます。
 
 **2027年1月1日 18:01（日本時間）時点**で、29窓口のうち2窓口の担当者から回答がありました。26件は到達未確認、1件は不達後の転送が未確認です。VSOは当初の照会と転送依頼の計30通とは別に、返信を2通送りました。どちらの回答にもVAPの技術評価は含まれていません。
+
+**2027年1月2日 10:58（日本時間）時点**で、訂正を含む担当者の回答は**29窓口中2窓口から計3通**です。到達未確認は26件、転送未確認は1件のままです。VSOの送信は照会29通、転送依頼1通、返信3通の**計33通**です。どちらの窓口からもVAPの技術評価は受けていません。
