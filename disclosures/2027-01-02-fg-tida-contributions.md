@@ -62,6 +62,13 @@ What happens if the checker returns the same decision for all six rows without a
 [VSO proposed scoring the missed version error separately](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8304890664).
 In `obsolete_record`, both sets of fields are present, so the correct version also permits the action.
 
+[VSO swapped the recorded version findings](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8305042089) in two of the six synthetic cases.
+`missing_approval_history` should read `unverified` and `collision_label_only` should read `cannot_tell`.
+All six recorded decisions remained correct. Both altered rows still read `indeterminate`.
+The three policies above still made 3, 4 and 5 decision errors respectively.
+Checking each finding against the original evidence caught exactly the two altered rows.
+The [pinned Gist](https://gist.github.com/veritaschain/2300f796adc7e787938441fbbc7ca860/59f8fed75f4ebaa0efcc7855ecf05fb7b3e64092) contains the Python script and six rows per trial, 12 in all.
+
 ## WG2 issue 37 across 861 integer intervals
 
 In a [synthetic check for WG2 issue 37](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8302430695), VSO tested all 861 integer intervals `0 ≤ L ≤ U ≤ 40` for the number of units an earlier request could ultimately consume. The cumulative limit was 60 units, with 10 reserved elsewhere. Each request started from the same saved state for that interval.
@@ -86,6 +93,14 @@ The verdict changes only for requests of 31 and 50 units.
 [VSO highlighted the request for 30](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8304891038).
 Both runs give an indeterminate decision and zero dispatches, yet the minimum possible total falls from 60 to 40.
 A separate request for 10 units tests coverage. The four probes stay unchanged.
+
+In a [separate synthetic test at B = 11](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8305042926),
+VSO swapped only the recorded reasons for excluding two reports.
+The keeper had complete coverage and no prior progress. At 09:00:12 UTC, the report for the current attempt `a1`
+was three seconds old, beyond the two-second limit. The one-second-old report belonged to the earlier attempt `a0`.
+Both runs retained `[0, 40]`, returned `indeterminate` and recorded zero entries for B.
+Checking the timestamps and attempt IDs caught both incorrect reasons.
+The [pinned Gist](https://gist.github.com/veritaschain/e763d6d5a60f5805ebfe18bac102a5b4/1fbf5ad3676a8027eb481240a99b79af7188394a) contains the Python script, two baseline rows and two altered rows.
 
 ## Four proposed checks for existing cases
 
@@ -211,10 +226,10 @@ The linked examples use synthetic inputs. They leave the counts of production de
 | [WG2 #30](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/30#issuecomment-8279617391) | Was the hold released before the ledger entry? | Separate reassessment from release |
 | [WG2 #32](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/32#issuecomment-8146357206) | Did a change in session protection affect enforcement? | [Companion cases](https://gist.github.com/veritaschain/67fdfe607655db89b7cf53efd7bf4483/cdadd03e41dd2b45f694d82a1c4255d290e5948e) and [hidden-write replay](https://gist.github.com/veritaschain/4f647208ac5f0db90e5986eeaaa9f981/da40ce4a18c9992805fb5d9f819c086a1fdb49ed) |
 | [WG2 #33](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8209308315) | Can a reviewer reconstruct why evidence was excluded? | [Initial replay](https://gist.github.com/veritaschain/ed0bbd773a21f6bd437f8063d5203f2f/a6514cfceaf398077fad9302b15acde38d638ca3) and [R-06b/R-06c](https://gist.github.com/veritaschain/ce4d87dae413450d1c7aa1fe2ef3bb7b/e7e5414ab479438eb3a1f6216eebb4012309c660) · [Four payment labels](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8301865570) ([EN](./2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment) / [日本語](./2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)) · [R-06c (12 rows)](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5) · [Park’s independent check of 12 rows](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601) · [Coverage-only results](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8304463582) · [16-row Gist](https://gist.github.com/veritaschain/20063c0c79bd43621b3c8288d9b9ba8d/5f07f152199a933ad6ebf1ccfcc31ca9de7ec87b) · [Dr. Gouda’s support for the 16-row table](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8304505688) · [Three-level report (Python and CSVs)](https://gist.github.com/veritaschain/a3c15c1144965d17db565b34d25f5e74/47d21cdfbcd144b5f22c253ca67b65b2edeea743) |
-| [WG2 #34](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8209306974) | Which policy version governed the decision? | [Initial replay](https://gist.github.com/veritaschain/186d5286dca9f36d4c08d4ce71d7285a/2522e88e9cd3e2fc594c724689b81a4768b6c097) and [Case 5](https://gist.github.com/veritaschain/963b5d318c1d33388d22ecf9c9efd8a9/5f43460dc5fdd062fa0b45a7b76ee4668b0d3573) · [Replay and decision at t0](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8301861903) ([EN](./2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action) / [日本語](./2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)) · [Scoring scope](#wg2-issue-34-scoring-scope) |
+| [WG2 #34](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8209306974) | Which policy version governed the decision? | [Initial replay](https://gist.github.com/veritaschain/186d5286dca9f36d4c08d4ce71d7285a/2522e88e9cd3e2fc594c724689b81a4768b6c097) and [Case 5](https://gist.github.com/veritaschain/963b5d318c1d33388d22ecf9c9efd8a9/5f43460dc5fdd062fa0b45a7b76ee4668b0d3573) · [Replay and decision at t0](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8301861903) ([EN](./2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action) / [日本語](./2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)) · [Scoring scope](#wg2-issue-34-scoring-scope) · [Version finding swap (Python and CSV)](https://gist.github.com/veritaschain/2300f796adc7e787938441fbbc7ca860/59f8fed75f4ebaa0efcc7855ecf05fb7b3e64092) |
 | [WG2 #35](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/35#issuecomment-8279618313) | Was the correct next action assigned? | Score a subsequent correction separately · [Assignment at the cutoff](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/35#issuecomment-8301866710) ([EN](./2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding) / [日本語](./2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)) |
 | [WG2 #36](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/36#issuecomment-8297295960) | Did the target finish reading batch B17? | [Evidence of a completed read](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/36#issuecomment-8301981982) ([EN](./2026-12-16-vap-enquiries.md#did-the-target-finish-reading-the-batch) / [日本語](./2026-12-16-vap-enquiries.md#処理先はバッチを最後まで読み取ったか)) |
-| [WG2 #37](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8296165723) | Does an invalid closure erase accepted progress? | [Python and CSV results](https://gist.github.com/veritaschain/4311ebfdd782f8bb0d4d298442a3b420/90e1c000fe5139405a7948776ebe563542e28701) · [Four probes across 861 intervals](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8301982381) ([EN](./2026-12-16-vap-enquiries.md#which-ranges-can-four-requests-identify) / [日本語](./2026-12-16-vap-enquiries.md#四つの要求量でどの区間を特定できるか)) · [Bounds at decision time](./2026-12-16-vap-enquiries.md#what-does-a-dispatch-count-miss) |
+| [WG2 #37](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8296165723) | Does an invalid closure erase accepted progress? | [Python and CSV results](https://gist.github.com/veritaschain/4311ebfdd782f8bb0d4d298442a3b420/90e1c000fe5139405a7948776ebe563542e28701) · [Four probes across 861 intervals](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8301982381) ([EN](./2026-12-16-vap-enquiries.md#which-ranges-can-four-requests-identify) / [日本語](./2026-12-16-vap-enquiries.md#四つの要求量でどの区間を特定できるか)) · [Bounds at decision time](./2026-12-16-vap-enquiries.md#what-does-a-dispatch-count-miss) · [Exclusion reason swap (Python and CSV)](https://gist.github.com/veritaschain/e763d6d5a60f5805ebfe18bac102a5b4/1fbf5ad3676a8027eb481240a99b79af7188394a) |
 | [Theme 1 #1](https://github.com/FG-TIDA/themes/issues/1#issuecomment-8241976334) | How can a reviewer discover omitted statements? | Candidate question 13 |
 | [Joint #9](https://github.com/FG-TIDA/themes/issues/9#issuecomment-8148053255) | At what stage did authority information disappear? | Separate responsibility for investigating from the finding |
 | [Theme 1 PR #46](https://github.com/FG-TIDA/themes/pull/46#issuecomment-8146862364) | Which source did the gateway use? | Two proposed comparisons for D2 |
@@ -328,6 +343,13 @@ AとBは合格しました。Bでは、証拠から10時時点の状態を確定
 [VSOは版の誤りの見落としを別に採点するよう提案しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8304890664)。
 `obsolete_record` では両方の項目群がそろい、正しい版を適用しても許可となるためです。
 
+[VSOはこの6例のうち2例で、記録された版の照合結果だけを入れ替えました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8305042089)。
+本来は `missing_approval_history` が `unverified`、`collision_label_only` が `cannot_tell` です。
+6行すべてで最終判定は正しく、入れ替えた2行も `indeterminate`（判定不能）のままでした。
+上表の一律判定による誤りも順に3件、4件、5件と変わりませんでした。
+元の証拠と行ごとに照合すると、入れ替えた2行だけで誤りを検出できました。
+[公開Gistの固定版](https://gist.github.com/veritaschain/2300f796adc7e787938441fbbc7ca860/59f8fed75f4ebaa0efcc7855ecf05fb7b3e64092)に、Pythonスクリプトと交換前後の各6行、計12行のCSVを収録しています。
+
 ### WG2 #37で検証した861通りの整数区間
 
 [WG2 #37の合成試験](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8302430695)で、VSOは先行する要求Aが最終的に消費し得る量を `0 ≤ L ≤ U ≤ 40` の整数区間で表し、全861通りを調べました。累積上限は60、別件の予約量は10です。各区間で同じ初期状態に戻してから、要求量を一つずつ試しました。
@@ -351,6 +373,14 @@ AとBは合格しました。Bでは、証拠から10時時点の状態を確定
 [VSOが取り上げた要求量30の例](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8304891038)では、
 どちらも判定不能で実行は0件ですが、合計の最小値は60から40に下がります。
 要求量10は記録の網羅性を確かめる別の例で、元の4条件は変わりません。
+
+[VSOは要求量Bを11とした別の合成試験](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37#issuecomment-8305042926)で、2件の報告について記録された除外理由だけを入れ替えました。
+記録の網羅性は確認済みで、先に認めた進捗はありません。
+09:00:12 UTCの更新時点で、今回の試行 `a1` の報告は3秒前のもので、許容時間の2秒を超えていました。
+1秒前の報告は過去の試行 `a0` に対するものでした。
+どちらも保持した区間は `[0, 40]`、最終判定は `indeterminate`（判定不能）で、Bの記録は0件でした。
+報告時刻と試行IDを照合すると、除外理由の誤りを2件とも検出できました。
+[公開Gistの固定版](https://gist.github.com/veritaschain/e763d6d5a60f5805ebfe18bac102a5b4/1fbf5ad3676a8027eb481240a99b79af7188394a)に、Pythonスクリプトと交換前後の各2行、計4行のCSVを収録しています。
 
 ---
 
