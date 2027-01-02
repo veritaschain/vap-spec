@@ -448,6 +448,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Today’s policy is active. What did the record say about 8 January?](./disclosures/2027-01-02-vap-coverage-history.md)
+  Compare two reinstatements that look identical today and differ for an earlier workday.
+  ([日本語](./disclosures/2027-01-02-vap-coverage-history.md#日本語) · [18 cases](./experiments/coverage-history/cases.json) · [Checker](./experiments/coverage-history/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-coverage-history.md#enquiry-results) cover 59 offices in seven countries and territories.
+
 - [Every three fields match. Does the laboratory list all four together?](./disclosures/2027-01-02-vap-laboratory-scope.md)
   Check whether one entry supports the site, sample, parameter and method an AI assistant recommended.
   ([日本語](./disclosures/2027-01-02-vap-laboratory-scope.md#日本語) · [20 cases](./experiments/laboratory-scope/cases.json) · [Checker](./experiments/laboratory-scope/check.mjs))
