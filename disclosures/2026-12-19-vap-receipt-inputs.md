@@ -182,10 +182,10 @@ The author proposed calling this relationship partial overlap.
 VSO agreed and suggested changing only the candidate value at M.
 The positions stay the same in both versions of the example.
 
-| Candidate values at shared positions | Coverage | Compared | Agreed | Differed | First difference |
-| --- | --- | ---: | ---: | ---: | --- |
-| Both agree with the reference | Partial overlap | 2 | 2 | 0 | None |
-| Only L agrees | Partial overlap | 2 | 1 | 1 | M |
+| Where values agree | Coverage | Agreed / compared | Differences | First difference | Unassessed in reference | Extra in candidate |
+| --- | --- | ---: | ---: | --- | --- | --- |
+| L and M | Partial overlap | 2 / 2 | 0 | None | K | N |
+| L only | Partial overlap | 1 / 2 | 1 | M | K | N |
 
 K remains unassessed and N remains extra. If the candidate omitted
 N, its positions would form a subset of the reference. Changing
@@ -195,8 +195,8 @@ for reporting results. VSO did not test a new implementation.
 ## How much of each log did we compare?
 
 On **31 December 2026**, the author said they planned to include
-the example above in a future draft. VSO thanked the author and
-is waiting to see the wording.
+the example above in a future draft. VSO asked to review the wording
+before publication.
 
 Here is a further example from VSO. Keep the difference at M
 and remove only N. The candidate now contains L and M, a subset
@@ -210,6 +210,34 @@ of the reference positions K, L and M.
 In the second row, the reviewer checked the entire candidate.
 K is still unassessed and the values at M still differ. These
 figures describe the example only. VSO did not run a verifier.
+
+## Which positions does the agreement count leave out?
+
+On **2 January 2027**, the author said revision `-04` omitted the
+example and shared proposed wording for `-05`. The proposal classifies
+coverage by the positions in each log. The table illustrates all five
+cases with the same reference **K, L, M** and a nonempty candidate.
+
+| Candidate positions | Coverage | Compared | Unassessed in reference | Extra in candidate |
+| --- | --- | --- | --- | --- |
+| K, L, M | `full_coverage` | K, L, M | None | None |
+| L, M | `subset` | L, M | K | None |
+| K, L, M, N | `superset` | K, L, M | None | N |
+| L, M, N | `partial_overlap` | L, M | K | N |
+| N | `disjoint` | None | K, L, M | N |
+
+VSO suggested showing **K unassessed** and **N extra** beside both
+[partial overlap results](#what-changes-when-one-shared-value-differs).
+Only L and M enter the denominator. Changing M takes agreement from
+**2 of 2** to **1 of 2**. With no shared positions, agreement cannot
+be assessed.
+
+VSO approved the use of the reviewer’s name and affiliation only in
+the proposed acknowledgment for `-05`. It credits these technical
+suggestions and explicitly states that the credit implies no
+endorsement. Publication of the credit remains unconfirmed.
+VSO ran no additional verifier tests. The [enquiry counts][counts]
+remain unchanged.
 
 ## Which receipt results can we compare?
 
@@ -504,10 +532,10 @@ VSOは一部だけを照合した結果を次の改訂でどのように示す�
 執筆者は、この関係を「部分的な重なり」と呼ぶ案を示した。VSOはこれに賛同し、
 比較対象のMの値だけを変える例を提案した。どちらの例でも、各ログに含まれる位置は同じだ。
 
-| 共通の位置で比較した値 | 照合範囲の関係 | 照合 | 一致 | 不一致 | 最初の不一致 |
-| --- | --- | ---: | ---: | ---: | --- |
-| 両方とも基準と一致 | 部分的な重なり | 2 | 2 | 0 | なし |
-| Lだけ基準と一致 | 部分的な重なり | 2 | 1 | 1 | M |
+| 値が一致した位置 | 照合範囲の関係 | 一致数 / 照合数 | 不一致数 | 最初の不一致 | 基準側の未評価位置 | 比較対象だけにある位置 |
+| --- | --- | ---: | ---: | --- | --- | --- |
+| LとM | 部分的な重なり | 2 / 2 | 0 | なし | K | N |
+| Lのみ | 部分的な重なり | 1 / 2 | 1 | M | K | N |
 
 どちらもKは未評価で、Nは比較対象だけにある。比較対象からNを除けば、
 その位置の集合は基準の部分集合になる。Mの値を変えただけではこの関係は変わらない。
@@ -516,7 +544,7 @@ VSOは一部だけを照合した結果を次の改訂でどのように示す�
 ### 各ログのどこまで照合できたか
 
 **2026年12月31日**、執筆者から、上の例を今後の草案に盛り込む予定との連絡があった。
-VSOはお礼を伝え、文案を待っている。
+VSOは公表前に文案を確認したいと伝えた。
 
 VSOの追加例では、Mの値が食い違う状態でNだけを除く。
 比較対象に残る位置はLとMで、基準に含まれる位置K、L、Mの部分集合になる。
@@ -528,6 +556,29 @@ VSOの追加例では、Mの値が食い違う状態でNだけを除く。
 
 下の行では、比較対象の全位置を照合できた。それでもKは未評価であり、Mの値は食い違う。
 数値はこの例に限ったもので、VSOは検証ソフトを実行していない。
+
+### 一致率の計算から外れる位置はどこか
+
+**2027年1月2日**、執筆者から、草案 `-04` ではこの例を見送ったとの連絡と、`-05` に向けた文案が届いた。
+両ログに含まれる位置から照合範囲の関係を判定する案だ。
+基準を前の例と同じ **K、L、M** に固定し、比較対象のログにも位置が一つ以上ある場合の5通りを示す。
+
+| 比較対象の位置 | 照合範囲の関係 | 照合した位置 | 基準側の未評価位置 | 比較対象だけにある位置 |
+| --- | --- | --- | --- | --- |
+| K、L、M | `full_coverage` | K、L、M | なし | なし |
+| L、M | `subset` | L、M | K | なし |
+| K、L、M、N | `superset` | K、L、M | なし | N |
+| L、M、N | `partial_overlap` | L、M | K | N |
+| N | `disjoint` | なし | K、L、M | N |
+
+VSOは[部分的に重なる2例](#共通の位置で値が一つ異なると何が変わるか)の両方に、
+**Kは未評価**、**Nは比較対象だけにある**と併記するよう提案した。
+分母に入るのはLとMだけだ。Mの値を変えると一致は**2か所中2か所**から
+**2か所中1か所**に変わる。共通の位置がなければ一致は評価できない。
+
+VSOは、草案 `-05` の謝辞として提示された文面に限り、レビュー担当者の氏名と所属の掲載を許可した。
+文案は技術的な提案への謝意を示し、推奨を意味しないと明記している。
+実際の掲載は未確認だ。今回のやり取りで検証ソフトの追加実行はなく、[照会集計][counts-ja]も変わらない。
 
 ### 受領証の検証結果はどこまで比較できるか
 
