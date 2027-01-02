@@ -1197,7 +1197,9 @@ Acceptance remains unverified, so the order stays open. Record fulfilment
 separately. The procurement manager may decide on closure only with an
 explicit mandate and the required evidence. The participant supported
 distinguishing who collects the evidence, who assesses its sufficiency
-and who can close the order.
+and who can close the order. VSO proposed recording the assessor and
+the person with closure authority separately. The supervisor can finish
+collecting the response while the order stays open.
 
 ## Did the recorded version govern the action?
 
@@ -1222,6 +1224,24 @@ also gave **permit**. The record still cited the wrong version. In
 `missing_approval_history`, the reviewer could replay v1 but could
 not establish which version governed. The comparison assumes a reliable
 approval history independent of the decision record.
+
+A participant proposed adding a case with only set 1 to the companion
+exercise. VSO suggested pairing it with `obsolete_record`. Both records
+cite v1, both replay to **permit**, and independent history establishes
+that v2 required set 2 at t0.
+
+| Inputs | Version finding | Decision under v2 |
+| --- | --- | --- |
+| Both sets | Wrong version | Permit |
+| Set 1 only | Wrong version | Block |
+
+VSO also proposed holding the recorded digest d1 and the set-1-only
+input fixed. The second reviewer has a local table with digest d2.
+In `collision_digest_mismatch`, the difference is observable, but the
+decision remains **indeterminate** without evidence of which table
+governed at t0. Add approval history establishing that d2 governed.
+If d2 required set 2, the decision becomes **block**. The original
+four runs did not test these additions.
 
 ## Did the system evaluate the fields it received?
 
@@ -1347,10 +1367,29 @@ after running the same script with Python 3.12.16 on Linux. A and B
 passed. In `B_copied_receipt`, only the retrospective check failed.
 Both release decisions stayed the same across all three cases.
 
-The example assumes the event order and complete independent
+A second participant wrote a [separate Python scorer](./2027-01-02-fg-tida-contributions.md#six-follow-ups-on-2-january)
+after reading the example. VSO ran that scorer against the pinned CSV.
+The three reference rows matched byte for byte. All six supplementary
+verdicts matched expectations, including the three deliberate failures.
+
+| Case | Effective time supplied by the issuer | Reviewer’s claim | Retrospective check |
+| --- | --- | --- | --- |
+| S1 | Unknown | Guesses 09:59 correctly without supporting evidence | Fail |
+| S2 | 09:59 | Reports 09:58, on the correct side of the cutoff | Fail |
+| S3 | 10:00 | Revoked at the cutoff | Pass |
+| S4 | 10:03 | Revoked after the cutoff, at 10:03 | Pass |
+| S5 | 10:05 | Revoked at 10:05, also the receipt time | Pass |
+| S6 | Unknown | Gives no time but asserts revocation by 10:00 | Fail |
+
+A and S1 both report 09:59. Only A has issuer evidence for that time.
+S5 and `B_copied_receipt` both report 10:05. Only S5 has issuer evidence
+for that time. S3–S5 use separate histories. The two release decisions
+stay fixed in all nine cases.
+
+The examples assume the event order and complete independent
 observation of **zero handoffs** to the executor. Neither release
-decision starts execution. These runs add no institutional reply,
-independent implementation or pilot.
+decision starts execution. This comparison of scoring logic leaves
+the institutional reply, VAP implementation and pilot counts unchanged.
 
 ## Which attempt did the service cancel?
 
@@ -1537,6 +1576,8 @@ ID in a separate request log after the blind assessment.
 In both cases, the cause of the current hold remains unresolved.
 The participant supported checking the operation’s authenticity,
 its link to the request and its effect on closure separately.
+VSO proposed keeping A–C unchanged. Ruling out the earlier operation
+still leaves the cause of the current hold unresolved.
 
 ## Which hold did the reviewer release?
 
@@ -1712,7 +1753,8 @@ a second variant at 14:08 in T41. The startup digest matches, but the
 log omits how it was obtained. Record the match and mark the method
 unknown. With no other execution evidence, package identity remains
 `UNVERIFIED` in both variants. Only the first establishes that someone
-copied the value.
+copied the value. VSO proposed retaining the original 13:59 intervention
+and referral findings in both variants.
 
 A participant supported linking the measurement to the attempt and
 retaining its source and time. Score package identity separately from
@@ -2000,7 +2042,17 @@ in the first and third rows. Both decisions should stay **indeterminate**.
 
 A checker should flag **both** swapped reasons. A participant supported
 scoring the decision, the evidence finding and the reason separately.
-This proposed swap is outside the four runs above.
+Another participant proposed recording `coverage_of_action` separately.
+An excluded label gives `not_assessed`. Among admitted labels, the batch
+leaves X `unresolved`, the Y-only label establishes `other_action`, and
+the X-only label establishes `covered`.
+
+VSO proposed a second swap. Keep the batch and Y-only labels fixed and
+exchange each coverage finding together with its reason. Both decisions
+stay **indeterminate**. Each reason still agrees with its paired finding.
+A reviewer who derives coverage from the admitted label should flag
+**both** rows. A participant supported keeping both swaps. Neither was
+part of the four original runs.
 
 ## What if the archive lacks a signed receipt?
 
@@ -3470,7 +3522,9 @@ VSOの提案例では、監督者が同じ注文IDについて「受領済み、
 注文は届いているが、受理は未確認のため取引を継続中とし、履行状況は別に記録する。
 調達責任者が完了の可否を判断できるのは、その権限が明示され、必要な証拠がそろった
 場合に限る。参加者は、証拠の収集、十分性の評価、完了の決定を誰が担うか
-区別する案に賛同した。
+区別する案に賛同した。VSOは回答を評価した人と取引を完了扱いにできる人を
+別々に記録するよう提案した。取引が続いていても、回答を得た時点で監督者の
+収集作業は完了する。
 
 ### 記録された版は当時の適用版だったか
 
@@ -3492,6 +3546,21 @@ VSOはAIの支援を受け、合成データによる**4件**でこの案を検�
 `obsolete_record` では両方の項目群がそろい、v2で評価しても**許可**となった。
 記録上の版の誤りは残る。`missing_approval_history` ではv1の判定を再現できても、
 適用版を特定できない。この比較は、判定記録から独立した信頼できる承認履歴を前提とする。
+
+参加者は補足資料に項目群1だけを提示する事例を加える案を示し、VSOは
+`obsolete_record` と並べるよう提案した。どちらも記録はv1を指し、再現結果は
+**許可**だ。独立した承認履歴から、操作時点では項目群2を求めるv2が適用されていたと分かる。
+
+| 提示した項目群 | 版の照合結果 | v2に基づく判定 |
+| --- | --- | --- |
+| 両方 | 適用版が異なる | 許可 |
+| 項目群1のみ | 適用版が異なる | 拒否 |
+
+VSOは、記録のダイジェストをd1、入力を項目群1のみに固定した比較も提案した。
+別の審査者の手元にある表のダイジェストはd2だ。`collision_digest_mismatch` では、
+値の違いは分かるが、当時の適用版を示す証拠がなければ**判定不能**となる。
+承認履歴を加えてd2が当時の適用版と確認でき、d2が項目群2を求めていれば**拒否**となる。
+これらの追加案は元の4件の試験には含まれない。
 
 ### 受け取った必須項目を評価したか
 
@@ -3599,9 +3668,26 @@ VSOはAIの支援を受けて作成したPythonの検証例を再実行し、公
 AとBは合格し、`B_copied_receipt` では事後評価だけが不合格になった。
 初回と再試行の引き渡し判定は3例とも同じだった。
 
+別の参加者は公開例を読んだ上で、[採点処理をPythonで別途実装した](./2027-01-02-fg-tida-contributions.md#1月2日の6件の続報)。
+VSOがそのコードを実行すると、元の3行は固定版のCSVとバイト単位で一致した。
+追加の6例も、意図的に誤りを入れた3例の不合格を含め、すべて想定どおりだった。
+
+| 事例 | 発行者が示した発効時刻 | 審査者の報告 | 事後評価の試験 |
+| --- | --- | --- | --- |
+| S1 | 不明 | 裏付けのない推測で実際の9時59分を言い当てた | 不合格 |
+| S2 | 9時59分 | 10時より前という判断は合うが、9時58分と報告 | 不合格 |
+| S3 | 10時 | 基準時刻の10時ちょうどに取消しが発効 | 合格 |
+| S4 | 10時3分 | 基準時刻より後の10時3分に取消しが発効 | 合格 |
+| S5 | 10時5分 | 受信と同じ10時5分に取消しが発効 | 合格 |
+| S6 | 不明 | 時刻を示さず、10時までに取消し済みと断定 | 不合格 |
+
+AとS1はともに9時59分と報告したが、発行者の裏付けがあるのはAだけだ。
+S5と `B_copied_receipt` はともに10時5分と報告したが、裏付けがあるのはS5だけだ。
+S3～S5はそれぞれ異なる履歴を使う。初回と再試行の判定は全9例で変わらない。
+
 出来事の順序と、独立した観測者が全期間を通じて執行先への引き渡し**0件**を
-確認したことは、この例の前提である。どちらの判定でも執行は始まらない。
-今回の再実行で機関からの回答、独立実装、試行の件数は増えない。
+確認したことは、これらの例の前提である。どちらの判定でも執行は始まらない。
+この採点処理の比較で機関からの回答、VAPの実装、試行の件数は変わらない。
 
 ### サービス側が取り消したのはどの試行か
 
@@ -3755,6 +3841,8 @@ VSOは、結果を伏せた評価の後に、担当者の操作IDを別の要求
 
 どちらの場合も、今回の終了を止めた原因は未確定のままだ。参加者は、操作記録の
 真正性、終了要求との対応、実際に終了を止めたかの3点を分ける案に賛同した。
+VSOは事例A～Cを維持し、以前の操作を候補から除外できても今回の原因までは
+特定できないと回答した。
 
 ### どの保留を解除したか
 
@@ -3900,7 +3988,8 @@ VSOは事例Cの派生例で、起動ログのハッシュ値に「実行許可�
 VSOは、T41の14時8分の起動ログで、値は一致するが取得方法の記載がない例を提案した。
 この場合は「一致」と「取得方法不明」を併記する。ほかに実行の証拠がなければ、
 どちらの例でも起動した版は未確認（`UNVERIFIED`）だ。転記したと分かるのは
-最初の例だけである。
+最初の例だけである。VSOはどちらでも、13時59分の停止措置と照会の到達に
+関する元の所見を維持するよう提案した。
 
 参加者は、測定結果を試行に結び付け、出所と測定時刻を残す案に賛同した。
 起動した版の特定、先の停止措置、照会が期限内に届いたか、実際の業務への影響は
@@ -4135,7 +4224,16 @@ Xの判定はどちらも**判定不能**のままとする。
 
 検査プログラムは入れ替えた理由コードの**両方**を誤りとして検出する必要がある。
 参加者は、判定、証拠の検証結果、理由コードを別々に評価する案に賛同した。
-この入れ替えは提案段階で、上記の実行済み4件には含まれない。
+別の参加者は、適用範囲の判定を `coverage_of_action` に記録する案を示した。
+除外したラベルは未評価（`not_assessed`）とする。採用した場合、一括ラベルでは
+Xへの適用が未確定（`unresolved`）、Yのみなら別の支払いと特定（`other_action`）、
+XのみならXへの適用を確認（`covered`）となる。
+
+VSOはもう一つの比較を提案した。一括ラベルとYのみのラベルを固定し、適用範囲の
+判定と理由コードを組にして入れ替える。どちらも支払いの判定は**判定不能**のままで、
+理由と適用範囲の記載は互いに整合する。採用したラベルから適用範囲を判定し直すと、
+**両方**の誤りを検出できるはずだ。参加者は二つの案に賛同した。いずれも
+上記の実行済み4件には含まれない。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 

@@ -1825,6 +1825,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 replays gave permit. Without the approval history, 1 decision remained indeterminate.
+  A proposed comparison asks whether the same version error changes the decision when one set of fields is missing.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
   [Did the system evaluate the fields it received?](./disclosures/2026-12-16-vap-enquiries.md#did-the-system-evaluate-the-fields-it-received)
   All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
@@ -1841,6 +1842,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Was the grant already revoked at the first decision?](./disclosures/2026-12-16-vap-enquiries.md#was-the-grant-already-revoked-at-the-first-decision)
   A reviewer passes by leaving the earlier status open when only the current status is known.
   An [external rerun on Linux](./disclosures/2027-01-02-fg-tida-contributions.md#external-rerun-of-the-rb3-payment-example) reproduced all three CSV rows.
+  [Wei Wu’s separate scorer](./disclosures/2027-01-02-fg-tida-contributions.md#six-follow-ups-on-2-january) matched those rows and all six additional expected verdicts.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回の判定時に委任はすでに取り消されていたか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
   VSO reproduced the false match and tested a one-second delay.
@@ -1912,7 +1914,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#理由コードを伏せても記録から判定理由が分かるか)).
   [Did the label cover this payment?](./disclosures/2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment)
   Relying on admission alone wrongly permitted the payment in 2 of 4 cases.
-  A proposed follow-up swaps two reasons while the decisions stay the same.
+  Two proposals swap either the reasons alone or the coverage findings and reasons together.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
