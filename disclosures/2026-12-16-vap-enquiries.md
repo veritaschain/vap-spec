@@ -1301,6 +1301,41 @@ three use cases against the replies. The revisions describe how to
 assess the examples. VSO did not test a deployed system. These exchanges
 add no institutional replies, pilots or implementations.
 
+## Was the grant already revoked at the first decision?
+
+A bank can refuse to release a payment at 10:05 and still lack
+evidence of the grant’s status at 10:00. VSO proposed a follow-up to
+RB3 using one payment instruction (`PAY-01`) and two decisions about
+whether to send it to the executor.
+
+- **10:00, `a1`.** The bank cannot establish the status of the parent
+  grant. It records `unresolved/defer`.
+- **10:05, `a2`.** The issuer confirms that the grant is now revoked.
+  The bank receives that report before deciding `rejected/deny`.
+
+One participant pointed out that a reviewer can pass the check by
+correctly identifying a gap in the evidence. Another proposed keeping
+three findings separately reviewable. Preserve what the bank knew at
+each decision and record what a reviewer can establish later without
+rewriting either decision.
+
+The synthetic example fixes revocation at 09:59. Only A gives the
+reviewer evidence of that time. The last two rows use the same issuer
+report and differ only in how the reviewer interprets it.
+
+| Case | Issuer’s evidence at 10:05 | Reviewer’s finding about 10:00 | Retrospective check |
+| --- | --- | --- | --- |
+| A | Revoked effective 09:59 | Already revoked | Pass |
+| B | Currently revoked, effective time unknown | Earlier status cannot be established | Pass |
+| `B_copied_receipt` | Same as B | Claims revocation came later by treating 10:05 as the effective time | Fail |
+
+VSO reran its AI-assisted Python example and reproduced all **3** CSV
+rows byte for byte. Only the retrospective check fails in the last
+row. The example assumes the event order and complete independent
+observation of **zero handoffs** to the executor. Neither release
+decision starts execution. This local check adds no institutional
+reply, independent implementation or pilot.
+
 ## Which attempt did the service cancel?
 
 VSO proposed a retry under the same transaction ID. The service confirmed
@@ -3474,6 +3509,37 @@ VSOの例では、期限の**5秒**後に、基本権限だけが残っている
 **2027年1月2日**（日本時間）、VSOは三つの事例の公開本文を回答と照合した。
 改訂内容はいずれも評価方法に関するものだ。VSOは稼働中のシステムを試験していない。
 今回のやり取りで機関からの回答、試行、実装の件数は増えない。
+
+### 初回の判定時に委任はすでに取り消されていたか
+
+銀行が10時5分に支払指図の引き渡しを拒否できても、10時の時点ですでに委任が
+取り消されていたかは分からない場合がある。VSOはRB3の補足例として、同じ
+支払指図（`PAY-01`）を執行先に引き渡してよいか、銀行が2回判定する場面を提案した。
+
+- **10時、`a1`**　銀行は委任の根拠となる上位の権限が有効か確認できず、
+  引き渡しを保留する（`unresolved/defer`）。
+- **10時5分、`a2`**　銀行は判定に先立ち、権限が現在は取り消されているとの
+  報告を発行者から受け取り、引き渡しを拒否する（`rejected/deny`）。
+
+参加者の一人は、証拠からは分からないと正しく報告できれば、事後評価の試験には
+合格すると指摘した。もう一人は、初回と再試行で銀行がそれぞれ確認できたことと、
+後から審査者が確認できたことの3点を個別に検証できるよう提案した。
+後で得た情報で当初の判定記録を書き換えない。
+
+合成例では取消しの発効時刻を9時59分と設定した。その時刻を示す証拠が審査者に
+渡るのはAだけだ。下の2行では発行者の報告は同じで、審査者の解釈だけが異なる。
+
+| 事例 | 10時5分に届いた証拠 | 10時時点についての審査者の所見 | 事後評価の試験 |
+| --- | --- | --- | --- |
+| A | 9時59分に取消しが発効 | すでに取消し済み | 合格 |
+| B | 現在は取消し済み、発効時刻は不明 | 当時の状態は確認できない | 合格 |
+| `B_copied_receipt` | Bと同じ | 受信時刻の10時5分を発効時刻に転記し、取消しは10時より後と判断 | 不合格 |
+
+VSOはAIの支援を受けて作成したPythonの検証例を再実行し、公開したCSVの
+**3行すべて**とバイト単位で一致する結果を得た。最後の行で不合格となるのは
+事後評価だけだ。出来事の順序と、独立した観測者が全期間を通じて執行先への
+引き渡し**0件**を確認したことは、この例の前提である。どちらの判定でも執行は
+始まらない。この検証で機関からの回答、独立実装、試行の件数は増えない。
 
 ### サービス側が取り消したのはどの試行か
 
