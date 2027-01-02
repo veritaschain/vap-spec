@@ -17,7 +17,7 @@ kit twice on the reporter’s server. Both runs used the supplied code.
 The reporter also confirmed that neither run exercised a separate
 implementation against the test vectors.
 
-**One report, two runs.** This clarification adds no report or run.
+**First report, two runs.** This clarification adds no report or run.
 The matching results describe what the supplied code produced in
 another environment. To compare implementations, a reviewer would
 need results from separately written code on the same vectors.
@@ -36,8 +36,7 @@ When reviewing a report, also check what help VSO provided before or
 during the attempt. A note about a fix documents assistance. Check
 the run record to see which revision the reviewer actually used.
 
-The existing total remains **one report covering two runs**. The
-example above is hypothetical.
+The first report covers **two runs**. The example above is hypothetical.
 
 ## What did the first comparisons show?
 
@@ -81,6 +80,26 @@ VSO records this comparison as received. The counting criteria remain
 a proposal. The earlier kit report still covers two runs of the supplied
 code. This comparison adds no kit run or claim of independent verification.
 
+## Did the requested tests run?
+
+**2 January 2027.** A second reporter confirmed the account of a
+1 January run. At VSO’s request, the reporter directed an automated
+agent to run the supplied code with locked dependencies. The reporter
+said the published totals matched. This brings the record to **two
+reports covering three regular runs**. The extra experiments are separate.
+VSO counts neither report as independent verification.
+
+VSO reproduced two problems. A mistyped argument produced an empty
+list of test steps and an exit code of zero. Fetching the pinned sources
+again also returned zero while a local edit remained. Check the steps
+that actually ran and the state of the source files before relying on
+the totals.
+
+VSO compared two reported log digests with earlier values. They matched.
+The underlying files were unavailable for comparison. VSO did not
+repeat the full run in that check. The proposed fixes remain separate
+from the reported run.
+
 ## 日本語
 
 **2026年12月29日**
@@ -97,7 +116,7 @@ VeritasChain Standards Organization（VSO）は、VeritasChain Protocol（VCP）
 2回実行したと説明しました。どちらも配布されたコードを使い、別の実装に同じテストベクトルを
 入力する試験は行っていません。
 
-**報告は1件、実行は2回です。** 今回の補足で件数は増えません。
+**最初の報告は実行2回分です。** 今回の補足で件数は増えません。
 結果の一致が示すのは、別の環境で配布コードを実行したときの出力です。
 実装同士を比較するには、別に書いたコードに同じテストベクトルを入力した結果が必要です。
 
@@ -112,7 +131,7 @@ VSOの集計基準は提案段階です。VSOは独立した検証や再現の�
 報告を確認する際は、試行前や試行中にVSOがどんな支援をしたかも確認します。
 修正の案内は支援の記録です。確認者が実際に使った版は実行記録で確かめます。
 
-既報の件数は**報告1件、実行2回**のままです。
+最初の報告が扱うのは**実行2回**です。上の架空の例は含めません。
 
 ### 初回の比較で何が分かったか
 
@@ -150,3 +169,18 @@ VSOは結果表**8件**の一致判定を数え直し、報告された集計値
 VSOはこの比較を受領済みとして記録します。集計基準は提案段階です。
 既報の再現キットの報告は配布コードを二度実行した結果を扱っています。
 今回の比較でキットの実行回数は増えず、独立検証の実績にも計上していません。
+
+### 指定した試験は実行されたか
+
+**2027年1月2日**、2件目の報告者が前日の実行に関する記述を確認しました。
+VSOの依頼を受けた報告者が自動化エージェントに指示し、依存関係を固定して配布コードを実行したところ、
+公表済みの集計値と一致したとのことです。これで**報告2件、通常実行3回**です。
+追加実験は別に扱い、どちらの報告も独立検証には計上していません。
+
+VSOは2点を再現しました。引数を誤ると、実行した試験の一覧が空でも終了コードは0でした。
+指定版のソースを再取得したときも、手元の変更が残った状態で終了コードは0でした。
+集計値を使う前に、実際に実行した試験とソースファイルの状態を確認します。
+
+報告されたログ2件のダイジェストは、VSOが過去の値と照合して一致を確認しました。
+元ファイルは入手できず、ファイル同士の照合はできていません。この確認でVSOは全工程を再実行していません。
+修正案は報告時の実行結果と分けて扱います。
