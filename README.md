@@ -1798,7 +1798,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   After a fresh check passes, can the investigator lift the hold on this order?
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
-  All 4 records replayed to permit. Only 2 had matching approval histories.
+  All 4 replays gave permit. Without the approval history, 1 decision remained indeterminate.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
   [Did the system evaluate the fields it received?](./disclosures/2026-12-16-vap-enquiries.md#did-the-system-evaluate-the-fields-it-received)
   All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
@@ -1878,6 +1878,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Can the log explain the decision without a reason code?](./disclosures/2026-12-16-vap-enquiries.md#can-the-log-explain-the-decision-without-a-reason-code)
   In 5 synthetic cases, 2 codes matched, 2 disagreed and 1 log lacked the exclusion entry.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#理由コードを伏せても記録から判定理由が分かるか)).
+  [Did the label cover this payment?](./disclosures/2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment)
+  Relying on admission alone wrongly permitted the payment in 2 of 4 cases.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#保存資料から署名付きの受領記録が欠けていたらどうなるか)).
