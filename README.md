@@ -118,7 +118,7 @@ The proposal's state below is not a new value in the normative status vocabulary
 | **Change-control preparation** | [Proposed process record](./governance/PROPOSED-CHANGE-PROCESS.md) · [Proposed interim procedure](./governance/CHANGE-CONTROL.md) (proposed VAP-PROC-001; not in effect; [public review #166](https://github.com/veritaschain/vap-spec/issues/166) until at least 2027-01-20 00:17 UTC; not a review under §10.3) · [CHANGE-002 candidate inventory](./proposals/CHANGE-002-CANDIDATES.md) · [Candidate text for five core subjects](./proposals/core-text-candidates/README.md) · [Candidate text for three core repair questions](./proposals/integrity-text-candidates/README.md) — discussion drafts only; no effective procedure, formal registration or adoption |
 | **Working draft for the next revision (unadopted, version unassigned)** | [Status, limits and how to reproduce](./proposals/next-revision-working-draft/README.md) · [Draft text](./proposals/next-revision-working-draft/VAP_Framework_Specification_next-revision_WD2.md) — Working Draft 2, 21 December 2026; shows the existing candidate texts (register rows P1, P2, P11, P12 and P13) in place in the v1.2.0 Draft 3 text; not adopted, no review opened, no identifier and no version number assigned; v1.2.0 Draft 3 remains the current specification |
 | **Research reproduction kit (24 October 2026)** | [Fixed kit, complete historical evidence and evaluation terms](./research-distribution/2026-10-24/) — internal validation only. It covers the experimental VAP research implementation and is separate from the VCP reproduction kit in the next row |
-| **VCP reproduction kit (16 December 2026)** | [vcp-reproduction-kit](https://github.com/veritaschain/vcp-reproduction-kit) — first-party starter kit in its own repository. It reruns the vcp-sdk tests and this repository's LTEP-CA01 checks at pinned commits (vap-spec `5f3ec28`) and includes a first-party verifier written without the SDK source. The kit is not itself an independent reproduction. As of 29 December 2026 VSO had received one [reproduction report](https://github.com/veritaschain/vcp-reproduction-kit/issues/2) for it, with matching counts from the reporter's own server; [it is not counted](https://github.com/veritaschain/vcp-reproduction-kit#reports-received) as an independent reproduction |
+| **VCP reproduction kit (16 December 2026)** | [vcp-reproduction-kit](https://github.com/veritaschain/vcp-reproduction-kit) — first-party starter kit in its own repository. It reruns the vcp-sdk tests and this repository's LTEP-CA01 checks at pinned commits (vap-spec `5f3ec28`) and includes a first-party verifier written without the SDK source. The kit is not itself an independent reproduction. The [first report](https://github.com/veritaschain/vcp-reproduction-kit/issues/2) covered two runs. A [second report](./disclosures/2026-12-29-vcp-kit-runs.md#did-the-requested-tests-run) covered one more. VSO records both as [received](https://github.com/veritaschain/vcp-reproduction-kit#reports-received) and counts neither as independent verification. |
 | **Compromise of the hosting or execution environment** | [Gaps G1–G4 and sources](./proposals/hosting-environment-compromise/README.md) · [Discussion #140](https://github.com/veritaschain/vap-spec/issues/140) — informative, unadopted; four gaps in the -04 draft drawn from two public 2026 hosting incidents; no candidate text, no prevention claim |
 | **Incident-derived evidence bindings** | [Proposal and incident ledger](./proposals/incident-evidence-bindings/README.md) · [Implementation crosswalk and review handoff](./proposals/incident-evidence-bindings/integration/README.md) · [日本語](./proposals/incident-evidence-bindings/integration/README-ja.md) — informative, unadopted; related local tests and remaining deployment conditions are distinguished |
 | **AI-assisted software change evidence** | [Design and sources](./proposals/ai-assisted-change-evidence/README.md) · [日本語](./proposals/ai-assisted-change-evidence/README-ja.md) · [Mock gate companion](./experiments/ai-assisted-change-evidence/README.md) — informative, unadopted; binds patch/test/approval evidence to a mock record operation, not a real deployment or VAP conformance claim |
@@ -339,6 +339,9 @@ Keep plans, attempts and reported results distinct, including attempts that stop
 [How did the first runs differ from later runs?](./disclosures/2026-12-29-vcp-kit-runs.md#what-did-the-first-comparisons-show)
 Python counted cases and Go counted values. Only a later Python run matched every expected result.
 ([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#初回の比較で何が分かったか)).
+[Did the requested tests run?](./disclosures/2026-12-29-vcp-kit-runs.md#did-the-requested-tests-run)
+A misspelled argument left the step list empty even though the script reported success.
+([日本語](./disclosures/2026-12-29-vcp-kit-runs.md#指定した試験は実行されたか)).
 
 [What did the reviewer actually verify?](./disclosures/2026-12-21-vap-evidence-checks.md)
 A matching digest leaves questions about the signer’s authority, recipient
@@ -1452,6 +1455,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What does an automatic receipt confirm?](./disclosures/2026-12-27-vap-road-and-rail.md#what-does-an-automatic-receipt-confirm)
   Distinguish receipt of the enquiry from evidence that passengers saw the notice.
   ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#自動受付で何が確認できるか)).
+  [What could the office confirm?](./disclosures/2026-12-27-vap-road-and-rail.md#what-could-the-office-confirm)
+  An office answered after a referral. General guidance leaves the individual result open.
+  ([日本語](./disclosures/2026-12-27-vap-road-and-rail.md#照会先からどんな回答があったか)).
 
 - [One load or two?](./disclosures/2026-12-26-vap-legal-metrology.md)
   A weighbridge prints two tickets for 8,000 kg. Which record would
@@ -1825,7 +1831,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 replays gave permit. Without the approval history, 1 decision remained indeterminate.
-  A proposed comparison asks whether the same version error changes the decision when one set of fields is missing.
+  Blocking every case without a confirmed match would misclassify 2 of 4 paired cases or 4 of 9 across the wider set. VSO asked which rows to include.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
   [Did the system evaluate the fields it received?](./disclosures/2026-12-16-vap-enquiries.md#did-the-system-evaluate-the-fields-it-received)
   All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
@@ -1917,7 +1923,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#理由コードを伏せても記録から判定理由が分かるか)).
   [Did the label cover this payment?](./disclosures/2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment)
   Relying on admission alone wrongly permitted the payment in 2 of 4 cases.
-  Two proposals swap either the reasons alone or the coverage findings and reasons together.
+  [Three swap tests and a baseline](./disclosures/2027-01-02-fg-tida-contributions.md#wg2-issue-33-swap-tests-for-r-06c) produced eight failed checks across six of 16 rows.
+  ([採点結果](./disclosures/2027-01-02-fg-tida-contributions.md#wg2-33のr-06c交換試験)).
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)).
 - [What if the archive lacks a signed receipt?](./disclosures/2026-12-16-vap-enquiries.md#what-if-the-archive-lacks-a-signed-receipt)
   The receipt could identify the certificate that sets the first timestamp deadline

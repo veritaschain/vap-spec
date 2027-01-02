@@ -97,7 +97,7 @@ vehicle passed a later examination, a reviewer would need the examination
 record for that vehicle, including its date and result.
 
 A second office confirmed that it had forwarded this question. VSO
-thanked the sender and awaits an answer. The referral provided no
+thanked the sender and was awaiting an answer on 28 December. The referral provided no
 technical guidance or assessment of VAP.
 
 At **18:05 JST on 28 December**, the **74 offices** included **1** that
@@ -139,6 +139,21 @@ sent automatic or closure notices only, **49** with delivery unconfirmed
 and **1** with an unresolved failure. VSO sent no follow-up to the
 automatic notice. The total remains **80 transmissions** (77 emails
 and 3 forms).
+
+## What could the office confirm?
+
+On **2 January 2027**, the office that had forwarded the vehicle question
+reported that it did not hold the requested information. It pointed to
+general guidance on type approval and vehicle examination. VSO thanked
+the office and closed the enquiry. The reply left the individual result
+open and gave no assessment of VAP.
+
+The reply replaces the referral for the same office. At **19:19 JST**,
+the **74 offices** comprised **2** that gave technical guidance, **1** that
+reported it did not hold the information, **21** with automatic or closure
+notices only, **49** with delivery unconfirmed and **1** with an unresolved
+failure. The thank-you brought VSO's total to **81 transmissions**
+(78 emails and 3 forms).
 
 ## 日本語
 
@@ -226,7 +241,7 @@ VSOがAIの補助を受けて、[Verifiable AI Provenance Framework（VAP）v1.2
 その車両と結び付いた検査日と結果を示す記録が必要です。
 
 2つ目の窓口から、この照会を担当部署に引き継いだとの連絡がありました。
-VSOはお礼を伝え、回答を待っています。取次ぎの連絡には技術的な案内やVAPの評価は含まれていません。
+VSOはお礼を伝え、12月28日時点では回答を待っていました。取次ぎの連絡には技術的な案内やVAPの評価は含まれていません。
 
 **12月28日18時05分（日本時間）時点**の**74窓口**の内訳は、技術回答**1窓口**、
 取次ぎの連絡**1窓口**、自動通知または休業案内のみ**20窓口**、到達未確認**51窓口**、未解決の不達**1窓口**です。
@@ -254,6 +269,17 @@ Bが有効と書かれていますが、履歴上はその時点で申請中で�
 取次ぎの連絡**1窓口**、自動通知または休業案内のみ**21窓口**、到達未確認**49窓口**、
 未解決の不達**1窓口**です。自動受付には返信せず、VSOの送信はメール77通と
 フォーム3件の**計80件**のままです。
+
+### 照会先からどんな回答があったか
+
+**2027年1月2日**、車両の照会を取り次いだ窓口から、求めた情報は保有していないとの回答がありました。
+型式認可と車両検査に関する一般向けの公開情報を案内され、VSOはお礼を伝えて照会を終えました。
+個別車両の検査結果は確認できず、VAPへの評価もありませんでした。
+
+同じ窓口の取次ぎ記録を今回の回答で更新しました。**日本時間19時19分時点**の**74窓口**の内訳は、
+技術案内**2窓口**、情報を保有していないとの回答**1窓口**、自動通知または休業案内のみ**21窓口**、
+到達未確認**49窓口**、未解決の不達**1窓口**です。お礼の返信を含め、
+VSOの送信はメール78通とフォーム3件の**計81件**です。
 
 [sheet]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/experiments/decision-and-outcome-worksheet.md
 [draft]: https://github.com/veritaschain/vap-spec/blob/0dd7d6ddce655a22f96e2ecd3ee465ae945faf6b/spec/v1.2/VAP_Framework_Specification.md

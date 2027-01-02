@@ -1243,6 +1243,15 @@ governed at t0. Add approval history establishing that d2 governed.
 If d2 required set 2, the decision becomes **block**. The original
 four runs did not test these additions.
 
+A reviewer worked through both proposed pairs. VSO asked which rows
+to use when testing a rule that blocks every case without a confirmed
+version match. Among the four paired rows, that rule would wrongly block
+`obsolete_record` (permit) and `collision_digest_mismatch` (indeterminate).
+Across all nine rows, it would also block `missing_approval_history` and
+`collision_label_only`, both indeterminate. That gives **2 errors in 4**
+or **4 in 9**. The intended scope remains open. These are expected
+outcomes for the proposed control.
+
 ## Did the system evaluate the fields it received?
 
 VSO asked how to distinguish a new delegation status report from
@@ -2073,6 +2082,11 @@ stay **indeterminate**. Each reason still agrees with its paired finding.
 A reviewer who derives coverage from the admitted label should flag
 **both** rows. A participant supported keeping both swaps. Neither was
 part of the four original runs.
+
+A [follow-up with 16 rows](2027-01-02-fg-tida-contributions.md#wg2-issue-33-swap-tests-for-r-06c)
+added a swap of coverage alone. Four coverage checks and four reason
+checks failed. Two rows failed both checks, so six distinct rows were
+affected. All 16 decisions remained correct.
 
 ## What if the archive lacks a signed receipt?
 
@@ -3582,6 +3596,12 @@ VSOは、記録のダイジェストをd1、入力を項目群1のみに固定�
 承認履歴を加えてd2が当時の適用版と確認でき、d2が項目群2を求めていれば**拒否**となる。
 これらの追加案は元の4件の試験には含まれない。
 
+参加者が2組の比較で期待される判定を示した。VSOは、版の一致を確認できなければ一律に拒否する
+方式の採点対象を尋ねた。比較した4行では、許可となる `obsolete_record` と
+判定不能の `collision_digest_mismatch` を誤って拒否する。全9行に広げると、
+判定不能の `missing_approval_history` と `collision_label_only` も誤って拒否する。
+想定される誤りは**4行中2行**または**9行中4行**で、どちらを対象とするかは確認中だ。
+
 ### 受け取った必須項目を評価したか
 
 VSOは、権限の委任状況を示す報告が新たに発行された場合と、古い報告が再配信された
@@ -4272,6 +4292,10 @@ VSOはもう一つの比較を提案した。一括ラベルとYのみのラベ�
 理由と適用範囲の記載は互いに整合する。採用したラベルから適用範囲を判定し直すと、
 **両方**の誤りを検出できるはずだ。参加者は二つの案に賛同した。いずれも
 上記の実行済み4件には含まれない。
+
+[続報の16行](2027-01-02-fg-tida-contributions.md#wg2-33のr-06c交換試験)には、適用範囲だけを入れ替える比較を加えた。
+適用範囲と理由の検査で各4件の不合格があり、うち2行では両方が不合格となった。
+重複を除くと該当するのは6行で、最終判定は16行すべて正しかった。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
