@@ -1795,14 +1795,36 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   An explicit exclusion and a silent mandate lead to different findings.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#残るリスクを引き受ける権限はあったか)).
   [Which rule did the check apply?](./disclosures/2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply)
-  Compare the approved rule, the deployed version and the version used for the order.
+  Record why the reviewer held the order and what a fresh check must show.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 records replayed to permit. Only 2 had matching approval histories.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)).
+  [Did the system evaluate the fields it received?](./disclosures/2026-12-16-vap-enquiries.md#did-the-system-evaluate-the-fields-it-received)
+  All 9 records contained the required fields. In 5 cases the authority check stopped evaluation.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#受け取った必須項目を評価したか)).
+  [Was the channel closed throughout bid preparation?](./disclosures/2026-12-16-vap-enquiries.md#was-the-channel-closed-throughout-bid-preparation)
+  A check at submission misses both an earlier opening and a gap in monitoring.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#入札準備中に通信経路はずっと閉じていたか)).
+  [Did two different people approve the payment?](./disclosures/2026-12-16-vap-enquiries.md#did-two-different-people-approve-the-payment)
+  Score the payment as well as each approval. Two accounts can belong to one person.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#別々の二人が支払いを承認したか)).
+  [When did the extra authority end?](./disclosures/2026-12-16-vap-enquiries.md#when-did-the-extra-authority-end)
+  A later observation can hide an overrun. Count missing effective times separately.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の権限はいつ失効したか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
-  Compare the attempt under review with the one the service confirmed it cancelled.
+  VSO reproduced the false match and tested a one-second delay. Could the reviewer use evidence logged in the same second as the decision?
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
+  [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
+  Record the initial finding before revealing which action took effect first.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#苦情対応の終了を止めたのは何か)).
+  [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
+  A participant reported checking four ledger scenarios. The conversion check still needs the source files.
+  VSO proposed using the same held entry for each release check after recovery of the original notice.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの保留を解除したか)).
+  [Does the next action address the finding?](./disclosures/2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding)
+  Compare actions at assignment. Check separately who can close the case.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#もう一方の申告を見つけられるか)).
@@ -1817,6 +1839,8 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#この対象への操作を認める許可はどれか)).
   [What do the five new controls test?](./disclosures/2026-12-16-vap-enquiries.md#what-do-the-five-new-controls-test)
   Check for one grant covering the whole request. Track delivery and any resulting write separately.
+  Both reviewers report recording observations on all five inputs. The first offered the maintainer access
+  to the results. No comparison has been reported.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の五つの事例で何を調べるか)).
   [Which payment does the decision cover?](./disclosures/2026-12-16-vap-enquiries.md#which-payment-does-the-decision-cover)
   A reviewer can verify the issuer while the link between the record and a payment remains uncertain.

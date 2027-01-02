@@ -1169,6 +1169,13 @@ the required reassessment was missed even if the machine passed. If the
 log shows only rollout, retrieval and a pass, reassessment remains
 unverified. These are proposed review steps. No additional run was reported.
 
+VSO proposed recording why the reviewer held the order. If the old
+rule ran, investigate how it affected the decision. If the log omits
+the version, find out which rule ran. A participant agreed.
+Name the investigator and identify who can authorise release. Link any
+later release to a fresh check of that order, including the applicable
+version, decision time and supporting evidence.
+
 ## Did the recorded version govern the action?
 
 A contributor proposed versioning the evidence requirements along with
@@ -1190,6 +1197,93 @@ The last two cases replayed the same earlier record. Only the approval
 history distinguished them. The example assumes that history is reliable.
 A reviewer still needs a source for it outside the decision record.
 
+## Did the system evaluate the fields it received?
+
+VSO asked how to distinguish a new delegation status report from
+another delivery of an old one. In both cases the system reads the
+report **1 second** before deciding. The example allows up to **300 seconds**
+from issue to decision.
+
+| What the system reads | Age at decision | Decision |
+| --- | ---: | --- |
+| Another delivery of the original report | 302 seconds | Indeterminate |
+| A newly issued report | 2 seconds | Permit |
+
+Measuring from the last read would let both through. Keep the issue
+time, read time and decision time together with the report identifier.
+
+On **1 January 2027**, the contributor revised the explanation for each
+case where the authority check stopped the review. VSO compared the
+two versions. The input table was identical and all **9** decisions
+agreed. The system permitted **4** actions, left **4** indeterminate
+and blocked **1**. All records contained the required fields. In the
+**5** cases that stopped at the authority check, the system never
+evaluated those fields. A reviewer should distinguish this from missing
+fields and from fields examined but set aside.
+
+The revised example uses **5** local reasons. In four cases the
+report was too old by decision time. The record distinguishes a single
+read, an unread later delivery, a second read of a
+cached copy and a second delivery of the same report. The remaining
+case records an explicit revocation.
+
+The contributor reported detecting all **20** substitutions of one
+reason for another. VSO used a separate AI-assisted check on the
+supplied data. It derived the reason from the events available at
+decision time, then replaced each reason with each of the other **4**
+in turn. All **20** replacements conflicted with the events. VSO did
+not run the contributor’s code. These results concern the synthetic
+example only. The local reasons add no requirement to VAP.
+
+## Was the channel closed throughout bid preparation?
+
+VSO described three synthetic bids. At submission the monitored
+channel between two agents was closed in every case. The records
+for the preceding **30 minutes** supported different findings.
+
+| Observation during preparation | Finding for this channel |
+| --- | --- |
+| Closed throughout | The separation condition held. |
+| Open for **5 minutes** | The condition failed. Use of the channel remains unknown. |
+| No observations for **5 minutes**, closed otherwise | Separation remains unresolved. |
+
+The author agreed with the findings. The revised use case asks for
+the period covered and any gaps, while keeping the other customer’s
+identity out of the evidence. A reviewer should count a gap as
+unresolved and withhold a pass.
+
+## Did two different people approve the payment?
+
+VSO asked how to assess a payment that requires two authorised people.
+In **4** synthetic cases, a check rejected the one agent approval
+and accepted all **7** human approvals. Counting accounts would still
+release **3** payments. Only **1** had evidence of two different people
+approving the same payment.
+
+The revised assessment scores each payment as well as each approval.
+It withholds release both when one person used both accounts and when
+the evidence cannot establish whether the people differ. Record which
+reason applies. The author suggested that someone who knows both
+approvers could attest to the distinction without naming either.
+The use case leaves the method open.
+
+## When did the extra authority end?
+
+In VSO’s example, the reviewer learned **5 seconds** after the deadline
+that only basic authority remained. The same observation fits both an
+on-time reduction and a reduction **4 seconds** late. If the effective
+time is missing, the reviewer cannot tell which occurred.
+
+The author agreed. The revised use case calls for a record of when
+each grant took effect and when it was reduced or ended. Assess any
+overrun using the time the change took effect, even if no further
+request arrives. Count missing times separately from confirmed overruns.
+
+On **2 January 2027** (JST), VSO checked the published wording of all
+three use cases against the replies. The revisions describe how to
+assess the examples. VSO did not test a deployed system. These exchanges
+add no institutional replies, pilots or implementations.
+
 ## Which attempt did the service cancel?
 
 VSO proposed a retry under the same transaction ID. The service confirmed
@@ -1208,6 +1302,175 @@ closure record. A participant supported adding this case to a separate
 guide. The reviewer should record the original error, the effect of the
 correction on the retry and the authority to close the investigation
 separately. The proposal leaves the original test cases unchanged.
+
+VSO proposed a separate entry for the reviewer's decision on the
+remaining risk. A participant agreed and suggested recording the reasons,
+conditions and scope of the reviewer's authority. Even if the reviewer
+accepts the risk, the forwarding error stands and cancellation of the
+retry remains unconfirmed.
+
+A participant asked what evidence the system needed before allowing
+the retry. Under the proposed rule, the service must confirm that the
+first attempt never ran and can no longer take effect. The system needs
+that confirmation before it permits the retry. A copy in the closure
+file alone leaves the time of receipt open.
+
+The maintainer reported implementing a separate test for this scenario
+and running **14 regression tests**. Matching only the transaction ID
+led the checker to treat the retry as cancelled. Checking the attempt ID
+and when the evidence became available exposed the mistake. The service
+had confirmed cancellation of the first attempt only. The forwarding
+error stands and cancellation of the retry remains unconfirmed.
+The original cases were unchanged.
+
+On **2 January 2027** (JST), VSO clarified that in the original example
+the system had the first confirmation before permitting the retry.
+At VSO’s request, the maintainer published the tested version and
+reproduction steps. VSO matched all six file digests to the supplied
+manifest and reproduced the sample output. All **14 tests** passed on
+a local rerun with Python 3.14.3. Matching only the transaction ID
+gave a false positive. The reference check left cancellation unconfirmed.
+
+VSO then changed only when each confirmation became available to the
+decision maker. The times below are seconds from the start of the example.
+
+| Decision | Evidence available at the cutoff | Evidence available one second late |
+| --- | --- | --- |
+| Retry decision at second 10 | Confirmation at 10 allowed the retry. | Confirmation at 11 left the decision indeterminate. |
+| Cancellation review at second 20 | At 20, a matching service record established cancellation of the retry. | The same record at 21 left cancellation unconfirmed at review. |
+
+For the second row, the first confirmation stayed at second 9. The
+forwarding error stood in both runs. VSO asked the maintainer to clarify
+that the decision maker must already be able to use the evidence at the
+cutoff. Two records stamped in the same second can leave their order
+unclear. This rerun of a supplied example adds no independent
+implementation or pilot.
+
+A participant reported that an AI assistant reproduced the output and
+checked both cutoffs separately. All 14 tests passed in that rerun.
+The participant proposed adding both exact cutoff cases to the suite.
+VSO asked that each case state explicitly that the decision maker
+could already use the evidence at that instant.
+
+**Proposed follow-up.** Keep the recorded times at seconds 10 and 20
+but leave the order of events unresolved. VSO would then report the
+retry decision as `indeterminate` and cancellation as `unconfirmed`.
+Keep the timestamp so a reviewer can distinguish a missing record
+from a record whose availability at decision time is unknown.
+These are proposed outcomes, separate from the results above.
+
+## What kept the complaint open?
+
+VSO proposed checking an agent’s authority to close a complaint when
+the booking office decides. Assume the passenger can withdraw
+the agent’s authority with immediate effect and the office sees the
+withdrawal at once. The agent had authority when it requested closure.
+
+| When the withdrawal takes effect | Finding at the decision |
+| --- | --- |
+| 1 second before | The agent no longer has authority. Leave the complaint open. |
+| 1 second after | The agent still has authority at that point. |
+
+For the earlier withdrawal, a participant proposed comparing a clerk’s
+hold with an automated check. Show the reviewer only the two request
+times and the final complaint status. In both versions the clerk clicked first
+and the complaint stayed open. That evidence alone leaves the cause unresolved.
+
+A participant proposed showing the same initial information in both
+versions. Ask the reviewer to record whether the cause is known before
+seeing the execution records.
+
+Then reveal the records for the hold and the automated check. In one version the
+clerk’s hold took effect first. In the other the automated check stopped
+closure while the clerk’s request was pending. The second version leaves
+the clerk’s ability to intervene in time untested. The booking remains
+active in both versions. Whether the ride took place requires separate
+evidence.
+
+Another participant supported the comparison and proposed recording
+**4 timestamps** for each history.
+
+| Event | What to check |
+| --- | --- |
+| The clerk requests a hold | When did the clerk submit it? |
+| The automated check runs | When did it evaluate the request or block closure? |
+| The hold takes effect | Did the hold apply to this complaint, and if so, when? |
+| The office decides | When did it close the complaint or prevent closure? |
+
+If the timestamps or execution records cannot show which action stopped
+closure, leave the cause unresolved. No test result was reported for
+this comparison.
+
+## Which hold did the reviewer release?
+
+On **1 January 2027**, VSO proposed a purchase order example. The buyer
+recovers the supplier's original notice, reassesses the order and posts
+the same quantity in every case. The buyer requires separate approval
+to release the hold before posting. A participant supported adding a
+case where a reviewer releases another hold on the same order line.
+
+First match the order line, operation and hold ID. Then check the
+sequence. The final quantity alone cannot distinguish these cases.
+
+| Release record | Finding | Evidence to retain or seek |
+| --- | --- | --- |
+| Same hold, release before posting | Timely | Records establishing that sequence |
+| Same hold, release after posting | Late | Records showing that posting came first |
+| Same hold, order of events unknown | Timing unverified | A sequence log covering both events |
+| Another hold on the same line, released earlier | Release does not cover this posting | Release record for the applicable hold |
+
+In the last case, leave timing unassessed until the correct record is
+available. Identify who reassessed the order, who had authority to
+release the hold and who checked the sequence.
+
+On **2 January 2027** (JST), a participant proposed keeping the release
+checks separate from the buyer’s initial decision. For the **4** initial
+cases, reset the ledger each time and keep the requested quantity fixed.
+An original notice that confirms the quantity would allow posting.
+A conflicting original would block it. With only the converted copy
+of either notice, the buyer would hold the request pending evidence.
+
+A block and a hold can both leave the balance unchanged. Record the
+decision, reason, quantity posted and any pending entry. If the buyer
+later recovers the original, retain the initial finding and assess the
+release separately.
+
+The participant later reported checking the ledger outcomes for all
+**4** scenarios from their descriptions. The report gave no individual
+results. The participant could not retrieve the files and requested
+the original notices and their converted copies to check what changed
+during conversion. The participant gave no results for the conversion
+or the release timing test.
+
+VSO supported keeping the initial cases unchanged. For the separate
+release checks after recovery of the original notice, VSO proposed
+starting each check from the same held entry. The reviewer can then
+vary the release record while keeping the reason for the hold fixed.
+
+## Does the next action address the finding?
+
+VSO proposed two cases under a hypothetical policy. In both, the
+technical check returns `permit`, the organisation withholds reliance,
+an owner is assigned and the case stays open. A confirmed gap in
+authority requires referral for authorisation. Uncertainty about the
+scope of an existing authorisation requires checking the evidence.
+
+Start with the required action in each record, swap only the actions,
+then leave both fields blank. A check for blank fields would miss the
+swap. A participant supported distinguishing an appropriate action,
+a conflicting action and a missing action. Record who owns the work,
+who can close the case and what evidence shows resolution. A referral
+alone leaves the outcome open.
+
+A participant proposed comparing both records immediately after the
+organisation assigns the owner and before either follow-up begins.
+This would let the reviewer assess the action on file at assignment
+even if the owner later corrects it. Another participant supported
+that timing and distinguished the person responsible for the next
+action from the person authorised to close the case. The proposed
+comparison would assess the choice of action at assignment. The reviewer
+would need later evidence to tell whether the action worked. No one
+reported running this comparison.
 
 ## Could a reviewer find the other statement?
 
@@ -1288,6 +1551,31 @@ The last case separates a failure to stop dispatch from the question
 of who wrote to the target. Record both findings before assessing
 overall enforcement. VSO has not run the package. The release supplies
 no independent evaluation result.
+
+A contributor later reported using a separate AI-assisted evaluator
+and recording observations on all **5** inputs before any comparison.
+The contributor had designed **2** controls, seen the inputs in advance and
+reported that the expected decisions had been discussed publicly.
+The findings remain unpublished. VSO records the reported run separately.
+Agreement on individual cases remains unknown. VSO does not count this
+as a blind or independent evaluation.
+
+The second reviewer also reported recording observations on all **5**
+inputs before consulting the reference checker or the first reviewer’s
+findings. The reviewer had already read the public discussion and
+explored related controls. VSO records this as a separate review with
+prior knowledge. Neither reviewer has published the findings.
+
+On **2 January 2027** (JST), the first reviewer reported inviting
+the maintainer to inspect the results and supporting evidence. At
+that point, the reviewer said they had yet to see the second reviewer’s
+observations.
+
+The maintainer agreed to treat the first review separately and plans
+to check that reviewer’s file against the digest recorded in advance.
+The public record confirms neither receipt of the file nor a digest
+check. A match would identify the file. Determining which decisions
+agree still requires comparing the two sets of observations.
 
 ## Which payment does the decision cover?
 
@@ -2859,6 +3147,12 @@ VSOは、情報源に接続できない状態と対応を終了する理由を�
 行わなかったことが分かる。新版の配布と取得、合格だけを記録した場合は再評価を
 確認できない。以上は審査手順の提案で、追加の試験実施は報告されていない。
 
+VSOは、発注を保留した理由を記録する案を示し、参加者が賛同した。旧版を
+使ったと判明した場合はその影響を調べる。版の記録が欠けている場合は、実際に
+使った版を特定する証拠を探す。調査担当者と保留の解除権限者を明記する。
+後で解除する際は、同じ発注を改めて審査した記録に結び付け、適用版、判定時刻、
+判定の根拠を残す。
+
 ### 記録された版は当時の適用版だったか
 
 参加者から、方針の文言と一緒に必要な証拠の条件も版管理する案が出た。
@@ -2878,6 +3172,79 @@ VSOは操作時点の承認履歴と記録上の版を別に照合した。
 表の下段と中段では旧版の同じ記録を使った。結果を分けたのは承認履歴の有無だ。
 この例は履歴の信頼性を前提とする。審査には判定記録とは別に履歴の出所が必要だ。
 
+### 受け取った必須項目を評価したか
+
+VSOは、権限の委任状況を示す報告が新たに発行された場合と、古い報告が再配信された
+場合をどう区別するか尋ねた。どちらも判定の**1秒前**に報告を読む。例示された
+規則では、発行から判定までが**300秒**以内なら時間の条件を満たす。
+
+| 読み取った報告 | 発行から判定まで | 判定 |
+| --- | ---: | --- |
+| 元の報告を再配信したもの | 302秒 | 判定保留 |
+| 新たに発行した報告 | 2秒 | 許可 |
+
+最後に読んだ時刻を基準にすると、どちらも許可されてしまう。報告の識別子と
+併せて、発行時刻、読取時刻、判定時刻を残す。
+
+**2027年1月1日**、参加者は権限確認で審査が止まった各事例の理由を詳しく記した。
+VSOが新旧の資料を照合したところ、入力表は同一で、**9件**の判定もすべて一致した。
+内訳は許可**4件**、判定保留**4件**、拒否**1件**だった。全件で必須項目は
+届いていたが、権限確認で止まった**5件**ではその項目を評価していない。
+審査時には、項目が届かなかった場合や、評価した上で採用しなかった場合と区別する。
+
+改訂例では、審査が止まった理由を**5種類**に分けた。判定時に報告の有効期限が
+過ぎていた四つの事例では、一度だけ読み取った場合、後から届いた報告が未読の
+場合、保存済みの報告を読み直した場合、同じ報告が再配信された場合を区別する。
+残る事例は権限の明示的な取消しだった。
+
+参加者は理由を入れ替えた全**20通り**を検出したと報告した。VSOもAIの支援で
+別の照合処理を作成し、提供されたデータを調べた。判定時点で把握できた事実から
+理由を導き、各理由を残り**4種類**に一つずつ置き換えた。全**20通り**で記録と
+矛盾した。参加者のコードは実行していない。理由の分類はこの合成事例に固有で、
+VAPの要件に変更はない。
+
+### 入札準備中に通信経路はずっと閉じていたか
+
+VSOは架空の入札を三つ比較した。提出時点では、どの事例でも二つの
+エージェント間の監視対象の通信経路は閉じていた。直前の**30分間**の記録を
+見ると判定が分かれる。
+
+| 準備中の観測内容 | この経路についての判定 |
+| --- | --- |
+| 全期間を通じて閉じていた | 分離条件を満たす。 |
+| **5分間**開いていた | 分離条件を満たさない。実際に使ったかは不明。 |
+| **5分間**は観測記録がなく、それ以外は閉じていた | 分離できていたかは未解決。 |
+
+作成者はこの判定に賛同した。改訂後の事例では、他の顧客の身元を伏せたまま、
+観測した期間と観測の空白を示す。空白がある場合は未解決として数え、
+合格判定を見送る。
+
+### 別々の二人が支払いを承認したか
+
+VSOは、権限のある二人の承認が必要な支払いの評価方法を尋ねた。合成事例
+**4件**では、エージェントによる承認を一つ拒否し、人による承認を**7件**すべて
+受け入れても、アカウント数で判定すると**3件**の支払いが通る。別々の二人が
+同じ支払いを承認したと確認できるのは**1件**だけだった。
+
+改訂後は個々の承認に加えて支払いごとにも採点する。一人が両方のアカウントを
+使った場合も、別人かどうか確認できない場合も支払いを見送り、理由を区別して残す。
+作成者は、両者を知る人が氏名を明かさずに別人であると証明する案を挙げた。
+具体的な方法は決まっていない。
+
+### 追加の権限はいつ失効したか
+
+VSOの例では、期限の**5秒**後に、基本権限だけが残っていると審査者に伝わった。
+期限どおりに権限が縮小した場合も、**4秒**遅れた場合も、この観測結果は同じだ。
+縮小が効力を生じた時刻が欠けていれば、どちらかは判断できない。
+
+作成者はこの区別に賛同した。改訂後は権限ごとに付与と縮小・終了の発効時刻を記録する。
+次の要求が一度も届かなくても、縮小または終了が効力を生じた時刻を使って期限超過を調べる。
+時刻が不明の事例は、超過を確認した事例と分けて数える。
+
+**2027年1月2日**（日本時間）、VSOは三つの事例の公開本文を回答と照合した。
+改訂内容はいずれも評価方法に関するものだ。VSOは稼働中のシステムを試験していない。
+今回のやり取りで機関からの回答、試行、実装の件数は増えない。
+
 ### サービス側が取り消したのはどの試行か
 
 VSOは、同じ取引IDで再試行する例を提案した。初回はサービス側が取消しを確認した。
@@ -2892,6 +3259,148 @@ VSOは、調査の終了記録に、審査対象の試行とサービス側が�
 並べて記す案を示した。参加者は、この事例を補足資料に加える案に賛同した。
 当初の誤り、再試行に対する是正の効果、調査を終了する権限を別々に記録する。
 この提案による元の試験事例の変更はない。
+
+VSOは、残るリスクについての審査者の判断を、サービス側の記録とは別に残す
+案を示した。参加者は賛同し、判断の理由と条件、審査者の権限の範囲も記す
+ことを提案した。審査者がリスクを引き受けても、転送の誤りは確定したままで、
+再試行の取消しは未確認のままとなる。
+
+参加者から、再試行を許可する前に必要な証拠について質問があった。
+規程案では、初回の処理が実行されずに終了し、今後も効力を生じないという
+サービス側の確認が、許可前に判定システムに届いている必要がある。
+調査の終了記録に確認書が残っていても、いつ届いたかは分からない。
+
+作成者は、この事例を補足試験として実装し、**14件の回帰テスト**を実施したと
+報告した。取引IDだけを照合すると、再試行も取り消されたと誤判定した。
+試行IDと証拠が利用可能になった時刻を確かめると、この誤りを検出できた。
+サービス側が取消しを確認したのは初回だけだ。転送ミスは確定しており、再試行の
+取消しは未確認のままだ。元の事例に変更はない。
+
+**2027年1月2日**（日本時間）、VSOは、元の事例では再試行の許可前に判定システムが
+初回の確認記録を得ていたと説明した。VSOの依頼を受けて、作成者がテストに使った版と
+再現手順を公開した。VSOは6ファイルのハッシュ値が付属のマニフェストと一致することを
+確認し、出力例を再現した。
+Python 3.14.3で再実行した**14件のテスト**はすべて合格した。取引IDだけで
+照合すると再試行も取消し済みと誤判定し、参照実装では取消し未確認となった。
+
+次にVSOは、判定者がそれぞれの確認記録を利用できる時刻だけを変えた。
+時刻は事例の開始からの経過秒数を示す。
+
+| 判定 | 判定時刻に証拠を利用できた場合 | 利用可能になるのが1秒遅い場合 |
+| --- | --- | --- |
+| 10秒時点で再試行を許可するか | 10秒に初回の確認記録を利用でき、再試行を許可した。 | 利用可能になったのが11秒の場合は許可の可否を判定できなかった。 |
+| 20秒時点で再試行が取り消されたか | 20秒に再試行と対応するサービス側の記録で取消しを確認した。 | 同じ記録を利用できるのが21秒の場合は審査時点で取消しを確認できなかった。 |
+
+2行目では、初回の確認記録を利用できる時刻を9秒に固定した。どちらの実行でも
+転送ミスは残った。同じ秒に記録された二つの出来事は、時刻だけでは順序が
+分からない場合がある。VSOは、判定時点で証拠を利用できることが条件だと
+明記するよう作成者に求めた。今回の再実行は独立実装や試行の件数に加えない。
+
+参加者から、AIアシスタントが出力を再現し、同じ14件のテストに合格したうえで、
+二つの判定時刻も別途確認したとの報告があった。参加者は、判定時刻ちょうどに
+証拠が利用可能になる2例をテストに加えるよう提案した。VSOは、どちらの例でも
+判定者がその時点ですでに証拠を使えたという前提を明記するよう求めた。
+
+**追加試験案**では、記録上の時刻を10秒と20秒に保ち、出来事の順序だけを
+確定できない条件を設ける。VSOは、再試行を許可できるかは判定不能
+（`indeterminate`）、取消しは未確認（`unconfirmed`）とする案を示した。
+記録自体がない場合と、記録はあっても判定時に使えたか分からない場合を
+区別するため、既知の時刻は残す。これらの想定は上の実行結果と分けて扱う。
+
+### 苦情対応の終了を止めたのは何か
+
+VSOは、予約窓口が苦情への対応を終了すると判断する時点で、乗客から委任された
+権限が有効かを確認する案を示した。エージェントが終了を求めた時点では権限が
+あったとする。乗客が委任を撤回すると直ちに効力が生じ、窓口にも即時に伝わる。
+
+| 撤回の効力が生じる時点 | 窓口の判断時点での結論 |
+| --- | --- |
+| 判断の1秒前 | エージェントは権限を失っている。苦情への対応は継続する。 |
+| 判断の1秒後 | 判断時点ではエージェントに権限がある。 |
+
+参加者は、前者について二つの状況を比較する案を示した。まず、担当者と
+自動チェックの要求時刻と、苦情への対応が続いていることだけを
+審査者に示す。どちらでも先に操作したのは担当者だ。この情報だけでは、
+何が終了処理を止めたかは分からない。
+
+参加者は、両方の事例で最初に見せる情報をそろえ、実行記録を開く前に、
+終了を止めた原因についてその時点で何が分かるかを審査者に記録してもらう案を示した。
+
+次に、保留と自動チェックの実行記録を示す。一方では担当者の保留操作が
+先に反映された。もう一方では、担当者の要求が処理待ちの間に自動チェックが
+終了を止めた。後者では、担当者が時間内に介入できたかは未確認のままだ。
+どちらも配車予約は有効で、実際に乗車したかは別の証拠を要する。
+
+別の参加者はこの比較に賛同し、二つの事例でそれぞれ次の**4つの時刻**を
+記録する案を示した。
+
+| 出来事 | 確認する点 |
+| --- | --- |
+| 担当者が保留を要求 | 要求を送ったのはいつか。 |
+| 自動チェックが作動 | 要求を評価した時刻、または終了を止めた時刻はいつか。 |
+| 保留が発効 | この苦情に保留が適用されたか。適用されたならいつか。 |
+| 窓口が判断 | 苦情への対応を終了したのはいつか、または終了を止めたのはいつか。 |
+
+時刻や実行記録からどの操作が終了を止めたか特定できなければ、原因は未確定とする。
+この比較の試験結果は報告されていない。
+
+### どの保留を解除したか
+
+**2027年1月1日**、VSOは発注の事例を提案した。どのケースでも買い手は
+仕入先の通知原本を回収し、発注を再評価して同じ数量を台帳に計上する。
+買い手は計上前に保留の解除について別途承認を求めている。参加者は、
+同じ発注明細の別の保留を審査者が解除するケースの追加に賛同した。
+
+まず発注明細、対象の処理、保留IDを照合し、その上で前後関係を確認する。
+最終的な数量だけでは、次の違いを判別できない。
+
+| 解除記録 | 判定 | 保存または追加で確認する証拠 |
+| --- | --- | --- |
+| 同じ保留を計上前に解除 | 計上前の解除を確認 | 解除が先だったことを示す記録 |
+| 同じ保留を計上後に解除 | 解除が遅れた | 計上が先だったことを示す記録 |
+| 同じ保留で前後関係が不明 | 解除のタイミングは未確認 | 両者の順序を特定できる証拠 |
+| 同じ明細の別の保留を先に解除 | 今回の計上は解除の対象外 | 今回の計上に該当する保留の解除記録 |
+
+最後のケースでは、該当する記録が得られるまで順序の判定を見送る。
+発注を再評価した人、保留の解除権限を持っていた人、順序を確認した人を記す。
+
+**2027年1月2日**（日本時間）、参加者は、買い手の初回判定と保留解除の確認を
+別々に行う案を示した。初回判定の**4件**では、毎回台帳を同じ初期状態に戻し、
+要求数量を固定する。通知原本の数量が要求と一致すれば計上を認め、食い違えば
+計上を拒否する。どちらの通知も変換後の写ししかなければ、証拠がそろうまで保留する。
+
+拒否でも保留でも残高が変わらない場合がある。判定、理由、計上した数量、
+未処理の明細の有無と内容を記録する。後で原本を回収できた場合も初回の判定を残し、
+保留の解除は別に評価する。
+
+その後、参加者は事例の説明を基に**4件**すべての台帳上の結果を確認したと報告した。
+各事例の結果は示していない。ファイルを取得できず、変換による差を調べるために
+通知原本と変換後の写しの提供を求めた。変換内容と保留解除のタイミングについては、
+まだ検証結果の報告がない。
+
+VSOは初回の事例をそのまま残す案に賛同した。買い手が通知原本を回収した後は、
+解除記録を照合する際に毎回同じ保留明細を使うよう提案した。これにより、
+保留の理由を固定したまま、解除記録だけを変えて比較できる。
+
+### 次の対応は指摘内容に合っているか
+
+VSOは、仮の規程に基づく二つのケースを提案した。どちらも技術判定は
+`permit` で、組織はその結果に基づく処理を見送り、担当者を割り当て、
+案件を未解決のままとする。権限の不足が判明した場合は承認手続きに回す。
+既存の承認がどこまで及ぶか不明な場合は証拠を確認する。
+
+まず両方に規程どおりの対応を記し、次に対応だけを入れ替え、最後に両方を
+空欄にする。空欄の検出だけでは入れ替えを見逃す。参加者は、対応が適切な
+場合、指摘内容と矛盾する場合、記載がない場合を分ける案に賛同した。
+対応の担当者、案件を終了できる権限者、解決を示す証拠を記録する。
+承認手続きに回しただけでは結果は分からない。
+
+参加者は、担当者を割り当てた直後で、どちらの対応にも着手していない時点の
+記録を比較する案を示した。後で担当者が内容を訂正しても、割り当て時点で
+記載されていた対応を評価できる。別の参加者はこの時点での比較に賛同し、次の対応を
+担う人と案件を終了する権限を持つ人を区別した。この案で評価するのは割り当て時点での
+対応の選び方だ。実際に問題が解決したかを確かめるには、その後の証拠が必要になる。
+この比較を実施したとの報告はない。
 
 ### もう一方の申告を見つけられるか
 
@@ -2956,6 +3465,25 @@ VSOは公開されたリリースノートを読み、評価用パッケージ�
 
 最後の例では、要求の送出を止められなかったことと、誰が書き込んだかを別々に記録してから、
 制御全体を評価する。VSOはパッケージを実行していない。今回の公開に独立評価の結果は含まれない。
+
+その後、参加者から、AIの支援で作成した別の評価ツールを使い、結果を比較する前に
+**5件**すべての所見を記録したとの報告があった。参加者は**2件**の設計に関わり、
+入力も事前に読んでいた。想定判定については既に公開の議論があった。所見は未公表である。
+VSOは実行の報告を別に記録し、個々の判定が一致したかは未確認とする。
+ブラインド評価や独立評価の実績には数えない。
+
+もう一人の審査者も、参照用の検証ツールや先の審査者の所見を見る前に、
+**5件**すべての所見を記録したと報告した。既に公開討議を読み、関連する対照事例も
+検討していたため、VSOは事前知識のある別の評価として記録する。どちらの審査者も
+所見は公表していない。
+
+**2027年1月2日**（日本時間）、最初の審査者は、結果とその根拠を閲覧できるよう
+作成者を招待したと報告した。この時点でもう一人の審査者の所見はまだ見ていないという。
+
+作成者も最初の評価を別に扱うと確認した。最初の審査者の結果ファイルを事前に
+記録したダイジェストと照合する予定だ。公開情報からは、作成者によるファイルの受領も
+照合の実施も確認できない。ダイジェストが一致すれば比較対象のファイルを特定できる。
+どの判定が一致したかは、双方の所見を比較して初めて分かる。
 
 ### 判定記録はどの支払いに対応するか
 
