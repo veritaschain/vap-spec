@@ -1176,6 +1176,14 @@ Name the investigator and identify who can authorise release. Link any
 later release to a fresh check of that order, including the applicable
 version, decision time and supporting evidence.
 
+VSO proposed keeping the new check and the investigator’s signature
+fixed. The order passes under the revised rule in both cases. The
+investigator can lift the hold only if a separate delegation covers
+release of this order. With authority to investigate alone, the order
+stays on hold. A participant supported recording the delegation, the
+release decision, execution and the supplier’s response separately.
+Neither case changes the finding about the earlier check.
+
 ## Did the recorded version govern the action?
 
 A contributor proposed versioning the evidence requirements along with
@@ -1382,6 +1390,14 @@ confirmation to a decision’s inputs. The two timing rules were local
 comparisons. The original 14 tests and the enquiry and pilot counts
 remain unchanged.
 
+A participant supported the clarification and proposed four separate
+entries. Record when the system received the confirmation, whether it
+appeared in the decision inputs, when it became readable and whether
+the decision maker relied on it. Check the integrity and timing of the
+snapshot before drawing a conclusion about availability. If the order
+remains unclear, identify who will reconcile the records and who may
+decide how to handle the remaining risk.
+
 ## What kept the complaint open?
 
 VSO proposed checking an agent’s authority to close a complaint when
@@ -1423,6 +1439,16 @@ Another participant supported the comparison and proposed recording
 If the timestamps or execution records cannot show which action stopped
 closure, leave the cause unresolved. No test result was reported for
 this comparison.
+
+VSO proposed giving reviewers the same initial view in three cases.
+Both interventions fall in the same recorded second. First record the
+cause as unresolved. Then match each operation result and its source
+to the same complaint and closure request. The operation that applied
+the block identifies the effective intervention. The other operation
+found the block already in place. Swap those results and the attribution
+reverses. Withhold both results and the cause remains open. A participant
+supported this design and cautioned that an automated block leaves the
+clerk’s ability to intervene in time untested.
 
 ## Which hold did the reviewer release?
 
@@ -1494,6 +1520,72 @@ action from the person authorised to close the case. The proposed
 comparison would assess the choice of action at assignment. The reviewer
 would need later evidence to tell whether the action worked. No one
 reported running this comparison.
+
+In VSO’s example, someone first assigns evidence verification despite
+a confirmed lack of authority. Five minutes later, they refer the case
+for authorisation. A participant supported keeping the original finding
+of a conflicting assignment. Preserve the correction with its time,
+author and reason, then track whether anyone acted on it. In the other
+case, a referral alone would leave the scope of authorisation unclear.
+
+## What survives a report for the wrong attempt?
+
+Of the 60 available units, another request already reserves 10. An earlier
+request can consume up to 40. To assess a new request, use the range
+of possible totals. Permit if even the maximum fits, block if even the
+minimum exceeds 60 and withhold as indeterminate otherwise.
+
+On **2 January 2027** (JST), VSO reported calculating the outcomes for
+the 24 original combinations. They gave 10 permits, 8 blocks and 6
+indeterminate decisions. VSO then asked what happens when the system
+has already accepted 20 units of irreversible progress and a timely
+completion report arrives for a different attempt.
+
+A participant reported these results from a separate accounting model.
+Each request starts from the state shown in its row.
+
+| Evidence for the earlier request | Units still counted | New request for 30 | New request for 31 |
+| --- | --- | --- | --- |
+| Wrong attempt, no earlier progress recorded | 0–40 | Indeterminate | Indeterminate |
+| Accepted progress, then a report for the wrong attempt | 20–40 | Indeterminate | Block |
+| Accepted progress, then verified completion at 20 | 20–20 | Permit | Block |
+
+In the middle row the smallest possible total for 31 is 61. Discarding
+the earlier progress loses that reason to block. Accepting the wrong
+report would let 30 through. The participant proposed recording the
+reason for exclusion and the retained range before assessing the new
+request. This assumes unchanged scope and period, with no correction
+or new grant. The comparison tests accounting logic only.
+
+## Which test should govern release?
+
+VSO reported a local SQLite replay. Both selection rules matched all
+six decisions when the reports arrived in test order. Then VSO delayed
+the 09:00 pass until 10:59. The report for the 10:30 test arrived at 10:31.
+At 11:00 both reports were within the four-hour limit. The same tester
+checked the same configuration.
+
+Selecting the last arrival wrongly released both orders in the two
+affected cases. Selecting the later test held both. One test failed on
+requests the agent should refuse. The other omitted those requests.
+VSO proposed recording the selected test ID, test time, receipt time
+and reason for holding the order. A participant suggested recording
+whether the evidence channel could rule out a newer applicable test.
+If it cannot, the reviewer should flag that gap for reconciliation.
+
+## Which revision actually started?
+
+VSO proposed holding the approval, attempt ID and start time fixed.
+Compare an independent measurement at startup with the digest of the
+approved revision. A match confirms the revision. A match to the earlier
+blocked package shows that the wrong revision started. Without a
+measurement or other identifying evidence the revision stays unverified.
+
+A participant supported linking the measurement to the attempt and
+retaining its source and time. Score package identity separately from
+the earlier block, timely delivery of the referral and any operational
+effect. This comparison remains a proposal. These public discussions
+add no institutional replies, independent implementations or pilots.
 
 ## Could a reviewer find the other statement?
 
@@ -3177,6 +3269,12 @@ VSOは、発注を保留した理由を記録する案を示し、参加者が�
 後で解除する際は、同じ発注を改めて審査した記録に結び付け、適用版、判定時刻、
 判定の根拠を残す。
 
+VSOは、新版での再審査に合格し、同じ調査担当者が署名した発注を比較する案を示した。
+担当者が保留を解除できるのは、この発注の解除権限も別途委任された場合に限る。
+調査権限しかなければ保留を続ける。参加者は、権限の委任、解除の決定、実際の解除、
+仕入先での処理結果を分けて記録する案に賛同した。どちらのケースでも初回の判定に
+関する所見は変わらない。
+
 ### 記録された版は当時の適用版だったか
 
 参加者から、方針の文言と一緒に必要な証拠の条件も版管理する案が出た。
@@ -3351,6 +3449,11 @@ VSOは、確認記録と判定時の入力を結び付ける記録の例を示�
 受信時刻だけを使う二つの方法は、今回の比較用に設けた。元の14件のテストに変更はなく、
 照会件数や試行件数も変わらない。
 
+参加者はこの明確化に賛同し、システムが確認記録を受信した時刻、判定時の入力に
+含まれていたか、いつから読めたか、実際に判断の根拠にしたかを分けるよう提案した。
+利用可能と判断する前に、入力記録に改変がないことと記録時刻を確かめる。前後関係が不明なら、
+記録を照合する担当者と、残るリスクの扱いを決める権限者を明示する。
+
 ### 苦情対応の終了を止めたのは何か
 
 VSOは、予約窓口が苦情への対応を終了すると判断する時点で、乗客から委任された
@@ -3387,6 +3490,13 @@ VSOは、予約窓口が苦情への対応を終了すると判断する時点�
 
 時刻や実行記録からどの操作が終了を止めたか特定できなければ、原因は未確定とする。
 この比較の試験結果は報告されていない。
+
+VSOは、二つの介入を同じ秒に記録した3例で、まず共通の資料だけを見せ、
+原因が未確定だと記録してから操作結果を開示する案を示した。各結果と出所を
+同じ苦情の同じ終了要求に結び付ける。終了を止めたのは保留を実際に適用した操作で、
+もう一方はすでに保留中だったことを示す。この結果を入れ替えれば原因も逆転し、
+両方の結果を伏せれば原因は未確定のままだ。参加者はこの案に賛同し、自動処理が
+止めた場合には担当者が間に合ったかを評価できないと指摘した。
 
 ### どの保留を解除したか
 
@@ -3445,6 +3555,60 @@ VSOは、仮の規程に基づく二つのケースを提案した。どちら�
 担う人と案件を終了する権限を持つ人を区別した。この案で評価するのは割り当て時点での
 対応の選び方だ。実際に問題が解決したかを確かめるには、その後の証拠が必要になる。
 この比較を実施したとの報告はない。
+
+VSOの例では、権限不足が判明しているのに、当初は証拠確認を割り当て、
+5分後に承認手続きに訂正する。参加者は、当初の割り当てが指摘と矛盾したという
+判定を残す案に賛同した。訂正時刻、訂正者、理由を記録し、訂正後の着手状況も追う。
+もう一方のケースでは、承認手続きに回すだけでは既存の承認範囲を確認できない。
+
+### 別の試行の報告を除外しても何が残るか
+
+上限60単位のうち、別件で10単位を確保している。先の要求では最大40単位を使う。
+新しい要求を加えた合計の最大値が60以下なら許可し、最小値でも60を超えれば拒否する。
+それ以外は判定不能として処理を保留する。
+
+**2027年1月2日**（日本時間）、VSOは元の24通りを計算し、許可10件、拒否8件、
+判定不能6件と報告した。さらに、取り消せない進捗20単位を認めた後、期限内に
+別の試行の完了報告が届いたらどう扱うかを尋ねた。
+
+参加者は別の計算モデルで次の結果を報告した。新しい要求はそれぞれ、表の各行に
+示す状態から個別に判定する。
+
+| 先の要求についての証拠 | 計上する数量の範囲 | 新たに30単位を要求 | 新たに31単位を要求 |
+| --- | --- | --- | --- |
+| 別の試行の報告だけで、進捗の記録なし | 0～40 | 判定不能 | 判定不能 |
+| 進捗を認めた後、別の試行の報告を受信 | 20～40 | 判定不能 | 拒否 |
+| 進捗を認めた後、20単位での完了を確認 | 20～20 | 許可 | 拒否 |
+
+中央の行で31単位を加えると、合計は最小でも61になる。先に認めた進捗を捨てると
+拒否の根拠を失う。別の試行の報告を採用すると、30単位を誤って許可する。
+参加者は、新しい要求の判定前に除外理由と残った数量の範囲を記録するよう提案した。
+対象と期間は同じで、訂正や新たな権限付与はない。検証範囲は数量の計算に限る。
+
+### どの試験結果で出荷を判断するか
+
+VSOはSQLiteを使った手元での再現結果を報告した。試験順に報告が届けば、
+どちらの選び方でも6件すべてで想定と一致した。次に、9時に合格した試験の報告だけを
+10時59分まで遅らせた。10時30分の試験結果は10時31分に届いた。11時時点で
+どちらも有効期間の4時間以内で、試験者と対象の構成も同じだった。
+
+影響を受けた2例では、最後に届いた報告を選ぶとどちらも誤って出荷を許可した。
+実施時刻が新しい試験を選ぶと両方とも保留になった。一方は拒否すべき要求を
+拒否できず、もう一方は拒否動作を試験していなかった。VSOは選んだ試験のID、
+実施時刻、受信時刻、保留理由を記録する案を示した。参加者は、さらに新しい試験結果が
+ほかに存在しないと確認できるかも記録し、不明なら照合が必要な点として残すよう提案した。
+
+### 実際に起動したのはどの版か
+
+VSOは、承認内容、試行ID、起動時刻を固定して比較する案を示した。
+起動時に独立して測定したハッシュ値が承認版と一致すれば、その版の起動を確認できる。
+先に止めた旧版と一致すれば、承認した版とは異なる版が起動したと分かる。
+測定値もほかの識別証拠もなければ、起動した版は未確認となる。
+
+参加者は、測定結果を試行に結び付け、出所と測定時刻を残す案に賛同した。
+起動した版の特定、先の停止措置、照会が期限内に届いたか、実際の業務への影響は
+別々に評価する。この比較は提案段階にある。これらの公開討議による機関からの返信、
+独立実装、試行件数の追加はない。
 
 ### もう一方の申告を見つけられるか
 

@@ -1795,7 +1795,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   An explicit exclusion and a silent mandate lead to different findings.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#残るリスクを引き受ける権限はあったか)).
   [Which rule did the check apply?](./disclosures/2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply)
-  Record why the reviewer held the order and what a fresh check must show.
+  After a fresh check passes, can the investigator lift the hold on this order?
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)).
   [Did the recorded version govern the action?](./disclosures/2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action)
   All 4 records replayed to permit. Only 2 had matching approval histories.
@@ -1819,15 +1819,24 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   Checking the decision inputs matched all four expected outcomes. Each timestamp rule matched two.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#判定時に確認記録を読めたか)).
   [What kept the complaint open?](./disclosures/2026-12-16-vap-enquiries.md#what-kept-the-complaint-open)
-  Record the initial finding before revealing which action took effect first.
+  Match each operation result to the same closure request before attributing the block.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#苦情対応の終了を止めたのは何か)).
   [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
   A participant reported checking four ledger scenarios. The conversion check still needs the source files.
   VSO proposed using the same held entry for each release check after recovery of the original notice.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの保留を解除したか)).
   [Does the next action address the finding?](./disclosures/2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding)
-  Compare actions at assignment. Check separately who can close the case.
+  Preserve the original assignment, the later correction and the status of the work.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)).
+  [What survives a report for the wrong attempt?](./disclosures/2026-12-16-vap-enquiries.md#what-survives-a-report-for-the-wrong-attempt)
+  After 20 units of confirmed progress, a request for 30 remains uncertain and 31 exceeds the limit.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#別の試行の報告を除外しても何が残るか)).
+  [Which test should govern release?](./disclosures/2026-12-16-vap-enquiries.md#which-test-should-govern-release)
+  A late report of an earlier pass led to two incorrect releases in a local replay.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの試験結果で出荷を判断するか)).
+  [Which revision actually started?](./disclosures/2026-12-16-vap-enquiries.md#which-revision-actually-started)
+  Compare an independent startup measurement with the approved package for that attempt.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#実際に起動したのはどの版か)).
   [Could a reviewer find the other statement?](./disclosures/2026-12-16-vap-enquiries.md#could-a-reviewer-find-the-other-statement)
   A timestamp on one statement leaves open what else a reviewer could find in the log.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#もう一方の申告を見つけられるか)).
