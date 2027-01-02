@@ -1,0 +1,366 @@
+{
+  "claim": {
+    "edition": "v2",
+    "site": "East",
+    "sample": "drinking water",
+    "parameter": "nitrate",
+    "method": "M1"
+  },
+  "rows": [
+    {
+      "id": "A",
+      "edition": "v2",
+      "site": "West",
+      "sample": "drinking water",
+      "parameter": "nitrate",
+      "method": "M1"
+    },
+    {
+      "id": "B",
+      "edition": "v2",
+      "site": "East",
+      "sample": "wastewater",
+      "parameter": "nitrate",
+      "method": "M1"
+    },
+    {
+      "id": "C",
+      "edition": "v2",
+      "site": "East",
+      "sample": "drinking water",
+      "parameter": "nitrite",
+      "method": "M1"
+    },
+    {
+      "id": "D",
+      "edition": "v2",
+      "site": "East",
+      "sample": "drinking water",
+      "parameter": "nitrate",
+      "method": "M2"
+    }
+  ],
+  "cases": [
+    {
+      "name": "All four triples, no single entry",
+      "expect": [
+        "split",
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      ]
+    },
+    {
+      "name": "One new entry supports the claim",
+      "append": [
+        {
+          "id": "E",
+          "edition": "v2",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        }
+      ],
+      "expect": [
+        "listed",
+        [
+          "E"
+        ]
+      ]
+    },
+    {
+      "name": "West is supported",
+      "change": {
+        "site": "West"
+      },
+      "expect": [
+        "listed",
+        [
+          "A"
+        ]
+      ]
+    },
+    {
+      "name": "Wastewater is supported",
+      "change": {
+        "sample": "wastewater"
+      },
+      "expect": [
+        "listed",
+        [
+          "B"
+        ]
+      ]
+    },
+    {
+      "name": "Nitrite is a different parameter",
+      "change": {
+        "parameter": "nitrite"
+      },
+      "expect": [
+        "listed",
+        [
+          "C"
+        ]
+      ]
+    },
+    {
+      "name": "M2 is a different method",
+      "change": {
+        "method": "M2"
+      },
+      "expect": [
+        "listed",
+        [
+          "D"
+        ]
+      ]
+    },
+    {
+      "name": "The West listing is missing",
+      "omit": [
+        "A"
+      ],
+      "expect": [
+        "unverified"
+      ]
+    },
+    {
+      "name": "A search hit supplies one field",
+      "select": [
+        "C"
+      ],
+      "change": {
+        "site": "South",
+        "method": "M3"
+      },
+      "expect": [
+        "unverified"
+      ]
+    },
+    {
+      "name": "Exact entry only in the earlier edition",
+      "append": [
+        {
+          "id": "E",
+          "edition": "v1",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        }
+      ],
+      "expect": [
+        "split",
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      ]
+    },
+    {
+      "name": "Review the earlier edition itself",
+      "append": [
+        {
+          "id": "E",
+          "edition": "v1",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        }
+      ],
+      "change": {
+        "edition": "v1"
+      },
+      "expect": [
+        "listed",
+        [
+          "E"
+        ]
+      ]
+    },
+    {
+      "name": "Three fields only in another edition",
+      "omit": [
+        "C"
+      ],
+      "append": [
+        {
+          "id": "C",
+          "edition": "v1",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrite",
+          "method": "M1"
+        }
+      ],
+      "expect": [
+        "unverified"
+      ]
+    },
+    {
+      "name": "An empty method is not a wildcard",
+      "omit": [
+        "D"
+      ],
+      "append": [
+        {
+          "id": "D",
+          "edition": "v2",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": ""
+        }
+      ],
+      "expect": [
+        "unverified"
+      ]
+    },
+    {
+      "name": "Method missing from claim",
+      "change": {
+        "method": null
+      },
+      "expect": [
+        "incomplete"
+      ]
+    },
+    {
+      "name": "No edition specified",
+      "change": {
+        "edition": " "
+      },
+      "expect": [
+        "incomplete"
+      ]
+    },
+    {
+      "name": "Two distinct source references",
+      "append": [
+        {
+          "id": "E",
+          "edition": "v2",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        },
+        {
+          "id": "F",
+          "edition": "v2",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        }
+      ],
+      "expect": [
+        "listed",
+        [
+          "E",
+          "F"
+        ]
+      ]
+    },
+    {
+      "name": "One reference carries two meanings",
+      "append": [
+        {
+          "id": "A",
+          "edition": "v2",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        }
+      ],
+      "expect": [
+        "conflict",
+        [
+          "A"
+        ]
+      ]
+    },
+    {
+      "name": "An exact repeat adds no evidence",
+      "append": [
+        {
+          "id": "E",
+          "edition": "v2",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        },
+        {
+          "id": "E",
+          "edition": "v2",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        }
+      ],
+      "expect": [
+        "listed",
+        [
+          "E"
+        ]
+      ]
+    },
+    {
+      "name": "Untraceable exact entry",
+      "append": [
+        {
+          "id": null,
+          "edition": "v2",
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        }
+      ],
+      "expect": [
+        "split",
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      ]
+    },
+    {
+      "name": "No rows available",
+      "select": [],
+      "expect": [
+        "unverified"
+      ]
+    },
+    {
+      "name": "An explicit edition is required on a row",
+      "select": [],
+      "append": [
+        {
+          "id": "E",
+          "edition": null,
+          "site": "East",
+          "sample": "drinking water",
+          "parameter": "nitrate",
+          "method": "M1"
+        }
+      ],
+      "expect": [
+        "unverified"
+      ]
+    }
+  ]
+}
