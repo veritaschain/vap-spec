@@ -1,0 +1,43 @@
+{
+  "scope": {"register":"North","site":"S7","snapshot":"May","roster":["A","B","C"]},
+  "records": [
+    {"id":"F1","kind":"total","register":"North","site":"S7","snapshot":"May","roster":["C","A","B"],"closed":1},
+    {"id":"F2","kind":"total","register":"North","site":"S7","snapshot":"May","roster":["A","B","C"],"closed":2},
+    {"id":"F0","kind":"total","register":"North","site":"S7","snapshot":"May","roster":["A","B","C"],"closed":0},
+    {"id":"F3","kind":"total","register":"North","site":"S7","snapshot":"May","roster":["A","B","C"],"closed":3},
+    {"id":"RA","kind":"entry","register":"North","site":"S7","snapshot":"May","tank":"A","closed":true},
+    {"id":"RB","kind":"entry","register":"North","site":"S7","snapshot":"May","tank":"B","closed":true},
+    {"id":"RC","kind":"entry","register":"North","site":"S7","snapshot":"May","tank":"C","closed":true},
+    {"id":"NA","kind":"entry","register":"North","site":"S7","snapshot":"May","tank":"A","closed":false},
+    {"id":"NB","kind":"entry","register":"North","site":"S7","snapshot":"May","tank":"B","closed":false},
+    {"id":"P","kind":"notice-of-intent","register":"North","site":"S7","snapshot":"May","tank":"B"},
+    {"id":"D","kind":"fee-receipt","register":"North","site":"S7","snapshot":"May"},
+    {"id":"O","kind":"operator-change","register":"North","site":"S7","snapshot":"May"},
+    {"id":"S","kind":"entry","register":"North","site":"S8","snapshot":"May","tank":"B","closed":true},
+    {"id":"T","kind":"entry","register":"North","site":"S7","snapshot":"April","tank":"B","closed":false},
+    {"id":"J","kind":"entry","register":"South","site":"S7","snapshot":"May","tank":"B","closed":true},
+    {"id":"X","kind":"total","register":"North","site":"S7","snapshot":"May","roster":["A","B","Z"],"closed":3}
+  ],
+  "cases": [
+    {"ids":[],"expect":["unknown",8,[]]},
+    {"ids":["F1"],"expect":["unknown",3,["F1"]]},
+    {"ids":["F1","P","D","O"],"expect":["unknown",3,["F1"]]},
+    {"ids":["F1","NA"],"expect":["unknown",2,["F1","NA"]]},
+    {"ids":["F1","NA","NB"],"expect":["recorded-no",1,["F1","NA","NB"]],"target":"A"},
+    {"ids":["F1","NA","NB"],"expect":["inferred-yes",1,["F1","NA","NB"]],"target":"C"},
+    {"ids":["F1","RA"],"expect":["inferred-no",1,["F1","RA"]]},
+    {"ids":["F1","RB"],"expect":["recorded-yes",1,["F1","RB"]]},
+    {"ids":["NB"],"expect":["recorded-no",4,["NB"]]},
+    {"ids":["RB","NB"],"expect":["conflict",0,["NB","RB"]]},
+    {"ids":["F1","RA","RB"],"expect":["conflict",0,["F1","RA","RB"]]},
+    {"ids":["F1","F2"],"expect":["conflict",0,["F1","F2"]]},
+    {"ids":["F1","S","T","J","X"],"expect":["unknown",3,["F1"]]},
+    {"ids":["F0"],"expect":["inferred-no",1,["F0"]]},
+    {"ids":["F3"],"expect":["inferred-yes",1,["F3"]]},
+    {"ids":["F2","RA"],"expect":["unknown",2,["F2","RA"]]},
+    {"ids":["F2","RA","RC"],"expect":["inferred-no",1,["F2","RA","RC"]]},
+    {"ids":["F2","RA","RC","RB"],"expect":["conflict",0,["F2","RA","RB","RC"]]},
+    {"ids":["F1","RB","T","O"],"expect":["recorded-yes",1,["F1","RB"]]},
+    {"ids":["F1","RA","NA"],"expect":["conflict",0,["F1","NA","RA"]]}
+  ]
+}

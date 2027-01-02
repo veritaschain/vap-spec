@@ -445,6 +445,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [One tank is listed as closed. Which one?](./disclosures/2027-01-02-vap-tank-record-scope.md)
+  See when a facility count can identify a tank and when a reviewer must leave the question open.
+  ([日本語](./disclosures/2027-01-02-vap-tank-record-scope.md#日本語) · [20 cases](./experiments/tank-record-scope/cases.json) · [Checker](./experiments/tank-record-scope/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-tank-record-scope.md#enquiry-results) cover 51 enquiries in four countries.
+
 - [Two reports at one map point. How many wells?](./disclosures/2027-01-02-vap-well-report-links.md)
   Trace a construction report, an alteration and a closure to the right well as evidence arrives.
   ([日本語](./disclosures/2027-01-02-vap-well-report-links.md#日本語) · [18 cases](./experiments/well-report-links/cases.json) · [Checker](./experiments/well-report-links/check.mjs))
