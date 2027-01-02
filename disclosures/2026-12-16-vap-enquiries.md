@@ -1406,6 +1406,11 @@ the original notices and their converted copies to check what changed
 during conversion. The participant gave no results for the conversion
 or the release timing test.
 
+VSO supported keeping the initial cases unchanged. For the separate
+release checks after recovery of the original notice, VSO proposed
+starting each check from the same held entry. The reviewer can then
+vary the release record while keeping the reason for the hold fixed.
+
 ## Does the next action address the finding?
 
 VSO proposed two cases under a hypothetical policy. In both, the
@@ -3305,6 +3310,10 @@ VSOは、予約窓口が苦情への対応を終了すると判断する時点�
 各事例の結果は示していない。ファイルを取得できず、変換による差を調べるために
 通知原本と変換後の写しの提供を求めた。変換内容と保留解除のタイミングについては、
 まだ検証結果の報告がない。
+
+VSOは初回の事例をそのまま残す案に賛同した。買い手が通知原本を回収した後は、
+解除記録を照合する際に毎回同じ保留明細を使うよう提案した。これにより、
+保留の理由を固定したまま、解除記録だけを変えて比較できる。
 
 ### 次の対応は指摘内容に合っているか
 

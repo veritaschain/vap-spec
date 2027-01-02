@@ -1819,6 +1819,7 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#苦情対応の終了を止めたのは何か)).
   [Which hold did the reviewer release?](./disclosures/2026-12-16-vap-enquiries.md#which-hold-did-the-reviewer-release)
   A participant reported checking four ledger scenarios. The conversion check still needs the source files.
+  VSO proposed using the same held entry for each release check after recovery of the original notice.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの保留を解除したか)).
   [Does the next action address the finding?](./disclosures/2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding)
   Compare actions at assignment. Check separately who can close the case.
