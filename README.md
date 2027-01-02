@@ -448,6 +448,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [A dam’s impact class changed. Did an inspection find a change too?](./disclosures/2027-01-02-vap-impact-and-condition.md)
+  Check which entry supports a sentence about the latest inspection and when that evidence became available.
+  ([日本語](./disclosures/2027-01-02-vap-impact-and-condition.md#日本語) · [18 cases](./experiments/impact-and-condition/cases.json) · [Checker](./experiments/impact-and-condition/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-impact-and-condition.md#enquiry-results) cover 52 offices in eight countries.
+
 - [Today’s policy is active. What did the record say about 8 January?](./disclosures/2027-01-02-vap-coverage-history.md)
   Compare two reinstatements that look identical today and differ for an earlier workday.
   ([日本語](./disclosures/2027-01-02-vap-coverage-history.md#日本語) · [18 cases](./experiments/coverage-history/cases.json) · [Checker](./experiments/coverage-history/check.mjs))

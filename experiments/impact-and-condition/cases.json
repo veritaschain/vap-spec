@@ -1,0 +1,29 @@
+{
+  "claim": {"asset":"X","cutoff":"2026-01-15","condition":"C2"},
+  "rows": [
+    {"id":"H1","asset":"X","type":"impact","date":"2026-01-02","impact":"low"},
+    {"id":"I1","asset":"X","type":"inspection","date":"2026-01-05","condition":"C1"},
+    {"id":"H2","asset":"X","type":"impact","date":"2026-01-12","impact":"high"},
+    {"id":"I2","asset":"X","type":"inspection","date":"2026-01-20","condition":"C2"}
+  ],
+  "cases": [
+    {"name":"No record yet","change":{"cutoff":"2026-01-01"},"expect":{"status":"unverified"}},
+    {"name":"Impact alone","change":{"cutoff":"2026-01-02"},"expect":{"status":"unverified"}},
+    {"name":"First inspection day","change":{"cutoff":"2026-01-05","condition":"C1"},"expect":{"status":"supported","date":"2026-01-05","ids":["I1"],"condition":"C1"}},
+    {"name":"Before reclassification","change":{"cutoff":"2026-01-11"},"expect":{"status":"different","date":"2026-01-05","ids":["I1"],"condition":"C1"}},
+    {"name":"Reclassification day","change":{"cutoff":"2026-01-12"},"expect":{"status":"different","date":"2026-01-05","ids":["I1"],"condition":"C1"}},
+    {"name":"Higher impact with no new inspection","expect":{"status":"different","date":"2026-01-05","ids":["I1"],"condition":"C1"}},
+    {"name":"Earlier code still supported","change":{"condition":"C1"},"expect":{"status":"supported","date":"2026-01-05","ids":["I1"],"condition":"C1"}},
+    {"name":"New inspection day","change":{"cutoff":"2026-01-20"},"expect":{"status":"supported","date":"2026-01-20","ids":["I2"],"condition":"C2"}},
+    {"name":"Earlier code superseded","change":{"cutoff":"2026-01-20","condition":"C1"},"expect":{"status":"different","date":"2026-01-20","ids":["I2"],"condition":"C2"}},
+    {"name":"Another asset only","change":{"asset":"Y"},"expect":{"status":"unverified"}},
+    {"name":"Other asset has a newer finding","add":{"id":"I3","asset":"Y","type":"inspection","date":"2026-01-14","condition":"C2"},"expect":{"status":"different","date":"2026-01-05","ids":["I1"],"condition":"C1"}},
+    {"name":"Missing latest code","add":{"id":"I3","asset":"X","type":"inspection","date":"2026-01-14","condition":null},"expect":{"status":"incomplete","date":"2026-01-14","ids":["I3"]}},
+    {"name":"Unknown inspection date","add":{"id":"I3","asset":"X","type":"inspection","date":null,"condition":"C2"},"expect":{"status":"incomplete"}},
+    {"name":"Invalid cutoff","change":{"cutoff":"2026-02-29"},"expect":{"status":"incomplete"}},
+    {"name":"Unknown quoted code","change":{"condition":"C3"},"expect":{"status":"incomplete"}},
+    {"name":"Conflicting latest codes","change":{"cutoff":"2026-01-20"},"add":{"id":"I3","asset":"X","type":"inspection","date":"2026-01-20","condition":"C1"},"expect":{"status":"conflict","date":"2026-01-20","ids":["I2","I3"]}},
+    {"name":"Agreeing latest codes","change":{"cutoff":"2026-01-20"},"add":{"id":"I3","asset":"X","type":"inspection","date":"2026-01-20","condition":"C2"},"expect":{"status":"supported","date":"2026-01-20","ids":["I2","I3"],"condition":"C2"}},
+    {"name":"Future conflict stays out","add":{"id":"I3","asset":"X","type":"inspection","date":"2026-01-20","condition":"C1"},"expect":{"status":"different","date":"2026-01-05","ids":["I1"],"condition":"C1"}}
+  ]
+}
