@@ -102,27 +102,37 @@ had previously [rerun VSO’s own script](#external-rerun-of-the-rb3-payment-exa
 
 ## WG2 issue 33 swap tests for R-06c
 
-[VSO tested two swaps](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303584466) using four synthetic payment labels.
-The [pinned Gist](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5) contains the Python script and all 12 CSV rows.
-Each run starts from the same four records. The table counts failed checks against the original labels.
+[VSO first tested two swaps](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303584466) using four synthetic payment labels.
+The [original Gist](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5) contains the Python script and all 12 CSV rows.
+[VSO then swapped coverage alone](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8304463582) in a fourth run.
+The [16-row Gist](https://gist.github.com/veritaschain/20063c0c79bd43621b3c8288d9b9ba8d/5f07f152199a933ad6ebf1ccfcc31ca9de7ec87b) includes both Python scripts, the results and a summary.
+The CSV header and first 12 rows match the original file byte for byte.
 
-| Run (4 records each) | Admission | Coverage of payment X | Reason | Decision |
-| --- | ---: | ---: | ---: | ---: |
-| Baseline | 0 | 0 | 0 | 0 |
-| Swap reasons only | 0 | 0 | 2 | 0 |
-| Swap coverage and reason together | 0 | 2 | 2 | 0 |
+Each run starts with the same four records. The table counts failed checks against the original labels.
+A row with two failed checks counts once in the last column.
+
+| Run | Admission | Coverage of X | Reason | Decision | Failed checks | Affected rows |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Baseline | 0 | 0 | 0 | 0 | 0 | 0 |
+| Swap reasons only | 0 | 0 | 2 | 0 | 2 | 2 |
+| Swap coverage and reason together | 0 | 2 | 2 | 0 | 4 | 2 |
+| **Original 12 rows** | **0** | **2** | **4** | **0** | **6** | **4** |
+| Swap coverage only | 0 | 2 | 0 | 0 | 2 | 2 |
+| **All 16 rows** | **0** | **4** | **4** | **0** | **8** | **6** |
 
 The first swap exchanged reasons between the unverified X and verified Y-only records.
 The second exchanged both fields between the verified batch and Y-only records.
-All four altered records retained the correct decision, `indeterminate`.
+The third swapped only coverage between those same two records (`coverage_only`).
+Both reasons still matched the source labels, even though each now disagreed with its recorded coverage.
+Admission and decision passed in all 16 rows. All six altered rows retained the correct decision, `indeterminate`.
 
 In the second test, comparing the two recorded fields with each other missed both altered records.
 For example, the batch record said `other_action` and gave a matching reason.
 The original label listed both X and Y, so coverage of X remained `unresolved`.
 
-[Dr. Gouda supported keeping both tests and scoring the four dimensions separately](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303628438).
+[Dr. Gouda supported keeping the original two tests and scoring the four dimensions separately](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303628438).
 
-On 2 January 2027, [Junseong Park reported](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601) that he independently recomputed all 12 rows from the source labels.
+On 2 January 2027, [Junseong Park reported](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601) that he independently recomputed the original 12 rows from the source labels.
 His results matched all 11 columns of `results.csv`, including the internal agreement flag (`reason_matches_recorded_coverage`).
 He also reran VSO’s Python script and reported no differences from the published CSV.
 
@@ -158,7 +168,7 @@ The linked examples use synthetic inputs. They leave the counts of production de
 | [WG2 #24](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/24#issuecomment-8203927969) | Did the release identify the active hold? | Same session, different hold ID |
 | [WG2 #30](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/30#issuecomment-8279617391) | Was the hold released before the ledger entry? | Separate reassessment from release |
 | [WG2 #32](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/32#issuecomment-8146357206) | Did a change in session protection affect enforcement? | [Companion cases](https://gist.github.com/veritaschain/67fdfe607655db89b7cf53efd7bf4483/cdadd03e41dd2b45f694d82a1c4255d290e5948e) and [hidden-write replay](https://gist.github.com/veritaschain/4f647208ac5f0db90e5986eeaaa9f981/da40ce4a18c9992805fb5d9f819c086a1fdb49ed) |
-| [WG2 #33](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8209308315) | Can a reviewer reconstruct why evidence was excluded? | [Initial replay](https://gist.github.com/veritaschain/ed0bbd773a21f6bd437f8063d5203f2f/a6514cfceaf398077fad9302b15acde38d638ca3) and [R-06b/R-06c](https://gist.github.com/veritaschain/ce4d87dae413450d1c7aa1fe2ef3bb7b/e7e5414ab479438eb3a1f6216eebb4012309c660) · [Four payment labels](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8301865570) ([EN](./2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment) / [日本語](./2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)) · [R-06c swap tests (Python and CSV)](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5) · [Park’s independent check](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601) |
+| [WG2 #33](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8209308315) | Can a reviewer reconstruct why evidence was excluded? | [Initial replay](https://gist.github.com/veritaschain/ed0bbd773a21f6bd437f8063d5203f2f/a6514cfceaf398077fad9302b15acde38d638ca3) and [R-06b/R-06c](https://gist.github.com/veritaschain/ce4d87dae413450d1c7aa1fe2ef3bb7b/e7e5414ab479438eb3a1f6216eebb4012309c660) · [Four payment labels](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8301865570) ([EN](./2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment) / [日本語](./2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)) · [R-06c (12 rows)](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5) · [Park’s independent check of 12 rows](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601) · [Coverage-only results](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8304463582) · [16-row Gist](https://gist.github.com/veritaschain/20063c0c79bd43621b3c8288d9b9ba8d/5f07f152199a933ad6ebf1ccfcc31ca9de7ec87b) |
 | [WG2 #34](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8209306974) | Which policy version governed the decision? | [Initial replay](https://gist.github.com/veritaschain/186d5286dca9f36d4c08d4ce71d7285a/2522e88e9cd3e2fc594c724689b81a4768b6c097) and [Case 5](https://gist.github.com/veritaschain/963b5d318c1d33388d22ecf9c9efd8a9/5f43460dc5fdd062fa0b45a7b76ee4668b0d3573) · [Replay and decision at t0](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8301861903) ([EN](./2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action) / [日本語](./2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)) |
 | [WG2 #35](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/35#issuecomment-8279618313) | Was the correct next action assigned? | Score a subsequent correction separately · [Assignment at the cutoff](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/35#issuecomment-8301866710) ([EN](./2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding) / [日本語](./2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)) |
 | [WG2 #36](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/36#issuecomment-8297295960) | Did the target finish reading batch B17? | [Evidence of a completed read](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/36#issuecomment-8301981982) ([EN](./2026-12-16-vap-enquiries.md#did-the-target-finish-reading-the-batch) / [日本語](./2026-12-16-vap-enquiries.md#処理先はバッチを最後まで読み取ったか)) |
@@ -201,27 +211,37 @@ Theme 1の事例はD2の候補です。候補質問13は先方が記載の意向
 
 ### WG2 #33のR-06c交換試験
 
-[VSOは模擬決済のラベル4種類を使って2種類の交換試験を実施しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303584466)。
-[公開Gistの固定版](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5)にPythonスクリプトと全12行のCSVを収録しています。
-各試行は同じ4件の記録から始めました。下表は元のラベルとの照合で不合格となった行数です。
+[VSOはまず模擬決済のラベル4種類を使って2種類の交換試験を実施しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303584466)。
+[当初の公開Gist](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5)にPythonスクリプトと全12行のCSVを収録しています。
+その後、[適用範囲だけを交換する試験を追加しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8304463582)。
+[16行版の公開Gist](https://gist.github.com/veritaschain/20063c0c79bd43621b3c8288d9b9ba8d/5f07f152199a933ad6ebf1ccfcc31ca9de7ec87b)には、検証用と集計用のPythonスクリプト、実行結果と集計表を収録しています。
+CSVのヘッダーと先頭12行は当初の公開版とバイト単位で一致します。
 
-| 試行（各4行） | 証拠の採否 | 決済Xへの適用範囲 | 理由 | 最終判定 |
-| --- | ---: | ---: | ---: | ---: |
-| 交換前 | 0 | 0 | 0 | 0 |
-| 理由のみを交換 | 0 | 0 | 2 | 0 |
-| 適用範囲と理由を同時に交換 | 0 | 2 | 2 | 0 |
+各試行は同じ4件の記録から始めました。下表は元のラベルに照らして不合格となった項目数を示します。
+同じ行で2項目が不合格でも、右端の列では1行と数えます。
+
+| 試行 | 証拠の採否 | 決済Xへの適用範囲 | 理由 | 最終判定 | 不合格項目数 | 該当行数 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 交換前 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 理由のみを交換 | 0 | 0 | 2 | 0 | 2 | 2 |
+| 適用範囲と理由を同時に交換 | 0 | 2 | 2 | 0 | 4 | 2 |
+| **当初の12行** | **0** | **2** | **4** | **0** | **6** | **4** |
+| 適用範囲のみを交換 | 0 | 2 | 0 | 0 | 2 | 2 |
+| **全16行** | **0** | **4** | **4** | **0** | **8** | **6** |
 
 最初の試験では、未検証のXと検証済みのY単独の記録で理由を交換しました。
 次の試験では、検証済みの一括処理とY単独の記録で適用範囲と理由をまとめて交換しました。
-書き換えた計4行の最終判定はいずれも `indeterminate`（判定不能）で、正しいままでした。
+追加試験（`coverage_only`）では、同じ2行の適用範囲だけを交換しました。
+両行とも理由は記録上の適用範囲と食い違いましたが、元のラベルに照らすと正しいままでした。
+証拠の採否と最終判定は全16行で合格し、書き換えた6行の最終判定はいずれも `indeterminate`（判定不能）でした。
 
 同時に交換した2行は、記録上の適用範囲と理由を照らし合わせるだけでは誤りを見抜けません。
 例えば、一括処理の記録には `other_action`（別の決済に該当）とそれに対応する理由が並びます。
 元のラベルにはXとYの両方が記載されているため、Xへの適用は `unresolved`（未確定）です。
 
-[Gouda博士は両試験を残し、4項目を別々に採点する案に賛同しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303628438)。
+[Gouda博士は当初の2試験を残し、4項目を別々に採点する案に賛同しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303628438)。
 
-2027年1月2日、[Junseong Park氏は元のラベルから全12行を独立に再計算したと報告しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601)。
+2027年1月2日、[Junseong Park氏は当初の12行を元のラベルから独立に再計算したと報告しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601)。
 各行で、内部整合性フラグ（`reason_matches_recorded_coverage`）を含む全11列が公開版の `results.csv` と一致しました。
 同氏によると、VSOのPythonスクリプトを再実行した結果も公開CSVとの差分はありませんでした。
 
