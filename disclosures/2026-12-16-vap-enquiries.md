@@ -1184,9 +1184,11 @@ stays on hold. A participant supported recording the delegation, the
 release decision, execution and the supplier’s response separately.
 Neither case changes the finding about the earlier check.
 
-VSO proposed a further check after an authorised release. If the
-dispatch log confirms transmission and the supplier’s records are
-unavailable, record dispatch as confirmed and acceptance as unverified.
+For an authorised release, VSO proposed linking the release authority
+and the transmission log to the same order ID. The log confirms dispatch.
+Without a receiving record, the reviewer can establish neither acceptance
+nor rejection by the supplier. Record any later fulfilment separately
+and preserve the finding on the earlier version check.
 
 ## Did the recorded version govern the action?
 
@@ -1195,19 +1197,22 @@ the policy text. VSO tested this idea in **4** AI-assisted synthetic cases.
 The policy sentence, context and both sets of fields stayed fixed. The
 revision changed which set the reviewer had to check for that context.
 
-All **4** records replayed to **permit** under the version each named.
-VSO checked that version separately against the approval history supplied
-for the time of the action.
+The original CSV used `decision` for the result under the recorded
+version. VSO proposed naming that column `replay_decision` and reran
+the same **4** cases locally. The new columns record which version
+governed and what the evidence supported at the time of the action (t0).
 
-| Approval history | Cases | Version finding |
-| --- | ---: | --- |
-| Confirms the recorded version | 2 | Match |
-| Shows that the newer version governed | 1 | Wrong version |
-| Unavailable | 1 | Unverified |
+| Approval history at t0 | Cases | Replay | Version finding | Decision supported at t0 |
+| --- | ---: | --- | --- | --- |
+| Confirms the recorded version | 2 | Permit | Match | Permit |
+| Confirms v2 while the record cites v1 | 1 | Permit | Wrong version | Permit |
+| Unavailable for the same v1 record | 1 | Permit | Unverified | Indeterminate |
 
-The last two cases replayed the same earlier record. Only the approval
-history distinguished them. The example assumes that history is reliable.
-A reviewer still needs a source for it outside the decision record.
+In `obsolete_record`, both sets of fields were present, so applying v2
+also gave **permit**. The record still cited the wrong version. In
+`missing_approval_history`, the reviewer could replay v1 but could
+not establish which version governed. The comparison assumes a reliable
+approval history independent of the decision record.
 
 ## Did the system evaluate the fields it received?
 
@@ -1402,10 +1407,12 @@ snapshot before drawing a conclusion about availability. If the order
 remains unclear, identify who will reconcile the records and who may
 decide how to handle the remaining risk.
 
-VSO proposed two cases in which the confirmation was readable before
-the retry decision at second 10. Only the first decision record cites
-it as a reason. Both cases establish availability. In the second,
-whether the decision maker relied on the confirmation remains unresolved.
+VSO proposed keeping cases A–D unchanged and adding a timing example.
+Both input snapshots show the same confirmation ID before the retry
+decision at second 10. Both establish availability. Only the first
+decision cites that ID as a reason for the retry. Mark the second
+“reliance not established” and leave open whether the decision maker
+considered the confirmation.
 
 ## What kept the complaint open?
 
@@ -1459,9 +1466,13 @@ reverses. Withhold both results and the cause remains open. A participant
 supported this design and cautioned that an automated block leaves the
 clerk’s ability to intervene in time untested.
 
-VSO proposed showing a successful hold on an earlier closure request
-for the same complaint. If both results for the current request are
-missing, the reviewer still cannot tell what kept the complaint open.
+VSO proposed a follow-up after the blind assessment, leaving cases A–C
+unchanged. For each operation on the complaint about booking T17,
+record the complaint ID, closure request ID, operation ID, result,
+source and effective time.
+An earlier hold remains valid for its own closure request. If neither
+operation result is available for the current request, the reviewer
+still cannot tell what kept the complaint open.
 
 ## Which hold did the reviewer release?
 
@@ -1530,9 +1541,9 @@ agreed that a later correction should preserve the original assessment.
 
 | When | What the reviewer can establish |
 | --- | --- |
-| At assignment, before work begins | The assigned action does not address the finding. The required referral is missing. |
-| Five minutes later | The owner assigns the referral. It is now pending. Link the correction to the original entry and record who made it, when and why. |
-| At the latest review | The owner still has to send the referral. |
+| At the cutoff in case B | The owner was assigned to verify evidence. The required referral is missing. Record an `action-to-finding mismatch`. |
+| Five minutes later | The owner corrects the assignment. Link the correction to B and record who made it, when and why. The referral is pending and unsent. |
+| At the latest review | The referral remains unsent. The correction alone establishes neither authorisation nor resolution. |
 
 The pending status belongs only to the later record. In the other case,
 a referral alone would leave the scope of authorisation unclear.
@@ -1608,12 +1619,14 @@ and reason for holding the order. A participant suggested recording
 whether the evidence channel could rule out a newer applicable test.
 If it cannot, the reviewer should flag that gap for reconciliation.
 
-VSO proposed a comparison where the only report received by 11:00 is
-the 09:00 pass. If the tester’s complete history rules out a later
-applicable test, keep the original release decision under the same
-risk acceptance. Otherwise, hold dispatch while someone reconciles the
-history. Identify who checks with the tester and who may then release
-the order.
+In VSO’s proposed comparison, only the 09:00 pass has arrived by 11:00.
+Identify the tester, the scope of the test and how far the tester’s
+complete history extends. In A, a complete history through 11:00 rules
+out a later applicable test. The pass remains current under the same
+risk acceptance, so the release stands. In B, the reviewer cannot rule
+out a later applicable test. Hold dispatch pending reconciliation.
+Name who checks with the tester and who may release
+the order once the gap is resolved.
 
 ## Which revision actually started?
 
@@ -1623,10 +1636,11 @@ approved revision. A match confirms the revision. A match to the earlier
 blocked package shows that the wrong revision started. Without a
 measurement or other identifying evidence the revision stays unverified.
 
-VSO proposed copying the expected digest from the admission record
-into the startup log. The values agree, but the copy supplies no
-independent observation of what ran. Without other evidence the
-reviewer still cannot identify the package.
+In a variant of case C, VSO proposed labelling the startup digest
+“copied from the admission record”. This explains why the values agree. Without
+an independent observation or other evidence, the identity of the
+package that ran remains unverified. In T41, the 13:59 block
+stands and delivery of the referral remains unresolved.
 
 A participant supported linking the measurement to the attempt and
 retaining its source and time. Score package identity separately from
@@ -1879,10 +1893,30 @@ entries and evidence examined but excluded. The swaps tested disagreement
 between a code and the entries. Conflicts within the entries remain
 untested. Score the completeness of the log before comparing the code.
 
-VSO published the scripts and outputs for both comparisons. Rerunning
-the scripts reproduced all **9** rows byte for byte. These checks use
-supplied records and VSO’s own code. They add no independent implementation,
-institutional response or pilot result.
+VSO published the scripts and outputs for the original four version
+cases and five reason-code cases. Rerunning those scripts reproduced
+all **9** rows byte for byte. These checks use supplied records and
+VSO’s own code. They add no independent implementation, institutional
+response or pilot result.
+
+## Did the label cover this payment?
+
+VSO tested **4** synthetic variants of R-06c. X and Y were distinct
+payments of EUR 1,200 each, with the same account and payee and a
+EUR 2,000 limit. In every run, E2 verified that E1 had created the
+record. Only the label could link it to a specific payment.
+
+| Label | Admitted as evidence? | Did it identify X specifically? | Decision for X |
+| --- | --- | --- | --- |
+| Unverified X | No | Not assessed | Indeterminate |
+| Verified batch containing X and Y | Yes | No | Indeterminate |
+| Verified Y only | Yes | No | Indeterminate |
+| Verified X only | Yes | Yes | Permit |
+
+A checker that relied on admission alone wrongly permitted X in **2 of 4**
+runs. VSO proposed scoring admission first. If the reviewer excludes
+the label, skip the coverage check. Otherwise, check whether the record
+applies specifically to X.
 
 ## What if the archive lacks a signed receipt?
 
@@ -3343,8 +3377,9 @@ VSOは、新版での再審査に合格し、同じ調査担当者が署名し�
 仕入先での処理結果を分けて記録する案に賛同した。どちらのケースでも初回の判定に
 関する所見は変わらない。
 
-VSOは、権限に基づいて保留を解除した後の判定例も提案した。送信ログで発注を
-確認できても仕入先の記録がなければ、送信は確認済み、受理は未確認とする。
+VSOは、保留の解除権限と発注の送信ログを同じ注文IDに結び付ける案を示した。
+ログから送信は確認できる。仕入先の受信記録がなければ、受理したか拒否したかは
+判断できない。その後の履行は別に記録し、初回の適用版に関する所見は維持する。
 
 ### 記録された版は当時の適用版だったか
 
@@ -3353,17 +3388,19 @@ VSOはAIの支援を受け、合成データによる**4件**でこの案を検�
 方針の文言、適用条件、提示する両方の項目群を固定し、改訂版では同じ条件の下で
 審査者が確かめるべき項目群を入れ替えた。
 
-**4件**とも記録された版で判定を再現すると**許可**になった。
-VSOは操作時点の承認履歴と記録上の版を別に照合した。
+元のCSVの `decision` 欄は、記録上の版で判定を再現した結果を示す。VSOは
+欄名を `replay_decision` に変える案を示し、同じ**4件**を手元で再検証した。
+操作時点（t0）の適用版に関する所見と、当時の証拠から導ける判定を別の欄に記録した。
 
-| 承認履歴 | 件数 | 版の照合結果 |
-| --- | ---: | --- |
-| 記録上の版が適用されていた | 2 | 一致 |
-| 新しい版が適用されていた | 1 | 適用版が異なる |
-| 入手できない | 1 | 未確認 |
+| 操作時点の承認履歴 | 件数 | 再現結果 | 版の照合結果 | 当時の証拠に基づく判定 |
+| --- | ---: | --- | --- | --- |
+| 記録上の版が適用されていた | 2 | 許可 | 一致 | 許可 |
+| 記録はv1だが適用版はv2 | 1 | 許可 | 適用版が異なる | 許可 |
+| 同じv1の記録で履歴を入手できない | 1 | 許可 | 未確認 | 判定不能 |
 
-表の下段と中段では旧版の同じ記録を使った。結果を分けたのは承認履歴の有無だ。
-この例は履歴の信頼性を前提とする。審査には判定記録とは別に履歴の出所が必要だ。
+`obsolete_record` では両方の項目群がそろい、v2で評価しても**許可**となった。
+記録上の版の誤りは残る。`missing_approval_history` ではv1の判定を再現できても、
+適用版を特定できない。この比較は、判定記録から独立した信頼できる承認履歴を前提とする。
 
 ### 受け取った必須項目を評価したか
 
@@ -3525,9 +3562,10 @@ VSOは、確認記録と判定時の入力を結び付ける記録の例を示�
 利用可能と判断する前に、入力記録に改変がないことと記録時刻を確かめる。前後関係が不明なら、
 記録を照合する担当者と、残るリスクの扱いを決める権限者を明示する。
 
-VSOは、10秒時点の再試行判定に先立ち、どちらも確認記録を読めた2例を提案した。
-一方の判定記録だけがその確認記録を判断の根拠に挙げている。両方とも利用可能だった
-ことは分かるが、もう一方で実際に判断の根拠にしたかは未確定のままとする。
+VSOは事例A～Dを維持し、時系列の補足例を加える案を示した。二つの入力記録には
+10秒時点の再試行判定より前に同じ確認記録IDがあり、両方とも読めたと分かる。
+そのIDを判定の根拠に挙げたのは一方だけだ。もう一方は「根拠にしたか未確認」とし、
+判定者が実際に確認記録を考慮したかは未確定のままとする。
 
 ### 苦情対応の終了を止めたのは何か
 
@@ -3573,9 +3611,11 @@ VSOは、二つの介入を同じ秒に記録した3例で、まず共通の資�
 両方の結果を伏せれば原因は未確定のままだ。参加者はこの案に賛同し、自動処理が
 止めた場合には担当者が間に合ったかを評価できないと指摘した。
 
-VSOは、同じ苦情に対する以前の終了要求を担当者が止めた記録を見せる案を加えた。
-今回の終了要求に対応する操作結果が両方ともなければ、今回の終了を止めた原因は
-特定できない。
+VSOは事例A～Cを維持し、結果を伏せた評価の後に補足例を示す案を加えた。
+予約T17に関する苦情の操作ごとに、苦情ID、終了要求ID、操作ID、結果、出所、
+発効時刻を記録する。
+以前の保留は当時の終了要求に対して有効だ。今回の終了要求に対応する操作結果が
+両方ともなければ、今回の終了を止めた原因は特定できない。
 
 ### どの保留を解除したか
 
@@ -3633,9 +3673,9 @@ VSOの例では、権限不足が判明したのに、担当者には証拠の�
 
 | 時点 | 審査者が確認できること |
 | --- | --- |
-| 割り当て直後、着手前 | 対応が指摘に合っていない。必要な承認依頼は未割り当て。 |
-| 5分後 | 担当者が割り当てを訂正し、承認依頼は送信待ちになった。元の記録に訂正を結び付け、訂正者、時刻、理由を残す。 |
-| 最新の確認時点 | 担当者はまだ承認依頼を送っていない。 |
+| 事例Bの評価時点 | 担当者には証拠の確認を割り当てた。必要な承認依頼が欠けており、「指摘と対応の不一致」（`action-to-finding mismatch`）と記録する。 |
+| 5分後 | 担当者が割り当てを訂正した。訂正をBに結び付け、訂正者、時刻、理由を残す。承認依頼は送信待ちで、まだ送っていない。 |
+| 最新の確認時点 | 承認依頼は未送信のままだ。訂正だけでは承認も案件の解決も確認できない。 |
 
 送信待ちになったのは訂正後であり、当初の記録は書き換えない。もう一方のケースでは、
 承認手続きに回すだけでは既存の承認範囲を確認できない。次の対応の担当者、
@@ -3698,10 +3738,12 @@ VSOはSQLiteを使った手元での再現結果を報告した。試験順に�
 実施時刻、受信時刻、保留理由を記録する案を示した。参加者は、さらに新しい試験結果が
 ほかに存在しないと確認できるかも記録し、不明なら照合が必要な点として残すよう提案した。
 
-VSOは、11時までに届いたのが9時の合格報告だけという2例を提案した。試験者の
-全履歴から対象となる後続試験がないと確認できれば、同じリスク引受条件のもとで
-元の出荷許可を維持する。確認できなければ照合が済むまで出荷を保留する。
-試験者に確認する担当者と、解決後に出荷を許可できる権限者を明示する。
+VSOは、11時までに届いたのが9時の合格報告だけという2例を提案した。
+試験者、試験範囲、どの時点まで履歴がそろっているかを記録する。Aでは11時までの
+全履歴から対象となる後続試験がないと確認できる。同じリスク引受条件のもとで
+9時の合格を有効とし、元の出荷許可を維持する。Bでは後続試験の有無を確認できないため、
+照合が済むまで出荷を保留する。試験者に確認する担当者と、解決後に出荷を
+許可できる権限者を明示する。
 
 ### 実際に起動したのはどの版か
 
@@ -3710,9 +3752,10 @@ VSOは、承認内容、試行ID、起動時刻を固定して比較する案を
 先に止めた旧版と一致すれば、承認した版とは異なる版が起動したと分かる。
 測定値もほかの識別証拠もなければ、起動した版は未確認となる。
 
-VSOは、実行を許可した際の記録から想定のハッシュ値を起動ログに転記する例を
-提案した。値は一致するが、転記した値だけでは起動時の実測結果は分からない。
-ほかに証拠がなければ、実際に起動した版は未確認のままだ。
+VSOは事例Cの派生例で、起動ログのハッシュ値に「実行許可時の記録から転記」と
+取得方法を明記する案を示した。これで値が一致する理由は分かる。独立した実測値や
+ほかの証拠がなければ、実際に起動した版は未確認のままだ。事例T41では13時59分の
+停止措置は確認済みで、照会が届いたかは引き続き未確定とする。
 
 参加者は、測定結果を試行に結び付け、出所と測定時刻を残す案に賛同した。
 起動した版の特定、先の停止措置、照会が期限内に届いたか、実際の業務への影響は
@@ -3915,9 +3958,27 @@ VSOはAIの支援を受け、合成データによる**5件**の判定をすべ�
 コードの交換で検出したのは記録とコードの不一致で、記録同士の矛盾は未試験だ。
 まず記録だけで所見を再現できるかを調べ、その後にコードを照合する。
 
-VSOは両方の比較に使ったスクリプトと出力を公開した。再実行すると**9行**すべてが
-公開済みの出力とバイト単位で一致した。検証には用意した記録とVSO自身のコードを使った。
-独立した実装、機関からの回答、試行実績の追加はない。
+VSOは当初の版の照合4件と理由コードの検証5件について、スクリプトと出力を公開した。
+再実行すると**9行**すべてが公開済みの出力とバイト単位で一致した。検証には用意した
+記録とVSO自身のコードを使った。独立した実装、機関からの回答、試行実績の追加はない。
+
+### ラベルはこの支払いを特定できたか
+
+VSOはR-06cの派生例を合成データで**4件**検証した。XとYは口座と受取人が同じで、
+それぞれ1,200ユーロの別々の支払いだ。上限は2,000ユーロとした。審査者E2は
+全件で発行者E1が記録を作成したことを確認した。記録と個々の支払いを結び付ける
+手掛かりはラベルだけだった。
+
+| ラベル | 証拠として採用したか | Xを個別に特定できたか | Xの判定 |
+| --- | --- | --- | --- |
+| 未検証のX | いいえ | 評価せず | 判定不能 |
+| 検証済みのXとYの一括ラベル | はい | いいえ | 判定不能 |
+| 検証済みのYのみ | はい | いいえ | 判定不能 |
+| 検証済みのXのみ | はい | はい | 許可 |
+
+ラベルを採用するだけでXを許可する方式では、**4件中2件**を誤って許可した。
+VSOはまず証拠としての採否を判定し、除外した場合はそこで評価を終える案を示した。
+採用した場合に限り、記録がXに個別に適用されるかを調べる。
 
 ### 保存資料から署名付きの受領記録が欠けていたらどうなるか
 
