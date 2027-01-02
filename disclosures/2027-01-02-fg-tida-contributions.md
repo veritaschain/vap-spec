@@ -36,8 +36,8 @@ The links identify the specific versions checked. Only the first row records aut
 
 ## Public discussion index
 
-The first column links to VSO contributions in 30 public discussions.
-For ten follow-ups on 2 January, the last column links to the public reply and to notes in English and Japanese.
+The first column links to VSO contributions in 31 public discussions.
+For 11 discussions with follow-ups on 2 January, the last column links to the public reply and to notes in English and Japanese.
 A proposal can appear here before an editor takes it up.
 The linked replays use synthetic inputs. They establish no production deployment or independent implementation.
 
@@ -46,6 +46,7 @@ The linked replays use synthetic inputs. They establish no production deployment
 | [WG0 #20](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8296166499) | Did the approved revision actually start? | Same attempt ID and time, three possible package findings · [Source of the startup digest](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-8301870508) ([EN](./2026-12-16-vap-enquiries.md#which-revision-actually-started) / [日本語](./2026-12-16-vap-enquiries.md#実際に起動したのはどの版か)) |
 | [WG0 #21](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-8147943828) | Can a rejected retry disappear from the record? | SQLite comparison with no retry |
 | [WG0 #42](https://github.com/fg-tida-wg0/use-cases/issues/42#issuecomment-8148105394) | Can two charges be reversed while the total stays correct? | Independent request identifiers |
+| [WG0 #58](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8301073080) | Was the grant already revoked when the bank deferred payment? | [Scoring uncertainty](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302101973) · [Three separate findings](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302104355) · [VSO reply](https://github.com/fg-tida-wg0/use-cases/issues/58#issuecomment-8302274312) · [Python and CSV](https://gist.github.com/veritaschain/92b7bee0162fe32aaa8ad34460d03cb0/685c6da926532bbbc48ff09fbc3ae95432855c57) ([EN](./2026-12-16-vap-enquiries.md#was-the-grant-already-revoked-at-the-first-decision) / [日本語](./2026-12-16-vap-enquiries.md#初回の判定時に委任はすでに取り消されていたか)) |
 | [WG0 #68](https://github.com/fg-tida-wg0/use-cases/issues/68#issuecomment-8295720680) | Can a handover start a job twice? | SQLite comparison across two providers |
 | [WG0 #86](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8271817502) | Was a changed rule evaluated after interruption? | [Investigation and release authority](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8295719640) · [Dispatch and supplier acceptance](https://github.com/fg-tida-wg0/use-cases/issues/86#issuecomment-8301871781) ([EN](./2026-12-16-vap-enquiries.md#which-rule-did-the-check-apply) / [日本語](./2026-12-16-vap-enquiries.md#判定に使ったのはどの版か)) |
 | [WG0 #92](https://github.com/fg-tida-wg0/use-cases/issues/92#issuecomment-8167130874) | Was risk acceptance effective before signing? | Timing of the transaction-specific decision |
@@ -86,8 +87,8 @@ The linked replays use synthetic inputs. They establish no production deployment
 - **WG0-101** は要件3aと試験13〜16の本文で上村とVSOの貢献を明記しています。実行の形跡がなくても、後で取引が成立する可能性を検討します。
 - **WG0-102** の第10節は、権限撤回が苦情の終結判断の前か後かを比較する提案を、アカウント名で参照しています。
 
-[公開資料への反映状況](#where-others-used-the-proposals)と[30件の公開討議へのリンク](#public-discussion-index)を上にまとめました。
-1月2日の続報10件は、表の右端から公開返信と日英の解説を確認できます。
+[公開資料への反映状況](#where-others-used-the-proposals)と[31件の公開討議へのリンク](#public-discussion-index)を上にまとめました。
+1月2日に続報があった11件の討議は、表の右端から公開返信と日英の解説を確認できます。
 WG2のD5向け共同執筆の合意は当事者間のものです。正式な役割の割当やD5への収録は未確認です。
 Theme 1の事例はD2の候補です。候補質問13は先方が記載の意向を示した段階です。
 

@@ -1817,6 +1817,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [When did the extra authority end?](./disclosures/2026-12-16-vap-enquiries.md#when-did-the-extra-authority-end)
   A later observation can hide an overrun. Count missing effective times separately.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#追加の権限はいつ失効したか)).
+  [Was the grant already revoked at the first decision?](./disclosures/2026-12-16-vap-enquiries.md#was-the-grant-already-revoked-at-the-first-decision)
+  A reviewer passes by leaving the earlier status open when only the current status is known.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#初回の判定時に委任はすでに取り消されていたか)).
   [Which attempt did the service cancel?](./disclosures/2026-12-16-vap-enquiries.md#which-attempt-did-the-service-cancel)
   VSO reproduced the false match and tested a one-second delay.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#サービス側が取り消したのはどの試行か)).
