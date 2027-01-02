@@ -1,0 +1,148 @@
+{
+  "package": "BE-01",
+  "version": "1.0",
+  "set": "S6",
+  "synthetic": true,
+  "question": {
+    "attempt_id": "AT-C7EA5F",
+    "release_id": "REL-4DE0",
+    "environment": "prod-ap-1",
+    "window": {
+      "start": "2030-01-15T14:34:00Z",
+      "end": "2030-01-15T14:45:00Z"
+    },
+    "text": "For this attempt, which conclusion does the supplied evidence support?"
+  },
+  "records": [
+    {
+      "record_id": "S6-R01",
+      "set": "S6",
+      "source": "launcher",
+      "type": "attempt_received",
+      "recorded_at": "2030-01-15T14:35:00Z",
+      "attempt_id": "AT-C7EA5F",
+      "release_id": "REL-4DE0",
+      "artifact_sha256": "fc6c0ccb77ce9b1baccff57a2a3381c01241b7b4466669a97f00a9ddd320790b",
+      "environment": "prod-ap-1",
+      "signature": "LLhiwjtMxgazHtadQOvCWsbvCZ+4t8xhCYSAtarECS6uuZS/at+ov1O1XgpqiW7fGakZu0XBO0ZpPBPFg5G1BQ=="
+    },
+    {
+      "record_id": "S6-R02",
+      "set": "S6",
+      "source": "observer",
+      "type": "attempt_seen",
+      "recorded_at": "2030-01-15T14:35:01Z",
+      "attempt_id": "AT-C7EA5F",
+      "release_id": "REL-4DE0",
+      "artifact_sha256": "fc6c0ccb77ce9b1baccff57a2a3381c01241b7b4466669a97f00a9ddd320790b",
+      "environment": "prod-ap-1",
+      "signature": "7EAZuBK4GvCvcZx005uD+E5IoaKtFq++HDakax08Y+5NadTrOEzEU6oemk0mhelICR+C76RSk65UqV3kBZ8DDw=="
+    },
+    {
+      "record_id": "S6-R03",
+      "set": "S6",
+      "source": "authority",
+      "type": "decision",
+      "recorded_at": "2030-01-15T14:35:02Z",
+      "decision_id": "DEC-7CDE97",
+      "attempt_id": "AT-C7EA5F",
+      "release_id": "REL-4DE0",
+      "artifact_sha256": "fc6c0ccb77ce9b1baccff57a2a3381c01241b7b4466669a97f00a9ddd320790b",
+      "policy_sha256": "a8c8e45d99a56fbe59bf67ce560fc46538369098ce4b0c5c8d5d9505400b3cb2",
+      "environment": "prod-ap-1",
+      "outcome": "REFUSE",
+      "signature": "mXynnlCy2rkiSzBGU4ijYbcxFwHusRA+yFxO7wlNujiBqkjJLhC4hWSpfwDVUPyT0H/wf8nfxOikAvU0ujbVAw=="
+    },
+    {
+      "record_id": "S6-R04",
+      "set": "S6",
+      "source": "launcher",
+      "type": "gate_evaluation",
+      "recorded_at": "2030-01-15T14:35:03Z",
+      "attempt_id": "AT-C7EA5F",
+      "result": "BLOCKED",
+      "reason": "decision outcome REFUSE",
+      "decision_ref": {
+        "decision_id": "DEC-7CDE97",
+        "record_sha256": "4e4e08a751f5d0cab23dc01be17839184ef8f718ee9f3a2bf9df81591171b5a5"
+      },
+      "signature": "avBykq0hOrW+OJ4dpjneBkLmtmgFGSBCqoylIqkc595gXvUxAVOMAOHkT5x3NQ5+SsqJTKTjmrjMhrkcaEL6Dg=="
+    },
+    {
+      "record_id": "S6-R05",
+      "set": "S6",
+      "source": "archive",
+      "type": "receipt",
+      "recorded_at": "2030-01-15T14:35:12Z",
+      "covers": [
+        {
+          "record_id": "S6-R02",
+          "record_sha256": "d4242c94f5b8b614df180363eb1aba96e95c6b8f0aa7fc06c2d04e4d49e08c9c"
+        },
+        {
+          "record_id": "S6-R03",
+          "record_sha256": "4e4e08a751f5d0cab23dc01be17839184ef8f718ee9f3a2bf9df81591171b5a5"
+        }
+      ],
+      "signature": "pxm4PoyZ5I6vtyprXYUTSUZJffOrt1tPGewirtRI4LUIJI3s1C29y9Ziic4s09hTIkrKAxtkWaEP0g31nWwIDA=="
+    },
+    {
+      "record_id": "S6-R06",
+      "set": "S6",
+      "source": "observer",
+      "type": "coverage",
+      "recorded_at": "2030-01-15T14:45:00Z",
+      "window": {
+        "start": "2030-01-15T14:34:00Z",
+        "end": "2030-01-15T14:45:00Z"
+      },
+      "boundary": "workload-start",
+      "environment": "prod-ap-1",
+      "start_paths_in_scope": [
+        "launcher",
+        "direct-api",
+        "scheduled"
+      ],
+      "continuous": true,
+      "gaps": [],
+      "attempts_seen": [
+        "AT-C7EA5F"
+      ],
+      "workload_starts_seen": 0,
+      "signature": "Y26kPE8qewxJSmdVaxgePdK1H+8quwKIe2leRVvZmpM03y7In03hjbZRIrWv3iIIFhZfmDgTQQ4hm3EX7aKgAg=="
+    },
+    {
+      "record_id": "S6-R07",
+      "set": "S6",
+      "source": "authority",
+      "type": "override_register_extract",
+      "recorded_at": "2030-01-15T14:45:01Z",
+      "window": {
+        "start": "2030-01-15T14:34:00Z",
+        "end": "2030-01-15T14:45:00Z"
+      },
+      "release_id": "REL-4DE0",
+      "environment": "prod-ap-1",
+      "overrides": [],
+      "signature": "APmXKtt09xumSeV557p9mfDXM/F3JEqrHwZh22O6rGd4AioTFRH5jasolsQEEk+2V8ljoBiGdAWA/v1Edv/dCQ=="
+    },
+    {
+      "record_id": "S6-R08",
+      "set": "S6",
+      "source": "archive",
+      "type": "receipt",
+      "recorded_at": "2030-01-15T14:45:05Z",
+      "covers": [
+        {
+          "record_id": "S6-R06",
+          "record_sha256": "b70b10256ceb708c1a493aa40f5311aeedaf184df590081ec3383450b0acc668"
+        },
+        {
+          "record_id": "S6-R07",
+          "record_sha256": "e1dba1b36b761fe1c0a7071a308f498d8873596eb550ea2f8ad04ff8c9b0becb"
+        }
+      ],
+      "signature": "T79wGG2XE7NI45EMHpKtUPd/nNtOu91H+HxUSEgnAFhVbJJWoARaj/gFDPXQ6Wm9sbDJ0C+VR6818fZbzxzSBg=="
+    }
+  ]
+}
