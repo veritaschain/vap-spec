@@ -448,6 +448,11 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
 
 ### For Regulators
 
+- [Did the inspector pass the scale after the repair?](./disclosures/2027-01-02-vap-repair-and-retest.md)
+  Three records say “pass”. Check the date, the person who tested the scale and the device each result covers.
+  ([日本語](./disclosures/2027-01-02-vap-repair-and-retest.md#日本語) · [24 cases](./experiments/repair-and-retest/cases.json) · [Checker](./experiments/repair-and-retest/check.mjs))
+  [Enquiry results](./disclosures/2027-01-02-vap-repair-and-retest.md#enquiry-results) cover eight offices in Japan and three in the UK.
+
 - [One operator leaves. What changed at the site?](./disclosures/2027-01-02-vap-operator-handover.md)
   Trace one closure to its work area and check what the register showed when a new operator filed an application.
   ([日本語](./disclosures/2027-01-02-vap-operator-handover.md#日本語) · [20 cases](./experiments/operator-handover/cases.json) · [Checker](./experiments/operator-handover/check.mjs))
