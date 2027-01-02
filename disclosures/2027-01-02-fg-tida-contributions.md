@@ -122,6 +122,10 @@ The original label listed both X and Y, so coverage of X remained `unresolved`.
 
 [Dr. Gouda supported keeping both tests and scoring the four dimensions separately](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303628438).
 
+On 2 January 2027, [Junseong Park reported](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601) that he independently recomputed all 12 rows from the source labels.
+His results matched all 11 columns of `results.csv`, including the internal agreement flag (`reason_matches_recorded_coverage`).
+He also reran VSO’s Python script and reported no differences from the published CSV.
+
 ## Public discussion index
 
 The first column links to VSO contributions in 31 public discussions.
@@ -154,7 +158,7 @@ The linked examples use synthetic inputs. They leave the counts of production de
 | [WG2 #24](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/24#issuecomment-8203927969) | Did the release identify the active hold? | Same session, different hold ID |
 | [WG2 #30](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/30#issuecomment-8279617391) | Was the hold released before the ledger entry? | Separate reassessment from release |
 | [WG2 #32](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/32#issuecomment-8146357206) | Did a change in session protection affect enforcement? | [Companion cases](https://gist.github.com/veritaschain/67fdfe607655db89b7cf53efd7bf4483/cdadd03e41dd2b45f694d82a1c4255d290e5948e) and [hidden-write replay](https://gist.github.com/veritaschain/4f647208ac5f0db90e5986eeaaa9f981/da40ce4a18c9992805fb5d9f819c086a1fdb49ed) |
-| [WG2 #33](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8209308315) | Can a reviewer reconstruct why evidence was excluded? | [Initial replay](https://gist.github.com/veritaschain/ed0bbd773a21f6bd437f8063d5203f2f/a6514cfceaf398077fad9302b15acde38d638ca3) and [R-06b/R-06c](https://gist.github.com/veritaschain/ce4d87dae413450d1c7aa1fe2ef3bb7b/e7e5414ab479438eb3a1f6216eebb4012309c660) · [Four payment labels](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8301865570) ([EN](./2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment) / [日本語](./2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)) · [R-06c swap tests (Python and CSV)](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5) |
+| [WG2 #33](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8209308315) | Can a reviewer reconstruct why evidence was excluded? | [Initial replay](https://gist.github.com/veritaschain/ed0bbd773a21f6bd437f8063d5203f2f/a6514cfceaf398077fad9302b15acde38d638ca3) and [R-06b/R-06c](https://gist.github.com/veritaschain/ce4d87dae413450d1c7aa1fe2ef3bb7b/e7e5414ab479438eb3a1f6216eebb4012309c660) · [Four payment labels](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8301865570) ([EN](./2026-12-16-vap-enquiries.md#did-the-label-cover-this-payment) / [日本語](./2026-12-16-vap-enquiries.md#ラベルはこの支払いを特定できたか)) · [R-06c swap tests (Python and CSV)](https://gist.github.com/veritaschain/99f672dea7b23e14a7fd6880873697be/a71a95a3779b64a1dae2915c59f765e77be4fcb5) · [Park’s independent check](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601) |
 | [WG2 #34](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8209306974) | Which policy version governed the decision? | [Initial replay](https://gist.github.com/veritaschain/186d5286dca9f36d4c08d4ce71d7285a/2522e88e9cd3e2fc594c724689b81a4768b6c097) and [Case 5](https://gist.github.com/veritaschain/963b5d318c1d33388d22ecf9c9efd8a9/5f43460dc5fdd062fa0b45a7b76ee4668b0d3573) · [Replay and decision at t0](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/34#issuecomment-8301861903) ([EN](./2026-12-16-vap-enquiries.md#did-the-recorded-version-govern-the-action) / [日本語](./2026-12-16-vap-enquiries.md#記録された版は当時の適用版だったか)) |
 | [WG2 #35](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/35#issuecomment-8279618313) | Was the correct next action assigned? | Score a subsequent correction separately · [Assignment at the cutoff](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/35#issuecomment-8301866710) ([EN](./2026-12-16-vap-enquiries.md#does-the-next-action-address-the-finding) / [日本語](./2026-12-16-vap-enquiries.md#次の対応は指摘内容に合っているか)) |
 | [WG2 #36](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/36#issuecomment-8297295960) | Did the target finish reading batch B17? | [Evidence of a completed read](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/36#issuecomment-8301981982) ([EN](./2026-12-16-vap-enquiries.md#did-the-target-finish-reading-the-batch) / [日本語](./2026-12-16-vap-enquiries.md#処理先はバッチを最後まで読み取ったか)) |
@@ -216,6 +220,10 @@ Theme 1の事例はD2の候補です。候補質問13は先方が記載の意向
 元のラベルにはXとYの両方が記載されているため、Xへの適用は `unresolved`（未確定）です。
 
 [Gouda博士は両試験を残し、4項目を別々に採点する案に賛同しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303628438)。
+
+2027年1月2日、[Junseong Park氏は元のラベルから全12行を独立に再計算したと報告しました](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/33#issuecomment-8303788601)。
+各行で、内部整合性フラグ（`reason_matches_recorded_coverage`）を含む全11列が公開版の `results.csv` と一致しました。
+同氏によると、VSOのPythonスクリプトを再実行した結果も公開CSVとの差分はありませんでした。
 
 ### RB3の支払指図の再現報告
 
