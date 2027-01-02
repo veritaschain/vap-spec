@@ -1552,12 +1552,12 @@ indeterminate decisions. VSO then asked what happens when the system
 has already accepted 20 units of irreversible progress and a timely
 completion report arrives for a different attempt.
 
-A participant reported these results from a separate accounting model.
-VSO proposed restoring the same saved state for each request in a row,
-keeping the separate reservation at 10. The request for 30 distinguishes
-a valid completion report from one for a different attempt when both
-rows include earlier progress. The request for 31 reveals whether the
-earlier progress survived exclusion.
+At VSO’s suggestion, a participant tested requests for 30 and 31
+separately in a synthetic accounting model. For each row, the participant
+recorded the reason for excluding any report and the retained range,
+then started each request from the same saved state. The reservation
+of 10 stayed fixed. Only a permit created a new reservation. All saved
+states remained intact.
 
 | Evidence for the earlier request | Units still counted | New request for 30 | New request for 31 |
 | --- | --- | --- | --- |
@@ -1567,10 +1567,30 @@ earlier progress survived exclusion.
 
 In the middle row the smallest possible total for 31 is 61. Discarding
 the earlier progress loses that reason to block. Accepting the wrong
-report would let 30 through. The participant proposed recording the
-reason for exclusion and the retained range before assessing the new
-request. This assumes unchanged scope and period, with no correction
-or new grant. The comparison tests accounting logic only.
+report would let 30 through. The example assumes the same obligation
+and period, with no correction or new grant.
+
+### Which ranges can four requests identify?
+
+The participant suggested adding requests for 11 and 50. VSO checked
+all **861** integer intervals with lower and upper bounds satisfying
+`0 ≤ L ≤ U ≤ 40`. For each request B, the rule permits when
+`10 + U + B ≤ 60` and blocks when `10 + L + B > 60`. All other
+results are indeterminate.
+
+| Range | Result for 11 | Result for 50 | Ranges matching the results for 30 and 31 | Ranges matching all four results |
+| --- | --- | --- | ---: | ---: |
+| 0–40 | Indeterminate | Indeterminate | 400 | 1 |
+| 20–40 | Indeterminate | Block | 20 | 1 |
+| 20–20 | Permit | Block | 1 | 1 |
+
+For example, every range from [20,21] through [20,40] gives the
+middle row’s results for 30 and 31. Adding 11 and 50
+identifies each of the three example ranges uniquely. Across all
+861 intervals, the four requests produce just **15 distinct patterns**.
+VSO proposed keeping both extra requests and stating that limit.
+This calculation checks only the example rule. It establishes no
+implementation conformance and adds no pilot or institutional reply.
 
 ## Which test should govern release?
 
@@ -1675,6 +1695,27 @@ pairings and whether they are complete.
 
 Independent evaluation of the new cases remains pending. The comments
 and notifications add no institutional replies or pilot results.
+
+## Did the target finish reading the batch?
+
+On **2 January 2027** (JST), VSO proposed an optional comparison for
+Case E. VSO compared three histories in SQLite. In each, the system
+permitted an inspection of batch B17, the target logged one receipt
+and both version counters stayed at zero. The receipt confirms arrival.
+What establishes whether the target finished the read?
+
+A participant suggested recording the sequence of events. VSO proposed
+linking the decision time, receipt time and read completion time to the
+same request ID, keeping the original **67 checks** unchanged.
+
+| Target evidence for that request | Finding |
+| --- | --- |
+| A completion record identifies the read and its time. | The read completed. |
+| A terminal record identifies when processing stopped before the read. | The read did not run. |
+| Only the receipt and unchanged versions are available. | Whether the read completed remains unknown. |
+
+The timing comparison remains a proposal. It adds no institutional
+reply or pilot.
 
 ## What do the five new controls test?
 
@@ -3610,10 +3651,10 @@ VSOの例では、権限不足が判明したのに、担当者には証拠の�
 判定不能6件と報告した。さらに、取り消せない進捗20単位を認めた後、期限内に
 別の試行の完了報告が届いたらどう扱うかを尋ねた。
 
-参加者は別の計算モデルで次の結果を報告した。VSOは別件の確保分を10単位に保ち、
-各行で同じ保存状態に戻して二つの要求を個別に判定するよう提案した。30単位の要求で
-完了報告が正しい試行に対応するか、31単位の要求で報告を除外した後も先の進捗を
-保持したかを確かめる。
+VSOの提案を受け、参加者は模擬計算で30単位と31単位の要求を個別に検証した。
+各行で報告の除外理由と残った数量の範囲を記録し、同じ保存状態からそれぞれの要求を
+判定した。別件の確保分は10単位に固定した。許可した場合だけ新たに数量を確保し、
+どの判定でも元の保存状態は変わらなかった。
 
 | 先の要求についての証拠 | 計上する数量の範囲 | 新たに30単位を要求 | 新たに31単位を要求 |
 | --- | --- | --- | --- |
@@ -3623,8 +3664,26 @@ VSOの例では、権限不足が判明したのに、担当者には証拠の�
 
 中央の行で31単位を加えると、合計は最小でも61になる。先に認めた進捗を捨てると
 拒否の根拠を失う。別の試行の報告を採用すると、30単位を誤って許可する。
-参加者は、新しい要求の判定前に除外理由と残った数量の範囲を記録するよう提案した。
-対象と期間は同じで、訂正や新たな権限付与はない。検証範囲は数量の計算に限る。
+対象と期間は同じで、訂正や新たな権限付与はない。
+
+#### 四つの要求量でどの区間を特定できるか
+
+参加者は11単位と50単位の要求を加える案を示した。VSOは下限Lと上限Uが
+`0 ≤ L ≤ U ≤ 40` を満たす整数の区間**861通り**を調べた。要求量Bについて
+`10 + U + B ≤ 60` なら許可、`10 + L + B > 60` なら拒否、それ以外は判定不能となる。
+
+| 区間 | 11単位の判定 | 50単位の判定 | 30・31単位の判定が一致する区間数 | 4通りすべての判定が一致する区間数 |
+| --- | --- | --- | ---: | ---: |
+| 0～40 | 判定不能 | 判定不能 | 400 | 1 |
+| 20～40 | 判定不能 | 拒否 | 20 | 1 |
+| 20～20 | 許可 | 拒否 | 1 | 1 |
+
+例えば中央の行では、下限を20に固定すると、上限が21から40までのどの区間でも
+30単位と31単位の判定は同じになる。11単位と50単位を加えると、表の3区間は
+それぞれ一意に特定できる。一方、全861区間で得られる判定の組み合わせは
+**15通り**に限られる。VSOは追加の2条件を残し、特定できる範囲を明記するよう
+提案した。計算で確認したのはこの例の判定規則だけで、実装の適合性は評価していない。
+試行件数や機関からの返信件数に変更はない。
 
 ### どの試験結果で出荷を判断するか
 
@@ -3708,6 +3767,25 @@ VSOは、実行を許可した際の記録から想定のハッシュ値を起�
 別途確認が必要になる。
 
 追加事例の独立評価はこれからである。コメントと通知は機関からの返信や試行の結果には数えない。
+
+### 処理先はバッチを最後まで読み取ったか
+
+**2027年1月2日**（日本時間）、VSOは事例Eに任意の比較を加える案を示した。
+VSOがSQLiteで比較した三つの履歴では、いずれもシステムがバッチB17の検査を許可し、
+処理先に受領記録が1件あり、二つの版番号は0のままだった。受領記録で要求の到達は
+確認できる。読み取りの完了を確認するには何が必要か。
+
+参加者は一連の出来事の時刻を記録するよう提案した。VSOは判定時刻、受領時刻、
+読み取り完了時刻を同じ要求IDに結び付け、既存の**67件のチェック**を
+そのまま残す案を示した。
+
+| 同じ要求に対する処理先の記録 | 判定 |
+| --- | --- |
+| 読み取りとその完了時刻を特定できる。 | 読み取り完了。 |
+| 読み取り前に処理が停止したことと停止時刻を特定できる。 | 読み取り未実行。 |
+| 受領と版番号が変わっていないことだけを確認できる。 | 読み取りが完了したかは不明。 |
+
+時刻の比較は提案段階にある。機関からの返信件数や試行件数に変更はない。
 
 ### 追加の五つの事例で何を調べるか
 

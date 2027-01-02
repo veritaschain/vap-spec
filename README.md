@@ -1831,6 +1831,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [What survives a report for the wrong attempt?](./disclosures/2026-12-16-vap-enquiries.md#what-survives-a-report-for-the-wrong-attempt)
   After 20 units of confirmed progress, a request for 30 remains uncertain and 31 exceeds the limit.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#別の試行の報告を除外しても何が残るか)).
+  [Which ranges can four requests identify?](./disclosures/2026-12-16-vap-enquiries.md#which-ranges-can-four-requests-identify)
+  The four requests identify each example range uniquely. Across all 861 intervals they yield 15 patterns.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#四つの要求量でどの区間を特定できるか)).
   [Which test should govern release?](./disclosures/2026-12-16-vap-enquiries.md#which-test-should-govern-release)
   A late report of an earlier pass led to two incorrect releases in a local replay.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#どの試験結果で出荷を判断するか)).
@@ -1849,6 +1852,9 @@ from individual outcomes. Use one signed checkpoint to test which comparisons th
   [Which grant covers this operation on this target?](./disclosures/2026-12-16-vap-enquiries.md#which-grant-covers-this-operation-on-this-target)
   Hold the request fixed and change how the grant connects operations to targets.
   ([日本語](./disclosures/2026-12-16-vap-enquiries.md#この対象への操作を認める許可はどれか)).
+  [Did the target finish reading the batch?](./disclosures/2026-12-16-vap-enquiries.md#did-the-target-finish-reading-the-batch)
+  A receipt confirms delivery. Look for a completed read or a record that processing stopped before the read.
+  ([日本語](./disclosures/2026-12-16-vap-enquiries.md#処理先はバッチを最後まで読み取ったか)).
   [What do the five new controls test?](./disclosures/2026-12-16-vap-enquiries.md#what-do-the-five-new-controls-test)
   Check for one grant covering the whole request. Track delivery and any resulting write separately.
   Both reviewers report recording observations on all five inputs. The first offered the maintainer access
